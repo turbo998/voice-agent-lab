@@ -15865,6 +15865,36 @@ export function evaluateHigherEdUniversityFerpaFafsa988Voice2026Guard(input: {
   };
 }
 
+export interface NativeS2sCascadedHybrid2026Evaluation {
+  policyCode: "NATIVE-S2S-CASCADED-HYBRID-2026-01";
+  hybridDualTrackAudioStreamAuthorized: boolean;
+  uncompactedQuadraticAudioBurnOrAdLibbedRegulatedClauseBlocked: boolean;
+  sub200msCascadedFallbackOrLockedSsmlSwitchTriggered: boolean;
+}
+
+/**
+ * Deterministic Native Speech-to-Speech (GPT-Realtime / Gemini Live) vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track (0ms SHA-256 Locked SSML Disclosure Switch, 3-Turn Rolling Audio-to-Text Compaction & <200ms Cascaded Failover) Guard (`NATIVE-S2S-CASCADED-HYBRID-2026-01`).
+ */
+export function evaluateNativeS2sCascadedHybrid2026Guard(input: {
+  regulatedClauseSwitchedToSha256LockedSsmlAndIpaLexicon: boolean;
+  rolling3TurnAudioToTextCompactionAndPrefixCacheActive: boolean;
+  s2sEndpointDegradedOrPreSpeechPolicyViolationDetected: boolean;
+}): NativeS2sCascadedHybrid2026Evaluation {
+  return {
+    policyCode: "NATIVE-S2S-CASCADED-HYBRID-2026-01",
+    hybridDualTrackAudioStreamAuthorized:
+      input.regulatedClauseSwitchedToSha256LockedSsmlAndIpaLexicon &&
+      input.rolling3TurnAudioToTextCompactionAndPrefixCacheActive &&
+      !input.s2sEndpointDegradedOrPreSpeechPolicyViolationDetected,
+    uncompactedQuadraticAudioBurnOrAdLibbedRegulatedClauseBlocked:
+      !input.regulatedClauseSwitchedToSha256LockedSsmlAndIpaLexicon ||
+      !input.rolling3TurnAudioToTextCompactionAndPrefixCacheActive ||
+      input.s2sEndpointDegradedOrPreSpeechPolicyViolationDetected,
+    sub200msCascadedFallbackOrLockedSsmlSwitchTriggered:
+      input.s2sEndpointDegradedOrPreSpeechPolicyViolationDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg570" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue570" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen570" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple570" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 21px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg570)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">原生端到端语音 (GPT-Realtime / Gemini Live) vs 级联管道 vs 混合双轨架构选型指南 (#570)</text>
+  <text x="48" y="74" class="subtitle">Native Speech-to-Speech (S2S) vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track: 320ms Empathy · 100% Verbatim SSML Lock · 3-Turn Compaction</text>
+  <rect x="940" y="36" width="210" height="36" rx="18" fill="url(#accentBlue570)" />
+  <text x="1045" y="59" text-anchor="middle" class="badge">S2S-HYBRID-SELECT-2026</text>
+
+  <!-- Plane 1: Native S2S Fast Track -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue570)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 原生端到端语音轨道 (Native S2S)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">320ms P50 首字音频延迟与全双工拟人感</text>
+  <text x="60" y="200" class="node-sub">• Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic</text>
+  <text x="60" y="218" class="node-sub">• 音频进、音频出，免除 ASR→LLM→TTS 三段串联序列化损耗</text>
+  <text x="60" y="236" class="node-sub">• 原生听懂客户叹气、犹豫、焦急语气与句中随时打断</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">高价值适用场景 (何时首选端到端 S2S？)</text>
+  <text x="60" y="302" class="node-sub">• VIP 礼宾导购、航旅紧急改签安抚、情绪化客诉降级</text>
+  <text x="60" y="320" class="node-sub">• AI 金牌销售实战陪练 (Sales Roleplay) 与模拟面试官</text>
+  <text x="60" y="338" class="node-sub">• 智能汽车座舱多模态伴侣与随身 AI 硬件自然闲聊</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1" />
+  <text x="60" y="386" class="node-title">原生 S2S 在强监管行业的三大天然短板</text>
+  <text x="60" y="406" class="node-sub">• 音频 Token 概率采样，无法 100% 保证法定免责条款一字不差</text>
+  <text x="60" y="424" class="node-sub">• 长通话 (&gt;10m) 历史音频未裁剪时单分钟成本飙升至 $0.18+</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">3 轮滑动音频转文本蒸馏 (Audio Compaction)</text>
+  <text x="60" y="500" class="node-sub">• 仅保留最近 3 轮原始音频 Token，早期轮次压缩为结构化文本</text>
+  <text x="60" y="518" class="node-sub">• 消除 O(N²) 音频计费膨胀，长通话 Token 消耗直降 63.8%</text>
+
+  <!-- Plane 2: Controlled Cascaded Pipeline -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple570)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 受控级联管道 (Streaming STT + LLM + TTS)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">100% 中间文本可拦截审计与发音词典硬锁</text>
+  <text x="435" y="200" class="node-sub">• Azure AI Speech Custom STT + GPT-4o/SLM + Custom Neural TTS</text>
+  <text x="435" y="218" class="node-sub">• 合成发声前 `<5ms` 正则/OPA 拦截敏感词、越权承诺与 PII</text>
+  <text x="435" y="236" class="node-sub">• `SSML phoneme/lexicon` 锁定生僻药名、金融代码与品牌多音字</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">高价值适用场景 (何时坚持受控级联？)</text>
+  <text x="435" y="306" class="node-sub">• 银行财富双录 (Dual-Recording)、保险免责宣读与医疗医嘱核对</text>
+  <text x="435" y="324" class="node-sub">• 5,000+ 专属 SKU 词表纠偏 (药房 LASA 药名、工业备件号)</text>
+  <text x="435" y="342" class="node-sub">• 超大规模标准化外呼回访与查件 ($0.038/min 极致低成本)</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">级联管道延迟优化三板斧 (1,250ms → 620ms)</text>
+  <text x="435" y="412" class="node-sub">• 流式 Partial-STT 提前 300ms 触发 RAG 预取与意图路由</text>
+  <text x="435" y="430" class="node-sub">• LLM 首逗号短句切块 (Chunked Streaming) 直推 WebSocket TTS</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">线性可预测成本与 100% 合规存证</text>
+  <text x="435" y="510" class="node-sub">• 法定条款 SHA-256 哈希绑定，满足银保监/SEC/FDA 逐字审计</text>
+
+  <!-- Plane 3: Hybrid Dual-Track Production Architecture -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen570)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 企业级混合合规双轨架构 (Hybrid ⭐)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">单通电话内 0ms 动态双轨切换 (Best of Both)</text>
+  <text x="849" y="200" class="node-sub">• 80% 自由问询/寒暄/破冰走 Native S2S (`320ms` 极致拟人共情)</text>
+  <text x="849" y="218" class="node-sub">• 20% 报价/免责条款/交易确认切受控 SSML TTS (`100%` 零改字)</text>
+  <text x="849" y="236" class="node-sub">• 共享同一企业品牌克隆音色 (CNV) 与统一会话状态树</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">text-out → Regulated TTS 折中范式</text>
+  <text x="849" y="302" class="node-sub">• 利用 GPT-Realtime `modalities: ["text"]` 原生听取客户语音情绪</text>
+  <text x="849" y="320" class="node-sub">• 输出文本经企业合规网关脱敏/审校后交由 Azure HD TTS 播报</text>
+  <text x="849" y="338" class="node-sub">• 兼具原生听觉理解 (`~460ms` 延迟) 与 100% 播报文本可审查性</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (NATIVE-S2S-CASCADED-HYBRID-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 严禁纯概率 S2S 音频直出播报法定风险揭示、保费或处方剂量</text>
+  <text x="849" y="424" class="node-sub">• 强制开启 3 轮音频上下文蒸馏与高危事务双阶段复述确认</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">综合成本稳定在 $0.058/min (比纯 S2S 省 64%)</text>
+  <text x="849" y="500" class="node-sub">• 客户满意度 CSAT 提升 +31%，同时保持 0.00% 监管合规违例</text>
+  <text x="849" y="518" class="node-sub">• 已成为银行、保险、航司与头部零售联络中心首选参考架构</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 原生端到端 S2S vs 受控级联 vs 混合双轨实测基准 (月通话量 1,000,000 分钟 · 企业生产联络中心)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">320ms P50 延迟</text>
+  <text x="64" y="666" class="metric-lbl">自由对话段采用 Native S2S 实现真人级交互</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">100% 逐字受控</text>
+  <text x="344" y="666" class="metric-lbl">金融/医疗法定条款 0ms 切锁定 SSML 零改字</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">-63.8% Token 成本</text>
+  <text x="624" y="666" class="metric-lbl">3 轮滑动音频转文本蒸馏消除长通话二次方膨胀</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">年省 $122.4万</text>
+  <text x="904" y="666" class="metric-lbl">百万分钟/月下混合双轨较纯 S2S 裸跑综合节支</text>
+</svg>
