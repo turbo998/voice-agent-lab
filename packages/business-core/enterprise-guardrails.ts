@@ -16525,6 +16525,36 @@ export function evaluateSovereignAirgappedVoiceGpu2026Guard(input: {
   };
 }
 
+export interface VoiceLongHorizonMemoryContinuity2026Evaluation {
+  policyCode: "VOICE-LONG-HORIZON-MEMORY-CONTINUITY-2026-01";
+  playbackSyncedPronounAndOmnichannelContinuityAuthorized: boolean;
+  unheardOptionBindingOrStaleFactConflictOrUnpromptedSensitiveRecallBlocked: boolean;
+  ringTimePreHydrationOrDroppedCallResumeTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Long-Horizon Memory, Spoken Pronoun Resolution & Omnichannel Continuity (L1 RTP Playback-Synced Entity Slots, L2 24h Redis Episodic & Pre-Call App Snapshot, L3 Bi-Temporal Fact Graph with Sensitivity Gate) Guard (`VOICE-LONG-HORIZON-MEMORY-CONTINUITY-2026-01`).
+ */
+export function evaluateVoiceLongHorizonMemoryContinuity2026Guard(input: {
+  rtpPlaybackBookmarkEntityBindingAndBiTemporalValidFactVerified: boolean;
+  ringTime180TokenPreHydrationAndSensitivityMuteGateActive: boolean;
+  droppedCallWithin24hOrUnpromptedSensitiveFactRecallAttempted: boolean;
+}): VoiceLongHorizonMemoryContinuity2026Evaluation {
+  return {
+    policyCode: "VOICE-LONG-HORIZON-MEMORY-CONTINUITY-2026-01",
+    playbackSyncedPronounAndOmnichannelContinuityAuthorized:
+      input.rtpPlaybackBookmarkEntityBindingAndBiTemporalValidFactVerified &&
+      input.ringTime180TokenPreHydrationAndSensitivityMuteGateActive &&
+      !input.droppedCallWithin24hOrUnpromptedSensitiveFactRecallAttempted,
+    unheardOptionBindingOrStaleFactConflictOrUnpromptedSensitiveRecallBlocked:
+      !input.rtpPlaybackBookmarkEntityBindingAndBiTemporalValidFactVerified ||
+      !input.ringTime180TokenPreHydrationAndSensitivityMuteGateActive ||
+      input.droppedCallWithin24hOrUnpromptedSensitiveFactRecallAttempted,
+    ringTimePreHydrationOrDroppedCallResumeTriggered:
+      input.droppedCallWithin24hOrUnpromptedSensitiveFactRecallAttempted,
+  };
+}
+
 
 
 

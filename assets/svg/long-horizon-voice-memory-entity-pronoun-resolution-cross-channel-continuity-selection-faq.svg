@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg592" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#111d36"/>
+      <stop offset="100%" stop-color="#0b1528"/>
+    </linearGradient>
+    <linearGradient id="accent592" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg592)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent592)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700">
+    Enterprise Voice Memory, Spoken Pronoun Resolution &amp; Omnichannel Session Continuity
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業語音長程記憶與跨渠道接續：播放時間戳指代消解槽位 (&lt;5ms) + 24h 掉線秒級續聊 + Zep/Mem0 時序圖譜与隱私遺忘門禁
+  </text>
+
+  <!-- Pillar 1: L1 Playback-Synced Pronoun & Entity Stack -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#1e1b4b"/>
+  <text x="220" y="135" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. L1 Spoken Pronoun &amp; Entity Stack (&lt;5ms)
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Audio-Timestamp Barge-In Entity Binding
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Tags each spoken option with RTP/PCM word marks
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Caller interrupts &quot;Book that one!&quot; at T=2.4s → binds
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      exact Option #2 currently playing in caller's ear
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#6366f1" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Explicit 3-Item Ordinal &amp; Rollback Register
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Maintains [Slot_1, Slot_2, Slot_3] + Active_Focus_ID
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Resolves &quot;the earlier flight&quot; / &quot;the cheaper one&quot;
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Spoken Pronoun Resolution Accuracy: 71.4% → 98.9%
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    180-Token Compact State Header
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Injects structured JSON entity state (&lt;180 tokens)
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Eliminates 10k-token raw history prefill bloat
+  </text>
+
+  <!-- Pillar 2: L2 24h Episodic Continuity & L3 Temporal Graph -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#06b6d4" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#083344"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. L2 24h Call Resume &amp; L3 Temporal Graph
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    L2 Hot Episodic Redis Store (24h Callback)
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Persists unfinished task + verified slots on call drop
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Re-calling within 24h prompts: &quot;Resume claim #882?&quot;
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts repeat-caller handle time (AHT) by 64%
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#a5f3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    L3 Bi-Temporal Fact Graph (Zep / Mem0 / Cosmos)
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Async post-call extraction of durable user facts
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Tracks `valid_from / invalid_at` (auto-retires old address)
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Pre-loads &lt;150-token profile at call ring (0ms turn cost)
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Anti-Creepy &amp; Auth-Gated Memory Filter
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never volunteers sensitive medical/debt facts unprompted
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Enforces GDPR/CCPA &lt;100ms cascading memory purge
+  </text>
+
+  <!-- Pillar 3: Omnichannel Chat <-> Voice Continuity -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Omnichannel Digital &lt;-&gt; Voice Handoff
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    App/Web Chat → Voice Call Pre-Hydration (&lt;80ms)
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reads recent Web/App error event &amp; active cart items
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Dynamic greeting: &quot;Calling about flight JL009 error?&quot;
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Eliminates 45s IVR menu tree navigation
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Voice Call → WhatsApp / WeChat / SMS Card (&lt;3s)
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pushes complex URLs, QR codes &amp; itineraries to mobile
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Shared `omnichannel_thread_id` syncs voice + chat state
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Caller replies via text or voice on the same state graph
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Customer Effort Score (CES) &amp; FCR Impact
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Repeat-Explanation Rate: 48.2% → 1.9%
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net CSAT Lift: +29 pts | Annual Savings: $384k/1M Calls
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#818cf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Never dump raw past transcripts into a real-time voice prompt or lose state when a call drops!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combine L1 Audio-Timestamped Entity Slots (&lt;5ms pronoun resolution) + L2 24h Redis Episodic Checkpoints + L3 Bi-Temporal Fact Graph (Zep/Mem0)
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    pre-hydrated at call setup to achieve 98.9% pronoun accuracy, 0ms mid-call retrieval latency, and 1.9% repeat-explanation rate.
+  </text>
+</svg>
