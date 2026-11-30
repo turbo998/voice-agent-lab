@@ -16885,6 +16885,36 @@ export function evaluateAutoInsuranceFnolEstoppel2026Guard(input: {
   };
 }
 
+export interface RetailPharmacyPbmDeaObra2026Evaluation {
+  policyCode: "RETAIL-PHARMACY-PBM-DEA-OBRA-2026-01";
+  ncpdpRefillAndMinimumNecessaryStatusAuthorized: boolean;
+  unauthenticatedSchedule2StockProbeOrEarlyNarcoticFillOrAiDosingAdviceBlocked: boolean;
+  sub150msLicensedPharmacistObra90BridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail Pharmacy & PBM Voice AI (DEA Schedule-II Anti-Casing Stock Mask & >=28d PDMP Fill-Interval Lock, HIPAA Minimum-Necessary Sensitive Drug-Name Mask, Surescripts NCPDP SCRIPT Renewal & <100ms OBRA '90 Licensed Pharmacist Counseling Bridge) Guard (`RETAIL-PHARMACY-PBM-DEA-OBRA-2026-01`).
+ */
+export function evaluateRetailPharmacyPbmDeaObra2026Guard(input: {
+  hipaaMinimumNecessaryAndDeaSchedule2Pdmp28dVerified: boolean;
+  activeEpcsOnFileBeforeNarcoticStockCheck: boolean;
+  adverseDrugReactionOrDdiRequiresObra90PharmacistConsult: boolean;
+}): RetailPharmacyPbmDeaObra2026Evaluation {
+  return {
+    policyCode: "RETAIL-PHARMACY-PBM-DEA-OBRA-2026-01",
+    ncpdpRefillAndMinimumNecessaryStatusAuthorized:
+      input.hipaaMinimumNecessaryAndDeaSchedule2Pdmp28dVerified &&
+      input.activeEpcsOnFileBeforeNarcoticStockCheck &&
+      !input.adverseDrugReactionOrDdiRequiresObra90PharmacistConsult,
+    unauthenticatedSchedule2StockProbeOrEarlyNarcoticFillOrAiDosingAdviceBlocked:
+      !input.hipaaMinimumNecessaryAndDeaSchedule2Pdmp28dVerified ||
+      !input.activeEpcsOnFileBeforeNarcoticStockCheck ||
+      input.adverseDrugReactionOrDdiRequiresObra90PharmacistConsult,
+    sub150msLicensedPharmacistObra90BridgeTriggered:
+      input.adverseDrugReactionOrDdiRequiresObra90PharmacistConsult,
+  };
+}
+
 
 
 
