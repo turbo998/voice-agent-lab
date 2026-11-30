@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg574" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue574" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen574" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple574" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg574)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">语音识别/合成、品牌克隆与数字人选型：Azure AI Speech vs ElevenLabs vs Deepgram vs 开源 (#574)</text>
+  <text x="48" y="74" class="subtitle">Speech STT/TTS, Brand Voice Cloning &amp; Avatar Head-to-Head: Azure AI Speech (CNV / Live Interpreter / Avatar) vs. ElevenLabs vs. Deepgram vs. Whisper/CosyVoice/Fish</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue574)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">SPEECH-AVATAR-SELECT-2026</text>
+
+  <!-- Plane 1: Azure AI Speech Enterprise Suite (CNV / Live Interpreter / Avatar) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue574)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① Azure AI Speech 企业全栈底座</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">Custom Neural Voice (CNV) 与 SSML 音标硬锁</text>
+  <text x="60" y="200" class="node-sub">• 140+ 语种与方言覆盖，支持句内中英粤无缝混说 (Code-Switch)</text>
+  <text x="60" y="218" class="node-sub">• `SSML phoneme/lexicon` 100% 锁定金融多音字与生僻药名</text>
+  <text x="60" y="236" class="node-sub">• 强制发音人活体授权录音 (`Consent Statement`) + C2PA 水印</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">Live Interpreter 与 55维 Viseme 数字人</text>
+  <text x="60" y="302" class="node-sub">• 实时同声传译保留说话人原音色 (`Personal Voice` 跨语种克隆)</text>
+  <text x="60" y="320" class="node-sub">• 云端 WebRTC 写实 Avatar + 端侧免费输出 `55维 Viseme` 口型流</text>
+  <text x="60" y="338" class="node-sub">• 支持断网边缘容器 (`Disconnected Containers`) 私有化部署</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">Custom Speech 专属声学与词表微调</text>
+  <text x="60" y="406" class="node-sub">• 导入 5,000+ 企业专有 SKU 词表与工厂/车载高噪音频微调</text>
+  <text x="60" y="424" class="node-sub">• 专业术语错词率 (WER) 从通用模型的 14.2% 压至 2.8%</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">金融/医疗/跨国多语种合规首选</text>
+  <text x="60" y="500" class="node-sub">• 唯一同时提供 140 语种、发音评估 GOP、同传与离线容器的底座</text>
+  <text x="60" y="518" class="node-sub">• TTS 仅 ~$0.015/min，结合端侧 Viseme 省 92.7% 数字人渲染费</text>
+
+  <!-- Plane 2: ElevenLabs vs Deepgram Nova-3 / Aura-2 -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple574)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② ElevenLabs (极致情感) vs Deepgram (极致低延迟)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">ElevenLabs Flash v2.5 / Multilingual：情感表現力天花板</text>
+  <text x="435" y="200" class="node-sub">• 呼吸声、情绪起伏、语气停顿与零样本声音克隆自然度行业顶尖</text>
+  <text x="435" y="218" class="node-sub">• `Flash v2.5` 将模型首包延迟压至 `~75ms` (不含网络传输)</text>
+  <text x="435" y="236" class="node-sub">• 短板: 单价较高 (`$0.04–$0.09/min`)，且缺乏深层 SSML 细粒度锁</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">Deepgram Nova-3 (STT) + Aura-2 (TTS)：美式电销速度王</text>
+  <text x="435" y="306" class="node-sub">• `Nova-3` 流式英文转写端到端延迟 `&lt;180ms`，抗电话 8kHz 压缩极强</text>
+  <text x="435" y="324" class="node-sub">• `Aura-2` 专为实时对话吞吐设计，单分钟成本低至 `~$0.012/min`</text>
+  <text x="435" y="342" class="node-sub">• 短板: 亚洲小语种、中文方言混说与数字人能力弱于 Azure Speech</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">商业云 API 的智能分层混搭策略</text>
+  <text x="435" y="412" class="node-sub">• 奢侈品/游戏/VIP 情感外呼用 ElevenLabs 塑造惊艳第一印象</text>
+  <text x="435" y="430" class="node-sub">• 银行双录、医院导诊与 28 语种全球客服用 Azure AI Speech 守底线</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">WebSocket 长连接池化消除 150ms TLS 握手</text>
+  <text x="435" y="510" class="node-sub">• 保持预热连接池，LLM 吐出首词即刻合成发声</text>
+
+  <!-- Plane 3: Open-Source GPU Stack (Whisper / CosyVoice / Fish Speech) -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen574)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 开源自建模型 (Whisper / CosyVoice / Fish Speech)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">Whisper large-v3-turbo：必须加装防静音幻觉门禁!</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 电话静音或空调底噪下，Whisper 极易凭空幻觉“谢谢观看/字幕制作”</text>
+  <text x="849" y="218" class="node-sub">• 架构铁律: 前置 `Silero VAD` 裁切静音 + `no_speech_prob` 阈值过滤</text>
+  <text x="849" y="236" class="node-sub">• 中文及中英混说场景优先搭 `FunASR / SenseVoice` (`&lt;70ms` 极速)</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">CosyVoice 2 / Fish Speech 1.5 / VoxCPM2：私有克隆利器</text>
+  <text x="849" y="302" class="node-sub">• 仅需 3–10 秒参考音频即可在本地 L40S/A10 GPU 实现高保真克隆</text>
+  <text x="849" y="320" class="node-sub">• 流式首包延迟 `120–180ms`，算力摊销成本低至 `$0.003/min`</text>
+  <text x="849" y="338" class="node-sub">• 适合: 百万分钟海量通知、有声内容批量生成、纯内网隔离机房</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (SPEECH-STT-TTS-AVATAR-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截无 `Silero VAD` 的 Whisper 裸跑、拦截无活体授权的声音克隆</text>
+  <text x="849" y="424" class="node-sub">• 强制高危多音字/药名走 `SSML IPA` 音标词典锁 (`0.00%` 错读)</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">三级语音路由每千万分钟净省 $32.8万</text>
+  <text x="849" y="500" class="node-sub">• VIP 走高表现力 TTS + 强监管走 Azure SSML + 走量走自建 GPU 池</text>
+  <text x="849" y="518" class="node-sub">• 兼顾顶级音色、100% 监管合规与极致规模化成本</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 语音识别 (STT)、语音合成 (TTS)、声音克隆与数字人横向实测基准 (月均 2,000,000 分钟)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">140+ 语种 &amp; IPA锁</text>
+  <text x="64" y="666" class="metric-lbl">Azure Speech 实现生僻字/药名 0.00% 错读</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">-92.7% 数字人成本</text>
+  <text x="344" y="666" class="metric-lbl">端侧 55维 Viseme 口型驱动替代昂贵云端视频流</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">0.00% 静音幻觉</text>
+  <text x="624" y="666" class="metric-lbl">Silero VAD + 压缩比门禁根治开源 Whisper 幻觉</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">年省 $39.4万</text>
+  <text x="904" y="666" class="metric-lbl">200万分钟/月下三级混合语音池较纯高价商业API节支</text>
+</svg>

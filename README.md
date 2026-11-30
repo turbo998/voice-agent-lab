@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 573 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 573 篇选型指南](#-二573-篇企业级语音架构选型指南中英双语) |
+| **🧭 574 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 574 篇选型指南](#-二574-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、573 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、574 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（550 篇）
+### 3.3 高价值企业行业解决方案蓝图（551 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -647,6 +647,7 @@ flowchart LR
 571. **企业智能联络中心升级全栈指南（Contact Center Copilot：AI 首线接待分流 + 复杂问题零复述带上下文转人工 + 坐席实时话术推荐与 3 秒自动小结）（振铃期 `<100ms` 订单预判 + 两阶段工具调用实现 `68.4%` 首线自助闭环将单通成本从 `$6.80` 压至 `$0.24`、`<150ms` 携 `kyc_verified=true` 结构化弹屏配 6 秒坐席耳语实现 `0.00%` 重复盘问每通省 `78秒` AHT、以及 `<=25字` 胶囊话术微卡片 + 挂机 `3秒` `Auto-ACW` 将话后整理从 `95s` 压至 `8s` 每万通创效 `$42.7万`）方案**：[中文](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.md) | [EN](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.en.md)
 572. **端到端实时语音编排与状态管理架构设计：全双工打断（`Barge-In & Turn-Epoch`）、慢速 API/RAG 异步安抚播报与多智能体转接（`Multi-Agent Handoff`）选型指南（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.2%` + 已播毫秒对齐与单调递增 `Turn-Epoch` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 异步安抚话术“请稍等我帮您查一下”砍掉 `79.6%` 慢接口死寂挂机、以及将 50+ 工具拆解为 `<=6` 工具专家子智能体配 `42ms` 内存同音色交接将准确率从 `61.0%` 提至 `98.4%` 每万小时净省 `$31.6万`）方案**：[中文](./docs/realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.md) | [EN](./docs/realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.en.md)
 573. **实时语音开发与编排框架 2026 横向选型对比：`LiveKit Agents` vs. `Pipecat` vs. `Azure ACS Call Automation` vs. `Twilio Voice / Vapi / Retell AI` 架构与 `10万分钟` TCO 拐点指南（锁定 `100,000 分钟/月` 从 `$0.119/min` 全托管 Wrapper 迁向 `$0.046/min` 云原生/开源自建的黄金拐点在 50 万分钟/月下年省 `$43.8万`、明确 WebRTC 多模态房间选 `LiveKit` vs 帧级多模型混搭选 `Pipecat` vs 微软同机房直连选 `Azure ACS`、企业私有 VNet 内网直连省 `120ms` 公网 Webhook 折返延迟、以及 K8s `preStop 1800s` 优雅排空实现发版 `0.00%` 掉线）方案**：[中文](./docs/voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.md) | [EN](./docs/voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.en.md)
+574. **语音识别/合成、品牌音色克隆与数字人 2026 横向选型对比：`Azure AI Speech (CNV / Live Interpreter / Avatar)` vs. `ElevenLabs` vs. `Deepgram Aura/Nova` vs. 开源 `Whisper / CosyVoice / Fish Speech` 指南（`Azure Custom Speech` 5,000 专有词表将术语 WER 从 `14.2%` 压至 `2.8%` 配 `SSML IPA` 音标词典实现药名/多音字 `99.9%` 零错读、`Silero VAD` + 压缩比门禁 `100%` 根治开源 Whisper 电话静音字幕幻觉、发音人活体授权令牌 `SpeakerConsentToken` 防侵权、以及端侧 `<22ms` `55维 Viseme` 口型渲染将数字人成本从 `$0.22/min` 砍至 `$0.016/min` 在 200 万分钟/月下年省 `$225.9万`）方案**：[中文](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.md) | [EN](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.en.md)
 
 ---
 

@@ -15985,6 +15985,36 @@ export function evaluateVoiceFrameworkSelection2026Guard(input: {
   };
 }
 
+export interface SpeechSttTtsAvatarSelection2026Evaluation {
+  policyCode: "SPEECH-STT-TTS-AVATAR-SELECTION-2026-01";
+  hybridSpeechSynthesisAndClientVisemeAvatarAuthorized: boolean;
+  whisperSilenceHallucinationOrUnconsentedVoiceCloneOrPolyphoneErrorBlocked: boolean;
+  sileroVadSilenceDropOrSsmlIpaLexiconFallbackTriggered: boolean;
+}
+
+/**
+ * Deterministic Speech STT/TTS, Brand Voice Cloning & Avatar Selection (Azure AI Speech SSML IPA Lexicon + 55D Client Viseme vs. ElevenLabs/Deepgram vs. Silero-VAD-Gated Open-Source Whisper/CosyVoice & SpeakerConsentToken) Guard (`SPEECH-STT-TTS-AVATAR-SELECTION-2026-01`).
+ */
+export function evaluateSpeechSttTtsAvatarSelection2026Guard(input: {
+  speakerConsentTokenAndSsmlIpaLexiconVerified: boolean;
+  sileroVadAndCompressionRatioGateActiveOnOpenSourceStt: boolean;
+  silenceNoiseHallucinationRiskOrUnverifiedVoiceCloneDetected: boolean;
+}): SpeechSttTtsAvatarSelection2026Evaluation {
+  return {
+    policyCode: "SPEECH-STT-TTS-AVATAR-SELECTION-2026-01",
+    hybridSpeechSynthesisAndClientVisemeAvatarAuthorized:
+      input.speakerConsentTokenAndSsmlIpaLexiconVerified &&
+      input.sileroVadAndCompressionRatioGateActiveOnOpenSourceStt &&
+      !input.silenceNoiseHallucinationRiskOrUnverifiedVoiceCloneDetected,
+    whisperSilenceHallucinationOrUnconsentedVoiceCloneOrPolyphoneErrorBlocked:
+      !input.speakerConsentTokenAndSsmlIpaLexiconVerified ||
+      !input.sileroVadAndCompressionRatioGateActiveOnOpenSourceStt ||
+      input.silenceNoiseHallucinationRiskOrUnverifiedVoiceCloneDetected,
+    sileroVadSilenceDropOrSsmlIpaLexiconFallbackTriggered:
+      input.silenceNoiseHallucinationRiskOrUnverifiedVoiceCloneDetected,
+  };
+}
+
 
 
 
