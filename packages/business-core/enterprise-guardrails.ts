@@ -16585,6 +16585,36 @@ export function evaluateAirlineIrropsHospitalityPms2026Guard(input: {
   };
 }
 
+export interface IndustrialFieldLotoVoice2026Evaluation {
+  policyCode: "INDUSTRIAL-FIELD-LOTO-VOICE-2026-01";
+  boneConductionLotoStepAndCrdtWorkOrderAuthorized: boolean;
+  stepSkipAttemptOrMissingPadlockZeroVoltProofOrDirectScadaBlocked: boolean;
+  earconSafetyAlertOrOutOfSpecTorqueWarningTriggered: boolean;
+}
+
+/**
+ * Deterministic Industrial Field Service & AR Helmet Voice AI (98dB Bone-Conduction + Air-Mic Spectral Fusion, Non-Bypassable OSHA 1910.147 LOTO Verbatim Readback + Camera Padlock/0.0V Proof & 0-bps Edge NPU CRDT Sync) Guard (`INDUSTRIAL-FIELD-LOTO-VOICE-2026-01`).
+ */
+export function evaluateIndustrialFieldLotoVoice2026Guard(input: {
+  boneConductionVadAndVerbatimBreakerReadbackVerified: boolean;
+  cameraPadlockQrAndZeroVoltMeterProofSigned: boolean;
+  lotoStepSkipAttemptedOrTorqueOutOfSpecOrDirectScadaWrite: boolean;
+}): IndustrialFieldLotoVoice2026Evaluation {
+  return {
+    policyCode: "INDUSTRIAL-FIELD-LOTO-VOICE-2026-01",
+    boneConductionLotoStepAndCrdtWorkOrderAuthorized:
+      input.boneConductionVadAndVerbatimBreakerReadbackVerified &&
+      input.cameraPadlockQrAndZeroVoltMeterProofSigned &&
+      !input.lotoStepSkipAttemptedOrTorqueOutOfSpecOrDirectScadaWrite,
+    stepSkipAttemptOrMissingPadlockZeroVoltProofOrDirectScadaBlocked:
+      !input.boneConductionVadAndVerbatimBreakerReadbackVerified ||
+      !input.cameraPadlockQrAndZeroVoltMeterProofSigned ||
+      input.lotoStepSkipAttemptedOrTorqueOutOfSpecOrDirectScadaWrite,
+    earconSafetyAlertOrOutOfSpecTorqueWarningTriggered:
+      input.lotoStepSkipAttemptedOrTorqueOutOfSpecOrDirectScadaWrite,
+  };
+}
+
 
 
 
