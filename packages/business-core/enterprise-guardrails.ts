@@ -15955,6 +15955,36 @@ export function evaluateVoiceOrchestrationStateManagement2026Guard(input: {
   };
 }
 
+export interface VoiceFrameworkSelection2026Evaluation {
+  policyCode: "VOICE-FRAMEWORK-SELECTION-2026-01";
+  privateVnetOrchestrationAndZeroDropDrainAuthorized: boolean;
+  publicWrapperRegulatedPiiLeakOrPrematurePodKillBlocked: boolean;
+  k8sPreStop1800sGracefulDrainOrSub200msRedisFailoverTriggered: boolean;
+}
+
+/**
+ * Deterministic Real-Time Voice Development & Orchestration Framework Selection (LiveKit Agents / Pipecat / Azure ACS vs. Managed SaaS 100k-Min Inflection, Private VNet Zero-Hairpin & K8s preStop >=1800s Graceful Drain) Guard (`VOICE-FRAMEWORK-SELECTION-2026-01`).
+ */
+export function evaluateVoiceFrameworkSelection2026Guard(input: {
+  regulatedWorkloadDeployedInPrivateVnetWithoutPublicWrapper: boolean;
+  k8sStatefulWorkerPreStopGracePeriodAtLeast1800s: boolean;
+  workerPodSigtermOrProviderEndpointFailoverRequired: boolean;
+}): VoiceFrameworkSelection2026Evaluation {
+  return {
+    policyCode: "VOICE-FRAMEWORK-SELECTION-2026-01",
+    privateVnetOrchestrationAndZeroDropDrainAuthorized:
+      input.regulatedWorkloadDeployedInPrivateVnetWithoutPublicWrapper &&
+      input.k8sStatefulWorkerPreStopGracePeriodAtLeast1800s &&
+      !input.workerPodSigtermOrProviderEndpointFailoverRequired,
+    publicWrapperRegulatedPiiLeakOrPrematurePodKillBlocked:
+      !input.regulatedWorkloadDeployedInPrivateVnetWithoutPublicWrapper ||
+      !input.k8sStatefulWorkerPreStopGracePeriodAtLeast1800s ||
+      input.workerPodSigtermOrProviderEndpointFailoverRequired,
+    k8sPreStop1800sGracefulDrainOrSub200msRedisFailoverTriggered:
+      input.workerPodSigtermOrProviderEndpointFailoverRequired,
+  };
+}
+
 
 
 

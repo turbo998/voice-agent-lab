@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **572 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **573 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（572 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（573 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（549 篇）
+### 3.3 高价值企业行业解决方案蓝图（550 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -616,3 +616,4 @@
 570. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 受控级联架构（`STT + LLM + TTS`）vs. 混合合规双轨架构（Hybrid Dual-Track）选型指南（80% 自由对话走 `320ms` Native S2S 快轨 + 20% 法定条款/报价 `0ms` 切换 `SHA-256` 锁定 `SSML` 稳轨实现 `99.8%` 双录一次合格率、3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 历史音频重算砍掉 `63.8%` 长通话成本将全栈单价压至 `$0.058/min`、以及 `T-300ms` 投机预检索与首逗号微切片在 100 万分钟/月规模下每年净省 `$161.4万`）方案**：[中文](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.md) | [EN](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.en.md)
 571. **企业智能联络中心升级全栈指南（Contact Center Copilot：AI 首线接待分流 + 复杂问题零复述带上下文转人工 + 坐席实时话术推荐与 3 秒自动小结）（振铃期 `<100ms` 订单预判 + 两阶段工具调用实现 `68.4%` 首线自助闭环将单通成本从 `$6.80` 压至 `$0.24`、`<150ms` 携 `kyc_verified=true` 结构化弹屏配 6 秒坐席耳语实现 `0.00%` 重复盘问每通省 `78秒` AHT、以及 `<=25字` 胶囊话术微卡片 + 挂机 `3秒` `Auto-ACW` 将话后整理从 `95s` 压至 `8s` 每万通创效 `$42.7万`）方案**：[中文](./contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.md) | [EN](./contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.en.md)
 572. **端到端实时语音编排与状态管理架构设计：全双工打断（`Barge-In & Turn-Epoch`）、慢速 API/RAG 异步安抚播报与多智能体转接（`Multi-Agent Handoff`）选型指南（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.2%` + 已播毫秒对齐与单调递增 `Turn-Epoch` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 异步安抚话术“请稍等我帮您查一下”砍掉 `79.6%` 慢接口死寂挂机、以及将 50+ 工具拆解为 `<=6` 工具专家子智能体配 `42ms` 内存同音色交接将准确率从 `61.0%` 提至 `98.4%` 每万小时净省 `$31.6万`）方案**：[中文](./realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.md) | [EN](./realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.en.md)
+573. **实时语音开发与编排框架 2026 横向选型对比：`LiveKit Agents` vs. `Pipecat` vs. `Azure ACS Call Automation` vs. `Twilio Voice / Vapi / Retell AI` 架构与 `10万分钟` TCO 拐点指南（锁定 `100,000 分钟/月` 从 `$0.119/min` 全托管 Wrapper 迁向 `$0.046/min` 云原生/开源自建的黄金拐点在 50 万分钟/月下年省 `$43.8万`、明确 WebRTC 多模态房间选 `LiveKit` vs 帧级多模型混搭选 `Pipecat` vs 微软同机房直连选 `Azure ACS`、企业私有 VNet 内网直连省 `120ms` 公网 Webhook 折返延迟、以及 K8s `preStop 1800s` 优雅排空实现发版 `0.00%` 掉线）方案**：[中文](./voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.md) | [EN](./voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.en.md)

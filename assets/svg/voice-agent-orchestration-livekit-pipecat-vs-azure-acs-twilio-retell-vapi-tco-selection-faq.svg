@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg573" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue573" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen573" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple573" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg573)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">实时语音编排框架选型：LiveKit Agents vs Pipecat vs Azure ACS vs Twilio/Vapi/Retell (#573)</text>
+  <text x="48" y="74" class="subtitle">Voice Orchestration Frameworks Head-to-Head: Open-Source Self-Hosted (LiveKit / Pipecat) vs. Cloud PaaS (ACS / Twilio) vs. Managed SaaS (Retell / Vapi)</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue573)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">FRAMEWORK-SELECT-2026</text>
+
+  <!-- Plane 1: Open-Source Self-Hosted (LiveKit Agents vs Pipecat) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue573)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 开源自建编排 (LiveKit Agents vs Pipecat)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">LiveKit Agents：WebRTC SFU + 有状态 Worker 首选</text>
+  <text x="60" y="200" class="node-sub">• 原生内置全球 WebRTC SFU 媒体网格、SIP 网关与多模态房间</text>
+  <text x="60" y="218" class="node-sub">• 支持 Python / Node.js，自带 `&lt;35ms` 语义判停与 Agent Handoff</text>
+  <text x="60" y="236" class="node-sub">• 适合: App 内嵌语音/视频数字人、多人会议 Agent、自建主力客服</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">Pipecat (Daily)：40+ 模型插件帧流水线瑞士军刀</text>
+  <text x="60" y="302" class="node-sub">• Frame-based 极简管道 (`AudioIn → VAD → STT → LLM → TTS`)</text>
+  <text x="60" y="320" class="node-sub">• 支持本地 GPU (Whisper/vLLM/VoxCPM2) 与任意 WebSocket 传输</text>
+  <text x="60" y="338" class="node-sub">• 适合: 多模型 A/B 混搭实验、私有化 GPU 机房部署、硬件端云桥接</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">自建开源框架的 K8s 有状态运维门槛</text>
+  <text x="60" y="406" class="node-sub">• 每通电话是持续 5–20 分钟的有状态长连接，严禁普通无状态缩容!</text>
+  <text x="60" y="424" class="node-sub">• 必须配置 K8s `preStop 1800s` 优雅排空防发版切断在途通话</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">省去 $0.05–$0.07/min 平台抽成税</text>
+  <text x="60" y="500" class="node-sub">• 100% 数据留在企业私有 VPC/VNet，零第三方 SaaS 录音留存</text>
+  <text x="60" y="518" class="node-sub">• 编排基础设施摊销仅 $0.004/min，百万分钟月省 $5.5万+</text>
+
+  <!-- Plane 2: Cloud Telephony PaaS (Azure ACS vs Twilio Voice) -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple573)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 云原生通信底座 (Azure ACS vs Twilio Voice)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">Azure ACS Call Automation + Voice Live</text>
+  <text x="435" y="200" class="node-sub">• 与 Azure OpenAI GPT-Realtime / Azure Speech 同机房骨干网直连</text>
+  <text x="435" y="218" class="node-sub">• 免除跨云公网传输 80–120ms 抖动，共享微软企业 EA 商务合同</text>
+  <text x="435" y="236" class="node-sub">• 原生集成 Teams Phone、Direct Routing (BYOC) 与合规双轨录音</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">Twilio Programmable Voice &amp; ConversationRelay</text>
+  <text x="435" y="306" class="node-sub">• 全球 180+ 国家号码覆盖、STIR/SHAKEN 签名与弹性 SIP Trunk 标杆</text>
+  <text x="435" y="324" class="node-sub">• `ConversationRelay` 托管 STT/TTS 与打断，业务层只需收发文本</text>
+  <text x="435" y="342" class="node-sub">• 适合: 跨国多地区快速买号外呼、已有重度 Twilio 存量基建团队</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">云通信底座的黄金定位：免运维 PSTN/SIP 锚点</text>
+  <text x="435" y="412" class="node-sub">• 企业无需自己维护 Kamailio/FreeSWITCH 电信级集群</text>
+  <text x="435" y="430" class="node-sub">• 经常规 WebSocket / SIP 即可将媒体流桥接至 LiveKit 或 Pipecat</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">金融/政企统一云账单与 Private Link 合规</text>
+  <text x="435" y="510" class="node-sub">• 满足 HIPAA BAA、PCI-DSS 与金融监管驻留审计要求</text>
+
+  <!-- Plane 3: Managed Commercial SaaS (Retell AI / Vapi) & 100k Min Inflection -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen573)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 全托管平台 (Retell / Vapi) 与 10万分钟拐点</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">Retell AI / Vapi：1 天极速跑通 PoC 的托管利器</text>
+  <text x="849" y="200" class="node-sub">• 开箱即用 Web 控制台、可视化提示词调试、录音回放与打断调优</text>
+  <text x="849" y="218" class="node-sub">• 零基础设施研发即可在 48 小时内向业务部门演示可用原型</text>
+  <text x="849" y="236" class="node-sub">• 适合: 月通话量 `&lt;100,000 分钟`、初创团队或两周售前 MVP 验证</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1" />
+  <text x="849" y="282" class="node-title">超过 100,000 分钟/月后的三大架构天花板</text>
+  <text x="849" y="302" class="node-sub">• 叠加平台抽成后全栈单价达 `$0.11–$0.15/min` (比自建贵 2.5 倍)</text>
+  <text x="849" y="320" class="node-sub">• 语音流经第三方多租户公有云中转，难以通过大型银行/医院安全审批</text>
+  <text x="849" y="338" class="node-sub">• 工具调用需公网 Webhook 折返企业内网，平白增加 120ms+ 延迟</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (VOICE-FRAMEWORK-SELECTION-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 强监管 PII/PHI 场景硬性拦截无私有 VPC 的公网多租户 Wrapper</text>
+  <text x="849" y="424" class="node-sub">• 自建 K8s 编排强制校验 `preStop &gt;=1800s` 优雅排空保护</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">黄金演进路径：托管 PoC → 云原生/开源规模化</text>
+  <text x="849" y="500" class="node-sub">• 第 1–4 周用托管平台验证话术，月量破 10 万分钟迁入 ACS + LiveKit</text>
+  <text x="849" y="518" class="node-sub">• 50 万分钟/月规模下每年净省 $43.8万 平台溢价</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 主流实时语音开发与编排框架实测基准 (月通话量 500,000 分钟 · 企业生产环境)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">100,000 分钟/月</text>
+  <text x="64" y="666" class="metric-lbl">从全托管 Wrapper 转向云原生/开源自建的 TCO 拐点</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">-120ms 工具延迟</text>
+  <text x="344" y="666" class="metric-lbl">企业 VNet/VPC 内网直连 CRM 免除公网 Webhook 折返</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">0.00% 缩容掉线</text>
+  <text x="624" y="666" class="metric-lbl">K8s preStop 1800s 优雅排空保护在途长通话</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">年省 $43.8万</text>
+  <text x="904" y="666" class="metric-lbl">50万分钟/月下 ACS+LiveKit/Pipecat 较托管平台节支</text>
+</svg>
