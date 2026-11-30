@@ -16675,6 +16675,36 @@ export function evaluateAmbientClinicalScribeFhir2026Guard(input: {
   };
 }
 
+export interface AccessibleElderlyWcagVoice2026Evaluation {
+  policyCode: "ACCESSIBLE-ELDERLY-WCAG-VOICE-2026-01";
+  stutterSafe3200msVadAndPresbycusisRttSessionAuthorized: boolean;
+  premature500msCutOffOrMultiClauseJargonOrCoachedElderWireBlocked: boolean;
+  finra4512TrustedContactCoSignOr24hCoolingHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Accessible & Elderly-Friendly Voice AI (<800ms Zero-Stigma Profiler + 3,200ms Stutter-Safe VAD & Digit Deduplicator, Dysarthria/Dialect LoRA, 0.82x Presbycusis EQ <=15-Word Turns with 24pt RTT & FINRA Rule 4512 Trusted-Contact Scam Shield) Guard (`ACCESSIBLE-ELDERLY-WCAG-VOICE-2026-01`).
+ */
+export function evaluateAccessibleElderlyWcagVoice2026Guard(input: {
+  dynamic3200msStutterVadAndDysarthriaDialectLoraActive: boolean;
+  presbycusis082xUnder15WordAnd24ptRttCompliant: boolean;
+  backgroundScamCoachingDetectedOrSeniorWireRequiresFinra4512CoSign: boolean;
+}): AccessibleElderlyWcagVoice2026Evaluation {
+  return {
+    policyCode: "ACCESSIBLE-ELDERLY-WCAG-VOICE-2026-01",
+    stutterSafe3200msVadAndPresbycusisRttSessionAuthorized:
+      input.dynamic3200msStutterVadAndDysarthriaDialectLoraActive &&
+      input.presbycusis082xUnder15WordAnd24ptRttCompliant &&
+      !input.backgroundScamCoachingDetectedOrSeniorWireRequiresFinra4512CoSign,
+    premature500msCutOffOrMultiClauseJargonOrCoachedElderWireBlocked:
+      !input.dynamic3200msStutterVadAndDysarthriaDialectLoraActive ||
+      !input.presbycusis082xUnder15WordAnd24ptRttCompliant ||
+      input.backgroundScamCoachingDetectedOrSeniorWireRequiresFinra4512CoSign,
+    finra4512TrustedContactCoSignOr24hCoolingHoldTriggered:
+      input.backgroundScamCoachingDetectedOrSeniorWireRequiresFinra4512CoSign,
+  };
+}
+
 
 
 
