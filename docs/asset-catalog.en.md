@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **595 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **596 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (595 Bilingual Guides)
+## 3. Solution Architect Selection Guides (596 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (572 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (573 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -639,3 +639,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 593. **Global Airline IRROPS 5,000-Call Surge Rebooking, Hospitality `Opera PMS` Concierge & Multilingual Travel Voice AI Selection Guide: `120s` Hold-Before-Speak GDS Seat Soft-Lock (`19.4% → 0.00%` Seat Collision, `81.4%` Deflection in `92s`), Deterministic `EU261/DOT` `$0` Involuntary Waiver Engine & Hotel Anti-Stalker Privacy Firewall + `<400ms` Multi-Intent `HotSOS/PMS` Fan-Out (`-$268.1k` per 10k-Pax Disruption)**: [EN](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.en.md) | [中文](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.md)
 594. **Industrial Field Service & AR Helmet Voice AI (`98dB` Bone-Conduction Fusion + `OSHA 1910.147 LOTO` Safety Interlock + Dead-Zone Edge NPU) Selection Guide: Cranial Bone-VAD + Sub-Band Fusion (`42.6% → 2.4% WER` at `98dB`, `0.1/hr` False Wake), Non-Bypassable `LOTO` Readback + Camera Padlock/`0.0V` Verification (`0.00%` Safety Bypasses) & `210ms` `0-bps` Edge NPU + `<3s` `SAP PM / Maximo` `CRDT` Sync (`-39 min/tech/day`, `$1.79M/Yr` per 500 Techs)**: [EN](./industrial-field-service-95db-noisy-handsfree-ar-helmet-loto-safety-voice-agent-selection-faq.en.md) | [中文](./industrial-field-service-95db-noisy-handsfree-ar-helmet-loto-safety-voice-agent-selection-faq.md)
 595. **QSR Drive-Thru & In-Store Voice AI (`1.2m` Driver-Cone Beamforming + Deterministic `POS Modifier-DAG` + `<60ms` `OCB / KDS` Sync) Selection Guide: Off-Axis Backseat Rejection (`97.8%`), `Toast / Simphony / Aloha` `Modifier-DAG` + `Max_Qty<=15` Anti-Prank Lock (`96.4%` Order Accuracy, `0.00%` Hallucinated Items), `98%` Weather/Daypart Upsell (`+$1.65/car`) & `<180ms` Crew Headset Assist (`+$94.2k/Store/Yr`)**: [EN](./qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.en.md) | [中文](./qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.md)
+596. **Ambient Clinical Voice Scribe (`Dragon Copilot / DAX / Abridge` Class), 3-Role Exam-Room Diarization & `HL7 FHIR R4` Zero-Hallucination Selection Guide: Enrolled MD Voiceprint + `Subject-of-Care` Kinship Resolver (`14.8% → 0.4%` Companion Attribution Error), Mandatory `[audio_span: mm:ss]` Evidence Citations (`0.00%` Fabricated Unasked ROS), Deterministic `ICD-10-CM / RxNorm` Mapping & `FHIR status="draft"` CPOE Sandbox (`5.8m → 0.9m/visit` Charting, `+$3.42M/Yr` per 200 MDs)**: [EN](./ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.en.md) | [中文](./ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.md)

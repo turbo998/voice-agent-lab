@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **595 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **596 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（595 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（596 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（572 篇）
+### 3.3 高价值企业行业解决方案蓝图（573 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -639,3 +639,4 @@
 593. **全球航司航班大面积延误（`Airline IRROPS`）万人脉冲改签、酒店集团 `PMS` 客房礼宾与跨国出行实时多语种语音架构选型指南（`Hold-Before-Speak` 播报前 `120s` GDS 占座软锁配 Redis 余票镜像将最后余票被抢冲突率从 `19.4%` 刚性归零并在 `<95秒` 内自助闭环 `81.4%` 台风滞留旅客、外部确定性代码硬锁 `EU261/DOT/民航局` 非自愿航变 `$0` 差价与自动餐宿券、以及酒店外线防社工隐私防火墙配内线 `Opera PMS / HotSOS` `<400ms` 多意图拆单单次台风净省 `$26.8万`）方案**：[中文](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.md) | [EN](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.en.md)
 594. **工业现场高噪免提检修（`98dB` 风机/车间/电网）、AR 智能安全帽骨传导语音与 `OSHA LOTO`（上锁挂牌）安全互锁架构选型指南（颅骨振动骨传导 VAD 门控配 `<1.5kHz` 骨导+气导子带融合将 `98dB` 车间零件号 `WER` 从 `42.6%` 压至 `2.4%` 且误唤醒降至 `0.1次/h`、确定性不可跳步 `OSHA 1910.147 LOTO` 状态机强制双盲复诵+安全帽摄像头挂锁/`0.0V` 验电核验实现 `0.00%` 违章跳步、以及 `0 bps` 塔筒离线边缘 NPU `210ms` 问答与 `SAP PM / Maximo` `CRDT` 自动录单每人每天省 `39分钟`）方案**：[中文](./industrial-field-service-95db-noisy-handsfree-ar-helmet-loto-safety-voice-agent-selection-faq.md) | [EN](./industrial-field-service-95db-noisy-handsfree-ar-helmet-loto-safety-voice-agent-selection-faq.en.md)
 595. **连锁餐饮得来速（`QSR Drive-Thru`）与门店点餐实时语音智能体架构选型指南：驾驶窗锥形波束成形、菜品定制（`Modifier DAG`）防幻觉状态机与 `POS / KDS` 秒级同步（`1.2m` 主驾车窗锥形波束配车内旁白分类器拦截 `97.8%` 后排儿童吵闹、绑定 `Toast / Simphony / Aloha PLU` 的确定性 `Modifier-DAG` 配 `Max_Qty<=15` 硬锁终结“18,000杯水/奶昔加培根”幻觉将点单准确率提至 `96.4%`、以及 `<60ms` 户外 `OCB` 屏幕联动与 `98%` 黄金短句加购单店年增净利 `+$9.42万`）方案**：[中文](./qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.md) | [EN](./qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.en.md)
+596. **医疗诊室无感环境语音病历生成（`Ambient Clinical Voice Scribe`：对标 `Dragon Copilot / DAX / Abridge`）、医患三方角色分离与 `HL7 FHIR R4` 零幻觉入库架构选型指南（注册医生声纹+`Subject-of-Care` 亲属语义解析将陪诊家属自身病史误记率从 `14.8%` 压至 `0.4%`、强制 `[audio_span: mm:ss]` 原声证据锚定配抽取式弃权门禁实现 `0.00%` 未问诊阴性体征模板幻觉、以及确定性 `ICD-10 / RxNorm` 映射与 `FHIR status='draft'` 医生签字前只读沙箱锁将每诊病历耗时从 `5.8分钟` 压至 `0.9分钟` 200 医生医院年创效 `$342万+`）方案**：[中文](./ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.md) | [EN](./ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.en.md)

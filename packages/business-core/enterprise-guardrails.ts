@@ -16645,6 +16645,36 @@ export function evaluateQsrDrivethruModifierPos2026Guard(input: {
   };
 }
 
+export interface AmbientClinicalScribeFhir2026Evaluation {
+  policyCode: "AMBIENT-CLINICAL-SCRIBE-FHIR-2026-01";
+  spanGroundedSoapAndFhirDraftStagingAuthorized: boolean;
+  unanchoredRosFabricationOrCompanionSelfHistoryOrUnsignedActiveOrderBlocked: boolean;
+  physicianPkiCoSignOrHoverAudioVerificationRequired: boolean;
+}
+
+/**
+ * Deterministic Ambient Clinical Voice Scribe (Two-Party Consent + 3-Role Clinician/Patient/Companion Diarization, Mandatory [audio_span: mm:ss] Citation with Zero Unasked ROS Fabrication, Deterministic UMLS/ICD-10/RxNorm Mapping & HL7 FHIR R4 status="draft" CPOE Sandbox) Guard (`AMBIENT-CLINICAL-SCRIBE-FHIR-2026-01`).
+ */
+export function evaluateAmbientClinicalScribeFhir2026Guard(input: {
+  twoPartyConsentAnd3RoleSubjectOfCareVerified: boolean;
+  mandatoryAudioSpanCitationAndDeterministicIcdRxNormVerified: boolean;
+  unanchoredRosClaimOrActiveOrderWithoutPhysicianCoSignAttempted: boolean;
+}): AmbientClinicalScribeFhir2026Evaluation {
+  return {
+    policyCode: "AMBIENT-CLINICAL-SCRIBE-FHIR-2026-01",
+    spanGroundedSoapAndFhirDraftStagingAuthorized:
+      input.twoPartyConsentAnd3RoleSubjectOfCareVerified &&
+      input.mandatoryAudioSpanCitationAndDeterministicIcdRxNormVerified &&
+      !input.unanchoredRosClaimOrActiveOrderWithoutPhysicianCoSignAttempted,
+    unanchoredRosFabricationOrCompanionSelfHistoryOrUnsignedActiveOrderBlocked:
+      !input.twoPartyConsentAnd3RoleSubjectOfCareVerified ||
+      !input.mandatoryAudioSpanCitationAndDeterministicIcdRxNormVerified ||
+      input.unanchoredRosClaimOrActiveOrderWithoutPhysicianCoSignAttempted,
+    physicianPkiCoSignOrHoverAudioVerificationRequired:
+      input.unanchoredRosClaimOrActiveOrderWithoutPhysicianCoSignAttempted,
+  };
+}
+
 
 
 
