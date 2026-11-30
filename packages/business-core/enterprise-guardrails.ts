@@ -16465,6 +16465,36 @@ export function evaluateVoiceEvalopsOtelCanary2026Guard(input: {
   };
 }
 
+export interface VoiceSecurityPromptTool2026Evaluation {
+  policyCode: "VOICE-SECURITY-PROMPT-TOOL-2026-01";
+  quarantinedToolExecutionAndSafeAudioStreamAuthorized: boolean;
+  acousticJailbreakOrIndirectSpotlightingOrOverCapRefundBlocked: boolean;
+  sub25msAudioBufferTruncateOrSupervisorStepUpTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice AI Security & Zero-Trust Guardrail (16kHz Acoustic Pre-Filter + <45ms Azure Prompt Shields with Spotlighting, Quarantined Dual-LLM Session-JWT Tool Broker & 120ms Lookahead Audio Circuit Breaker) Guard (`VOICE-SECURITY-PROMPT-TOOL-2026-01`).
+ */
+export function evaluateVoiceSecurityPromptTool2026Guard(input: {
+  acousticPreFilterAndPromptShieldsSpotlightingPassed: boolean;
+  sessionJwtBoundCustomerAndDeterministicRefundCapVerified: boolean;
+  unapprovedSpokenDollarPromiseOrIndirectInjectionDetected: boolean;
+}): VoiceSecurityPromptTool2026Evaluation {
+  return {
+    policyCode: "VOICE-SECURITY-PROMPT-TOOL-2026-01",
+    quarantinedToolExecutionAndSafeAudioStreamAuthorized:
+      input.acousticPreFilterAndPromptShieldsSpotlightingPassed &&
+      input.sessionJwtBoundCustomerAndDeterministicRefundCapVerified &&
+      !input.unapprovedSpokenDollarPromiseOrIndirectInjectionDetected,
+    acousticJailbreakOrIndirectSpotlightingOrOverCapRefundBlocked:
+      !input.acousticPreFilterAndPromptShieldsSpotlightingPassed ||
+      !input.sessionJwtBoundCustomerAndDeterministicRefundCapVerified ||
+      input.unapprovedSpokenDollarPromiseOrIndirectInjectionDetected,
+    sub25msAudioBufferTruncateOrSupervisorStepUpTriggered:
+      input.unapprovedSpokenDollarPromiseOrIndirectInjectionDetected,
+  };
+}
+
 
 
 
