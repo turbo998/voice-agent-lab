@@ -16825,6 +16825,36 @@ export function evaluateTelcoIsp5gDatachannel2026Guard(input: {
   };
 }
 
+export interface PublicUtilityGridGasVoice2026Evaluation {
+  policyCode: "PUBLIC-UTILITY-GRID-GAS-VOICE-2026-01";
+  amiVerifiedOutageTriageAndFireSafeReconnectAuthorized: boolean;
+  indoorGasDiyOrFalseBreakerTruckRollOrMedicalBaselineShutoffBlocked: boolean;
+  sub80msGasDownedWireEvacuationAndEmergencyCadBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Electric, Gas & Water Public Utility Voice AI (<80ms Gas-Leak/Downed-Wire/3kHz-CO-Alarm Physical Preemption with Locked Evacuation Audio & <150ms Emergency CAD Bridge, <65ms AMI Smart-Meter 240V Live Ping vs. OMS Feeder Triage, and Medical Baseline / Extreme-Weather Shutoff Moratorium Lock) Guard (`PUBLIC-UTILITY-GRID-GAS-VOICE-2026-01`).
+ */
+export function evaluatePublicUtilityGridGasVoice2026Guard(input: {
+  ami65msVoltagePingAndOmsFeederCorrelationVerified: boolean;
+  noMedicalBaselineShutoffAndStoveOffReconnectConfirmed: boolean;
+  gasLeakOrDownedWireOr3kHzCoAlarmDetected: boolean;
+}): PublicUtilityGridGasVoice2026Evaluation {
+  return {
+    policyCode: "PUBLIC-UTILITY-GRID-GAS-VOICE-2026-01",
+    amiVerifiedOutageTriageAndFireSafeReconnectAuthorized:
+      input.ami65msVoltagePingAndOmsFeederCorrelationVerified &&
+      input.noMedicalBaselineShutoffAndStoveOffReconnectConfirmed &&
+      !input.gasLeakOrDownedWireOr3kHzCoAlarmDetected,
+    indoorGasDiyOrFalseBreakerTruckRollOrMedicalBaselineShutoffBlocked:
+      !input.ami65msVoltagePingAndOmsFeederCorrelationVerified ||
+      !input.noMedicalBaselineShutoffAndStoveOffReconnectConfirmed ||
+      input.gasLeakOrDownedWireOr3kHzCoAlarmDetected,
+    sub80msGasDownedWireEvacuationAndEmergencyCadBridgeTriggered:
+      input.gasLeakOrDownedWireOr3kHzCoAlarmDetected,
+  };
+}
+
 
 
 

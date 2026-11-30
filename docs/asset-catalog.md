@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **601 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **602 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（601 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（602 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（578 篇）
+### 3.3 高价值企业行业解决方案蓝图（579 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -645,3 +645,4 @@
 599. **现代物流、货运经纪（`Freight Brokerage`）与末端派送实时语音智能体架构选型指南：`FMCSA/Highway` 防转包骗货核验、确定性运价谈判与 `ELD` 免提在途追踪（`<60ms` `FMCSA/Highway` 运营证+来电 `ANI` 强匹配+保额锁与签约前装货地址脱敏实现 `0.00%` 二次转包骗货盗窃、绑定 `DAT/SONAR` 实时分位的确定性三轮议价 FSM 每票立省 `$26–$112` 运费、以及 `Samsara/Motive ELD` 车速 `>5mph` 纯语音免提安全锁配末端 `<3s` 门禁闪呼将单人管车效率提升 `3.1倍` 年创效 `$297.9万`）方案**：[中文](./supply-chain-logistics-freight-brokerage-driver-dispatch-eld-voice-agent-selection-faq.md) | [EN](./supply-chain-logistics-freight-brokerage-driver-dispatch-eld-voice-agent-selection-faq.en.md)
 600. **企业级实时语音与多模态智能体全景参考架构、L1–L5 成熟度演进模型与首席架构师选型总纲（`2026 Master Blueprint` 第 600 篇里程碑指南：五层标准参考架构 + 十大不可妥协生产架构铁律 + 12 大核心行业选型速查矩阵 + 90 天 `L1→L5` 渐进式投产路线图实现 `<480ms` 首字延迟、`86.4%` 自助闭环、`0.00%` 越权工具调用与 `97%` 单通综合成本压降）方案**：[中文](./enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.md) | [EN](./enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.en.md)
 601. **电信运营商与宽带服务商（`Telco / ISP`）实时语音智能体架构选型指南：`5G 新通话（VoNR DataChannel）` 双屏协同、`TR-069` 光猫秒级预检自愈与确定性 `ARPU` 挽留矩阵（振铃 `<70ms` 探测局端 `OLT` 光功率与家庭网关 `TR-069` 实现 `79.4%` 宽带远程自愈并砍掉 `68%` 无效装维上门、`3GPP TS 26.114 IMS DataChannel` 在系统原生拨号盘内弹出账单对比卡片将解释时长从 `280s` 压至 `54s`、以及外部 `CLV` 确定性两步挽留矩阵配 `FTC Click-to-Cancel` 合规锁将挽留率从 `29.4%` 提至 `64.8%` 每百万用户年创效 `$736万`）方案**：[中文](./telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.md) | [EN](./telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.en.md)
+602. **能源电力、燃气与公用事业（`95598 / Power, Gas & Water Utilities`）实时语音智能体架构选型指南：`<80ms` 燃气泄漏/断线生命安全直转、`AMI` 智能电表停电预检与万人台风脉冲吸收（`<80ms` 燃气异味/断线冒火花/`3kHz` CO 报警音物理旁路 LLM 强制播报室外撤离指令并 `<150ms` 带 GIS 坐标直通 24h 抢修台、振铃 `<65ms` `AMI` 电表 `240V` 实时 Ping 配 `OMS` 馈线拓扑吸收 `89.4%` 台风停电脉冲并砍掉 `64%` 户内空开跳闸假报修出车、以及 `Medical Baseline` 呼吸机住户与高低温禁停电硬锁每 200 万块表计年净省 `$364万`）方案**：[中文](./public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.md) | [EN](./public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.en.md)
