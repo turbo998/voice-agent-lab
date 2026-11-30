@@ -15925,6 +15925,36 @@ export function evaluateContactCenterCopilotFullstack2026Guard(input: {
   };
 }
 
+export interface VoiceOrchestrationStateManagement2026Evaluation {
+  policyCode: "VOICE-ORCHESTRATION-STATE-MANAGEMENT-2026-01";
+  turnEpochToolCommitAndSilentSubAgentHandoffAuthorized: boolean;
+  staleEpochGhostWriteOrDeadAirSilenceOrPingPongLoopBlocked: boolean;
+  t650msFillerPacingOrSupervisorLoopEscalationTriggered: boolean;
+}
+
+/**
+ * Deterministic Real-Time Voice Orchestration & State Management (Semantic Barge-In with Playback Truncation, Monotonic Turn-Epoch Write Fence, T+650ms Slow-API/RAG Filler Pacing & <=6-Tool 42ms Multi-Agent Handoff) Guard (`VOICE-ORCHESTRATION-STATE-MANAGEMENT-2026-01`).
+ */
+export function evaluateVoiceOrchestrationStateManagement2026Guard(input: {
+  turnEpochMatchesActiveSessionAndPlaybackTruncated: boolean;
+  specialistNodeToolsAtMost6AndHandoffHopsAtMost2: boolean;
+  externalApiExceeds650msOrSubAgentPingPongDetected: boolean;
+}): VoiceOrchestrationStateManagement2026Evaluation {
+  return {
+    policyCode: "VOICE-ORCHESTRATION-STATE-MANAGEMENT-2026-01",
+    turnEpochToolCommitAndSilentSubAgentHandoffAuthorized:
+      input.turnEpochMatchesActiveSessionAndPlaybackTruncated &&
+      input.specialistNodeToolsAtMost6AndHandoffHopsAtMost2 &&
+      !input.externalApiExceeds650msOrSubAgentPingPongDetected,
+    staleEpochGhostWriteOrDeadAirSilenceOrPingPongLoopBlocked:
+      !input.turnEpochMatchesActiveSessionAndPlaybackTruncated ||
+      !input.specialistNodeToolsAtMost6AndHandoffHopsAtMost2 ||
+      input.externalApiExceeds650msOrSubAgentPingPongDetected,
+    t650msFillerPacingOrSupervisorLoopEscalationTriggered:
+      input.externalApiExceeds650msOrSubAgentPingPongDetected,
+  };
+}
+
 
 
 

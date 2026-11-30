@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg572" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue572" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen572" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple572" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg572)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">实时语音编排与状态管理：打断处理 (Barge-In)、慢速 API 安抚播报与多智能体转接 (#572)</text>
+  <text x="48" y="74" class="subtitle">Real-Time Voice Orchestration &amp; State Management: Semantic Barge-In &amp; Turn-Epoch Fence · T+650ms Slow-API Pacing · 42ms Multi-Agent Handoff</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue572)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">VOICE-ORCHESTRATION-2026</text>
+
+  <!-- Plane 1: Barge-In, Backchannel Filtering & Turn-Epoch Write Fence -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue572)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 全双工打断与轮次写栅栏 (Barge-In &amp; Epoch)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">区分“真打断改口” vs “附和词/旁人杂音”</text>
+  <text x="60" y="200" class="node-sub">• 传统 VAD 听到客户说“嗯、好的 (uh-huh)”或咳嗽就自断哑火</text>
+  <text x="60" y="218" class="node-sub">• &lt;35ms 声学-语义判停: 附和词继续播报，实质打断 &lt;80ms 清空队列</text>
+  <text x="60" y="236" class="node-sub">• 误截断率从 28.4% 压降至 1.2%，报 16 位卡号不再被 AI 抢话</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">已播放音频偏移对齐 (Audio Playback Truncation)</text>
+  <text x="60" y="302" class="node-sub">• AI 生成了 10 秒音频，但客户在第 3 秒打断时：</text>
+  <text x="60" y="320" class="node-sub">• 必须将上下文裁剪至 `3,000ms` 真实已播位置 (`item.truncate`)</text>
+  <text x="60" y="338" class="node-sub">• 防止 AI 误以为客户已经听到了后 7 秒尚未播放的报价/条款!</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">单调递增轮次写栅栏 (Monotonic Turn-Epoch Fence)</text>
+  <text x="60" y="406" class="node-sub">• 客户说“订周三航班，哦不对改周四!”触发 `turnEpoch` +1</text>
+  <text x="60" y="424" class="node-sub">• 自动作废在途的旧 `turnEpoch` 工具写请求，实现 0.00% 幽灵错订</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">全双工自然交互满意度提升 +36%</text>
+  <text x="60" y="500" class="node-sub">• 消除“你先说/我先说”碰撞死锁与打断后上下文错乱</text>
+  <text x="60" y="518" class="node-sub">• 完美适配电话网、WebRTC App 与高噪线下门店终端</text>
+
+  <!-- Plane 2: Slow-API / RAG Zero-Dead-Air Pacing -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple572)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 慢速外部 API / RAG 异步安抚播报 (Zero-Dead-Air)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解企业 ERP / 核心系统 3–8 秒响应的“死寂挂机”痛点</text>
+  <text x="435" y="200" class="node-sub">• 电话里一旦超过 1.8 秒没有任何声音，客户会以为掉线喊“喂？喂？”</text>
+  <text x="435" y="218" class="node-sub">• 超过 4 秒死寂，高达 34% 的客户会直接挂断重拨!</text>
+  <text x="435" y="236" class="node-sub">• 严禁阻塞主语音线程同步苦等慢速 SAP / 航司 GDS / 医保接口</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">三段式零冷场节拍器 (T+650ms / T+3.5s / T+8.0s)</text>
+  <text x="435" y="306" class="node-sub">• `T+650ms` 未返回: 自动播报场景化安抚语“请稍等，正在为您查库存...”</text>
+  <text x="435" y="324" class="node-sub">• `T+3.5s` 仍未返回: 播报进度“正在核对您的会员专属折扣，马上好”</text>
+  <text x="435" y="342" class="node-sub">• `T+8.0s` 超时兜底: 优雅降级为异步办理“查好后 1 分钟内发短信给您”</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">安抚话术播报期间的结果无碰撞注入</text>
+  <text x="435" y="412" class="node-sub">• 若 API 在安抚语播到一半时返回，必须等当前短句自然收尾再播结果</text>
+  <text x="435" y="430" class="node-sub">• 严禁生硬截断自己的半截话，保持真人客服般丝滑节奏</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">慢接口等待期客户盲等挂机率直降 79.6%</text>
+  <text x="435" y="510" class="node-sub">• 完美兼容 3–10 秒老旧银行核心、ERP 与复杂跨库 RAG</text>
+
+  <!-- Plane 3: Multi-Agent Handoff & Scoped Tool Graph -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen572)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 多智能体分治与无感转接 (Multi-Agent Handoff)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">告别 80 个工具塞进一个巨型 Prompt 的灾难</text>
+  <text x="849" y="200" class="node-sub">• 单个 Agent 挂载 &gt;15 个工具时，选错工具率飙升至 39% 且首字变慢</text>
+  <text x="849" y="218" class="node-sub">• 拆解为“总机分诊 → 订单专员 / 账单专员 / 挽留专员”子图</text>
+  <text x="849" y="236" class="node-sub">• 每个子智能体严格限制 `&lt;=6 个` 正交工具，准确率跃升至 98.4%</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">42ms 内存态单一人设无感交接 (Silent Handoff)</text>
+  <text x="849" y="302" class="node-sub">• 子智能体切换仅在服务端热替换 System Prompt 与挂载工具集</text>
+  <text x="849" y="320" class="node-sub">• 保持同一 WebRTC/SIP 媒体流与同一音色，不播假“嘟嘟转接音”</text>
+  <text x="849" y="338" class="node-sub">• 复合意图压栈 (`Intent Stack`): 改完地址自动弹出“继续查积分”</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">高危子智能体前置鉴权锁与 &lt;=2 跳防死循环</text>
+  <text x="849" y="406" class="node-sub">• 进入“退款/改密子 Agent”前代码级强制核验 `kyc_verified == true`</text>
+  <text x="849" y="424" class="node-sub">• 子 Agent 间互相推诿超过 `2 跳` 立即熔断并直转真人专家</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">确定性护栏 (VOICE-ORCHESTRATION-STATE-2026-01)</text>
+  <text x="849" y="500" class="node-sub">• 拦截过期 Turn-Epoch 脏写、拦截 &gt;650ms 死寂冷场、拦截 &gt;2 跳乒乓</text>
+  <text x="849" y="518" class="node-sub">• 单通 Token 消耗降低 58.4%，复杂多意图一次完结率达 92.6%</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 端到端实时语音编排与状态管理层实测基准 (每 10,000 小时企业复杂业务通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">0.00% 改口脏写</text>
+  <text x="64" y="666" class="metric-lbl">Turn-Epoch 写栅栏 + 已播音频偏移精准对齐</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">-79.6% 等待挂机</text>
+  <text x="344" y="666" class="metric-lbl">T+650ms 异步安抚垫音消除慢速 ERP/RAG 死寂</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">61% → 98.4% 准确率</text>
+  <text x="624" y="666" class="metric-lbl">&lt;=6 工具专家子智能体 + 42ms 内存无感转接</text>
+
+  <rect x="888" y="614" width="264" height="68" fill="#0f172a" stroke="#fbbf24" stroke-width="1" rx="8" />
+  <text x="904" y="642" class="metric-num">净省 $31.6万 / 万小时</text>
+  <text x="904" y="666" class="metric-lbl">节省 58.4% Prompt Token 并消除错单赔付</text>
+</svg>

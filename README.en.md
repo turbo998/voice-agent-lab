@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 571 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 571 Guides](#-2-571-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 572 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 572 Guides](#-2-572-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 571 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 572 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (548 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (549 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -645,6 +645,7 @@ flowchart LR
 569. **Higher Education, University Enrollment & Financial Aid (FERPA Parent-Disclosure Gate / FAFSA Verification Vision / Course Prerequisite DAG & 988 Crisis Bridge) Guide: 24/7 Multilingual + 2.0s FAFSA/Vaccine Vision Hold Release (-38.4% Summer Melt), Granular FERPA Scope Bitmap + 4-Digit PIN (0.00% Parent Grade Leaks), 12-Credit Full-Time F-1 SEVIS/Pell Lock & <1.5s CAPS/988 Bridge (+$560k/10k Calls)**: [EN](./docs/higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.en.md) | [中文](./docs/higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.md)
 570. **Native Speech-to-Speech (Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic) vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track Selection Guide: 80% 320ms Native S2S Discovery + 20% 0ms SHA-256 Locked SSML Clauses (99.8% 1st-Pass QA), 3-Turn Rolling Audio-to-Text Compaction (-63.8% Long-Call Burn to $0.058/min) & T-300ms Speculative Prefetch (-$1.614M/Yr @ 1M Mins/Mo)**: [EN](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.en.md) | [中文](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.md)
 571. **Enterprise Contact Center Copilot (Tier-1 AI Voice Receptionist + Zero-Repeat Warm Context Handoff + Real-Time Agent Assist & 3s Auto-ACW) Guide: <100ms Ringback ANI Prefetch + 68.4% Tier-1 Containment ($6.80 → $0.24/Call), <150ms Screen-Pop + 6s Whisper (`kyc_verified=true`, 0.00% Repetition, -78s AHT) & <=25-Word Capsule Cards + 3s Auto-ACW (95s → 8s Wrap, +$426.8k/10k Calls)**: [EN](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.md)
+572. **End-to-End Real-Time Voice Orchestration & State Management (Semantic Barge-In & Turn-Epoch Fence + Slow-API/RAG Filler Pacing + Multi-Agent Handoff) Guide: <35ms Backchannel Filter (28.4% → 1.2% False Cutoffs) + Playback Truncation & Monotonic Turn-Epoch Write Fence (0.00% Ghost Writes), T+650ms Async Filler Pacer (-79.6% Slow-API Hang-Ups) & <=6-Tool 42ms Sub-Agent Handoffs (61.0% → 98.4% Tool Accuracy, -$316.1k/10k Hrs)**: [EN](./docs/realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.en.md) | [中文](./docs/realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.md)
 
 ---
 
