@@ -16135,6 +16135,36 @@ export function evaluateCockpitHardwareMultimodal2026Guard(input: {
   };
 }
 
+export interface CrmCompliancePostcallQa2026Evaluation {
+  policyCode: "CRM-COMPLIANCE-POSTCALL-QA-2026-01";
+  idempotentCrmCommitAndStereoWormArchiveAuthorized: boolean;
+  idorSpoofingOrUnconfirmedOneShotWriteOrUnredactedPanDiskFlushBlocked: boolean;
+  inRam8sPanBleepOr30sUnfulfilledPromiseBackfillTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice CRM/ERP Integration, SIPREC/PCI Compliance Recording & 100% Automated Post-Call QA (Session-JWT Anti-IDOR Binding, Two-Phase Prepare-Readback-Commit Idempotent Saga, 8s In-RAM Ring-Buffer PAN/CVV Scrubbing & 30s Spoken-Promise vs. CRM Reconciler) Guard (`CRM-COMPLIANCE-POSTCALL-QA-2026-01`).
+ */
+export function evaluateCrmCompliancePostcallQa2026Guard(input: {
+  sessionJwtBoundAndTwoPhasePrepareReadbackIdempotentVerified: boolean;
+  edgeDtmfClampedAnd8sInRamPanRedactedBeforeWormFlush: boolean;
+  unfulfilledSpokenPromiseInCrmOrSpokenPanDetected: boolean;
+}): CrmCompliancePostcallQa2026Evaluation {
+  return {
+    policyCode: "CRM-COMPLIANCE-POSTCALL-QA-2026-01",
+    idempotentCrmCommitAndStereoWormArchiveAuthorized:
+      input.sessionJwtBoundAndTwoPhasePrepareReadbackIdempotentVerified &&
+      input.edgeDtmfClampedAnd8sInRamPanRedactedBeforeWormFlush &&
+      !input.unfulfilledSpokenPromiseInCrmOrSpokenPanDetected,
+    idorSpoofingOrUnconfirmedOneShotWriteOrUnredactedPanDiskFlushBlocked:
+      !input.sessionJwtBoundAndTwoPhasePrepareReadbackIdempotentVerified ||
+      !input.edgeDtmfClampedAnd8sInRamPanRedactedBeforeWormFlush ||
+      input.unfulfilledSpokenPromiseInCrmOrSpokenPanDetected,
+    inRam8sPanBleepOr30sUnfulfilledPromiseBackfillTriggered:
+      input.unfulfilledSpokenPromiseInCrmOrSpokenPanDetected,
+  };
+}
+
 
 
 

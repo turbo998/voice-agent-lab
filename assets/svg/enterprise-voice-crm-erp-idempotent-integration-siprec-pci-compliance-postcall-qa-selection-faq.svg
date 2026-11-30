@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg579" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue579" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen579" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple579" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg579)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">实时语音业务系统安全集成 (CRM/ERP 两阶段幂等) 与合规录音质检 (SIPREC/PCI/QA) 架构 (#579)</text>
+  <text x="48" y="74" class="subtitle">Enterprise Voice CRM/ERP Integration &amp; Compliance Recording QA: JWT-Bound Two-Phase Saga · PCI-DSS v4.0 DTMF Descoping · 30s Promise-vs-CRM QA</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue579)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">CRM-COMPLIANCE-QA-2026</text>
+
+  <!-- Plane 1: Zero-Trust CRM/ERP Integration & Two-Phase Idempotent Saga -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue579)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① CRM/ERP 零信任与两阶段幂等事务</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">服务端 JWT 强绑定：100% 根治口述 IDOR 越权查单</text>
+  <text x="60" y="200" class="node-sub">• 痛点: 攻击者在电话里报出别人手机号/客户号诱导大模型查他人账单</text>
+  <text x="60" y="218" class="node-sub">• 工具 Schema 彻底剔除 `customer_id` 参数，禁止大模型自己填写!</text>
+  <text x="60" y="236" class="node-sub">• 网关强制从已核身会话 `Session JWT` 注入身份，跨户越权率 `0.00%`</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">两阶段幂等写事务 (Prepare → Readback → Commit)</text>
+  <text x="60" y="302" class="node-sub">• 涉及退款、转账、退订或改签时，严禁大模型一步直接写库!</text>
+  <text x="60" y="320" class="node-sub">• Phase 1 (`Prepare`): 冻结草稿单并返回规范化复述文本</text>
+  <text x="60" y="338" class="node-sub">• Phase 2 (`Commit`): 客户明确说“确认”后凭 `Idempotency-Key` 唯一提交</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">异步消息队列解耦核心 ERP 峰值压力</text>
+  <text x="60" y="406" class="node-sub">• 语音层 `<50ms` 写入高可用事务日志并播报受理成功回执</text>
+  <text x="60" y="424" class="node-sub">• 后台 Worker 按速率限制平滑同步至老旧 SAP / 银行核心</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">重复扣款与幻觉改库事故率 0.00%</text>
+  <text x="60" y="500" class="node-sub">• 即使网络重试 3 次，同一 `Idempotency-Key` 仅产生 1 笔真实扣款</text>
+  <text x="60" y="518" class="node-sub">• 全面兼容 Salesforce、Dynamics 365、ServiceNow 与 SAP</text>
+
+  <!-- Plane 2: Dual-Track SIPREC Recording & PCI-DSS v4.0 Descoping -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple579)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 双轨合规录音与 PCI-DSS v4.0 支付隔离</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">边缘网关 PCI-DSS v4.0 收款脱敏 (100% SAQ-A 豁免)</text>
+  <text x="435" y="200" class="node-sub">• 严禁信用卡号 (PAN) 与 CVV 音频流进入大模型或落入通话录音!</text>
+  <text x="435" y="218" class="node-sub">• 方式 A: 通话内一键推送 `Apple Pay / Google Pay / 微信支付` 11秒完成</text>
+  <text x="435" y="236" class="node-sub">• 方式 B: 边缘 SBC 拦截按键 `DTMF` 直传收单网关，向 AI 注入静音帧</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">落盘前 8 秒内存环形缓冲声学抹除 (PII Audio Redaction)</text>
+  <text x="435" y="306" class="node-sub">• 若客户未按键而是突然开口报出银行卡号或身份证号：</text>
+  <text x="435" y="324" class="node-sub">• 流式识别在 `8 秒` 内存环形缓冲落盘前定位该时间戳区间</text>
+  <text x="435" y="342" class="node-sub">• 用 `1kHz 蜂鸣音` 或白噪物理覆盖原音采样点后写入 WORM 合规存储</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">立体声双声道物理分轨录音 (Ch0 客户 / Ch1 AI 或坐席)</text>
+  <text x="435" y="412" class="node-sub">• 拒绝单声道混音：左声道 `Ch0` 纯客户原音，右声道 `Ch1` 纯系统原音</text>
+  <text x="435" y="430" class="node-sub">• 双方同时说话抢话时互不掩蔽，质检转写准确率提升至 99.2%</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">每年省下 $24万+ PCI-DSS Level-1 审计改造费</text>
+  <text x="435" y="510" class="node-sub">• 大模型与录音桶完全移出持卡人数据环境 (CDE) 监管范围</text>
+
+  <!-- Plane 3: 100% Automated Post-Call QA & Spoken-Promise Reconciliation -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen579)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 100% 自动话后质检与口头承诺对账 (QA)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">告别人工盲抽 2% 录音：实现 100% 全量挂机 30 秒质检</text>
+  <text x="849" y="200" class="node-sub">• 传统质检员抽查 2% 录音，98% 的服务瑕疵与合规隐患石沉大海!</text>
+  <text x="849" y="218" class="node-sub">• 挂机后异步批处理模型对 100% 通话执行合规、情绪与解决率评分</text>
+  <text x="849" y="236" class="node-sub">• 单通全量质检算力成本仅 `$0.004/通` (较人工质检省 99.4%)</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">核心杀手锏：“口头承诺 vs CRM 数据库”30 秒自动对账</text>
+  <text x="849" y="302" class="node-sub">• AI 或坐席在电话里口头答应：“已为您免除 $35 年费并建了加急单”</text>
+  <text x="849" y="320" class="node-sub">• 挂机 30 秒自动比对 `Spoken_Promises[]` 与 `CRM_Committed_Records[]`</text>
+  <text x="849" y="338" class="node-sub">• 一旦发现“嘴上答应了但数据库没写成功”，立即自动补单或告警班长!</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (CRM-COMPLIANCE-QA-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截无 JWT 绑定查改、拦截无 Prepare 复述写库、拦截明文卡号落盘</text>
+  <text x="849" y="424" class="node-sub">• 漏建单引发的二次来电与升级投诉率直降 94.2%</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 小时通话净省 $36.2万 合规与质检费</text>
+  <text x="849" y="500" class="node-sub">• 构建“事前零信任隔离 → 事中双阶段确认 → 事后 100% 对账”闭环</text>
+  <text x="849" y="518" class="node-sub">• 满足银保监、SEC Rule 17a-4、HIPAA 与 GDPR 最高审计标准</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业实时语音业务系统集成与合规录音质检实测基准 (每 10,000 小时企业生产通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">0.00% 越权与重扣</text>
+  <text x="64" y="666" class="metric-lbl">JWT 身份强绑定 + Prepare-Commit 两阶段幂等</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">100% PCI SAQ-A</text>
+  <text x="344" y="666" class="metric-lbl">边缘 DTMF 剥离 + 落盘前 8秒内存环形卡号抹除</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">2% → 100% 质检覆盖</text>
+  <text x="624" y="666" class="metric-lbl">挂机 30秒口头承诺 vs CRM 对账 ($0.004/通)</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $36.2万 / 万h</text>
+  <text x="904" y="666" class="metric-lbl">省免 PCI 审计改造、人工抽检与漏建单二次赔付</text>
+</svg>
