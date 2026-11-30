@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 570 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 570 篇选型指南](#-二570-篇企业级语音架构选型指南中英双语) |
+| **🧭 571 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 571 篇选型指南](#-二571-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、570 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、571 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（547 篇）
+### 3.3 高价值企业行业解决方案蓝图（548 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -644,6 +644,7 @@ flowchart LR
 568. **养老金管理（401k / IRA）、退休金转滚与受益人服务（`DOL PTE 2020-02` 受托人红线 / `1.8s` `FBO` 转滚支票视觉 / `SECURE 2.0 RMD` 精算）语音与多模态选型指南（提现税损可视化劝留配 AI 代排队三方联呼原托管行将转滚 AUM 留存率提升 `+46.0%`、`1.8秒` 拍支票与存根 100% 拦截个人抬头 `20%` 强扣税并精准分离 `Pre-Tax` 与 `Roth` 资金池、`IB 96-1` 教育防火墙配 `55岁离职免罚规则` 保护、以及 `SECURE 2.0` 73/75 岁 `RMD` 确定性查表与 `ERISA QJSA` 配偶公证锁每万通创效 `$64.2万`）方案**：[中文](./docs/wealth-retirement-401k-rollover-erisa-pte-2020-02-rmd-beneficiary-voice-selection-faq.md) | [EN](./docs/wealth-retirement-401k-rollover-erisa-pte-2020-02-rmd-beneficiary-voice-selection-faq.en.md)
 569. **高等教育与大学招生注册（`FERPA` 学生隐私父母隔断锁 / `FAFSA` 助学金材料 `2.0s` 视觉核验 / 选课先修课 `DAG` 与校园危机 `988` 直通）语音与多模态选型指南（多语种 24x7 秒接配 `2.0秒` 拍照核验 `FAFSA` 双签名与免疫疫苗卡当场解除选课冻结将新生暑期流失率降低 `38.4%`、细粒度 `FERPA` 代理权限位图（财务 vs 学业分离）配 4 位口令锁与 30s 手机一键赋权实现 `0.00%` 越权向父母泄露成绩、以及 `12学分` 全职底线锁拦截 `F-1` 签证失效与 `<1.5s` 心理危机直通 `CAPS/988` 每万通保住 `$56.0万` 净效益）方案**：[中文](./docs/higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.md) | [EN](./docs/higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.en.md)
 570. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 受控级联架构（`STT + LLM + TTS`）vs. 混合合规双轨架构（Hybrid Dual-Track）选型指南（80% 自由对话走 `320ms` Native S2S 快轨 + 20% 法定条款/报价 `0ms` 切换 `SHA-256` 锁定 `SSML` 稳轨实现 `99.8%` 双录一次合格率、3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 历史音频重算砍掉 `63.8%` 长通话成本将全栈单价压至 `$0.058/min`、以及 `T-300ms` 投机预检索与首逗号微切片在 100 万分钟/月规模下每年净省 `$161.4万`）方案**：[中文](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.md) | [EN](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.en.md)
+571. **企业智能联络中心升级全栈指南（Contact Center Copilot：AI 首线接待分流 + 复杂问题零复述带上下文转人工 + 坐席实时话术推荐与 3 秒自动小结）（振铃期 `<100ms` 订单预判 + 两阶段工具调用实现 `68.4%` 首线自助闭环将单通成本从 `$6.80` 压至 `$0.24`、`<150ms` 携 `kyc_verified=true` 结构化弹屏配 6 秒坐席耳语实现 `0.00%` 重复盘问每通省 `78秒` AHT、以及 `<=25字` 胶囊话术微卡片 + 挂机 `3秒` `Auto-ACW` 将话后整理从 `95s` 压至 `8s` 每万通创效 `$42.7万`）方案**：[中文](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.md) | [EN](./docs/contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.en.md)
 
 ---
 

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg571" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue571" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen571" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple571" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 21px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg571)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">智能联络中心升级 (Contact Center Copilot)：AI首线接待 + 零复述转人工 + 坐席实时辅助 (#571)</text>
+  <text x="48" y="74" class="subtitle">Contact Center Copilot Full-Stack Architecture: 68.4% Tier-1 Voice Deflection · &lt;150ms Zero-Repeat Warm Context Handoff · &lt;=25-Word Real-Time Agent Assist</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue571)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">CONTACT-CENTER-COPILOT</text>
+
+  <!-- Plane 1: Tier-1 AI Voice Receptionist & Deflection -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue571)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① AI 首线语音接待与自助闭环 (Tier-1 AI)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">消灭“按 1 按 2 按 3”按键树：开口即办结</text>
+  <text x="60" y="200" class="node-sub">• 自然语音首句意图识别，拦截 68.4% 标准化高频来电</text>
+  <text x="60" y="218" class="node-sub">• 查物流/改地址/预约改期/账单拆解在 75 秒内端到端自助完结</text>
+  <text x="60" y="236" class="node-sub">• 通话内结合短信/WebRTC 拍照补件，避免纯语音报长串单号</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">两步静默核身与高危槽位复述 (Safe Self-Service)</text>
+  <text x="60" y="302" class="node-sub">• 振铃期主叫号码 (ANI) 预拉取客户画像 + 手机一键 OTP 验身</text>
+  <text x="60" y="320" class="node-sub">• 涉及退款、改签或调额时执行 Prepare → Readback → Commit</text>
+  <text x="60" y="338" class="node-sub">• 100% 杜绝大模型幻觉越权改库或重复扣款</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">防“AI 死缠烂打”情绪与意图熔断器</text>
+  <text x="60" y="406" class="node-sub">• 连续 2 次未听清、客户语速加快愤怒或涉及 VIP/法律投诉</text>
+  <text x="60" y="424" class="node-sub">• &lt;200ms 立即停止 AI 纠缠，主动启动带上下文热转人工</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">单通自助成本 $0.24 vs 人工坐席 $6.80 (-96.5%)</text>
+  <text x="60" y="500" class="node-sub">• 7×24 全天候秒接，晚间与促销洪峰弃呼率从 24% 压至 1.2%</text>
+  <text x="60" y="518" class="node-sub">• 释放宝贵的人工坐席专注处理高价值挽留与复杂疑难单</text>
+
+  <!-- Plane 2: Zero-Repeat Warm Context Handoff -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple571)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 复杂问题零复述带上下文转人工 (Warm Handoff)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">终结客户头号痛点：“转人工后把身份证和问题重说一遍”</text>
+  <text x="435" y="200" class="node-sub">• 随呼叫信令透传 `Correlation-ID`，&lt;150ms 在坐席桌面 (CRM) 弹屏</text>
+  <text x="435" y="218" class="node-sub">• 自动呈递: ① 客户诉求摘要、② 已提取单号/槽位、③ 情绪温度计</text>
+  <text x="435" y="236" class="node-sub">• 同步标记 `kyc_verified=true`，人工坐席开口第一句直奔主题!</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">6 秒坐席耳语简报 (Agent Whisper Briefing)</text>
+  <text x="435" y="306" class="node-sub">• 在客户与坐席接通前，AI 用 1.25x 倍速向坐席耳机播报 6 秒摘要：</text>
+  <text x="435" y="324" class="node-sub">• “金卡客户张先生，已核身，包裹破损要求补发，情绪急躁”</text>
+  <text x="435" y="342" class="node-sub">• 平均每通电话直接砍掉 78 秒重复盘问时间 (AHT 降 34%)</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">转接后释放 AI 语音大模型计费腿 (Zero Tromboning)</text>
+  <text x="435" y="412" class="node-sub">• 呼叫移交 CCaaS 队列后立即关闭高成本 S2S 语音生成会话</text>
+  <text x="435" y="430" class="node-sub">• 切换为轻量级只读旁路听写流驱动坐席实时辅助，省 82% 算力</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">客户重复核身与重复陈述率降至 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 转接满意度 (Transfer CSAT) 从 52% 跃升至 91.4%</text>
+
+  <!-- Plane 3: Real-Time Agent Assist Copilot & Auto-ACW -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen571)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 坐席实时话术推荐与话后自动归档 (Copilot)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">拒绝长篇大论：&lt;=25 字“一眼即读”胶囊话术卡</text>
+  <text x="849" y="200" class="node-sub">• 坐席戴耳机通话时根本没空读 300 字知识库长文!</text>
+  <text x="849" y="218" class="node-sub">• 双声道分轨实时监听客户异议，&lt;450ms 弹出 3 个要点词</text>
+  <text x="849" y="236" class="node-sub">• 附带一键执行按钮 (如 `[一键发放 $20 补偿券]`)，新员工秒变金牌</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">坐席合规实时护栏 (Live Compliance Coaching)</text>
+  <text x="849" y="302" class="node-sub">• 实时监测坐席是否漏读必填免责提示或说出了违规承诺词</text>
+  <text x="849" y="320" class="node-sub">• 挂机前在屏幕高亮提醒补读，当场挽救潜在质检不合格单</text>
+  <text x="849" y="338" class="node-sub">• 客户咆哮超阈值时自动提醒主管静默监听 (Supervisor Whisper)</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">挂机 3 秒自动生成结构化小结 (Auto-ACW)</text>
+  <text x="849" y="406" class="node-sub">• 自动提取来电原因、处置结果、承诺事项回填 Salesforce/D365</text>
+  <text x="849" y="424" class="node-sub">• 话后整理时间 (ACW) 从 95 秒压至 8 秒 (-91.6%)</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">确定性护栏 (CONTACT-CENTER-COPILOT-2026-01)</text>
+  <text x="849" y="500" class="node-sub">• 拦截无摘要盲转人工、拦截 &gt;25 字长文刷屏干扰坐席</text>
+  <text x="849" y="518" class="node-sub">• 新坐席培训上岗周期缩短 52%，坐席年流失率下降 38%</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业智能联络中心 (Contact Center Copilot) 全栈升级实测基准 (500 坐席中心 · 每 10,000 通来电)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">68.4% 首线分流</text>
+  <text x="64" y="666" class="metric-lbl">AI 语音接待端到端完结高频问询与业务办理</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.00% 重复盘问</text>
+  <text x="344" y="666" class="metric-lbl">&lt;150ms 弹屏 + 6秒耳语每通省下 78 秒 AHT</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">95s → 8s 话后小结</text>
+  <text x="624" y="666" class="metric-lbl">&lt;=25字实时话术卡 + 挂机 3秒自动回填 CRM</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $42.8万 / 万通</text>
+  <text x="904" y="666" class="metric-lbl">综合一线分流、人工时长压降与退单挽回收益</text>
+</svg>

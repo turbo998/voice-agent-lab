@@ -15895,6 +15895,36 @@ export function evaluateNativeS2sCascadedHybrid2026Guard(input: {
   };
 }
 
+export interface ContactCenterCopilotFullstack2026Evaluation {
+  policyCode: "CONTACT-CENTER-COPILOT-FULLSTACK-2026-01";
+  tier1SelfServiceAndCapsuleAgentAssistAuthorized: boolean;
+  blindTransferWithoutContextOrOver25WordAssistClutterBlocked: boolean;
+  sub150msScreenPopAnd6SecondWhisperWarmHandoffTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Contact Center Copilot (Tier-1 AI Voice Deflection, <150ms Zero-Repeat Warm Context Handoff with 6s Agent Whisper & <=25-Word Real-Time Agent Assist + 3s Auto-ACW) Guard (`CONTACT-CENTER-COPILOT-FULLSTACK-2026-01`).
+ */
+export function evaluateContactCenterCopilotFullstack2026Guard(input: {
+  warmHandoffPacketWithKycAndSlotsPoppedUnder150ms: boolean;
+  agentAssistCardCappedAt25WordsAndS2sMediaLegReleased: boolean;
+  twoStrikeMisunderstandingOrCustomerFrustrationEscalation: boolean;
+}): ContactCenterCopilotFullstack2026Evaluation {
+  return {
+    policyCode: "CONTACT-CENTER-COPILOT-FULLSTACK-2026-01",
+    tier1SelfServiceAndCapsuleAgentAssistAuthorized:
+      input.warmHandoffPacketWithKycAndSlotsPoppedUnder150ms &&
+      input.agentAssistCardCappedAt25WordsAndS2sMediaLegReleased &&
+      !input.twoStrikeMisunderstandingOrCustomerFrustrationEscalation,
+    blindTransferWithoutContextOrOver25WordAssistClutterBlocked:
+      !input.warmHandoffPacketWithKycAndSlotsPoppedUnder150ms ||
+      !input.agentAssistCardCappedAt25WordsAndS2sMediaLegReleased ||
+      input.twoStrikeMisunderstandingOrCustomerFrustrationEscalation,
+    sub150msScreenPopAnd6SecondWhisperWarmHandoffTriggered:
+      input.twoStrikeMisunderstandingOrCustomerFrustrationEscalation,
+  };
+}
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **570 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **571 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (570 Bilingual Guides)
+## 3. Solution Architect Selection Guides (571 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (547 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (548 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -614,3 +614,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 568. **Retirement Plan Recordkeepers, 401(k) Rollovers & Annuities (DOL PTE 2020-02 Fiduciary Boundary / SECURE 2.0 RMD Engine / 60-Day Rollover Check Vision) Guide: AI Hold-For-Me 3-Way Custodial Call + 1.8s FBO Check/Stub Vision (+46.0% Rollover AUM Retained, 0.00% 20% Withholding or Pre-Tax/Roth Commingling), DOL IB 96-1 + Rule of 55 Gate & SECURE 2.0 RMD / ERISA QJSA Spousal Notary Lock (+$642k/10k Calls)**: [EN](./wealth-retirement-401k-rollover-erisa-pte-2020-02-rmd-beneficiary-voice-selection-faq.en.md) | [中文](./wealth-retirement-401k-rollover-erisa-pte-2020-02-rmd-beneficiary-voice-selection-faq.md)
 569. **Higher Education, University Enrollment & Financial Aid (FERPA Parent-Disclosure Gate / FAFSA Verification Vision / Course Prerequisite DAG & 988 Crisis Bridge) Guide: 24/7 Multilingual + 2.0s FAFSA/Vaccine Vision Hold Release (-38.4% Summer Melt), Granular FERPA Scope Bitmap + 4-Digit PIN (0.00% Parent Grade Leaks), 12-Credit Full-Time F-1 SEVIS/Pell Lock & <1.5s CAPS/988 Bridge (+$560k/10k Calls)**: [EN](./higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.en.md) | [中文](./higher-education-university-enrollment-fafsa-ferpa-campus-crisis-counseling-voice-selection-faq.md)
 570. **Native Speech-to-Speech (Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic) vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track Selection Guide: 80% 320ms Native S2S Discovery + 20% 0ms SHA-256 Locked SSML Clauses (99.8% 1st-Pass QA), 3-Turn Rolling Audio-to-Text Compaction (-63.8% Long-Call Burn to $0.058/min) & T-300ms Speculative Prefetch (-$1.614M/Yr @ 1M Mins/Mo)**: [EN](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.en.md) | [中文](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-dual-track-selection-faq.md)
+571. **Enterprise Contact Center Copilot (Tier-1 AI Voice Receptionist + Zero-Repeat Warm Context Handoff + Real-Time Agent Assist & 3s Auto-ACW) Guide: <100ms Ringback ANI Prefetch + 68.4% Tier-1 Containment ($6.80 → $0.24/Call), <150ms Screen-Pop + 6s Whisper (`kyc_verified=true`, 0.00% Repetition, -78s AHT) & <=25-Word Capsule Cards + 3s Auto-ACW (95s → 8s Wrap, +$426.8k/10k Calls)**: [EN](./contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.en.md) | [中文](./contact-center-copilot-tier1-voice-receptionist-warm-context-handoff-realtime-agent-assist-selection-faq.md)
