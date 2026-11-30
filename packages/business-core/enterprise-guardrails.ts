@@ -16045,6 +16045,36 @@ export function evaluateGlobalMeetingInterpreterMinutes2026Guard(input: {
   };
 }
 
+export interface ActorCriticCoachingInterview2026Evaluation {
+  policyCode: "ACTOR-CRITIC-COACHING-INTERVIEW-2026-01";
+  stage4DealClosingAndAccentBlindBarsScorecardAuthorized: boolean;
+  sycophanticPrematureCapitulationOrUnquotedScoreOrAccentBiasBlocked: boolean;
+  sub100msRedCardComplianceWhistleOrParallelGopFeedbackTriggered: boolean;
+}
+
+/**
+ * Deterministic AI Sales Roleplay, Structured STAR Mock Interview & Language GOP Coach (350ms Fast S2S Actor + Async Rubric Critic Anti-Sycophancy Lock, <100ms Off-Label/Yield Red-Card Whistle, Accent-Blind [mm:ss] BARS Grader & Parallel Phoneme GOP) Guard (`ACTOR-CRITIC-COACHING-INTERVIEW-2026-01`).
+ */
+export function evaluateActorCriticCoachingInterview2026Guard(input: {
+  criticVerifiedObjectionFlagsAndTimestampedBarsQuote: boolean;
+  accentBlindTranscriptGradingAndParallelPhonemeGopActive: boolean;
+  offLabelOrGuaranteedYieldViolationOrPhonemeErrorDetected: boolean;
+}): ActorCriticCoachingInterview2026Evaluation {
+  return {
+    policyCode: "ACTOR-CRITIC-COACHING-INTERVIEW-2026-01",
+    stage4DealClosingAndAccentBlindBarsScorecardAuthorized:
+      input.criticVerifiedObjectionFlagsAndTimestampedBarsQuote &&
+      input.accentBlindTranscriptGradingAndParallelPhonemeGopActive &&
+      !input.offLabelOrGuaranteedYieldViolationOrPhonemeErrorDetected,
+    sycophanticPrematureCapitulationOrUnquotedScoreOrAccentBiasBlocked:
+      !input.criticVerifiedObjectionFlagsAndTimestampedBarsQuote ||
+      !input.accentBlindTranscriptGradingAndParallelPhonemeGopActive ||
+      input.offLabelOrGuaranteedYieldViolationOrPhonemeErrorDetected,
+    sub100msRedCardComplianceWhistleOrParallelGopFeedbackTriggered:
+      input.offLabelOrGuaranteedYieldViolationOrPhonemeErrorDetected,
+  };
+}
+
 
 
 

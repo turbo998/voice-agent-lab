@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 575 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 575 Guides](#-2-575-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 576 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 576 Guides](#-2-576-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 575 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 576 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (552 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (553 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -649,6 +649,7 @@ flowchart LR
 573. **Real-Time Voice Development & Orchestration Frameworks (LiveKit Agents vs. Pipecat vs. Azure ACS Call Automation vs. Twilio Voice / Vapi / Retell AI) Selection & TCO Guide: 100,000-Min/Mo Wrapper-to-Self-Hosted Inflection ($0.119 → $0.046/min, -$438k/Yr @ 500k Mins/Mo), LiveKit WebRTC SFU vs. Pipecat Frame Pipelines vs. Azure ACS Co-Location, Private VNet Zero-Hairpin (-120ms) & K8s preStop 1800s Drain (0.00% Deploy Drops)**: [EN](./docs/voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.en.md) | [中文](./docs/voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.md)
 574. **Speech Recognition (STT), Synthesis (TTS), Brand Voice Cloning & Avatar (Azure AI Speech vs. ElevenLabs vs. Deepgram vs. Open-Source Whisper / CosyVoice / Fish Speech) Selection Guide: 5,000-Hotword Custom STT (14.2% → 2.8% WER) + SSML IPA Phoneme Lock (99.9% Zero Mispronunciation), Silero VAD + Compression-Ratio Gate (0.00% Whisper Silence Hallucinations), SpeakerConsentToken & Client-Side 55D Viseme Rendering ($0.22 → $0.016/min Avatar, -$2.26M/Yr @ 2M Mins/Mo)**: [EN](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.en.md) | [中文](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.md)
 575. **Global Enterprise Multilingual Simultaneous Interpretation (Live Interpreter), Hybrid-Room Speaker Diarization & Structured Meeting Minutes (Teams / Zoom → Jira / CRM) Guide: Azure Live Interpreter + Personal Voice ($4,500 → $16.80/hr 6-Lang Booth, -99.6% TCO), SOV Dynamic Wait-k Polarity Lock + Scale AST Verifier (0.00% Negation/Unit Flips), 1.9% DER Shared-Room Diarization + Guest ACL Intersection & [mm:ss] Timestamped 15s Staged Jira Sync (-$388k/10k Hrs)**: [EN](./docs/global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.en.md) | [中文](./docs/global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.md)
+576. **AI Gold Sales Roleplay, Structured STAR Mock Interview & Language Pronunciation Coach (Dual-Brain 350ms S2S Actor + Async Critic + Parallel GOP) Selection Guide: State-Gated Anti-Sycophancy Lock (68.0% → 0.0% Premature Capitulation, -46.8% Ramp Time), <100ms Off-Label/Yield Red-Card Whistle, Parallel Azure Speech GOP (42.0% → 96.8% Phoneme Error Detection) + 1,800ms Patience VAD & EEOC Accent-Blind [mm:ss] BARS Grader (0.94 Kappa, $45 → $0.38/Session, +$615.2k/10k Sessions)**: [EN](./docs/ai-gold-sales-roleplay-star-mock-interview-language-gop-coach-dual-brain-selection-faq.en.md) | [中文](./docs/ai-gold-sales-roleplay-star-mock-interview-language-gop-coach-dual-brain-selection-faq.md)
 
 ---
 

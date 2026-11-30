@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg576" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue576" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen576" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple576" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg576)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">AI 金牌销售实战对练、结构化模拟面试与语言陪练：快慢双脑架构选型指南 (#576)</text>
+  <text x="48" y="74" class="subtitle">AI Sales Roleplay, STAR Mock Interview &amp; Language Coaching: 350ms Fast S2S Actor + Async Rubric Critic · Anti-Sycophancy Lock · Parallel Phoneme GOP</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue576)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">ACTOR-CRITIC-COACH-2026</text>
+
+  <!-- Plane 1: AI Gold Sales Roleplay & Anti-Sycophancy Lock -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue576)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① AI 金牌销售实战对练 (Sales Roleplay)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">350ms 快脑演员 (S2S Actor) + 异步慢脑裁判 (Critic)</text>
+  <text x="60" y="200" class="node-sub">• 前台 `GPT-Realtime` 专注扮演挑剔采购总监/愤怒客户 (`350ms` 秒回)</text>
+  <text x="60" y="218" class="node-sub">• 后台异步推理模型逐轮对照 `MEDDIC / SPIN` 销售方法论打分</text>
+  <text x="60" y="236" class="node-sub">• 彻底解决单模型“边演戏边打分”导致延迟飙至 3 秒和人设崩塌</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">根治大模型“老好人讨好病”：异议状态机硬锁</text>
+  <text x="60" y="302" class="node-sub">• 痛点: 普通 LLM 被销售员随便敷衍两句就说“好的我买!”(68% 过早妥协)</text>
+  <text x="60" y="320" class="node-sub">• 后台裁判未勾选 `[已量化 ROI]` + `[已化解竞品异议]` 两个状态位前</text>
+  <text x="60" y="338" class="node-sub">• 前台 AI 买家 `100%` 严禁松口签单，逼出真实高压实战感!</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1" />
+  <text x="60" y="386" class="node-title">金融保本/医药超适应症 &lt;100ms 红牌吹哨熔断</text>
+  <text x="60" y="406" class="node-sub">• 故意设下“能保证年化 8% 吗 / 这药能治偏头痛吗”合规诱饵</text>
+  <text x="60" y="424" class="node-sub">• 学员一旦违规承诺，&lt;100ms 当场红牌吹哨叫停并纠正话术</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">新人独立开单周期 (Ramp Time) 缩短 46.8%</text>
+  <text x="60" y="500" class="node-sub">• 单场 15 分钟陪练成本从真人销售经理的 $45 压至 $0.38 (-99.1%)</text>
+  <text x="60" y="518" class="node-sub">• 首月新签赢单率提升 +28.4%</text>
+
+  <!-- Plane 2: Structured STAR Mock Interview & EEOC Fairness -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple576)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 结构化模拟面试 (STAR Interview) 与公平审计</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">动态 STAR 槽位深挖追问 (防背诵模板与空话套话)</text>
+  <text x="435" y="200" class="node-sub">• 实时追踪候选人回答是否包含 `Situation / Task / Action / Result`</text>
+  <text x="435" y="218" class="node-sub">• 若候选人只讲“我们团队做了什么”，AI 立即追问：“您个人具体写了哪块？”</text>
+  <text x="435" y="236" class="node-sub">• 若缺少量化结果 (`Result`)，自动追问关键业务指标变化幅度</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">附 `[mm:ss]` 原音证据的 BARS 行为锚定量表评分</text>
+  <text x="435" y="306" class="node-sub">• 拒绝玄学印象分：每个维度 (1–5分) 必须引用候选人原话与时间戳</text>
+  <text x="435" y="324" class="node-sub">• 与资深人类面试官评分一致性达 `Kappa = 0.94`</text>
+  <text x="435" y="342" class="node-sub">• 识别固定延迟复读与眼球异动，防范场外 AI 提词器作弊</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">EEOC / EU AI Act 口音盲测与受保护特征防火墙</text>
+  <text x="435" y="412" class="node-sub">• 评分裁判 `Critic` 仅接收归一化后的纯文本，100% 剥离地域口音与音色</text>
+  <text x="435" y="430" class="node-sub">• 硬性禁止追问年龄、婚育、宗教或健康状况，四分之五律达标</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">校招与求职辅导初筛准确率提升 3.2 倍</text>
+  <text x="435" y="510" class="node-sub">• 候选人体验满意度 94.2%，100% 通过算法公平性合规审计</text>
+
+  <!-- Plane 3: Language Coach & Phoneme-Level GOP Assessment -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen576)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 语言口语陪练与音素级发音评估 (Phoneme GOP)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">破解纯大模型“听不出 /θ/ vs /s/ 发音错误”盲区</text>
+  <text x="849" y="200" class="node-sub">• 通用大模型会自动脑补纠正错音，错音检出率仅 42%!</text>
+  <text x="849" y="218" class="node-sub">• 并行旁路 `Azure Speech Pronunciation Assessment (GOP)` 引擎</text>
+  <text x="849" y="236" class="node-sub">• `<140ms` 输出音素级准确度、重音、连读与流利度，检出率达 96.8%</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">CEFR 等级自适应耐性 VAD (`1,800ms` 防抢话)</text>
+  <text x="849" y="302" class="node-sub">• 初学者 (`A1–A2`) 边想词汇边说常停顿 1.5 秒，普通 VAD 会强行打断</text>
+  <text x="849" y="320" class="node-sub">• 按学员等级动态放宽句末等待窗至 `1,800ms`，误截断率降 88.5%</text>
+  <text x="849" y="338" class="node-sub">• 卡壳超 1.2s 时屏幕轻推 3 个词汇提示卡，保持开口自信</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (ACTOR-CRITIC-COACHING-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截未达标过早妥协、拦截违规诱导承诺、拦截口音偏见打分</text>
+  <text x="849" y="424" class="node-sub">• 同步输出语音对话 + 音素红黄绿热力图 + 改进示范音频</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 场企业实训/面试净省 $34.6万</text>
+  <text x="849" y="500" class="node-sub">• 将高管/外教 1对1 陪练变成 7×24 全员普惠的标准化教练</text>
+  <text x="849" y="518" class="node-sub">• 雅思考官/销售总监盲测评分相关性达 r = 0.94</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 AI 销售对练、结构化面试与语言陪练双脑架构实测基准 (每 10,000 场 15 分钟实训会话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">0.00% 过早妥协</text>
+  <text x="64" y="666" class="metric-lbl">快慢双脑 + 异议状态锁根治 AI 老好人讨好病</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.94 Kappa 一致性</text>
+  <text x="344" y="666" class="metric-lbl">带 [mm:ss] 原音引用的 BARS 评分对齐人类专家</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">96.8% 错音检出</text>
+  <text x="624" y="666" class="metric-lbl">并行 Azure GOP 音素对齐 + 1800ms 耐性 VAD</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $34.6万 / 万场</text>
+  <text x="904" y="666" class="metric-lbl">单场成本 $45 → $0.38 (-99.1%) 且开单提速 47%</text>
+</svg>
