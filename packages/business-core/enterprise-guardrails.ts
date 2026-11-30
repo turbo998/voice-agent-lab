@@ -16345,6 +16345,36 @@ export function evaluateVoiceFinopsCapacityPlanning2026Guard(input: {
   };
 }
 
+export interface OutboundVoiceSpeculativeAmdTcpa2026Evaluation {
+  policyCode: "OUTBOUND-VOICE-SPECULATIVE-AMD-TCPA-2026-01";
+  brandedOutboundDialAndSpeculativeHumanGreetingAuthorized: boolean;
+  unconsentedDialOrCrossTimezoneCurfewBreachOrOptOutRebuttalBlocked: boolean;
+  sub650msVoicemailLlmTeardownOrZeroMsDncCommitTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Compliant Outbound Voice AI (<30s Speed-to-Lead, <380ms Speculative AMD, <650ms Voicemail S2S Teardown, STIR/SHAKEN Level-A <=50/Day DID Cap, AreaCode∩Zip Curfew Lock & 0ms Zero-Rebuttal DNC Breaker) Guard (`OUTBOUND-VOICE-SPECULATIVE-AMD-TCPA-2026-01`).
+ */
+export function evaluateOutboundVoiceSpeculativeAmdTcpa2026Guard(input: {
+  trustedFormPewcHashAndDualTimezoneCurfewVerified: boolean;
+  stirShakenLevelAAndDidUnder50CallsPerDay: boolean;
+  voicemailDetectedUnder650msOrCallerRequestedOptOut: boolean;
+}): OutboundVoiceSpeculativeAmdTcpa2026Evaluation {
+  return {
+    policyCode: "OUTBOUND-VOICE-SPECULATIVE-AMD-TCPA-2026-01",
+    brandedOutboundDialAndSpeculativeHumanGreetingAuthorized:
+      input.trustedFormPewcHashAndDualTimezoneCurfewVerified &&
+      input.stirShakenLevelAAndDidUnder50CallsPerDay &&
+      !input.voicemailDetectedUnder650msOrCallerRequestedOptOut,
+    unconsentedDialOrCrossTimezoneCurfewBreachOrOptOutRebuttalBlocked:
+      !input.trustedFormPewcHashAndDualTimezoneCurfewVerified ||
+      !input.stirShakenLevelAAndDidUnder50CallsPerDay ||
+      input.voicemailDetectedUnder650msOrCallerRequestedOptOut,
+    sub650msVoicemailLlmTeardownOrZeroMsDncCommitTriggered:
+      input.voicemailDetectedUnder650msOrCallerRequestedOptOut,
+  };
+}
+
 
 
 

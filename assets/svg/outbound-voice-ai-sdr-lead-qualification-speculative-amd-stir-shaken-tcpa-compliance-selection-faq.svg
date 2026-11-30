@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg586" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue586" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen586" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple586" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg586)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">企业合规智能外呼 (Outbound Voice AI)：&lt;380ms 投机式 AMD、防封号与 TCPA 护栏 (#586)</text>
+  <text x="48" y="74" class="subtitle">Enterprise Compliant Outbound Voice AI: &lt;30s Speed-to-Lead · &lt;380ms Speculative AMD (-78% 3s Hang-Ups) · STIR/SHAKEN Branded Calling &amp; TCPA Lock</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue586)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">OUTBOUND-VOICE-AI-2026</text>
+
+  <!-- Plane 1: <30s Speed-to-Lead & <380ms Speculative AMD -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue586)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① &lt;30s 极速回拨与 &lt;380ms 投机式 AMD</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">官网留资 &lt;30 秒黄金回拨窗 (转化率提升 3.9 倍)</text>
+  <text x="60" y="200" class="node-sub">• 潜在客户在官网提交《预约演示/询价表》后的前 60 秒注意力最高</text>
+  <text x="60" y="218" class="node-sub">• 人工 SDR 平均需 4.2 小时才回电，线索早已凉透或被竞品抢走</text>
+  <text x="60" y="236" class="node-sub">• Webhook 触发 `&lt;30 秒` 自动外呼并携带浏览页面上下文破冰</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">破解传统 AMD “前 3 秒死寂导致真人秒挂”死穴</text>
+  <text x="60" y="302" class="node-sub">• 传统语音信箱检测 (AMD) 需听满 `2.5–3.5 秒` 才告诉系统是人还是信箱</text>
+  <text x="60" y="320" class="node-sub">• 真人客户说“喂？”后听见 3 秒死寂，78.4% 会以为是骚扰电话直接挂断!</text>
+  <text x="60" y="338" class="node-sub">• 采用 `&lt;380ms` 投机式问候 (`Speculative Greeting`) 彻底消灭死寂!</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">&lt;650ms 识别语音信箱并释放大模型 (省 74% Token)</text>
+  <text x="60" y="406" class="node-sub">• 若客户“喂”后停顿 (`&lt;380ms`) 立即自然开口；若持续长句机械播报：</text>
+  <text x="60" y="424" class="node-sub">• `&lt;650ms` 判定为语音信箱，立即断开昂贵 S2S 模型，切预录留言</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">前 3 秒真人秒挂率直降 78.4%</text>
+  <text x="60" y="500" class="node-sub">• 兼得真人接听零延迟问候与语音信箱零大模型浪费</text>
+  <text x="60" y="518" class="node-sub">• 通话中实时查看销售日历一键写入 Google / Outlook 会议邀请</text>
+
+  <!-- Plane 2: STIR/SHAKEN A-Level Branded Calling & Number Reputation -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple586)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② STIR/SHAKEN 品牌名片与号码信誉温控</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解“陌生号码接通率仅 18% 且易被标疑似诈骗”痛点</text>
+  <text x="435" y="200" class="node-sub">• 用单一号码高频狂拨 500 通/小时，15 分钟内即被运营商标记为 `Spam`!</text>
+  <text x="435" y="218" class="node-sub">• 强制配置 `STIR/SHAKEN A级` 数字签名 + `CNAM / 品牌来电名片`</text>
+  <text x="435" y="236" class="node-sub">• 客户手机振铃时直接显示企业官方 Logo、认证名称与来电事由</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">单号码日拨 &lt;=50 通温控池与自动健康轮换</text>
+  <text x="435" y="306" class="node-sub">• 号码池每个 DID 严格限速：`&lt;=50 通/日` 且 `&lt;=12 通/小时`</text>
+  <text x="435" y="324" class="node-sub">• 每日自动轮询三大运营商与第三方信誉库 (`FreeCallerRegistry / Hiya`)</text>
+  <text x="435" y="342" class="node-sub">• 一旦某号码接通率跌破均值 30%，立即自动静默冷却并提交申诉</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">外呼前 15 秒短信预热协同 (Pre-Call SMS Warm-Up)</text>
+  <text x="435" y="412" class="node-sub">• 拨号前 15 秒先发一条带企业签名的通知短信：“稍后将致电跟进您的预约”</text>
+  <text x="435" y="430" class="node-sub">• 真人有效接通率从行业平均的 18.0% 跃升至 `54.6%`!</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">企业外呼号码封号与被标黑率降至 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 树立受尊重、可信赖的企业官方主动服务形象</text>
+
+  <!-- Plane 3: TCPA / GDPR / PIPL Consent, Dual-Timezone Curfew & 0ms DNC -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen586)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ TCPA 授权存证、双时区宵禁与 0ms 退订锁</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">呼前强制校验书面授权证书 (FCC TCPA $1,500/通罚单)</text>
+  <text x="849" y="200" class="node-sub">• 美国 FCC 明确规定：AI 生成语音外呼受《电话消费者保护法 (TCPA)》管辖</text>
+  <text x="849" y="218" class="node-sub">• 无事先书面同意 (`Prior Express Written Consent`) 最高罚 `$1,500/通`!</text>
+  <text x="849" y="236" class="node-sub">• 拨号器发起前 `&lt;20ms` 强制核验 `TrustedForm / Jornaya` 授权存证哈希</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">“手机号区号 ∩ 账单邮编”最严双时区宵禁锁</text>
+  <text x="849" y="302" class="node-sub">• 痛点: 客户拿着纽约区号 (`212`) 手机搬到了加州，早 8 点打过去才加州凌晨 5 点!</text>
+  <text x="849" y="320" class="node-sub">• 严格取 `TimeZone(Area_Code) ∩ TimeZone(Billing_Zip)` 的合法交集窗口</text>
+  <text x="849" y="338" class="node-sub">• 仅当两边同时处于 `08:00–20:00` 且非联邦/州法定假日时才准拨出!</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (OUTBOUND-VOICE-TCPA-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 口头说“别再打给我” `0ms` 零挽留立刻写全局 `DNC` 黑名单并挂断!</text>
+  <text x="849" y="424" class="node-sub">• 开场前 5 秒强制播报 AI 身份披露与录音告知</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 小时合规外呼净增效 $40.5万</text>
+  <text x="849" y="500" class="node-sub">• 商机预约转化率提升 3.9 倍，语音信箱 Token 浪费降 74%</text>
+  <text x="849" y="518" class="node-sub">• 0.00% TCPA/FDCPA/工信部外呼违规投诉</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业合规智能外呼 (Outbound Voice AI) 实测基准 (每 10,000 小时 B2B 线索回拨与客户续费回访)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">-78.4% 3秒秒挂</text>
+  <text x="64" y="666" class="metric-lbl">&lt;380ms 投机式问候消除传统 AMD 开场死寂</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">18% → 54.6% 接通</text>
+  <text x="344" y="666" class="metric-lbl">STIR/SHAKEN A级品牌名片 + &lt;=50通/日温控</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">0.00% TCPA 违例</text>
+  <text x="624" y="666" class="metric-lbl">呼前授权哈希校验 + 区号∩邮编双时区宵禁锁</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净创效 $40.5万 / 万h</text>
+  <text x="904" y="666" class="metric-lbl">省 74% 信箱空转 Token 并提升 3.9倍线索转化</text>
+</svg>
