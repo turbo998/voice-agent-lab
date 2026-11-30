@@ -16615,6 +16615,36 @@ export function evaluateIndustrialFieldLotoVoice2026Guard(input: {
   };
 }
 
+export interface QsrDrivethruModifierPos2026Evaluation {
+  policyCode: "QSR-DRIVETHRU-MODIFIER-POS-2026-01";
+  driverConeModifierDagAndOcbKdsCommitAuthorized: boolean;
+  backseatSideTalkOrPrankQtyOver15Or86dSoldOutItemBlocked: boolean;
+  sub180msCrewHeadsetWhisperAssistTriggered: boolean;
+}
+
+/**
+ * Deterministic QSR Drive-Thru & Store Voice AI (1.2m Driver-Window Cone Beamforming + Side-Talk Rejection, Deterministic POS Modifier-DAG with Max Qty <=15 & Live 86'd Sync, <60ms OCB Visual Diff & <180ms Crew Headset Assist) Guard (`QSR-DRIVETHRU-MODIFIER-POS-2026-01`).
+ */
+export function evaluateQsrDrivethruModifierPos2026Guard(input: {
+  driverConeBeamformedAndValidPosModifierDagVerified: boolean;
+  skuQtyUnder15AndLive86dInStockVerified: boolean;
+  lowConfidenceUnder078OrPrankBulkOrderRequiresCrewAssist: boolean;
+}): QsrDrivethruModifierPos2026Evaluation {
+  return {
+    policyCode: "QSR-DRIVETHRU-MODIFIER-POS-2026-01",
+    driverConeModifierDagAndOcbKdsCommitAuthorized:
+      input.driverConeBeamformedAndValidPosModifierDagVerified &&
+      input.skuQtyUnder15AndLive86dInStockVerified &&
+      !input.lowConfidenceUnder078OrPrankBulkOrderRequiresCrewAssist,
+    backseatSideTalkOrPrankQtyOver15Or86dSoldOutItemBlocked:
+      !input.driverConeBeamformedAndValidPosModifierDagVerified ||
+      !input.skuQtyUnder15AndLive86dInStockVerified ||
+      input.lowConfidenceUnder078OrPrankBulkOrderRequiresCrewAssist,
+    sub180msCrewHeadsetWhisperAssistTriggered:
+      input.lowConfidenceUnder078OrPrankBulkOrderRequiresCrewAssist,
+  };
+}
+
 
 
 
