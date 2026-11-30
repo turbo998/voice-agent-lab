@@ -16795,6 +16795,36 @@ export function evaluateEnterpriseVoiceMasterBlueprint2026Guard(input: {
   };
 }
 
+export interface TelcoIsp5gDatachannel2026Evaluation {
+  policyCode: "TELCO-ISP-5G-DATACHANNEL-2026-01";
+  oltTr069RemoteHealAndClvRetentionOfferAuthorized: boolean;
+  blindTruckRollOnHealthyFiberOrUnapprovedCreditOrVerbalSimSwapBlocked: boolean;
+  ftcTwoDeclineInstantCancelOr50GbHotspotFailoverTriggered: boolean;
+}
+
+/**
+ * Deterministic Telecom & Broadband ISP Voice AI (<70ms PON OLT Optical Power + TR-069/USP Home Gateway Pre-Diagnosis & TR-143 Speed Verify, 3GPP TS 26.114 5G VoNR IMS DataChannel Native Screen, Deterministic BSS CLV 2-Offer Retention Matrix with FTC Click-to-Cancel Compliance & FCC CPNI/SIM-Swap Passkey Lock) Guard (`TELCO-ISP-5G-DATACHANNEL-2026-01`).
+ */
+export function evaluateTelcoIsp5gDatachannel2026Guard(input: {
+  oltOpticalProbeAndTr069SpeedVerifyOrPhysicalCutConfirmed: boolean;
+  clvTierRetentionCapAndCpniPasskeyLockVerified: boolean;
+  subscriberDeclinedTwiceFtcCancelOrFiberCutRequires50GbHotspot: boolean;
+}): TelcoIsp5gDatachannel2026Evaluation {
+  return {
+    policyCode: "TELCO-ISP-5G-DATACHANNEL-2026-01",
+    oltTr069RemoteHealAndClvRetentionOfferAuthorized:
+      input.oltOpticalProbeAndTr069SpeedVerifyOrPhysicalCutConfirmed &&
+      input.clvTierRetentionCapAndCpniPasskeyLockVerified &&
+      !input.subscriberDeclinedTwiceFtcCancelOrFiberCutRequires50GbHotspot,
+    blindTruckRollOnHealthyFiberOrUnapprovedCreditOrVerbalSimSwapBlocked:
+      !input.oltOpticalProbeAndTr069SpeedVerifyOrPhysicalCutConfirmed ||
+      !input.clvTierRetentionCapAndCpniPasskeyLockVerified ||
+      input.subscriberDeclinedTwiceFtcCancelOrFiberCutRequires50GbHotspot,
+    ftcTwoDeclineInstantCancelOr50GbHotspotFailoverTriggered:
+      input.subscriberDeclinedTwiceFtcCancelOrFiberCutRequires50GbHotspot,
+  };
+}
+
 
 
 
