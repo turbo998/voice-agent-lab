@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg584" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue584" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen584" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple584" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg584)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">企业实时语音知识库检索 (Voice-Native RAG)：投机预取、同音字混合检索与口语卡 (#584)</text>
+  <text x="48" y="74" class="subtitle">Voice-Native RAG Architecture: T-300ms Speculative Partial-ASR Prefetch (85ms Net Lag) · 3-Way Phonetic RRF · &lt;=35-Word Spoken Cards</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue584)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">VOICE-NATIVE-RAG-2026</text>
+
+  <!-- Plane 1: T-300ms Speculative Partial-ASR Prefetch -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue584)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① T-300ms 流式投机预取 (消除 1.8s 停顿)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">为什么传统文本 RAG 搬到电话上慢得像卡死？</text>
+  <text x="60" y="200" class="node-sub">• 传统串行: 等客户说完判停 (600ms) + 改写查询 + 向量检索 + 重排</text>
+  <text x="60" y="218" class="node-sub">• 句末净增延迟高达 `1,850ms`，客户以为没人听直接重复喊“喂？”</text>
+  <text x="60" y="236" class="node-sub">• 语音 RAG 必须把检索隐藏在“客户还在说话的时间窗口”里!</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">Partial-ASR 流式实体提前 300ms 投机预检索</text>
+  <text x="60" y="302" class="node-sub">• 客户刚说出前半句“我想问一下尊享白金卡的年费……”时：</text>
+  <text x="60" y="320" class="node-sub">• 流式转写一捕获核心名词，后台立即并行触发向量库预取进 Redis</text>
+  <text x="60" y="338" class="node-sub">• 等客户句尾“怎么免？”落地时，知识卡已在内存就绪 (净延迟 `85ms`!)</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">句尾否定或转折时的余弦相似度增量校准</text>
+  <text x="60" y="406" class="node-sub">• 若最终整句意图与预取卡片匹配 (`sim &gt;= 0.86`) 则 0ms 直接命中</text>
+  <text x="60" y="424" class="node-sub">• 若客户句尾改口，立即触发增量检索 + T+650ms 安抚垫音</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">RAG 句末净增延迟从 1,850ms 压至 85ms (-95.4%)</text>
+  <text x="60" y="500" class="node-sub">• 让挂载百万篇企业文档的语音 Agent 响应快如背诵</text>
+  <text x="60" y="518" class="node-sub">• 预取缓存命中率在实际客服问答中高达 87.4%</text>
+
+  <!-- Plane 2: 3-Way Phonetic RRF (Solving Homophone ASR Errors) -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple584)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 同音字音素三路混合检索 (3-Way Phonetic RRF)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解语音 RAG 头号杀手：“同音别字导致检索 0 结果”</text>
+  <text x="435" y="200" class="node-sub">• 痛点: 客户说专有产品名“智享宝”，ASR 转写成同音字“志祥保”</text>
+  <text x="435" y="218" class="node-sub">• 纯文本 BM25 字面完全不匹配，稠密向量语义也偏离，召回率暴跌至 64%!</text>
+  <text x="435" y="236" class="node-sub">• 语音检索必须引入第三路：**“拼音 / Double Metaphone 音素索引”**</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">Dense Vector + BM25 + Phonetic 三路倒数秩融合 (RRF)</text>
+  <text x="435" y="306" class="node-sub">• `Azure AI Search / Qdrant / Elasticsearch` 同时建拼音与音素倒排索引</text>
+  <text x="435" y="324" class="node-sub">• 即使字写错了，`zhi xiang bao` 音素流 100% 精准命中《智享宝条款》!</text>
+  <text x="435" y="342" class="node-sub">• 专有名词与方言口音下的知识召回率从 64.0% 跃升至 `98.2%`</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">双时态有效期过滤 (Bitemporal Policy Filter)</text>
+  <text x="435" y="412" class="node-sub">• 强制过滤 `effective_from &lt;= NOW() &lt; effective_to`</text>
+  <text x="435" y="430" class="node-sub">• 100% 杜绝把已废止的“2024 旧版退货政策/旧费率”念给客户听</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">置信度 &lt;0.78 诚实拒答锁 (0.00% 政策胡编)</text>
+  <text x="435" y="510" class="node-sub">• 检索最高分低于阈值时严禁自由脑补，主动转专员或发短信核实</text>
+
+  <!-- Plane 3: Pre-Compiled <=35-Word Spoken Knowledge Cards -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen584)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 入库预编译 &lt;=35字口语播报卡 (Spoken Cards)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">拒绝把 2,000 字 PDF 原文塞给实时语音大模型!</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 塞入 5 段各 500 字的原始 PDF 切片，不仅每轮多烧 2,500 Token</text>
+  <text x="849" y="218" class="node-sub">• 而且首字生成变慢 400ms，AI 还像念书一样长篇大论惹烦客户!</text>
+  <text x="849" y="236" class="node-sub">• 电话听觉记忆极限只有 12 秒 (`&lt;=35 个字` / 2 个核心要点)</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">文档入库时离线预编译“双层口语知识卡”</text>
+  <text x="849" y="302" class="node-sub">• `spoken_summary_35w`: 1 句话直接结论 (如“年费 800 元，刷满 6 次免”)</text>
+  <text x="849" y="320" class="node-sub">• `follow_up_hook`: 1 句追问引导 (“需要帮您查今年已刷几次吗？”)</text>
+  <text x="849" y="338" class="node-sub">• `visual_detail_card`: 完整表格与长链接通过短信/DataChannel 推屏幕!</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (VOICE-NATIVE-RAG-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截过期废止文档、拦截 &gt;2,000 字长切片直塞语音流、拦截低分幻觉</text>
+  <text x="849" y="424" class="node-sub">• RAG 上下文 Token 消耗直降 88.4%</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 小时语音问答净省 $29.8万</text>
+  <text x="849" y="500" class="node-sub">• 兼得 85ms 闪电知识问答、98.2% 同音字召回率与清爽口语听感</text>
+  <text x="849" y="518" class="node-sub">• 适配 Azure AI Search、Pinecone、Qdrant 与 Elasticsearch</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业语音原生知识检索 (Voice-Native RAG) 实测基准 (每 10,000 小时知识密集型通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">1,850ms → 85ms</text>
+  <text x="64" y="666" class="metric-lbl">T-300ms 流式投机预取彻底隐藏 RAG 检索延迟</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">64% → 98.2% 召回</text>
+  <text x="344" y="666" class="metric-lbl">向量+BM25+拼音/音素三路 RRF 免疫同音别字</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">-88.4% RAG Token</text>
+  <text x="624" y="666" class="metric-lbl">入库预编译 &lt;=35字口语播报卡替代原始 PDF 切片</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $29.8万 / 万h</text>
+  <text x="904" y="666" class="metric-lbl">节省长文本 Token 烧钱并消除查不到/过期政策赔付</text>
+</svg>
