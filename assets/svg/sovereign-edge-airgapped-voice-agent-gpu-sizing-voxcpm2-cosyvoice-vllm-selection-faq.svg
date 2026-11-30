@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg591" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#111f38"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="accent591" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg591)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent591)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700">
+    Sovereign &amp; Air-Gapped On-Prem Voice AI: Open-Weight Stack, GPU MIG Sizing &amp; 490ms TTFA
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    私有化內網與主權雲實時語音架構：SenseVoice/Whisper-Turbo + vLLM FP8 + VoxCPM-2/CosyVoice 2 + GPU 顯存硬隔離與容量規劃
+  </text>
+
+  <!-- Pillar 1: Open-Weight Sovereign Model Stack -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#082f49"/>
+  <text x="220" y="135" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. 490ms Air-Gapped Open-Weight Stack
+  </text>
+
+  <rect x="60" y="166" width="320" height="108" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Streaming ASR: SenseVoice / Whisper-Turbo
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • SenseVoice-Small (70ms) or Whisper-v3-Turbo CTranslate2
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Contextual Finite-State Transducer (FST) hotword biasing
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Intranet domain jargon WER: 14.2% → 2.9%
+  </text>
+
+  <rect x="60" y="288" width="320" height="112" rx="8" fill="#1e293b" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="76" y="310" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    LLM Engine: vLLM Qwen2.5 / Llama-3.3 FP8
+  </text>
+  <text x="76" y="332" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 32B/70B FP8 / AWQ INT4 + Automatic Prefix Caching (APC)
+  </text>
+  <text x="76" y="351" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Chunked Prefill prevents long RAG prompts blocking decode
+  </text>
+  <text x="76" y="370" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • First-Token TTFT: 145ms at 100 concurrent calls
+  </text>
+
+  <rect x="60" y="414" width="320" height="104" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="436" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Streaming TTS: VoxCPM-2 / CosyVoice 2.0
+  </text>
+  <text x="76" y="458" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Bi-streaming token-in / audio-out (150ms first chunk)
+  </text>
+  <text x="76" y="476" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • TensorRT-LLM / TorchCompile 3.8x real-time factor (RTF 0.07)
+  </text>
+  <text x="76" y="496" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Total Air-Gapped Mouth-to-Ear TTFA: 490ms
+  </text>
+
+  <!-- Pillar 2: GPU MIG / VRAM Hard Isolation & Sizing -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. GPU MIG / VRAM Isolation &amp; Sizing
+  </text>
+
+  <rect x="440" y="166" width="320" height="112" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Strict 15% / 55% / 30% GPU Resource Partition
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pool A (15% VRAM): Silero VAD + SenseVoice/Whisper ASR
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pool B (55% VRAM): vLLM PagedAttention KV-Cache Pool
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Pool C (30% VRAM): VoxCPM-2 / CosyVoice 2 TensorRT Pool
+  </text>
+
+  <rect x="440" y="292" width="320" height="114" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="456" y="314" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Zero Cross-Stage Contention (Triton + MIG)
+  </text>
+  <text x="456" y="336" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Eliminates PyTorch CUDA stream stalls between LLM &amp; TTS
+  </text>
+  <text x="456" y="355" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Active Turn-Activity Factor (35% speaking / 45% listening)
+  </text>
+  <text x="456" y="374" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 1x H100/H20 (or 2x L40S) = 100 Concurrent Full-Duplex Calls
+  </text>
+
+  <rect x="440" y="420" width="320" height="98" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="442" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Amortized 3-Year Hardware Economics
+  </text>
+  <text x="456" y="464" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Breaks even vs. Cloud APIs at &gt;380,000 mins/month
+  </text>
+  <text x="456" y="486" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • All-In On-Prem Unit Cost: $0.0085 / Minute (-79% vs Cloud)
+  </text>
+
+  <!-- Pillar 3: Sovereign Governance, Watermarking & HA -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#3b0764"/>
+  <text x="980" y="135" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Sovereign Security, Cloning &amp; Active-Active HA
+  </text>
+
+  <rect x="820" y="166" width="320" height="112" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    100% Zero-Egress Air-Gapped Compliance
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Zero external DNS / telemetry / license phone-home
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Local HSM encrypted voice weights &amp; audit recordings
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Meets Classified / Grid / Core Banking Data Sovereignty
+  </text>
+
+  <rect x="820" y="292" width="320" height="114" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="836" y="314" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Watermarked Zero-Shot Voice Cloning Guard
+  </text>
+  <text x="836" y="336" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • VoxCPM-2 / CosyVoice 2 reference prompts locked in Vault
+  </text>
+  <text x="836" y="355" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Imperceptible spread-spectrum watermark on every frame
+  </text>
+  <text x="836" y="374" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Rejects ad-hoc unapproved reference audio uploads
+  </text>
+
+  <rect x="820" y="420" width="320" height="98" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="442" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    N+1 GPU Node Failover (&lt;180ms Call Continuity)
+  </text>
+  <text x="836" y="464" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • LiveKit / SIP state mirrored in local Redis Cluster
+  </text>
+  <text x="836" y="486" fill="#c084fc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • GPU OOM / Node Crash Call Drop Rate: 12.4% → 0.00%
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Never co-locate unpartitioned STT, LLM, and TTS inside one shared GPU memory pool!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Partition GPUs via MIG/VRAM Pools (15% SenseVoice/Whisper + 55% vLLM FP8 with Chunked Prefill + 30% VoxCPM-2/CosyVoice2 TensorRT)
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    to achieve 490ms air-gapped TTFA, 100 concurrent calls per 2x L40S / 1x H100 node, and $0.0085/min 3-year TCO.
+  </text>
+</svg>

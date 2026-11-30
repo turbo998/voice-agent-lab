@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 590 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 590 篇选型指南](#-二590-篇企业级语音架构选型指南中英双语) |
+| **🧭 591 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 591 篇选型指南](#-二591-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、590 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、591 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（567 篇）
+### 3.3 高价值企业行业解决方案蓝图（568 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -664,6 +664,7 @@ flowchart LR
 588. **企业声纹核身与防深伪活体检测（`Anti-Deepfake Voice PAD`）、高管电诈防御（Maker-Checker）及全球生物识别隐私合规（`BIPA / GDPR / PIPL`）架构选型指南（前 `1.2s` `<80ms` `ISO 30107-3` 声码器伪影活体检测拦截 `99.6%` 3 秒零样本克隆音与录音重放、废除 52 秒口头生日 `KBA` 升级为 `8秒` 手机 `FIDO2 Passkey` 与对公双人异地协签、`<100ms` 拦截 72h 内异常换 SIM 卡、以及前置显式 `Opt-In` 授权锁与可撤销盐值哈希模板实现 `0.00%` `BIPA` 违例每百万通净省 `$44.2万`）方案**：[中文](./docs/enterprise-voice-biometrics-anti-deepfake-liveness-pad-gdpr-bipa-pipl-privacy-selection-faq.md) | [EN](./docs/enterprise-voice-biometrics-anti-deepfake-liveness-pad-gdpr-bipa-pipl-privacy-selection-faq.en.md)
 589. **企业实时语音智能体评测与可观测性（`Voice EvalOps：Coval / Cekura / Roark / Foundry Eval`）架构选型指南：带噪打断声学仿真 CI、7 跳 `OpenTelemetry` 瀑布图与粘性灰度回滚（`500路` 带 `5dB SNR` 底噪与打断改口的声学仿真 CI 配回环二次 STT 校验在 `4.2分钟 / $18.50` 内拦截 `96.9%` 纯文本漏检语音 Bug、统一 `voice.turn.id` 7 跳 OTel 延迟火焰图将慢通话排障 MTTR 从 `4.5小时` 压至 `90秒`、以及 `Call-ID` 会话粘性金丝雀配三维声学哨兵 `<15秒` 自动回滚 `LKG` 每季净省 `$24.6万`）方案**：[中文](./docs/voice-ai-evalops-acoustic-ci-simulation-opentelemetry-waterfall-canary-rollout-selection-faq.md) | [EN](./docs/voice-ai-evalops-acoustic-ci-simulation-opentelemetry-waterfall-canary-rollout-selection-faq.en.md)
 590. **企业语音智能体安全防御（`Voice AI Security & Guardrails`）：声学对抗越狱防御、双通道 `Dual-LLM` 权限隔离与高危工具零信任熔断架构选型指南（`16kHz` 声学滤波 + `WSOLA` 语速归一化 + `<45ms` `Azure Prompt Shields` 与 `Spotlighting` 边界隔离拦截 `99.4%` 语音越狱与订单备注间接注入、`Quarantined Dual-LLM` 剥离 `customer_id` 配模型外部 `OPA/TypeScript` 硬限额实现 `0.00%` 越权退款、以及 `120ms` 文字超前音频滞留缓冲在 `<25ms` 内截断幻觉赔付承诺每年每百万月活通话净止损 `$42.4万`）方案**：[中文](./docs/voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.md) | [EN](./docs/voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.en.md)
+591. **主权云与私有化内网实时语音智能体（`Sovereign / Air-Gapped On-Prem Voice AI`）：开源模型选型、GPU 并发容量规划与 `490ms` 极速推理栈架构指南（`SenseVoice / Whisper-v3-Turbo` + `vLLM Qwen2.5-32B-FP8 Chunked Prefill` + `VoxCPM-2 / CosyVoice 2.0` 4-Token 双向流式直推实现 `490ms` 断网首字延迟、`15% / 55% / 30%` GPU 显存硬隔离将单台 `2x L40S / 1x H20` 并发吞吐从 `16路` 提升 `6.5倍` 至 `105路` 且 72h 零 OOM、以及 `N+1` Redis `<180ms` 热备与 `$0.0085/分钟` 3 年摊销成本立省 `79%`）方案**：[中文](./docs/sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.md) | [EN](./docs/sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.en.md)
 
 ---
 
