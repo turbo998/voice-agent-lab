@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg589" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue589" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen589" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple589" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg589)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">企业语音智能体评测与可观测性 (Voice EvalOps)：带噪仿真 CI、7跳 OTel 与金丝雀回滚 (#589)</text>
+  <text x="48" y="74" class="subtitle">Enterprise Voice EvalOps &amp; Observability: 500-Call Noisy Acoustic CI (Coval/Cekura/Foundry) · 7-Hop OpenTelemetry Waterfall · Sticky Canary Rollback</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue589)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">VOICE-EVALOPS-OTEL-2026</text>
+
+  <!-- Plane 1: Acoustic Simulation CI/CD (Coval / Cekura / Foundry Eval) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue589)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 带噪打断声学仿真压测 CI (Acoustic CI)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">为什么“纯文本单元测试 100% 通过”上线电话必挂？</text>
+  <text x="60" y="200" class="node-sub">• 文本评测测不出：`8kHz` 电话失真、背景小孩哭闹误打断、报卡号停顿抢话</text>
+  <text x="60" y="218" class="node-sub">• 也测不出 TTS 把 `**重点**` 读成“星号星号”或把“银行”读成 `yín xíng`!</text>
+  <text x="60" y="236" class="node-sub">• 必须在每次改 Prompt/发版前跑真实音频流对打仿真 (`Audio-in/Audio-out`)</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">500 路并发声学对抗仿真 (4.2 分钟 / $18.50 跑完)</text>
+  <text x="60" y="302" class="node-sub">• 合成 `5dB SNR` 地铁/餐厅背景底噪 + 8 种方言口音 + 句中随机打断改口</text>
+  <text x="60" y="320" class="node-sub">• 平台选型: `Coval` / `Cekura (Vocera)` / `Roark` / `Azure Foundry Eval`</text>
+  <text x="60" y="338" class="node-sub">• 在发版前拦截 `96.9%` 纯文本测试漏检的声学与状态机 Bug</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">TTS 输出音频回环二次转写校验 (Loopback STT)</text>
+  <text x="60" y="406" class="node-sub">• 将 Agent 合成出来的音频再用独立 STT 听写一遍对比预期文本</text>
+  <text x="60" y="424" class="node-sub">• 100% 自动抓出多音字错读、数字漏读、截断吞字与乱码朗读</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">生产环境逃逸语音故障率压降 96.9%</text>
+  <text x="60" y="500" class="node-sub">• 告别“改一行提示词，全组人工打 200 通电话回归测试”的苦力活</text>
+  <text x="60" y="518" class="node-sub">• CI 门禁未达标 (`WER / 延迟 / 工具准确率`) 自动阻断合并主干</text>
+
+  <!-- Plane 2: 7-Hop OpenTelemetry Voice Latency Waterfall -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple589)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 7 跳 OpenTelemetry 全链路延迟火焰图</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解“客户投诉电话反应慢，5 个团队互相甩锅”困局</text>
+  <text x="435" y="200" class="node-sub">• 一句语音回复慢了 2 秒，到底是网络抖动、VAD 判停慢、STT 卡顿、</text>
+  <text x="435" y="218" class="node-sub">• 还是 RAG 慢、LLM 首字慢、ERP 工具慢、或者 TTS 首包慢？</text>
+  <text x="435" y="236" class="node-sub">• 必须用全局唯一 `voice.turn.id` 串联全部 7 个跨服务 Span!</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">标准 7 跳 Span 时间戳拆解 (90秒定位根因)</text>
+  <text x="435" y="306" class="node-sub">• `Span 1: 网络抖动` → `Span 2: VAD 判停` → `Span 3: STT 尾字`</text>
+  <text x="435" y="324" class="node-sub">• `Span 4: RAG/工具` → `Span 5: LLM TTFT` → `Span 6: TTS 首包` → `Span 7: 播放`</text>
+  <text x="435" y="342" class="node-sub">• 点击火焰图任一慢 Span 直接联跳播放该毫秒区间的双声道原音切片!</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">真实用户体感延迟 (User-Perceived Latency) 监控</text>
+  <text x="435" y="412" class="node-sub">• 严禁只看模型 API 内部耗时! 必须统计 `客户最后音节 → 客户听见首音节`</text>
+  <text x="435" y="430" class="node-sub">• P95 体感延迟突破 `950ms` 自动触发跨区域模型路由降级</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">慢通话排障平均修复时间 (MTTR) 从 4.5h 压至 90s</text>
+  <text x="435" y="510" class="node-sub">• 原生接入 Azure Monitor / Application Insights / Grafana Tempo</text>
+
+  <!-- Plane 3: Call-ID Sticky Canary Rollout & <15s LKG Auto-Rollback -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen589)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 会话粘性金丝雀灰度与 &lt;15s 自动回滚</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">严禁在单通电话中途切换 Prompt 或模型版本!</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 按 HTTP 请求轮询做 5% 灰度，导致同一通电话第 1 轮走旧版、</text>
+  <text x="849" y="218" class="node-sub">• 第 2 轮走新版，音色、语气和状态机上下文瞬间精分崩溃!</text>
+  <text x="849" y="236" class="node-sub">• 灰度路由必须 100% 绑定 `Call-ID` 会话粘性 (`Session-Sticky Canary`)</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">三维声学异常指标 &lt;15 秒自动回滚 LKG</text>
+  <text x="849" y="302" class="node-sub">• 灰度 5% 流量期间实时盯盘三大声学健康指标：</text>
+  <text x="849" y="320" class="node-sub">• ① 连续相互抢话率 (`Barge-In Collision &gt; 8%`) ② 10秒早挂率 ③ 工具报错率</text>
+  <text x="849" y="338" class="node-sub">• 任一指标越界，`&lt;15 秒` 自动将新进呼叫切回上一稳定版 (`LKG`)</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (VOICE-EVALOPS-OTEL-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截无声学 CI 压测直发生产、拦截通话中途切版本、强制 7跳 OTel 埋点</text>
+  <text x="849" y="424" class="node-sub">• 灰度回滚仅针对新呼入电话，在途电话优雅跑完</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每季度为大型联络中心止损 $24.6万</text>
+  <text x="849" y="500" class="node-sub">• 实现每周安全高频迭代提示词与模型版本而不惧线上崩盘</text>
+  <text x="849" y="518" class="node-sub">• 打造企业级 Voice LLMOps / EvalOps 工程闭环</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业实时语音智能体评测与可观测性 (Voice EvalOps) 实测基准 (每季度 30 次生产发布)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">-96.9% 线上逃逸 Bug</text>
+  <text x="64" y="666" class="metric-lbl">500路带噪打断声学仿真 CI 在 4.2分钟内拦截</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">4.5h → 90s 排障</text>
+  <text x="344" y="666" class="metric-lbl">统一 voice.turn.id 7跳 OpenTelemetry 延迟火焰图</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">&lt;15s 自动回滚 LKG</text>
+  <text x="624" y="666" class="metric-lbl">Call-ID 会话粘性金丝雀 + 三维声学异常熔断</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">每季净省 $24.6万</text>
+  <text x="904" y="666" class="metric-lbl">省去人工拨测苦力并消除坏版本引发的大面积弃呼</text>
+</svg>

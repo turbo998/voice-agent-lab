@@ -16435,6 +16435,36 @@ export function evaluateVoiceBiometricsPrivacyPad2026Guard(input: {
   };
 }
 
+export interface VoiceEvalopsOtelCanary2026Evaluation {
+  policyCode: "VOICE-EVALOPS-OTEL-CANARY-2026-01";
+  sessionStickyCanaryAnd7HopOtelReleaseAuthorized: boolean;
+  unsimulatedDeployOrMidCallVersionFlipOrSpokenMarkdownBlocked: boolean;
+  sub15sLkgAutoRollbackOrLoopbackSttGateTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice EvalOps & Observability (500-Call Noisy Acoustic Simulation CI with Loopback STT Verification, Unified voice.turn.id 7-Hop OpenTelemetry Waterfall & Call-ID Sticky Canary with <15s LKG Auto-Rollback) Guard (`VOICE-EVALOPS-OTEL-CANARY-2026-01`).
+ */
+export function evaluateVoiceEvalopsOtelCanary2026Guard(input: {
+  noisy500CallAcousticCiAndLoopbackSttPassed: boolean;
+  callIdSessionStickyCanaryAnd7HopOtelSpansActive: boolean;
+  doubleTalkCollisionOver8PctOrP95M2eLatencyBreached: boolean;
+}): VoiceEvalopsOtelCanary2026Evaluation {
+  return {
+    policyCode: "VOICE-EVALOPS-OTEL-CANARY-2026-01",
+    sessionStickyCanaryAnd7HopOtelReleaseAuthorized:
+      input.noisy500CallAcousticCiAndLoopbackSttPassed &&
+      input.callIdSessionStickyCanaryAnd7HopOtelSpansActive &&
+      !input.doubleTalkCollisionOver8PctOrP95M2eLatencyBreached,
+    unsimulatedDeployOrMidCallVersionFlipOrSpokenMarkdownBlocked:
+      !input.noisy500CallAcousticCiAndLoopbackSttPassed ||
+      !input.callIdSessionStickyCanaryAnd7HopOtelSpansActive ||
+      input.doubleTalkCollisionOver8PctOrP95M2eLatencyBreached,
+    sub15sLkgAutoRollbackOrLoopbackSttGateTriggered:
+      input.doubleTalkCollisionOver8PctOrP95M2eLatencyBreached,
+  };
+}
+
 
 
 
