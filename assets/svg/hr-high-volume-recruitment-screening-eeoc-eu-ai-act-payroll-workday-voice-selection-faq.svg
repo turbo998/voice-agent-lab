@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg605" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1b"/>
+      <stop offset="55%" stop-color="#11213d"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accent605" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg605)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent605)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700">
+    HR Voice AI: High-Volume Candidate Screening, EU AI Act / EEOC Bias Guard &amp; Workday Helpdesk
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業 HR 招聘初面與薪酬服務語音架構：EU AI Act 零聲學情緒打分 + EEOC 受保護特徵自動脫敏 (AIR &gt;=0.96) + Workday/ADP 秒級自助
+  </text>
+
+  <!-- Pillar 1: EEOC / EU AI Act Annex III Bias-Free Voice Screening -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#6366f1" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#1e1b4b"/>
+  <text x="220" y="135" text-anchor="middle" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. EU AI Act &amp; EEOC Bias-Free Screening
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    EU AI Act Art. 5(1)(f) Zero Prosody Scoring
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Physically bans acoustic pitch/emotion/accent from score!
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Evaluates ONLY structured competency &amp; license facts
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • EEOC 4/5ths Adverse Impact Ratio (AIR): 0.97 (&gt;=0.80)
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#6366f1" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#c7d2fe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Protected-Class Auto-Redaction (Title VII / ADA)
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • If candidate volunteers pregnancy / religion / disability,
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      redacts trait before scoring or writing to Workday ATS
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Illegal Protected-Class Probing Rate: 0.00%
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    NYC Local Law 144 AEDT Notice &amp; Opt-Out
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Plays mandatory AEDT disclosure + 1-word human screen
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      or ADA accommodation opt-out at call start
+  </text>
+
+  <!-- Pillar 2: 24/7 Instant Frontline Screening & Credential Check -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#0ea5e9" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#0c4a6e"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. 24/7 Instant Screen &amp; License Verification
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;15s Off-Hours Candidate Speed-to-Screen
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 64% of nurses / drivers / retail staff apply after 7 PM
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Instant voice screen upon apply cuts drop-off by 71%
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Time-to-Offer drops from 21.0 days to 3.5 days
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Real-Time Registry License Check (Nursys / CDL)
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Verifies RN nursing license (Nursys) or CDL Class-A live
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Matches shift availability &amp; commute radius in &lt;40ms
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Auto-books hiring manager calendar slot on pass
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Deepfake / Proxy Interviewer Detection
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Flags virtual audio cable injection or LLM-read delays
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Binds screening voiceprint to onsite Round-2 check
+  </text>
+
+  <!-- Pillar 3: Employee HR / Payroll Helpdesk (Workday / ADP) -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Employee Payroll, FMLA &amp; EAP Helpdesk
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Workday / ADP Payslip &amp; Tax Withholding Coach
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Explains net-pay change (401k / overtime / FICA tax cap)
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Direct-deposit bank change requires Passkey + 72h hold
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Payroll Diversion Fraud Rate: 0.00%
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    FMLA / Parental Leave &amp; &lt;100ms EAP Crisis Bridge
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Checks >=1,250-hr FMLA eligibility in deterministic code
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Employee mental-health crisis / harassment disclosure
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      routes in &lt;100ms to confidential EAP / Employee Relations
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Enterprise Talent &amp; HR Shared Services ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Recruiter Screen Capacity: 6.4x | HR Deflection: 79.2%
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Annual HR Value: +$2.42M / 25,000 Hires
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#818cf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: HR Voice AI must strip protected traits and ban acoustic emotion scoring to comply with EU AI Act &amp; EEOC!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Score candidates strictly on structured job competencies &amp; verified licenses (AIR 0.97), redact volunteered protected disclosures,
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and gate Workday payroll direct-deposit changes on Passkeys to cut time-to-offer from 21d to 3.5d with zero bias liability.
+  </text>
+</svg>

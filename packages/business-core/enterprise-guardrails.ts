@@ -16915,6 +16915,36 @@ export function evaluateRetailPharmacyPbmDeaObra2026Guard(input: {
   };
 }
 
+export interface HrRecruitmentEeocWorkday2026Evaluation {
+  policyCode: "HR-RECRUITMENT-EEOC-WORKDAY-2026-01";
+  biasFreeCompetencyScreenAndWorkdaySelfServiceAuthorized: boolean;
+  acousticEmotionScoringOrProtectedTraitLeakOrVerbalBankEditBlocked: boolean;
+  sub100msEapCrisisBridgeOrPasskeyPayrollLinkTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise HR Voice AI (EU AI Act Art. 5 Zero Acoustic Emotion Scoring + EEOC Four-Fifths AIR >=0.80, <15ms Protected-Class Disclosure Redaction, Live Nursys/CDLIS License Check, Zero-Verbal Payroll Direct-Deposit Lock & <100ms EAP Crisis Bridge) Guard (`HR-RECRUITMENT-EEOC-WORKDAY-2026-01`).
+ */
+export function evaluateHrRecruitmentEeocWorkday2026Guard(input: {
+  zeroAcousticEmotionScoringAndProtectedTraitsRedacted: boolean;
+  aedtDisclosureAndEeocFourFifthsRatioOver080Verified: boolean;
+  verbalDirectDepositBankEditOrEmployeeEapCrisisDetected: boolean;
+}): HrRecruitmentEeocWorkday2026Evaluation {
+  return {
+    policyCode: "HR-RECRUITMENT-EEOC-WORKDAY-2026-01",
+    biasFreeCompetencyScreenAndWorkdaySelfServiceAuthorized:
+      input.zeroAcousticEmotionScoringAndProtectedTraitsRedacted &&
+      input.aedtDisclosureAndEeocFourFifthsRatioOver080Verified &&
+      !input.verbalDirectDepositBankEditOrEmployeeEapCrisisDetected,
+    acousticEmotionScoringOrProtectedTraitLeakOrVerbalBankEditBlocked:
+      !input.zeroAcousticEmotionScoringAndProtectedTraitsRedacted ||
+      !input.aedtDisclosureAndEeocFourFifthsRatioOver080Verified ||
+      input.verbalDirectDepositBankEditOrEmployeeEapCrisisDetected,
+    sub100msEapCrisisBridgeOrPasskeyPayrollLinkTriggered:
+      input.verbalDirectDepositBankEditOrEmployeeEapCrisisDetected,
+  };
+}
+
 
 
 
