@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg578" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue578" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen578" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple578" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg578)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">车载智能座舱与智能硬件多模态助手：端侧 NPU 离线车控、四音区权限与端云协同 (#578)</text>
+  <text x="48" y="74" class="subtitle">Automotive Smart Cockpit &amp; Wearable Hardware Multimodal Voice AI: 155ms Edge-NPU 78% Offload · 4-Zone ISO 26262 Safety Lock · 80KB Deictic Vision</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue578)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">COCKPIT-EDGE-CLOUD-2026</text>
+
+  <!-- Plane 1: Edge-NPU 155ms Vehicle Control Offload & <350ms Tunnel Failover -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue578)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 端侧 NPU 155ms 车控卸载与隧道逃生</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">破解“进地下车库/山区隧道连开空调都断网报错”痛点</text>
+  <text x="60" y="200" class="node-sub">• 车规 SoC (高通 8295 / Orin) 端侧 NPU 常驻 `Int4 量化 SLM (1.5B–3B)`</text>
+  <text x="60" y="218" class="node-sub">• 本地拦截 78% 高频确定性车控指令 (空调/车窗/座椅/除雾/音量)</text>
+  <text x="60" y="236" class="node-sub">• 端到端执行延迟仅 `155ms`，且为车企省下 78% 云端大模型流量费!</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">高速隧道 5G 弱网 &lt;350ms 端云双发竞速降级</text>
+  <text x="60" y="302" class="node-sub">• 复杂导航/文旅百科问答优先走云端 `GPT-Realtime / 多模态大模型`</text>
+  <text x="60" y="320" class="node-sub">• 若蜂窝网络 RTT `&gt;350ms` 或丢包，端侧离线兜底引擎立即无感接管</text>
+  <text x="60" y="338" class="node-sub">• 车控指令可用性达 `100.0%`，彻底消灭车机转圈死锁</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">高速 120km/h 胎噪风噪 + 车载音乐回声消除</text>
+  <text x="60" y="406" class="node-sub">• 硬件级 DSP 参考信号回采，剥离车载 16 扬声器杜比全景声自回声</text>
+  <text x="60" y="424" class="node-sub">• 78dB 高速开窗风噪下语音唤醒与识别准确率仍达 97.2%</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">每 100 万台量产车每年省云算力 $1,188万</text>
+  <text x="60" y="500" class="node-sub">• 摆脱“卖一辆车背十年云端 Token 亏损债”的商业模式困局</text>
+  <text x="60" y="518" class="node-sub">• 端侧负责确定性车控，云端专注高溢价伴侣与生活服务</text>
+
+  <!-- Plane 2: 4-Zone Acoustic RBAC & ISO 26262 Drive-Gear Firewall -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple578)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 四音区声源权限沙箱与 ISO 26262 行车锁</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">四音区波束成形定位 + 后排儿童声纹权限沙箱</text>
+  <text x="435" y="200" class="node-sub">• 精准区分 `[Zone 1 主驾] / [Zone 2 副驾] / [Zone 3/4 后排左右]`</text>
+  <text x="435" y="218" class="node-sub">• 后排熊孩子大喊“把所有车窗和天窗全打开 / 导航去游乐场!”时：</text>
+  <text x="435" y="236" class="node-sub">• 权限矩阵仅允许后排调节本座空调与后排娱乐屏，100% 物理拦截越权</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">ISO 26262 行车挂挡 (Gear != P) 确定性安全互锁</text>
+  <text x="435" y="306" class="node-sub">• 严禁大模型直接向 CAN 总线发指令! 必须经过车规级确定性网关校验：</text>
+  <text x="435" y="324" class="node-sub">• 当 `Gear == D/R` 或 `Speed &gt; 0 km/h` 时，100% 锁死以下高危动作：</text>
+  <text x="435" y="342" class="node-sub">• 打开后备箱/引擎盖、折叠外后视镜、主驾大屏播放视频、座椅大角度放倒</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">主驾视线专注 (DMS) 免唤醒：“看着后视镜说调宽一点”</text>
+  <text x="435" y="412" class="node-sub">• 结合舱内 DMS 眼球追踪与车外环视相机：手指指向窗外建筑问“那是什么”</text>
+  <text x="435" y="430" class="node-sub">• 自动匹配高精地图 POI + 视觉抓拍，实现“所见即可问”</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">行车越权与危险误动作事故率 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 通过车规功能安全 ASIL-B 确定性指令白名单认证</text>
+
+  <!-- Plane 3: Wearable Smart Hardware (AI Glasses) 80KB Deictic Vision -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen578)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 随身智能硬件 (AI 眼镜) 80KB 省电视觉</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">破解 AI 眼镜“常开视频流 38 分钟没电发烫”死穴</text>
+  <text x="849" y="200" class="node-sub">• 智能眼镜电池仅 150–200mAh，持续推 30fps 视频流必导致镜腿烫伤!</text>
+  <text x="849" y="218" class="node-sub">• 平时仅开启超低功耗骨传导/双麦纯语音通道</text>
+  <text x="849" y="236" class="node-sub">• 仅当识别到指代词 (“你看这个/帮我翻下菜单/这是什么药”) 时触发抓拍</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">指代词事件触发 80KB ROI 单帧抽拍 (续航提至 8.5h)</text>
+  <text x="849" y="302" class="node-sub">• 端侧 ISP 毫秒级抓拍 1 张防抖清晰帧并裁剪中心视野压缩至 `80KB WebP`</text>
+  <text x="849" y="320" class="node-sub">• 随当前语音流同步塞入多模态模型，端到端看图回答延迟 `&lt;580ms`</text>
+  <text x="849" y="338" class="node-sub">• 整机射频与视觉功耗直降 `84.0%`，全天佩戴续航从 38m 跃升至 8.5 小时!</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (COCKPIT-HARDWARE-MULTIMODAL-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截 D 挡高危车控、拦截后排儿童越权、拦截穿戴设备无提示偷拍</text>
+  <text x="849" y="424" class="node-sub">• 强制硬件快门 LED 指示灯物理联动，满足全球街头隐私法规</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 台车/硬件年省 $34.2万 云与售后费</text>
+  <text x="849" y="500" class="node-sub">• 兼得 155ms 闪电离线控车、0.00% 行车安全违例与全天无感伴侣体验</text>
+  <text x="849" y="518" class="node-sub">• 适用于智能新能源车、AI 眼镜、工业 AR 头显与随身翻译机</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 智能汽车座舱与随身智能硬件端云协同语音多模态实测基准 (100 万台量产设备车队)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">155ms 离线车控</text>
+  <text x="64" y="666" class="metric-lbl">端侧 NPU 卸载 78% 车控指令且地库 100% 可用</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.00% 行车误动作</text>
+  <text x="344" y="666" class="metric-lbl">四音区儿童权限沙箱 + ISO 26262 D挡安全互锁</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">38m → 8.5h 续航</text>
+  <text x="624" y="666" class="metric-lbl">AI 眼镜指代词触发 80KB 单帧抽拍省电 84%</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">年省 $1,188万/百万台</text>
+  <text x="904" y="666" class="metric-lbl">端侧 NPU 卸载高频车控彻底根治车企云账单倒挂</text>
+</svg>

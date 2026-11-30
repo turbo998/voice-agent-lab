@@ -16105,6 +16105,36 @@ export function evaluateVoiceAvatarShoppingConcierge2026Guard(input: {
   };
 }
 
+export interface CockpitHardwareMultimodal2026Evaluation {
+  policyCode: "COCKPIT-HARDWARE-MULTIMODAL-2026-01";
+  edgeNpuVehicleControlAndDeictic80kbVisionAuthorized: boolean;
+  inMotionHazardousCanActuationOrRearChildOverrideOrSilentCaptureBlocked: boolean;
+  sub350msTunnelEdgeFallbackOrHardwarePrivacyLedTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Smart Cockpit & Wearable Smart Hardware Multimodal Voice AI (155ms Edge-NPU 78% Offload, 4-Zone Child RBAC Sandbox, ISO 26262 Non-Park Gear Interlock & 80KB Deictic Single-Frame Burst with Privacy LED) Guard (`COCKPIT-HARDWARE-MULTIMODAL-2026-01`).
+ */
+export function evaluateCockpitHardwareMultimodal2026Guard(input: {
+  fourZoneRbacVerifiedAndIso26262ParkGearInterlockPassed: boolean;
+  deictic80kbSingleFrameAndHardwarePrivacyLedCoupled: boolean;
+  tunnelCellularRttOver350msOrInMotionHazardRequested: boolean;
+}): CockpitHardwareMultimodal2026Evaluation {
+  return {
+    policyCode: "COCKPIT-HARDWARE-MULTIMODAL-2026-01",
+    edgeNpuVehicleControlAndDeictic80kbVisionAuthorized:
+      input.fourZoneRbacVerifiedAndIso26262ParkGearInterlockPassed &&
+      input.deictic80kbSingleFrameAndHardwarePrivacyLedCoupled &&
+      !input.tunnelCellularRttOver350msOrInMotionHazardRequested,
+    inMotionHazardousCanActuationOrRearChildOverrideOrSilentCaptureBlocked:
+      !input.fourZoneRbacVerifiedAndIso26262ParkGearInterlockPassed ||
+      !input.deictic80kbSingleFrameAndHardwarePrivacyLedCoupled ||
+      input.tunnelCellularRttOver350msOrInMotionHazardRequested,
+    sub350msTunnelEdgeFallbackOrHardwarePrivacyLedTriggered:
+      input.tunnelCellularRttOver350msOrInMotionHazardRequested,
+  };
+}
+
 
 
 
