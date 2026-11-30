@@ -16195,6 +16195,36 @@ export function evaluateMultichannelVoiceIngress2026Guard(input: {
   };
 }
 
+export interface RegulatedBfsiHealthHybrid2026Evaluation {
+  policyCode: "REGULATED-BFSI-HEALTH-HYBRID-2026-01";
+  lockedSsmlDisclosureAndActiveRxDosageReadbackAuthorized: boolean;
+  adLibbedDisclosureOrEstoppelPromiseOrUnspokenExamFabricationBlocked: boolean;
+  sub100msClinicalRedFlagBridgeOr20sCheckpointReplayTriggered: boolean;
+}
+
+/**
+ * Deterministic Financial & Healthcare Regulated Voice AI (Wealth R1-R5 Suitability + SHA-256 Locked SSML 20s Checkpoints, Insurance Anti-Estoppel Non-Waiver Script, <100ms Clinical Red-Flag Pre-Emption & Active-Rx LASA Lock) Guard (`REGULATED-BFSI-HEALTH-HYBRID-2026-01`).
+ */
+export function evaluateRegulatedBfsiHealthHybrid2026Guard(input: {
+  r1ToR5SuitabilityAndSha256LockedSsmlCheckpointVerified: boolean;
+  antiEstoppelNonWaiverAndActiveRxZeroFabricationLocked: boolean;
+  acuteClinicalRedFlagOrInterruptedClauseCheckpointDetected: boolean;
+}): RegulatedBfsiHealthHybrid2026Evaluation {
+  return {
+    policyCode: "REGULATED-BFSI-HEALTH-HYBRID-2026-01",
+    lockedSsmlDisclosureAndActiveRxDosageReadbackAuthorized:
+      input.r1ToR5SuitabilityAndSha256LockedSsmlCheckpointVerified &&
+      input.antiEstoppelNonWaiverAndActiveRxZeroFabricationLocked &&
+      !input.acuteClinicalRedFlagOrInterruptedClauseCheckpointDetected,
+    adLibbedDisclosureOrEstoppelPromiseOrUnspokenExamFabricationBlocked:
+      !input.r1ToR5SuitabilityAndSha256LockedSsmlCheckpointVerified ||
+      !input.antiEstoppelNonWaiverAndActiveRxZeroFabricationLocked ||
+      input.acuteClinicalRedFlagOrInterruptedClauseCheckpointDetected,
+    sub100msClinicalRedFlagBridgeOr20sCheckpointReplayTriggered:
+      input.acuteClinicalRedFlagOrInterruptedClauseCheckpointDetected,
+  };
+}
+
 
 
 

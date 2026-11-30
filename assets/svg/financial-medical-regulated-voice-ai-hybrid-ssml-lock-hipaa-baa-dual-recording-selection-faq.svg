@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg581" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue581" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen581" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple581" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg581)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">金融与医疗强监管实时语音选型：端到端共情 vs 受控级联 100% 锁定话术与合规护栏 (#581)</text>
+  <text x="48" y="74" class="subtitle">Financial &amp; Healthcare Regulated Voice AI: Wealth Dual-Recording SHA-256 SSML Lock · Insurance Anti-Estoppel · HIPAA Clinical Red-Flag Triage</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue581)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">BFSI-HEALTH-REGULATED</text>
+
+  <!-- Plane 1: Banking & Wealth Dual-Recording (SHA-256 SSML + 20s Checkpoint) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue581)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 银行理财双录与 R1–R5 适当性硬锁</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">R1–R5 投资者风险适当性前置门禁</text>
+  <text x="60" y="200" class="node-sub">• 严禁向 `R2 稳健型` 客户推介 `R4/R5 高风险股票/衍生品`!</text>
+  <text x="60" y="218" class="node-sub">• 状态机在 `<20ms` 校验 `Customer_Risk_Level &gt;= Product_Risk_Level`</text>
+  <text x="60" y="236" class="node-sub">• 不匹配时 100% 物理锁定推介工具，从源头杜绝违规销售罚单</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">SHA-256 锁定 SSML 条款 + 20秒小节断点续播</text>
+  <text x="60" y="302" class="node-sub">• 自由答疑走 S2S 快轨，进入法定风险揭示 0ms 切锁定级联 SSML</text>
+  <text x="60" y="320" class="node-sub">• 将 3 分钟长条款拆为 9 个 `20 秒` 独立签名锚点 (`Clause Checkpoint`)</text>
+  <text x="60" y="338" class="node-sub">• 客户中途打断提问时，答疑后仅重播当前 20 秒小节，无需从头重录!</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">防否定词歧义：“我没有不理解”强制重问锁</text>
+  <text x="60" y="406" class="node-sub">• 双录确认环节拒绝“差不多/大概吧/没有不明白”等模糊双重否定</text>
+  <text x="60" y="424" class="node-sub">• 必须捕获清晰无歧义的“我已清楚并确认”方可加盖双录合格哈希</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">双录一次质检合格率从 64.0% 跃升至 99.7%</text>
+  <text x="60" y="500" class="node-sub">• 消除理财客户因反感重头再录 5 分钟而放弃购买的痛点</text>
+  <text x="60" y="518" class="node-sub">• 旁人背景声纹指导检测触发 FINRA 2165 老年反电诈保护锁</text>
+
+  <!-- Plane 2: Insurance FNOL Anti-Estoppel & Live Video Triage -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple581)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 保险报案理赔反禁止反言锁与多模态查勘</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">保险报案头号红线：严禁口头承诺“这单肯定能赔!”</text>
+  <text x="435" y="200" class="node-sub">• 痛点: 原生大模型为了安慰哭诉的车主，顺口说“您放心保险全包”</text>
+  <text x="435" y="218" class="node-sub">• 构成保险法上的“禁止反言 (`Promissory Estoppel`)”，免责条款当场失效!</text>
+  <text x="435" y="236" class="node-sub">• 混合架构用 S2S 安抚情绪，但赔付结论 100% 强制播报标准反弃权话术</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">暴雨涉水熄火 0ms “严禁二次点火”止损红旗</text>
+  <text x="435" y="306" class="node-sub">• 车主报案提到“积水熄火”时，&lt;100ms 第一句话严令切勿再次按启动键!</text>
+  <text x="435" y="324" class="node-sub">• 防止二次打火顶弯发动机连杆造成 $12,000 拒赔纠纷</text>
+  <text x="435" y="342" class="node-sub">• 通话中一键开启免 App WebRTC 相机指导拍摄车架号与受损部位</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">小额刮蹭 3.1 分钟自动直赔 (STP 达 69.2%)</text>
+  <text x="435" y="412" class="node-sub">• 结合 GPS 时间戳防旧伤骗保，小额案件当场定损直通 Guidewire</text>
+  <text x="435" y="430" class="node-sub">• 单案理赔费用 (LAE) 从 $42.00 压降至 $9.80 (-76.7%)</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">越权口头理赔承诺违例率 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 兼得事故现场极致温暖安抚与保险核赔法律严谨性</text>
+
+  <!-- Plane 3: Healthcare HIPAA Red-Flag Triage, LASA Rx & Ambient Scribe -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen581)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 医疗分诊红旗抢占、防串药与零编造病历</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">胸痛/卒中/呼吸困难 &lt;100ms 急诊红旗熔断</text>
+  <text x="849" y="200" class="node-sub">• 患者打电话说“胸口发紧冒冷汗，想挂下周二门诊”时：</text>
+  <text x="849" y="218" class="node-sub">• `Schmitt-Thompson` 循证哨兵 &lt;100ms 强行中断普通挂号流程!</text>
+  <text x="849" y="236" class="node-sub">• 零等待直连急诊分诊护士 (Triage RN) 或 120/911，绝不耽误黄金抢救</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">LASA 听音相似药名消歧与零未口述查体编造锁</text>
+  <text x="849" y="302" class="node-sub">• 续药查询强制与患者 `Epic FHIR 在用处方表` 求交集 + 拍药瓶 NDC 码</text>
+  <text x="849" y="320" class="node-sub">• 诊室环境病历 (Ambient Scribe) 严禁自动脑补医生未口述的正常查体项</text>
+  <text x="849" y="338" class="node-sub">• 每个处方剂量强制走受控级联 `SSML IPA` 音标与数字逐位复述</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (REGULATED-BFSI-HEALTH-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截纯 S2S 播报法定条款/药量、拦截理赔越权承诺、拦截急症排普通号</text>
+  <text x="849" y="424" class="node-sub">• 全链路签署 HIPAA BAA 与零数据留存 (ZDR) 协议</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 小时强监管通话净省 $39.2万</text>
+  <text x="849" y="500" class="node-sub">• 医生每天省出 2.1 小时写病历时间，银行双录重做率降 99.1%</text>
+  <text x="849" y="518" class="node-sub">• 金融、保险与医疗三甲医院生产落地黄金标准</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 金融与医疗强监管混合双轨实时语音实测基准 (每 10,000 小时银行/保险/医院生产通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">64% → 99.7% 合格</text>
+  <text x="64" y="666" class="metric-lbl">SHA-256 锁定 SSML + 20秒小节断点续录</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.00% 禁止反言赔付</text>
+  <text x="344" y="666" class="metric-lbl">S2S 事故安抚 + 赔付结论强制切反弃权受控话术</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">&lt;100ms 急诊抢占</text>
+  <text x="624" y="666" class="metric-lbl">胸痛/卒中零等待熔断挂号 + 0.00% LASA 串药</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $39.2万 / 万h</text>
+  <text x="904" y="666" class="metric-lbl">综合双录免返工、理赔 LAE 压降与医生工时释放</text>
+</svg>

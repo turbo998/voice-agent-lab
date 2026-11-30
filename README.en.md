@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 580 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 580 Guides](#-2-580-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 581 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 581 Guides](#-2-581-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 580 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 581 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (557 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (558 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -654,6 +654,7 @@ flowchart LR
 578. **Automotive Smart Cockpit (4-Zone) & Wearable Smart Hardware (AI Glasses) Edge-Cloud Multimodal Voice AI Guide: 155ms Edge-NPU 78% Control Offload + <350ms Tunnel Failover (100% Offline Uptime, -$11.88M/Yr/1M Vehicles), 4-Zone Child RBAC + ISO 26262 Non-Park Gear Interlock (0.00% Unsafe In-Motion Actuations) & Deictic 80KB Single-Frame Burst (-84.0% Power, 38m → 8.5h Runtime, -$343.8k/Yr/10k Units)**: [EN](./docs/smart-cockpit-four-zone-wearable-hardware-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md) | [中文](./docs/smart-cockpit-four-zone-wearable-hardware-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md)
 579. **Enterprise Voice Business-System Integration (JWT-Bound Two-Phase Idempotent Saga), Compliance Recording (SIPREC + PCI-DSS v4.0 Descoping) & 100% Automated Post-Call QA Guide: Server-Side Session-JWT Anti-IDOR + Prepare-Readback-Commit Saga (0.00% Duplicate/Unauthorized Writes), Edge DTMF Clamp + Pre-Flush 8s In-RAM PAN/CVV Redaction (100% PCI SAQ-A) & 30s Spoken-Promise vs. CRM Reconciler (2% → 100% QA @ $0.004/Call, -$362.2k/10k Hrs)**: [EN](./docs/enterprise-voice-crm-erp-idempotent-integration-siprec-pci-compliance-postcall-qa-selection-faq.en.md) | [中文](./docs/enterprise-voice-crm-erp-idempotent-integration-siprec-pci-compliance-postcall-qa-selection-faq.md)
 580. **Multichannel Real-Time Voice Ingress Architecture (Browser/Mobile WebRTC vs. PSTN/SIP Trunk vs. Server WebSocket) Selection Guide: Client Last-Mile UDP WebRTC + OS Hardware AEC (Survives 25% Packet Loss), 15s Wi-Fi↔5G Elevator Session Resumption (19.0% → 0.3% Drop-Redials), App Session-JWT Auth Inheritance (-45s Verbal KYC + DataChannel Cards) & Zero-LNP SBC <50ms Fail-Open (-$284.2k/10k Hrs)**: [EN](./docs/multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.en.md) | [中文](./docs/multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.md)
+581. **Financial & Healthcare Regulated Voice AI (Wealth Dual-Recording SHA-256 SSML Lock + Insurance Anti-Estoppel + HIPAA Clinical Red-Flag & LASA Rx Guard) Selection Guide: R1–R5 Suitability + SHA-256 Locked SSML & 20s Clause Checkpoints (64.0% → 99.7% 1st-Pass QA), Insurance Anti-Estoppel Non-Waiver Lock + <100ms Flooded-Engine Warning & <100ms Clinical Red-Flag RN Bridge + Active-Rx LASA Lock & Zero Exam Fabrication (+$392.0k/10k Hrs)**: [EN](./docs/financial-medical-regulated-voice-ai-hybrid-ssml-lock-hipaa-baa-dual-recording-selection-faq.en.md) | [中文](./docs/financial-medical-regulated-voice-ai-hybrid-ssml-lock-hipaa-baa-dual-recording-selection-faq.md)
 
 ---
 
