@@ -16735,6 +16735,36 @@ export function evaluateItServicedeskZeroTrustHeal2026Guard(input: {
   };
 }
 
+export interface LogisticsFreightEldVoice2026Evaluation {
+  policyCode: "LOGISTICS-FREIGHT-ELD-VOICE-2026-01";
+  fmcsaVerifiedRateBookingAndHandsFreeEldUpdateAuthorized: boolean;
+  unmatchedCarrierAniOrOverCeilingRateOrMovingVisualLinkBlocked: boolean;
+  onFileEmailRateConOrReeferTempAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Supply Chain, Freight Brokerage & Last-Mile Voice AI (<60ms FMCSA/Highway Authority + ANI Match + Cargo Insurance Gate, Pre-RateCon Address Masking, Deterministic DAT/SONAR Rate-Band FSM & FMCSA 49 CFR 392.82 >5mph ELD Hands-Free Lock) Guard (`LOGISTICS-FREIGHT-ELD-VOICE-2026-01`).
+ */
+export function evaluateLogisticsFreightEldVoice2026Guard(input: {
+  fmcsaActiveAuthorityAndRegisteredAniAndCargoInsuranceVerified: boolean;
+  bidWithinDeterministicDatCeilingAndAddressMaskedPreSign: boolean;
+  eldSpeedOver5mphVisualLinkOrUnverifiedEmailRateConAttempted: boolean;
+}): LogisticsFreightEldVoice2026Evaluation {
+  return {
+    policyCode: "LOGISTICS-FREIGHT-ELD-VOICE-2026-01",
+    fmcsaVerifiedRateBookingAndHandsFreeEldUpdateAuthorized:
+      input.fmcsaActiveAuthorityAndRegisteredAniAndCargoInsuranceVerified &&
+      input.bidWithinDeterministicDatCeilingAndAddressMaskedPreSign &&
+      !input.eldSpeedOver5mphVisualLinkOrUnverifiedEmailRateConAttempted,
+    unmatchedCarrierAniOrOverCeilingRateOrMovingVisualLinkBlocked:
+      !input.fmcsaActiveAuthorityAndRegisteredAniAndCargoInsuranceVerified ||
+      !input.bidWithinDeterministicDatCeilingAndAddressMaskedPreSign ||
+      input.eldSpeedOver5mphVisualLinkOrUnverifiedEmailRateConAttempted,
+    onFileEmailRateConOrReeferTempAlertTriggered:
+      input.eldSpeedOver5mphVisualLinkOrUnverifiedEmailRateConAttempted,
+  };
+}
+
 
 
 
