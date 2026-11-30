@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **592 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **593 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (592 Bilingual Guides)
+## 3. Solution Architect Selection Guides (593 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (569 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (570 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -636,3 +636,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 590. **Enterprise Voice AI Security & Guardrails (Acoustic Jailbreak Pre-Filter + `<45ms` Azure Prompt Shields + Quarantined Dual-LLM Tool Broker + `120ms` Audio Holdback Breaker) Selection Guide: `16kHz` Ultrasonic Filter + `WSOLA` Speed Normalization + `Spotlighting` (99.4% Jailbreak Block), Session-JWT Identity Injection + External OPA/TS Refund Caps (`0.00%` Unauthorized Tools) & `120ms` Text-Ahead Audio Truncation (-$423.8k/Yr Fraud & Liability)**: [EN](./voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.en.md) | [中文](./voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.md)
 591. **Sovereign & Air-Gapped On-Premises Real-Time Voice AI (`SenseVoice / Whisper-Turbo` + `vLLM FP8` + `VoxCPM-2 / CosyVoice 2.0` + GPU MIG Sizing) Selection Guide: 4-Token Bi-Streaming (`490ms` Air-Gapped TTFA), Hard `15% / 55% / 30%` GPU VRAM Isolation (`16 → 105` Concurrent Calls per `2x L40S / 1x H20` Node with Zero OOM), HSM-Signed Voice Vault & `<180ms` Redis `N+1` Failover (`$0.0085/min` 3-Yr TCO, `-79%` vs. Cloud)**: [EN](./sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.en.md) | [中文](./sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.md)
 592. **Enterprise Voice AI Long-Horizon Memory, Spoken Pronoun Resolution & Omnichannel Continuity (`L1` Playback Bookmarks + `L2` 24h Redis + `L3` Bi-Temporal Graph `Zep/Mem0`) Selection Guide: RTP Playback-Synced Pronoun Stack (`71.4% → 98.9%` Barge-In Accuracy), `<80ms` App-to-Voice Pre-Call Snapshot & 24h Dropped-Call Resume (`48.2% → 1.9%` Repeat Explanations) & `<180-Token` Call-Ring Pre-Hydration (`0ms` Mid-Call Latency, `-$384k/Yr`)**: [EN](./long-horizon-voice-memory-entity-pronoun-resolution-cross-channel-continuity-selection-faq.en.md) | [中文](./long-horizon-voice-memory-entity-pronoun-resolution-cross-channel-continuity-selection-faq.md)
+593. **Global Airline IRROPS 5,000-Call Surge Rebooking, Hospitality `Opera PMS` Concierge & Multilingual Travel Voice AI Selection Guide: `120s` Hold-Before-Speak GDS Seat Soft-Lock (`19.4% → 0.00%` Seat Collision, `81.4%` Deflection in `92s`), Deterministic `EU261/DOT` `$0` Involuntary Waiver Engine & Hotel Anti-Stalker Privacy Firewall + `<400ms` Multi-Intent `HotSOS/PMS` Fan-Out (`-$268.1k` per 10k-Pax Disruption)**: [EN](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.en.md) | [中文](./global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.md)

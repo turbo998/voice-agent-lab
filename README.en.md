@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 592 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 592 Guides](#-2-592-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 593 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 593 Guides](#-2-593-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 592 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 593 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (569 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (570 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -666,6 +666,7 @@ flowchart LR
 590. **Enterprise Voice AI Security & Guardrails (Acoustic Jailbreak Pre-Filter + `<45ms` Azure Prompt Shields + Quarantined Dual-LLM Tool Broker + `120ms` Audio Holdback Breaker) Selection Guide: `16kHz` Ultrasonic Filter + `WSOLA` Speed Normalization + `Spotlighting` (99.4% Jailbreak Block), Session-JWT Identity Injection + External OPA/TS Refund Caps (`0.00%` Unauthorized Tools) & `120ms` Text-Ahead Audio Truncation (-$423.8k/Yr Fraud & Liability)**: [EN](./docs/voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.en.md) | [中文](./docs/voice-agent-security-prompt-injection-acoustic-jailbreak-tool-zero-trust-selection-faq.md)
 591. **Sovereign & Air-Gapped On-Premises Real-Time Voice AI (`SenseVoice / Whisper-Turbo` + `vLLM FP8` + `VoxCPM-2 / CosyVoice 2.0` + GPU MIG Sizing) Selection Guide: 4-Token Bi-Streaming (`490ms` Air-Gapped TTFA), Hard `15% / 55% / 30%` GPU VRAM Isolation (`16 → 105` Concurrent Calls per `2x L40S / 1x H20` Node with Zero OOM), HSM-Signed Voice Vault & `<180ms` Redis `N+1` Failover (`$0.0085/min` 3-Yr TCO, `-79%` vs. Cloud)**: [EN](./docs/sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.en.md) | [中文](./docs/sovereign-edge-airgapped-voice-agent-gpu-sizing-voxcpm2-cosyvoice-vllm-selection-faq.md)
 592. **Enterprise Voice AI Long-Horizon Memory, Spoken Pronoun Resolution & Omnichannel Continuity (`L1` Playback Bookmarks + `L2` 24h Redis + `L3` Bi-Temporal Graph `Zep/Mem0`) Selection Guide: RTP Playback-Synced Pronoun Stack (`71.4% → 98.9%` Barge-In Accuracy), `<80ms` App-to-Voice Pre-Call Snapshot & 24h Dropped-Call Resume (`48.2% → 1.9%` Repeat Explanations) & `<180-Token` Call-Ring Pre-Hydration (`0ms` Mid-Call Latency, `-$384k/Yr`)**: [EN](./docs/long-horizon-voice-memory-entity-pronoun-resolution-cross-channel-continuity-selection-faq.en.md) | [中文](./docs/long-horizon-voice-memory-entity-pronoun-resolution-cross-channel-continuity-selection-faq.md)
+593. **Global Airline IRROPS 5,000-Call Surge Rebooking, Hospitality `Opera PMS` Concierge & Multilingual Travel Voice AI Selection Guide: `120s` Hold-Before-Speak GDS Seat Soft-Lock (`19.4% → 0.00%` Seat Collision, `81.4%` Deflection in `92s`), Deterministic `EU261/DOT` `$0` Involuntary Waiver Engine & Hotel Anti-Stalker Privacy Firewall + `<400ms` Multi-Intent `HotSOS/PMS` Fan-Out (`-$268.1k` per 10k-Pax Disruption)**: [EN](./docs/global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.en.md) | [中文](./docs/global-airline-irrops-hospitality-pms-multilingual-voice-concierge-selection-faq.md)
 
 ---
 

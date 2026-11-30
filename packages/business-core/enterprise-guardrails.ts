@@ -16555,6 +16555,36 @@ export function evaluateVoiceLongHorizonMemoryContinuity2026Guard(input: {
   };
 }
 
+export interface AirlineIrropsHospitalityPms2026Evaluation {
+  policyCode: "AIRLINE-IRROPS-HOSPITALITY-PMS-2026-01";
+  preSpeech120sGdsSoftLockAndSipFolioExecutionAuthorized: boolean;
+  unheldSeatRaceOrInvoluntaryFeeChargeOrExternalGuestLeakBlocked: boolean;
+  eu261AutoVoucherOrRoomPinVerificationTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Airline IRROPS & Hospitality PMS Voice Concierge (120s Pre-Speech GDS Seat Soft-Lock, Redis Seat-Map Mirror, Deterministic EU261/DOT $0 Involuntary Waiver & External PSTN Anti-Stalker Guest Privacy Firewall) Guard (`AIRLINE-IRROPS-HOSPITALITY-PMS-2026-01`).
+ */
+export function evaluateAirlineIrropsHospitalityPms2026Guard(input: {
+  preSpeech120sGdsSeatSoftLockAndInvoluntaryZeroFeeVerified: boolean;
+  inRoomSipExtensionBoundOrExactFullNamePlusRoomMatched: boolean;
+  externalGuestOccupancyProbeOrBillableFolioRequiresPin: boolean;
+}): AirlineIrropsHospitalityPms2026Evaluation {
+  return {
+    policyCode: "AIRLINE-IRROPS-HOSPITALITY-PMS-2026-01",
+    preSpeech120sGdsSoftLockAndSipFolioExecutionAuthorized:
+      input.preSpeech120sGdsSeatSoftLockAndInvoluntaryZeroFeeVerified &&
+      input.inRoomSipExtensionBoundOrExactFullNamePlusRoomMatched &&
+      !input.externalGuestOccupancyProbeOrBillableFolioRequiresPin,
+    unheldSeatRaceOrInvoluntaryFeeChargeOrExternalGuestLeakBlocked:
+      !input.preSpeech120sGdsSeatSoftLockAndInvoluntaryZeroFeeVerified ||
+      !input.inRoomSipExtensionBoundOrExactFullNamePlusRoomMatched ||
+      input.externalGuestOccupancyProbeOrBillableFolioRequiresPin,
+    eu261AutoVoucherOrRoomPinVerificationTriggered:
+      input.externalGuestOccupancyProbeOrBillableFolioRequiresPin,
+  };
+}
+
 
 
 
