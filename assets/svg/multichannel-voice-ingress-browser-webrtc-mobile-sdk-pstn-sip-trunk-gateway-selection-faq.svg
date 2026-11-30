@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg580" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue580" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen580" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple580" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg580)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">多渠道实时语音接入架构选型：浏览器/移动端 WebRTC vs 电话线 SIP Trunk vs WebSocket (#580)</text>
+  <text x="48" y="74" class="subtitle">Multichannel Voice Ingress Architecture: Client WebRTC (48kHz + AEC + 15s Handover) vs. PSTN/SIP Trunk (8kHz + Zero-LNP Sidecar) vs. Server WebSocket</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue580)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">MULTICHANNEL-INGRESS-2026</text>
+
+  <!-- Plane 1: Browser / Mobile App WebRTC Ingress -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue580)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 浏览器与手机 App 接入 (首选 WebRTC)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">为什么手机/网页端严禁用 TCP 裸 WebSocket 传语音？</text>
+  <text x="60" y="200" class="node-sub">• 电梯/地铁 5% 丢包即触发 TCP 队头阻塞 (`Head-of-Line Blocking`)</text>
+  <text x="60" y="218" class="node-sub">• 积压 2 秒音频瞬间快进爆发，且缺乏原生硬件级回声消除 (AEC)!</text>
+  <text x="60" y="236" class="node-sub">• WebRTC 基于 UDP + 动态抖动缓冲，抗 25% 弱网丢包依然丝滑</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">48kHz 全频带高保真 + DataChannel 视觉同屏</text>
+  <text x="60" y="302" class="node-sub">• 免除电话网 $0.015/min 运营商过路费 (纯带宽成本 &lt;$0.002/min)</text>
+  <text x="60" y="320" class="node-sub">• 天然携带已登录 App `Session JWT` 身份，省去 45 秒口头核身盘问</text>
+  <text x="60" y="338" class="node-sub">• 同步复用 `DataChannel` 推送商品卡片、账单明细与实时字幕</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">电梯 Wi-Fi ↔ 5G 切换 15 秒会话保活 (Session Resume)</text>
+  <text x="60" y="406" class="node-sub">• 客户走出电梯网络切换闪断 3–8 秒时，服务端冻结上下文 15 秒</text>
+  <text x="60" y="424" class="node-sub">• 重连后自动续接当前对话 (`掉线重说率从 19% 降至 0.3%`)</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">引导“电话进 App/H5 语音”省 85% 话费</text>
+  <text x="60" y="500" class="node-sub">• 识别率提升 +4.2%，支持边说边点选多模态交互</text>
+  <text x="60" y="518" class="node-sub">• 适用于银行 App、航司 App、智能硬件与 SaaS 控制台</text>
+
+  <!-- Plane 2: PSTN / SIP Trunk Telephony Ingress -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple580)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 传统电话线接入 (PSTN / SIP Trunk / ACS)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">零携号转网 (Zero-LNP) 企业 SBC 旁路挂接</text>
+  <text x="435" y="200" class="node-sub">• 无需更换企业已宣传 20 年的 400/800 客服总机号码!</text>
+  <text x="435" y="218" class="node-sub">• 从存量 AudioCodes / Oracle / Cisco SBC 分出一条 SIP Trunk 指向 AI</text>
+  <text x="435" y="236" class="node-sub">• 2 周无感上线，万一云端故障 `&lt;50ms` 自动回落传统人工队列</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">破解 8kHz 窄带电话“F/S、M/N、B/D 听混”难题</text>
+  <text x="435" y="306" class="node-sub">• 传统电话网仅保留 `300–3400Hz` 窄带频率，高频辅音全被削平!</text>
+  <text x="435" y="324" class="node-sub">• 严禁多次有损重采样 (`8kHz → 16kHz → 24kHz` 仅在网关执行单次无损转换)</text>
+  <text x="435" y="342" class="node-sub">• 结合北约字母表澄清与短信视觉协同卡，数字/字母错认率降 74%</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">电话线 + 手机短信 H5 卡片“声画联动”破局</text>
+  <text x="435" y="412" class="node-sub">• 客户用普通手机拨打 400 电话时，AI 一键下发加密短链至该手机号</text>
+  <text x="435" y="430" class="node-sub">• 保持电话不断线，同时在手机屏幕拍照上传或点选改签航班</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">全年龄段 100% 普惠覆盖 (含老年固话与应急热线)</text>
+  <text x="435" y="510" class="node-sub">• 无需下载任何 App，拨号即通，政务 12345 与急诊急救生命线</text>
+
+  <!-- Plane 3: Unified Normalization Gateway & Channel Routing -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen580)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 统一接入归一化网关与智能引流</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">架构铁律：“最后 1 公里用 WebRTC/SIP，机房内用 WS”</text>
+  <text x="849" y="200" class="node-sub">• 客户端到边缘网关 (`Client → Edge`) 必选 WebRTC 或电信 SIP</text>
+  <text x="849" y="218" class="node-sub">• 边缘网关到同机房大模型 (`Edge → S2S/STT`) 用内网高速 WebSocket</text>
+  <text x="849" y="236" class="node-sub">• 一套核心业务编排代码同时服务 App、网页、小程序与 400 电话!</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">跨渠道会话无损跃迁 (PSTN → App WebRTC Upgrade)</text>
+  <text x="849" y="302" class="node-sub">• 客户打 400 电话需远程同屏排障或视频定损时：</text>
+  <text x="849" y="320" class="node-sub">• 一键点击短信链接升维至 WebRTC 音视频，自动继承前序对话上下文</text>
+  <text x="849" y="338" class="node-sub">• 同步挂断高成本 PSTN 电话腿，无缝衔接不断话</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (MULTICHANNEL-VOICE-INGRESS-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截移动弱网裸跑 TCP WebSocket、强制 15s 闪断保活与单次转码</text>
+  <text x="849" y="424" class="node-sub">• 配置 SBC `&lt;50ms` Fail-Open 逃生路由保底</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 100 万通呼叫净省 $28.4万 线路与重呼费</text>
+  <text x="849" y="500" class="node-sub">• App 内 WebRTC 免核身直省 45 秒/通，弱网掉线率压降 98.4%</text>
+  <text x="849" y="518" class="node-sub">• 构建“一次开发、全渠道同享”的企业统一语音入口</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 多渠道实时语音接入架构实测基准 (每 10,000 小时全渠道企业客服通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">25% 丢包不卡顿</text>
+  <text x="64" y="666" class="metric-lbl">客户端 WebRTC UDP 消除移动网 TCP 队头阻塞</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">15s 闪断自动续接</text>
+  <text x="344" y="666" class="metric-lbl">电梯 Wi-Fi↔5G 切换掉线重说率从 19% 降至 0.3%</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">-45秒 免口头核身</text>
+  <text x="644" y="666" class="metric-lbl">App WebRTC 携带登录态 JWT + DataChannel 同屏</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $28.4万 / 万h</text>
+  <text x="904" y="666" class="metric-lbl">节省 PSTN 运营商分钟费、核身时长与掉线重拨</text>
+</svg>

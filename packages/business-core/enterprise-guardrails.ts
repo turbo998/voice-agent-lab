@@ -16165,6 +16165,36 @@ export function evaluateCrmCompliancePostcallQa2026Guard(input: {
   };
 }
 
+export interface MultichannelVoiceIngress2026Evaluation {
+  policyCode: "MULTICHANNEL-VOICE-INGRESS-2026-01";
+  webrtcLastMileAndSingleHopSipIngressAuthorized: boolean;
+  rawClientTcpWebsocketOrMultiHopLossyResamplingBlocked: boolean;
+  fifteenSecondHandoverResumeOrSub50msSbcFailOpenTriggered: boolean;
+}
+
+/**
+ * Deterministic Multichannel Real-Time Voice Ingress (Client Last-Mile WebRTC with Hardware AEC + Session JWT vs. Zero-LNP SBC SIP Trunk, 15s Wi-Fi-to-5G Session Resumption Hold & <50ms SBC Fail-Open) Guard (`MULTICHANNEL-VOICE-INGRESS-2026-01`).
+ */
+export function evaluateMultichannelVoiceIngress2026Guard(input: {
+  clientLastMileUsesWebrtcOrSipAndHardwareAecActive: boolean;
+  fifteenSecondSessionResumeTokenAndSingleHopResampleConfigured: boolean;
+  wifiTo5gHandoverDropOrCloudGatewayOutageDetected: boolean;
+}): MultichannelVoiceIngress2026Evaluation {
+  return {
+    policyCode: "MULTICHANNEL-VOICE-INGRESS-2026-01",
+    webrtcLastMileAndSingleHopSipIngressAuthorized:
+      input.clientLastMileUsesWebrtcOrSipAndHardwareAecActive &&
+      input.fifteenSecondSessionResumeTokenAndSingleHopResampleConfigured &&
+      !input.wifiTo5gHandoverDropOrCloudGatewayOutageDetected,
+    rawClientTcpWebsocketOrMultiHopLossyResamplingBlocked:
+      !input.clientLastMileUsesWebrtcOrSipAndHardwareAecActive ||
+      !input.fifteenSecondSessionResumeTokenAndSingleHopResampleConfigured ||
+      input.wifiTo5gHandoverDropOrCloudGatewayOutageDetected,
+    fifteenSecondHandoverResumeOrSub50msSbcFailOpenTriggered:
+      input.wifiTo5gHandoverDropOrCloudGatewayOutageDetected,
+  };
+}
+
 
 
 

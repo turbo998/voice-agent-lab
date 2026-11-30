@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **579 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **580 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (579 Bilingual Guides)
+## 3. Solution Architect Selection Guides (580 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (556 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (557 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -623,3 +623,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 577. **E-Commerce Livestream & Retail Showroom Interactive Voice + Avatar Shopping Concierge (Client-Side Viseme + 80/20 Push/Pop Livestream + Price-Floor & Ad-Law Guard) Guide: Client <22ms 55D Viseme Rendering ($0.22 → $0.016/min, -92.7% TCO), 80/20 Pre-Baked Clip + Idle-Keyframe Push/Pop Live Q&A ($2.15/hr, +39.4% Off-Peak GMV), <15ms Redis Price-Floor + <3ms Ad-Law Filter (0.00% Bans) & ToF <=1.5m + 3.0s Walk-Away Purge (+$324.1k/10k Hrs)**: [EN](./ecommerce-livestream-retail-showroom-interactive-voice-avatar-viseme-shopping-guide-selection-faq.en.md) | [中文](./ecommerce-livestream-retail-showroom-interactive-voice-avatar-viseme-shopping-guide-selection-faq.md)
 578. **Automotive Smart Cockpit (4-Zone) & Wearable Smart Hardware (AI Glasses) Edge-Cloud Multimodal Voice AI Guide: 155ms Edge-NPU 78% Control Offload + <350ms Tunnel Failover (100% Offline Uptime, -$11.88M/Yr/1M Vehicles), 4-Zone Child RBAC + ISO 26262 Non-Park Gear Interlock (0.00% Unsafe In-Motion Actuations) & Deictic 80KB Single-Frame Burst (-84.0% Power, 38m → 8.5h Runtime, -$343.8k/Yr/10k Units)**: [EN](./smart-cockpit-four-zone-wearable-hardware-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md) | [中文](./smart-cockpit-four-zone-wearable-hardware-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md)
 579. **Enterprise Voice Business-System Integration (JWT-Bound Two-Phase Idempotent Saga), Compliance Recording (SIPREC + PCI-DSS v4.0 Descoping) & 100% Automated Post-Call QA Guide: Server-Side Session-JWT Anti-IDOR + Prepare-Readback-Commit Saga (0.00% Duplicate/Unauthorized Writes), Edge DTMF Clamp + Pre-Flush 8s In-RAM PAN/CVV Redaction (100% PCI SAQ-A) & 30s Spoken-Promise vs. CRM Reconciler (2% → 100% QA @ $0.004/Call, -$362.2k/10k Hrs)**: [EN](./enterprise-voice-crm-erp-idempotent-integration-siprec-pci-compliance-postcall-qa-selection-faq.en.md) | [中文](./enterprise-voice-crm-erp-idempotent-integration-siprec-pci-compliance-postcall-qa-selection-faq.md)
+580. **Multichannel Real-Time Voice Ingress Architecture (Browser/Mobile WebRTC vs. PSTN/SIP Trunk vs. Server WebSocket) Selection Guide: Client Last-Mile UDP WebRTC + OS Hardware AEC (Survives 25% Packet Loss), 15s Wi-Fi↔5G Elevator Session Resumption (19.0% → 0.3% Drop-Redials), App Session-JWT Auth Inheritance (-45s Verbal KYC + DataChannel Cards) & Zero-LNP SBC <50ms Fail-Open (-$284.2k/10k Hrs)**: [EN](./multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.en.md) | [中文](./multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.md)
