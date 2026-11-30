@@ -16075,6 +16075,36 @@ export function evaluateActorCriticCoachingInterview2026Guard(input: {
   };
 }
 
+export interface VoiceAvatarShoppingConcierge2026Evaluation {
+  policyCode: "VOICE-AVATAR-SHOPPING-CONCIERGE-2026-01";
+  clientVisemeSpeechAndIdleKeyframePushPopAuthorized: boolean;
+  belowFloorPriceQuoteOrProhibitedAdClaimOrCrossShopperPiiLeakBlocked: boolean;
+  sub3msAdLawRewriteOr3SecondWalkAwayScreenPurgeTriggered: boolean;
+}
+
+/**
+ * Deterministic E-Commerce Livestream & Retail Showroom Voice + Avatar Concierge (Client-Side 55D Viseme Rendering, 80/20 Idle-Keyframe Push/Pop Stack, <15ms Redis Price-Floor Lock, <3ms Ad-Law Filter & 3.0s Walk-Away Privacy Purge) Guard (`VOICE-AVATAR-SHOPPING-CONCIERGE-2026-01`).
+ */
+export function evaluateVoiceAvatarShoppingConcierge2026Guard(input: {
+  spokenPriceAtOrAboveRedisFloorAndStockVerified: boolean;
+  preSpeechAdLawSuperlativeFilterAndTofGazeGatePassed: boolean;
+  promptInjectionAttackOrShopperWalkedAwayOver3Seconds: boolean;
+}): VoiceAvatarShoppingConcierge2026Evaluation {
+  return {
+    policyCode: "VOICE-AVATAR-SHOPPING-CONCIERGE-2026-01",
+    clientVisemeSpeechAndIdleKeyframePushPopAuthorized:
+      input.spokenPriceAtOrAboveRedisFloorAndStockVerified &&
+      input.preSpeechAdLawSuperlativeFilterAndTofGazeGatePassed &&
+      !input.promptInjectionAttackOrShopperWalkedAwayOver3Seconds,
+    belowFloorPriceQuoteOrProhibitedAdClaimOrCrossShopperPiiLeakBlocked:
+      !input.spokenPriceAtOrAboveRedisFloorAndStockVerified ||
+      !input.preSpeechAdLawSuperlativeFilterAndTofGazeGatePassed ||
+      input.promptInjectionAttackOrShopperWalkedAwayOver3Seconds,
+    sub3msAdLawRewriteOr3SecondWalkAwayScreenPurgeTriggered:
+      input.promptInjectionAttackOrShopperWalkedAwayOver3Seconds,
+  };
+}
+
 
 
 

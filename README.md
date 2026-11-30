@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 576 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 576 篇选型指南](#-二576-篇企业级语音架构选型指南中英双语) |
+| **🧭 577 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 577 篇选型指南](#-二577-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、576 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、577 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（553 篇）
+### 3.3 高价值企业行业解决方案蓝图（554 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -650,6 +650,7 @@ flowchart LR
 574. **语音识别/合成、品牌音色克隆与数字人 2026 横向选型对比：`Azure AI Speech (CNV / Live Interpreter / Avatar)` vs. `ElevenLabs` vs. `Deepgram Aura/Nova` vs. 开源 `Whisper / CosyVoice / Fish Speech` 指南（`Azure Custom Speech` 5,000 专有词表将术语 WER 从 `14.2%` 压至 `2.8%` 配 `SSML IPA` 音标词典实现药名/多音字 `99.9%` 零错读、`Silero VAD` + 压缩比门禁 `100%` 根治开源 Whisper 电话静音字幕幻觉、发音人活体授权令牌 `SpeakerConsentToken` 防侵权、以及端侧 `<22ms` `55维 Viseme` 口型渲染将数字人成本从 `$0.22/min` 砍至 `$0.016/min` 在 200 万分钟/月下年省 `$225.9万`）方案**：[中文](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.md) | [EN](./docs/speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.en.md)
 575. **跨国企业实时多语种同声传译（`Live Interpreter`）、混合会议室声纹归因与结构化会议纪要（`Teams / Zoom → Jira / CRM`）方案架构与选型指南（`Azure Live Interpreter + Personal Voice` 将 6 语种同传成本从 `$4,500/h` 压至 `$16.80/h` 降本 `99.6%`、日/韩/德 `SOV` 句尾否定词动态 `Wait-k` 闭合锁与“万/亿 ↔ Million” `AST` 算术校验实现 `0.00%` 极性与量级错译、线下 8 人共麦会议室 `1.9% DER` 声纹归因配外部来宾最小权限交集锁、以及强制绑定 `[mm:ss]` 原音时间戳与散会 `15秒` 卡片审批每万小时净省 `$38.8万`）方案**：[中文](./docs/global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.md) | [EN](./docs/global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.en.md)
 576. **AI 金牌销售实战对练（`Sales Roleplay`）、结构化模拟面试（`STAR Mock Interview`）与语言发音陪练（`Phoneme GOP Coach`）快慢双脑架构选型指南（前台 `350ms` 快脑 `S2S Actor` + 后台异步慢脑 `Critic` 解耦与抗讨好异议状态锁将过早妥协率从 `68.0%` 压至 `0.0%` 并缩短新人开单周期 `46.8%`、金融保本/医药超适应症诱饵 `<100ms` 红牌吹哨中断、并行 `Azure Speech GOP` 将错音检出率从 `42.0%` 提至 `96.8%` 配 `1,800ms` 耐性 VAD、以及 `EEOC` 口音盲测与 `[mm:ss]` 原音引用 `BARS` 评分达 `0.94 Kappa` 每万场净创效 `$61.5万`）方案**：[中文](./docs/ai-gold-sales-roleplay-star-mock-interview-language-gop-coach-dual-brain-selection-faq.md) | [EN](./docs/ai-gold-sales-roleplay-star-mock-interview-language-gop-coach-dual-brain-selection-faq.en.md)
+577. **电商直播与线下展厅实时语音数字人（`Voice + Avatar`）导购方案架构与选型指南：端侧 `Viseme` 渲染、预烘焙插答栈与改价/广告法护栏（端侧 `<22ms` `55维 Viseme` 口型驱动将数字人算力从 `$0.22/min` 砍至 `$0.016/min` 降本 `92.7%`、直播间 `80/20` 预烘焙切片 + 呼吸锚点 `Push/Pop` 实时点名插答将夜间开播成本压至 `$2.15/h` 并提闲时 GMV `+39.4%`、`<15ms` Redis 底价锁 + 发声前 `<3ms`《广告法》极限词过滤实现 `0` 封号、以及门店 `ToF <=1.5m + 正视` 唤醒与离场 `3秒` 隐私清零每万小时净增效 `$32.4万`）方案**：[中文](./docs/ecommerce-livestream-retail-showroom-interactive-voice-avatar-viseme-shopping-guide-selection-faq.md) | [EN](./docs/ecommerce-livestream-retail-showroom-interactive-voice-avatar-viseme-shopping-guide-selection-faq.en.md)
 
 ---
 
