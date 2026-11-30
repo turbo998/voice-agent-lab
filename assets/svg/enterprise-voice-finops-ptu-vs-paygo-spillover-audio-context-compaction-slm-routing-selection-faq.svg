@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg585" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue585" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen585" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple585" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg585)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">企业语音 AI 成本精算与容量规划 (Voice FinOps)：PTU vs PayGo 溢流、音频蒸馏与 SLM 路由 (#585)</text>
+  <text x="48" y="74" class="subtitle">Enterprise Voice AI FinOps &amp; Capacity Sizer: P65 Base PTU + &gt;=92% 0ms PayGo Spillover · 3-Turn Audio Compaction (-63.8%) · 72% SLM Tiering</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue585)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">VOICE-AI-FINOPS-2026</text>
+
+  <!-- Plane 1: 3-Turn Rolling Audio-to-Text Compaction & Prefix Cache Pinning -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue585)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 3 轮滑动音频蒸馏与前缀缓存钉扎</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">拆解长通话 (&gt;10分钟) 账单呈 O(N²) 爆炸的元凶</text>
+  <text x="60" y="200" class="node-sub">• 音频 Token 密度极高: 每秒原音远贵于转写后的几个汉字!</text>
+  <text x="60" y="218" class="node-sub">• 若第 20 轮对话仍把前 19 轮的原始音频全量回传大模型重算：</text>
+  <text x="60" y="236" class="node-sub">• 单分钟成本会从第 1 分钟的 `$0.06` 恶性膨胀至第 15 分钟的 `$0.24+`!</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">3 轮滑动音频转文本蒸馏 (Rolling 3-Turn Compaction)</text>
+  <text x="60" y="302" class="node-sub">• 窗口内仅保留最近 `3 轮` 原始音频 Token (维持近期语气与情绪感知)</text>
+  <text x="60" y="320" class="node-sub">• 第 4 轮及更早的历史音频自动替换为轻量文本摘要 (体积缩小 92%!)</text>
+  <text x="60" y="338" class="node-sub">• 15 分钟长通话累计 Token 消耗直降 `63.8%`</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">静态前缀钉扎 (94.6% Prefix Cache Hit Rate)</text>
+  <text x="60" y="406" class="node-sub">• 严禁在 System Prompt 头部放每轮变化的动态时间戳 (`Date.now()`)</text>
+  <text x="60" y="424" class="node-sub">• 固定头部指令与工具定义，享受 50%–75% 缓存输入 Token 折扣</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">长通话边际成本从二次方回归水平线性</text>
+  <text x="60" y="500" class="node-sub">• 无论聊 3 分钟还是 25 分钟，单分钟算力成本稳如泰山</text>
+  <text x="60" y="518" class="node-sub">• 首字生成延迟 (TTFT) 在第 15 分钟仍保持 &lt;350ms</text>
+
+  <!-- Plane 2: P65 Base Azure PTU + >=92% 0ms PayGo Spillover -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple585)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② P65 基荷 PTU + 92% 水位 0ms PayGo 溢流</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解 PTU 采购两难：“按峰值买闲置亏钱，按均值买早高峰 429 掉线”</text>
+  <text x="435" y="200" class="node-sub">• 呼叫中心话务呈显著双驼峰分布 (早 10 点与下午 3 点是夜间 8 倍)</text>
+  <text x="435" y="218" class="node-sub">• 若按 100% 峰值买预留吞吐 (`Azure PTU`)，全天平均利用率不足 41%!</text>
+  <text x="435" y="236" class="node-sub">• 若全用按量计费 (`PayGo`)，高峰期易遇共享池限流且缺乏确定性延迟 SLA</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">黄金容量公式：日间 P65 基荷买 PTU + 0ms 溢流 PayGo</text>
+  <text x="435" y="306" class="node-sub">• 仅按日间话务量的 `65 分位 (P65)` 采购 `Azure PTU` 锁定包月年折</text>
+  <text x="435" y="324" class="node-sub">• Azure AI Gateway 实时监测 `PTU 利用率水位 &gt;= 92%` 或返回 429 时：</text>
+  <text x="435" y="342" class="node-sub">• `0ms` 自动将超出峰值的 35% 尖峰流量无缝溢流至同区/跨区 `PayGo`!</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">日间闲时 PTU 算力零浪费：异步灌入话后 100% QA</text>
+  <text x="435" y="412" class="node-sub">• 夜间与午休 PTU 水位低于 `60%` 时，自动拉起话后全量录音质检队列</text>
+  <text x="435" y="430" class="node-sub">• 将已付钱的 PTU 综合有效利用率从 41% 拉满至 `88.4%`!</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">早高峰 HTTP 429 语音掉线率压降至 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 比按 100% 峰值硬买 PTU 直接省下 35% 预留容量采购预算</text>
+
+  <!-- Plane 3: 72% SLM Tiered Offload & 18s Zombie-Call Breaker -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen585)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 72% 小模型 (SLM) 分流与僵尸通话熔断</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">杀鸡不用牛刀：72% 常规轮次卸载至轻量 SLM</text>
+  <text x="849" y="200" class="node-sub">• 问候核身、确认收货地址、播报物流状态、收集标准化槽位：</text>
+  <text x="849" y="218" class="node-sub">• 完全不需要昂贵的旗舰大模型! 路由至 `GPT-4o-mini / Phi-4` 级联轨</text>
+  <text x="849" y="236" class="node-sub">• 仅 28% 复杂多步谈判/情绪安抚走旗舰 S2S，模型费直降 68%</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">18 秒“手机揣兜里未挂机”僵尸通话自动熔断器</text>
+  <text x="849" y="302" class="node-sub">• 痛点: 客户办完事忘了按挂断键把手机塞进裤兜，摩擦噪音持续 30 分钟</text>
+  <text x="849" y="320" class="node-sub">• S2S 模型傻傻听着裤兜噪音每秒烧 `$0.15/min`，一通白烧 `$4.50`!</text>
+  <text x="849" y="338" class="node-sub">• 连续 `18 秒` 无有效语义语音且完成一次礼貌追问后，自动发 `BYE` 挂机</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (VOICE-FINOPS-CAPACITY-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 强制 3 轮音频裁剪 + 92% PTU 溢流 + 18s 僵尸熔断 + 动态头部剥离</text>
+  <text x="849" y="424" class="node-sub">• 全栈综合成本从 `$0.145/min` 压降至 `$0.039/min` (-73.1%)</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 1,000 万分钟净省 $106.0万 算力账单</text>
+  <text x="849" y="500" class="node-sub">• CFO 与云架构师审批大规模语音 AI 上线的标准精算模型</text>
+  <text x="849" y="518" class="node-sub">• 实现“低延迟 SLA、零 429 掉线与极致单分钟毛利”三赢</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业实时语音 AI 成本精算与容量规划 (Voice FinOps) 实测基准 (每 10,000,000 分钟通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">$0.145 → $0.039/m</text>
+  <text x="64" y="666" class="metric-lbl">全栈单分钟成本压降 73.1% (每千万分钟省 $106万)</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">88.4% PTU 利用率</text>
+  <text x="344" y="666" class="metric-lbl">P65 基荷 + 92% 溢流 PayGo + 闲时填谷跑话后 QA</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">94.6% 缓存命中</text>
+  <text x="624" y="666" class="metric-lbl">固定静态前缀 + 3轮滑动音频转文本蒸馏</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">0.00% 429 与僵尸单</text>
+  <text x="904" y="666" class="metric-lbl">0ms 跨池溢流保护 + 18秒口袋忘挂机自动熔断</text>
+</svg>

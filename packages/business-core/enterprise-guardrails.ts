@@ -16315,6 +16315,36 @@ export function evaluateVoiceNativeRagSpeculative2026Guard(input: {
   };
 }
 
+export interface VoiceFinopsCapacityPlanning2026Evaluation {
+  policyCode: "VOICE-FINOPS-CAPACITY-PLANNING-2026-01";
+  ptuBaseAndSlmTieredVoiceExecutionAuthorized: boolean;
+  quadraticUncompactedAudioBurnOrBrokenPrefixCacheOrPocketZombieBlocked: boolean;
+  zeroMsPaygoSpilloverAt92PctOr18sZombieSipByeTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice AI FinOps & Capacity Planning (3-Turn Rolling Audio-to-Text Compaction, 94.6% Static Prefix Cache Pinning, P65 Base PTU + >=92% 0ms PayGo Spillover, 72% SLM Offload & 18s Pocket Zombie-Call Breaker) Guard (`VOICE-FINOPS-CAPACITY-PLANNING-2026-01`).
+ */
+export function evaluateVoiceFinopsCapacityPlanning2026Guard(input: {
+  rolling3TurnAudioCompactedAndStaticPrefixPinned: boolean;
+  p65PtuSizedAnd72PctRoutineTurnsRoutedToSlm: boolean;
+  ptuUtilizationAtOrAbove92PctOr18sPocketSilenceDetected: boolean;
+}): VoiceFinopsCapacityPlanning2026Evaluation {
+  return {
+    policyCode: "VOICE-FINOPS-CAPACITY-PLANNING-2026-01",
+    ptuBaseAndSlmTieredVoiceExecutionAuthorized:
+      input.rolling3TurnAudioCompactedAndStaticPrefixPinned &&
+      input.p65PtuSizedAnd72PctRoutineTurnsRoutedToSlm &&
+      !input.ptuUtilizationAtOrAbove92PctOr18sPocketSilenceDetected,
+    quadraticUncompactedAudioBurnOrBrokenPrefixCacheOrPocketZombieBlocked:
+      !input.rolling3TurnAudioCompactedAndStaticPrefixPinned ||
+      !input.p65PtuSizedAnd72PctRoutineTurnsRoutedToSlm ||
+      input.ptuUtilizationAtOrAbove92PctOr18sPocketSilenceDetected,
+    zeroMsPaygoSpilloverAt92PctOr18sZombieSipByeTriggered:
+      input.ptuUtilizationAtOrAbove92PctOr18sPocketSilenceDetected,
+  };
+}
+
 
 
 
