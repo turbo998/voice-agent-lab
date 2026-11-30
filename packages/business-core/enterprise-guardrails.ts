@@ -16225,6 +16225,36 @@ export function evaluateRegulatedBfsiHealthHybrid2026Guard(input: {
   };
 }
 
+export interface MsftCopilotFoundrySelection2026Evaluation {
+  policyCode: "MSFT-COPILOT-FOUNDRY-SELECTION-2026-01";
+  foundryHotPathAndAsyncCopilotConnectorAuthorized: boolean;
+  synchronousSlowConnectorOnVoiceHotPathOrUngovernedAgentBlocked: boolean;
+  asyncPowerConnectorDelegationOrSub150msD365CifPopTriggered: boolean;
+}
+
+/**
+ * Deterministic Microsoft Enterprise Voice AI Stack Selection (Azure AI Foundry + ACS <350ms Pro-Code Hot Path + Async Copilot Studio 1,400+ Connectors + D365/CIF <150ms Screen-Pop & Entra Agent ID) Guard (`MSFT-COPILOT-FOUNDRY-SELECTION-2026-01`).
+ */
+export function evaluateMsftCopilotFoundrySelection2026Guard(input: {
+  voiceHotPathServedByFoundryAndSlowConnectorsDecoupledAsync: boolean;
+  entraAgentIdLeastPrivilegeAndPtuSlmTieringConfigured: boolean;
+  backOfficeErpConnectorOrD365HumanEscalationRequired: boolean;
+}): MsftCopilotFoundrySelection2026Evaluation {
+  return {
+    policyCode: "MSFT-COPILOT-FOUNDRY-SELECTION-2026-01",
+    foundryHotPathAndAsyncCopilotConnectorAuthorized:
+      input.voiceHotPathServedByFoundryAndSlowConnectorsDecoupledAsync &&
+      input.entraAgentIdLeastPrivilegeAndPtuSlmTieringConfigured &&
+      !input.backOfficeErpConnectorOrD365HumanEscalationRequired,
+    synchronousSlowConnectorOnVoiceHotPathOrUngovernedAgentBlocked:
+      !input.voiceHotPathServedByFoundryAndSlowConnectorsDecoupledAsync ||
+      !input.entraAgentIdLeastPrivilegeAndPtuSlmTieringConfigured ||
+      input.backOfficeErpConnectorOrD365HumanEscalationRequired,
+    asyncPowerConnectorDelegationOrSub150msD365CifPopTriggered:
+      input.backOfficeErpConnectorOrD365HumanEscalationRequired,
+  };
+}
+
 
 
 
