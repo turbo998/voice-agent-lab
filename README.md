@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 602 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 602 篇选型指南](#-二602-篇企业级语音架构选型指南中英双语) |
+| **🧭 603 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 603 篇选型指南](#-二603-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、602 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、603 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（579 篇）
+### 3.3 高价值企业行业解决方案蓝图（580 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -676,6 +676,7 @@ flowchart LR
 600. **企业级实时语音与多模态智能体全景参考架构、L1–L5 成熟度演进模型与首席架构师选型总纲（`2026 Master Blueprint` 第 600 篇里程碑指南：五层标准参考架构 + 十大不可妥协生产架构铁律 + 12 大核心行业选型速查矩阵 + 90 天 `L1→L5` 渐进式投产路线图实现 `<480ms` 首字延迟、`86.4%` 自助闭环、`0.00%` 越权工具调用与 `97%` 单通综合成本压降）方案**：[中文](./docs/enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.md) | [EN](./docs/enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.en.md)
 601. **电信运营商与宽带服务商（`Telco / ISP`）实时语音智能体架构选型指南：`5G 新通话（VoNR DataChannel）` 双屏协同、`TR-069` 光猫秒级预检自愈与确定性 `ARPU` 挽留矩阵（振铃 `<70ms` 探测局端 `OLT` 光功率与家庭网关 `TR-069` 实现 `79.4%` 宽带远程自愈并砍掉 `68%` 无效装维上门、`3GPP TS 26.114 IMS DataChannel` 在系统原生拨号盘内弹出账单对比卡片将解释时长从 `280s` 压至 `54s`、以及外部 `CLV` 确定性两步挽留矩阵配 `FTC Click-to-Cancel` 合规锁将挽留率从 `29.4%` 提至 `64.8%` 每百万用户年创效 `$736万`）方案**：[中文](./docs/telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.md) | [EN](./docs/telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.en.md)
 602. **能源电力、燃气与公用事业（`95598 / Power, Gas & Water Utilities`）实时语音智能体架构选型指南：`<80ms` 燃气泄漏/断线生命安全直转、`AMI` 智能电表停电预检与万人台风脉冲吸收（`<80ms` 燃气异味/断线冒火花/`3kHz` CO 报警音物理旁路 LLM 强制播报室外撤离指令并 `<150ms` 带 GIS 坐标直通 24h 抢修台、振铃 `<65ms` `AMI` 电表 `240V` 实时 Ping 配 `OMS` 馈线拓扑吸收 `89.4%` 台风停电脉冲并砍掉 `64%` 户内空开跳闸假报修出车、以及 `Medical Baseline` 呼吸机住户与高低温禁停电硬锁每 200 万块表计年净省 `$364万`）方案**：[中文](./docs/public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.md) | [EN](./docs/public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.en.md)
+603. **车险与财产险第一现场报案（`Auto & P&C Insurance FNOL`）、车载碰撞 `eCall` 急救联动、视觉定损与道路救援实时语音智能体架构选型指南（`<100ms` 气囊触发/人伤/电车电池冒烟抢占直连 `120/911`、通话内 `<45s` 引导拍摄 3 张防伪实景图将派错平板拖车空跑率从 `23.5%` 压至 `0.8%` 并现场分流 `>=78% ACV` 全损车每案立省 `$420` 修理厂停放费、以及 `120ms` 禁反言法务熔断实现 `0.00%` 越权全赔承诺将报案耗时从 `18.4分钟` 压至 `3.2分钟` 每 25 万案年净省 `$906.4万`）方案**：[中文](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.md) | [EN](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.en.md)
 
 ---
 

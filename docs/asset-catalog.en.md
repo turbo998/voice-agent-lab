@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **602 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **603 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (602 Bilingual Guides)
+## 3. Solution Architect Selection Guides (603 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (579 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (580 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -646,3 +646,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 600. **2026 Enterprise Real-Time Voice & Multimodal AI Master Blueprint (Milestone #600): 5-Layer Canonical Reference Architecture, 10 Non-Negotiable Production Laws, 12-Vertical Selection Matrix & 90-Day `L1 → L5` Maturity Roadmap (`<480ms` P95 TTFA, `86.4%` Deflection, `0.00%` Unauthorized Tools & `-97%` Blended Cost per Call)**: [EN](./enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.en.md) | [中文](./enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.md)
 601. **Telecom & Broadband ISP Voice AI (`5G VoNR IMS DataChannel` + `<70ms` `TR-069 / OLT` Fiber Auto-Heal + Deterministic `CLV` Churn Retention) Selection Guide: `<70ms` `PON OLT` dBm + `TR-069` Remote Channel Heal (`79.4%` Self-Heal, `-68%` False Truck Rolls), `3GPP TS 26.114` Native Dialer Visual Bill-Diff (`280s → 54s` AHT) & `FTC Click-to-Cancel` 2-Offer `CLV` Matrix (`29.4% → 64.8%` Churn Save, `+$7.36M/Yr` per 1M Subscribers)**: [EN](./telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.en.md) | [中文](./telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.md)
 602. **Electric, Gas & Water Public Utility Voice AI (`<80ms` Gas-Leak/Downed-Wire Preemptor + `<65ms` `AMI Smart-Meter` Outage Triage + `Medical Baseline` Moratorium Lock) Selection Guide: `<80ms` Physical LLM Preemption + Evacuation Audio + `<150ms` CAD Bridge on Gas/`3kHz` CO Alarms, `<65ms` `AMI 240V` Ping vs. `OMS` Feeder Match (`89.4%` Storm Surge Containment in `38s`, `-64%` False Breaker Truck Rolls) & Life-Support Shutoff Lock (`+$3.64M/Yr` per 2M Meters)**: [EN](./public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.en.md) | [中文](./public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.md)
+603. **Auto & P&C Insurance FNOL Voice AI (`NG-eCall` Injury Preemption + 3-Photo Flatbed/Total-Loss Triage + `120ms` `Anti-Estoppel` Guard) Selection Guide: `<100ms` Injury & EV Thermal `911/EMS` Bridge, In-Call `<45s` 3-Photo WebRTC Triage (`23.5% → 0.8%` Wrong-Tow Rate, `-$420/Claim` Total-Loss Salvage Routing), `0.00%` Estoppel Coverage Leak & `18.4m → 3.2m` Intake (`+$9.06M/Yr` per 250k Claims)**: [EN](./auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.en.md) | [中文](./auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.md)

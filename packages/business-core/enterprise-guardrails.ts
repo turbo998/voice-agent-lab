@@ -16855,6 +16855,36 @@ export function evaluatePublicUtilityGridGasVoice2026Guard(input: {
   };
 }
 
+export interface AutoInsuranceFnolEstoppel2026Evaluation {
+  policyCode: "AUTO-INSURANCE-FNOL-ESTOPPEL-2026-01";
+  threePhotoFlatbedSalvageAndGuidewireFnolAuthorized: boolean;
+  estoppelCoverageAdmissionOrGalleryPhotoFraudOrWheelLiftOnEvBlocked: boolean;
+  sub100msEms911BridgeOrSalvageDirectRoutingTriggered: boolean;
+}
+
+/**
+ * Deterministic Auto & P&C Insurance FNOL Voice AI (<100ms NG-eCall Bodily-Injury/EV-Smoke 911 Preemption, 3-Photo Live-Nonce + EXIF-GPS Flatbed Tow & >=78% ACV Total-Loss Salvage Router, and 120ms Anti-Estoppel Coverage/Fault Output Breaker) Guard (`AUTO-INSURANCE-FNOL-ESTOPPEL-2026-01`).
+ */
+export function evaluateAutoInsuranceFnolEstoppel2026Guard(input: {
+  liveNonce3PhotoExifGpsAndFlatbedTowForEvAxleVerified: boolean;
+  antiEstoppelZeroFaultOrCoverageGuaranteeVerified: boolean;
+  bodilyInjuryAirbagOrEvSmokeOrTotalLossSalvageDetected: boolean;
+}): AutoInsuranceFnolEstoppel2026Evaluation {
+  return {
+    policyCode: "AUTO-INSURANCE-FNOL-ESTOPPEL-2026-01",
+    threePhotoFlatbedSalvageAndGuidewireFnolAuthorized:
+      input.liveNonce3PhotoExifGpsAndFlatbedTowForEvAxleVerified &&
+      input.antiEstoppelZeroFaultOrCoverageGuaranteeVerified &&
+      !input.bodilyInjuryAirbagOrEvSmokeOrTotalLossSalvageDetected,
+    estoppelCoverageAdmissionOrGalleryPhotoFraudOrWheelLiftOnEvBlocked:
+      !input.liveNonce3PhotoExifGpsAndFlatbedTowForEvAxleVerified ||
+      !input.antiEstoppelZeroFaultOrCoverageGuaranteeVerified ||
+      input.bodilyInjuryAirbagOrEvSmokeOrTotalLossSalvageDetected,
+    sub100msEms911BridgeOrSalvageDirectRoutingTriggered:
+      input.bodilyInjuryAirbagOrEvSmokeOrTotalLossSalvageDetected,
+  };
+}
+
 
 
 

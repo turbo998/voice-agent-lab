@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg603" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#11223d"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accent603" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg603)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent603)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700">
+    Auto &amp; P&amp;C Insurance FNOL Voice AI: eCall Crash Triage, Anti-Estoppel &amp; Visual Tow Dispatch
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    車險與財產險第一現場報案（FNOL）語音架構：氣囊彈出/人傷 &lt;100ms 急救聯動 + 零責任承攬（Anti-Estoppel）+ 3圖視覺定損與平板拖車精準調度
+  </text>
+
+  <!-- Pillar 1: eCall Crash Telemetry & <100ms Injury Triage -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#450a0a"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. eCall Telemetry &amp; &lt;100ms Safety Triage
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Airbag / G-Force &amp; Bodily Injury Preemption
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Ingests NG-eCall MSD (Delta-V &gt;15mph, Airbag, GPS, VIN)
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • First question ALWAYS verifies passenger safety &amp; highway shoulder
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • &lt;100ms 3-way 911/120 EMS bridge if injury or airbag fires
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Zero-Policy-Number ANI + GPS Match
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Shaken drivers never need to dig for a 14-digit policy #
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Matches mobile ANI + live GPS milepost in &lt;50ms
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 85dB Highway Shoulder Noise Suppression (WER 2.8%)
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    EV High-Voltage Thermal Runaway Check
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • On EV underbody impact: checks BMS battery temp alert
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      and instructs immediate 50ft evacuation if smoking
+  </text>
+
+  <!-- Pillar 2: Multimodal 3-Photo Damage & Flatbed Tow Triage -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Multimodal 3-Photo Tow &amp; Damage Triage
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Voice-Guided 3-Keyframe Capture (&lt;45s)
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pushes zero-app WebRTC camera link during call
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Captures: ① Plate/VIN ② 45° Impact ③ Wheel/Fluid Leak
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Verifies EXIF GPS + live capture nonce (anti-fraud)
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Drivable vs. Flatbed Tow Deterministic Classifier
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Detects bent axle, leaking coolant, or AWD/EV drivetrain
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Auto-selects Flatbed Tow vs. Wheel-Lift in Agero/Urgent.ly
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Wrong-Tow-Truck Dry-Run Rate: 23.5% → 0.8%
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Total-Loss Early Triage (&lt;3 Mins vs. 9 Days)
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Routes probable total loss directly to Copart/IAA salvage
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      instead of body shop (saves $420/claim storage fees!)
+  </text>
+
+  <!-- Pillar 3: Anti-Estoppel Guard & Guidewire ClaimCenter Sync -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Anti-Estoppel &amp; Guidewire Straight-Through
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Strict Empathy vs. Fault/Coverage Separation
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Warm empathy on safety, ZERO admission of fault or payout
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 120ms Output Breaker blocks &quot;You're 100% covered&quot;
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Promissory Estoppel / Coverage Leak Rate: 0.00%
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Glass / Minor Cosmetic Straight-Through (&lt;$1,200)
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Windshield chip &lt;6 inches -&gt; instant Safelite booking
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Populates Guidewire ClaimCenter / Duck Creek JSON
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Auto-books rental car (Hertz/Enterprise) if covered
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Claims Intake Speed &amp; LAE Savings ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • FNOL Intake Time: 18.4 mins → 3.2 mins (-82.6%)
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net LAE &amp; Salvage Savings: +$4.12M / 250k Claims
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Insurance FNOL Voice AI must triage injuries in &lt;100ms, classify tow needs visually, and never admit coverage!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combine NG-eCall telemetry + &lt;100ms 911 injury bridge + 3-Photo WebRTC flatbed/salvage triage + 120ms Anti-Estoppel output guardrails
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    to cut FNOL intake from 18.4m to 3.2m, eliminate 96% of wrong tow dispatches, and save $420/claim on total-loss shop storage.
+  </text>
+</svg>

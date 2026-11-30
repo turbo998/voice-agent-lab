@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 602 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 602 Guides](#-2-602-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 603 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 603 Guides](#-2-603-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 602 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 603 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (579 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (580 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -676,6 +676,7 @@ flowchart LR
 600. **2026 Enterprise Real-Time Voice & Multimodal AI Master Blueprint (Milestone #600): 5-Layer Canonical Reference Architecture, 10 Non-Negotiable Production Laws, 12-Vertical Selection Matrix & 90-Day `L1 → L5` Maturity Roadmap (`<480ms` P95 TTFA, `86.4%` Deflection, `0.00%` Unauthorized Tools & `-97%` Blended Cost per Call)**: [EN](./docs/enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-reference-architecture-maturity-model-decision-blueprint-selection-faq.md)
 601. **Telecom & Broadband ISP Voice AI (`5G VoNR IMS DataChannel` + `<70ms` `TR-069 / OLT` Fiber Auto-Heal + Deterministic `CLV` Churn Retention) Selection Guide: `<70ms` `PON OLT` dBm + `TR-069` Remote Channel Heal (`79.4%` Self-Heal, `-68%` False Truck Rolls), `3GPP TS 26.114` Native Dialer Visual Bill-Diff (`280s → 54s` AHT) & `FTC Click-to-Cancel` 2-Offer `CLV` Matrix (`29.4% → 64.8%` Churn Save, `+$7.36M/Yr` per 1M Subscribers)**: [EN](./docs/telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.en.md) | [中文](./docs/telecom-isp-5g-vonr-datacenter-channel-router-diagnostic-billing-retention-voice-selection-faq.md)
 602. **Electric, Gas & Water Public Utility Voice AI (`<80ms` Gas-Leak/Downed-Wire Preemptor + `<65ms` `AMI Smart-Meter` Outage Triage + `Medical Baseline` Moratorium Lock) Selection Guide: `<80ms` Physical LLM Preemption + Evacuation Audio + `<150ms` CAD Bridge on Gas/`3kHz` CO Alarms, `<65ms` `AMI 240V` Ping vs. `OMS` Feeder Match (`89.4%` Storm Surge Containment in `38s`, `-64%` False Breaker Truck Rolls) & Life-Support Shutoff Lock (`+$3.64M/Yr` per 2M Meters)**: [EN](./docs/public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.en.md) | [中文](./docs/public-utility-power-grid-outage-storm-water-gas-leak-emergency-voice-agent-selection-faq.md)
+603. **Auto & P&C Insurance FNOL Voice AI (`NG-eCall` Injury Preemption + 3-Photo Flatbed/Total-Loss Triage + `120ms` `Anti-Estoppel` Guard) Selection Guide: `<100ms` Injury & EV Thermal `911/EMS` Bridge, In-Call `<45s` 3-Photo WebRTC Triage (`23.5% → 0.8%` Wrong-Tow Rate, `-$420/Claim` Total-Loss Salvage Routing), `0.00%` Estoppel Coverage Leak & `18.4m → 3.2m` Intake (`+$9.06M/Yr` per 250k Claims)**: [EN](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.en.md) | [中文](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.md)
 
 ---
 
