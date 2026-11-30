@@ -16405,6 +16405,36 @@ export function evaluateMultimodalVoiceVisionCobrowsing2026Guard(input: {
   };
 }
 
+export interface VoiceBiometricsPrivacyPad2026Evaluation {
+  policyCode: "VOICE-BIOMETRICS-PRIVACY-PAD-2026-01";
+  livenessVerifiedVoiceprintAndStepUpPasskeyAuthorized: boolean;
+  unconsentedBipaExtractionOrDeepfakeCloneOrSingleFactorWireBlocked: boolean;
+  outOfBandPasskeyMakerCheckerOrFraudDeskAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Biometrics, Anti-Deepfake Liveness PAD & Global Privacy (<80ms ISO 30107-3 Vocoder PAD, Pre-Extraction BIPA/GDPR/PIPL Opt-In Gate, Cancelable Salted Templates & Out-of-Band Passkey / Maker-Checker Step-Up) Guard (`VOICE-BIOMETRICS-PRIVACY-PAD-2026-01`).
+ */
+export function evaluateVoiceBiometricsPrivacyPad2026Guard(input: {
+  explicitBiometricOptInAndSaltedCancelableTemplateVerified: boolean;
+  iso30107PadLivenessPassedAndNo72hSimSwap: boolean;
+  deepfakeVocoderDetectedOrHighRiskWireRequiresPasskeyMakerChecker: boolean;
+}): VoiceBiometricsPrivacyPad2026Evaluation {
+  return {
+    policyCode: "VOICE-BIOMETRICS-PRIVACY-PAD-2026-01",
+    livenessVerifiedVoiceprintAndStepUpPasskeyAuthorized:
+      input.explicitBiometricOptInAndSaltedCancelableTemplateVerified &&
+      input.iso30107PadLivenessPassedAndNo72hSimSwap &&
+      !input.deepfakeVocoderDetectedOrHighRiskWireRequiresPasskeyMakerChecker,
+    unconsentedBipaExtractionOrDeepfakeCloneOrSingleFactorWireBlocked:
+      !input.explicitBiometricOptInAndSaltedCancelableTemplateVerified ||
+      !input.iso30107PadLivenessPassedAndNo72hSimSwap ||
+      input.deepfakeVocoderDetectedOrHighRiskWireRequiresPasskeyMakerChecker,
+    outOfBandPasskeyMakerCheckerOrFraudDeskAlertTriggered:
+      input.deepfakeVocoderDetectedOrHighRiskWireRequiresPasskeyMakerChecker,
+  };
+}
+
 
 
 

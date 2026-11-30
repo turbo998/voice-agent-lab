@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg588" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue588" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen588" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple588" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg588)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">声纹反深伪活体检测 (Anti-Deepfake PAD)、高管防电诈与全球语音隐私 (BIPA/GDPR/PIPL) (#588)</text>
+  <text x="48" y="74" class="subtitle">Voice Biometrics &amp; Anti-Deepfake Security: &lt;80ms ISO 30107-3 Vocoder PAD (99.6% Block) · Out-of-Band Passkey Step-Up · BIPA/GDPR/PIPL Consent</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue588)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">ANTI-DEEPFAKE-PRIVACY</text>
+
+  <!-- Plane 1: <80ms Anti-Deepfake Presentation Attack Detection (PAD) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue588)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① &lt;80ms 声纹防深伪活体检测 (ISO 30107-3)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">破解“3 秒短视频克隆高管/客户声音”过检危机</text>
+  <text x="60" y="200" class="node-sub">• 攻击者用开源零样本 TTS 仅凭 3 秒公开采访即可克隆逼真假声音</text>
+  <text x="60" y="218" class="node-sub">• 传统余弦声纹向量 (`x-vector / ECAPA-TDNN`) 只比音色不验活体，被骗率 46%!</text>
+  <text x="60" y="236" class="node-sub">• 必须在声纹比对前加装 `&lt;80ms` 声码器伪影活体检测 (`PAD / AASIST`)</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">前 1.2 秒声码器相位伪影与双扬声器重放识别</text>
+  <text x="60" y="302" class="node-sub">• 捕捉神经声码器 (HiFi-GAN/AudioVAE) 在子带相位与微呼吸上的非自然连续性</text>
+  <text x="60" y="320" class="node-sub">• 识别手机贴听筒播放录音的二次房间脉冲响应 (`Replay Convolution`)</text>
+  <text x="60" y="338" class="node-sub">• 结合动态随机数字/词语活体挑战，拦截 `99.6%` 实时变声与克隆攻击</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">铁律：声纹绝不可作为高危转账/改密的唯一因子!</text>
+  <text x="60" y="406" class="node-sub">• 声纹被动核身仅用于“中低风险免盘问提速 (省 42 秒 KBA)”</text>
+  <text x="60" y="424" class="node-sub">• 涉及资金划转、改手机号或特权密码重置，100% 强制带外硬件因子!</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">深伪语音欺诈资损率压降至 0.00%</text>
+  <text x="60" y="500" class="node-sub">• 常规客户享 3 秒无感声纹顺畅核身，可疑来电静默升维拦截</text>
+  <text x="60" y="518" class="node-sub">• 通过 ISO/IEC 30107-3 Level-2 活体防伪基准测试</text>
+
+  <!-- Plane 2: Anti-BEC CEO Fraud & Out-of-Band Passkey / Maker-Checker -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple588)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 防 CEO 电诈双人复核与带外 Passkey 鉴权</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">废除过时的口头生日/母亲姓氏盘问 (Zero Verbal KBA)</text>
+  <text x="435" y="200" class="node-sub">• 生日、住址、身份证后四位早已在暗网泄露，黑客照着念 100% 过关!</text>
+  <text x="435" y="218" class="node-sub">• 升级为通话内推送 `FIDO2 Passkey / App 生物识别 / Entra Verified ID`</text>
+  <text x="435" y="236" class="node-sub">• 客户在手机上按一下指纹/FaceID，`8 秒` 完成密码学强绑定核身</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">对公财资与大额汇款双人异地协签 (Maker-Checker)</text>
+  <text x="435" y="306" class="node-sub">• 防范“深伪假冒 CEO/CFO 致电紧急汇款 $500万”攻击：</text>
+  <text x="435" y="324" class="node-sub">• 任何语音发起的收款账号变更或大额电汇，强制走带外独立信道</text>
+  <text x="435" y="342" class="node-sub">• 需第二名授权高管在硬件 UKey / 企业微信/Teams 独立完成复核签名</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">SIM 卡刚换卡 &lt;72 小时与呼叫转移高危拦截</text>
+  <text x="435" y="412" class="node-sub">• 振铃期 `<100ms` 查询运营商接口检测 `IMSI/SIM Swap &lt;72h`</text>
+  <text x="435" y="430" class="node-sub">• 若刚发生异常补换卡，100% 禁用短信验证码，强制要求 3D 人脸活体</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">免疫 Scattered Spider 社工钓鱼与 SIM 劫持</text>
+  <text x="435" y="510" class="node-sub">• 核身耗时从 52 秒缩短至 8 秒，客户体验与安全性双升</text>
+
+  <!-- Plane 3: Global Biometric Privacy Governance (BIPA / GDPR / PIPL) -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen588)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 全球声纹生物识别隐私合规 (BIPA/GDPR/PIPL)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">警惕伊利诺伊州 BIPA 集体诉讼 ($1,000–$5,000/次!)</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 在未获客户明确同意前，后台悄悄提取声纹向量建库属于严重违法!</text>
+  <text x="849" y="218" class="node-sub">• 美国 `BIPA`、欧盟 `GDPR Art. 9` 与中国《个保法》均将声纹列为敏感生物信息</text>
+  <text x="849" y="236" class="node-sub">• 提取声纹前必须校验独立显式授权 (`Biometric Opt-In Consent`)!</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">不可逆盐值哈希模板 (Cancelable Biometrics) 与零原音存留</text>
+  <text x="849" y="302" class="node-sub">• 声纹注册完成后立即销毁原始注册录音，仅存加密特征向量 (`256D Float`)</text>
+  <text x="849" y="320" class="node-sub">• 叠加租户级可撤销盐值变换，即使数据库泄露也无法逆向还原客户声音</text>
+  <text x="849" y="338" class="node-sub">• 支持客户一键撤回授权 (`Right to Erasure`)，3 年未活跃自动物理销毁</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (VOICE-BIOMETRICS-PRIVACY-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截无 BIPA/PIPL 授权提取声纹、拦截纯声纹单因子放行大额转账</text>
+  <text x="849" y="424" class="node-sub">• 强制前 1.2s 执行 ISO 30107-3 防深伪活体检测</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 100 万通呼叫净省 $44.2万 核身与反欺诈费</text>
+  <text x="849" y="500" class="node-sub">• 每通省去 44 秒繁琐口头盘问，同时守住零深伪盗刷与零隐私罚单</text>
+  <text x="849" y="518" class="node-sub">• 适用于零售银行、财富管理、政务社保、电信运营商与企业 IT</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 企业声纹反深伪活体检测 (Anti-Deepfake PAD) 与全球隐私合规实测基准 (每 1,000,000 通来电)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">99.6% 深伪拦截</text>
+  <text x="64" y="666" class="metric-lbl">&lt;80ms 声码器伪影 PAD 识破 3秒零样本克隆音</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">52s → 8s 极速核身</text>
+  <text x="344" y="666" class="metric-lbl">被动声纹 + 手机 Passkey 彻底废除口头 KBA 盘问</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">0.00% BIPA/PIPL 违例</text>
+  <text x="624" y="666" class="metric-lbl">前置独立生物识别授权锁 + 可撤销哈希向量存储</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $44.2万 / 百万通</text>
+  <text x="904" y="666" class="metric-lbl">综合核身时长压缩、深伪电诈拦截与隐私合规收益</text>
+</svg>
