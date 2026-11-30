@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **586 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **587 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（586 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（587 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（563 篇）
+### 3.3 高价值企业行业解决方案蓝图（564 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -630,3 +630,4 @@
 584. **企业实时语音知识库检索（Voice-Native RAG：`Azure AI Search / Qdrant / Pinecone`）架构设计指南：`T-300ms` 投机预取、同音字音素混合检索与 `<=35字` 口语摘要卡（`T-300ms` 流式 Partial-ASR 投机预取将句末净增检索延迟从 `1,850ms` 压至 `85ms`、稠密向量 + BM25 + 拼音/Metaphone 音素三路 RRF 将同音错别字召回率从 `64.0%` 提至 `98.2%`、入库预编译 `<=35字` 口语播报卡砍掉 `88.4%` RAG Token、以及双时态有效期硬过滤与 `<0.78` 诚实拒答每万小时净省 `$29.8万`）方案**：[中文](./voice-native-rag-speculative-prefetch-phonetic-rrf-spoken-card-summarizer-selection-faq.md) | [EN](./voice-native-rag-speculative-prefetch-phonetic-rrf-spoken-card-summarizer-selection-faq.en.md)
 585. **企业实时语音 AI 成本精算与容量规划（Voice FinOps）：`Azure PTU` vs. `PayGo` 溢流、3 轮音频上下文蒸馏与小模型（`SLM`）分层路由选型指南（3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 二次方膨胀砍掉 `63.8%` 长通话 Token 并锁定 `94.6%` 前缀缓存、日间 `P65` 基荷采购 `PTU` 配 `>=92%` 水位 `0ms` 溢流 `PayGo` 与夜间填谷跑话后 QA 实现 `88.4%` 利用率与 `0.00%` 429 掉线、以及 `72%` 轮次卸载至 `SLM` 加 `18秒` 口袋僵尸通话熔断将全栈单价从 `$0.145/min` 压至 `$0.039/min` 每千万分钟净省 `$106.0万`）方案**：[中文](./enterprise-voice-finops-ptu-vs-paygo-spillover-audio-context-compaction-slm-routing-selection-faq.md) | [EN](./enterprise-voice-finops-ptu-vs-paygo-spillover-audio-context-compaction-slm-routing-selection-faq.en.md)
 586. **企业合规智能外呼（Outbound Voice AI：线索极速回拨 / 续费回访）、`<380ms` 投机式信箱检测（Speculative AMD）与防封号治理（`STIR/SHAKEN + TCPA`）选型指南（官网留资 `<30秒` 极速回拨提转化 `3.9倍`、`<380ms` 投机式问候砍掉 `78.4%` 前 3 秒死寂秒挂并 `<650ms` 识破语音信箱/AI 代接秘书释放大模型省 `74.0%` Token、`STIR/SHAKEN A级` 品牌名片配单号 `<=50通/日` 温控将接通率从 `18.0%` 提至 `54.6%`、以及呼前授权哈希 + 区号∩邮编双时区宵禁锁与口头退订 `0ms` 零挽留熔断每万小时净创效 `$40.5万`）方案**：[中文](./outbound-voice-ai-sdr-lead-qualification-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.md) | [EN](./outbound-voice-ai-sdr-lead-qualification-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.en.md)
+587. **语音 + 视觉多模态协同交互（`Voice + 通话内 1.8s 相机看图 + WebRTC 屏幕同屏 + 可视化 IVR`）架构选型指南（通话不断线一键下发相机短链 `1.8秒` 解码 17 位序列号/铭牌并绘制 AR 红圈指导排障砍掉 `48.2%` 的 `$180` 冤枉上门派单、浏览器端截图前本地 `DOM` 密码/API 密钥硬涂黑配只读视觉激光笔实现 `0.00%` 密钥外泄、实时相机流双帧 3D 视差核验 `100%` 拦截网图骗保、以及 `<100ms` 声画双向同步可视化 IVR 每万通净省 `$38.6万`）方案**：[中文](./multimodal-voice-vision-screen-cobrowsing-sms-camera-ocr-visual-ivr-architecture-selection-faq.md) | [EN](./multimodal-voice-vision-screen-cobrowsing-sms-camera-ocr-visual-ivr-architecture-selection-faq.en.md)

@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **586 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **587 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (586 Bilingual Guides)
+## 3. Solution Architect Selection Guides (587 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (563 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (564 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -630,3 +630,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 584. **Enterprise Voice-Native RAG (Azure AI Search / Qdrant / Pinecone) Selection Guide: T-300ms Speculative Partial-ASR Prefetch (1,850ms → 85ms Net Lag), 3-Way Phonetic RRF (64.0% → 98.2% Homophone Recall), Pre-Compiled <=35-Word Spoken Cards (-88.4% RAG Tokens) & Hard Bitemporal + <0.78 Abstention Gate (-$298.0k/10k Hrs)**: [EN](./voice-native-rag-speculative-prefetch-phonetic-rrf-spoken-card-summarizer-selection-faq.en.md) | [中文](./voice-native-rag-speculative-prefetch-phonetic-rrf-spoken-card-summarizer-selection-faq.md)
 585. **Enterprise Voice AI FinOps & Capacity Planning (Azure PTU vs. PayGo Spillover + 3-Turn Audio Compaction + 72% SLM Tiering + 18s Zombie Breaker) Selection Guide: 3-Turn Rolling Audio Compaction (-63.8% Token Burn) + 94.6% Prefix Cache Pinning, Daytime P65 Base PTU + >=92% 0ms PayGo Spillover (88.4% PTU Util, 0.00% 429 Drops) & 72% SLM Offload + 18s Zombie Breaker ($0.145 → $0.039/min, -$1.06M/10M Mins)**: [EN](./enterprise-voice-finops-ptu-vs-paygo-spillover-audio-context-compaction-slm-routing-selection-faq.en.md) | [中文](./enterprise-voice-finops-ptu-vs-paygo-spillover-audio-context-compaction-slm-routing-selection-faq.md)
 586. **Enterprise Compliant Outbound Voice AI (<30s Speed-to-Lead + <380ms Speculative AMD + STIR/SHAKEN Branded Calling & TCPA Curfew Lock) Selection Guide: <30s Callback (3.9x Conversion) + <380ms Speculative Greeting (-78.4% 3s Hang-Ups, <650ms Voicemail/Screener Teardown = -74.0% Token Burn), STIR/SHAKEN Level-A + <=50/Day DID Cap (18.0% → 54.6% Answer Rate) & Pre-Dial PEWC Hash + AreaCode∩Zip Curfew + 0ms Zero-Rebuttal DNC (+$405.0k/10k Hrs)**: [EN](./outbound-voice-ai-sdr-lead-qualification-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.en.md) | [中文](./outbound-voice-ai-sdr-lead-qualification-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.md)
+587. **Multimodal Voice + Vision Co-Browsing (In-Call 1.8s Camera Vision + Client DOM-Redacted Screen Co-Browsing + Synchronized Visual IVR) Selection Guide: In-Call Zero-App 1.8s Nameplate/LED Vision + AR Red-Circle Overlay (31.0% → 78.6% Self-Heal, -48.2% $180 Truck Rolls), Pre-Capture Client DOM Secret Black-Out + Read-Only Spotlight (0.00% Key Leaks), 3D Parallax Anti-Fraud & <100ms Visual IVR Sync (-$386.0k/10k Calls)**: [EN](./multimodal-voice-vision-screen-cobrowsing-sms-camera-ocr-visual-ivr-architecture-selection-faq.en.md) | [中文](./multimodal-voice-vision-screen-cobrowsing-sms-camera-ocr-visual-ivr-architecture-selection-faq.md)

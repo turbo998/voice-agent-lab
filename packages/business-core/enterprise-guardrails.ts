@@ -16375,6 +16375,36 @@ export function evaluateOutboundVoiceSpeculativeAmdTcpa2026Guard(input: {
   };
 }
 
+export interface MultimodalVoiceVisionCobrowsing2026Evaluation {
+  policyCode: "MULTIMODAL-VOICE-VISION-COBROWSING-2026-01";
+  inCallCameraVisionAndReadOnlySpotlightAuthorized: boolean;
+  unredactedDomSecretFrameOrStaticGalleryFraudOrAutoClickBlocked: boolean;
+  arRedCircleSelfHealOverlayOrSub100msVisualIvrSyncTriggered: boolean;
+}
+
+/**
+ * Deterministic Multimodal Voice + Vision Co-Browsing (In-Call 1.8s Live Camera Vision with 3D Parallax Liveness, Pre-Capture Client DOM Secret/PII Masking, Read-Only Visual Spotlight & <100ms Synchronized Visual IVR) Guard (`MULTIMODAL-VOICE-VISION-COBROWSING-2026-01`).
+ */
+export function evaluateMultimodalVoiceVisionCobrowsing2026Guard(input: {
+  clientDomSecretsBlackedOutAndReadOnlySpotlightEnforced: boolean;
+  liveCamera3dParallaxVerifiedAndGalleryUploadDisabled: boolean;
+  arRedCircleHardwareSelfHealOrVisualIvrCardTapDetected: boolean;
+}): MultimodalVoiceVisionCobrowsing2026Evaluation {
+  return {
+    policyCode: "MULTIMODAL-VOICE-VISION-COBROWSING-2026-01",
+    inCallCameraVisionAndReadOnlySpotlightAuthorized:
+      input.clientDomSecretsBlackedOutAndReadOnlySpotlightEnforced &&
+      input.liveCamera3dParallaxVerifiedAndGalleryUploadDisabled &&
+      !input.arRedCircleHardwareSelfHealOrVisualIvrCardTapDetected,
+    unredactedDomSecretFrameOrStaticGalleryFraudOrAutoClickBlocked:
+      !input.clientDomSecretsBlackedOutAndReadOnlySpotlightEnforced ||
+      !input.liveCamera3dParallaxVerifiedAndGalleryUploadDisabled ||
+      input.arRedCircleHardwareSelfHealOrVisualIvrCardTapDetected,
+    arRedCircleSelfHealOverlayOrSub100msVisualIvrSyncTriggered:
+      input.arRedCircleHardwareSelfHealOrVisualIvrCardTapDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg587" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue587" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen587" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple587" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg587)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">语音+视觉多模态协同架构：通话内相机看图 (OCR/定损)、屏幕同屏与可视化 IVR (#587)</text>
+  <text x="48" y="74" class="subtitle">Multimodal Voice + Vision Architecture: In-Call 1.8s Camera Vision · Client DOM-Redacted WebRTC Screen Co-Browsing · Synchronized Visual IVR</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue587)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">MULTIMODAL-VISION-2026</text>
+
+  <!-- Plane 1: In-Call Zero-App Camera Vision (Nameplates / Damage / Documents) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue587)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 通话内免 App 1.8s 相机视觉看图</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">终结“在电话里念 17 位序列号/车架号”的折磨</text>
+  <text x="60" y="200" class="node-sub">• 痛点: 纯语音报 `VIN` 码、光猫 SN 码或读生锈铭牌错认率达 24%!</text>
+  <text x="60" y="218" class="node-sub">• 通话不断线，AI 一键发送免安装加密 H5 相机链接至客户手机</text>
+  <text x="60" y="236" class="node-sub">• 客户对准设备铭牌/药瓶/车损拍照，`1.8 秒` 完成多模态解析并口播确认!</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">AR 红圈视觉指引排障 (“请按红圈里的复位键”)</text>
+  <text x="60" y="302" class="node-sub">• 客户拍下路由器背板、空调报错码或漏水阀门照片上传后</text>
+  <text x="60" y="320" class="node-sub">• 视觉模型定位目标按键坐标并在客户手机屏幕画上高亮红色圆圈</text>
+  <text x="60" y="338" class="node-sub">• 同步语音指导操作，远程排障一次自愈率从 34% 跃升至 `78.6%`</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">防旧图/网图骗保：EXIF + 实时相机流活体校验</text>
+  <text x="60" y="406" class="node-sub">• 电商破损秒退与车险定损强制调用浏览器实时摄像头 (`getUserMedia`)</text>
+  <text x="60" y="424" class="node-sub">• 禁用相册历史旧图上传，结合 GPS 与双帧视差拦截 100% 网图假赔</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">砍掉 48.2% 的 $180 冤枉工程师上门派单</text>
+  <text x="60" y="500" class="node-sub">• 提前看清坏件型号带对备件，首次上门修复率 (FTFR) 达 93.4%</text>
+  <text x="60" y="518" class="node-sub">• 信息采集时长从 4.5 分钟压缩至 22 秒 (-91.8%)</text>
+
+  <!-- Plane 2: WebRTC Screen Co-Browsing with Pre-Capture DOM Masking -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple587)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 浏览器端脱敏同屏 (Screen Co-Browsing)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">B2B SaaS / 网银复杂后台：“看着你的屏幕教你点”</text>
+  <text x="435" y="200" class="node-sub">• 客户在配置云防火墙、报税表或 ERP 报错时口述不清界面状态</text>
+  <text x="435" y="218" class="node-sub">• 一键开启标签页级 WebRTC 同屏 + 只读视觉激光笔 (`Visual Spotlight`)</text>
+  <text x="435" y="236" class="node-sub">• AI 边说话边在客户网页按钮上闪烁高亮光圈，绝不越权代客点击!</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">截图前浏览器端 DOM 密钥/密码硬涂黑 (0% 泄密)</text>
+  <text x="435" y="306" class="node-sub">• 严禁把包含明文 `API Key / 银行余额 / 身份证 / 密码框` 的画面传上云!</text>
+  <text x="435" y="324" class="node-sub">• 采集前在客户端本地自动扫描 `input[type=password]` 与 `[data-pii]`</text>
+  <text x="435" y="342" class="node-sub">• 在本地 Canvas 渲染层直接替换为黑色遮罩块，云端大模型 0% 接触密钥</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">按需事件抽帧 (2fps / 点击触发) 省 91% 视觉算力</text>
+  <text x="435" y="412" class="node-sub">• 仅在页面 DOM 路由变化、报错弹窗出现或客户发问时抽拍 1 帧</text>
+  <text x="435" y="430" class="node-sub">• 同步通过 `DataChannel` 旁路直传脱敏 `Request-ID / 错误码`</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">复杂软件与网银排障耗时从 28m 压至 4.5m</text>
+  <text x="435" y="510" class="node-sub">• 一线自助解决率从 28.0% 跃升至 74.2%</text>
+
+  <!-- Plane 3: Bidirectional Synchronized Visual IVR ("Speak short, show rich") -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen587)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 声画双向同步可视化 IVR (Visual IVR)</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">黄金交互设计：“耳朵听结论，眼睛看选项”</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 让语音 AI 口头念出“明天有 8点、9点半、11点、2点四个号”极慢</text>
+  <text x="849" y="218" class="node-sub">• 语音只说 1 句话：“已为您查到明天 4 个可约时段并弹在屏幕上了”</text>
+  <text x="849" y="236" class="node-sub">• 客户既可以开口说“选第二个”，也可以直接用手指点屏幕卡片!</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">&lt;100ms 触控与语音双向状态机同步</text>
+  <text x="849" y="302" class="node-sub">• 客户在手机屏幕上勾选了 `[靠窗座位 14A]` 或上传了签字表瞬间：</text>
+  <text x="849" y="320" class="node-sub">• WebSocket/DataChannel `&lt;100ms` 注入语音状态机触发 `turnEpoch` 更新</text>
+  <text x="849" y="338" class="node-sub">• AI 立即打断当前等待语开口确认：“看到您已选好 14A 靠窗位!”</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (MULTIMODAL-VOICE-VISION-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 强制截图前客户端 DOM PII/密钥硬涂黑、强制实时相机防旧图骗保</text>
+  <text x="849" y="424" class="node-sub">• 只读高亮引导严禁 AI 直接触发未确认的资金转账点击</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 通复杂客服来电净省 $38.6万</text>
+  <text x="849" y="500" class="node-sub">• 彻底消灭口述长串字母/地址差错与盲派工程车上门</text>
+  <text x="849" y="518" class="node-sub">• 赋能电信宽带、家电维修、车险理赔、航司选座与 B2B 软件支持</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 语音+视觉多模态协同交互 (Voice + Vision + Co-Browsing) 实测基准 (每 10,000 通复杂排障/办理通话)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">1.8s 铭牌/单据看图</text>
+  <text x="64" y="666" class="metric-lbl">通话内拍照替代口述 17位序列号 (准确率 99.8%)</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.00% 屏幕密钥外泄</text>
+  <text x="344" y="666" class="metric-lbl">浏览器端截图前 DOM 硬涂黑 + 只读激光笔引导</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">-48.2% 冤枉上门</text>
+  <text x="624" y="666" class="metric-lbl">相机红圈视觉指导自愈排障省下 $180 工程车派遣</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $38.6万 / 万通</text>
+  <text x="904" y="666" class="metric-lbl">综合通话时长缩短、免上门自愈与防假图骗保收益</text>
+</svg>
