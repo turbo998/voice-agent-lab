@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg598" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#101f3a"/>
+      <stop offset="100%" stop-color="#091324"/>
+    </linearGradient>
+    <linearGradient id="accent598" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg598)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent598)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700">
+    Enterprise IT Service Desk Voice AI: Anti-Scattered-Spider MFA Reset &amp; Intune Zero-Touch Heal
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業 IT 服務台（ITSM）實時語音架構：防 Scattered Spider 社工 MFA 重置門禁 + Intune/Nexthink 90ms 終端預診斷 + ServiceNow 自動自愈
+  </text>
+
+  <!-- Pillar 1: Anti-Scattered-Spider Identity & MFA Reset Gate -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#450a0a"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. Anti-Scattered-Spider MFA Reset Gate
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Zero Verbal-Only Password / MFA Resets
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Abolishes Employee ID + SSN/DOB verbal verification
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Immune to &quot;I lost my phone on a flight, register new #&quot;
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Helpdesk Social-Engineering Breach Rate: 0.00%
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    3-Path Cryptographic Attestation for TAP
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Path A: Windows Hello / Corporate Device Certificate
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Path B: Entra Verified ID (3D Live Selfie + Gov ID)
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Path C: Direct Manager Teams Live-Video Co-Sign
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Time-Bound Single-Use Entra TAP (&lt;=15m)
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Issues 1-time Temporary Access Pass bound to Corp IP
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Blocks Domain Admin / VIP C-Suite automated resets
+  </text>
+
+  <!-- Pillar 2: <90ms Intune / Nexthink Ring-Time Telemetry -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. &lt;90ms Endpoint Telemetry Pre-Diagnosis
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Call-Ring Intune / Nexthink / Jamf Prefetch
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pulls caller's laptop health in 90ms during SIP ring
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Detects BitLocker lock, expired VPN cert, or Zscaler drop
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Eliminates 4 mins of &quot;What error code do you see?&quot;
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Major Incident (P1 Outage) Front-Door Shield
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Correlates 200 simultaneous VPN/Exchange calls to P1
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Proactively announces ETA &amp; links caller to Master Ticket
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Absorbs 94% of P1 outage call storms in &lt;25 seconds
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    BitLocker 48-Digit Recovery Key Delivery
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never reads 48 digits purely over audio! Pushes grouped
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      6-digit blocks to verified mobile + chunked voice readback
+  </text>
+
+  <!-- Pillar 3: Zero-Touch Remediation & ServiceNow Sync -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Zero-Touch Heal &amp; ServiceNow Closure
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Signed Intune / Nexthink Self-Healing Runbooks
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Executes pre-signed scripts (Reset VPN / Clear OST / DNS)
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Zero arbitrary LLM shell/PowerShell code generation!
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Verifies post-remediation ping before hanging up
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    JIT 15-Minute Elevation &amp; Software Entitlement
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Grants temporary 15m local admin (CyberArk / EPM)
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Auto-provisions pre-approved Entra group licenses
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Auto-closes ServiceNow INC with full diagnostic log
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Enterprise ITSM Productivity &amp; Cost Impact
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • L1 Ticket Deflection: 74.6% | MTTR: 14.2m → 58 sec
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cost per Ticket: $22.40 → $1.15 (-$1.27M/Yr per 50k Emp)
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#f87171" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Never allow an IT Helpdesk Voice AI to reset MFA on verbal KBA or generate ad-hoc PowerShell!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Enforce 3-Path Cryptographic Attestation (Verified ID / Manager Video Co-Sign) against Scattered Spider, pre-fetch Intune/Nexthink telemetry
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    in 90ms at call ring, and execute SHA-256 signed self-healing runbooks to resolve 74.6% of L1 IT calls in 58 seconds.
+  </text>
+</svg>

@@ -16705,6 +16705,36 @@ export function evaluateAccessibleElderlyWcagVoice2026Guard(input: {
   };
 }
 
+export interface ItServicedeskZeroTrustHeal2026Evaluation {
+  policyCode: "IT-SERVICEDESK-ZERO-TRUST-HEAL-2026-01";
+  verifiedIdTapAndSignedIntuneRunbookAuthorized: boolean;
+  verbalKbaMfaResetOrTier0AdminOrAdHocPowerShellBlocked: boolean;
+  managerTeamsVideoCoSignOrSocSecurityAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise IT Service Desk Voice AI (Anti-Scattered-Spider 3-Path Cryptographic Attestation with Zero Verbal-KBA MFA Resets, Tier-0/VIP Hard Block, <90ms Intune/Nexthink Telemetry Pre-Diagnosis & SHA-256 Pinned Self-Healing Runbooks) Guard (`IT-SERVICEDESK-ZERO-TRUST-HEAL-2026-01`).
+ */
+export function evaluateItServicedeskZeroTrustHeal2026Guard(input: {
+  verifiedId3dLivenessOrManagerCoSignAndNonTier0Verified: boolean;
+  sha256PinnedIntuneNexthinkRunbookAndRingTelemetryActive: boolean;
+  verbalOnlyMfaResetOrTier0AdminTargetAttempted: boolean;
+}): ItServicedeskZeroTrustHeal2026Evaluation {
+  return {
+    policyCode: "IT-SERVICEDESK-ZERO-TRUST-HEAL-2026-01",
+    verifiedIdTapAndSignedIntuneRunbookAuthorized:
+      input.verifiedId3dLivenessOrManagerCoSignAndNonTier0Verified &&
+      input.sha256PinnedIntuneNexthinkRunbookAndRingTelemetryActive &&
+      !input.verbalOnlyMfaResetOrTier0AdminTargetAttempted,
+    verbalKbaMfaResetOrTier0AdminOrAdHocPowerShellBlocked:
+      !input.verifiedId3dLivenessOrManagerCoSignAndNonTier0Verified ||
+      !input.sha256PinnedIntuneNexthinkRunbookAndRingTelemetryActive ||
+      input.verbalOnlyMfaResetOrTier0AdminTargetAttempted,
+    managerTeamsVideoCoSignOrSocSecurityAlertTriggered:
+      input.verbalOnlyMfaResetOrTier0AdminTargetAttempted,
+  };
+}
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 597 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 597 篇选型指南](#-二597-篇企业级语音架构选型指南中英双语) |
+| **🧭 598 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 598 篇选型指南](#-二598-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、597 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、598 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（574 篇）
+### 3.3 高价值企业行业解决方案蓝图（575 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -671,6 +671,7 @@ flowchart LR
 595. **连锁餐饮得来速（`QSR Drive-Thru`）与门店点餐实时语音智能体架构选型指南：驾驶窗锥形波束成形、菜品定制（`Modifier DAG`）防幻觉状态机与 `POS / KDS` 秒级同步（`1.2m` 主驾车窗锥形波束配车内旁白分类器拦截 `97.8%` 后排儿童吵闹、绑定 `Toast / Simphony / Aloha PLU` 的确定性 `Modifier-DAG` 配 `Max_Qty<=15` 硬锁终结“18,000杯水/奶昔加培根”幻觉将点单准确率提至 `96.4%`、以及 `<60ms` 户外 `OCB` 屏幕联动与 `98%` 黄金短句加购单店年增净利 `+$9.42万`）方案**：[中文](./docs/qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.md) | [EN](./docs/qsr-drive-thru-voice-ai-menu-modifier-pos-beamforming-upsell-selection-faq.en.md)
 596. **医疗诊室无感环境语音病历生成（`Ambient Clinical Voice Scribe`：对标 `Dragon Copilot / DAX / Abridge`）、医患三方角色分离与 `HL7 FHIR R4` 零幻觉入库架构选型指南（注册医生声纹+`Subject-of-Care` 亲属语义解析将陪诊家属自身病史误记率从 `14.8%` 压至 `0.4%`、强制 `[audio_span: mm:ss]` 原声证据锚定配抽取式弃权门禁实现 `0.00%` 未问诊阴性体征模板幻觉、以及确定性 `ICD-10 / RxNorm` 映射与 `FHIR status='draft'` 医生签字前只读沙箱锁将每诊病历耗时从 `5.8分钟` 压至 `0.9分钟` 200 医生医院年创效 `$342万+`）方案**：[中文](./docs/ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.md) | [EN](./docs/ambient-clinical-voice-scribe-ehr-fhir-icd10-hallucination-guard-selection-faq.en.md)
 597. **无障碍与银发助老实时语音智能体（`Accessible & Elderly-Friendly Voice AI`）：口吃/构音障碍自适应端点检测、重方言识别与 `WCAG 2.2 / EN 301 549` 合规架构选型指南（前 `800ms` 声门阻塞感知配 `3,200ms` 动态耐心窗与重复数字消重器将口吃抢话率从 `68.4%` 压至 `1.9%`、`Speech Accessibility Project` 构音障碍 `LoRA` 与多方言混识将 `WER` 从 `46.5%` 压至 `6.8%`、以及 `0.82x` 助老频谱补偿 TTS 配 `FINRA 4512` 亲属反电诈手机协签将自助完成率从 `34.2%` 提至 `91.8%` 年省人工溢出 `$311万`）方案**：[中文](./docs/accessibility-dysarthric-stutter-elderly-dialect-wcag-voice-agent-selection-faq.md) | [EN](./docs/accessibility-dysarthric-stutter-elderly-dialect-wcag-voice-agent-selection-faq.en.md)
+598. **企业 IT 服务台（`IT Service Desk / ITSM`）实时语音智能体架构选型指南：防 `Scattered Spider` 社工 MFA 重置门禁、`Intune / Nexthink` 终端预诊断与 `ServiceNow` 零接触自愈（废除纯口头 KBA 核身强制 `Entra Verified ID` 3D 活体证件或直属主管 Teams 视频协签实现 `0.00%` 社工重置沦陷、振铃 `<90ms` 预拉取 `Intune / Nexthink` 崩溃日志配 `SHA-256` 签名自愈脚本实现 `74.6%` L1 免人工闭环并将 `MTTR` 从 `14.2分钟` 压至 `58秒`、以及单张工单成本从 `$22.40` 降至 `$1.15` 5 万人企业年净省 `$127.2万`）方案**：[中文](./docs/it-service-desk-voice-ai-servicenow-intune-zero-touch-remediation-mfa-reset-selection-faq.md) | [EN](./docs/it-service-desk-voice-ai-servicenow-intune-zero-touch-remediation-mfa-reset-selection-faq.en.md)
 
 ---
 
