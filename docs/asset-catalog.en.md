@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **574 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **575 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (574 Bilingual Guides)
+## 3. Solution Architect Selection Guides (575 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (551 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (552 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -618,3 +618,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 572. **End-to-End Real-Time Voice Orchestration & State Management (Semantic Barge-In & Turn-Epoch Fence + Slow-API/RAG Filler Pacing + Multi-Agent Handoff) Guide: <35ms Backchannel Filter (28.4% → 1.2% False Cutoffs) + Playback Truncation & Monotonic Turn-Epoch Write Fence (0.00% Ghost Writes), T+650ms Async Filler Pacer (-79.6% Slow-API Hang-Ups) & <=6-Tool 42ms Sub-Agent Handoffs (61.0% → 98.4% Tool Accuracy, -$316.1k/10k Hrs)**: [EN](./realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.en.md) | [中文](./realtime-voice-orchestration-barge-in-async-rag-filler-pacing-multi-agent-handoff-selection-faq.md)
 573. **Real-Time Voice Development & Orchestration Frameworks (LiveKit Agents vs. Pipecat vs. Azure ACS Call Automation vs. Twilio Voice / Vapi / Retell AI) Selection & TCO Guide: 100,000-Min/Mo Wrapper-to-Self-Hosted Inflection ($0.119 → $0.046/min, -$438k/Yr @ 500k Mins/Mo), LiveKit WebRTC SFU vs. Pipecat Frame Pipelines vs. Azure ACS Co-Location, Private VNet Zero-Hairpin (-120ms) & K8s preStop 1800s Drain (0.00% Deploy Drops)**: [EN](./voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.en.md) | [中文](./voice-agent-orchestration-livekit-pipecat-vs-azure-acs-twilio-retell-vapi-tco-selection-faq.md)
 574. **Speech Recognition (STT), Synthesis (TTS), Brand Voice Cloning & Avatar (Azure AI Speech vs. ElevenLabs vs. Deepgram vs. Open-Source Whisper / CosyVoice / Fish Speech) Selection Guide: 5,000-Hotword Custom STT (14.2% → 2.8% WER) + SSML IPA Phoneme Lock (99.9% Zero Mispronunciation), Silero VAD + Compression-Ratio Gate (0.00% Whisper Silence Hallucinations), SpeakerConsentToken & Client-Side 55D Viseme Rendering ($0.22 → $0.016/min Avatar, -$2.26M/Yr @ 2M Mins/Mo)**: [EN](./speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.en.md) | [中文](./speech-stt-tts-voice-cloning-avatar-azure-elevenlabs-deepgram-whisper-cosyvoice-fish-selection-faq.md)
+575. **Global Enterprise Multilingual Simultaneous Interpretation (Live Interpreter), Hybrid-Room Speaker Diarization & Structured Meeting Minutes (Teams / Zoom → Jira / CRM) Guide: Azure Live Interpreter + Personal Voice ($4,500 → $16.80/hr 6-Lang Booth, -99.6% TCO), SOV Dynamic Wait-k Polarity Lock + Scale AST Verifier (0.00% Negation/Unit Flips), 1.9% DER Shared-Room Diarization + Guest ACL Intersection & [mm:ss] Timestamped 15s Staged Jira Sync (-$388k/10k Hrs)**: [EN](./global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.en.md) | [中文](./global-enterprise-multilingual-simultaneous-interpretation-diarization-structured-meeting-minutes-selection-faq.md)

@@ -16015,6 +16015,36 @@ export function evaluateSpeechSttTtsAvatarSelection2026Guard(input: {
   };
 }
 
+export interface GlobalMeetingInterpreterMinutes2026Evaluation {
+  policyCode: "GLOBAL-MEETING-INTERPRETER-MINUTES-2026-01";
+  liveInterpretationAndTimestampedJiraSyncAuthorized: boolean;
+  sovPolarityFlipOrExternalGuestConfidentialLeakOrUnquotedTaskBlocked: boolean;
+  offTheRecordRamPurgeOrStagedAdaptiveCardApprovalTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Enterprise Simultaneous Interpretation, Hybrid-Room Diarization & Structured Meeting Minutes (SOV Dynamic Wait-k Polarity Lock + Scale AST Verifier, Attendee Roster ACL Intersection & [mm:ss] Timestamped Staged Jira/CRM Sync) Guard (`GLOBAL-MEETING-INTERPRETER-MINUTES-2026-01`).
+ */
+export function evaluateGlobalMeetingInterpreterMinutes2026Guard(input: {
+  sovWaitKPolarityClosedAndNumberScaleAstVerified: boolean;
+  attendeeAclIntersectionAppliedAndActionItemTimestampQuoted: boolean;
+  offTheRecordSessionOrHostApprovalPendingBeforeJiraWrite: boolean;
+}): GlobalMeetingInterpreterMinutes2026Evaluation {
+  return {
+    policyCode: "GLOBAL-MEETING-INTERPRETER-MINUTES-2026-01",
+    liveInterpretationAndTimestampedJiraSyncAuthorized:
+      input.sovWaitKPolarityClosedAndNumberScaleAstVerified &&
+      input.attendeeAclIntersectionAppliedAndActionItemTimestampQuoted &&
+      !input.offTheRecordSessionOrHostApprovalPendingBeforeJiraWrite,
+    sovPolarityFlipOrExternalGuestConfidentialLeakOrUnquotedTaskBlocked:
+      !input.sovWaitKPolarityClosedAndNumberScaleAstVerified ||
+      !input.attendeeAclIntersectionAppliedAndActionItemTimestampQuoted ||
+      input.offTheRecordSessionOrHostApprovalPendingBeforeJiraWrite,
+    offTheRecordRamPurgeOrStagedAdaptiveCardApprovalTriggered:
+      input.offTheRecordSessionOrHostApprovalPendingBeforeJiraWrite,
+  };
+}
+
 
 
 

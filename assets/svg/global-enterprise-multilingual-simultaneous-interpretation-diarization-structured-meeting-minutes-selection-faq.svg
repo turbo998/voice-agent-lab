@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg575" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue575" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen575" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple575" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20.5px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg575)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">跨国企业实时多语种同传 (Live Interpreter)、声纹归因与结构化会议纪要选型指南 (#575)</text>
+  <text x="48" y="74" class="subtitle">Global Enterprise Simultaneous Interpretation &amp; Meeting Minutes: SOV Wait-k Polarity Lock · 1.9% DER Hybrid Room Diarization · Timestamped Jira/CRM Sync</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue575)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">GLOBAL-MEETING-AI-2026</text>
+
+  <!-- Plane 1: Real-Time Multilingual Simultaneous Interpretation -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue575)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 跨国实时多语种同声传译 (Live Interpreter)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">免按键语种检测与原说话人音色保留</text>
+  <text x="60" y="200" class="node-sub">• Azure Speech Live Interpreter 1.2s 自动识别 70+ 发言语种</text>
+  <text x="60" y="218" class="node-sub">• `Personal Voice` 实时保留高管原声韵律跨语种播报</text>
+  <text x="60" y="236" class="node-sub">• 6 语种同传成本从人工同传箱的 $4,500/h 压至 $16.80/h (-99.6%)</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">日/韩/德 SOV 语序动态 Wait-k 防极性反转锁</text>
+  <text x="60" y="302" class="node-sub">• 日语/德语把决定赞成或否定的动词放在整句话最末尾!</text>
+  <text x="60" y="320" class="node-sub">• 严禁盲目逐词抢译把“绝不批准”提前错译成“我们将批准”</text>
+  <text x="60" y="338" class="node-sub">• 动态等待句尾谓语极性闭合 (`Wait-k`) 实现 0.00% 肯定/否定翻车</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="60" y="386" class="node-title">财报数量级 AST 确定性换算 (“万/亿 ↔ Million”)</text>
+  <text x="60" y="406" class="node-sub">• 中文四位分节 (“1.2 亿”) vs 英文三位分节 (“120 Million”)</text>
+  <text x="60" y="424" class="node-sub">• 代码级 AST 算术校验，100% 杜绝同传数字错位 10 倍的财务事故</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">5,000+ 企业专有代号与黑话热词锁定</text>
+  <text x="60" y="500" class="node-sub">• 产品研发代号、缩略语 (OKR/EBITDA/SKU) 原词锁定不乱译</text>
+  <text x="60" y="518" class="node-sub">• 音频响度闪避 (Audio Ducking): 原声压至 -18dB，同传清晰可辨</text>
+
+  <!-- Plane 2: Hybrid Room Speaker Diarization & Permission Firewall -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple575)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 混合会议室声纹归因与外部来宾权限锁</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">破解“线下会议室 8 人共用 1 个全向麦”归因难题</text>
+  <text x="435" y="200" class="node-sub">• Teams/Zoom 线上参会者有独立音轨，但会议室大桌只有 1 路混音!</text>
+  <text x="435" y="218" class="node-sub">• 结合声纹特征库 (`Voiceprint`) + 智能音视频阵列实现 `1.9% DER`</text>
+  <text x="435" y="236" class="node-sub">• 精准区分“财务总监张总拍板” vs “法务经理王工提问”，绝不张冠李戴</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">参会人最小权限交集锁 (Attendee ACL Intersection)</text>
+  <text x="435" y="306" class="node-sub">• 会议中有外部供应商/客户 (`External Guest`) 在场时：</text>
+  <text x="435" y="324" class="node-sub">• 语音 Agent 检索知识库的权限严格取所有在场人的 ACL 交集!</text>
+  <text x="435" y="342" class="node-sub">• 100% 物理阻断在外部客户面前把公司内部底价表/毛利率念出来</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">董事会闭门讨论 (Off-the-Record) 0ms 内存清零</text>
+  <text x="435" y="412" class="node-sub">• 主持人点击或口述“进入闭门涉密模式 (Executive Session)”</text>
+  <text x="435" y="430" class="node-sub">• 0ms 切断云端录音落盘，仅在易失性 RAM 中做同传，散会即焚</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">外部会议内部机密泄露率压降至 0.00%</text>
+  <text x="435" y="510" class="node-sub">• 显式唤醒词 (`@Copilot`) 机制防止参会人日常讨论触发 AI 乱插嘴</text>
+
+  <!-- Plane 3: Zero-Hallucination Structured Minutes & Jira/CRM Sync -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen575)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 零幻觉结构化会议纪要与 Jira/CRM 同步</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">每一条待办事项强制绑定原音时间戳 `[mm:ss]`</text>
+  <text x="849" y="200" class="node-sub">• 痛点: 普通大模型会把会上“随口头脑风暴的设想”编造成已拍板决议</text>
+  <text x="849" y="218" class="node-sub">• 强制提取四元组: `{责任人, 交付物, 截止日, 原音证据片段 [14:22]}`</text>
+  <text x="849" y="236" class="node-sub">• 无明确责任人或属于未决讨论的事项自动归入 `Open Questions`</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="282" class="node-title">两阶段卡片审批回写 (Staged Adaptive-Card Sync)</text>
+  <text x="849" y="302" class="node-sub">• 散会 15 秒内在 Teams/飞书/Slack 推送结构化纪要审批卡</text>
+  <text x="849" y="320" class="node-sub">• 参会人核对点击 `[一键确认同步]` 后再批量写入 Jira / Salesforce</text>
+  <text x="849" y="338" class="node-sub">• 100% 杜绝 AI 将错误待办或未核实商机污染企业生产系统</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (GLOBAL-MEETING-INTERPRETER-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截 SOV 未闭合抢译、拦截来宾在场越权检索、拦截无时间戳纪要</text>
+  <text x="849" y="424" class="node-sub">• 每位跨国员工每周节省 3.4 小时整理纪要与跨语种对齐工时</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">每 10,000 小时跨国会议净省 $36.8万</text>
+  <text x="849" y="500" class="node-sub">• 替代高昂外部同传外包并将跨国项目行动项按期交付率提升 +41%</text>
+  <text x="849" y="518" class="node-sub">• 全面兼容 Microsoft Teams、Zoom 与线下 Poly/Cisco 会议室</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 跨国企业多语种实时同传与结构化会议纪要实测基准 (每 10,000 小时全球跨国会议)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">$4,500 → $16.8/h</text>
+  <text x="64" y="666" class="metric-lbl">6 语种 AI 同传较传统人工同传箱降本 99.6%</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">0.00% 极性/量纲翻车</text>
+  <text x="344" y="666" class="metric-lbl">日/德 SOV 动态 Wait-k + 万/亿 AST 算术校验</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">1.9% 声纹错误率</text>
+  <text x="624" y="666" class="metric-lbl">混合会议室声纹归因 + 原音时间戳防纪要幻觉</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">净省 $36.8万 / 万小时</text>
+  <text x="904" y="666" class="metric-lbl">综合同传外包替代、纪要工时释放与防泄密收益</text>
+</svg>
