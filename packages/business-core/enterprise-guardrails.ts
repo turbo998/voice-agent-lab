@@ -16765,6 +16765,36 @@ export function evaluateLogisticsFreightEldVoice2026Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceMasterBlueprint2026Evaluation {
+  policyCode: "ENTERPRISE-VOICE-MASTER-BLUEPRINT-2026-01";
+  fiveLayerCanonicalVoiceProductionReleaseAuthorized: boolean;
+  tcpLastMileOrUnquarantinedToolOrMissingAcousticCiBlocked: boolean;
+  sub15sStickyCanaryRollbackOr120msAudioBreakerTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice & Multimodal AI Master Blueprint (5-Layer Canonical Architecture: Last-Mile UDP WebRTC/SBC SIP, <180ms Semantic Barge-In + Turn-Epoch Fence, 72% SLM/Cascaded + S2S Hybrid Router with 3-Turn Audio Compaction, Quarantined Dual-LLM Session-JWT Broker + 120ms Audio Breaker, and 500-Call Noisy Acoustic CI + Call-ID Sticky Canary) Guard (`ENTERPRISE-VOICE-MASTER-BLUEPRINT-2026-01`).
+ */
+export function evaluateEnterpriseVoiceMasterBlueprint2026Guard(input: {
+  udpWebRtcOrDirectSbcAndSemanticBargeInEpochFenceActive: boolean;
+  quarantinedDualLlmSessionJwtAnd120msAudioBreakerVerified: boolean;
+  missing500CallAcousticCiOrUncompactedAudioOrCanaryBreach: boolean;
+}): EnterpriseVoiceMasterBlueprint2026Evaluation {
+  return {
+    policyCode: "ENTERPRISE-VOICE-MASTER-BLUEPRINT-2026-01",
+    fiveLayerCanonicalVoiceProductionReleaseAuthorized:
+      input.udpWebRtcOrDirectSbcAndSemanticBargeInEpochFenceActive &&
+      input.quarantinedDualLlmSessionJwtAnd120msAudioBreakerVerified &&
+      !input.missing500CallAcousticCiOrUncompactedAudioOrCanaryBreach,
+    tcpLastMileOrUnquarantinedToolOrMissingAcousticCiBlocked:
+      !input.udpWebRtcOrDirectSbcAndSemanticBargeInEpochFenceActive ||
+      !input.quarantinedDualLlmSessionJwtAnd120msAudioBreakerVerified ||
+      input.missing500CallAcousticCiOrUncompactedAudioOrCanaryBreach,
+    sub15sStickyCanaryRollbackOr120msAudioBreakerTriggered:
+      input.missing500CallAcousticCiOrUncompactedAudioOrCanaryBreach,
+  };
+}
+
 
 
 
