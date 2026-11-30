@@ -16255,6 +16255,36 @@ export function evaluateMsftCopilotFoundrySelection2026Guard(input: {
   };
 }
 
+export interface GlobalCcaasPlatformSelection2026Evaluation {
+  policyCode: "GLOBAL-CCAAS-PLATFORM-SELECTION-2026-01";
+  frontDoorSbcDeflectionAndTransparentCloudTcoAuthorized: boolean;
+  flatOutcomeMarkupOnCommodityCallsOrAudioHookTromboningBlocked: boolean;
+  sipReferZeroMsAiMediaReleaseOrTeamsSwarmingTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Cloud CCaaS & Voice AI Platform Selection (Front-Door SBC Deflection Ahead of Incumbent CCaaS, 0ms SIP REFER Media Re-Anchoring Anti-Tromboning & Cloud-Native Unit-Cost Protection vs. Flat Outcome Pricing) Guard (`GLOBAL-CCAAS-PLATFORM-SELECTION-2026-01`).
+ */
+export function evaluateGlobalCcaasPlatformSelection2026Guard(input: {
+  frontDoorSbcDeflectsTier1WithoutAudioHookExportTax: boolean;
+  unitCostAuditedAgainstFlatOutcomeMarkupAndMaccEligible: boolean;
+  humanEscalationSipReferMediaReAnchorOrTeamsSwarmRequired: boolean;
+}): GlobalCcaasPlatformSelection2026Evaluation {
+  return {
+    policyCode: "GLOBAL-CCAAS-PLATFORM-SELECTION-2026-01",
+    frontDoorSbcDeflectionAndTransparentCloudTcoAuthorized:
+      input.frontDoorSbcDeflectsTier1WithoutAudioHookExportTax &&
+      input.unitCostAuditedAgainstFlatOutcomeMarkupAndMaccEligible &&
+      !input.humanEscalationSipReferMediaReAnchorOrTeamsSwarmRequired,
+    flatOutcomeMarkupOnCommodityCallsOrAudioHookTromboningBlocked:
+      !input.frontDoorSbcDeflectsTier1WithoutAudioHookExportTax ||
+      !input.unitCostAuditedAgainstFlatOutcomeMarkupAndMaccEligible ||
+      input.humanEscalationSipReferMediaReAnchorOrTeamsSwarmRequired,
+    sipReferZeroMsAiMediaReleaseOrTeamsSwarmingTriggered:
+      input.humanEscalationSipReferMediaReAnchorOrTeamsSwarmRequired,
+  };
+}
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **582 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **583 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（582 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（583 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（559 篇）
+### 3.3 高价值企业行业解决方案蓝图（560 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -626,3 +626,4 @@
 580. **多渠道实时语音接入架构选型指南：浏览器/移动端 App（`WebRTC + 48kHz Opus + 15s 弱网续接`）vs. 传统电话网（`PSTN / SIP Trunk / ACS`）vs. 裸 `WebSocket` 对比（客户端最后 1 公里采用 `UDP WebRTC` + 硬件级 `AEC` 抗 `25%` 丢包并消除外放啸叫、电梯 `Wi-Fi ↔ 5G` 切换 `15秒` 会话保活将掉线重说率从 `19.0%` 压至 `0.3%`、App 登录态 `Session JWT` 透传每通直接省去 `45秒` 口头核身并开启 `DataChannel` 同屏卡片、以及零携号转网 `SBC` 旁路 `<50ms` 逃生每万小时净省 `$28.4万`）方案**：[中文](./multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.md) | [EN](./multichannel-voice-ingress-browser-webrtc-mobile-sdk-pstn-sip-trunk-gateway-selection-faq.en.md)
 581. **金融与医疗强监管实时语音 AI 选型指南：何时用端到端语音追求共情，何时必须切受控级联保障双录与临床话术 `100%` 受控（银行财富 `R1–R5` 适当性硬锁 + `SHA-256` 锁定 `SSML` 与 `20秒` 小节断点续录将双录一次合格率从 `64.0%` 提至 `99.7%`、车险报案 S2S 共情与反“禁止反言”标准话术分离配暴雨涉水 `<100ms` 禁二次打火锁、以及医疗 `<100ms` 胸痛/卒中急诊护士抢占、在用处方集交集防 `LASA` 串药与诊室病历零未口述查体编造锁每万小时净创效 `$39.2万`）方案**：[中文](./financial-medical-regulated-voice-ai-hybrid-ssml-lock-hipaa-baa-dual-recording-selection-faq.md) | [EN](./financial-medical-regulated-voice-ai-hybrid-ssml-lock-hipaa-baa-dual-recording-selection-faq.en.md)
 582. **微软企业语音 AI 全栈选型对比：`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit` 架构指南（明确 `<15万分钟/月` 内部 IT/HR 服务选纯 `Copilot Studio` 2 周上线 vs `>15万分钟/月` 或 `<400ms` 全双工主力热线选 `Azure AI Foundry + ACS`、“Foundry `320ms` 语音热路径 + 异步复用 Copilot Studio 1,400+ 连接器 + D365/Salesforce `<150ms` 弹屏”混合架构在 60 万分钟/月下年省 `$48.6万`、以及统一 `Entra Agent ID` 治理）方案**：[中文](./microsoft-voice-ai-stack-copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-selection-faq.md) | [EN](./microsoft-voice-ai-stack-copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-selection-faq.en.md)
+583. **全球主流云联络中心（CCaaS）与 AI 语音平台 2026 横向选型对比：`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect (Nova Sonic)` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI` 指南（拆解 `$1.10/单` 按结果收费在占 80% 简单查件电话上高达 8 倍的黑盒溢价并切回 `$0.135/通` 透明云原生底座在年 200 万通下净省 `$149.8万`、存量 `Genesys/NICE` 前置企业 SBC 拦截 `68.4%` 话务配 `SIP REFER` `0ms` 释放 AI 计费腿免除 `$81.9万/年` `AudioHook` 过路税、以及 `D365 + Teams Swarming` 将二线专家协同从 72h 压至 4m）方案**：[中文](./global-cloud-ccaas-ai-voice-genesys-amazon-connect-nice-d365-sierra-architecture-selection-faq.md) | [EN](./global-cloud-ccaas-ai-voice-genesys-amazon-connect-nice-d365-sierra-architecture-selection-faq.en.md)

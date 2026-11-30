@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg583" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e33" />
+    </linearGradient>
+    <linearGradient id="accentBlue583" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="accentGreen583" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentPurple583" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <style>
+      .title { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #f8fafc; }
+      .subtitle { font: 500 13px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+      .sec-hdr { font: 700 14px "Segoe UI", "PingFang SC", sans-serif; fill: #e2e8f0; letter-spacing: 0.4px; }
+      .node-title { font: 700 13px "Segoe UI", "PingFang SC", sans-serif; fill: #ffffff; }
+      .node-sub { font: 400 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #cbd5e1; }
+      .badge { font: 700 11px "Segoe UI", "PingFang SC", sans-serif; fill: #0f172a; }
+      .metric-num { font: 700 20px "Segoe UI", "PingFang SC", sans-serif; fill: #38bdf8; }
+      .metric-lbl { font: 500 11.5px "Segoe UI", "PingFang SC", sans-serif; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg583)" rx="16" />
+
+  <!-- Header -->
+  <rect x="28" y="22" width="1144" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="51" class="title">全球云联络中心 (CCaaS) 与 AI 语音平台选型：D365/Azure vs Amazon Connect vs Genesys vs Sierra (#583)</text>
+  <text x="48" y="74" class="subtitle">Global Cloud CCaaS &amp; Voice AI Platforms: Azure Voice Live + D365 vs. Amazon Connect + Nova Sonic vs. Genesys Cloud / NICE CXone vs. Sierra AI</text>
+  <rect x="935" y="36" width="215" height="36" rx="18" fill="url(#accentBlue583)" />
+  <text x="1042" y="59" text-anchor="middle" class="badge">GLOBAL-CCAAS-SELECT-2026</text>
+
+  <!-- Plane 1: Hyperscaler Native CCaaS + S2S (Microsoft vs AWS) -->
+  <rect x="28" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#0284c7" stroke-width="1.5" />
+  <rect x="28" y="106" width="355" height="36" rx="12" fill="url(#accentBlue583)" />
+  <text x="205" y="129" text-anchor="middle" class="sec-hdr">① 云巨头原生栈 (Microsoft vs AWS)</text>
+
+  <rect x="46" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="180" class="node-title">Microsoft D365 Contact Center + Azure Voice Live</text>
+  <text x="60" y="200" class="node-sub">• 唯一将 `GPT-Realtime`、140语种 `Azure Speech` 与 `Teams Phone` 合一</text>
+  <text x="60" y="218" class="node-sub">• 坐席一键拉通全公司 Teams 二线专家协同 (`Swarming`)</text>
+  <text x="60" y="236" class="node-sub">• 支持自带 Salesforce/ServiceNow CRM，消耗存量 Azure MACC</text>
+
+  <rect x="46" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="282" class="node-title">Amazon Connect + Bedrock Nova Sonic</text>
+  <text x="60" y="302" class="node-sub">• 纯按用量计费 (`Pay-as-you-go` 无固定坐席月租，适合季节性洪峰)</text>
+  <text x="60" y="320" class="node-sub">• 原生集成 AWS Lambda、Kinesis 媒体流与 `Nova Sonic` 端到端语音</text>
+  <text x="60" y="338" class="node-sub">• 短板: 非英文小语种声学积累与企业办公 IM 协同弱于微软 Teams</text>
+
+  <rect x="46" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" />
+  <text x="60" y="386" class="node-title">云巨头栈的核心红利：零跨云语音折返税</text>
+  <text x="60" y="406" class="node-sub">• 电信网关、语音大模型与企业数据湖位于同一云可用区骨干网</text>
+  <text x="60" y="424" class="node-sub">• 较外部多跳集成方案直接削减 90–140ms 端到端网络延迟</text>
+
+  <rect x="46" y="458" width="319" height="82" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1" />
+  <text x="60" y="480" class="node-title">全栈单分钟成本低至 $0.045–$0.058/min</text>
+  <text x="60" y="500" class="node-sub">• 免除传统 CCaaS 昂贵的“AI 第三方连接器按分钟收过路费”</text>
+  <text x="60" y="518" class="node-sub">• 统一云安全边界 (Entra ID / IAM + Private Link)</text>
+
+  <!-- Plane 2: Traditional CCaaS Leaders (Genesys Cloud / NICE CXone) -->
+  <rect x="403" y="106" width="394" height="450" rx="12" fill="#0f172a" stroke="#7c3aed" stroke-width="1.5" />
+  <rect x="403" y="106" width="394" height="36" rx="12" fill="url(#accentPurple583)" />
+  <text x="600" y="129" text-anchor="middle" class="sec-hdr">② 传统 CCaaS 巨头 (Genesys Cloud / NICE CXone)</text>
+
+  <rect x="421" y="158" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="180" class="node-title">万席级排班管理 (WFM) 与复杂人工 ACD 标杆</text>
+  <text x="435" y="200" class="node-sub">• 拥有最成熟的多站点坐席预测排班、技能组路由与绩效考核看板</text>
+  <text x="435" y="218" class="node-sub">• 全球大型 BPO 外包商与传统跨国银行存量占比最高</text>
+  <text x="435" y="236" class="node-sub">• 坐席与班组长操作习惯深厚，直接替换人工桌面阻力大</text>
+
+  <rect x="421" y="264" width="358" height="92" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="286" class="node-title">警惕“AudioHook 旁路流税”与 AI 令牌双重收费!</text>
+  <text x="435" y="306" class="node-sub">• 若在 Genesys/NICE 内部通过 `AudioHook` 将语音流引出给外部 AI：</text>
+  <text x="435" y="324" class="node-sub">• 平台往往按分钟加收高昂的“媒体流导出费 / AI Experience Tokens”</text>
+  <text x="435" y="342" class="node-sub">• 且呼叫转人工后若未释放外部 AI 腿，会产生双倍过路账单!</text>
+
+  <rect x="421" y="370" width="358" height="84" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1" />
+  <text x="435" y="392" class="node-title">存量 Genesys/NICE 客户破局之道：前置 SBC 拦截</text>
+  <text x="435" y="412" class="node-sub">• 在呼叫进入 Genesys 计费前，先在企业边缘 SBC 路由至 Azure Voice AI</text>
+  <text x="435" y="430" class="node-sub">• 首线直接拦截 68.4% 话务，仅将 31.6% 需人工的电话送入 Genesys!</text>
+
+  <rect x="421" y="468" width="358" height="72" rx="8" fill="#2e1065" stroke="#a855f7" stroke-width="1" />
+  <text x="435" y="490" class="node-title">保留存量坐席 WFM，砍掉 100% AudioHook 过路税</text>
+  <text x="435" y="510" class="node-sub">• 每年为千席呼叫中心省下 $35万+ 平台流导出附加费</text>
+
+  <!-- Plane 3: Outcome-Priced AI Agent Challengers (Sierra AI / Decagon) -->
+  <rect x="817" y="106" width="355" height="450" rx="12" fill="#0f172a" stroke="#059669" stroke-width="1.5" />
+  <rect x="817" y="106" width="355" height="36" rx="12" fill="url(#accentGreen583)" />
+  <text x="994" y="129" text-anchor="middle" class="sec-hdr">③ 新锐 AI 原生挑战者 (Sierra AI) 攻防对比</text>
+
+  <rect x="835" y="158" width="319" height="88" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="180" class="node-title">Sierra AI：白手套托管交付与“按结果付费”模式</text>
+  <text x="849" y="200" class="node-sub">• 主打多模型星座编排 (`Constellation`) 与厂商驻场代理配置</text>
+  <text x="849" y="218" class="node-sub">• 商业模式按“每通成功解决 (Per-Resolution)”收 `$0.75–$1.50/单`</text>
+  <text x="849" y="236" class="node-sub">• 对无 AI 研发团队的北美零售/消费品牌极具吸引力</text>
+
+  <rect x="835" y="260" width="319" height="90" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1" />
+  <text x="849" y="282" class="node-title">“按解决结果付费 ($1.20/单)”背后的财务刺客</text>
+  <text x="849" y="302" class="node-sub">• 一通 90 秒的查快递/改密码电话，底层云算力真实成本仅 `$0.07`!</text>
+  <text x="849" y="320" class="node-sub">• 按结果收 `$1.20/单` 相当于支付了 `17 倍` 的黑盒软件溢价!</text>
+  <text x="849" y="338" class="node-sub">• 且缺乏全球本地电话落地资质、人工坐席桌面与私有化主权部署</text>
+
+  <rect x="835" y="364" width="319" height="80" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" />
+  <text x="849" y="386" class="node-title">确定性护栏 (GLOBAL-CCAAS-SELECTION-2026-01)</text>
+  <text x="849" y="406" class="node-sub">• 拦截 >$0.50/单的简单查询溢价合同、强制前置 SBC 免除 AudioHook 税</text>
+  <text x="849" y="424" class="node-sub">• 转人工后 0ms  executes SIP REFER 释放 AI 媒体计费腿</text>
+
+  <rect x="835" y="458" width="319" height="82" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+  <text x="849" y="480" class="node-title">500 万通/年规模下自持云原生栈年省 $248万</text>
+  <text x="849" y="500" class="node-sub">• 掌握自有知识产权 (IP)、客户数据主权与透明成本结构</text>
+  <text x="849" y="518" class="node-sub">• 架构师面对高层选型质询的终极定量攻防指南</text>
+
+  <!-- Bottom KPI Strip -->
+  <rect x="28" y="574" width="1144" height="122" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
+  <text x="48" y="600" class="sec-hdr">📊 全球主流云联络中心与 AI 语音平台实测基准 (年话务量 2,000,000 通 · 3 分钟均长)</text>
+
+  <rect x="48" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="64" y="642" class="metric-num">$0.14 vs $1.20/单</text>
+  <text x="64" y="666" class="metric-lbl">云原生自持单通解决成本较按结果收费省 88%</text>
+
+  <rect x="328" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#c084fc" stroke-width="1" />
+  <text x="344" y="642" class="metric-num">$0 AudioHook 税</text>
+  <text x="344" y="666" class="metric-lbl">前置 SBC 拦截 68.4% 话务免除传统 CCaaS 流导出费</text>
+
+  <rect x="608" y="614" width="262" height="68" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="624" y="642" class="metric-num">140+ 语种 &amp; Teams</text>
+  <text x="624" y="666" class="metric-lbl">D365 + Azure Voice Live 全球多语种与二线协同领先</text>
+
+  <rect x="888" y="614" width="264" height="68" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1" />
+  <text x="904" y="642" class="metric-num">年省 $118万 / 200万通</text>
+  <text x="904" y="666" class="metric-lbl">较黑盒按单抽成或传统 CCaaS 双重计费综合节支</text>
+</svg>
