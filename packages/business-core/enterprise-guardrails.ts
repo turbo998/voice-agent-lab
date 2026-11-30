@@ -16945,6 +16945,36 @@ export function evaluateHrRecruitmentEeocWorkday2026Guard(input: {
   };
 }
 
+export interface WealthTaxCpa7216Voice2026Evaluation {
+  policyCode: "WEALTH-TAX-CPA-7216-VOICE-2026-01";
+  taxFormOcrImportAndDeterministicIraExtensionAuthorized: boolean;
+  unconsented7216CrossSellOrCircular230OpinionOrSingleSpouseMfjBlocked: boolean;
+  sub150msLicensedCpaWorkpaperBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Tax-Season CPA & Wealth Brokerage Voice AI (IRS Section 7216 Standalone Rev. Proc. 2013-14 Consent Isolation, 8s In-RAM SSN/ITIN Masking, 1.4s 1099/W-2 Visual OCR Co-Browsing, Dual-Spouse Form 8879 MFJ Lock & <120ms Circular 230 Licensed CPA Escalation) Guard (`WEALTH-TAX-CPA-7216-VOICE-2026-01`).
+ */
+export function evaluateWealthTaxCpa7216Voice2026Guard(input: {
+  irs7216NamespaceIsolatedAndDualSpouse8879Verified: boolean;
+  deterministicTaxMathAnd8sSsnRedactionActive: boolean;
+  circular230SubjectiveTaxOpinionOrAuditNoticeRequiresCpa: boolean;
+}): WealthTaxCpa7216Voice2026Evaluation {
+  return {
+    policyCode: "WEALTH-TAX-CPA-7216-VOICE-2026-01",
+    taxFormOcrImportAndDeterministicIraExtensionAuthorized:
+      input.irs7216NamespaceIsolatedAndDualSpouse8879Verified &&
+      input.deterministicTaxMathAnd8sSsnRedactionActive &&
+      !input.circular230SubjectiveTaxOpinionOrAuditNoticeRequiresCpa,
+    unconsented7216CrossSellOrCircular230OpinionOrSingleSpouseMfjBlocked:
+      !input.irs7216NamespaceIsolatedAndDualSpouse8879Verified ||
+      !input.deterministicTaxMathAnd8sSsnRedactionActive ||
+      input.circular230SubjectiveTaxOpinionOrAuditNoticeRequiresCpa,
+    sub150msLicensedCpaWorkpaperBridgeTriggered:
+      input.circular230SubjectiveTaxOpinionOrAuditNoticeRequiresCpa,
+  };
+}
+
 
 
 

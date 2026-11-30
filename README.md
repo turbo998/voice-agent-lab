@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 605 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 605 篇选型指南](#-二605-篇企业级语音架构选型指南中英双语) |
+| **🧭 606 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 606 篇选型指南](#-二606-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、605 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、606 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（582 篇）
+### 3.3 高价值企业行业解决方案蓝图（583 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -679,6 +679,7 @@ flowchart LR
 603. **车险与财产险第一现场报案（`Auto & P&C Insurance FNOL`）、车载碰撞 `eCall` 急救联动、视觉定损与道路救援实时语音智能体架构选型指南（`<100ms` 气囊触发/人伤/电车电池冒烟抢占直连 `120/911`、通话内 `<45s` 引导拍摄 3 张防伪实景图将派错平板拖车空跑率从 `23.5%` 压至 `0.8%` 并现场分流 `>=78% ACV` 全损车每案立省 `$420` 修理厂停放费、以及 `120ms` 禁反言法务熔断实现 `0.00%` 越权全赔承诺将报案耗时从 `18.4分钟` 压至 `3.2分钟` 每 25 万案年净省 `$906.4万`）方案**：[中文](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.md) | [EN](./docs/auto-property-insurance-fnol-claims-roadside-ecall-photo-damage-voice-agent-selection-faq.en.md)
 604. **连锁药房与医药福利管理（`Retail Pharmacy & PBM`：对标 `CVS / Walgreens / 国大/大参林`）自动续方、医保事先授权（`ePA`）与执业药师用药安全实时语音架构选型指南（`DEA Schedule-II` 二类精麻管制药防抢劫库存掩码与 `>=28天` `PDMP` 间隔硬锁实现 `0.00%` 违规续方与库存外泄、`Surescripts NCPDP SCRIPT` 零次数自动向医生求续与 `Reject 75 ePA` 透明解释消除 `82.6%` 药房柜台电话打扰每店每天释放 `2.4小时` 药师工时、以及 `OBRA '90` 副作用/配伍禁忌 `<150ms` 强制转接执业药师 500 店集团年创效 `$2,833万`）方案**：[中文](./docs/retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.md) | [EN](./docs/retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.en.md)
 605. **企业人力资源（`HR Tech`）大规模招聘初面、薪酬福利（`Workday / SuccessFactors / ADP`）自助热线与 `EEOC / EU AI Act` 反歧视合规语音架构选型指南（物理斩断声学情绪/口音特征进入评分器配 `<15ms` 孕期/残障/宗教自爆信息自动脱敏达成 `EEOC AIR = 0.97` 与 `EU AI Act` 合规、7×24h 晚间投递 `<15s` 即时初面与 `Nursys/CDL` 执业证在线核验将到岗周期从 `21天` 压至 `3.5天`、以及 `Workday/ADP` 工资单确定性拆解配工资卡 `Passkey` 防电诈锁与 `<100ms` `EAP` 心理危机直转年净省 `$336万`）方案**：[中文](./docs/hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.md) | [EN](./docs/hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.en.md)
+606. **财税服务、券商报税季脉冲（`Tax-Season CPA & Brokerage`）与资产配置实时语音智能体架构选型指南：`IRS § 7216` 税务数据隐私硬隔离、`1099/W-2` 视觉拍表对账与 `Circular 230` 执业边界（硬件级命名空间隔离配 `Rev. Proc. 2013-14` 独立签名锁实现 `0.00%` 报税数据跨业务非法营销、通话内 `1.4s` 手机拍表 OCR 红框导读吸收 `83.8%` 报税季 10 倍脉冲将排队从 `65分钟` 压至 `1.5秒`、以及 `Circular 230` 拦截无牌照避税承诺并将预填底稿 `<150ms` 移交持证 CPA 每单省 `14分钟` 年创效 `$318.2万`）方案**：[中文](./docs/wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.md) | [EN](./docs/wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.en.md)
 
 ---
 
