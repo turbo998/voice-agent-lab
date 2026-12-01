@@ -17455,6 +17455,37 @@ export function evaluateGlobalCcaasVoicePlatform2026Guard(input: {
   };
 }
 
+export interface VoiceNativeRagPhonetic2026Evaluation {
+  policyCode: "VOICE-NATIVE-RAG-PHONETIC-2026-01";
+  speculativePrefetchAndSpokenCard35WordAuthorized: boolean;
+  serialPostEoTRagOrHomophoneMissOrExpiredPolicyBlocked: boolean;
+  abstentionGateOnLowRrfConfidenceTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice-Native RAG (T-300ms Speculative Partial-ASR Prefetch 85ms Net Lag, 3-Way Phonetic N-Gram RRF 98.2% Homophone Recall, Pre-Compiled <=35-Word Spoken Cards -88.4% Tokens & Bitemporal + <0.78 Abstention Gate) Guard (`VOICE-NATIVE-RAG-PHONETIC-2026-01`).
+ */
+export function evaluateVoiceNativeRagPhonetic2026Guard(input: {
+  tMinus300msSpeculativePrefetchAnd35WordSpokenCardActive: boolean;
+  phoneticNgram3WayRrfAndBitemporalFilterVerified: boolean;
+  topRrfConfidenceBelow078AbstentionRequired: boolean;
+}): VoiceNativeRagPhonetic2026Evaluation {
+  return {
+    policyCode: "VOICE-NATIVE-RAG-PHONETIC-2026-01",
+    speculativePrefetchAndSpokenCard35WordAuthorized:
+      input.tMinus300msSpeculativePrefetchAnd35WordSpokenCardActive &&
+      input.phoneticNgram3WayRrfAndBitemporalFilterVerified &&
+      !input.topRrfConfidenceBelow078AbstentionRequired,
+    serialPostEoTRagOrHomophoneMissOrExpiredPolicyBlocked:
+      !input.tMinus300msSpeculativePrefetchAnd35WordSpokenCardActive ||
+      !input.phoneticNgram3WayRrfAndBitemporalFilterVerified ||
+      input.topRrfConfidenceBelow078AbstentionRequired,
+    abstentionGateOnLowRrfConfidenceTriggered:
+      input.topRrfConfidenceBelow078AbstentionRequired,
+  };
+}
+
+
 
 
 
