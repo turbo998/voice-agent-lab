@@ -17335,6 +17335,36 @@ export function evaluateAirlineIrropsHotelPms2026Guard(input: {
   };
 }
 
+export interface VoiceCrmSagaPciQa2026Evaluation {
+  policyCode: "VOICE-CRM-SAGA-PCI-QA-2026-01";
+  sessionJwtTwoPhaseSagaAnd8sRamPciCleanAuthorized: boolean;
+  spokenIdorOrSingleStepWriteOrUnredactedPanDiskWriteBlocked: boolean;
+  postCall30sPromiseReconciler60sAutoCureTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice CRM/ERP Integration (Zero-Identity Tool Schema with Server-Side Session-JWT Injection, Prepare-Readback-Commit Two-Phase Idempotent Saga, Edge DTMF Clamp, Pre-Disk 8s In-RAM Ring-Buffer PAN/CVV Scrubbing & 30s 100% Automated Post-Call Promise Reconciliation) Guard (`VOICE-CRM-SAGA-PCI-QA-2026-01`).
+ */
+export function evaluateVoiceCrmSagaPciQa2026Guard(input: {
+  sessionJwtInjectedAndTwoPhaseVerbalConfirmVerified: boolean;
+  preDisk8sInRamPanCvvScrubbedAndDtmfClamped: boolean;
+  uncommittedSpokenPromiseDetectedIn30sPostCallDiff: boolean;
+}): VoiceCrmSagaPciQa2026Evaluation {
+  return {
+    policyCode: "VOICE-CRM-SAGA-PCI-QA-2026-01",
+    sessionJwtTwoPhaseSagaAnd8sRamPciCleanAuthorized:
+      input.sessionJwtInjectedAndTwoPhaseVerbalConfirmVerified &&
+      input.preDisk8sInRamPanCvvScrubbedAndDtmfClamped &&
+      !input.uncommittedSpokenPromiseDetectedIn30sPostCallDiff,
+    spokenIdorOrSingleStepWriteOrUnredactedPanDiskWriteBlocked:
+      !input.sessionJwtInjectedAndTwoPhaseVerbalConfirmVerified ||
+      !input.preDisk8sInRamPanCvvScrubbedAndDtmfClamped ||
+      input.uncommittedSpokenPromiseDetectedIn30sPostCallDiff,
+    postCall30sPromiseReconciler60sAutoCureTriggered:
+      input.uncommittedSpokenPromiseDetectedIn30sPostCallDiff,
+  };
+}
+
 
 
 
