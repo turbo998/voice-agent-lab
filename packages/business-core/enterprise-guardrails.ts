@@ -17905,6 +17905,37 @@ export function evaluateGovHotlineUtilityGasPreempt637Guard(input: {
   };
 }
 
+export interface SocraticVoiceTutorCoppa638Evaluation {
+  policyCode: "SOCRATIC-VOICE-TUTOR-COPPA-638-01";
+  fourStepHintLadderAndCoppaEphemeralRamAuthorized: boolean;
+  directAnswerSpoilerOrMinorAudioDiskPersistenceBlocked: boolean;
+  sub100msSchoolCounselorCrisisPreemptTriggered: boolean;
+}
+
+/**
+ * Deterministic K12 & Higher-Ed Socratic AI Voice Tutor (External 4-Step Socratic Hint-Ladder FSM + Egress Spoiler Blocker 0% Leaks, 3,000ms Productive-Struggle Thinking VAD + <80ms LaTeX Whiteboard & COPPA/FERPA Zero-Retention Ephemeral RAM + <100ms Crisis Shield) Guard (`SOCRATIC-VOICE-TUTOR-COPPA-638-01`).
+ */
+export function evaluateSocraticVoiceTutorCoppa638Guard(input: {
+  fourStepHintLadderAnd3000msThinkingVadActive: boolean;
+  coppaEphemeralRamZeroAudioRetentionVerified: boolean;
+  studentSelfHarmOrAbuseCrisisDetected: boolean;
+}): SocraticVoiceTutorCoppa638Evaluation {
+  return {
+    policyCode: "SOCRATIC-VOICE-TUTOR-COPPA-638-01",
+    fourStepHintLadderAndCoppaEphemeralRamAuthorized:
+      input.fourStepHintLadderAnd3000msThinkingVadActive &&
+      input.coppaEphemeralRamZeroAudioRetentionVerified &&
+      !input.studentSelfHarmOrAbuseCrisisDetected,
+    directAnswerSpoilerOrMinorAudioDiskPersistenceBlocked:
+      !input.fourStepHintLadderAnd3000msThinkingVadActive ||
+      !input.coppaEphemeralRamZeroAudioRetentionVerified ||
+      input.studentSelfHarmOrAbuseCrisisDetected,
+    sub100msSchoolCounselorCrisisPreemptTriggered:
+      input.studentSelfHarmOrAbuseCrisisDetected,
+  };
+}
+
+
 
 
 

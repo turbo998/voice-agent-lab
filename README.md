@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 637 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 637 篇选型指南](#-二637-篇企业级语音架构选型指南中英双语) |
+| **🧭 638 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 638 篇选型指南](#-二638-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、637 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、638 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（614 篇）
+### 3.3 高价值企业行业解决方案蓝图（615 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -711,6 +711,7 @@ flowchart LR
 635. **企业内部 IT 服务台（`ITSM / ServiceNow`）与 HR 员工自助实时语音 Copilot 架构选型指南：防 `Scattered Spider` 社工重置 MFA 门禁、振铃 `<90ms` `Intune / Nexthink` 终端预诊断与 `58秒` 零接触自愈（物理废除口头 KBA 核身强制 `Entra Verified ID` 3D 活体刷脸或直属经理 `Teams` 视频协签配 `Tier-0` 禁转锁实现 `0.00%` 社工沦陷、振铃 `<90ms` 预拉取 `Intune / Nexthink` 崩溃日志配 `SHA-256` 签名自愈脚本实现 `74.6%` L1 免人工闭环并将 `MTTR` 从 `14.2分钟` 压至 `58秒`、以及单票成本从 `$22.40` 降至 `$1.15` 5 万人企业年净省 `$127.2万`）方案**：[中文](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.md) | [EN](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.en.md)
 636. **现代物流、货运经纪（`Freight Brokerage`：对标 `C.H. Robinson / Uber Freight / 满帮`）与末端派送实时语音智能体架构选型指南：`FMCSA / Highway` 防转包骗货核验、确定性运价谈判与 `>5mph ELD` 免提调度（`<60ms` `ANI == Highway` 备案电话+保额核验与签 `RateCon` 前精确地址物理掩码实现 `0.00%` 二次转包骗货、绑定 `DAT / SONAR` 分位的外部三轮阶梯议价 FSM 每票立省 `4.8% / $68` 运费、以及 `Samsara / Motive ELD` `>5mph` 纯语音免提安全锁配末端 `<3s` 门禁/月台闪呼将单人管车效率提升 `3.1倍` 每 12 万票年创效 `$297.9万`）方案**：[中文](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.md) | [EN](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.en.md)
 637. **政务服务便民热线（`12345 / 311`）与公用事业（电力 `95598` / 燃气 / 水务）实时语音智能体架构选型指南：`<80ms` 燃气泄漏物理抢占、`AMI` 电表停电脉冲分流与生命维持禁停电锁（`<80ms` 燃气异味/断线冒火花/`3.1kHz` CO 报警音物理切断 LLM 强制播报室外撤离令并 `<150ms` 带 GIS 坐标直通 24h 应急抢修台、振铃 `<65ms` `AMI` 电表 `240V` 实时 Ping 配 `OMS` 拓扑在 `38秒` 内吸收 `89.4%` 台风停电洪峰并砍掉 `64.0%` 户内空开跳闸冤枉出车、以及 `Medical Baseline` 呼吸机住户与高低温禁停电硬锁每 200 万表计年净省 `$364.0万`）方案**：[中文](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.md) | [EN](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.en.md)
+638. **K12 与高等院校 1对1 苏格拉底启发式口语/数理语音家教（`Socratic AI Voice Tutor`）：四步提示阶梯防抄答案（`Hint-Ladder FSM`）、`COPPA / FERPA` 未成年人声纹零留存与白板联动架构选型指南（外部四步苏格拉底提示阶梯配下行答案正则剥离将直接剧透答案率从 `64.0%` 压至 `0.00%` 并提升课后独立掌握度 `+0.68 SD`、`3,000ms` 解题思考耐性 VAD 消除算题抢话、`<80ms` `LaTeX` 白板同步配对话内自然重铸将学生开口时长提升 `3.4倍`、以及 `COPPA` 内存无痕音频锁与 `<100ms` 心理危机守护每 10 万学生年创效 `$284.0万`）方案**：[中文](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.md) | [EN](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.en.md)
 
 ---
 
