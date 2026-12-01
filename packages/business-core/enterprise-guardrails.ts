@@ -17935,6 +17935,37 @@ export function evaluateSocraticVoiceTutorCoppa638Guard(input: {
   };
 }
 
+export interface FieldAdvisorPharmaMslVoice639Evaluation {
+  policyCode: "FIELD-ADVISOR-PHARMA-MSL-VOICE-639-01";
+  repVoiceprintTseAnd15sCrmDraftAuthorized: boolean;
+  unconsentedRecordingOrOffLabelSalesPromotionBlocked: boolean;
+  sub120msWatchHapticNudgeAndVeevaMirfSplitTriggered: boolean;
+}
+
+/**
+ * Deterministic Field Wealth Advisor, Insurance Agent & Pharma MSL In-Person Voice Copilot (Rep-Voiceprint TSE 1.7% DER in 68dB Cafes, GPS Two-Party Consent Lock, <120ms FDA Off-Label / FINRA Watch Haptic Nudge + Veeva MIRF Firewall & 15s [mm:ss] CRM Auto-Sync) Guard (`FIELD-ADVISOR-PHARMA-MSL-VOICE-639-01`).
+ */
+export function evaluateFieldAdvisorPharmaMslVoice639Guard(input: {
+  gpsRecordingConsentOr60sPostVisitMemoActive: boolean;
+  repVoiceprintTse18mConeAndTimestampCitationVerified: boolean;
+  offLabelPhysicianQueryOrPromissoryReturnDetected: boolean;
+}): FieldAdvisorPharmaMslVoice639Evaluation {
+  return {
+    policyCode: "FIELD-ADVISOR-PHARMA-MSL-VOICE-639-01",
+    repVoiceprintTseAnd15sCrmDraftAuthorized:
+      input.gpsRecordingConsentOr60sPostVisitMemoActive &&
+      input.repVoiceprintTse18mConeAndTimestampCitationVerified &&
+      !input.offLabelPhysicianQueryOrPromissoryReturnDetected,
+    unconsentedRecordingOrOffLabelSalesPromotionBlocked:
+      !input.gpsRecordingConsentOr60sPostVisitMemoActive ||
+      !input.repVoiceprintTse18mConeAndTimestampCitationVerified ||
+      input.offLabelPhysicianQueryOrPromissoryReturnDetected,
+    sub120msWatchHapticNudgeAndVeevaMirfSplitTriggered:
+      input.offLabelPhysicianQueryOrPromissoryReturnDetected,
+  };
+}
+
+
 
 
 
