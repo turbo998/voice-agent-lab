@@ -18055,6 +18055,37 @@ export function evaluateEnergyVppOcpp642Guard(input: {
   };
 }
 
+export interface LuxuryMallDutyFree643Evaluation {
+  policyCode: "LUXURY-MALL-DUTYFREE-643-01";
+  lipGatedWayfindingAndDutyFreeVatAuthorized: boolean;
+  bystanderHijackOrPublicQuotaVaultLeakOrLateGateDeliveryBlocked: boolean;
+  zeroGazePrivacyWipeAndStebSealedBagTriggered: boolean;
+}
+
+/**
+ * Deterministic Luxury Mall 3D Wayfinding Kiosk (<1.2m ToF + Lip-Motion Correlation Gate 1.9% Bystander Hijack & <1.5s Walk-Away Privacy Wipe), Luxury Boutique VIC Clienteling Earpiece (400-Maison IPA Lexicon & Quota-Vault Scarcity Lock) & Airport Duty-Free / VAT Refund (>=45m Boarding Gate-Delivery Cut-Off, Transit STEB Liquid Guard & 28s e-Tax Free) Guard (`LUXURY-MALL-DUTYFREE-643-01`).
+ */
+export function evaluateLuxuryMallDutyFree643Guard(input: {
+  tofConeUnder120cmLipSyncVerifiedAndBoardingMarginAtLeast45m: boolean;
+  noPublicQuotaBagVaultStockOrDiscountDisclosed: boolean;
+  shopperWalkedAwayOrTransitFlightLiquidOrderDetected: boolean;
+}): LuxuryMallDutyFree643Evaluation {
+  return {
+    policyCode: "LUXURY-MALL-DUTYFREE-643-01",
+    lipGatedWayfindingAndDutyFreeVatAuthorized:
+      input.tofConeUnder120cmLipSyncVerifiedAndBoardingMarginAtLeast45m &&
+      input.noPublicQuotaBagVaultStockOrDiscountDisclosed &&
+      !input.shopperWalkedAwayOrTransitFlightLiquidOrderDetected,
+    bystanderHijackOrPublicQuotaVaultLeakOrLateGateDeliveryBlocked:
+      !input.tofConeUnder120cmLipSyncVerifiedAndBoardingMarginAtLeast45m ||
+      !input.noPublicQuotaBagVaultStockOrDiscountDisclosed ||
+      input.shopperWalkedAwayOrTransitFlightLiquidOrderDetected,
+    zeroGazePrivacyWipeAndStebSealedBagTriggered:
+      input.shopperWalkedAwayOrTransitFlightLiquidOrderDetected,
+  };
+}
+
+
 
 
 

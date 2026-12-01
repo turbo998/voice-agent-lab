@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 642 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 642 篇选型指南](#-二642-篇企业级语音架构选型指南中英双语) |
+| **🧭 643 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 643 篇选型指南](#-二643-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、642 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、643 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（619 篇）
+### 3.3 高价值企业行业解决方案蓝图（620 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -716,6 +716,7 @@ flowchart LR
 640. **跨境电商全球 `20+` 语种售后客服、国际快递末端派送（`DHL / FedEx`）与海运清关/电放提单（`Telex Release & HS-Code`）实时语音智能体架构选型指南（20 语种语音配确定性逆向运费盈亏计算器与 `3D 视差` 验伤将单通成本从 `$6.40` 压至 `$0.19` 并砍掉 `84.2%` 恶意仅退款、起飞期母语外呼追缴巴西 `CPF`/韩国 `PCCC` 税号跑 `Modulo-11` 校验配 WhatsApp 位置针将末端退件销毁率从 `32.0%` 压至 `4.1%`、以及海关 `HS-Code` 扣件 `18分钟` 要素补正与海运电放提单双人锁每 50 万票年净省 `$218.0万`）方案**：[中文](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.md) | [EN](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.en.md)
 641. **对公银行财资中心、金融交易台（`Trading Turret`：`IPC / Speakerbus / Symphony`）与大宗商品询价实时语音智能体架构选型指南：交易行话 AST、`<35ms` `MiFID II` 交易前风控锁与 `12秒` 监管重构（多通道独立 PCM 配 `FICC` 行话量纲 AST 将交易台 `WER` 从 `24.6%` 压至 `1.2%` 消除 `Yard/Buck` 十亿与百万乌龙指、`<35ms` 交易前四重风控配 `<250ms` `STAGED_DRAFT` 预填将入单耗时从 `45s` 压至 `1.8s`、以及 `IEEE 1588 PTP <1ms` 同步 `WORM` 存证将 `CFTC / MiFID II` 交易重构从 `48h` 缩至 `12s` 200 席交易室年创效 `$348.0万`）方案**：[中文](./docs/corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.md) | [EN](./docs/corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.en.md)
 642. **新能源超充网络（`EV Supercharger / OCPP 2.0.1`）、光储逆变器（`Solar + BESS`）与虚拟电厂（`VPP / Demand Response`）实时语音智能体架构选型指南：`<15秒` 充电桩远程自愈、高压电弧安全红线与削峰填谷秒级邀约（`OCPP 2.0.1` 实时遥测配物理协同重置与 `0.0 kWh` 预授权秒退将超充远程 `FCR` 从 `31.0%` 提至 `86.8%` 且恢复时间从 `11.4m` 压至 `42s`、`SunSpec` 寄存器配 5 秒摄像头闪灯识读与 `600V–1000V DC` 高压零触碰锁砍掉 `59.4%` 无效上门派单、以及 `OpenADR 2.0b` 万路尖峰语音邀约配 `SOC >= 20%` 保底锁将响应率从 `14.2%` 提至 `68.4%` 年创效 `$286.0万`）方案**：[中文](./docs/energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.md) | [EN](./docs/energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.en.md)
+643. **高端购物中心 3D 数字人导购屏（`Multimodal Wayfinding Kiosk`）、奢侈品 VIC 私人顾问耳返助手（`Clienteling Copilot`）与机场免税店/离境退税（`Duty-Free & VAT Refund`）实时语音智能体架构选型指南：`<1.2m` 视听唇动门控、稀缺配货防爬锁与 `28秒` 退税核验（`ToF <1.2m` 景深配唇动视觉门控与 `<1.5s` 离场清屏将 `78dB` 中庭路人串音从 `34.0%` 压至 `1.9%`、400+ 重奢品牌 `IPA` 音标词典配 SA 隐形耳返 90s 调货与配货金库物理隔离锁将沙龙转化提 `+42.4%`、以及机场 `AODB >=45m` 登机口闪送截单配 18 语种 `28s` 离境退税单场馆年创效 `$244.0万`）方案**：[中文](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.md) | [EN](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.en.md)
 
 ---
 

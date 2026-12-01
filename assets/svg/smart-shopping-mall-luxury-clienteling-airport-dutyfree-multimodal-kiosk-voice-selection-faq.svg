@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg643" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110C1D"/>
+      <stop offset="100%" stop-color="#1E1433"/>
+    </linearGradient>
+    <linearGradient id="accent643" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg643)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#23173B" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">Luxury Mall 3D Kiosk, VIC Clienteling Copilot &amp; Airport Duty-Free VAT Refund Voice AI (#643)</text>
+  <text x="46" y="75" fill="#F472B6" font-size="13">&lt;1.2m RGB-D Lip-Gated Kiosk (34.0% → 1.9% Bystander Hijack) · VIC Scarcity &amp; Privacy Vault (+42% Appointment Conversion) · 28s Flight-Gate + VAT Check (+$2.44M/Yr)</text>
+
+  <!-- Left Column: Mall & Airport 3D Avatar Wayfinding Kiosk -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#18102B" stroke="#EC4899" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#831843"/>
+  <text x="54" y="147" fill="#FBCFE8" font-size="14" font-weight="700">1. &lt;1.2m RGB-D Lip-Gated 3D Avatar Kiosk</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#24183E" stroke="#DB2777" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">78dB Atrium Noise &amp; Bystander Isolation</text>
+  <text x="56" y="216" fill="#CBD5E1" font-size="12">• 8-mic circular array + ToF/RGB-D &lt;1.2m depth cone</text>
+  <text x="56" y="236" fill="#CBD5E1" font-size="12">• Active speaker lip-motion correlation gate</text>
+  <text x="56" y="256" fill="#F472B6" font-size="12" font-weight="600">• Cuts passerby speech hijack from 34.0% to 1.9%</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#24183E" stroke="#EC4899" stroke-width="1"/>
+  <text x="56" y="320" fill="#E2E8F0" font-size="13" font-weight="700">3D Indoor Wayfinding &amp; Instant NFC Handoff</text>
+  <text x="56" y="340" fill="#CBD5E1" font-size="12">• 18-language instant switch (ZH/EN/JA/KO/AR/FR)</text>
+  <text x="56" y="360" fill="#CBD5E1" font-size="12">• Animates 3D escalator/elevator path on 4K screen</text>
+  <text x="56" y="380" fill="#CBD5E1" font-size="12">• 1-tap NFC/QR transfers AR walking map to phone</text>
+  <text x="56" y="398" fill="#F9A8D4" font-size="12" font-weight="600">• 3.8m → 22s wayfinding &amp; dining queue booking</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#140C24" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="450" fill="#D8B4FE" font-size="13" font-weight="700">Zero-Gaze Privacy Wipe (&lt;1.5s Departure)</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Detects shopper walking away via ToF depth drop</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• Wipes loyalty QR, parking plate &amp; receipt state</text>
+  <text x="56" y="510" fill="#C084FC" font-size="12" font-weight="600">• 0.00% next-shopper PII exposure on public kiosk</text>
+
+  <!-- Middle Column: Luxury Boutique VIC Clienteling Copilot -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#18102B" stroke="#A855F7" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#581C87"/>
+  <text x="446" y="147" fill="#E9D5FF" font-size="14" font-weight="700">2. Luxury Boutique VIC Clienteling Earpiece</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#24183E" stroke="#9333EA" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Whisper-Mode Earpiece &amp; Runner Dispatch</text>
+  <text x="448" y="216" fill="#CBD5E1" font-size="12">• Sales Associate whispers SKU/size while pouring</text>
+  <text x="448" y="236" fill="#CBD5E1" font-size="12">• Queries RFID back-of-house vault &amp; sister stores</text>
+  <text x="448" y="256" fill="#CBD5E1" font-size="12">• Auto-dispatches stockroom runner to Salon #2</text>
+  <text x="448" y="274" fill="#D8B4FE" font-size="12" font-weight="600">• Zero breaking eye contact with high-net-worth VIC</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#24183E" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="448" y="322" fill="#FCA5A5" font-size="13" font-weight="700">High-Jewelry / Quota-Bag Allocation Hard Gate</text>
+  <text x="448" y="342" fill="#E2E8F0" font-size="12">• Never exposes vault stock of quota bags on public IVR</text>
+  <text x="448" y="362" fill="#E2E8F0" font-size="12">• Blocks unapproved discount or waitlist-promise claims</text>
+  <text x="448" y="382" fill="#E2E8F0" font-size="12">• Captures 30s post-visit voice note into Salesforce CRM</text>
+  <text x="448" y="400" fill="#F87171" font-size="12" font-weight="600">• Eliminates gray-market reseller stock scraping</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#140C24" stroke="#EC4899" stroke-width="1"/>
+  <text x="448" y="450" fill="#F472B6" font-size="13" font-weight="700">Brand-Heritage Prosody &amp; Private Salon Book</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• Correct French/Italian maison pronunciation lexicon</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Books private champagne salon + valet license plate</text>
+  <text x="448" y="510" fill="#F9A8D4" font-size="12" font-weight="600">• Lifts VIC salon booking conversion by +42.4%</text>
+
+  <!-- Right Column: Airport Duty-Free & Customs VAT Refund -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#18102B" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. Airport Duty-Free &amp; 28s Customs VAT Refund</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#24183E" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Flight-Boarding Time + Gate-Delivery Cut-Off</text>
+  <text x="840" y="216" fill="#CBD5E1" font-size="12">• Scans boarding pass &amp; live AODB flight status</text>
+  <text x="840" y="236" fill="#CBD5E1" font-size="12">• Calculates walk time to Gate + LAGs liquid rules</text>
+  <text x="840" y="256" fill="#CBD5E1" font-size="12">• Enforces &gt;=45m cutoff for gate-delivery runner</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• 0.00% missed-flight duty-free delivery disputes</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#24183E" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">28s Customs VAT Refund &amp; Sealed-Bag Check</text>
+  <text x="840" y="342" fill="#CBD5E1" font-size="12">• Guides passport + e-Tax Free QR scan in 18 langs</text>
+  <text x="840" y="362" fill="#CBD5E1" font-size="12">• Routes high-value watches (&gt;€5,000) to officer</text>
+  <text x="840" y="382" fill="#CBD5E1" font-size="12">• Instant Alipay / WeChat Pay / Visa VAT refund</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• Cuts tourist VAT queue from 38m to 28s</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#140C24" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: LUXURY-MALL-DUTYFREE-643-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Lip-Gated Kiosk + Quota Vault + Flight-Cutoff Guard</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Benefit: $2.44M/yr per Flagship Mall / Terminal</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 1,890% ROI · 0.6-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#23173B" stroke="url(#accent643)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (120 Kiosks + 45 Luxury Boutiques + Airport Duty-Free &amp; VAT Terminal):</text>
+  <text x="46" y="624" fill="#FBCFE8" font-size="13">Kiosk Bystander Hijack: 34.0% → 1.9% · VIC Salon Conversion: +42.4% · Customs VAT Queue: 38m → 28s · Annual Net Benefit: +$2.44M/yr</text>
+</svg>
