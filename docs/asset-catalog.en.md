@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **619 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **620 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (619 Bilingual Guides)
+## 3. Solution Architect Selection Guides (620 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (596 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (597 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -663,3 +663,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 617. **Healthcare Patient Access Triage, `Epic FHIR R4` Scheduling, Ambient Clinical Scribe & Chronic `RPM` Voice AI Selection Guide: `<100ms` Acute Chest-Pain/Stroke RN Preemptor (`0.00%` Red-Flag Miss), `Schmitt-Thompson` + `FHIR Appointment.$find` (`14.2% → 0.4%` Mis-Booking, `86.5%` 15s Waitlist Fill), 3-Role Kinship Scribe (`1.6% DER`, `[mm:ss]` `0.00%` Unspoken Exam Fabrication, `-2.1 MD hrs/day`) & Active-Rx `LASA` Zero-Titration Lock (`+$375.0k/10k Hrs`)**: [EN](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.en.md) | [中文](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.md)
 618. **Airline `IRROPS` Mass Disruption Rebooking & Global Hotel `Opera PMS` Multilingual Voice Concierge Selection Guide: `<150ms` `120s` `Hold-Before-Speak` GDS Soft-Lock + `Hold-Before-Cancel` Saga (`61.0% → 99.5%` Commit Success in `65s`), `IOC`-Bound `$0` Involuntary Waiver + `0ms` `UMNR` Specialist Bridge & External PSTN Zero-Room-Disclosure Lock + `Stay_ID` `0ms` Checkout Wipe (`+$334.0k/10k Hrs`)**: [EN](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.en.md) | [中文](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.md)
 619. **Enterprise Voice Business-System Integration (`CRM / ERP` Two-Phase Idempotent Saga), `SIPREC` `PCI-DSS v4.0` Audio Descoping & `100%` Automated Post-Call QA Selection Guide: Server-Side `Session-JWT` Anti-`IDOR` + `Prepare → Readback → Commit` Saga (`0.00%` Unauthorized/Duplicate Writes), Edge `DTMF` Clamp + Pre-Disk `8s` In-RAM `PAN/CVV` Scrub (`100% PCI SAQ-A`) & `30s` Spoken-Promise vs. CRM Reconciler (`2% → 100%` QA @ `$0.004/Call`, `+$362.2k/10k Hrs`)**: [EN](./enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.en.md) | [中文](./enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.md)
+620. **Multichannel Real-Time Voice Ingress (`UDP WebRTC Opus 48kHz + 15s Resume` vs. `PSTN / SIP Trunk` vs. Server `WebSockets`) Selection Guide: Client Last-Mile `UDP WebRTC` + OS Hardware `AEC` (Survives `25%` Packet Loss), `15s` Elevator `Wi-Fi ↔ 5G` `ICE Restart` Resume (`19.0% → 0.3%` Drops), App `Session-JWT` Auth Inheritance (`-45s` Verbal KYC + `DataChannel` Cards) & Zero-LNP `SBC` Single Transcode + `<50ms` Fail-Open (`+$284.2k/10k Hrs`)**: [EN](./multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.en.md) | [中文](./multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.md)

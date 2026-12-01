@@ -17365,6 +17365,36 @@ export function evaluateVoiceCrmSagaPciQa2026Guard(input: {
   };
 }
 
+export interface MultichannelWebrtcPstnSbc2026Evaluation {
+  policyCode: "MULTICHANNEL-WEBRTC-PSTN-SBC-2026-01";
+  udpWebrtc48khzAndSingleHopSbcSipAuthorized: boolean;
+  clientRawTcpWebsocketOrTripleTranscodeOrRepeatKycBlocked: boolean;
+  iceRestart15sSessionResumeOrSbc50msFailOpenTriggered: boolean;
+}
+
+/**
+ * Deterministic Multichannel Real-Time Voice Ingress (Client Last-Mile UDP WebRTC Opus 48kHz with Hardware AEC, 15s Elevator Wi-Fi<->5G ICE Restart Resumption, App Session-JWT Auth Inheritance, Single-Hop <35ms SBC SIP Transcoding & <50ms SBC Fail-Open Bypass) Guard (`MULTICHANNEL-WEBRTC-PSTN-SBC-2026-01`).
+ */
+export function evaluateMultichannelWebrtcPstnSbc2026Guard(input: {
+  clientUdpWebrtcHardwareAecAndAppSessionJwtActive: boolean;
+  singleHopSbcTranscodeAndInDcTcpNodelayVerified: boolean;
+  elevatorIpHandoffOrCloudGatewayTimeoutDetected: boolean;
+}): MultichannelWebrtcPstnSbc2026Evaluation {
+  return {
+    policyCode: "MULTICHANNEL-WEBRTC-PSTN-SBC-2026-01",
+    udpWebrtc48khzAndSingleHopSbcSipAuthorized:
+      input.clientUdpWebrtcHardwareAecAndAppSessionJwtActive &&
+      input.singleHopSbcTranscodeAndInDcTcpNodelayVerified &&
+      !input.elevatorIpHandoffOrCloudGatewayTimeoutDetected,
+    clientRawTcpWebsocketOrTripleTranscodeOrRepeatKycBlocked:
+      !input.clientUdpWebrtcHardwareAecAndAppSessionJwtActive ||
+      !input.singleHopSbcTranscodeAndInDcTcpNodelayVerified ||
+      input.elevatorIpHandoffOrCloudGatewayTimeoutDetected,
+    iceRestart15sSessionResumeOrSbc50msFailOpenTriggered:
+      input.elevatorIpHandoffOrCloudGatewayTimeoutDetected,
+  };
+}
+
 
 
 

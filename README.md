@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 619 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 619 篇选型指南](#-二619-篇企业级语音架构选型指南中英双语) |
+| **🧭 620 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 620 篇选型指南](#-二620-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、619 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、620 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（596 篇）
+### 3.3 高价值企业行业解决方案蓝图（597 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -693,6 +693,7 @@ flowchart LR
 617. **医疗健康院前智能导诊（`Patient Triage`）、`Epic FHIR` 预约排期、诊室无感病历生成（`Ambient Scribe`）与慢病随访（`RPM`）语音架构选型指南（`<100ms` 急性胸痛/卒中红旗物理抢占直转急诊护士、`Schmitt-Thompson` 循证导诊配 `Epic FHIR R4` 专病标签将亚专科挂错号率从 `14.2%` 压至 `0.4%` 且退号 `15秒` 自动回填 `86.5%`、主诊医师声纹与陪诊家属主语分离（`DER=1.6%`）配 `[audio_span: mm:ss]` 零查体编造锁为医生日省 `2.1小时` 病历时间、以及在用处方集交集防 `LASA` 串药与心衰 `+2磅` 预警每万小时净创效 `$37.5万`）方案**：[中文](./docs/healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.md) | [EN](./docs/healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.en.md)
 618. **航司大面积航延改签（`Airline IRROPS` 万人脉冲）与全球连锁酒店多语种 AI 礼宾（`Oracle Opera PMS`）语音架构设计与选型指南（开口播报前 `<150ms` 先挂 `120秒` `GDS` 原子占座软锁配 `Hold-Before-Cancel` 与机场 `MCT`/过境签校验将抢票改签成功率从 `61.0%` 提至 `99.5%`（耗时从 `140分钟` 缩至 `65秒`）、绑定运控 `IOC` 延误原因码硬锁 `$0` 非自愿差价配无陪儿童 `UMNR` `0ms` 专席桥接、以及酒店外线零房号披露锁与内线 `Stay_ID` 退房 `0ms` 擦除每万小时净省 `$33.4万`）方案**：[中文](./docs/airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.md) | [EN](./docs/airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.en.md)
 619. **企业实时语音业务系统安全集成（`CRM / ERP` 两阶段幂等事务）与合规录音质检（`SIPREC + PCI-DSS v4.0 + 100% 自动对账 QA`）架构选型指南（工具 Schema 物理剥离 `user_id` 强制注入服务端 `Session-JWT` + `Prepare → 语音复诵 → Commit` 两阶段幂等写库实现 `0.00%` 口述 `IDOR` 越权与重复扣款、边缘 `DTMF` 剥离与落盘前 `8秒` 内存环形缓冲抹除口述卡号达成 `100% PCI SAQ-A` 豁免、以及挂机 `30秒` 自动比对口头承诺 vs CRM 数据库记录将质检覆盖率从 `2%` 提至 `100%`（`$0.004/通`）每万小时净省 `$36.22万`）方案**：[中文](./docs/enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.md) | [EN](./docs/enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.en.md)
+620. **多渠道实时语音接入架构选型指南：浏览器/移动端 App（`UDP WebRTC + Opus 48kHz + 15s 弱网续接`）vs. 传统电话网（`PSTN / SIP Trunk`）vs. 裸 `WebSocket` 对比（客户端最后 1 公里采用 `UDP WebRTC` + 硬件级 `AEC` 抗 `25%` 无线丢包并消除免提外放回声自激、电梯 `Wi-Fi ↔ 5G` 切网 `15秒` 会话保活将掉线重拨率从 `19.0%` 压至 `0.3%`、App 登录态 `Session-JWT` 透传每通直接省去 `45秒` 口头核身、以及零携号转网 `SBC` 单次转码与 `<50ms` Fail-Open 逃生每万小时净省 `$28.42万`）方案**：[中文](./docs/multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.md) | [EN](./docs/multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.en.md)
 
 ---
 
