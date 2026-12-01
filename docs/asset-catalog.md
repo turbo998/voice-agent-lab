@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **611 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **612 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（611 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（612 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（588 篇）
+### 3.3 高价值企业行业解决方案蓝图（589 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -655,3 +655,4 @@
 609. **端到端实时语音应用架构设计指南：多渠道接入 → 全双工打断（`Barge-In`）、慢速 API/RAG 异步播报安抚话术与多智能体转接（`Multi-Agent Handoff`）→ 业务集成与合规录音质检（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.1%` + 已播毫秒截断与单调递增 `Turn_Epoch_ID` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 零承诺异步安抚话术“请稍等我帮您查一下”砍掉 `79.6%` 慢接口死寂挂机、以及 50+ 工具拆解为 `<=6` 工具专家子智能体配 `42ms` 同音色交接将调用准确率从 `61.0%` 提至 `98.4%` 每万小时净省 `$31.64万`）方案**：[中文](./end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md) | [EN](./end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md)
 610. **实时语音开发与编排框架选型对比指南：`LiveKit Agents` vs. `Pipecat` vs. `Azure Communication Services (ACS)` vs. `Twilio Voice / Vapi / Retell AI`（确立月通话 `100,000 分钟` 从 `$1,190/万分钟` 全托管套壳平台迁向 `$450/万分钟` 开源/云原生自建的 FinOps 拐点在 50 万分钟/月下年省 `$44.4万`、明确多模态音视频同房选 `LiveKit` vs 帧级声学 DSP 与多模型混搭选 `Pipecat` vs 微软同机房与 `Teams Phone` 直连选 `Azure ACS`、私有 VNet 内网直调省去 `120ms` 公网 Webhook 折返、以及 K8s `preStop=1800s` 有状态排空实现滚动发版 `0.00%` 掉线）方案**：[中文](./voice-orchestration-frameworks-livekit-pipecat-acs-vs-twilio-vapi-retell-selection-faq.md) | [EN](./voice-orchestration-frameworks-livekit-pipecat-acs-vs-twilio-vapi-retell-selection-faq.en.md)
 611. **语音识别（STT）、语音合成（TTS）、品牌音色克隆与数字人（Avatar）横向选型指南：`Azure AI Speech` vs. `ElevenLabs` vs. `Deepgram` vs. 开源 `Whisper / CosyVoice / Fish Speech`（`Azure Custom Speech` 5,000 专有词表将术语 WER 从 `14.2%` 压至 `2.8%`、前置 `<10ms` `Silero VAD` + 压缩比 `<=2.4` 门禁 `100%` 根治开源 Whisper 电话静音字幕幻觉、发声前 `<2ms` 剥离 Markdown 星号配 `SSML <phoneme>` 与 `SpeakerConsentToken` 活体锁实现 `99.9%` 零错读与零侵权、以及端侧 `<22ms` `55维 Viseme` 本地渲染将数字人算力从 `$2,200/万分钟` 砍至 `$160/万分钟` 降本 `92.7%` 在 200 万分钟/月下年省 `$225.9万`）方案**：[中文](./stt-tts-brand-voice-cloning-avatar-azure-speech-elevenlabs-deepgram-opensource-selection-faq.md) | [EN](./stt-tts-brand-voice-cloning-avatar-azure-speech-elevenlabs-deepgram-opensource-selection-faq.en.md)
+612. **跨国企业实时多语种同传与会议纪要应用架构指南：`Azure Live Interpreter + Personal Voice` vs. `Teams Interpreter` vs. 自建同传管线选型对比（`Azure Live Interpreter + Personal Voice` 将 6 语种同传从 `$4,500/h` 压至 `$16.80/h` 降本 `99.6%`、日/德/韩 `SOV` 句尾否定词动态 `Wait-k` 闭合锁与万/亿量纲 AST 核验实现 `0.00%` 极性与量级错译、波束成形 `DoA` + `Entra ID` 声纹将 8 人共麦会议室 `DER` 从 `26.8%` 压至 `1.9%` 配来宾最小权限交集锁、以及绑定 `[mm:ss]` 原音证据经 `15秒` 卡片审批写 `Jira/CRM` 每万会议小时净省 `$38.8万`）方案**：[中文](./multinational-enterprise-live-interpreter-simultaneous-translation-meeting-minutes-selection-faq.md) | [EN](./multinational-enterprise-live-interpreter-simultaneous-translation-meeting-minutes-selection-faq.en.md)

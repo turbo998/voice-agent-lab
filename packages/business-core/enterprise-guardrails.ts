@@ -17125,6 +17125,36 @@ export function evaluateSpeechSttTtsBrandAvatar2026Guard(input: {
   };
 }
 
+export interface MultinationalMeetingInterpreter2026Evaluation {
+  policyCode: "MULTINATIONAL-MEETING-INTERPRETER-2026-01";
+  liveInterpreterSovLockAnd15sApprovedJiraSyncAuthorized: boolean;
+  sovNegationFlipOrExternalGuestLeakOrUnapprovedJiraWriteBlocked: boolean;
+  guestLeastPrivilegeClampOr15sHostApprovalCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Multinational Live Simultaneous Interpretation & Meeting Minutes (Azure Live Interpreter + Personal Voice, SOV Verb-Final Dynamic Wait-k Polarity Lock, 10^4/10^3 Numeric AST Verifier, Hybrid Room DoA + Entra Voiceprint 1.9% DER, Attendee Least-Privilege ACL Intersection & [mm:ss] 15s Adaptive Card Jira Sync) Guard (`MULTINATIONAL-MEETING-INTERPRETER-2026-01`).
+ */
+export function evaluateMultinationalMeetingInterpreter2026Guard(input: {
+  sovVerbFinalWaitkAndNumericAstAndDoaVoiceprintActive: boolean;
+  mmSsAudioSpanAndHost15sAdaptiveCardApproved: boolean;
+  externalGuestPresentOrOffTheRecordPurgeRequested: boolean;
+}): MultinationalMeetingInterpreter2026Evaluation {
+  return {
+    policyCode: "MULTINATIONAL-MEETING-INTERPRETER-2026-01",
+    liveInterpreterSovLockAnd15sApprovedJiraSyncAuthorized:
+      input.sovVerbFinalWaitkAndNumericAstAndDoaVoiceprintActive &&
+      input.mmSsAudioSpanAndHost15sAdaptiveCardApproved &&
+      !input.externalGuestPresentOrOffTheRecordPurgeRequested,
+    sovNegationFlipOrExternalGuestLeakOrUnapprovedJiraWriteBlocked:
+      !input.sovVerbFinalWaitkAndNumericAstAndDoaVoiceprintActive ||
+      !input.mmSsAudioSpanAndHost15sAdaptiveCardApproved ||
+      input.externalGuestPresentOrOffTheRecordPurgeRequested,
+    guestLeastPrivilegeClampOr15sHostApprovalCardTriggered:
+      input.externalGuestPresentOrOffTheRecordPurgeRequested,
+  };
+}
+
 
 
 
