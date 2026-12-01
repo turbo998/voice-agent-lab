@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg631" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#11223a"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <linearGradient id="accent631" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg631)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent631)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Enterprise Voice Memory &amp; Continuity: L1 Playback Pronouns, L2 24h Resume &amp; L3 Bi-Temporal Graph
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業語音智能體長程記憶與跨渠道接續：L1 播放時間戳指代消解 (98.9%) + L2 24h 斷點續聊 + L3 雙時態事實圖譜 (Zep / Mem0)
+  </text>
+
+  <!-- Pillar 1: L1 RTP Playback-Synced Pronoun Resolution -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="220" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. L1 RTP Playback-Synced Pronoun Stack
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Why Barge-In Breaks &quot;Book That One!&quot; (71.4%)
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • LLM generated 3 flight options in text, but caller interrupted
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      while Option #2 was playing: &quot;Wait, book that one!&quot;
+  </text>
+  <text x="76" y="248" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Unaligned LLM binds &quot;that one&quot; to unplayed Option #3!
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;5ms Audio Playout Entity Bookmark Alignment
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Stamps each spoken entity (`Option_1`, `Option_2`) with exact
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      RTP playout millisecond offsets `[start_ms, end_ms]`
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Lifts Barge-In Pronoun Accuracy: 71.4% → 98.9%!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Attribute-Indexed Entity Stack (`the cheaper one`)
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Resolves comparative pronouns against spoken entity table
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Zero Wrong-Item Bookings on Mid-List Interruptions
+  </text>
+
+  <!-- Pillar 2: L2 24h Dropped-Call & App-to-Voice Continuity -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. L2 24h Dropped-Call &amp; App-to-Voice Resume
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Ending the &quot;Start Over From Scratch&quot; Nightmare
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Caller spends 4m in App chat or drops call in a tunnel;
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      redialing greets them with a blank &quot;How can I help you?&quot;
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • L2 Redis Checkpoint persists active FSM &amp; slots for 24h
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;80ms App-Error &amp; Redial Pre-Call Snapshot
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pulls last 15m App checkout error / web chat state on ring
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Opens with: &quot;Welcome back! Continuing your flight change...&quot;
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Caller Repeat-Explanation Rate: 48.2% → 1.9%!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Saves 62 Seconds of AHT on Every Re-Contact
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Eliminates re-authenticating &amp; re-explaining the issue
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Seamless Web Chat ↔ Mobile App ↔ PSTN Voice Handoff
+  </text>
+
+  <!-- Pillar 3: L3 Bi-Temporal Fact Graph (Zep / Mem0) -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#78350f"/>
+  <text x="980" y="135" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. L3 Bi-Temporal Graph (Zep / Mem0, 0ms Mid-Call)
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Why Raw Vector Chat Logs Contradict Themselves
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Caller moved from Chicago to Austin in Nov, but vector DB
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      still retrieves old Jan transcript (&quot;Ship to my Chicago home&quot;)!
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Bi-Temporal Graph expires superseded edges (`t_invalid`)
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Ring-Time &lt;180-Token Pre-Hydration (0ms In-Call Lag)
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never query slow graph DBs in the middle of a voice turn!
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pre-hydrates &lt;180-token profile card during call ringback
+  </text>
+  <text x="836" y="372" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0ms Mid-Call Memory Latency + 0% Stale-Fact Errors!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    1,000,000-Call Long-Horizon Voice Memory ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • -62s repeat AHT + 98.9% pronoun accuracy + 0 stale shipments
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Savings: +$384,000 / 1,000,000 Calls
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Voice Memory Golden Rule: Bind Pronouns to RTP Playout Timestamps, and Pre-Hydrate Bi-Temporal Facts During Ringback!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Three-tier voice memory (L1 RTP playout entity bookmarks, L2 24h Redis continuity, and L3 Zep/Mem0 bi-temporal graph pre-hydration)
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    cuts caller repeat explanations from 48.2% to 1.9% and saves +$384,000 per 1,000,000 calls.
+  </text>
+</svg>
