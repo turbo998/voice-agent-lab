@@ -17395,6 +17395,36 @@ export function evaluateMultichannelWebrtcPstnSbc2026Guard(input: {
   };
 }
 
+export interface MicrosoftVoiceStackHybrid2026Evaluation {
+  policyCode: "MICROSOFT-VOICE-STACK-HYBRID-2026-01";
+  foundry310msPtuHotPathAndMcsConnectorAuthorized: boolean;
+  highVolumePureCreditBurnOrUnboundAgentIdentityBlocked: boolean;
+  sub150msD365CifV2ScreenPopAndTeamsSwarmTriggered: boolean;
+}
+
+/**
+ * Deterministic Microsoft Enterprise Voice AI Stack Selection (150k-Min/Mo Copilot Studio vs. Azure AI Foundry + ACS Inflection, "Better Together" Foundry 310ms PTU Voice Hot Path + Async Copilot Studio 1,400+ Connectors, <150ms D365 CIF v2 Screen-Pop & Unified Entra Agent ID Governance) Guard (`MICROSOFT-VOICE-STACK-HYBRID-2026-01`).
+ */
+export function evaluateMicrosoftVoiceStackHybrid2026Guard(input: {
+  foundry310msPtuHotPathAndAsyncMcsConnectorsActive: boolean;
+  entraAgentIdRbacAnd45msPromptShieldsVerified: boolean;
+  complexEscalationToD365CifV2DeskRequired: boolean;
+}): MicrosoftVoiceStackHybrid2026Evaluation {
+  return {
+    policyCode: "MICROSOFT-VOICE-STACK-HYBRID-2026-01",
+    foundry310msPtuHotPathAndMcsConnectorAuthorized:
+      input.foundry310msPtuHotPathAndAsyncMcsConnectorsActive &&
+      input.entraAgentIdRbacAnd45msPromptShieldsVerified &&
+      !input.complexEscalationToD365CifV2DeskRequired,
+    highVolumePureCreditBurnOrUnboundAgentIdentityBlocked:
+      !input.foundry310msPtuHotPathAndAsyncMcsConnectorsActive ||
+      !input.entraAgentIdRbacAnd45msPromptShieldsVerified ||
+      input.complexEscalationToD365CifV2DeskRequired,
+    sub150msD365CifV2ScreenPopAndTeamsSwarmTriggered:
+      input.complexEscalationToD365CifV2DeskRequired,
+  };
+}
+
 
 
 
