@@ -17605,6 +17605,37 @@ export function evaluateVoiceBiometricsPadMakerChecker2026Guard(input: {
   };
 }
 
+export interface VoiceEvalopsCovalCekura7Hop2026Evaluation {
+  policyCode: "VOICE-EVALOPS-COVAL-CEKURA-7HOP-2026-01";
+  noisy500CallCiAndStickyCanaryAuthorized: boolean;
+  textOnlyEvalOrUnpinnedMidCallVersionSwapBlocked: boolean;
+  sub15sLkgAutoRollbackAnd7HopOtelAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice EvalOps & Observability (500-Call 5dB-SNR Noisy Barge-In Acoustic CI + Loopback Secondary STT, Unified voice.turn.id 7-Hop OpenTelemetry Waterfall 90s MTTR & Call-ID Session-Sticky Canary + <15s 3-Metric LKG Auto-Rollback) Guard (`VOICE-EVALOPS-COVAL-CEKURA-7HOP-2026-01`).
+ */
+export function evaluateVoiceEvalopsCovalCekura7Hop2026Guard(input: {
+  noisy500CallAcousticCiAndLoopbackSttPassed: boolean;
+  unified7HopOtelTraceAndCallIdStickyCanaryActive: boolean;
+  canaryAcousticSentinelThresholdBreached: boolean;
+}): VoiceEvalopsCovalCekura7Hop2026Evaluation {
+  return {
+    policyCode: "VOICE-EVALOPS-COVAL-CEKURA-7HOP-2026-01",
+    noisy500CallCiAndStickyCanaryAuthorized:
+      input.noisy500CallAcousticCiAndLoopbackSttPassed &&
+      input.unified7HopOtelTraceAndCallIdStickyCanaryActive &&
+      !input.canaryAcousticSentinelThresholdBreached,
+    textOnlyEvalOrUnpinnedMidCallVersionSwapBlocked:
+      !input.noisy500CallAcousticCiAndLoopbackSttPassed ||
+      !input.unified7HopOtelTraceAndCallIdStickyCanaryActive ||
+      input.canaryAcousticSentinelThresholdBreached,
+    sub15sLkgAutoRollbackAnd7HopOtelAlertTriggered:
+      input.canaryAcousticSentinelThresholdBreached,
+  };
+}
+
+
 
 
 
