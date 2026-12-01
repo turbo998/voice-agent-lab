@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg618" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#10203a"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="accent618" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg618)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent618)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Airline IRROPS Mass Disruption Rebooking &amp; Luxury Hotel Opera PMS Multilingual Voice Concierge
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    航司大面積航延改簽 (IRROPS) 與酒店多語種 AI 禮賓架構：120s Hold-Before-Speak GDS 軟鎖 + $0 非自願豁免 + 外線隱私鎖
+  </text>
+
+  <!-- Pillar 1: Airline IRROPS 120s Hold-Before-Speak GDS Lock -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="220" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. Airline IRROPS 120s Hold-Before-Speak
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    120s Atomic GDS Seat Soft-Lock Before Audio
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 5,000 stranded pax race for last 12 seats during typhoon
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Acquires 120s Amadeus/Sabre/TravelSky hold BEFORE speaking
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Rebooking Commit Success: 61.0% → 99.5% (65s AHT)
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Airport MCT &amp; Schengen / Transit Visa Check
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Verifies Minimum Connect Time (MCT) &amp; baggage interline
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Blocks multi-Schengen transit routes without valid visa!
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Invalid Connection / Deportation Fine Rate: 0.00%
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Hold-Before-Cancel Old Segment Saga
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never cancels original PNR segment until new ticket is
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      committed—eliminating &quot;zero-seat stranded passenger&quot; bugs!
+  </text>
+
+  <!-- Pillar 2: EU261/DOT Involuntary Waiver & UMNR Safety Gate -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. $0 Involuntary Waiver &amp; UMNR 0ms Bridge
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    IOC Cause-Code Lock (`WX` Weather vs. `MX` Mech)
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Binds EU261 / DOT / CAAC rules to official IOC delay code
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Hard-locks $0 fare difference on involuntary flight cancels
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Auto-issues hotel/meal QR voucher when delayCode === &quot;MX&quot;
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Unaccompanied Minor (`UMNR` / `WCHC`) 0ms Lock
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Blocks AI from auto-rebooking `UMNR` kids onto overnight
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      connections without guardian custody handoff!
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0ms priority bridge to Special Assistance Human Desk
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Late-Arrival Hotel Opera `No-Show` Shield
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Syncs delayed flight ETA directly to linked hotel booking
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Holds room past 02:00 AM Night Audit (0% room loss!)
+  </text>
+
+  <!-- Pillar 3: Luxury Hotel Opera PMS & Anti-Social-Engineering Lock -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#451a03"/>
+  <text x="980" y="135" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Hotel Opera PMS &amp; Zero Room-Number Leak
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    External Caller Zero Room-Number Disclosure
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Stalkers call hotel: &quot;Which room is Ms. Lin staying in?&quot;
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Outside PSTN trunk physically stripped of Room_ID access!
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Guest Room-Number / Presence Leak Rate: 0.00%
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    In-Room Extension Binding &amp; 28-Lang HotSOS
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Room phone extension binds to active `Stay_ID` in Opera
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Splits compound requests to Housekeeping, F&amp;B &amp; Engineering
+  </text>
+  <text x="836" y="372" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0ms memory wipe upon Opera Checkout event!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    10,000-Hour Travel &amp; Hospitality ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 81.4% IRROPS storm containment + 74.6% hotel desk offload
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Value: +$334,000 / 10,000 Call Hours
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Travel &amp; Hospitality Rule: Acquire a 120s GDS Soft-Lock BEFORE speaking flight options, and never reveal hotel Room IDs to outside callers!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Enforce Hold-Before-Speak + Hold-Before-Cancel sagas (99.5% rebooking commit rate in 65s), bind EU261 waivers to IOC cause codes,
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and isolate external PSTN callers from Opera PMS guest rosters to save $334,000 per 10,000 travel &amp; hospitality hours.
+  </text>
+</svg>

@@ -17305,6 +17305,36 @@ export function evaluateHealthcareTriageAmbientScribe2026Guard(input: {
   };
 }
 
+export interface AirlineIrropsHotelPms2026Evaluation {
+  policyCode: "AIRLINE-IRROPS-HOTEL-PMS-2026-01";
+  holdBeforeSpeak120sGdsAndStayIdHotSosAuthorized: boolean;
+  cancelBeforeHoldOrExternalRoomDisclosureOrUmnrAutoRebookBlocked: boolean;
+  umnr0msSpecialistBridgeOrOperaLateArrivalHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Airline IRROPS Mass Disruption Rebooking & Hotel Opera PMS Multilingual Concierge (<150ms 120s Hold-Before-Speak GDS Soft-Lock, Hold-Before-Cancel Saga, MCT/Visa Check, IOC $0 Involuntary Waiver, 0ms UMNR Specialist Bridge & External PSTN Zero-Room-Disclosure Firewall) Guard (`AIRLINE-IRROPS-HOTEL-PMS-2026-01`).
+ */
+export function evaluateAirlineIrropsHotelPms2026Guard(input: {
+  holdBeforeSpeak120sGdsAndHoldBeforeCancelAndMctVisaVerified: boolean;
+  externalTrunkZeroRoomDisclosureAndOperaStayIdIsolated: boolean;
+  umnrMinorSsrDetectedOrLateNightIrropsHotelSyncRequired: boolean;
+}): AirlineIrropsHotelPms2026Evaluation {
+  return {
+    policyCode: "AIRLINE-IRROPS-HOTEL-PMS-2026-01",
+    holdBeforeSpeak120sGdsAndStayIdHotSosAuthorized:
+      input.holdBeforeSpeak120sGdsAndHoldBeforeCancelAndMctVisaVerified &&
+      input.externalTrunkZeroRoomDisclosureAndOperaStayIdIsolated &&
+      !input.umnrMinorSsrDetectedOrLateNightIrropsHotelSyncRequired,
+    cancelBeforeHoldOrExternalRoomDisclosureOrUmnrAutoRebookBlocked:
+      !input.holdBeforeSpeak120sGdsAndHoldBeforeCancelAndMctVisaVerified ||
+      !input.externalTrunkZeroRoomDisclosureAndOperaStayIdIsolated ||
+      input.umnrMinorSsrDetectedOrLateNightIrropsHotelSyncRequired,
+    umnr0msSpecialistBridgeOrOperaLateArrivalHoldTriggered:
+      input.umnrMinorSsrDetectedOrLateNightIrropsHotelSyncRequired,
+  };
+}
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **617 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **618 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (617 Bilingual Guides)
+## 3. Solution Architect Selection Guides (618 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (594 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (595 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -661,3 +661,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 615. **Automotive 4-Zone Smart Cockpit & Wearable Smart Hardware (`AI Glasses`) Multimodal Voice Architecture (`155ms` Edge-NPU `78%` Offload + `ISO 26262` Safety Lock + `80KB` Deictic Single-Frame Vision) Selection Guide: `155ms` NPU Control Offload + `<350ms` Tunnel Failover (`100.0%` Offline Uptime, `-$11.88M/Yr` per 1M Cars), 4-Zone Child RBAC + `ISO 26262` `Gear != P` MCU Lock (`0.00%` Unsafe In-Motion Actuations) & Deictic `80KB` Single-Frame Snap (`-84.0%` Power, `38m → 8.5h` Battery, `+$1.53M/Yr` per 100k Devices)**: [EN](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md) | [中文](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md)
 616. **Retail Banking Wealth Dual-Recording & 24×7 Insurance Multimodal FNOL Claims (`R1–R5` Suitability + `SHA-256` Locked-`SSML` `20s` Checkpoints + In-Call `WebRTC` Vision + `120ms` Anti-Estoppel) Selection Guide: `64.0% → 99.7%` 1st-Pass Dual-Recording QA (`20s` Bookmark Resume), In-Call `WebRTC` 3-Photo VIN/Damage Check (`18.5m → 3.1m` Intake, `69.2%` Micro-Claim STP, `-76.7%` LAE), `<100ms` Flooded-Engine Hydro-Lock Preemptor & `0.00%` Estoppel Leaks (`+$395.0k/10k Hrs`)**: [EN](./retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.en.md) | [中文](./retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.md)
 617. **Healthcare Patient Access Triage, `Epic FHIR R4` Scheduling, Ambient Clinical Scribe & Chronic `RPM` Voice AI Selection Guide: `<100ms` Acute Chest-Pain/Stroke RN Preemptor (`0.00%` Red-Flag Miss), `Schmitt-Thompson` + `FHIR Appointment.$find` (`14.2% → 0.4%` Mis-Booking, `86.5%` 15s Waitlist Fill), 3-Role Kinship Scribe (`1.6% DER`, `[mm:ss]` `0.00%` Unspoken Exam Fabrication, `-2.1 MD hrs/day`) & Active-Rx `LASA` Zero-Titration Lock (`+$375.0k/10k Hrs`)**: [EN](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.en.md) | [中文](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.md)
+618. **Airline `IRROPS` Mass Disruption Rebooking & Global Hotel `Opera PMS` Multilingual Voice Concierge Selection Guide: `<150ms` `120s` `Hold-Before-Speak` GDS Soft-Lock + `Hold-Before-Cancel` Saga (`61.0% → 99.5%` Commit Success in `65s`), `IOC`-Bound `$0` Involuntary Waiver + `0ms` `UMNR` Specialist Bridge & External PSTN Zero-Room-Disclosure Lock + `Stay_ID` `0ms` Checkout Wipe (`+$334.0k/10k Hrs`)**: [EN](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.en.md) | [中文](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.md)

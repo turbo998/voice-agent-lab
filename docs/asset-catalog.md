@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **617 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **618 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（617 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（618 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（594 篇）
+### 3.3 高价值企业行业解决方案蓝图（595 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -661,3 +661,4 @@
 615. **车载智能座舱（四音区）与智能硬件（AI 眼镜 / 随身助手）多模态语音应用架构设计与选型指南：端侧 NPU `155ms` 离线卸载、`ISO 26262` 行车安全锁与单帧抽拍省电 `84.0%`（座舱端侧 NPU `155ms` 离线卸载 `78%` 车控指令配 `<350ms` 隧道双路竞速降级实现地库 `100.0%` 可用并为百万辆车年省 `$1,188万` 云算力、四音区后排儿童权限沙箱与 `ISO 26262` 非驻车挡 `Gear != P` 硬件互锁实现 `0.00%` 高速越权误动作、以及 AI 眼镜指代词事件触发 `80KB` 单帧抽拍省电 `84.0%` 将续航从 `38分钟` 拉升至 `8.5小时` 每 10 万台年省 `$153.2万`）方案**：[中文](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md) | [EN](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md)
 616. **零售银行、财富管理智能双录（`Dual-Recording`）与保险 7×24h 多模态报案理赔（`FNOL`）语音应用架构设计与选型指南（`R1–R5` 适当性硬锁 + `SHA-256` 锁定 `SSML` 与 `20秒` 段落书签断点续录将双录一次合格率从 `64.0%` 提至 `99.7%`、通话内免 App `WebRTC` 3 图防伪查勘将车险报案从 `18.5分钟` 压至 `3.1分钟` 实现 `69.2%` 小额直赔并压降 `76.7%` LAE、以及暴雨涉水 `<100ms` 禁二次打火抢占与 `120ms` 反“禁止反言”法务熔断每万通话小时净省 `$39.5万`）方案**：[中文](./retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.md) | [EN](./retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.en.md)
 617. **医疗健康院前智能导诊（`Patient Triage`）、`Epic FHIR` 预约排期、诊室无感病历生成（`Ambient Scribe`）与慢病随访（`RPM`）语音架构选型指南（`<100ms` 急性胸痛/卒中红旗物理抢占直转急诊护士、`Schmitt-Thompson` 循证导诊配 `Epic FHIR R4` 专病标签将亚专科挂错号率从 `14.2%` 压至 `0.4%` 且退号 `15秒` 自动回填 `86.5%`、主诊医师声纹与陪诊家属主语分离（`DER=1.6%`）配 `[audio_span: mm:ss]` 零查体编造锁为医生日省 `2.1小时` 病历时间、以及在用处方集交集防 `LASA` 串药与心衰 `+2磅` 预警每万小时净创效 `$37.5万`）方案**：[中文](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.md) | [EN](./healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.en.md)
+618. **航司大面积航延改签（`Airline IRROPS` 万人脉冲）与全球连锁酒店多语种 AI 礼宾（`Oracle Opera PMS`）语音架构设计与选型指南（开口播报前 `<150ms` 先挂 `120秒` `GDS` 原子占座软锁配 `Hold-Before-Cancel` 与机场 `MCT`/过境签校验将抢票改签成功率从 `61.0%` 提至 `99.5%`（耗时从 `140分钟` 缩至 `65秒`）、绑定运控 `IOC` 延误原因码硬锁 `$0` 非自愿差价配无陪儿童 `UMNR` `0ms` 专席桥接、以及酒店外线零房号披露锁与内线 `Stay_ID` 退房 `0ms` 擦除每万小时净省 `$33.4万`）方案**：[中文](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.md) | [EN](./airline-irrops-mass-disruption-rebooking-hotel-pms-multilingual-voice-concierge-selection-faq.en.md)
