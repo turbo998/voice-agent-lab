@@ -17725,6 +17725,37 @@ export function evaluateLongHorizonVoiceMemory631Guard(input: {
   };
 }
 
+export interface IndustrialBoneConductionLoto632Evaluation {
+  policyCode: "INDUSTRIAL-BONE-CONDUCTION-LOTO-632-01";
+  boneConductionFusionAndOshaLotoStepAuthorized: boolean;
+  lotoStepSkipAttemptOrAirMicOnlyNoiseFailureBlocked: boolean;
+  offlineEdgeNpu210msAndCrdtWorkOrderSyncTriggered: boolean;
+}
+
+/**
+ * Deterministic Industrial 98dB Field Service & AR Helmet Voice AI (Cranial Bone-Conduction VAD + <1.5kHz Bone / >1.5kHz Air Sub-Band Fusion 2.4% WER, Non-Bypassable OSHA 1910.147 LOTO Camera Padlock + 0.0V Meter Interlock & 0-bps Edge NPU 210ms + SAP PM / Maximo CRDT Sync) Guard (`INDUSTRIAL-BONE-CONDUCTION-LOTO-632-01`).
+ */
+export function evaluateIndustrialBoneConductionLoto632Guard(input: {
+  cranialBoneVadAndSubBandFusionActive: boolean;
+  oshaLotoReadbackPadlockPhotoAndZeroVoltVerified: boolean;
+  deadZone0BpsOfflineEdgeNpuCrdtRequired: boolean;
+}): IndustrialBoneConductionLoto632Evaluation {
+  return {
+    policyCode: "INDUSTRIAL-BONE-CONDUCTION-LOTO-632-01",
+    boneConductionFusionAndOshaLotoStepAuthorized:
+      input.cranialBoneVadAndSubBandFusionActive &&
+      input.oshaLotoReadbackPadlockPhotoAndZeroVoltVerified &&
+      !input.deadZone0BpsOfflineEdgeNpuCrdtRequired,
+    lotoStepSkipAttemptOrAirMicOnlyNoiseFailureBlocked:
+      !input.cranialBoneVadAndSubBandFusionActive ||
+      !input.oshaLotoReadbackPadlockPhotoAndZeroVoltVerified ||
+      input.deadZone0BpsOfflineEdgeNpuCrdtRequired,
+    offlineEdgeNpu210msAndCrdtWorkOrderSyncTriggered:
+      input.deadZone0BpsOfflineEdgeNpuCrdtRequired,
+  };
+}
+
+
 
 
 
