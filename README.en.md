@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 606 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 606 Guides](#-2-606-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 607 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 607 Guides](#-2-607-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 606 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 607 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (583 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (584 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -680,6 +680,7 @@ flowchart LR
 604. **Retail Pharmacy & PBM Voice AI (`CVS / Walgreens / Express Scripts` Class) Selection Guide: `DEA Schedule-II` Anti-Robbery Stock Mask & `>=28d PDMP` Lock (`0.00%` Early-Fill / Casing Leaks), `Surescripts NCPDP SCRIPT` Automated `RxRenewalRequest` + `Reject 75 ePA` Coach (`82.6%` Store Call Deflection, `2.4 RPh hrs/store/day` Saved) & `<150ms` `OBRA '90` Pharmacist Bridge (`+$28.33M/Yr` per 500 Stores)**: [EN](./docs/retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.en.md) | [中文](./docs/retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.md)
 605. **Enterprise HR Voice AI (High-Volume Candidate Screening + `EU AI Act / EEOC` Bias-Free Guardrails + `Workday / ADP` Payroll Helpdesk) Selection Guide: Zero Acoustic Emotion Scoring (`EU AI Act Art. 5`) + `<15ms` Protected-Class Auto-Redactor (`EEOC AIR = 0.97 >= 0.80`), `<15s` Off-Hours Screen + Live `Nursys/CDLIS` Check (`21d → 3.5d` Time-to-Offer) & `Passkey` Direct-Deposit Lock + `<100ms` `EAP` Crisis Bridge (`+$3.36M/Yr` per 25k Hires)**: [EN](./docs/hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.en.md) | [中文](./docs/hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.md)
 606. **Tax-Season CPA & Wealth Brokerage Voice AI (`IRS § 7216` Criminal Privacy Firewall + `1.4s` `1099 / W-2` Visual OCR Co-Browsing + `Circular 230` Guardrails) Selection Guide: Hard `§ 7216` Namespace Isolation (`0.00%` Unconsented Cross-Sell Leaks), In-Call `1.4s` Tax-Box OCR (`99.5%` Accuracy, `83.8%` 10x Surge Containment) & `<120ms` `Circular 230` Gate + `<150ms` CPA Workpaper Handoff (`-14m` CPA Prep, `+$3.18M/Yr` per 500k Filers)**: [EN](./docs/wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.en.md) | [中文](./docs/wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.md)
+607. **Native Speech-to-Speech (`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`) vs. Cascaded (`STT + LLM + TTS`) vs. Hybrid Dual-Track Selection Guide: 75% `310ms` Native S2S Discovery + 25% `<15ms` Shared-CNV Locked-`SSML` Clauses (`64.0% → 99.8%` Compliance QA), 3-Turn Rolling Audio Compaction (`$1,480 → $535` per 10k Mins, `-63.8%` TCO) & `T-300ms` Speculative RAG + First-Comma TTS (`680ms` Latency, `+$1.63M/Yr` @ 1M Mins/Mo)**: [EN](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.en.md) | [中文](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.md)
 
 ---
 

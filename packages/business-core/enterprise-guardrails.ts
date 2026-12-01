@@ -16975,6 +16975,36 @@ export function evaluateWealthTaxCpa7216Voice2026Guard(input: {
   };
 }
 
+export interface NativeS2sCascadedHybridControl2026Evaluation {
+  policyCode: "S2S-CASCADED-HYBRID-CONTROL-2026-01";
+  nativeS2sFastTrackAndRolling3TurnCompactionAuthorized: boolean;
+  unprunedS2sOrUnverifiedStatutoryAudioSamplingBlocked: boolean;
+  sub15msLockedSsmlCascadedTrackSwitchTriggered: boolean;
+}
+
+/**
+ * Deterministic Native S2S (GPT-Realtime / Gemini Live / Nova Sonic) vs. Controlled Cascaded (Custom STT + Guarded LLM + Locked SSML) Hybrid Dual-Track Control Plane, 3-Turn Rolling Audio Compaction & 2ms Pre-Speech Numeric AST Guard (`S2S-CASCADED-HYBRID-CONTROL-2026-01`).
+ */
+export function evaluateNativeS2sCascadedHybridControl2026Guard(input: {
+  rolling3TurnAudioCompactionAndSharedBrandCnvActive: boolean;
+  preSpeech2msNumericAstAnd5000HotwordGrammarVerified: boolean;
+  regulatedDisclosureOrBindingRateDosageTurnDetected: boolean;
+}): NativeS2sCascadedHybridControl2026Evaluation {
+  return {
+    policyCode: "S2S-CASCADED-HYBRID-CONTROL-2026-01",
+    nativeS2sFastTrackAndRolling3TurnCompactionAuthorized:
+      input.rolling3TurnAudioCompactionAndSharedBrandCnvActive &&
+      input.preSpeech2msNumericAstAnd5000HotwordGrammarVerified &&
+      !input.regulatedDisclosureOrBindingRateDosageTurnDetected,
+    unprunedS2sOrUnverifiedStatutoryAudioSamplingBlocked:
+      !input.rolling3TurnAudioCompactionAndSharedBrandCnvActive ||
+      !input.preSpeech2msNumericAstAnd5000HotwordGrammarVerified ||
+      input.regulatedDisclosureOrBindingRateDosageTurnDetected,
+    sub15msLockedSsmlCascadedTrackSwitchTriggered:
+      input.regulatedDisclosureOrBindingRateDosageTurnDetected,
+  };
+}
+
 
 
 

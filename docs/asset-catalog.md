@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **606 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **607 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（606 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（607 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（583 篇）
+### 3.3 高价值企业行业解决方案蓝图（584 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -650,3 +650,4 @@
 604. **连锁药房与医药福利管理（`Retail Pharmacy & PBM`：对标 `CVS / Walgreens / 国大/大参林`）自动续方、医保事先授权（`ePA`）与执业药师用药安全实时语音架构选型指南（`DEA Schedule-II` 二类精麻管制药防抢劫库存掩码与 `>=28天` `PDMP` 间隔硬锁实现 `0.00%` 违规续方与库存外泄、`Surescripts NCPDP SCRIPT` 零次数自动向医生求续与 `Reject 75 ePA` 透明解释消除 `82.6%` 药房柜台电话打扰每店每天释放 `2.4小时` 药师工时、以及 `OBRA '90` 副作用/配伍禁忌 `<150ms` 强制转接执业药师 500 店集团年创效 `$2,833万`）方案**：[中文](./retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.md) | [EN](./retail-pharmacy-pbms-prescription-refill-prior-auth-pharmacist-consult-voice-selection-faq.en.md)
 605. **企业人力资源（`HR Tech`）大规模招聘初面、薪酬福利（`Workday / SuccessFactors / ADP`）自助热线与 `EEOC / EU AI Act` 反歧视合规语音架构选型指南（物理斩断声学情绪/口音特征进入评分器配 `<15ms` 孕期/残障/宗教自爆信息自动脱敏达成 `EEOC AIR = 0.97` 与 `EU AI Act` 合规、7×24h 晚间投递 `<15s` 即时初面与 `Nursys/CDL` 执业证在线核验将到岗周期从 `21天` 压至 `3.5天`、以及 `Workday/ADP` 工资单确定性拆解配工资卡 `Passkey` 防电诈锁与 `<100ms` `EAP` 心理危机直转年净省 `$336万`）方案**：[中文](./hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.md) | [EN](./hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.en.md)
 606. **财税服务、券商报税季脉冲（`Tax-Season CPA & Brokerage`）与资产配置实时语音智能体架构选型指南：`IRS § 7216` 税务数据隐私硬隔离、`1099/W-2` 视觉拍表对账与 `Circular 230` 执业边界（硬件级命名空间隔离配 `Rev. Proc. 2013-14` 独立签名锁实现 `0.00%` 报税数据跨业务非法营销、通话内 `1.4s` 手机拍表 OCR 红框导读吸收 `83.8%` 报税季 10 倍脉冲将排队从 `65分钟` 压至 `1.5秒`、以及 `Circular 230` 拦截无牌照避税承诺并将预填底稿 `<150ms` 移交持证 CPA 每单省 `14分钟` 年创效 `$318.2万`）方案**：[中文](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.md) | [EN](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.en.md)
+607. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Hybrid Dual-Track`）企业选型指南（75% 开放共情轮走 `310ms` 原生 S2S 快轨 + 25% 利率报价/药量/双录条款 `<15ms` 切换共享同一品牌 `CNV` 音色的锁定 `SSML` 稳轨将合规一次合格率从 `64.0%` 提至 `99.8%`、3 轮滑动音频转文本蒸馏配 `94.6%` 前缀缓存将每万分钟成本从 `$1,480` 压至 `$535` 降本 `63.8%`、以及级联轨 `T-300ms` 投机 RAG + 首逗号微切片压缩延迟至 `680ms` 在百万分钟/月规模下年省 `$162.9万`）方案**：[中文](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.md) | [EN](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.en.md)
