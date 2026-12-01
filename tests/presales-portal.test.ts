@@ -589,6 +589,7 @@ import {
   evaluateVoiceFinopsPtuCompaction2026Guard,
   evaluateOutboundVoiceAmdTcpa2026Guard,
   evaluateMultimodalCameraDomRedaction2026Guard,
+  evaluateVoiceBiometricsPadMakerChecker2026Guard,
   evaluateMedtechMriCtCathlabRemoteServiceVoice2026Guard,
   evaluateMortgageOriginationEncompassTridServicingVoice2026Guard,
   evaluateMultinationalOmnichannelVoiceTranslation2026Guard,
@@ -614,11 +615,11 @@ test("bilingual READMEs, asset catalogs, and core SA whitepapers exist with clea
     },
     {
       relPath: "docs/asset-catalog.md",
-      mustContain: ["626 篇", "solution-architecture.md", "azure-speech-diarization-poc.md", "benchmark-cards.html", "voxcpm2-benchmark-cards.zh-CN.html", "voxcpm2-workbench.html"],
+      mustContain: ["627 篇", "solution-architecture.md", "azure-speech-diarization-poc.md", "benchmark-cards.html", "voxcpm2-benchmark-cards.zh-CN.html", "voxcpm2-workbench.html"],
     },
     {
       relPath: "docs/asset-catalog.en.md",
-      mustContain: ["626 Bilingual Guides", "solution-architecture.en.md", "azure-speech-diarization-poc.en.md", "benchmark-cards.html", "voxcpm2-benchmark-cards.html", "voxcpm2-workbench.html"],
+      mustContain: ["627 Bilingual Guides", "solution-architecture.en.md", "azure-speech-diarization-poc.en.md", "benchmark-cards.html", "voxcpm2-benchmark-cards.html", "voxcpm2-workbench.html"],
     },
     {
       relPath: "docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md",
@@ -678,13 +679,13 @@ test("bilingual READMEs, asset catalogs, and core SA whitepapers exist with clea
   }
 });
 
-test("626 Enterprise Voice AI selection guides maintain 1:1 zh-CN/en parity and exclude narrow RFC bloat", async () => {
+test("627 Enterprise Voice AI selection guides maintain 1:1 zh-CN/en parity and exclude narrow RFC bloat", async () => {
   const docEntries = await readdir(resolve(repoRoot, "docs"));
   const zhFaqFiles = docEntries.filter((f) => f.endsWith("-faq.md")).sort();
   const enFaqFiles = docEntries.filter((f) => f.endsWith("-faq.en.md")).sort();
 
-  assert.equal(zhFaqFiles.length, 626, `Expected 626 curated zh-CN selection guides, found ${zhFaqFiles.length}`);
-  assert.equal(enFaqFiles.length, 626, `Expected 626 curated English selection guides, found ${enFaqFiles.length}`);
+  assert.equal(zhFaqFiles.length, 627, `Expected 627 curated zh-CN selection guides, found ${zhFaqFiles.length}`);
+  assert.equal(enFaqFiles.length, 627, `Expected 627 curated English selection guides, found ${enFaqFiles.length}`);
 
   for (const zhFile of zhFaqFiles) {
     const expectedEn = zhFile.replace(/-faq\.md$/, "-faq.en.md");
@@ -7609,6 +7610,25 @@ test("deterministic enterprise guardrails enforce vertical industry safety (coho
   );
   assert.equal(
     multimodalCameraDomRedaction2026Guard.arRedCircleOverlayAndReadOnlySpotlightSynced,
+    true
+  );
+
+  const voiceBiometricsPadMakerChecker2026Guard =
+    evaluateVoiceBiometricsPadMakerChecker2026Guard({
+      preExtractionBipaOptInAndCancelableBioHashVerified: false,
+      sub80msIso30107VocoderPadAnd72hSimCleanActive: false,
+      highRiskWireOrPiiEditRequiresPasskeyMakerChecker: true,
+    });
+  assert.equal(
+    voiceBiometricsPadMakerChecker2026Guard.iso30107PadAndCancelableBioHashAuthorized,
+    false
+  );
+  assert.equal(
+    voiceBiometricsPadMakerChecker2026Guard.unconsentedBipaExtractionOrSingleFactorVoiceWireBlocked,
+    true
+  );
+  assert.equal(
+    voiceBiometricsPadMakerChecker2026Guard.outOfBandPasskeyOrMakerCheckerCoSignTriggered,
     true
   );
 });

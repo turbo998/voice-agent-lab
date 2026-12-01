@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg627" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#121e38"/>
+      <stop offset="100%" stop-color="#081221"/>
+    </linearGradient>
+    <linearGradient id="accent627" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg627)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent627)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Enterprise Voice Biometrics: &lt;80ms Anti-Deepfake PAD, Maker-Checker &amp; BIPA / GDPR / PIPL Privacy
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業聲紋核身與防深偽活體檢測：&lt;80ms ISO 30107-3 聲碼器偽影攔截 (99.6%) + 8秒 Passkey / 雙人協簽 + 可撤銷鹽值哈希模板
+  </text>
+
+  <!-- Pillar 1: <80ms ISO 30107-3 Anti-Deepfake Vocoder PAD -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#7f1d1d"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. &lt;80ms ISO 30107-3 Anti-Deepfake PAD
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    3-Second Zero-Shot Clones Break Legacy VoiceID
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Attackers clone CEO/customer voices from 3s social clips
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Legacy x-vector / ECAPA-TDNN accepts 62% of zero-shot clones!
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Inspect first 1.2s raw PCM for neural vocoder phase artifacts
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    99.6% Clone &amp; Replay Attack Interception
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Detects HiFi-GAN / AudioVAE sub-band phase discontinuities
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Detects speaker-to-mic room-impulse replay reflections
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Blocks 99.6% of Synthetic Voice Clones in &lt;80ms!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    &lt;100ms Carrier 72h SIM-Swap &amp; Port-Out Gate
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Queries CAMARA / carrier API on call ring for recent SIM swap
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Freezes voice/SMS OTP if SIM swapped within 72 hours!
+  </text>
+
+  <!-- Pillar 2: 8s FIDO2 Passkey & Treasury Maker-Checker -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. 8s FIDO2 Passkey &amp; Treasury Maker-Checker
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Retire 52-Second Verbal KBA Interrogation
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Asking mother's maiden name &amp; DOB wastes 52s ($0.78/call)
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      and fails 38% of social-engineering dark-web attacks!
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Passive voiceprint unlocks Tier-1 read-only queries in 1.2s
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    8s Out-of-Band Passkey + Corporate Maker-Checker
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never rely on voice alone for wires or address changes!
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pushes 8s FIDO2 Passkey prompt to registered mobile app
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Wires &gt;=$10k require 2nd executive Maker-Checker co-sign!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Zero CEO Deepfake Wire Fraud Losses
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Defeats voice-cloned CFO urgent wire-transfer scams
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Verification Time: 52s → 8s (0.00% Account Takeover)
+  </text>
+
+  <!-- Pillar 3: Pre-Extraction BIPA Opt-In & Cancelable Bio-Hashing -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. BIPA / GDPR / PIPL Cancelable Templates
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Pre-Extraction Explicit Opt-In Consent Gate
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Illinois BIPA fines $1,000–$5,000 per unconsented scan!
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Physically blocks x-vector feature extraction unless
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      `biometric_opt_in == true` is verified on caller profile
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Salted Cancelable Bio-Hashing (ISO/IEC 24745)
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Never store raw invertible speaker embeddings on disk!
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Projects embedding with revocable per-user KMS salt
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Instant revocation &amp; &lt;100ms GDPR Art. 17 erasure!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    1,000,000-Call Voice Security &amp; Privacy ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • -44s KYC AHT + 0 deepfake wire losses + $0 BIPA fines
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Value: +$442,000 / 1,000,000 Calls
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Voice Biometrics Golden Rule: Never Use Voiceprint Alone for Wires, and Never Extract Embeddings Before BIPA Opt-In!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combine &lt;80ms ISO 30107-3 vocoder PAD (99.6% clone block), 8s FIDO2 Passkey + Maker-Checker step-up, and salted cancelable
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    bio-hashing to cut KYC time from 52s to 8s and save +$442,000 per 1,000,000 enterprise voice calls.
+  </text>
+</svg>

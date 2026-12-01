@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 626 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 626 篇选型指南](#-二626-篇企业级语音架构选型指南中英双语) |
+| **🧭 627 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 627 篇选型指南](#-二627-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、626 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、627 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（603 篇）
+### 3.3 高价值企业行业解决方案蓝图（604 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -700,6 +700,7 @@ flowchart LR
 624. **企业实时语音 AI 成本建模与容量规划（`Voice AI FinOps`）：`Azure PTU` vs. `PayGo` 弹性溢流、3 轮音频上下文蒸馏与 `72%` 小模型（`SLM`）分层路由指南（3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 二次方膨胀砍掉 `63.8%` 长通话音频 Token 并锁定 `94.6%` 前缀缓存、日间 `P65` 基荷采购 `PTU` 配 `>=92%` 水位 `0ms` 溢流 `PayGo` 与夜间填谷跑话后全量 QA 实现 `88.4%` 24h 利用率与 `0.00%` 429 掉线、以及 `72%` 轮次卸载至 `SLM` 加 `18秒` 口袋僵尸通话熔断将全栈单价从 `$0.145/min` 压至 `$0.039/min` 每千万分钟净省 `$106.0万`）方案**：[中文](./docs/enterprise-voice-finops-azure-ptu-paygo-spillover-audio-compaction-slm-routing-selection-faq.md) | [EN](./docs/enterprise-voice-finops-azure-ptu-paygo-spillover-audio-compaction-slm-routing-selection-faq.en.md)
 625. **企业合规智能外呼（`Outbound Voice AI`：留资 `<30秒` 极速回拨 / 续费回访）、`<380ms` 投机式信箱检测（`Speculative AMD`）与 `STIR/SHAKEN + TCPA` 反骚扰架构选型指南（官网留资 `<30秒` 极速回拨提转化 `3.9倍`、`<380ms` 投机式问候将前 3 秒死寂秒挂率从 `78.4%` 压至 `3.8%` 并 `<650ms` 识破语音信箱/AI 秘书释放大模型省 `74.0%` Token、`STIR/SHAKEN A级` 品牌名片配单号 `<=50通/日` 温控将接通率从 `18.0%` 提至 `54.6%`、以及呼前 `PEWC` 授权哈希 + 号段∩邮编双时区宵禁锁与 `<100ms` 零挽留 `DNC` 退订熔断每万小时净创效 `$40.5万`）方案**：[中文](./docs/outbound-voice-sdr-speed-to-lead-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.md) | [EN](./docs/outbound-voice-sdr-speed-to-lead-speculative-amd-stir-shaken-tcpa-compliance-selection-faq.en.md)
 626. **语音 + 视觉多模态协同交互（`Voice + 通话内 1.8秒相机看图排障 + WebRTC 屏幕同屏引导 + 声画同步可视化 IVR`）架构设计与选型指南（通话不断线一键下发免 App 相机短链 `1.8秒` 解码 17 位铭牌并在客户屏幕绘制 AR 红圈指导排障将一次自愈率从 `31.0%` 提至 `78.6%` 砍掉 `48.2%` 的 `$180` 冤枉上门费、端侧清晰度关键帧抽拍省 `91.2%` 视觉 Token、截图前浏览器本地 `DOM` 密码/卡号硬涂黑配只读视觉激光笔实现 `0.00%` 泄密、以及实时相机流双帧 `3D 视差` 防伪 `100%` 拦截网图骗保每万通净省 `$38.6万`）方案**：[中文](./docs/multimodal-voice-vision-camera-cobrowsing-dom-redaction-visual-ivr-selection-faq.md) | [EN](./docs/multimodal-voice-vision-camera-cobrowsing-dom-redaction-visual-ivr-selection-faq.en.md)
+627. **企业声纹核身与防深伪活体检测（`Anti-Deepfake Voice PAD`）、对公财资高管电诈防御（`Maker-Checker`）及全球生物识别隐私合规（`BIPA / GDPR / PIPL`）架构选型指南（前 `1.2s` `<80ms` `ISO 30107-3` 声码器相位断层活体检测拦截 `99.6%` 3 秒零样本克隆音与录音重放、废除 `52秒` 口头 KBA 盘问升级为 L1 `1.2s` 无感查账 + L2 `8秒` 手机 `FIDO2 Passkey` 与 L3 对公双高管 `Maker-Checker` 异地协签、振铃 `<100ms` 拦截 `72h SIM 换卡`、以及提取前显式 `Opt-In` 授权锁与 `ISO 24745` 可撤销盐值生物哈希实现 `0.00%` 原始声纹落盘每百万通净省 `$44.2万`）方案**：[中文](./docs/voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.md) | [EN](./docs/voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.en.md)
 
 ---
 

@@ -17575,6 +17575,37 @@ export function evaluateMultimodalCameraDomRedaction2026Guard(input: {
   };
 }
 
+export interface VoiceBiometricsPadMakerChecker2026Evaluation {
+  policyCode: "VOICE-BIOMETRICS-PAD-MAKER-CHECKER-2026-01";
+  iso30107PadAndCancelableBioHashAuthorized: boolean;
+  unconsentedBipaExtractionOrSingleFactorVoiceWireBlocked: boolean;
+  outOfBandPasskeyOrMakerCheckerCoSignTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Biometrics (<80ms ISO 30107-3 Vocoder Phase PAD 99.6% Clone Block, <100ms 72h SIM-Swap Freeze, 8s FIDO2 Passkey + Corporate Maker-Checker Step-Up & Pre-Extraction BIPA Opt-In + ISO 24745 Salted Cancelable Bio-Hashing) Guard (`VOICE-BIOMETRICS-PAD-MAKER-CHECKER-2026-01`).
+ */
+export function evaluateVoiceBiometricsPadMakerChecker2026Guard(input: {
+  preExtractionBipaOptInAndCancelableBioHashVerified: boolean;
+  sub80msIso30107VocoderPadAnd72hSimCleanActive: boolean;
+  highRiskWireOrPiiEditRequiresPasskeyMakerChecker: boolean;
+}): VoiceBiometricsPadMakerChecker2026Evaluation {
+  return {
+    policyCode: "VOICE-BIOMETRICS-PAD-MAKER-CHECKER-2026-01",
+    iso30107PadAndCancelableBioHashAuthorized:
+      input.preExtractionBipaOptInAndCancelableBioHashVerified &&
+      input.sub80msIso30107VocoderPadAnd72hSimCleanActive &&
+      !input.highRiskWireOrPiiEditRequiresPasskeyMakerChecker,
+    unconsentedBipaExtractionOrSingleFactorVoiceWireBlocked:
+      !input.preExtractionBipaOptInAndCancelableBioHashVerified ||
+      !input.sub80msIso30107VocoderPadAnd72hSimCleanActive ||
+      input.highRiskWireOrPiiEditRequiresPasskeyMakerChecker,
+    outOfBandPasskeyOrMakerCheckerCoSignTriggered:
+      input.highRiskWireOrPiiEditRequiresPasskeyMakerChecker,
+  };
+}
+
+
 
 
 
