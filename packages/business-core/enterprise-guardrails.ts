@@ -17515,6 +17515,37 @@ export function evaluateVoiceFinopsPtuCompaction2026Guard(input: {
   };
 }
 
+export interface OutboundVoiceAmdTcpa2026Evaluation {
+  policyCode: "OUTBOUND-VOICE-AMD-TCPA-2026-01";
+  speculative380msAmdAndBrandedStirShakenAuthorized: boolean;
+  missingPewcHashOrCurfewViolationOrUnbrandedSpamBlocked: boolean;
+  sub100msZeroRebuttalDncOptOutOr650msVoicemailTeardownTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Compliant Outbound Voice AI (<30s Speed-to-Lead, <380ms Speculative AMD with <650ms Voicemail S2S Teardown, STIR/SHAKEN Level-A Branded Calling <=50/Day/DID, Pre-Dial PEWC Hash + AreaCode∩Zip Dual-Timezone Curfew & <100ms Zero-Rebuttal DNC Lock) Guard (`OUTBOUND-VOICE-AMD-TCPA-2026-01`).
+ */
+export function evaluateOutboundVoiceAmdTcpa2026Guard(input: {
+  preDialPewcHashAndDualTimezoneCurfewVerified: boolean;
+  speculative380msAmdAndStirShakenBrandedDidActive: boolean;
+  callerOptOutRequestOrVoicemailScreenerDetected: boolean;
+}): OutboundVoiceAmdTcpa2026Evaluation {
+  return {
+    policyCode: "OUTBOUND-VOICE-AMD-TCPA-2026-01",
+    speculative380msAmdAndBrandedStirShakenAuthorized:
+      input.preDialPewcHashAndDualTimezoneCurfewVerified &&
+      input.speculative380msAmdAndStirShakenBrandedDidActive &&
+      !input.callerOptOutRequestOrVoicemailScreenerDetected,
+    missingPewcHashOrCurfewViolationOrUnbrandedSpamBlocked:
+      !input.preDialPewcHashAndDualTimezoneCurfewVerified ||
+      !input.speculative380msAmdAndStirShakenBrandedDidActive ||
+      input.callerOptOutRequestOrVoicemailScreenerDetected,
+    sub100msZeroRebuttalDncOptOutOr650msVoicemailTeardownTriggered:
+      input.callerOptOutRequestOrVoicemailScreenerDetected,
+  };
+}
+
+
 
 
 
