@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **607 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **608 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (607 Bilingual Guides)
+## 3. Solution Architect Selection Guides (608 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (584 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (585 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -651,3 +651,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 605. **Enterprise HR Voice AI (High-Volume Candidate Screening + `EU AI Act / EEOC` Bias-Free Guardrails + `Workday / ADP` Payroll Helpdesk) Selection Guide: Zero Acoustic Emotion Scoring (`EU AI Act Art. 5`) + `<15ms` Protected-Class Auto-Redactor (`EEOC AIR = 0.97 >= 0.80`), `<15s` Off-Hours Screen + Live `Nursys/CDLIS` Check (`21d → 3.5d` Time-to-Offer) & `Passkey` Direct-Deposit Lock + `<100ms` `EAP` Crisis Bridge (`+$3.36M/Yr` per 25k Hires)**: [EN](./hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.en.md) | [中文](./hr-high-volume-recruitment-screening-eeoc-eu-ai-act-payroll-workday-voice-selection-faq.md)
 606. **Tax-Season CPA & Wealth Brokerage Voice AI (`IRS § 7216` Criminal Privacy Firewall + `1.4s` `1099 / W-2` Visual OCR Co-Browsing + `Circular 230` Guardrails) Selection Guide: Hard `§ 7216` Namespace Isolation (`0.00%` Unconsented Cross-Sell Leaks), In-Call `1.4s` Tax-Box OCR (`99.5%` Accuracy, `83.8%` 10x Surge Containment) & `<120ms` `Circular 230` Gate + `<150ms` CPA Workpaper Handoff (`-14m` CPA Prep, `+$3.18M/Yr` per 500k Filers)**: [EN](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.en.md) | [中文](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.md)
 607. **Native Speech-to-Speech (`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`) vs. Cascaded (`STT + LLM + TTS`) vs. Hybrid Dual-Track Selection Guide: 75% `310ms` Native S2S Discovery + 25% `<15ms` Shared-CNV Locked-`SSML` Clauses (`64.0% → 99.8%` Compliance QA), 3-Turn Rolling Audio Compaction (`$1,480 → $535` per 10k Mins, `-63.8%` TCO) & `T-300ms` Speculative RAG + First-Comma TTS (`680ms` Latency, `+$1.63M/Yr` @ 1M Mins/Mo)**: [EN](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.en.md) | [中文](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.md)
+608. **Enterprise Contact Center Copilot Upgrade Guide (Tier-1 AI Reception + Zero-Repeat Warm Handoff + Real-Time Agent Assist & `3s` Auto-ACW): `<100ms` Ringback Order Prefetch + `68.4%` Tier-1 Containment (`$6.80 → $0.24/Call`), In-Band `36-Byte UUID` + `<150ms` Redis `kyc_verified=true` Screen-Pop & `0ms` AI Leg Release (`0.00%` Repetition, `-78s` AHT) & `<320ms` `<=25-Word` Cards + `3s` Promise-Reconciled ACW (`95s → 8s`, `+$426.8k/100k Calls`)**: [EN](./contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.en.md) | [中文](./contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.md)

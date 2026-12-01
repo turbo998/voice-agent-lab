@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg608" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#10203a"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="accent608" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg608)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent608)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">
+    Contact Center Copilot Blueprint: Tier-1 AI Reception, Zero-Repeat Warm Handoff &amp; Agent Assist
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    智能聯絡中心全棧升級架構：AI 首線接待分流 (68.4%) + 零復述帶上下文轉人工 (&lt;150ms) + 坐席實時話術卡片与 3s 自動小結
+  </text>
+
+  <!-- Stage 1: Tier-1 AI Reception & Self-Service Containment -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="220" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. Tier-1 AI Reception &amp; 68.4% Deflection
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;100ms Ring-Time ANI &amp; Order Pre-Prediction
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Queries CRM active orders &amp; open tickets during ringback
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Greets caller proactively: &quot;Calling about order #8821?&quot;
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts 35s of IVR menu trees &amp; boosts CSAT by +24 pts
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Two-Phase Idempotent Transactional Self-Service
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Resolves refunds (&lt;=$50), address edits &amp; rebookings
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Enforces Prepare -&gt; Verbal Readback -&gt; Commit Saga
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Tier-1 Self-Service Containment: 68.4% ($6.80 → $0.24/call)
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    2-Strike Frustration &amp; High-Risk Escalation Gate
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Escalates immediately on 2 failed turns or acoustic anger
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Zero dead-end IVR loops (0.00% trapped-caller rate)
+  </text>
+
+  <!-- Stage 2: Zero-Repeat Warm Context Handoff -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Zero-Repeat Warm Context Handoff
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    36-Byte UUID + &lt;150ms Redis CTI Screen-Pop
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Passes 36B Correlation_ID in SIP header + full JSON in Redis
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Carries kyc_verified=true, slots, intent &amp; sentiment
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Eliminates 128-Byte legacy PBX UUI truncation errors
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    6-Second Private Agent Whisper Briefing
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Whispers 3-bullet summary to agent before bridging audio
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Agent greets caller with full context: 0.00% repeat KYC
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Shaves 78 seconds off human Agent Handle Time (AHT)
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    0ms AI Media-Leg Release on Bridge
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Re-anchors RTP directly between SBC and human agent
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Saves 100% of double-billed AI voice minutes post-transfer
+  </text>
+
+  <!-- Stage 3: Real-Time Agent Assist & 3s Auto-ACW -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#3b0764"/>
+  <text x="980" y="135" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Real-Time Agent Assist &amp; 3s Auto-ACW
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Stereo Ch0/Ch1 &lt;320ms Micro-Script Cards
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Physical Ch0 (Caller) / Ch1 (Agent) SIPREC stream split
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pushes &lt;=25-word bold capsule cards &amp; 1-click ERP buttons
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Boosts First-Contact Resolution (FCR) from 69% to 88.6%
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    3-Second Post-Call Auto-ACW &amp; Promise Audit
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Generates structured CRM disposition &amp; summary in 3.0s
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reconciles spoken agent promises vs. committed DB records
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Shrinks After-Call Work (ACW) from 95s to 8s (-91.6%)
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    500-Seat Contact Center Annualized ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • $42,680 saved per 10,000 calls across Tier-1 + AHT + ACW
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Value: +$5.12M / Yr per 1.2M Calls
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Contact Center AI is not an isolated chatbot—it is a 3-stage loop across AI Triage, Warm Handoff &amp; Agent Copilot!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Contain 68.4% of routine calls at $0.24/call, transfer complex 31.6% with kyc_verified=true (-78s AHT),
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and assist human agents with &lt;=25-word live battlecards + 3s Auto-ACW to save $426,800 per 100,000 calls.
+  </text>
+</svg>

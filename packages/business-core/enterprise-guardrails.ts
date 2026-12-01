@@ -17005,6 +17005,36 @@ export function evaluateNativeS2sCascadedHybridControl2026Guard(input: {
   };
 }
 
+export interface ContactCenterCopilotFullStack2026Evaluation {
+  policyCode: "CONTACT-CENTER-COPILOT-FULLSTACK-2026-01";
+  tier1IdempotentSelfServiceAndStereo25WordAssistAuthorized: boolean;
+  repeatKycInterrogationOrDoubleAiLegOrUnfulfilledPromiseBlocked: boolean;
+  sub150msZeroRepeatRedisScreenPopAndWhisperBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic 3-Stage Contact Center Copilot (Tier-1 AI Reception, <150ms 36-Byte UUID Redis CTI Screen-Pop with kyc_verified=true Lock, 0ms AI Media-Leg Release, Stereo Ch0/Ch1 <=25-Word Capsule Battlecard & 3s Spoken-Promise Reconciled Auto-ACW) Guard (`CONTACT-CENTER-COPILOT-FULLSTACK-2026-01`).
+ */
+export function evaluateContactCenterCopilotFullStack2026Guard(input: {
+  kycVerifiedPacketPoppedAnd0msAiMediaLegReleased: boolean;
+  stereoCh0Ch1SplitAnd25WordCapsuleAndPromiseReconciled: boolean;
+  twoStrikeFrustrationOrComplexEscalationRequired: boolean;
+}): ContactCenterCopilotFullStack2026Evaluation {
+  return {
+    policyCode: "CONTACT-CENTER-COPILOT-FULLSTACK-2026-01",
+    tier1IdempotentSelfServiceAndStereo25WordAssistAuthorized:
+      input.kycVerifiedPacketPoppedAnd0msAiMediaLegReleased &&
+      input.stereoCh0Ch1SplitAnd25WordCapsuleAndPromiseReconciled &&
+      !input.twoStrikeFrustrationOrComplexEscalationRequired,
+    repeatKycInterrogationOrDoubleAiLegOrUnfulfilledPromiseBlocked:
+      !input.kycVerifiedPacketPoppedAnd0msAiMediaLegReleased ||
+      !input.stereoCh0Ch1SplitAnd25WordCapsuleAndPromiseReconciled ||
+      input.twoStrikeFrustrationOrComplexEscalationRequired,
+    sub150msZeroRepeatRedisScreenPopAndWhisperBridgeTriggered:
+      input.twoStrikeFrustrationOrComplexEscalationRequired,
+  };
+}
+
 
 
 
