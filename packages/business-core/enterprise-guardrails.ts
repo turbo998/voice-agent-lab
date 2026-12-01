@@ -17215,6 +17215,36 @@ export function evaluateLivestreamShowroomAvatar2026Guard(input: {
   };
 }
 
+export interface SmartCockpitWearableEdge2026Evaluation {
+  policyCode: "SMART-COCKPIT-WEARABLE-EDGE-2026-01";
+  edgeNpu155msControlAnd80kbDeicticVisionAuthorized: boolean;
+  nonParkGearTrunkHeadlightOrRearChildOverrideOrContinuousVideoBlocked: boolean;
+  sub350msTunnelNpuFailoverOr0msEcallPreemptionTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive 4-Zone Smart Cockpit & Wearable Smart Hardware (155ms On-Device Edge-NPU 78% Control Offload, <350ms Tunnel Failover, 4-Zone Child Seat RBAC, ISO 26262 Non-Park Gear Interlock & 80KB Deictic Single-Frame Vision) Guard (`SMART-COCKPIT-WEARABLE-EDGE-2026-01`).
+ */
+export function evaluateSmartCockpitWearableEdge2026Guard(input: {
+  fourZoneChildRbacAndIso26262ParkGearInterlockVerified: boolean;
+  edgeNpu155msOffloadAnd80kbDeicticPrivacyLedActive: boolean;
+  tunnelCloudRttOver350msOrAirbagEcallDetected: boolean;
+}): SmartCockpitWearableEdge2026Evaluation {
+  return {
+    policyCode: "SMART-COCKPIT-WEARABLE-EDGE-2026-01",
+    edgeNpu155msControlAnd80kbDeicticVisionAuthorized:
+      input.fourZoneChildRbacAndIso26262ParkGearInterlockVerified &&
+      input.edgeNpu155msOffloadAnd80kbDeicticPrivacyLedActive &&
+      !input.tunnelCloudRttOver350msOrAirbagEcallDetected,
+    nonParkGearTrunkHeadlightOrRearChildOverrideOrContinuousVideoBlocked:
+      !input.fourZoneChildRbacAndIso26262ParkGearInterlockVerified ||
+      !input.edgeNpu155msOffloadAnd80kbDeicticPrivacyLedActive ||
+      input.tunnelCloudRttOver350msOrAirbagEcallDetected,
+    sub350msTunnelNpuFailoverOr0msEcallPreemptionTriggered:
+      input.tunnelCloudRttOver350msOrAirbagEcallDetected,
+  };
+}
+
 
 
 

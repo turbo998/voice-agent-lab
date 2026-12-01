@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **614 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **615 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（614 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（615 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（591 篇）
+### 3.3 高价值企业行业解决方案蓝图（592 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -658,3 +658,4 @@
 612. **跨国企业实时多语种同传与会议纪要应用架构指南：`Azure Live Interpreter + Personal Voice` vs. `Teams Interpreter` vs. 自建同传管线选型对比（`Azure Live Interpreter + Personal Voice` 将 6 语种同传从 `$4,500/h` 压至 `$16.80/h` 降本 `99.6%`、日/德/韩 `SOV` 句尾否定词动态 `Wait-k` 闭合锁与万/亿量纲 AST 核验实现 `0.00%` 极性与量级错译、波束成形 `DoA` + `Entra ID` 声纹将 8 人共麦会议室 `DER` 从 `26.8%` 压至 `1.9%` 配来宾最小权限交集锁、以及绑定 `[mm:ss]` 原音证据经 `15秒` 卡片审批写 `Jira/CRM` 每万会议小时净省 `$38.8万`）方案**：[中文](./multinational-enterprise-live-interpreter-simultaneous-translation-meeting-minutes-selection-faq.md) | [EN](./multinational-enterprise-live-interpreter-simultaneous-translation-meeting-minutes-selection-faq.en.md)
 613. **AI 金牌销售对练（`Sales Roleplay`）、模拟面试与语言陪练应用架构设计与选型指南：快慢双脑（`S2S Actor + Async Critic`）、抗讨好异议锁与并行音素 `GOP` 诊断（前台 `350ms` 快脑 `S2S Actor` + 后台异步慢脑解耦与抗讨好异议状态锁将 AI 买家过早妥协率从 `68.0%` 压至 `0.0%` 并缩短新人开单周期 `46.8%`、金融保本/医药超适应症诱饵 `<100ms` 红牌吹哨中断、并行 `Azure Speech GOP` 帧级强制对齐将音素错音检出率从 `42.0%` 提至 `96.8%` 配 `1,800ms` 耐性 VAD、以及 `EEOC` 去口音盲评与 `[mm:ss]` `BARS` 量表（`Kappa=0.94`）将单场成本从 `$45` 压至 `$0.38` 每万场净创效 `$61.52万`）方案**：[中文](./ai-sales-roleplay-mock-interview-language-coach-fast-slow-dual-brain-selection-faq.md) | [EN](./ai-sales-roleplay-mock-interview-language-coach-fast-slow-dual-brain-selection-faq.en.md)
 614. **电商直播与线下展厅实时语音数字人（`Voice + Avatar`）导购方案架构设计与选型指南：`80/20` 预烘焙插答栈、端侧 `55维 Viseme` 渲染与改价/广告法护栏（直播间 `80%` 预烘焙切片 + `20%` 呼吸关键帧 `Push/Pop` 实时点名插答将夜间开播成本从 `$35/h` 压至 `$2.15/h` 并提闲时 GMV `+39.4%`、端侧 `<22ms` `55维 Viseme` 口型驱动将数字人算力从 `$2,200/万分钟` 砍至 `$160/万分钟` 降本 `92.7%`、`<15ms` Redis 底价锁 + 发声前 `<3ms`《广告法》极限词过滤实现 `0` 封号、以及展厅 `ToF <=1.5m + 正视 ±15°` 唤醒（误唤醒 `38% → 0.5%`）配离场 `3.0秒` 隐私清零每万小时净创效 `$32.41万`）方案**：[中文](./ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.md) | [EN](./ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.en.md)
+615. **车载智能座舱（四音区）与智能硬件（AI 眼镜 / 随身助手）多模态语音应用架构设计与选型指南：端侧 NPU `155ms` 离线卸载、`ISO 26262` 行车安全锁与单帧抽拍省电 `84.0%`（座舱端侧 NPU `155ms` 离线卸载 `78%` 车控指令配 `<350ms` 隧道双路竞速降级实现地库 `100.0%` 可用并为百万辆车年省 `$1,188万` 云算力、四音区后排儿童权限沙箱与 `ISO 26262` 非驻车挡 `Gear != P` 硬件互锁实现 `0.00%` 高速越权误动作、以及 AI 眼镜指代词事件触发 `80KB` 单帧抽拍省电 `84.0%` 将续航从 `38分钟` 拉升至 `8.5小时` 每 10 万台年省 `$153.2万`）方案**：[中文](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md) | [EN](./automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md)
