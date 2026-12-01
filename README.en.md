@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 628 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 628 Guides](#-2-628-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 629 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 629 Guides](#-2-629-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 628 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 629 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (605 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (606 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -702,6 +702,7 @@ flowchart LR
 626. **Multimodal Voice + Vision Co-Browsing (In-Call `1.8s` Camera Vision + Client `DOM`-Redacted Screen Co-Browsing + Synchronized Visual IVR) Selection Guide: In-Call Zero-App `1.8s` Nameplate/LED Vision + AR Red-Circle Overlay (`31.0% → 78.6%` Self-Heal, `-48.2%` `$180` Truck Rolls), Pre-Capture Client `DOM` Secret Black-Out + Read-Only Spotlight (`0.00%` Key Leaks), 2-Frame `3D Parallax` Anti-Fraud (`100%` Block) & `<100ms` Visual IVR Sync (`+$386.0k/10k Calls`)**: [EN](./docs/multimodal-voice-vision-camera-cobrowsing-dom-redaction-visual-ivr-selection-faq.en.md) | [中文](./docs/multimodal-voice-vision-camera-cobrowsing-dom-redaction-visual-ivr-selection-faq.md)
 627. **Enterprise Voice Biometrics, `<80ms` Anti-Deepfake Liveness (`ISO 30107-3 PAD`), Corporate `Maker-Checker` & Global Privacy (`BIPA / GDPR / PIPL`) Selection Guide: `<80ms` Vocoder Phase `PAD` (`99.6%` 3s Clone Block), `52s` Verbal KBA → `1.2s` L1 Read Pass + `8s` Out-of-Band `FIDO2 Passkey` & Dual-Exec `Maker-Checker`, `<100ms` `72h SIM-Swap` Freeze & Pre-Extraction `BIPA Opt-In` + `ISO 24745` Salted Cancelable `Bio-Hash` (`+$442.0k/1M Calls`)**: [EN](./docs/voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.en.md) | [中文](./docs/voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.md)
 628. **Enterprise Voice EvalOps & Observability (`Coval / Cekura / Roark / Azure AI Foundry Eval`) Selection Guide: `500-Call` `5dB-SNR` Noisy Barge-In Acoustic CI + Loopback STT in `4.2m / $18.50` (`-96.9%` Escaped Bugs), Unified `voice.turn.id` 7-Hop `OpenTelemetry` Waterfall (`4.5h → 90s` MTTR) & `Call-ID` Sticky Canary + `<15s` 3-Metric `LKG` Auto-Rollback (`+$246.0k/Qtr`)**: [EN](./docs/voice-evalops-noisy-acoustic-ci-opentelemetry-7hop-waterfall-sticky-canary-selection-faq.en.md) | [中文](./docs/voice-evalops-noisy-acoustic-ci-opentelemetry-7hop-waterfall-sticky-canary-selection-faq.md)
+629. **Enterprise Voice AI Security & Guardrails (Acoustic Jailbreak Pre-Filter + `<45ms` `Azure Prompt Shields` + Quarantined `Dual-LLM` Tool Broker + `120ms` Audio Holdback Breaker) Selection Guide: `300Hz–7.6kHz` Filter + `WSOLA` Speed Normalization + `Spotlighting` (`99.4%` Jailbreak Block), Server `Session-JWT` Binding + External `OPA/TS` Refund Caps (`0.00%` Unauthorized Tools) & `120ms` Text-Ahead Audio Truncation (`+$423.8k/Yr` Fraud & Liability Saved)**: [EN](./docs/voice-ai-security-acoustic-jailbreak-shield-quarantined-dual-llm-audio-holdback-selection-faq.en.md) | [中文](./docs/voice-ai-security-acoustic-jailbreak-shield-quarantined-dual-llm-audio-holdback-selection-faq.md)
 
 ---
 

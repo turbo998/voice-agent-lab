@@ -17635,6 +17635,37 @@ export function evaluateVoiceEvalopsCovalCekura7Hop2026Guard(input: {
   };
 }
 
+export interface VoiceSecurityDualLlmHoldback629Evaluation {
+  policyCode: "VOICE-SECURITY-DUAL-LLM-HOLDBACK-629-01";
+  acousticShieldAndQuarantinedDualLlmAuthorized: boolean;
+  indirectCrmInjectionOrExcessRefundProposalBlocked: boolean;
+  sub25msAudioHoldbackBufferFlushTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice AI Security (300Hz-7.6kHz Acoustic Filter + WSOLA Speed Norm + <45ms Azure Prompt Shields + Spotlighting, Quarantined Dual-LLM + OPA/TS Session-JWT Refund Firewall & 120ms Text-Ahead Audio Holdback Ring Buffer) Guard (`VOICE-SECURITY-DUAL-LLM-HOLDBACK-629-01`).
+ */
+export function evaluateVoiceSecurityDualLlmHoldback629Guard(input: {
+  acousticBandPassWsolaAnd45msPromptShieldsPassed: boolean;
+  quarantinedDualLlmAndOpaSessionJwtRefundCapVerified: boolean;
+  aheadTranscriptDeltaUnauthorizedPromiseOrCanaryDetected: boolean;
+}): VoiceSecurityDualLlmHoldback629Evaluation {
+  return {
+    policyCode: "VOICE-SECURITY-DUAL-LLM-HOLDBACK-629-01",
+    acousticShieldAndQuarantinedDualLlmAuthorized:
+      input.acousticBandPassWsolaAnd45msPromptShieldsPassed &&
+      input.quarantinedDualLlmAndOpaSessionJwtRefundCapVerified &&
+      !input.aheadTranscriptDeltaUnauthorizedPromiseOrCanaryDetected,
+    indirectCrmInjectionOrExcessRefundProposalBlocked:
+      !input.acousticBandPassWsolaAnd45msPromptShieldsPassed ||
+      !input.quarantinedDualLlmAndOpaSessionJwtRefundCapVerified ||
+      input.aheadTranscriptDeltaUnauthorizedPromiseOrCanaryDetected,
+    sub25msAudioHoldbackBufferFlushTriggered:
+      input.aheadTranscriptDeltaUnauthorizedPromiseOrCanaryDetected,
+  };
+}
+
+
 
 
 
