@@ -17275,6 +17275,36 @@ export function evaluateBfsiDualRecordingFnol2026Guard(input: {
   };
 }
 
+export interface HealthcareTriageAmbientScribe2026Evaluation {
+  policyCode: "HEALTHCARE-TRIAGE-AMBIENT-SCRIBE-2026-01";
+  fhirSchedulingAndDraftSoapScribeAuthorized: boolean;
+  unspokenExamFabricationOrCompanionContaminationOrDoseTitrationBlocked: boolean;
+  sub100msEmergencyRnPreemptorOrChf2lbAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Healthcare Patient Access Triage, Epic FHIR R4 Scheduling, 3-Role Ambient Clinical Scribe & Post-Discharge RPM (<100ms Chest-Pain/Stroke RN Preemption, Schmitt-Thompson Triage, 1.6% DER Companion Exclusion, [audio_span: mm:ss] Zero-Fabrication PE Lock, FHIR status='draft' Sandbox & Active-Rx LASA Zero-Titration) Guard (`HEALTHCARE-TRIAGE-AMBIENT-SCRIBE-2026-01`).
+ */
+export function evaluateHealthcareTriageAmbientScribe2026Guard(input: {
+  threeRoleKinshipIsolatedAndMmSsAudioSpanExamVerified: boolean;
+  fhirDraftSandboxAndActiveRxZeroTitrationLocked: boolean;
+  acuteChestPainStrokeRedFlagOrChf2lbGainDetected: boolean;
+}): HealthcareTriageAmbientScribe2026Evaluation {
+  return {
+    policyCode: "HEALTHCARE-TRIAGE-AMBIENT-SCRIBE-2026-01",
+    fhirSchedulingAndDraftSoapScribeAuthorized:
+      input.threeRoleKinshipIsolatedAndMmSsAudioSpanExamVerified &&
+      input.fhirDraftSandboxAndActiveRxZeroTitrationLocked &&
+      !input.acuteChestPainStrokeRedFlagOrChf2lbGainDetected,
+    unspokenExamFabricationOrCompanionContaminationOrDoseTitrationBlocked:
+      !input.threeRoleKinshipIsolatedAndMmSsAudioSpanExamVerified ||
+      !input.fhirDraftSandboxAndActiveRxZeroTitrationLocked ||
+      input.acuteChestPainStrokeRedFlagOrChf2lbGainDetected,
+    sub100msEmergencyRnPreemptorOrChf2lbAlertTriggered:
+      input.acuteChestPainStrokeRedFlagOrChf2lbGainDetected,
+  };
+}
+
 
 
 

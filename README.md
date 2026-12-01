@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 616 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 616 篇选型指南](#-二616-篇企业级语音架构选型指南中英双语) |
+| **🧭 617 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 617 篇选型指南](#-二617-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、616 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、617 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（593 篇）
+### 3.3 高价值企业行业解决方案蓝图（594 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -690,6 +690,7 @@ flowchart LR
 614. **电商直播与线下展厅实时语音数字人（`Voice + Avatar`）导购方案架构设计与选型指南：`80/20` 预烘焙插答栈、端侧 `55维 Viseme` 渲染与改价/广告法护栏（直播间 `80%` 预烘焙切片 + `20%` 呼吸关键帧 `Push/Pop` 实时点名插答将夜间开播成本从 `$35/h` 压至 `$2.15/h` 并提闲时 GMV `+39.4%`、端侧 `<22ms` `55维 Viseme` 口型驱动将数字人算力从 `$2,200/万分钟` 砍至 `$160/万分钟` 降本 `92.7%`、`<15ms` Redis 底价锁 + 发声前 `<3ms`《广告法》极限词过滤实现 `0` 封号、以及展厅 `ToF <=1.5m + 正视 ±15°` 唤醒（误唤醒 `38% → 0.5%`）配离场 `3.0秒` 隐私清零每万小时净创效 `$32.41万`）方案**：[中文](./docs/ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.md) | [EN](./docs/ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.en.md)
 615. **车载智能座舱（四音区）与智能硬件（AI 眼镜 / 随身助手）多模态语音应用架构设计与选型指南：端侧 NPU `155ms` 离线卸载、`ISO 26262` 行车安全锁与单帧抽拍省电 `84.0%`（座舱端侧 NPU `155ms` 离线卸载 `78%` 车控指令配 `<350ms` 隧道双路竞速降级实现地库 `100.0%` 可用并为百万辆车年省 `$1,188万` 云算力、四音区后排儿童权限沙箱与 `ISO 26262` 非驻车挡 `Gear != P` 硬件互锁实现 `0.00%` 高速越权误动作、以及 AI 眼镜指代词事件触发 `80KB` 单帧抽拍省电 `84.0%` 将续航从 `38分钟` 拉升至 `8.5小时` 每 10 万台年省 `$153.2万`）方案**：[中文](./docs/automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md) | [EN](./docs/automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md)
 616. **零售银行、财富管理智能双录（`Dual-Recording`）与保险 7×24h 多模态报案理赔（`FNOL`）语音应用架构设计与选型指南（`R1–R5` 适当性硬锁 + `SHA-256` 锁定 `SSML` 与 `20秒` 段落书签断点续录将双录一次合格率从 `64.0%` 提至 `99.7%`、通话内免 App `WebRTC` 3 图防伪查勘将车险报案从 `18.5分钟` 压至 `3.1分钟` 实现 `69.2%` 小额直赔并压降 `76.7%` LAE、以及暴雨涉水 `<100ms` 禁二次打火抢占与 `120ms` 反“禁止反言”法务熔断每万通话小时净省 `$39.5万`）方案**：[中文](./docs/retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.md) | [EN](./docs/retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.en.md)
+617. **医疗健康院前智能导诊（`Patient Triage`）、`Epic FHIR` 预约排期、诊室无感病历生成（`Ambient Scribe`）与慢病随访（`RPM`）语音架构选型指南（`<100ms` 急性胸痛/卒中红旗物理抢占直转急诊护士、`Schmitt-Thompson` 循证导诊配 `Epic FHIR R4` 专病标签将亚专科挂错号率从 `14.2%` 压至 `0.4%` 且退号 `15秒` 自动回填 `86.5%`、主诊医师声纹与陪诊家属主语分离（`DER=1.6%`）配 `[audio_span: mm:ss]` 零查体编造锁为医生日省 `2.1小时` 病历时间、以及在用处方集交集防 `LASA` 串药与心衰 `+2磅` 预警每万小时净创效 `$37.5万`）方案**：[中文](./docs/healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.md) | [EN](./docs/healthcare-clinical-triage-epic-fhir-ambient-scribe-chronic-rpm-voice-selection-faq.en.md)
 
 ---
 
