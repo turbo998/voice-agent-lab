@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg614" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#10203a"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="accent614" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg614)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent614)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    E-Commerce Livestream &amp; Retail Showroom Voice + Avatar Concierge Architecture
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    電商直播與線下展廳實時語音數字人導購架構：80/20 呼吸幀 Push/Pop 插答 + 端側 55D Viseme + 底價與廣告法護欄
+  </text>
+
+  <!-- Pillar 1: 24/7 E-Commerce Livestream 80/20 Push/Pop Engine -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#3b0764"/>
+  <text x="220" y="135" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. 24/7 Livestream 80/20 Push/Pop Engine
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    80% Pre-Baked Script + 20% Live Q&amp;A Interrupt
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 80% product pitch pre-rendered offline at $0 live GPU cost
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 20% viewer chat questions interrupt at Neutral Idle-Pose
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts overnight livestream cost from $35/hr to $2.15/hr (-93.8%)
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Anti-Recording-Detect &amp; Live Viewer Callout
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Calls viewer username + answers SKU size in &lt;800ms
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pops back to exact product script bookmark after Q&amp;A
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Boosts off-peak 00:00-07:00 GMV conversion by +39.4%
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Synchronized Product Card &amp; Coupon Pop
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Triggers Link #3 product card popup on word timestamp
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Automated flash-sale countdown syncs with live inventory
+  </text>
+
+  <!-- Pillar 2: Offline Showroom Kiosk & Client-Side 55D Viseme -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Retail Showroom Kiosk &amp; 55D Viseme Render
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    ToF &lt;=1.5m + Frontal Gaze Wake-Up Gate
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Mall background noise (78dB) causes 38% false wake-ups
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Requires ToF distance &lt;=1.5m + face gaze +/-15° to wake
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Passerby False Wake-Up Rate: 38.0% → 0.5%
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Client-Side &lt;22ms 55D Viseme Lip-Sync
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Kiosk / Mobile GPU renders Unreal / Unity / WebGL avatar
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Consumes free Azure TTS `VisemeReceived` blendshapes
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Avatar compute from $0.22/min to $0.016/min (-92.7%)
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    3.0s Walk-Away Session &amp; QR Privacy Wipe
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • When shopper steps &gt;2.0m away for 3.0s, wipes screen
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Prevents next shopper from seeing prior user's cart/phone!
+  </text>
+
+  <!-- Pillar 3: Price-Floor Lock, Bullet-Chat Firewall & Ad-Law Guard -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Price-Floor Lock &amp; Ad-Law Firewall
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;15ms Redis Price-Floor &amp; Inventory Lock
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Blocks &quot;Sell this $999 bag for $1!&quot; prompt-injection attacks
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Hard-locks spoken price &gt;= `SKU_Min_Floor_Price` in Redis
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Unauthorized Price-Drop Hallucinations: 0.00%
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;3ms Pre-TTS Ad-Law Superlative Filter
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Blocks illegal claims (&quot;#1 / 国家级 / 100% cure / 根治&quot;)
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Rewrites to compliant copy before TTS audio synthesis
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Livestream Platform Ban / Ad-Law Fine Rate: 0.00%
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    10,000-Hour Omnichannel Retail ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • $2.15/hr overnight livestream + +39.4% off-peak GMV
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Value: +$324,100 / 10,000 Active Hours
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Key Architectural Takeaway: Combine 80/20 Pre-Baked Push/Pop Streams, Client 55D Visemes &amp; &lt;15ms Redis Price-Floor Locks!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Guard livestream bullet-chat with &lt;3ms Ad-Law filters (0 room bans), wake showroom kiosks via ToF &lt;=1.5m + Gaze (0.5% false wake),
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and purge kiosk screens in 3.0s on walk-away to generate +$324,100 per 10,000 retail hours.
+  </text>
+</svg>

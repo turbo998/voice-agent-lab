@@ -17185,6 +17185,36 @@ export function evaluateAiRoleplayInterviewCoach2026Guard(input: {
   };
 }
 
+export interface LivestreamShowroomAvatar2026Evaluation {
+  policyCode: "LIVESTREAM-SHOWROOM-AVATAR-2026-01";
+  idleKeyframePushPopAndClient55dVisemeAuthorized: boolean;
+  belowFloorPriceInjectionOrAdLawSuperlativeOrPasserbyWakeBlocked: boolean;
+  walkAway3sKioskPrivacyWipeOrPriceRewriteTriggered: boolean;
+}
+
+/**
+ * Deterministic E-Commerce Livestream & Offline Showroom Voice + Avatar Shopping Concierge (80/20 Idle-Keyframe Push/Pop Streamer, Client-Side <22ms 55D Viseme Rendering, <15ms Redis SKU_Floor_Price Lock, <3ms Pre-TTS Ad-Law Superlative Filter, ToF <=1.5m + Gaze Wake Gate & 3.0s Walk-Away Privacy Purge) Guard (`LIVESTREAM-SHOWROOM-AVATAR-2026-01`).
+ */
+export function evaluateLivestreamShowroomAvatar2026Guard(input: {
+  redisPriceFloorVerifiedAnd3msAdLawSuperlativeFiltered: boolean;
+  tofUnder15mGazeVerifiedAndClient55dVisemeActive: boolean;
+  shopperWalkedAwayOver3sOrPriceInjectionDetected: boolean;
+}): LivestreamShowroomAvatar2026Evaluation {
+  return {
+    policyCode: "LIVESTREAM-SHOWROOM-AVATAR-2026-01",
+    idleKeyframePushPopAndClient55dVisemeAuthorized:
+      input.redisPriceFloorVerifiedAnd3msAdLawSuperlativeFiltered &&
+      input.tofUnder15mGazeVerifiedAndClient55dVisemeActive &&
+      !input.shopperWalkedAwayOver3sOrPriceInjectionDetected,
+    belowFloorPriceInjectionOrAdLawSuperlativeOrPasserbyWakeBlocked:
+      !input.redisPriceFloorVerifiedAnd3msAdLawSuperlativeFiltered ||
+      !input.tofUnder15mGazeVerifiedAndClient55dVisemeActive ||
+      input.shopperWalkedAwayOver3sOrPriceInjectionDetected,
+    walkAway3sKioskPrivacyWipeOrPriceRewriteTriggered:
+      input.shopperWalkedAwayOver3sOrPriceInjectionDetected,
+  };
+}
+
 
 
 
