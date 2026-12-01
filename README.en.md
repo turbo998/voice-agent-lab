@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 639 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 639 Guides](#-2-639-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 640 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 640 Guides](#-2-640-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 639 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 640 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (616 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (617 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -713,6 +713,7 @@ flowchart LR
 637. **Government Citizen Hotline (`311 / 12345`) & Public Utility (`Electric / Gas / Water`) Voice AI (`<80ms` Gas-Leak Preemptor + `<65ms` `AMI Smart-Meter` Triage + `Medical Baseline` Moratorium Lock) Selection Guide: `<80ms` Physical LLM Preemption + Evacuation Audio + `<150ms` CAD Bridge on Gas/`3.1kHz` CO Alarms, `<65ms` `AMI 240V` Ping vs. `OMS` Feeder Match (`89.4%` Storm Surge Containment in `38s`, `-64.0%` False Breaker Truck Rolls) & Life-Support Shutoff Lock (`+$3.64M/Yr` per 2M Meters)**: [EN](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.en.md) | [中文](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.md)
 638. **K12 & Higher-Ed Socratic AI Voice Tutor (4-Step `Hint-Ladder FSM` + `3,000ms` Thinking VAD + `<80ms` `LaTeX` Canvas + `COPPA / FERPA` Lock) Selection Guide: Egress Spoiler Blocker (`64.0% → 0.00%` Homework Spoilers, `+0.68 SD` Mastery Lift), `3,000ms` Thinking VAD (`62.0% → 1.8%` Cut-Offs), Conversational Recasting (`3.4x` Speaking Time) & Ephemeral In-RAM Minor Audio + `<100ms` Crisis Shield (`+$2.84M/Yr` per 100k Students)**: [EN](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.en.md) | [中文](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.md)
 639. **Field Wealth Advisor, Insurance Agent & Pharma MSL In-Person Voice Copilot (`68dB` Rep-Voiceprint `TSE` + `<120ms` `FDA Off-Label / FINRA` Watch Guard + `15s` `Veeva / Salesforce FSC` Sync) Selection Guide: `1.8m` Near-Field `TSE` (`28.4% → 1.7% DER`), GPS Consent Gate + Auto-Segregated `Veeva MIRF` (`0.00%` Off-Label Breaches) & `15s` `[mm:ss]` CRM Drafts (`42.0m → 2.5m/day` Admin, `+34%` Visits, `+$2.46M/Yr` per 500 Reps)**: [EN](./docs/field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.en.md) | [中文](./docs/field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.md)
+640. **Cross-Border E-Commerce 20-Language After-Sales, Last-Mile Delivery & Customs (`HS-Code` / `Telex Release`) Voice AI Selection Guide: 20-Lang RMA + Reverse-Freight ROI Math (`$6.40 → $0.19/Call`, `-84.2%` Refund Fraud), In-Flight `CPF/PCCC` `Modulo-11` Tax Call + WhatsApp GPS Pin (`32.0% → 4.1%` RTS Destruction) & `18m` Customs `HTSUS/TARIC` Cure + Ocean `Telex Release` `Maker-Checker` (`+$2.18M/Yr` per 500k Shipments)**: [EN](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.md)
 
 ---
 

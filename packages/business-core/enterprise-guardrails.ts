@@ -17965,6 +17965,37 @@ export function evaluateFieldAdvisorPharmaMslVoice639Guard(input: {
   };
 }
 
+export interface CrossBorderLogisticsCustoms640Evaluation {
+  policyCode: "CROSS-BORDER-LOGISTICS-CUSTOMS-640-01";
+  reverseFreightRoiAndModulo11TaxIdAuthorized: boolean;
+  unpaidOceanTelexReleaseOrUnverifiedReturnlessRefundBlocked: boolean;
+  hsCode18mCustomsClarificationAndWhatsappPinTriggered: boolean;
+}
+
+/**
+ * Deterministic Cross-Border E-Commerce 20-Language After-Sales, Last-Mile Delivery & Customs (Deterministic Keep-the-Item vs. RMA Reverse-Logistics Math, In-Flight Brazil CPF / Korea PCCC Modulo-11 Checksum + WhatsApp GPS Pin & 18m Customs HS-Code + Ocean Telex Release Maker-Checker) Guard (`CROSS-BORDER-LOGISTICS-CUSTOMS-640-01`).
+ */
+export function evaluateCrossBorderLogisticsCustoms640Guard(input: {
+  reverseFreightRoiMathAnd3dParallaxOrFirstScanVerified: boolean;
+  modulo11TaxIdChecksumAndOceanTelexZeroBalanceMakerCheckerPassed: boolean;
+  customsHsCodeHoldOrLastMileAddressExceptionDetected: boolean;
+}): CrossBorderLogisticsCustoms640Evaluation {
+  return {
+    policyCode: "CROSS-BORDER-LOGISTICS-CUSTOMS-640-01",
+    reverseFreightRoiAndModulo11TaxIdAuthorized:
+      input.reverseFreightRoiMathAnd3dParallaxOrFirstScanVerified &&
+      input.modulo11TaxIdChecksumAndOceanTelexZeroBalanceMakerCheckerPassed &&
+      !input.customsHsCodeHoldOrLastMileAddressExceptionDetected,
+    unpaidOceanTelexReleaseOrUnverifiedReturnlessRefundBlocked:
+      !input.reverseFreightRoiMathAnd3dParallaxOrFirstScanVerified ||
+      !input.modulo11TaxIdChecksumAndOceanTelexZeroBalanceMakerCheckerPassed ||
+      input.customsHsCodeHoldOrLastMileAddressExceptionDetected,
+    hsCode18mCustomsClarificationAndWhatsappPinTriggered:
+      input.customsHsCodeHoldOrLastMileAddressExceptionDetected,
+  };
+}
+
+
 
 
 
