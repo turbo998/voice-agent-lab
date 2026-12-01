@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **608 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **609 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（608 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（609 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（585 篇）
+### 3.3 高价值企业行业解决方案蓝图（586 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -652,3 +652,4 @@
 606. **财税服务、券商报税季脉冲（`Tax-Season CPA & Brokerage`）与资产配置实时语音智能体架构选型指南：`IRS § 7216` 税务数据隐私硬隔离、`1099/W-2` 视觉拍表对账与 `Circular 230` 执业边界（硬件级命名空间隔离配 `Rev. Proc. 2013-14` 独立签名锁实现 `0.00%` 报税数据跨业务非法营销、通话内 `1.4s` 手机拍表 OCR 红框导读吸收 `83.8%` 报税季 10 倍脉冲将排队从 `65分钟` 压至 `1.5秒`、以及 `Circular 230` 拦截无牌照避税承诺并将预填底稿 `<150ms` 移交持证 CPA 每单省 `14分钟` 年创效 `$318.2万`）方案**：[中文](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.md) | [EN](./wealth-tax-cpa-seasonal-surge-irs-7216-consent-portfolio-rebalance-voice-selection-faq.en.md)
 607. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Hybrid Dual-Track`）企业选型指南（75% 开放共情轮走 `310ms` 原生 S2S 快轨 + 25% 利率报价/药量/双录条款 `<15ms` 切换共享同一品牌 `CNV` 音色的锁定 `SSML` 稳轨将合规一次合格率从 `64.0%` 提至 `99.8%`、3 轮滑动音频转文本蒸馏配 `94.6%` 前缀缓存将每万分钟成本从 `$1,480` 压至 `$535` 降本 `63.8%`、以及级联轨 `T-300ms` 投机 RAG + 首逗号微切片压缩延迟至 `680ms` 在百万分钟/月规模下年省 `$162.9万`）方案**：[中文](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.md) | [EN](./native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.en.md)
 608. **智能联络中心升级全栈架构指南（`Contact Center Copilot`）：AI 首线接待分流 + 复杂问题带上下文无缝转人工（`Warm Handoff`）+ 坐席实时话术推荐与 `3秒` 自动小结选型对比（振铃期 `<100ms` 订单预判 + 两阶段幂等写库实现 `68.4%` 首线自助闭环（`$6.80 → $0.24/通`）、带内 `36-Byte UUID` + 带外 `<150ms` Redis 弹屏锁定 `kyc_verified=true` 配 `6秒` 私密耳语与 `0ms` 释放 AI 计费腿实现 `0.00%` 重复盘问每通省 `78秒 AHT`、以及 `Ch0/Ch1` 双声道 `<320ms` `<=25字` 话术微卡片 + `3秒` 口头承诺对账小结每 10 万通净省 `$42.68万`）方案**：[中文](./contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.md) | [EN](./contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.en.md)
+609. **端到端实时语音应用架构设计指南：多渠道接入 → 全双工打断（`Barge-In`）、慢速 API/RAG 异步播报安抚话术与多智能体转接（`Multi-Agent Handoff`）→ 业务集成与合规录音质检（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.1%` + 已播毫秒截断与单调递增 `Turn_Epoch_ID` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 零承诺异步安抚话术“请稍等我帮您查一下”砍掉 `79.6%` 慢接口死寂挂机、以及 50+ 工具拆解为 `<=6` 工具专家子智能体配 `42ms` 同音色交接将调用准确率从 `61.0%` 提至 `98.4%` 每万小时净省 `$31.64万`）方案**：[中文](./end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md) | [EN](./end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md)

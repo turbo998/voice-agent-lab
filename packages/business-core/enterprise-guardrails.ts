@@ -17035,6 +17035,36 @@ export function evaluateContactCenterCopilotFullStack2026Guard(input: {
   };
 }
 
+export interface VoiceOrchestrationStatePlane2026Evaluation {
+  policyCode: "VOICE-ORCHESTRATION-STATE-PLANE-2026-01";
+  epochFencedToolCommitAnd42msSpecialistHandoffAuthorized: boolean;
+  staleEpochGhostWriteOrBackchannelCutoffOrPingPongLoopBlocked: boolean;
+  t650msNonPromissoryFillerOrHumanEscalationTriggered: boolean;
+}
+
+/**
+ * Deterministic End-to-End Real-Time Voice Orchestration & State Management (<35ms Backchannel Filter, Played-Millisecond Context Truncation, Monotonic Turn_Epoch_ID Write Fence, T+650ms Non-Promissory Filler Pacer & <=6-Tool 42ms Specialist Sub-Agent Handoff) Guard (`VOICE-ORCHESTRATION-STATE-PLANE-2026-01`).
+ */
+export function evaluateVoiceOrchestrationStatePlane2026Guard(input: {
+  monotonicTurnEpochVerifiedAndPlayedMsTruncated: boolean;
+  sub35msBackchannelFilteredAndMax6ToolsWithin2Hops: boolean;
+  slowExternalApiOver650msOrLoopCapExceeded: boolean;
+}): VoiceOrchestrationStatePlane2026Evaluation {
+  return {
+    policyCode: "VOICE-ORCHESTRATION-STATE-PLANE-2026-01",
+    epochFencedToolCommitAnd42msSpecialistHandoffAuthorized:
+      input.monotonicTurnEpochVerifiedAndPlayedMsTruncated &&
+      input.sub35msBackchannelFilteredAndMax6ToolsWithin2Hops &&
+      !input.slowExternalApiOver650msOrLoopCapExceeded,
+    staleEpochGhostWriteOrBackchannelCutoffOrPingPongLoopBlocked:
+      !input.monotonicTurnEpochVerifiedAndPlayedMsTruncated ||
+      !input.sub35msBackchannelFilteredAndMax6ToolsWithin2Hops ||
+      input.slowExternalApiOver650msOrLoopCapExceeded,
+    t650msNonPromissoryFillerOrHumanEscalationTriggered:
+      input.slowExternalApiOver650msOrLoopCapExceeded,
+  };
+}
+
 
 
 
