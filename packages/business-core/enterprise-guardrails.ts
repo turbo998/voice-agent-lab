@@ -18085,6 +18085,37 @@ export function evaluateLuxuryMallDutyFree643Guard(input: {
   };
 }
 
+export interface SemiconFabDcMop644Evaluation {
+  policyCode: "SEMICON-FAB-DC-MOP-644-01";
+  secsGemOcapAndSequentialMopStepAuthorized: boolean;
+  foupRecipeMismatchOrUnpurgedChamberVentOrMopSkipBlocked: boolean;
+  toxicGasInterlockAndTwoManBreakerAuditTriggered: boolean;
+}
+
+/**
+ * Deterministic Semiconductor Fab Cleanroom (ISO Class-1 Bunny-Suit Bone-Conduction 1.4% WER, SECS/GEM E10 Triage, SEMI E84/E87 FOUP $250k Recipe Hash Lock & N2 Purge Toxic-Gas Interlock) & Tier-IV Data Center MOP/SOP (Zero-Skip Sequential Lock, EPMS Voltage Check & Smart-Glasses Breaker Vision + Two-Man Voiceprint) Guard (`SEMICON-FAB-DC-MOP-644-01`).
+ */
+export function evaluateSemiconFabDcMop644Guard(input: {
+  foupRecipeHashMatchedAndMopSequentialStepWithEpmsVerified: boolean;
+  n2PurgeCompleteWithZeroTgmsToxicGasPpmAndTwoManVoiceprintVerified: boolean;
+  chamberVentOrHighVoltageBreakerActionRequested: boolean;
+}): SemiconFabDcMop644Evaluation {
+  return {
+    policyCode: "SEMICON-FAB-DC-MOP-644-01",
+    secsGemOcapAndSequentialMopStepAuthorized:
+      input.foupRecipeHashMatchedAndMopSequentialStepWithEpmsVerified &&
+      input.n2PurgeCompleteWithZeroTgmsToxicGasPpmAndTwoManVoiceprintVerified &&
+      !input.chamberVentOrHighVoltageBreakerActionRequested,
+    foupRecipeMismatchOrUnpurgedChamberVentOrMopSkipBlocked:
+      !input.foupRecipeHashMatchedAndMopSequentialStepWithEpmsVerified ||
+      !input.n2PurgeCompleteWithZeroTgmsToxicGasPpmAndTwoManVoiceprintVerified ||
+      input.chamberVentOrHighVoltageBreakerActionRequested,
+    toxicGasInterlockAndTwoManBreakerAuditTriggered:
+      input.chamberVentOrHighVoltageBreakerActionRequested,
+  };
+}
+
+
 
 
 
