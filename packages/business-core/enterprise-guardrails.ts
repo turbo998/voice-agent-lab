@@ -17785,6 +17785,37 @@ export function evaluateQsrDriveThruModifierDag633Guard(input: {
   };
 }
 
+export interface AccessibleElderlyStutterWcag634Evaluation {
+  policyCode: "ACCESSIBLE-ELDERLY-STUTTER-WCAG-634-01";
+  stutterSafe3200msVadAndDysarthriaLoraAuthorized: boolean;
+  premature500msCutoffOrCoercedSeniorWireBlocked: boolean;
+  finra4512TrustedContactHoldAnd24ptRttTriggered: boolean;
+}
+
+/**
+ * Deterministic Accessible & Elderly-Friendly Voice AI (3,200ms Stutter-Safe Patience VAD + Digit Deduplicator, Speech Accessibility Project Dysarthria LoRA 6.8% WER, 0.82x/155Hz Presbycusis EQ + 24pt RTT & FINRA Rule 4512 Coercion/Whisper Scam Shield) Guard (`ACCESSIBLE-ELDERLY-STUTTER-WCAG-634-01`).
+ */
+export function evaluateAccessibleElderlyStutterWcag634Guard(input: {
+  stutter3200msVadAndDysarthriaLoraActive: boolean;
+  presbycusis082xWarmTtsAnd24ptRttVerified: boolean;
+  whisperCoachingOrSeniorWireCoercionDetected: boolean;
+}): AccessibleElderlyStutterWcag634Evaluation {
+  return {
+    policyCode: "ACCESSIBLE-ELDERLY-STUTTER-WCAG-634-01",
+    stutterSafe3200msVadAndDysarthriaLoraAuthorized:
+      input.stutter3200msVadAndDysarthriaLoraActive &&
+      input.presbycusis082xWarmTtsAnd24ptRttVerified &&
+      !input.whisperCoachingOrSeniorWireCoercionDetected,
+    premature500msCutoffOrCoercedSeniorWireBlocked:
+      !input.stutter3200msVadAndDysarthriaLoraActive ||
+      !input.presbycusis082xWarmTtsAnd24ptRttVerified ||
+      input.whisperCoachingOrSeniorWireCoercionDetected,
+    finra4512TrustedContactHoldAnd24ptRttTriggered:
+      input.whisperCoachingOrSeniorWireCoercionDetected,
+  };
+}
+
+
 
 
 
