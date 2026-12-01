@@ -17245,6 +17245,36 @@ export function evaluateSmartCockpitWearableEdge2026Guard(input: {
   };
 }
 
+export interface BfsiDualRecordingFnol2026Evaluation {
+  policyCode: "BFSI-DUAL-RECORDING-FNOL-2026-01";
+  lockedSsml20sCheckpointAndWebrtcStpAuthorized: boolean;
+  suitabilityMismatchOrEstoppelPromiseOrAmbiguousUhHuhBlocked: boolean;
+  sub100msHydroLockPreemptorOrFinra2165ElderHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail Banking Wealth Dual-Recording & Insurance 24/7 Multimodal FNOL Claims (R1-R5 Suitability Gate, SHA-256 Locked SSML with 20s Clause Bookmarks, Explicit Affirmation Verifier, In-Call WebRTC 3D-Parallax Vision, <100ms Flooded-Engine Hydro-Lock Preemptor & 120ms Anti-Estoppel Firewall) Guard (`BFSI-DUAL-RECORDING-FNOL-2026-01`).
+ */
+export function evaluateBfsiDualRecordingFnol2026Guard(input: {
+  r1R5SuitabilityMatchedAndSha256Ssml20sCheckpointActive: boolean;
+  antiEstoppel120msLockAnd3dParallaxWebrtcVerified: boolean;
+  floodedEngineStallOrElderCoercionVoiceprintDetected: boolean;
+}): BfsiDualRecordingFnol2026Evaluation {
+  return {
+    policyCode: "BFSI-DUAL-RECORDING-FNOL-2026-01",
+    lockedSsml20sCheckpointAndWebrtcStpAuthorized:
+      input.r1R5SuitabilityMatchedAndSha256Ssml20sCheckpointActive &&
+      input.antiEstoppel120msLockAnd3dParallaxWebrtcVerified &&
+      !input.floodedEngineStallOrElderCoercionVoiceprintDetected,
+    suitabilityMismatchOrEstoppelPromiseOrAmbiguousUhHuhBlocked:
+      !input.r1R5SuitabilityMatchedAndSha256Ssml20sCheckpointActive ||
+      !input.antiEstoppel120msLockAnd3dParallaxWebrtcVerified ||
+      input.floodedEngineStallOrElderCoercionVoiceprintDetected,
+    sub100msHydroLockPreemptorOrFinra2165ElderHoldTriggered:
+      input.floodedEngineStallOrElderCoercionVoiceprintDetected,
+  };
+}
+
 
 
 

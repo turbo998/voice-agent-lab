@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 615 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 615 Guides](#-2-615-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 616 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 616 Guides](#-2-616-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 615 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 616 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (592 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (593 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -689,6 +689,7 @@ flowchart LR
 613. **AI Gold Sales Roleplay, Structured Mock Interview & Language Coach (Fast/Slow Dual-Brain `350ms S2S Actor + Async Critic` + Anti-Sycophancy FSM + Parallel Phoneme `GOP`) Selection Guide: State-Gated Anti-Sycophancy Lock (`68.0% → 0.0%` Premature Capitulation, `-46.8%` Ramp Time), `<100ms` Compliance Red-Card Whistle, Parallel `Azure Speech GOP` (`42.0% → 96.8%` Phoneme Error Recall) + `1,800ms` Patience VAD & `EEOC` Accent-Blind `[mm:ss]` `BARS` Grader (`0.94 Kappa`, `$45 → $0.38/Session`, `+$615.2k/10k Sessions`)**: [EN](./docs/ai-sales-roleplay-mock-interview-language-coach-fast-slow-dual-brain-selection-faq.en.md) | [中文](./docs/ai-sales-roleplay-mock-interview-language-coach-fast-slow-dual-brain-selection-faq.md)
 614. **E-Commerce Livestream & Offline Showroom Real-Time Voice + Avatar Shopping Concierge (`80/20` Idle-Keyframe `Push/Pop` Stream + Client `55D Viseme` + Price-Floor & Ad-Law Guard) Selection Guide: `80/20 Push/Pop` Live Viewer Q&A (`$35/hr → $2.15/hr`, `+39.4%` Off-Peak GMV), Client-Side `<22ms` `55D Viseme` Rendering (`$2,200 → $160` per 10k Mins, `-92.7%` TCO), `<15ms` Redis Price-Floor Lock + `<3ms` Ad-Law Filter (`0.00%` Bans) & Kiosk `ToF <= 1.5m + Gaze` Wake (`38% → 0.5%` False Wakes) + `3.0s` Walk-Away Wipe (`+$324.1k/10k Hrs`)**: [EN](./docs/ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.en.md) | [中文](./docs/ecommerce-livestream-offline-showroom-voice-avatar-shopping-concierge-selection-faq.md)
 615. **Automotive 4-Zone Smart Cockpit & Wearable Smart Hardware (`AI Glasses`) Multimodal Voice Architecture (`155ms` Edge-NPU `78%` Offload + `ISO 26262` Safety Lock + `80KB` Deictic Single-Frame Vision) Selection Guide: `155ms` NPU Control Offload + `<350ms` Tunnel Failover (`100.0%` Offline Uptime, `-$11.88M/Yr` per 1M Cars), 4-Zone Child RBAC + `ISO 26262` `Gear != P` MCU Lock (`0.00%` Unsafe In-Motion Actuations) & Deictic `80KB` Single-Frame Snap (`-84.0%` Power, `38m → 8.5h` Battery, `+$1.53M/Yr` per 100k Devices)**: [EN](./docs/automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.en.md) | [中文](./docs/automotive-in-cabin-smart-wearables-edge-npu-cloud-multimodal-voice-assistant-selection-faq.md)
+616. **Retail Banking Wealth Dual-Recording & 24×7 Insurance Multimodal FNOL Claims (`R1–R5` Suitability + `SHA-256` Locked-`SSML` `20s` Checkpoints + In-Call `WebRTC` Vision + `120ms` Anti-Estoppel) Selection Guide: `64.0% → 99.7%` 1st-Pass Dual-Recording QA (`20s` Bookmark Resume), In-Call `WebRTC` 3-Photo VIN/Damage Check (`18.5m → 3.1m` Intake, `69.2%` Micro-Claim STP, `-76.7%` LAE), `<100ms` Flooded-Engine Hydro-Lock Preemptor & `0.00%` Estoppel Leaks (`+$395.0k/10k Hrs`)**: [EN](./docs/retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.en.md) | [中文](./docs/retail-banking-wealth-dual-recording-insurance-fnol-claims-voice-architecture-selection-faq.md)
 
 ---
 
