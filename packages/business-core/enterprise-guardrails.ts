@@ -17995,6 +17995,37 @@ export function evaluateCrossBorderLogisticsCustoms640Guard(input: {
   };
 }
 
+export interface TradingDeskTurretMifid641Evaluation {
+  policyCode: "TRADING-DESK-TURRET-MIFID-641-01";
+  ficcScaleAstAndStagedDraftBlotterAuthorized: boolean;
+  autonomousOrderExecutionOrFatFingerOrMnpiBreachBlocked: boolean;
+  ptp1msWormArchivalAndOffChannelAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Corporate Banking Treasury & Institutional Trading Desk Turret Voice AI (Per-Line Isolated PCM + FICC Slang Scale-Unit AST Yard=10^9/Buck=10^6 1.2% WER, <35ms MiFID II RTS 6 / SEC 15c3-5 Pre-Trade Risk Gate + STAGED_DRAFT Blotter & IEEE 1588 PTP <1ms WORM 12s Trade Reconstruction) Guard (`TRADING-DESK-TURRET-MIFID-641-01`).
+ */
+export function evaluateTradingDeskTurretMifid641Guard(input: {
+  ficcScaleUnitAstAndIsolatedTurretLineVerified: boolean;
+  sub35msMifidPreTradeRiskPassedAndStagedForHumanCommit: boolean;
+  offChannelWhatsappNudgeOrAuditReconstructionRequested: boolean;
+}): TradingDeskTurretMifid641Evaluation {
+  return {
+    policyCode: "TRADING-DESK-TURRET-MIFID-641-01",
+    ficcScaleAstAndStagedDraftBlotterAuthorized:
+      input.ficcScaleUnitAstAndIsolatedTurretLineVerified &&
+      input.sub35msMifidPreTradeRiskPassedAndStagedForHumanCommit &&
+      !input.offChannelWhatsappNudgeOrAuditReconstructionRequested,
+    autonomousOrderExecutionOrFatFingerOrMnpiBreachBlocked:
+      !input.ficcScaleUnitAstAndIsolatedTurretLineVerified ||
+      !input.sub35msMifidPreTradeRiskPassedAndStagedForHumanCommit ||
+      input.offChannelWhatsappNudgeOrAuditReconstructionRequested,
+    ptp1msWormArchivalAndOffChannelAlertTriggered:
+      input.offChannelWhatsappNudgeOrAuditReconstructionRequested,
+  };
+}
+
+
 
 
 

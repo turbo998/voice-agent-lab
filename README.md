@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 640 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 640 篇选型指南](#-二640-篇企业级语音架构选型指南中英双语) |
+| **🧭 641 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 641 篇选型指南](#-二641-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、640 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、641 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（617 篇）
+### 3.3 高价值企业行业解决方案蓝图（618 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -714,6 +714,7 @@ flowchart LR
 638. **K12 与高等院校 1对1 苏格拉底启发式口语/数理语音家教（`Socratic AI Voice Tutor`）：四步提示阶梯防抄答案（`Hint-Ladder FSM`）、`COPPA / FERPA` 未成年人声纹零留存与白板联动架构选型指南（外部四步苏格拉底提示阶梯配下行答案正则剥离将直接剧透答案率从 `64.0%` 压至 `0.00%` 并提升课后独立掌握度 `+0.68 SD`、`3,000ms` 解题思考耐性 VAD 消除算题抢话、`<80ms` `LaTeX` 白板同步配对话内自然重铸将学生开口时长提升 `3.4倍`、以及 `COPPA` 内存无痕音频锁与 `<100ms` 心理危机守护每 10 万学生年创效 `$284.0万`）方案**：[中文](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.md) | [EN](./docs/education-k12-socratic-voice-tutor-hint-ladder-ferpa-coppa-privacy-prosody-selection-faq.en.md)
 639. **财富管理理财师、保险代理人与医药学术代表（`Pharma MSL`）线下拜访随身语音 Copilot 架构选型指南：`68dB` 咖啡厅主客声纹分离、超适应症（`FDA Off-Label`）拦截与 `15秒` 自动生成合规 CRM 纪要（预注册顾问声纹锚定 `TSE` 配 `1.8m` 近场波束将 `68dB` 咖啡厅 `DER` 从 `28.4%` 压至 `1.7%`、GPS 双方法定录音同意锁配 `<120ms` 超适应症/保本手表微振提醒与 `Veeva MIRF` 自动拆单实现 `0.00%` 违规、以及离场 `15秒` 生成 `[mm:ss]` 锚定 `Veeva / Salesforce FSC` 报告将每日填单从 `42m` 压至 `2.5m` 500 人团队年创效 `$246.0万`）方案**：[中文](./docs/field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.md) | [EN](./docs/field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.en.md)
 640. **跨境电商全球 `20+` 语种售后客服、国际快递末端派送（`DHL / FedEx`）与海运清关/电放提单（`Telex Release & HS-Code`）实时语音智能体架构选型指南（20 语种语音配确定性逆向运费盈亏计算器与 `3D 视差` 验伤将单通成本从 `$6.40` 压至 `$0.19` 并砍掉 `84.2%` 恶意仅退款、起飞期母语外呼追缴巴西 `CPF`/韩国 `PCCC` 税号跑 `Modulo-11` 校验配 WhatsApp 位置针将末端退件销毁率从 `32.0%` 压至 `4.1%`、以及海关 `HS-Code` 扣件 `18分钟` 要素补正与海运电放提单双人锁每 50 万票年净省 `$218.0万`）方案**：[中文](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.md) | [EN](./docs/cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.en.md)
+641. **对公银行财资中心、金融交易台（`Trading Turret`：`IPC / Speakerbus / Symphony`）与大宗商品询价实时语音智能体架构选型指南：交易行话 AST、`<35ms` `MiFID II` 交易前风控锁与 `12秒` 监管重构（多通道独立 PCM 配 `FICC` 行话量纲 AST 将交易台 `WER` 从 `24.6%` 压至 `1.2%` 消除 `Yard/Buck` 十亿与百万乌龙指、`<35ms` 交易前四重风控配 `<250ms` `STAGED_DRAFT` 预填将入单耗时从 `45s` 压至 `1.8s`、以及 `IEEE 1588 PTP <1ms` 同步 `WORM` 存证将 `CFTC / MiFID II` 交易重构从 `48h` 缩至 `12s` 200 席交易室年创效 `$348.0万`）方案**：[中文](./docs/corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.md) | [EN](./docs/corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.en.md)
 
 ---
 
