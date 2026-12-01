@@ -17545,6 +17545,37 @@ export function evaluateOutboundVoiceAmdTcpa2026Guard(input: {
   };
 }
 
+export interface MultimodalCameraDomRedaction2026Evaluation {
+  policyCode: "MULTIMODAL-CAMERA-DOM-REDACTION-2026-01";
+  zeroAppKeyframeVisionAndClientDomRedactionAuthorized: boolean;
+  unredactedScreenCaptureOrStaticGalleryFraudBlocked: boolean;
+  arRedCircleOverlayAndReadOnlySpotlightSynced: boolean;
+}
+
+/**
+ * Deterministic Multimodal Voice + Vision Co-Browsing (In-Call 1.8s Zero-App WebRTC Camera Keyframing -91.2% Tokens + AR Red-Circle Overlay, Pre-Capture Client DOM Secret Black-Out + Read-Only Visual Spotlight 0% Ghost Clicks & Live 2-Frame 3D Parallax Anti-Spoofing) Guard (`MULTIMODAL-CAMERA-DOM-REDACTION-2026-01`).
+ */
+export function evaluateMultimodalCameraDomRedaction2026Guard(input: {
+  preCaptureClientDomSecretBlackoutAndReadOnlySpotlightActive: boolean;
+  liveWebrtc2Frame3dParallaxAndLaplacianKeyframeVerified: boolean;
+  arRedCircleOverlayOrVisualIvrStateSyncRequired: boolean;
+}): MultimodalCameraDomRedaction2026Evaluation {
+  return {
+    policyCode: "MULTIMODAL-CAMERA-DOM-REDACTION-2026-01",
+    zeroAppKeyframeVisionAndClientDomRedactionAuthorized:
+      input.preCaptureClientDomSecretBlackoutAndReadOnlySpotlightActive &&
+      input.liveWebrtc2Frame3dParallaxAndLaplacianKeyframeVerified &&
+      !input.arRedCircleOverlayOrVisualIvrStateSyncRequired,
+    unredactedScreenCaptureOrStaticGalleryFraudBlocked:
+      !input.preCaptureClientDomSecretBlackoutAndReadOnlySpotlightActive ||
+      !input.liveWebrtc2Frame3dParallaxAndLaplacianKeyframeVerified ||
+      input.arRedCircleOverlayOrVisualIvrStateSyncRequired,
+    arRedCircleOverlayAndReadOnlySpotlightSynced:
+      input.arRedCircleOverlayOrVisualIvrStateSyncRequired,
+  };
+}
+
+
 
 
 

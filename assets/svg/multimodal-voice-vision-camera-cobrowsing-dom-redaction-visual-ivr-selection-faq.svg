@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg626" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#11223b"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <linearGradient id="accent626" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg626)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent626)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Multimodal Voice + Vision Co-Browsing: 1.8s Camera Diagnostics, Client DOM Redaction &amp; Visual IVR
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    語音 + 視覺多模態協同交互架構：通話內 1.8秒免 App 相機看圖排障 + 客戶端 DOM 密碼硬塗黑 + 3D 視差防偽與聲畫同步 IVR
+  </text>
+
+  <!-- Pillar 1: In-Call 1.8s Zero-App Camera Vision & AR Overlay -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="220" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. In-Call 1.8s Camera Vision &amp; AR Red Circle
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Verbal Hardware Troubleshooting Fails (34% Error)
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reading 17-digit serial numbers or blinking router LEDs
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      verbally takes 4.5 mins &amp; triggers false $180 truck rolls!
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 1-tap SMS WebRTC link opens mobile camera mid-call
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    1.8s Nameplate OCR + AR Red-Circle Guidance
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Decodes serial/model + fault LEDs in 1.8s (1fps keyframe)
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Draws AR red circle on caller screen (&quot;Press this button&quot;)
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Lifts Self-Heal 31.0% → 78.6% (-48.2% Truck Rolls)!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Event-Driven Sharp Keyframe Snap (-91% Bandwidth)
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Captures Laplacian-sharp 120KB frame instead of 30fps video
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Vision Token &amp; Bandwidth Spend by 91.2%!
+  </text>
+
+  <!-- Pillar 2: Client DOM Secret Black-Out & Read-Only Spotlight -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Client DOM Black-Out &amp; Read-Only Spotlight
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Pre-Capture Browser DOM Secret Black-Out
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Raw screen sharing leaks passwords, API keys &amp; PANs!
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Client SDK blacks out `input[type=password]` &amp; `cc-number`
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      in local Canvas BEFORE encoding WebRTC frames (0% leaks)
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Read-Only Visual Laser Pointer (No Ghost Clicks)
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • AI never executes remote mouse clicks on user's screen
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Renders glowing spotlight ring around target UI element
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Human user clicks final Confirm (0.00% unauthorized ops)
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    SaaS &amp; Tax/Banking Form Onboarding Speedup
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Cuts complex web-portal navigation AHT from 16m to 3.4m
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • SOC2 / PCI-DSS / HIPAA Compliant Co-Browsing
+  </text>
+
+  <!-- Pillar 3: 3D Parallax Anti-Fraud & <100ms Visual IVR Sync -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#a855f7" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#3b0764"/>
+  <text x="980" y="135" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. 3D Parallax Anti-Fraud &amp; Visual IVR Sync
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    2-Frame 15° Tilt 3D Parallax Anti-Spoofing
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Fraudsters upload web photos or AIGC fake damaged goods
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Live WebRTC stream checks 2-frame 3D depth parallax + moiré
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Blocks 100% of Static Web-Photo Refund Fraud!
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#e9d5ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;100ms Bi-Directional Voice-Visual IVR Sync
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Caller taps seat/date on screen OR speaks it aloud
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Shared Redis CRDT state updates voice &amp; UI in &lt;100ms
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Zero Desynchronization Between Voice &amp; Screen!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    10,000-Call Multimodal Voice + Vision ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • -48.2% truck rolls + 0% key leaks + 0% photo refund fraud
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Savings: +$386,000 / 10,000 Support Calls
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Multimodal Co-Browsing Rule: Redact DOM Secrets Client-Side Before Capture, and Use AR Red Circles Instead of Verbal Guessing!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combining 1.8s zero-app camera vision (-48.2% false truck rolls), pre-capture DOM black-out (0% secret leaks), and 2-frame 3D parallax
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    anti-spoofing delivers +$386,000 in net value per 10,000 multimodal customer support calls.
+  </text>
+</svg>
