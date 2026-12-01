@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg645" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent645" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg645)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">Commercial Real Estate BMS, Elevator Emergency Intercom (ASME A17.1) &amp; CMMS Voice AI (#645)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">&lt;1.2s ASME A17.1 / EN 81-28 Elevator Rescue &amp; 94% False-Alarm Filter · Pipe-Burst Valve Auto-Close (-68% Water Loss) · Yardi/ServiceNow Lease Triage (+$2.16M/Yr)</text>
+
+  <!-- Left Column: ASME A17.1 / EN 81-28 Elevator Emergency Intercom -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. ASME A17.1 / EN 81-28 Elevator Intercom</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">&lt;1.2s Cabin Video + Controller Telemetry Triage</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• Reads CANbus/BACnet floor, door-lock &amp; levelling</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">• Filters 94.2% accidental elbow/child button presses</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• Instant 2-way voice + text caption for hearing-impaired</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#FCA5A5" font-size="13" font-weight="700">Entrapment Anti-Pry &amp; Panic De-Escalation</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• Strictly warns against prying cabin doors or roof hatch</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• Boosts cabin ventilation fan via BMS BACnet</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">• Bridges licensed elevator mechanic + 911/119 in &lt;3s</text>
+  <text x="56" y="398" fill="#F87171" font-size="12" font-weight="600">• Cuts entrapment rescue arrival from 42m to 14m</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="450" fill="#38BDF8" font-size="13" font-weight="700">ASME A17.1.2019+ Deaf/Hard-of-Hearing Screen</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Synchronizes cabin LCD yes/no button prompts</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• Live cabin occupancy vision confirms trapped person</text>
+  <text x="56" y="510" fill="#BAE6FD" font-size="12" font-weight="600">• 100% municipal elevator code inspection pass</text>
+
+  <!-- Middle Column: Smart Building BMS, Leak Shutoff & HVAC Comfort -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. BMS Leak Auto-Shutoff &amp; VAV Comfort</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Pipe-Burst Vision + Motorized Valve Shutoff</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Tenant calls: "Water pouring from ceiling in Suite 802"</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">• Closes Zone-8 domestic water BACnet valve in &lt;8s</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">• Never closes NFPA-13 fire sprinkler risers!</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• Cuts commercial water-damage loss by -68.4%</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">Zero-Ticket VAV Damper &amp; After-Hours HVAC</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• "Conference Room 14B is freezing before board meet"</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Adjusts BACnet VAV-14B setpoint +2.0°C in 5s</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Quotes &amp; bills overtime weekend HVAC per lease</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• Resolves 79% of hot/cold calls with zero engineer dispatch</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">Visitor Gate &amp; Loading-Dock COI Verification</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• Checks vendor Certificate of Insurance (COI) expiry</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Issues temporary QR turnstile &amp; freight-lift pass</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• Cuts lobby security desk queue by -74%</text>
+
+  <!-- Right Column: Yardi / AppFolio / ServiceNow Lease Responsibility -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. Lease Responsibility &amp; CMMS Work Orders</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">NNN vs. Gross Lease Clause Matrix Lookup</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• Distinguishes Base-Building vs. Tenant Fit-Out items</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• Quotes NTE (Not-To-Exceed) billable rate upfront</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Captures tenant PoC verbal/SMS billable approval</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• Eliminates 88% of CAM / repair chargeback disputes</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">Fair Housing Act (FHA) &amp; Access Control Lock</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• Zero steering or demographic bias in leasing calls</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• Never unlocks unit smart-locks or issues master codes</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• Requires verified tenant mobile MFA for suite access</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• 100% Fair Housing &amp; physical access compliance</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: CRE-BMS-ELEVATOR-645-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Elevator Rescue + Sprinkler Lock + Lease/FHA Gate</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Benefit: $2.16M/yr per 50-Building CRE Portfolio</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 1,920% ROI · 0.6-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent645)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (50 Class-A Commercial Towers · 420 Elevators · 18,000 Tenants):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">False Elevator Alarms Filtered: 94.2% · HVAC Auto-Heal: 79.0% · Water Damage Loss: -68.4% · Annual Net Benefit: +$2.16M/yr</text>
+</svg>

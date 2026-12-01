@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **644 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **645 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (644 Bilingual Guides)
+## 3. Solution Architect Selection Guides (645 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (621 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (622 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -688,3 +688,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 642. **EV Supercharger Network (`OCPP 2.0.1`), Solar + BESS Inverter & Virtual Power Plant (`VPP / OpenADR`) Voice AI Selection Guide: `<15s` Charger Auto-Heal + `$50` Pre-Auth Void (`31.0% → 86.8% FCR`, `11.4m → 42s`), 5s Inverter LED Vision + `600V–1000V DC` Hard Safety Lock (`-59.4%` False Truck Rolls) & 10k-Call `OpenADR` VPP Dispatch with `SOC >= 20%` Floor (`14.2% → 68.4%` Opt-In, `+$2.86M/Yr`)**: [EN](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.en.md) | [中文](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.md)
 643. **Smart Luxury Mall 3D Wayfinding Kiosk, VIC Clienteling Copilot & Airport Duty-Free (`VAT Refund`) Voice AI Selection Guide: `<1.2m` `ToF` Lip-Gated Kiosk + `<1.5s` Walk-Away Wipe (`34.0% → 1.9%` Bystander Hijack), 400-Maison `IPA` Lexicon + SA Whisper Earpiece & Quota-Vault Lock (`+42.4%` Salon Conversion) & `>=45m` `AODB` Flight Gate Cut-Off + `28s` 18-Lang Customs `e-Tax Free` (`38m → 28s` Queue, `+$2.44M/Yr`)**: [EN](./smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.en.md) | [中文](./smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.md)
 644. **Semiconductor Fab Cleanroom (`SECS/GEM`), Industrial Robotics & Tier-IV Data Center (`MOP / SOP`) Voice AI Selection Guide: Bunny-Suit Bone-Conduction + Mask Formant DSP (`21.8% → 1.4% WER`), Hands-Free `SECS/GEM` `OCAP` Triage + `$250k` `FOUP` Recipe & `N2 Purge` Interlock (`-46.2%` Tool `MTTR`) & Zero-Skip `MOP` Breaker Vision + `Two-Man Rule` Voiceprint (`+$4.12M/Yr`)**: [EN](./semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.en.md) | [中文](./semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.md)
+645. **Commercial Real Estate Smart Building (`BMS / BACnet`), Elevator Emergency Intercom (`ASME A17.1 / EN 81-28`) & Facility `CMMS` (`Yardi / ServiceNow`) Voice AI Selection Guide: `<1.2s` Entrapment Triage + `94.2%` False-Alarm Filter (`42m → 14m` Rescue), 5s `BACnet VAV` Auto-Heal (`79.0%` Zero-Dispatch) + 8s Pipe-Burst Valve Shutoff (`-68.4%` Flood Loss) & `Yardi` `NNN` Lease Matrix (`+$2.16M/Yr`)**: [EN](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.en.md) | [中文](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.md)

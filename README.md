@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 644 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 644 篇选型指南](#-二644-篇企业级语音架构选型指南中英双语) |
+| **🧭 645 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 645 篇选型指南](#-二645-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、644 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、645 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（621 篇）
+### 3.3 高价值企业行业解决方案蓝图（622 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -718,6 +718,7 @@ flowchart LR
 642. **新能源超充网络（`EV Supercharger / OCPP 2.0.1`）、光储逆变器（`Solar + BESS`）与虚拟电厂（`VPP / Demand Response`）实时语音智能体架构选型指南：`<15秒` 充电桩远程自愈、高压电弧安全红线与削峰填谷秒级邀约（`OCPP 2.0.1` 实时遥测配物理协同重置与 `0.0 kWh` 预授权秒退将超充远程 `FCR` 从 `31.0%` 提至 `86.8%` 且恢复时间从 `11.4m` 压至 `42s`、`SunSpec` 寄存器配 5 秒摄像头闪灯识读与 `600V–1000V DC` 高压零触碰锁砍掉 `59.4%` 无效上门派单、以及 `OpenADR 2.0b` 万路尖峰语音邀约配 `SOC >= 20%` 保底锁将响应率从 `14.2%` 提至 `68.4%` 年创效 `$286.0万`）方案**：[中文](./docs/energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.md) | [EN](./docs/energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.en.md)
 643. **高端购物中心 3D 数字人导购屏（`Multimodal Wayfinding Kiosk`）、奢侈品 VIC 私人顾问耳返助手（`Clienteling Copilot`）与机场免税店/离境退税（`Duty-Free & VAT Refund`）实时语音智能体架构选型指南：`<1.2m` 视听唇动门控、稀缺配货防爬锁与 `28秒` 退税核验（`ToF <1.2m` 景深配唇动视觉门控与 `<1.5s` 离场清屏将 `78dB` 中庭路人串音从 `34.0%` 压至 `1.9%`、400+ 重奢品牌 `IPA` 音标词典配 SA 隐形耳返 90s 调货与配货金库物理隔离锁将沙龙转化提 `+42.4%`、以及机场 `AODB >=45m` 登机口闪送截单配 18 语种 `28s` 离境退税单场馆年创效 `$244.0万`）方案**：[中文](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.md) | [EN](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.en.md)
 644. **半导体晶圆厂洁净室（`Semiconductor Fab Cleanroom / SECS-GEM`）、工业自动化产线与高等级数据中心（`Tier-IV Data Center MOP/SOP`）实时语音智能体架构选型指南：无尘服面罩声学增强、晶圆防报废互锁与机电倒闸零跳步护栏（`ISO Class-1` 无尘服骨传导配口罩高频共振峰恢复将 `76dB` 超净间机台与警报码 `WER` 从 `21.8%` 压至 `1.4%`、免摘手套 `SECS/GEM` 秒级推送历史 `OCAP` 将机台 `MTTR` 缩短 `46.2%` 且 `FOUP $250k` 批次与特气吹扫 `100%` 互锁、以及数据中心 `MOP` 零跳步顺序锁配开关柜铭牌视觉与双人声纹会签年创效 `$412.0万`）方案**：[中文](./docs/semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.md) | [EN](./docs/semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.en.md)
+645. **商业地产智慧楼宇（`Smart Building BMS / BACnet`）、电梯五方对讲困人急救（`ASME A17.1 / EN 81-28`）与物业工程报修（`CMMS / Yardi`）实时语音智能体架构选型指南：`<1.2秒` 轿厢误报过滤、爆管总阀秒关与租约责任自动划界（电梯 `CANbus` 配轿厢视觉过滤 `94.2%` 误触假警且真困人 `<1.2s` 接通联动满功率新风将救援从 `42m` 缩至 `14m`、`BACnet` `5秒` 自动闭环 `79.0%` 空调冷热投诉且爆管 `8秒` 关生活水支阀削减 `68.4%` 水损同时物理锁死消防喷淋、以及 `Yardi` 租约责任划界消除 `88%` 维修费拒付每 50 栋大厦年创效 `$216.0万`）方案**：[中文](./docs/commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.md) | [EN](./docs/commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.en.md)
 
 ---
 

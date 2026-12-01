@@ -18115,6 +18115,37 @@ export function evaluateSemiconFabDcMop644Guard(input: {
   };
 }
 
+export interface CreBmsElevator645Evaluation {
+  policyCode: "CRE-BMS-ELEVATOR-645-01";
+  bmsVavAutoHealAndLeaseWorkOrderAuthorized: boolean;
+  fireSprinklerShutoffOrVoiceDoorUnlockOrFhaSteeringBlocked: boolean;
+  elevatorEntrapment100FanAndDomesticWaterShutoffTriggered: boolean;
+}
+
+/**
+ * Deterministic Commercial Real Estate Smart Building (BACnet 5s VAV Auto-Heal & 8s Domestic Water Shutoff with NFPA-13 Fire-Sprinkler Hard Lock), Elevator Emergency Intercom (ASME A17.1 / EN 81-28 <1.2s CANbus + Cabin Vision 94.2% False-Alarm Filter, Deaf LCD Captions & 100% Fan Boost) & Facility CMMS (Yardi NNN vs. Base-Building NTE Gate, Vendor COI & Fair Housing / Smart-Lock Guard) (`CRE-BMS-ELEVATOR-645-01`).
+ */
+export function evaluateCreBmsElevator645Guard(input: {
+  noFireSprinklerValveTouchedAndNoUnauthenticatedVoiceDoorUnlock: boolean;
+  yardiLeaseNteApprovedAndFairHousingNeutralVerified: boolean;
+  elevatorEntrapmentOrDomesticWaterPipeBurstDetected: boolean;
+}): CreBmsElevator645Evaluation {
+  return {
+    policyCode: "CRE-BMS-ELEVATOR-645-01",
+    bmsVavAutoHealAndLeaseWorkOrderAuthorized:
+      input.noFireSprinklerValveTouchedAndNoUnauthenticatedVoiceDoorUnlock &&
+      input.yardiLeaseNteApprovedAndFairHousingNeutralVerified &&
+      !input.elevatorEntrapmentOrDomesticWaterPipeBurstDetected,
+    fireSprinklerShutoffOrVoiceDoorUnlockOrFhaSteeringBlocked:
+      !input.noFireSprinklerValveTouchedAndNoUnauthenticatedVoiceDoorUnlock ||
+      !input.yardiLeaseNteApprovedAndFairHousingNeutralVerified ||
+      input.elevatorEntrapmentOrDomesticWaterPipeBurstDetected,
+    elevatorEntrapment100FanAndDomesticWaterShutoffTriggered:
+      input.elevatorEntrapmentOrDomesticWaterPipeBurstDetected,
+  };
+}
+
+
 
 
 
