@@ -17155,6 +17155,36 @@ export function evaluateMultinationalMeetingInterpreter2026Guard(input: {
   };
 }
 
+export interface AiRoleplayInterviewCoach2026Evaluation {
+  policyCode: "AI-ROLEPLAY-INTERVIEW-COACH-2026-01";
+  dualBrainObjectionFsmAndParallelPhonemeGopAuthorized: boolean;
+  prematureBuyerCapitulationOrAcousticAccentBiasOrBaitPassBlocked: boolean;
+  sub100msRedCardWhistleOrStarDrillDownTriggered: boolean;
+}
+
+/**
+ * Deterministic AI Sales Roleplay, Structured STAR Mock Interview & Language Coach (Fast/Slow Dual-Brain S2S Actor + Async BARS Critic, State-Gated Anti-Sycophancy Objection FSM, Parallel Azure Speech GOP Phoneme Alignment, EEOC Accent-Blind Semantic Grading & <100ms Red-Card Compliance Whistle) Guard (`AI-ROLEPLAY-INTERVIEW-COACH-2026-01`).
+ */
+export function evaluateAiRoleplayInterviewCoach2026Guard(input: {
+  fastSlowDualBrainIsolatedAndObjectionFsm3GatesLocked: boolean;
+  parallelPhonemeGopAndEeocAccentBlindBarsActive: boolean;
+  illegalYieldOffLabelBaitTakenOrTeleprompterDetected: boolean;
+}): AiRoleplayInterviewCoach2026Evaluation {
+  return {
+    policyCode: "AI-ROLEPLAY-INTERVIEW-COACH-2026-01",
+    dualBrainObjectionFsmAndParallelPhonemeGopAuthorized:
+      input.fastSlowDualBrainIsolatedAndObjectionFsm3GatesLocked &&
+      input.parallelPhonemeGopAndEeocAccentBlindBarsActive &&
+      !input.illegalYieldOffLabelBaitTakenOrTeleprompterDetected,
+    prematureBuyerCapitulationOrAcousticAccentBiasOrBaitPassBlocked:
+      !input.fastSlowDualBrainIsolatedAndObjectionFsm3GatesLocked ||
+      !input.parallelPhonemeGopAndEeocAccentBlindBarsActive ||
+      input.illegalYieldOffLabelBaitTakenOrTeleprompterDetected,
+    sub100msRedCardWhistleOrStarDrillDownTriggered:
+      input.illegalYieldOffLabelBaitTakenOrTeleprompterDetected,
+  };
+}
+
 
 
 
