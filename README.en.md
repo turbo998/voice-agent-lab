@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 623 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 623 Guides](#-2-623-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 624 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 624 Guides](#-2-624-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 623 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 624 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (600 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (601 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -697,6 +697,7 @@ flowchart LR
 621. **Microsoft Enterprise Voice AI Stack (`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit`) Selection Guide: `150,000-Min/Mo` Low-Code vs. Pro-Code FinOps Inflection, "Better Together" Hybrid (`310ms` `Foundry PTU` Voice Hot Path + Async `Copilot Studio` `1,400+` Connectors + `<150ms` `D365 CIF v2` Screen-Pop), `$0.116 → $0.049/min` (`+$486.2k/Yr` @ 600k Mins/Mo) & Unified `Microsoft Entra Agent ID` Governance**: [EN](./docs/microsoft-enterprise-voice-stack-copilot-studio-d365-vs-azure-foundry-acs-livekit-selection-faq.en.md) | [中文](./docs/microsoft-enterprise-voice-stack-copilot-studio-d365-vs-azure-foundry-acs-livekit-selection-faq.md)
 622. **Global Cloud Contact Center (`CCaaS`) & Voice AI Platform Comparison (`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect + Nova Sonic` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI`) Selection Guide: `$0.135/Call` Cloud-Native vs. `$1.10/Resolution` Flat Outcome Markup (`-$1.498M/Yr` @ 2M Calls), Brownfield Front-Door `SBC` `68.4%` Deflection + `0ms SIP REFER` Release (`$0` `AudioHook` Tax, `-$819.3k/Yr`) & `140+` Locale `CNV` + `Teams Swarming` (`72h → 4m`)**: [EN](./docs/global-cloud-ccaas-platform-d365-amazon-connect-genesys-nice-sierra-tco-selection-faq.en.md) | [中文](./docs/global-cloud-ccaas-platform-d365-amazon-connect-genesys-nice-sierra-tco-selection-faq.md)
 623. **Enterprise Voice-Native RAG (`Azure AI Search / Qdrant / Pinecone`) Selection Guide: `T-300ms` Speculative Partial-ASR Prefetch (`1,850ms → 85ms` Net Lag), 3-Way Phonetic `RRF` (`64.0% → 98.2%` Homophone Recall), Pre-Compiled `<=35-Word` Spoken Cards (`-88.4%` RAG Tokens) & Hard Bitemporal + `<0.78` Abstention Gate (`+$298.0k/10k Hrs`)**: [EN](./docs/enterprise-voice-rag-speculative-prefetch-phonetic-rrf-35-word-spoken-card-selection-faq.en.md) | [中文](./docs/enterprise-voice-rag-speculative-prefetch-phonetic-rrf-35-word-spoken-card-selection-faq.md)
+624. **Enterprise Voice AI FinOps & Capacity Planning (`Azure PTU` vs. `PayGo` Spillover + 3-Turn Audio Compaction + `72%` SLM Tiering + `18s` Zombie Breaker) Selection Guide: 3-Turn Rolling Audio Compaction (`-63.8%` Token Burn) + `94.6%` Prefix Cache Pinning, Daytime `P65` Base `PTU` + `>=92%` `<5ms` `PayGo` Spillover (`88.4%` 24h PTU Util, `0.00%` `429` Drops) & `72%` SLM Offload + `18s` Zombie Breaker (`$0.145 → $0.039/min`, `+$1.06M/10M Mins`)**: [EN](./docs/enterprise-voice-finops-azure-ptu-paygo-spillover-audio-compaction-slm-routing-selection-faq.en.md) | [中文](./docs/enterprise-voice-finops-azure-ptu-paygo-spillover-audio-compaction-slm-routing-selection-faq.md)
 
 ---
 

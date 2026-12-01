@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg624" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0f2338"/>
+      <stop offset="100%" stop-color="#081222"/>
+    </linearGradient>
+    <linearGradient id="accent624" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg624)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent624)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Enterprise Voice AI FinOps: Azure PTU + PayGo Spillover, 3-Turn Audio Compaction &amp; 72% SLM Tiering
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業實時語音成本精算與容量規劃：P65 PTU 基荷 + &gt;=92% PayGo 0ms 溢流 + 3輪音頻蒸餾 + 72% 小模型卸載 ($0.145 → $0.039/min)
+  </text>
+
+  <!-- Pillar 1: 3-Turn Rolling Audio Compaction & Prefix Cache -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="220" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. 3-Turn Audio Compaction (-63.8% Token Burn)
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    The O(N²) Long-Call Audio Token Bomb
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Raw S2S audio tokens cost 10x–15x more than text tokens
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Re-sending 15 prior turns of raw audio on Turn 16 causes
+  </text>
+  <text x="76" y="248" fill="#fca5a5" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+      quadratic O(N²) cost explosion ($0.145/min)!
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Rolling 3-Turn Audio-to-Text Compaction
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Retains raw audio only for the latest 3 turns (prosody intact)
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Distills turns &lt;= N-3 into compact text + JSON slots
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Pins static prompt prefix for 94.6% KV-Cache Hit Rate!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Linearized Long-Call Unit Economics
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Flattens 12-minute call token growth from O(N²) to O(1)
+  </text>
+  <text x="76" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Slashes Cumulative Audio Token Burn by 63.8%!
+  </text>
+
+  <!-- Pillar 2: Daytime P65 PTU Base + >=92% 0ms PayGo Spillover -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. P65 PTU Base + &gt;=92% PayGo 0ms Spillover
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Sizing PTU for 100% Peak Wastes 48% Budget
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Voice traffic peaks at 10 AM &amp; 2 PM, then drops 85% at night
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pure PayGo suffers HTTP 429 drops; 100% Peak PTU sits idle
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Reserve PTU at Daytime P65 Base Load (Optimal Sweet Spot)
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    APIM &gt;=92% Spillover + Nighttime Batch QA Fill
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Azure APIM spills bursts &gt;=92% PTU utilization to PayGo in 0ms
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Off-peak (22:00–07:00) runs Post-Call QA &amp; Roleplay evals
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Achieves 88.4% 24h PTU Utilization &amp; 0.00% 429 Drops!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Guaranteed P99 TTFT Latency Under Surge
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Locks P99 TTFT at &lt;=280ms on base PTU capacity
+  </text>
+  <text x="456" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Saves 44.2% vs. Over-Provisioned Peak PTU Reservations
+  </text>
+
+  <!-- Pillar 3: 72% SLM Turn Routing & 18s Zombie Call Breaker -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#78350f"/>
+  <text x="980" y="135" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. 72% SLM Routing &amp; 18s Zombie Call Breaker
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    72% Turn Offload to Tier-1 SLM / Realtime-Mini
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Greetings, date/address collection &amp; FAQ cards don't need
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      a flagship frontier LLM! Route 72% of turns to SLM/Mini
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Escalates to Frontier LLM only on complex multi-tool turns
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    18s Pocket-Dial / TV-Noise Zombie Call Breaker
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 4.8% of inbound calls are pocket dials or unmuted background TV
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Unchecked S2S sessions burn $4.50 chatting with TV noise!
+  </text>
+  <text x="836" y="372" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 18s semantic non-speech detector hangs up cleanly + sends SMS
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    10,000,000-Minute Full-Stack FinOps ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Cuts blended voice cost: $0.145/min → $0.039/min (-73.1%)
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Savings: +$1,060,000 / 10M Call Minutes
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Voice FinOps Golden Rule: Compact Audio After 3 Turns, Size PTU at P65 + PayGo Spillover, and Offload 72% Turns to SLM!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combining 3-turn audio-to-text compaction (94.6% prefix cache), P65 PTU + 92% PayGo spillover (88.4% 24h utilization), 72% SLM routing,
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and an 18s zombie-call breaker drives full-stack voice unit cost down from $0.145/min to $0.039/min (+$1.06M saved per 10M mins).
+  </text>
+</svg>

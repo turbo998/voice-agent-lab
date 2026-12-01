@@ -17485,6 +17485,37 @@ export function evaluateVoiceNativeRagPhonetic2026Guard(input: {
   };
 }
 
+export interface VoiceFinopsPtuCompaction2026Evaluation {
+  policyCode: "VOICE-FINOPS-PTU-COMPACTION-2026-01";
+  rolling3TurnAudioCompactionAndP65PtuAuthorized: boolean;
+  quadraticRawAudioExplosionOrPeakPtuWasteBlocked: boolean;
+  apim92PctPayGoSpilloverOr18sZombieBreakerTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice AI FinOps & Capacity Planning (3-Turn Rolling Audio-to-Text Compaction -63.8% Tokens + 94.6% Prefix Cache, Daytime P65 Base PTU + >=92% 0ms PayGo Spillover 88.4% 24h Util, 72% SLM Turn Tiering & 18s Semantic Zombie-Call Breaker) Guard (`VOICE-FINOPS-PTU-COMPACTION-2026-01`).
+ */
+export function evaluateVoiceFinopsPtuCompaction2026Guard(input: {
+  rolling3TurnAudioCompactionAnd94PctPrefixCacheActive: boolean;
+  daytimeP65PtuBaseAnd72PctSlmRoutingVerified: boolean;
+  ptuUtilizationAtOrAbove92PctOr18sZombieCallDetected: boolean;
+}): VoiceFinopsPtuCompaction2026Evaluation {
+  return {
+    policyCode: "VOICE-FINOPS-PTU-COMPACTION-2026-01",
+    rolling3TurnAudioCompactionAndP65PtuAuthorized:
+      input.rolling3TurnAudioCompactionAnd94PctPrefixCacheActive &&
+      input.daytimeP65PtuBaseAnd72PctSlmRoutingVerified &&
+      !input.ptuUtilizationAtOrAbove92PctOr18sZombieCallDetected,
+    quadraticRawAudioExplosionOrPeakPtuWasteBlocked:
+      !input.rolling3TurnAudioCompactionAnd94PctPrefixCacheActive ||
+      !input.daytimeP65PtuBaseAnd72PctSlmRoutingVerified ||
+      input.ptuUtilizationAtOrAbove92PctOr18sZombieCallDetected,
+    apim92PctPayGoSpilloverOr18sZombieBreakerTriggered:
+      input.ptuUtilizationAtOrAbove92PctOr18sZombieCallDetected,
+  };
+}
+
+
 
 
 
