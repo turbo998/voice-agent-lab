@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg633" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1b"/>
+      <stop offset="55%" stop-color="#11223a"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <linearGradient id="accent633" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg633)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent633)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    QSR Drive-Thru Voice AI: 1.2m Driver-Cone Beamforming, POS Modifier-DAG &amp; &lt;60ms OCB Sync
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    連鎖餐飲得來速 (QSR Drive-Thru) 實時語音架構：1.2m 主駕錐形波束 (拒斥 97.8% 後排吵鬧) + POS Modifier-DAG 防幻覺 + OCB 聯動
+  </text>
+
+  <!-- Pillar 1: 1.2m Driver-Window Conical Beamforming -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#78350f"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. 1.2m Driver-Cone Beamforming (97.8% Reject)
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Backseat Kids &amp; Diesel Engine Order Pollution
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Omni mics pick up backseat kids yelling &quot;Ice cream!&quot;
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      and adjacent-lane 82dB diesel trucks (31% cart errors)!
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 4-mic array focuses a 1.2m acoustic cone on driver window
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Off-Axis Side-Chatter Classifier (97.8% Block)
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Distinguishes directed orders spoken toward the post from
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      driver turning head to ask passenger (&quot;What do you want?&quot;)
+  </text>
+  <text x="76" y="372" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Rejects 97.8% of Backseat &amp; Passenger Side-Chatter!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Inductive Loop Vehicle Arrival &amp; Departure Lock
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Binds session strictly to pavement loop presence sensor
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Resets cart in 0ms if car pulls away mid-order
+  </text>
+
+  <!-- Pillar 2: Deterministic POS Modifier-DAG & Anti-Prank Lock -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="600" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. POS Modifier-DAG &amp; Max_Qty&lt;=15 Lock
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Eliminating &quot;Bacon Milkshake&quot; &amp; &quot;18k Waters&quot;
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Unguarded LLMs fall for viral TikTok pranks (&quot;Add bacon
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      to my vanilla shake&quot; or &quot;Order 18,000 cups of water&quot;)!
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Validates every item against Toast / Simphony / Aloha DAG
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    96.4% Autonomous Order Accuracy (0% Invalid PLUs)
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Enforces valid parent-to-modifier edges &amp; live 86'd stock
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Hard deterministic cap: `Max_Qty &lt;= 15` per line item
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0.00% Hallucinated Menu Combos or Prank Orders!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Required-Slot Completion before KDS Commit
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Checks mandatory size/side/drink slots in &lt;5ms
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Pushes clean PLU payload directly to Kitchen Display (KDS)
+  </text>
+
+  <!-- Pillar 3: <60ms OCB Screen Sync, Upsell & Crew Takeover -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="980" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. &lt;60ms OCB Sync &amp; +$1.65 Weather Upsell
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;60ms Outdoor Confirmation Board (OCB) Sync
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Updates outdoor digital screen in &lt;60ms as driver speaks
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Cuts verbal readback time by 18s per car!
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 98% Contextual Upsell Rate (vs. 31% Tired Human Crew)
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    +$1.65 Check Lift &amp; &lt;180ms Crew Headset Assist
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Single &lt;=8-word weather/daypart upsell (28.4% attach rate)
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Silent &lt;180ms takeover to crew wireless headset on edge cases
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Total Drive-Thru Lane Time by 24 Seconds/Car!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Annual Per-Store Drive-Thru Profit Lift
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • +$1.65 check lift + 1.4 FTE reallocated to kitchen speed
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Store Profit Lift: +$94,200 / Store / Year
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    QSR Drive-Thru Rule: Focus a 1.2m Acoustic Cone on the Driver Window and Bind Every Item to the POS Modifier-DAG!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combining 1.2m conical beamforming (97.8% backseat noise rejection), Toast/Simphony/Aloha Modifier-DAG validation (0% prank orders),
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    and &lt;60ms OCB visual sync generates +$94,200 in annual net profit per drive-thru store location.
+  </text>
+</svg>

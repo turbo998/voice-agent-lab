@@ -17755,6 +17755,37 @@ export function evaluateIndustrialBoneConductionLoto632Guard(input: {
   };
 }
 
+export interface QsrDriveThruModifierDag633Evaluation {
+  policyCode: "QSR-DRIVE-THRU-MODIFIER-DAG-633-01";
+  driverConeBeamformingAndPosModifierDagAuthorized: boolean;
+  invalidModifierEdgeOrPrankQtyOrBackseatChatterBlocked: boolean;
+  sub60msOcbVisualSyncOr180msCrewHeadsetAssistTriggered: boolean;
+}
+
+/**
+ * Deterministic QSR Drive-Thru & In-Store Voice AI (1.2m Driver-Window Conical Beamforming + 4-8kHz Head-Shadow Side-Chatter Filter 97.8% Block, Deterministic POS Modifier-DAG + Max_Qty<=15 Anti-Prank Lock & <60ms OCB Screen Sync + <180ms Crew Headset Assist) Guard (`QSR-DRIVE-THRU-MODIFIER-DAG-633-01`).
+ */
+export function evaluateQsrDriveThruModifierDag633Guard(input: {
+  driverConeBeamformingAndInductiveLoopActive: boolean;
+  posModifierDagEdgeValidAndMaxQtyUnder15Verified: boolean;
+  ocbVisualSyncOrCrewHeadsetTakeoverRequired: boolean;
+}): QsrDriveThruModifierDag633Evaluation {
+  return {
+    policyCode: "QSR-DRIVE-THRU-MODIFIER-DAG-633-01",
+    driverConeBeamformingAndPosModifierDagAuthorized:
+      input.driverConeBeamformingAndInductiveLoopActive &&
+      input.posModifierDagEdgeValidAndMaxQtyUnder15Verified &&
+      !input.ocbVisualSyncOrCrewHeadsetTakeoverRequired,
+    invalidModifierEdgeOrPrankQtyOrBackseatChatterBlocked:
+      !input.driverConeBeamformingAndInductiveLoopActive ||
+      !input.posModifierDagEdgeValidAndMaxQtyUnder15Verified ||
+      input.ocbVisualSyncOrCrewHeadsetTakeoverRequired,
+    sub60msOcbVisualSyncOr180msCrewHeadsetAssistTriggered:
+      input.ocbVisualSyncOrCrewHeadsetTakeoverRequired,
+  };
+}
+
+
 
 
 

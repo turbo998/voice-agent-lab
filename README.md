@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 632 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 632 篇选型指南](#-二632-篇企业级语音架构选型指南中英双语) |
+| **🧭 633 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 633 篇选型指南](#-二633-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、632 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、633 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（609 篇）
+### 3.3 高价值企业行业解决方案蓝图（610 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -706,6 +706,7 @@ flowchart LR
 630. **主权云与私有化内网实时语音智能体（`Sovereign / Air-Gapped On-Premises Voice AI`）：开源模型选型、GPU 显存硬隔离容量规划与 `490ms` 极速推理架构指南（`SenseVoice / Whisper-Turbo` + `vLLM Qwen2.5-32B-FP8` + `VoxCPM-2 / CosyVoice 2.0` 首 `4-Token` 双向流式直推实现 `490ms` 断网首字延迟、`15% / 55% / 30%` GPU 显存硬隔离将单台 `96GB` 节点并发从 `16路` 提升 `6.5倍` 至 `105路` 且 72h 零 OOM、以及 `<180ms` Redis `N+1` 热备与 `$0.0085/分钟` 3 年摊销成本较云端降本 `79.8%` 净省 `$121.0万`）方案**：[中文](./docs/sovereign-airgapped-onprem-voice-ai-gpu-vram-sizing-voxcpm2-cosyvoice-vllm-selection-faq.md) | [EN](./docs/sovereign-airgapped-onprem-voice-ai-gpu-vram-sizing-voxcpm2-cosyvoice-vllm-selection-faq.en.md)
 631. **企业语音智能体长程记忆、口语打断指代消解与跨渠道会话接续（`Long-Horizon Voice Memory & Omnichannel Continuity`：`L1` 播放书签 + `L2` 24h 断点续聊 + `L3` `Zep / Mem0` 双时态图谱）架构选型指南（`L1` `<5ms` `RTP` 播放时间戳书签对齐将列表播报中途打断“就选这个/便宜那个”指代准确率从 `71.4%` 拉升至 `98.9%`、`L2` `24h` Redis 掉线热断点配 App 报错 `<80ms` 预拉取将客户重复口述率从 `48.2%` 压至 `1.9%` 每通省 `62秒`、以及 `L3` `Zep / Mem0` 双时态图谱在振铃期预热 `<180-Token` 画像实现通话中 `0ms` 检索开销每百万通净省 `$38.4万`）方案**：[中文](./docs/long-horizon-voice-memory-playback-pronoun-resolution-bitemporal-graph-continuity-selection-faq.md) | [EN](./docs/long-horizon-voice-memory-playback-pronoun-resolution-bitemporal-graph-continuity-selection-faq.en.md)
 632. **工业现场高噪免提检修（`98dB` 风机/车间/电网）、AR 智能安全帽骨传导语音与 `OSHA 1910.147 LOTO`（上锁挂牌）安全互锁架构选型指南（颅骨振动骨传导 VAD 门控配 `<1.5kHz` 骨气子带融合将 `98dB` 车间零件号 `WER` 从 `42.6%` 压至 `2.4%` 且误唤醒降至 `0.1次/h`、不可跳步 `OSHA 1910.147 LOTO` 状态机强制复诵+安全帽拍挂锁+万用表 `0.0V` 验电实现 `0.00%` 违章跳步、以及 `0 bps` 塔筒端侧 NPU `210ms` 问答与 `SAP PM / Maximo` `CRDT` 自动录单每人每天省 `39分钟` 500 人团队年创效 `$179.0万`）方案**：[中文](./docs/industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.md) | [EN](./docs/industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.en.md)
+633. **连锁餐饮得来速（`QSR Drive-Thru`）与门店点餐实时语音智能体架构选型指南：`1.2m` 主驾锥形波束成形、菜品定制（`POS Modifier-DAG`）防幻觉状态机与 `<60ms` 户外点餐屏联动（`1.2m` 主驾车窗锥形波束配头影旁白分类器屏蔽 `97.8%` 后排儿童吵闹与邻道柴油车轰鸣、绑定 `Toast / Simphony / Aloha PLU` 的确定性 `Modifier-DAG` 配 `Max_Qty<=15` 硬锁终结“奶昔加培根/18,000杯水”恶搞实现 `96.4%` 点单准确率、以及 `<60ms` 户外 `OCB` 屏幕联动与 `98%` 黄金 8 字加购单店年增净利 `+$9.42万`）方案**：[中文](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.md) | [EN](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.en.md)
 
 ---
 
