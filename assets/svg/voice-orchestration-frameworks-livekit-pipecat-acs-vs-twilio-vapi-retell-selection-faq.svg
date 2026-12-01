@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg610" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="55%" stop-color="#10203a"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="accent610" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg610)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent610)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Voice Orchestration Frameworks: LiveKit Agents vs. Pipecat vs. Azure ACS vs. Twilio / Vapi / Retell
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    實時語音開發與編排框架橫評：自建開源編排 (LiveKit / Pipecat / ACS) vs 全託管商業平台 (Vapi / Retell / Twilio) 10萬分鐘拐點
+  </text>
+
+  <!-- Pillar 1: Open-Source Self-Hosted (LiveKit Agents & Pipecat) -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="220" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. Open-Source: LiveKit Agents vs. Pipecat
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    LiveKit Agents (WebRTC SFU + Stateful Workers)
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Best for mobile/web WebRTC rooms, video &amp; screen share
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Native semantic turn detector &amp; SIP Trunk gateway
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Zero per-minute wrapper markup ($0.004/min infra floor)
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Pipecat (Frame-Level Multi-Vendor DAG Pipeline)
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Best for custom audio-frame DSP, PAD &amp; 40+ AI plugins
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Mix Deepgram/Azure STT + any LLM + Cartesia/ElevenLabs
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Private VPC deployment eliminates 120ms webhook hairpin
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475559" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    K8s Stateful Drain Requirement (`preStop 1800s`)
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Must set terminationGracePeriodSeconds &gt;= 1800s
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Prevents CI/CD rolling deploys from dropping active calls
+  </text>
+
+  <!-- Pillar 2: Cloud-Native CPaaS (Azure ACS vs. Twilio Voice) -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Cloud CPaaS: Azure ACS vs. Twilio ConversationRelay
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Azure ACS Call Automation + Voice Live
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Co-located on Azure backbone with AI Foundry &amp; Speech
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Direct Teams Phone &amp; SBC Direct Routing integration
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Covered under single Microsoft Enterprise HIPAA / BAA
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Twilio Voice Media Streams / ConversationRelay
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • 180+ country PSTN DIDs, STIR/SHAKEN &amp; Elastic SIP
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Offloads WebSocket STT/TTS framing to Twilio edge
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Watch out for stacked per-minute add-on fees at scale!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Enterprise Private Link &amp; Data Sovereignty
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Regulated BFSI/Gov requires Private VNet tool execution
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Zero public-internet exposure of core ERP/CRM endpoints
+  </text>
+
+  <!-- Pillar 3: Managed Commercial Wrappers (Vapi / Retell AI) & 100k-Min Inflection -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#451a03"/>
+  <text x="980" y="135" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. Managed Wrappers (Vapi / Retell) &amp; TCO Curve
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Retell AI / Vapi / Bland AI (Day-1 Velocity)
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Launch PoC in 48 hours with built-in dashboard &amp; replays
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Charges $0.05 - $0.07/min platform orchestration tax
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • All-in cost: $0.115 - $0.135/min ($1,190 / 10k mins)
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    The 100,000-Minute/Month FinOps Inflection Point
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Below 100k mins/mo: Wrapper saves $15k/mo DevOps salary
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Above 100k mins/mo: Self-hosted LiveKit/Pipecat + ACS
+  </text>
+  <text x="836" y="372" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Drops all-in cost from $0.119/min to $0.045/min (-62.2%)
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    500,000-Minute/Month Annual Savings
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Eliminating $0.06/min wrapper markup + 120ms webhook hop
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Savings: +$444,000 / Yr at 500k Mins/Mo
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Selection Rule: Prototype on Retell/Vapi (&lt;100k mins/mo); graduate to LiveKit/Pipecat + Azure ACS above 100k mins/mo or in regulated VPCs!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Choose LiveKit Agents for WebRTC multimodal rooms, Pipecat for frame-level multi-model DSP, and Azure ACS for Teams/Foundry co-location
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    to cut per-10k-minute cost from $1,190 to $450 (-62.2%) and eliminate 120ms public webhook round-trips.
+  </text>
+</svg>

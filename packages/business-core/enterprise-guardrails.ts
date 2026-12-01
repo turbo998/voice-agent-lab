@@ -17065,6 +17065,36 @@ export function evaluateVoiceOrchestrationStatePlane2026Guard(input: {
   };
 }
 
+export interface VoiceFrameworkSelectionTco2026Evaluation {
+  policyCode: "VOICE-FRAMEWORK-SELECTION-TCO-2026-01";
+  privateVnetLiveKitPipecatAcsAnd1800sDrainAuthorized: boolean;
+  publicWebhookHairpinOrWrapperMarkupOr30sSigkillDropBlocked: boolean;
+  sub100kPoCManagedWrapperOrSelfHostedGraduationTriggered: boolean;
+}
+
+/**
+ * Deterministic Real-Time Voice Orchestration Framework Selection (LiveKit Agents vs. Pipecat vs. Azure ACS vs. Twilio/Vapi/Retell 100k-Min TCO Inflection, Private VNet Zero-Hairpin Tool Execution & K8s preStop=1800s Stateful Drain) Guard (`VOICE-FRAMEWORK-SELECTION-TCO-2026-01`).
+ */
+export function evaluateVoiceFrameworkSelectionTco2026Guard(input: {
+  privateVnetZeroWebhookHairpinAndZeroWrapperTaxActive: boolean;
+  k8sPreStop1800sStatefulCallDrainConfigured: boolean;
+  volumeOver100kMinsOrRegulatedVpcRequiresSelfHosted: boolean;
+}): VoiceFrameworkSelectionTco2026Evaluation {
+  return {
+    policyCode: "VOICE-FRAMEWORK-SELECTION-TCO-2026-01",
+    privateVnetLiveKitPipecatAcsAnd1800sDrainAuthorized:
+      input.privateVnetZeroWebhookHairpinAndZeroWrapperTaxActive &&
+      input.k8sPreStop1800sStatefulCallDrainConfigured &&
+      !input.volumeOver100kMinsOrRegulatedVpcRequiresSelfHosted,
+    publicWebhookHairpinOrWrapperMarkupOr30sSigkillDropBlocked:
+      !input.privateVnetZeroWebhookHairpinAndZeroWrapperTaxActive ||
+      !input.k8sPreStop1800sStatefulCallDrainConfigured ||
+      input.volumeOver100kMinsOrRegulatedVpcRequiresSelfHosted,
+    sub100kPoCManagedWrapperOrSelfHostedGraduationTriggered:
+      input.volumeOver100kMinsOrRegulatedVpcRequiresSelfHosted,
+  };
+}
+
 
 
 

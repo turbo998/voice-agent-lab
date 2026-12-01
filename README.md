@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 609 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 609 篇选型指南](#-二609-篇企业级语音架构选型指南中英双语) |
+| **🧭 610 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 610 篇选型指南](#-二610-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、609 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、610 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（586 篇）
+### 3.3 高价值企业行业解决方案蓝图（587 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -683,6 +683,7 @@ flowchart LR
 607. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Hybrid Dual-Track`）企业选型指南（75% 开放共情轮走 `310ms` 原生 S2S 快轨 + 25% 利率报价/药量/双录条款 `<15ms` 切换共享同一品牌 `CNV` 音色的锁定 `SSML` 稳轨将合规一次合格率从 `64.0%` 提至 `99.8%`、3 轮滑动音频转文本蒸馏配 `94.6%` 前缀缓存将每万分钟成本从 `$1,480` 压至 `$535` 降本 `63.8%`、以及级联轨 `T-300ms` 投机 RAG + 首逗号微切片压缩延迟至 `680ms` 在百万分钟/月规模下年省 `$162.9万`）方案**：[中文](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.md) | [EN](./docs/native-s2s-gpt-realtime-gemini-live-vs-cascaded-stt-llm-tts-hybrid-control-plane-selection-faq.en.md)
 608. **智能联络中心升级全栈架构指南（`Contact Center Copilot`）：AI 首线接待分流 + 复杂问题带上下文无缝转人工（`Warm Handoff`）+ 坐席实时话术推荐与 `3秒` 自动小结选型对比（振铃期 `<100ms` 订单预判 + 两阶段幂等写库实现 `68.4%` 首线自助闭环（`$6.80 → $0.24/通`）、带内 `36-Byte UUID` + 带外 `<150ms` Redis 弹屏锁定 `kyc_verified=true` 配 `6秒` 私密耳语与 `0ms` 释放 AI 计费腿实现 `0.00%` 重复盘问每通省 `78秒 AHT`、以及 `Ch0/Ch1` 双声道 `<320ms` `<=25字` 话术微卡片 + `3秒` 口头承诺对账小结每 10 万通净省 `$42.68万`）方案**：[中文](./docs/contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.md) | [EN](./docs/contact-center-copilot-first-line-triage-warm-handoff-agent-assist-auto-acw-selection-faq.en.md)
 609. **端到端实时语音应用架构设计指南：多渠道接入 → 全双工打断（`Barge-In`）、慢速 API/RAG 异步播报安抚话术与多智能体转接（`Multi-Agent Handoff`）→ 业务集成与合规录音质检（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.1%` + 已播毫秒截断与单调递增 `Turn_Epoch_ID` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 零承诺异步安抚话术“请稍等我帮您查一下”砍掉 `79.6%` 慢接口死寂挂机、以及 50+ 工具拆解为 `<=6` 工具专家子智能体配 `42ms` 同音色交接将调用准确率从 `61.0%` 提至 `98.4%` 每万小时净省 `$31.64万`）方案**：[中文](./docs/end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md) | [EN](./docs/end-to-end-voice-orchestration-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md)
+610. **实时语音开发与编排框架选型对比指南：`LiveKit Agents` vs. `Pipecat` vs. `Azure Communication Services (ACS)` vs. `Twilio Voice / Vapi / Retell AI`（确立月通话 `100,000 分钟` 从 `$1,190/万分钟` 全托管套壳平台迁向 `$450/万分钟` 开源/云原生自建的 FinOps 拐点在 50 万分钟/月下年省 `$44.4万`、明确多模态音视频同房选 `LiveKit` vs 帧级声学 DSP 与多模型混搭选 `Pipecat` vs 微软同机房与 `Teams Phone` 直连选 `Azure ACS`、私有 VNet 内网直调省去 `120ms` 公网 Webhook 折返、以及 K8s `preStop=1800s` 有状态排空实现滚动发版 `0.00%` 掉线）方案**：[中文](./docs/voice-orchestration-frameworks-livekit-pipecat-acs-vs-twilio-vapi-retell-selection-faq.md) | [EN](./docs/voice-orchestration-frameworks-livekit-pipecat-acs-vs-twilio-vapi-retell-selection-faq.en.md)
 
 ---
 
