@@ -17425,6 +17425,36 @@ export function evaluateMicrosoftVoiceStackHybrid2026Guard(input: {
   };
 }
 
+export interface GlobalCcaasVoicePlatform2026Evaluation {
+  policyCode: "GLOBAL-CCAAS-VOICE-PLATFORM-2026-01";
+  frontDoorSbcDeflectionAndCloudNative0135CallAuthorized: boolean;
+  flatOutcomeMarkupOnRoutineWismoOrFullAudioHookTaxBlocked: boolean;
+  sipRefer0msReleaseAndTeamsSwarm4mEscalationTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Cloud CCaaS & Voice AI Platform Selection (Dynamics 365 + Azure Voice Live $0.135/Call vs. $1.10 Flat Outcome Markup, Brownfield Genesys/NICE Front-Door SBC 68.4% Deflection with 0ms SIP REFER Release, 72h No-Repeat True-Resolution Audit & Native Teams Swarming) Guard (`GLOBAL-CCAAS-VOICE-PLATFORM-2026-01`).
+ */
+export function evaluateGlobalCcaasVoicePlatform2026Guard(input: {
+  frontDoorSbcDeflectionZeroAudioHookTaxAnd0135CallActive: boolean;
+  noRepeat72hTrueResolutionAuditVerified: boolean;
+  complexTier3EscalationRequires0msSipReferAndTeamsSwarm: boolean;
+}): GlobalCcaasVoicePlatform2026Evaluation {
+  return {
+    policyCode: "GLOBAL-CCAAS-VOICE-PLATFORM-2026-01",
+    frontDoorSbcDeflectionAndCloudNative0135CallAuthorized:
+      input.frontDoorSbcDeflectionZeroAudioHookTaxAnd0135CallActive &&
+      input.noRepeat72hTrueResolutionAuditVerified &&
+      !input.complexTier3EscalationRequires0msSipReferAndTeamsSwarm,
+    flatOutcomeMarkupOnRoutineWismoOrFullAudioHookTaxBlocked:
+      !input.frontDoorSbcDeflectionZeroAudioHookTaxAnd0135CallActive ||
+      !input.noRepeat72hTrueResolutionAuditVerified ||
+      input.complexTier3EscalationRequires0msSipReferAndTeamsSwarm,
+    sipRefer0msReleaseAndTeamsSwarm4mEscalationTriggered:
+      input.complexTier3EscalationRequires0msSipReferAndTeamsSwarm,
+  };
+}
+
 
 
 

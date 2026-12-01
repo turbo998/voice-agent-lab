@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 621 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 621 篇选型指南](#-二621-篇企业级语音架构选型指南中英双语) |
+| **🧭 622 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 622 篇选型指南](#-二622-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、621 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、622 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（598 篇）
+### 3.3 高价值企业行业解决方案蓝图（599 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -695,6 +695,7 @@ flowchart LR
 619. **企业实时语音业务系统安全集成（`CRM / ERP` 两阶段幂等事务）与合规录音质检（`SIPREC + PCI-DSS v4.0 + 100% 自动对账 QA`）架构选型指南（工具 Schema 物理剥离 `user_id` 强制注入服务端 `Session-JWT` + `Prepare → 语音复诵 → Commit` 两阶段幂等写库实现 `0.00%` 口述 `IDOR` 越权与重复扣款、边缘 `DTMF` 剥离与落盘前 `8秒` 内存环形缓冲抹除口述卡号达成 `100% PCI SAQ-A` 豁免、以及挂机 `30秒` 自动比对口头承诺 vs CRM 数据库记录将质检覆盖率从 `2%` 提至 `100%`（`$0.004/通`）每万小时净省 `$36.22万`）方案**：[中文](./docs/enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.md) | [EN](./docs/enterprise-voice-crm-erp-two-phase-saga-siprec-pci-dss-v4-automated-qa-selection-faq.en.md)
 620. **多渠道实时语音接入架构选型指南：浏览器/移动端 App（`UDP WebRTC + Opus 48kHz + 15s 弱网续接`）vs. 传统电话网（`PSTN / SIP Trunk`）vs. 裸 `WebSocket` 对比（客户端最后 1 公里采用 `UDP WebRTC` + 硬件级 `AEC` 抗 `25%` 无线丢包并消除免提外放回声自激、电梯 `Wi-Fi ↔ 5G` 切网 `15秒` 会话保活将掉线重拨率从 `19.0%` 压至 `0.3%`、App 登录态 `Session-JWT` 透传每通直接省去 `45秒` 口头核身、以及零携号转网 `SBC` 单次转码与 `<50ms` Fail-Open 逃生每万小时净省 `$28.42万`）方案**：[中文](./docs/multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.md) | [EN](./docs/multichannel-voice-ingress-webrtc-opus-mobile-sdk-pstn-sip-sbc-gateway-selection-faq.en.md)
 621. **微软企业级实时语音 AI 全栈选型对比指南：`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit`（确立月通话 `150,000 分钟` 低代码 Credit 计费向 `Azure PTU` 专业代码热路径迁移的 FinOps 拐点、“Foundry `310ms` 语音热路径 + 异步复用 `Copilot Studio` 1,400+ 企业连接器 + `D365 CIF v2` `<150ms` 零复述弹屏”强强联合架构在 60 万分钟/月下将单价从 `$0.116/min` 压至 `$0.049/min` 年省 `$48.62万`、以及统一 `Microsoft Entra Agent ID` 与 `Purview` 治理）方案**：[中文](./docs/microsoft-enterprise-voice-stack-copilot-studio-d365-vs-azure-foundry-acs-livekit-selection-faq.md) | [EN](./docs/microsoft-enterprise-voice-stack-copilot-studio-d365-vs-azure-foundry-acs-livekit-selection-faq.en.md)
+622. **全球主流云联络中心（`CCaaS`）与 AI 语音平台选型对比指南：`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect (Nova Sonic)` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI`（拆解 `$1.10/单` 按结果收费在占 80% 简单查单电话上高达 8.1 倍的黑盒溢价并切回 `$0.135/通` 透明云原生底座在年 200 万通下净省 `$149.8万`、存量 `Genesys/NICE` 前置企业 SBC 拦截 `68.4%` 话务配 `0ms SIP REFER` 释放免除 `$81.93万/年` `AudioHook` 过路税、以及 `140+` 语种定制 `CNV` 与 `D365 + Teams Swarming` 将二线专家协同从 `72h` 压至 `4m`）方案**：[中文](./docs/global-cloud-ccaas-platform-d365-amazon-connect-genesys-nice-sierra-tco-selection-faq.md) | [EN](./docs/global-cloud-ccaas-platform-d365-amazon-connect-genesys-nice-sierra-tco-selection-faq.en.md)
 
 ---
 
