@@ -17815,6 +17815,37 @@ export function evaluateAccessibleElderlyStutterWcag634Guard(input: {
   };
 }
 
+export interface ItServiceDeskMfaIntune635Evaluation {
+  policyCode: "IT-SERVICE-DESK-MFA-INTUNE-635-01";
+  entraVerifiedIdFaceCheckAndSignedIntuneHealAuthorized: boolean;
+  verbalKbaMfaResetOrTier0AdminOrSpokenBitlockerBlocked: boolean;
+  ephemeralTeamsBitlockerCardOr12sP1StormDeflectTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise IT Service Desk & HR Voice AI (Zero-Verbal-KBA Anti-Scattered-Spider MFA Gate with Entra Verified ID 3D FaceCheck + Tier-0 Admin Block, Ring-Time <90ms Intune/Nexthink Prefetch + SHA-256 Signed 58s Auto-Heal & Ephemeral Teams BitLocker Card + 12s P1 Storm Deflector) Guard (`IT-SERVICE-DESK-MFA-INTUNE-635-01`).
+ */
+export function evaluateItServiceDeskMfaIntune635Guard(input: {
+  entraVerifiedIdFaceCheckOrManagerVideoAndNotTier0Admin: boolean;
+  ringTime90msIntunePrefetchAndSha256SignedRunbookVerified: boolean;
+  bitlockerRecoveryOrActiveP1OutageStormDetected: boolean;
+}): ItServiceDeskMfaIntune635Evaluation {
+  return {
+    policyCode: "IT-SERVICE-DESK-MFA-INTUNE-635-01",
+    entraVerifiedIdFaceCheckAndSignedIntuneHealAuthorized:
+      input.entraVerifiedIdFaceCheckOrManagerVideoAndNotTier0Admin &&
+      input.ringTime90msIntunePrefetchAndSha256SignedRunbookVerified &&
+      !input.bitlockerRecoveryOrActiveP1OutageStormDetected,
+    verbalKbaMfaResetOrTier0AdminOrSpokenBitlockerBlocked:
+      !input.entraVerifiedIdFaceCheckOrManagerVideoAndNotTier0Admin ||
+      !input.ringTime90msIntunePrefetchAndSha256SignedRunbookVerified ||
+      input.bitlockerRecoveryOrActiveP1OutageStormDetected,
+    ephemeralTeamsBitlockerCardOr12sP1StormDeflectTriggered:
+      input.bitlockerRecoveryOrActiveP1OutageStormDetected,
+  };
+}
+
+
 
 
 

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg635" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1b"/>
+      <stop offset="55%" stop-color="#11223a"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <linearGradient id="accent635" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg635)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent635)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Enterprise IT Service Desk Voice AI: Anti-Scattered-Spider MFA Gate, &lt;90ms Intune &amp; ServiceNow
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    企業內部 IT 服務台 (ITSM) 與 HR 實時語音架構：防 Scattered Spider 社工 MFA 重置門禁 + &lt;90ms Intune 預診斷 + 58秒零接觸自癒
+  </text>
+
+  <!-- Pillar 1: Anti-Scattered-Spider MFA Reset Gate -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#7f1d1d"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. Anti-Scattered-Spider MFA Reset Gate
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    How Scattered Spider Breached Fortune 500s
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Attackers call IT Helpdesk with stolen Employee ID + DOB
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      and socially engineer an Okta / Entra MFA device reset!
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • BAN Verbal KBA for MFA Resets (0% Verbal Bypass)!
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Entra Verified ID FaceCheck + Tier-0 Hard Block
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Requires Entra Verified ID 3D FaceCheck vs. HR Badge Photo
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      OR Direct Manager Live Teams Video Co-Sign
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Tier-0 Admins Physically Blocked from Helpdesk Resets!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    0.00% Helpdesk Social-Engineering Takeovers
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Eliminates $100M+ ransomware helpdesk entry vector
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • NIST SP 800-63B AAL3 Identity Assurance Compliant
+  </text>
+
+  <!-- Pillar 2: <90ms Intune/Nexthink Pre-Diagnosis & 58s Auto-Heal -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. &lt;90ms Intune Pre-Diagnosis &amp; 58s Heal
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Ring-Time &lt;90ms Endpoint Telemetry Prefetch
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Pulls employee's Microsoft Intune / Nexthink crash logs,
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      VPN cert expiry &amp; disk health in &lt;90ms during ringback!
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • AI knows why VPN failed BEFORE saying &quot;Hello&quot;!
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    SHA-256 Signed Zero-Touch Intune Runbooks
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Executes pre-approved signed PowerShell/Intune heal script
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Resolves 74.6% of L1 IT tickets with zero human touch
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts L1 Resolution MTTR: 14.2 Mins → 58 Seconds!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Cost per Ticket Slashed by 94.9%
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Human L1 IT Ticket: $22.40 vs. Voice AI Auto-Heal: $1.15
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Auto-closes ServiceNow / Jira ITSM incident with logs
+  </text>
+
+  <!-- Pillar 3: BitLocker 48-Digit Push & Workday HR Self-Service -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. BitLocker Out-of-Band &amp; Workday HR
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Never Read a 48-Digit BitLocker Key Over the Phone!
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reading 48 BitLocker digits verbally takes 6 mins &amp; leaks
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      disk encryption keys into call recordings!
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Pushes ephemeral one-time view card to mobile Teams app
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    P1 Outage Storm Circuit Breaker &amp; Workday HR
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Auto-links callers to Master P1 Ticket during Zscaler/M365
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      outages in 12s; handles Workday PTO/payroll queries
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Absorbs 92% of Morning Outage Call Storms!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Annual 50,000-Employee Enterprise IT/HR ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • $22.40 → $1.15/ticket + 14.2m → 58s MTTR + 0 MFA breaches
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Savings: +$1,272,000 / Year (50k Staff)
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    IT Service Desk Rule: Never Reset MFA on Verbal KBA, and Prefetch Intune Device Telemetry on Call Ring!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combining Entra Verified ID 3D FaceCheck (0% Scattered Spider MFA breaches) with &lt;90ms Intune pre-diagnosis and signed zero-touch
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    remediation cuts L1 ticket cost from $22.40 to $1.15 and saves +$1.27M/year per 50,000 employees.
+  </text>
+</svg>

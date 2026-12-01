@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 634 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 634 Guides](#-2-634-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 635 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 635 Guides](#-2-635-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 634 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 635 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (611 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (612 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -708,6 +708,7 @@ flowchart LR
 632. **Industrial `98dB` Field Service & AR Helmet Voice AI (Cranial Bone-Conduction Sub-Band Fusion + `OSHA 1910.147 LOTO` Safety Interlock + `0-bps` Edge NPU) Selection Guide: Cranial Bone-VAD + Sub-Band Fusion (`42.6% → 2.4% WER` at `98dB`, `0.1/hr` False Wake), Non-Bypassable `LOTO` Readback + Camera Padlock/`0.0V` Verification (`0.00%` Safety Bypasses) & `210ms` `0-bps` Edge NPU + `<3s` `SAP PM / Maximo` `CRDT` Sync (`-39 min/tech/day`, `+$1.79M/Yr` per 500 Techs)**: [EN](./docs/industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.en.md) | [中文](./docs/industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.md)
 633. **QSR Drive-Thru & In-Store Voice AI (`1.2m` Driver-Cone Beamforming + Deterministic `POS Modifier-DAG` + `<60ms` `OCB / KDS` Sync) Selection Guide: Off-Axis Backseat & Head-Shadow Rejection (`97.8%`), `Toast / Simphony / Aloha` `Modifier-DAG` + `Max_Qty<=15` Anti-Prank Lock (`96.4%` Order Accuracy, `0.00%` Hallucinated Items), `98%` Weather/Daypart Upsell (`+$1.65/car`) & `<180ms` Crew Headset Assist (`+$94.2k/Store/Yr`)**: [EN](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.en.md) | [中文](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.md)
 634. **Accessible & Elderly-Friendly Voice AI (`3,200ms` Stutter-Safe VAD + Dysarthria/Dialect `LoRA` + Presbycusis EQ + `WCAG 2.2 / FINRA 4512`) Selection Guide: `<800ms` Glottal-Block Profiler + Digit Deduplicator (`68.4% → 1.9%` Cut-Offs), `Speech Accessibility Project` `LoRA` (`46.5% → 6.8% WER`), `0.82x` Warm `155Hz` TTS + `24pt RTT` & `FINRA Rule 4512` Trusted-Contact Scam Shield (`34.2% → 91.8%` Completion, `+$3.11M/1M Calls`)**: [EN](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.en.md) | [中文](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.md)
+635. **Enterprise IT Service Desk (`ITSM / ServiceNow`) & HR Voice AI (Anti-`Scattered Spider` MFA Reset Gate + `<90ms` `Intune / Nexthink` Pre-Diagnosis + `58s` Zero-Touch Heal) Selection Guide: Zero Verbal-KBA MFA Resets (`Entra Verified ID` 3D `FaceCheck` / Manager Video Co-Sign + `Tier-0` Block), `<90ms` Ring-Time Telemetry + `SHA-256` Signed Runbooks (`74.6%` L1 Deflection, `14.2m → 58s` MTTR) & `$22.40 → $1.15` Cost/Ticket (`+$1.27M/Yr` per 50k Staff)**: [EN](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.en.md) | [中文](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **634 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **635 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (634 Bilingual Guides)
+## 3. Solution Architect Selection Guides (635 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (611 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (612 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -678,3 +678,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 632. **Industrial `98dB` Field Service & AR Helmet Voice AI (Cranial Bone-Conduction Sub-Band Fusion + `OSHA 1910.147 LOTO` Safety Interlock + `0-bps` Edge NPU) Selection Guide: Cranial Bone-VAD + Sub-Band Fusion (`42.6% → 2.4% WER` at `98dB`, `0.1/hr` False Wake), Non-Bypassable `LOTO` Readback + Camera Padlock/`0.0V` Verification (`0.00%` Safety Bypasses) & `210ms` `0-bps` Edge NPU + `<3s` `SAP PM / Maximo` `CRDT` Sync (`-39 min/tech/day`, `+$1.79M/Yr` per 500 Techs)**: [EN](./industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.en.md) | [中文](./industrial-98db-noisy-field-service-bone-conduction-ar-helmet-osha-loto-voice-selection-faq.md)
 633. **QSR Drive-Thru & In-Store Voice AI (`1.2m` Driver-Cone Beamforming + Deterministic `POS Modifier-DAG` + `<60ms` `OCB / KDS` Sync) Selection Guide: Off-Axis Backseat & Head-Shadow Rejection (`97.8%`), `Toast / Simphony / Aloha` `Modifier-DAG` + `Max_Qty<=15` Anti-Prank Lock (`96.4%` Order Accuracy, `0.00%` Hallucinated Items), `98%` Weather/Daypart Upsell (`+$1.65/car`) & `<180ms` Crew Headset Assist (`+$94.2k/Store/Yr`)**: [EN](./qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.en.md) | [中文](./qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.md)
 634. **Accessible & Elderly-Friendly Voice AI (`3,200ms` Stutter-Safe VAD + Dysarthria/Dialect `LoRA` + Presbycusis EQ + `WCAG 2.2 / FINRA 4512`) Selection Guide: `<800ms` Glottal-Block Profiler + Digit Deduplicator (`68.4% → 1.9%` Cut-Offs), `Speech Accessibility Project` `LoRA` (`46.5% → 6.8% WER`), `0.82x` Warm `155Hz` TTS + `24pt RTT` & `FINRA Rule 4512` Trusted-Contact Scam Shield (`34.2% → 91.8%` Completion, `+$3.11M/1M Calls`)**: [EN](./accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.en.md) | [中文](./accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.md)
+635. **Enterprise IT Service Desk (`ITSM / ServiceNow`) & HR Voice AI (Anti-`Scattered Spider` MFA Reset Gate + `<90ms` `Intune / Nexthink` Pre-Diagnosis + `58s` Zero-Touch Heal) Selection Guide: Zero Verbal-KBA MFA Resets (`Entra Verified ID` 3D `FaceCheck` / Manager Video Co-Sign + `Tier-0` Block), `<90ms` Ring-Time Telemetry + `SHA-256` Signed Runbooks (`74.6%` L1 Deflection, `14.2m → 58s` MTTR) & `$22.40 → $1.15` Cost/Ticket (`+$1.27M/Yr` per 50k Staff)**: [EN](./it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.en.md) | [中文](./it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.md)
