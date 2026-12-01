@@ -17665,6 +17665,37 @@ export function evaluateVoiceSecurityDualLlmHoldback629Guard(input: {
   };
 }
 
+export interface SovereignAirgappedVoiceGpu630Evaluation {
+  policyCode: "SOVEREIGN-AIRGAPPED-VOICE-GPU-630-01";
+  fourTokenBiStreamAnd155530VramLockAuthorized: boolean;
+  unpartitionedVramOomRiskOrSentenceSerialLagBlocked: boolean;
+  sub180msRedisNPlus1FailoverAndHsmVaultTriggered: boolean;
+}
+
+/**
+ * Deterministic Sovereign & Air-Gapped On-Premises Voice AI (SenseVoice/Whisper-Turbo + vLLM FP8 + VoxCPM-2/CosyVoice 4-Token Bi-Streaming 490ms TTFA, Hard 15/55/30 GPU VRAM Isolation 105 Calls/Node & <180ms Redis N+1 Failover + PKCS#11 HSM Voice Vault) Guard (`SOVEREIGN-AIRGAPPED-VOICE-GPU-630-01`).
+ */
+export function evaluateSovereignAirgappedVoiceGpu630Guard(input: {
+  fourTokenBiStreamAnd155530VramIsolationActive: boolean;
+  zeroEgressAirGapAndHsmEncryptedVoiceVaultVerified: boolean;
+  gpuWorkerHeartbeatTimeoutRequiresNPlus1Failover: boolean;
+}): SovereignAirgappedVoiceGpu630Evaluation {
+  return {
+    policyCode: "SOVEREIGN-AIRGAPPED-VOICE-GPU-630-01",
+    fourTokenBiStreamAnd155530VramLockAuthorized:
+      input.fourTokenBiStreamAnd155530VramIsolationActive &&
+      input.zeroEgressAirGapAndHsmEncryptedVoiceVaultVerified &&
+      !input.gpuWorkerHeartbeatTimeoutRequiresNPlus1Failover,
+    unpartitionedVramOomRiskOrSentenceSerialLagBlocked:
+      !input.fourTokenBiStreamAnd155530VramIsolationActive ||
+      !input.zeroEgressAirGapAndHsmEncryptedVoiceVaultVerified ||
+      input.gpuWorkerHeartbeatTimeoutRequiresNPlus1Failover,
+    sub180msRedisNPlus1FailoverAndHsmVaultTriggered:
+      input.gpuWorkerHeartbeatTimeoutRequiresNPlus1Failover,
+  };
+}
+
+
 
 
 

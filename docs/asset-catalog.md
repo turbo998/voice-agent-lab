@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **629 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **630 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（629 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（630 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（606 篇）
+### 3.3 高价值企业行业解决方案蓝图（607 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -673,3 +673,4 @@
 627. **企业声纹核身与防深伪活体检测（`Anti-Deepfake Voice PAD`）、对公财资高管电诈防御（`Maker-Checker`）及全球生物识别隐私合规（`BIPA / GDPR / PIPL`）架构选型指南（前 `1.2s` `<80ms` `ISO 30107-3` 声码器相位断层活体检测拦截 `99.6%` 3 秒零样本克隆音与录音重放、废除 `52秒` 口头 KBA 盘问升级为 L1 `1.2s` 无感查账 + L2 `8秒` 手机 `FIDO2 Passkey` 与 L3 对公双高管 `Maker-Checker` 异地协签、振铃 `<100ms` 拦截 `72h SIM 换卡`、以及提取前显式 `Opt-In` 授权锁与 `ISO 24745` 可撤销盐值生物哈希实现 `0.00%` 原始声纹落盘每百万通净省 `$44.2万`）方案**：[中文](./voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.md) | [EN](./voice-biometrics-anti-deepfake-pad-maker-checker-bipa-gdpr-pipl-privacy-selection-faq.en.md)
 628. **企业实时语音智能体评测与可观测性（`Voice EvalOps`：`Coval / Cekura / Roark / Azure AI Foundry Eval` 横评）架构选型指南：`500路` 带噪打断声学仿真 CI、7 跳 `OpenTelemetry` 瀑布图与粘性灰度回滚（`500路` 带 `5dB SNR` 底噪与打断改口的并行声学仿真 CI 配回环二次 STT 校验在 `4.2分钟 / $18.50` 内拦截 `96.9%` 语音专属 Bug、统一 `voice.turn.id` 7 跳 OTel 延迟火焰图将慢通话排障 MTTR 从 `4.5小时` 压至 `90秒`、以及 `Call-ID` 会话粘性金丝雀配三维声学哨兵 `<15秒` 自动回滚 `LKG` 每季净省 `$24.6万`）方案**：[中文](./voice-evalops-noisy-acoustic-ci-opentelemetry-7hop-waterfall-sticky-canary-selection-faq.md) | [EN](./voice-evalops-noisy-acoustic-ci-opentelemetry-7hop-waterfall-sticky-canary-selection-faq.en.md)
 629. **企业实时语音智能体安全防御（`Voice AI Security & Guardrails`）：声学越狱清洗、`<45ms` `Prompt Shields`、隔离双模型（`Quarantined Dual-LLM`）与 `120ms` 音频滞留熔断架构指南（`300Hz–7.6kHz` 声学滤波 + `WSOLA` 语速归一化 + `<45ms` `Azure Prompt Shields` 与 `Spotlighting` 边界隔离拦截 `99.4%` 语音越狱与订单备注间接注入、`Quarantined Dual-LLM` 剥离 `customer_id` 配模型外部 `OPA/TypeScript` 硬限额实现 `0.00%` 越权退款、以及 `120ms` 文字超前音频滞留缓冲在发声前 `<25ms` 截断幻觉赔偿承诺每年每百万通净止损 `$42.38万`）方案**：[中文](./voice-ai-security-acoustic-jailbreak-shield-quarantined-dual-llm-audio-holdback-selection-faq.md) | [EN](./voice-ai-security-acoustic-jailbreak-shield-quarantined-dual-llm-audio-holdback-selection-faq.en.md)
+630. **主权云与私有化内网实时语音智能体（`Sovereign / Air-Gapped On-Premises Voice AI`）：开源模型选型、GPU 显存硬隔离容量规划与 `490ms` 极速推理架构指南（`SenseVoice / Whisper-Turbo` + `vLLM Qwen2.5-32B-FP8` + `VoxCPM-2 / CosyVoice 2.0` 首 `4-Token` 双向流式直推实现 `490ms` 断网首字延迟、`15% / 55% / 30%` GPU 显存硬隔离将单台 `96GB` 节点并发从 `16路` 提升 `6.5倍` 至 `105路` 且 72h 零 OOM、以及 `<180ms` Redis `N+1` 热备与 `$0.0085/分钟` 3 年摊销成本较云端降本 `79.8%` 净省 `$121.0万`）方案**：[中文](./sovereign-airgapped-onprem-voice-ai-gpu-vram-sizing-voxcpm2-cosyvoice-vllm-selection-faq.md) | [EN](./sovereign-airgapped-onprem-voice-ai-gpu-vram-sizing-voxcpm2-cosyvoice-vllm-selection-faq.en.md)
