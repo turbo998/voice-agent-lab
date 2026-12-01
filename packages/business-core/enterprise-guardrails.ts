@@ -17845,6 +17845,37 @@ export function evaluateItServiceDeskMfaIntune635Guard(input: {
   };
 }
 
+export interface FreightBrokerageFmcsaEld636Evaluation {
+  policyCode: "FREIGHT-BROKERAGE-FMCSA-ELD-636-01";
+  fmcsaHighwayVettingAnd3RoundRateFsmAuthorized: boolean;
+  doubleBrokeringSpoofOrPreRateConAddressLeakBlocked: boolean;
+  eldOver5mphVoiceOnlyLockOr3sGateBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Supply Chain, Freight Brokerage & Last-Mile Voice AI (<60ms STIR/SHAKEN ANI-to-FMCSA/Highway Vetting + Pre-RateCon Exact Address Masking, External 3-Round DAT/SONAR Rate FSM P35->P55->P75 & FMCSA 392.82 >5mph ELD Voice-Only Lock + <3s Gate Flash-Bridge) Guard (`FREIGHT-BROKERAGE-FMCSA-ELD-636-01`).
+ */
+export function evaluateFreightBrokerageFmcsaEld636Guard(input: {
+  aniMatchesHighwayFmcsaAndPreRateConAddressMasked: boolean;
+  external3RoundDatSonarRateFsmCeilingHidden: boolean;
+  eldSpeedOver5mphOrLastMileGateBlocked: boolean;
+}): FreightBrokerageFmcsaEld636Evaluation {
+  return {
+    policyCode: "FREIGHT-BROKERAGE-FMCSA-ELD-636-01",
+    fmcsaHighwayVettingAnd3RoundRateFsmAuthorized:
+      input.aniMatchesHighwayFmcsaAndPreRateConAddressMasked &&
+      input.external3RoundDatSonarRateFsmCeilingHidden &&
+      !input.eldSpeedOver5mphOrLastMileGateBlocked,
+    doubleBrokeringSpoofOrPreRateConAddressLeakBlocked:
+      !input.aniMatchesHighwayFmcsaAndPreRateConAddressMasked ||
+      !input.external3RoundDatSonarRateFsmCeilingHidden ||
+      input.eldSpeedOver5mphOrLastMileGateBlocked,
+    eldOver5mphVoiceOnlyLockOr3sGateBridgeTriggered:
+      input.eldSpeedOver5mphOrLastMileGateBlocked,
+  };
+}
+
+
 
 
 

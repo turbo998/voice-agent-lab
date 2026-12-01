@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 635 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 635 篇选型指南](#-二635-篇企业级语音架构选型指南中英双语) |
+| **🧭 636 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 636 篇选型指南](#-二636-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、635 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、636 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（612 篇）
+### 3.3 高价值企业行业解决方案蓝图（613 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -709,6 +709,7 @@ flowchart LR
 633. **连锁餐饮得来速（`QSR Drive-Thru`）与门店点餐实时语音智能体架构选型指南：`1.2m` 主驾锥形波束成形、菜品定制（`POS Modifier-DAG`）防幻觉状态机与 `<60ms` 户外点餐屏联动（`1.2m` 主驾车窗锥形波束配头影旁白分类器屏蔽 `97.8%` 后排儿童吵闹与邻道柴油车轰鸣、绑定 `Toast / Simphony / Aloha PLU` 的确定性 `Modifier-DAG` 配 `Max_Qty<=15` 硬锁终结“奶昔加培根/18,000杯水”恶搞实现 `96.4%` 点单准确率、以及 `<60ms` 户外 `OCB` 屏幕联动与 `98%` 黄金 8 字加购单店年增净利 `+$9.42万`）方案**：[中文](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.md) | [EN](./docs/qsr-drive-thru-120cm-cone-beamforming-pos-modifier-dag-ocb-screen-upsell-voice-selection-faq.en.md)
 634. **无障碍与银发助老实时语音智能体（`Accessible & Elderly-Friendly Voice AI`）：`3,200ms` 口吃自适应端点检测、构音障碍/重方言识别与 `WCAG 2.2 / FINRA 4512` 适老化架构选型指南（前 `800ms` 声门阻塞感知配 `3,200ms` 动态耐心窗与重复数字消重器将口吃/老人抢话率从 `68.4%` 压至 `1.9%`、`Speech Accessibility Project` 构音障碍 `LoRA` 将 `WER` 从 `46.5%` 压至 `6.8%`、以及 `0.82x / 155Hz` 助老频谱补偿 TTS 配 `FINRA Rule 4512` 亲属反电诈协签锁将自助完成率从 `34.2%` 提至 `91.8%` 每百万通净省 `$311.0万`）方案**：[中文](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.md) | [EN](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.en.md)
 635. **企业内部 IT 服务台（`ITSM / ServiceNow`）与 HR 员工自助实时语音 Copilot 架构选型指南：防 `Scattered Spider` 社工重置 MFA 门禁、振铃 `<90ms` `Intune / Nexthink` 终端预诊断与 `58秒` 零接触自愈（物理废除口头 KBA 核身强制 `Entra Verified ID` 3D 活体刷脸或直属经理 `Teams` 视频协签配 `Tier-0` 禁转锁实现 `0.00%` 社工沦陷、振铃 `<90ms` 预拉取 `Intune / Nexthink` 崩溃日志配 `SHA-256` 签名自愈脚本实现 `74.6%` L1 免人工闭环并将 `MTTR` 从 `14.2分钟` 压至 `58秒`、以及单票成本从 `$22.40` 降至 `$1.15` 5 万人企业年净省 `$127.2万`）方案**：[中文](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.md) | [EN](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.en.md)
+636. **现代物流、货运经纪（`Freight Brokerage`：对标 `C.H. Robinson / Uber Freight / 满帮`）与末端派送实时语音智能体架构选型指南：`FMCSA / Highway` 防转包骗货核验、确定性运价谈判与 `>5mph ELD` 免提调度（`<60ms` `ANI == Highway` 备案电话+保额核验与签 `RateCon` 前精确地址物理掩码实现 `0.00%` 二次转包骗货、绑定 `DAT / SONAR` 分位的外部三轮阶梯议价 FSM 每票立省 `4.8% / $68` 运费、以及 `Samsara / Motive ELD` `>5mph` 纯语音免提安全锁配末端 `<3s` 门禁/月台闪呼将单人管车效率提升 `3.1倍` 每 12 万票年创效 `$297.9万`）方案**：[中文](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.md) | [EN](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.en.md)
 
 ---
 

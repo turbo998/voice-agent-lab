@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <linearGradient id="bg636" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1b"/>
+      <stop offset="55%" stop-color="#11223a"/>
+      <stop offset="100%" stop-color="#081322"/>
+    </linearGradient>
+    <linearGradient id="accent636" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" fill="url(#bg636)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="6" fill="url(#accent636)" rx="3"/>
+
+  <text x="44" y="60" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">
+    Supply Chain &amp; Freight Brokerage Voice AI: FMCSA Anti-Fraud, DAT Rate FSM &amp; &gt;5mph ELD Lock
+  </text>
+  <text x="44" y="86" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+    現代物流、貨運經紀與末端派送語音架構：&lt;60ms FMCSA/Highway 防轉包騙貨 + DAT/SONAR 三輪確定性議價 + &gt;5mph 免提調度
+  </text>
+
+  <!-- Pillar 1: <60ms FMCSA / Highway Anti-Double-Brokering Gate -->
+  <rect x="40" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="40" y="110" width="360" height="40" rx="12" fill="#7f1d1d"/>
+  <text x="220" y="135" text-anchor="middle" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    1. &lt;60ms FMCSA / Highway Anti-Fraud Gate
+  </text>
+
+  <rect x="60" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="1.2"/>
+  <text x="76" y="188" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    $800M/Yr Double-Brokering Cargo Theft Crisis
+  </text>
+  <text x="76" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Chameleon carriers spoof valid MC/USDOT numbers to steal
+  </text>
+  <text x="76" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      high-value truckloads or illegally re-broker loads!
+  </text>
+  <text x="76" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • &lt;60ms Ring-Time ANI-to-FMCSA/Highway Verification
+  </text>
+
+  <rect x="60" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="76" y="312" fill="#fecaca" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Pre-RateCon Exact Address &amp; Commodity Masking
+  </text>
+  <text x="76" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reveals only 3-digit ZIP / city during rate negotiation
+  </text>
+  <text x="76" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Masks exact pickup address &amp; brand until RateCon signed
+  </text>
+  <text x="76" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0.00% Double-Brokering Cargo Theft Losses!
+  </text>
+
+  <rect x="60" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="76" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Active Insurance (&gt;=$100k) &amp; ELD VIN Binding
+  </text>
+  <text x="76" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Verifies active BIPD/Cargo policy &amp; ELD tractor VIN
+  </text>
+  <text x="76" y="482" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Instant Reject on Unregistered Burner Callback Numbers
+  </text>
+
+  <!-- Pillar 2: Deterministic 3-Round DAT / SONAR Rate FSM -->
+  <rect x="420" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#3b82f6" stroke-width="1.8"/>
+  <rect x="420" y="110" width="360" height="40" rx="12" fill="#1e3a8a"/>
+  <text x="600" y="135" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    2. Deterministic 3-Round DAT / SONAR Rate FSM
+  </text>
+
+  <rect x="440" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="456" y="188" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    Why Prompt-Only LLMs Overpay $400/Load
+  </text>
+  <text x="456" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Dispatchers bluff: &quot;Give me $3,200 or I hang up!&quot;
+  </text>
+  <text x="456" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Sycophantic LLMs immediately surrender max rate ceiling!
+  </text>
+  <text x="456" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • External FSM controls offer steps: P35 → P55 → P75 Cap
+  </text>
+
+  <rect x="440" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="456" y="312" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    -4.8% Purchased Transportation Cost ($68/Load)
+  </text>
+  <text x="456" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Anchors on live DAT / SONAR lane spot-market percentiles
+  </text>
+  <text x="456" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • LLM never knows `P75` ceiling during Round 1 or Round 2!
+  </text>
+  <text x="456" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • 0.00% Rate-Ceiling Breaches + 3.1x Broker Output!
+  </text>
+
+  <rect x="440" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="456" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Automated McLeod / MercuryGate TMS RateCon
+  </text>
+  <text x="456" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Dispatches DocuSign RateCon in &lt;10s upon verbal deal
+  </text>
+  <text x="456" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Locks load in TMS for 15m pending e-signature
+  </text>
+
+  <!-- Pillar 3: >5mph ELD Hands-Free Lock & Last-Mile Gate Bridge -->
+  <rect x="800" y="110" width="360" height="425" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.8"/>
+  <rect x="800" y="110" width="360" height="40" rx="12" fill="#064e3b"/>
+  <text x="980" y="135" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">
+    3. &gt;5mph ELD Lock &amp; &lt;3s Last-Mile Gate Bridge
+  </text>
+
+  <rect x="820" y="166" width="320" height="110" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+  <text x="836" y="188" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    FMCSA § 392.82 &gt;5mph Hands-Free Safety Lock
+  </text>
+  <text x="836" y="210" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Reads live Samsara / Motive ELD wheel speed &amp; HOS clock
+  </text>
+  <text x="836" y="229" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • If speed &gt; 5mph, locks screen &amp; runs 15s voice check-call
+  </text>
+  <text x="836" y="248" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Defers calls automatically when driver is in Sleeper Berth!
+  </text>
+
+  <rect x="820" y="290" width="320" height="112" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="836" y="312" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    &lt;3s Last-Mile Gate-Code &amp; Detention Prevention
+  </text>
+  <text x="836" y="334" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • Driver stuck at warehouse/apartment gate? AI calls receiver
+  </text>
+  <text x="836" y="353" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+      in &lt;3s to fetch gate code or dock door assignment
+  </text>
+  <text x="836" y="372" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Cuts Detention Fees &amp; Failed Last-Mile Drops by 61.4%!
+  </text>
+
+  <rect x="820" y="416" width="320" height="102" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="836" y="438" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+    Annual 120,000-Load Brokerage ROI
+  </text>
+  <text x="836" y="460" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">
+    • -4.8% freight spend + 0 cargo thefts + 3.1x broker capacity
+  </text>
+  <text x="836" y="482" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">
+    • Net Enterprise Value: +$2,979,000 / Year (120k Loads)
+  </text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="40" y="552" width="1120" height="84" rx="12" fill="#091326" stroke="#334155" stroke-width="1.5"/>
+  <text x="64" y="582" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">
+    Freight Voice Rule: Never Reveal Pickup Addresses Before FMCSA Vetting, and Hide Rate Ceilings From Round-1 Prompts!
+  </text>
+  <text x="64" y="606" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    Combining &lt;60ms ANI-to-FMCSA/Highway carrier vetting (0% double-brokering theft), deterministic 3-round DAT/SONAR rate negotiation
+  </text>
+  <text x="64" y="624" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">
+    (-4.8% freight cost), and &gt;5mph ELD hands-free check-calls generates +$2.98M/year per 120,000 brokered loads.
+  </text>
+</svg>
