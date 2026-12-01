@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **641 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **642 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（641 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（642 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（618 篇）
+### 3.3 高价值企业行业解决方案蓝图（619 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -685,3 +685,4 @@
 639. **财富管理理财师、保险代理人与医药学术代表（`Pharma MSL`）线下拜访随身语音 Copilot 架构选型指南：`68dB` 咖啡厅主客声纹分离、超适应症（`FDA Off-Label`）拦截与 `15秒` 自动生成合规 CRM 纪要（预注册顾问声纹锚定 `TSE` 配 `1.8m` 近场波束将 `68dB` 咖啡厅 `DER` 从 `28.4%` 压至 `1.7%`、GPS 双方法定录音同意锁配 `<120ms` 超适应症/保本手表微振提醒与 `Veeva MIRF` 自动拆单实现 `0.00%` 违规、以及离场 `15秒` 生成 `[mm:ss]` 锚定 `Veeva / Salesforce FSC` 报告将每日填单从 `42m` 压至 `2.5m` 500 人团队年创效 `$246.0万`）方案**：[中文](./field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.md) | [EN](./field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.en.md)
 640. **跨境电商全球 `20+` 语种售后客服、国际快递末端派送（`DHL / FedEx`）与海运清关/电放提单（`Telex Release & HS-Code`）实时语音智能体架构选型指南（20 语种语音配确定性逆向运费盈亏计算器与 `3D 视差` 验伤将单通成本从 `$6.40` 压至 `$0.19` 并砍掉 `84.2%` 恶意仅退款、起飞期母语外呼追缴巴西 `CPF`/韩国 `PCCC` 税号跑 `Modulo-11` 校验配 WhatsApp 位置针将末端退件销毁率从 `32.0%` 压至 `4.1%`、以及海关 `HS-Code` 扣件 `18分钟` 要素补正与海运电放提单双人锁每 50 万票年净省 `$218.0万`）方案**：[中文](./cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.md) | [EN](./cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.en.md)
 641. **对公银行财资中心、金融交易台（`Trading Turret`：`IPC / Speakerbus / Symphony`）与大宗商品询价实时语音智能体架构选型指南：交易行话 AST、`<35ms` `MiFID II` 交易前风控锁与 `12秒` 监管重构（多通道独立 PCM 配 `FICC` 行话量纲 AST 将交易台 `WER` 从 `24.6%` 压至 `1.2%` 消除 `Yard/Buck` 十亿与百万乌龙指、`<35ms` 交易前四重风控配 `<250ms` `STAGED_DRAFT` 预填将入单耗时从 `45s` 压至 `1.8s`、以及 `IEEE 1588 PTP <1ms` 同步 `WORM` 存证将 `CFTC / MiFID II` 交易重构从 `48h` 缩至 `12s` 200 席交易室年创效 `$348.0万`）方案**：[中文](./corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.md) | [EN](./corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.en.md)
+642. **新能源超充网络（`EV Supercharger / OCPP 2.0.1`）、光储逆变器（`Solar + BESS`）与虚拟电厂（`VPP / Demand Response`）实时语音智能体架构选型指南：`<15秒` 充电桩远程自愈、高压电弧安全红线与削峰填谷秒级邀约（`OCPP 2.0.1` 实时遥测配物理协同重置与 `0.0 kWh` 预授权秒退将超充远程 `FCR` 从 `31.0%` 提至 `86.8%` 且恢复时间从 `11.4m` 压至 `42s`、`SunSpec` 寄存器配 5 秒摄像头闪灯识读与 `600V–1000V DC` 高压零触碰锁砍掉 `59.4%` 无效上门派单、以及 `OpenADR 2.0b` 万路尖峰语音邀约配 `SOC >= 20%` 保底锁将响应率从 `14.2%` 提至 `68.4%` 年创效 `$286.0万`）方案**：[中文](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.md) | [EN](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.en.md)

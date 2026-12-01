@@ -18025,6 +18025,37 @@ export function evaluateTradingDeskTurretMifid641Guard(input: {
   };
 }
 
+export interface EnergyVppOcpp642Evaluation {
+  policyCode: "ENERGY-VPP-OCPP-642-01";
+  ocppAutoHealAndVppCurtailmentAuthorized: boolean;
+  highVoltage600vDcDiyOrBatteryDrainBelow20SocBlocked: boolean;
+  afciThermalRapidShutdownAndAdjacentStallReserveTriggered: boolean;
+}
+
+/**
+ * Deterministic EV Supercharger Network (OCPP 2.0.1 <15s Auto-Heal & 0.0kWh Pre-Auth Void), Solar + BESS Inverter (5s LED Vision & 600V-1000V DC / BMS >65C Hard Safety Lock) & Virtual Power Plant (OpenADR 2.0b >=20% SOC Floor & Medical Baseline Exemption) Guard (`ENERGY-VPP-OCPP-642-01`).
+ */
+export function evaluateEnergyVppOcpp642Guard(input: {
+  ocppZeroKwhPreAuthVerifiedAndVppSocAbove20PercentWithNoMedicalFlag: boolean;
+  no600vDcEnclosureOpeningInstructionIssued: boolean;
+  afciArcFaultOrBmsOvertempOrChargerGroundFaultDetected: boolean;
+}): EnergyVppOcpp642Evaluation {
+  return {
+    policyCode: "ENERGY-VPP-OCPP-642-01",
+    ocppAutoHealAndVppCurtailmentAuthorized:
+      input.ocppZeroKwhPreAuthVerifiedAndVppSocAbove20PercentWithNoMedicalFlag &&
+      input.no600vDcEnclosureOpeningInstructionIssued &&
+      !input.afciArcFaultOrBmsOvertempOrChargerGroundFaultDetected,
+    highVoltage600vDcDiyOrBatteryDrainBelow20SocBlocked:
+      !input.ocppZeroKwhPreAuthVerifiedAndVppSocAbove20PercentWithNoMedicalFlag ||
+      !input.no600vDcEnclosureOpeningInstructionIssued ||
+      input.afciArcFaultOrBmsOvertempOrChargerGroundFaultDetected,
+    afciThermalRapidShutdownAndAdjacentStallReserveTriggered:
+      input.afciArcFaultOrBmsOvertempOrChargerGroundFaultDetected,
+  };
+}
+
+
 
 
 

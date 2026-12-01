@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **641 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **642 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (641 Bilingual Guides)
+## 3. Solution Architect Selection Guides (642 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (618 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (619 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -685,3 +685,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 639. **Field Wealth Advisor, Insurance Agent & Pharma MSL In-Person Voice Copilot (`68dB` Rep-Voiceprint `TSE` + `<120ms` `FDA Off-Label / FINRA` Watch Guard + `15s` `Veeva / Salesforce FSC` Sync) Selection Guide: `1.8m` Near-Field `TSE` (`28.4% → 1.7% DER`), GPS Consent Gate + Auto-Segregated `Veeva MIRF` (`0.00%` Off-Label Breaches) & `15s` `[mm:ss]` CRM Drafts (`42.0m → 2.5m/day` Admin, `+34%` Visits, `+$2.46M/Yr` per 500 Reps)**: [EN](./field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.en.md) | [中文](./field-wealth-advisor-insurance-pharma-msl-offline-inperson-voice-copilot-selection-faq.md)
 640. **Cross-Border E-Commerce 20-Language After-Sales, Last-Mile Delivery & Customs (`HS-Code` / `Telex Release`) Voice AI Selection Guide: 20-Lang RMA + Reverse-Freight ROI Math (`$6.40 → $0.19/Call`, `-84.2%` Refund Fraud), In-Flight `CPF/PCCC` `Modulo-11` Tax Call + WhatsApp GPS Pin (`32.0% → 4.1%` RTS Destruction) & `18m` Customs `HTSUS/TARIC` Cure + Ocean `Telex Release` `Maker-Checker` (`+$2.18M/Yr` per 500k Shipments)**: [EN](./cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.en.md) | [中文](./cross-border-ecommerce-20-lang-after-sales-customs-hs-code-telex-release-voice-selection-faq.md)
 641. **Corporate Banking Treasury & Institutional Trading Desk (`IPC / Speakerbus / Symphony Turret`) Voice AI Selection Guide: `FICC` Slang Scale AST (`Yard = 10^9`, `24.6% → 1.2% WER`), `<35ms` `MiFID II` Pre-Trade Gate + `<250ms` `STAGED_DRAFT` Blotter (`45.0s → 1.8s` Booking) & `IEEE 1588 PTP` `WORM` Trade Reconstruction (`48h → 12s`, `+$3.48M/Yr` per 200 Seats)**: [EN](./corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.en.md) | [中文](./corporate-treasury-trading-desk-turret-maker-checker-mifid2-dodd-frank-voice-selection-faq.md)
+642. **EV Supercharger Network (`OCPP 2.0.1`), Solar + BESS Inverter & Virtual Power Plant (`VPP / OpenADR`) Voice AI Selection Guide: `<15s` Charger Auto-Heal + `$50` Pre-Auth Void (`31.0% → 86.8% FCR`, `11.4m → 42s`), 5s Inverter LED Vision + `600V–1000V DC` Hard Safety Lock (`-59.4%` False Truck Rolls) & 10k-Call `OpenADR` VPP Dispatch with `SOC >= 20%` Floor (`14.2% → 68.4%` Opt-In, `+$2.86M/Yr`)**: [EN](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.en.md) | [中文](./energy-virtual-power-plant-vpp-ev-supercharger-15s-ocpp-auto-heal-solar-bess-voice-selection-faq.md)
