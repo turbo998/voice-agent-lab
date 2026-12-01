@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 636 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 636 Guides](#-2-636-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 637 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 637 Guides](#-2-637-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 636 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 637 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (613 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (614 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -710,6 +710,7 @@ flowchart LR
 634. **Accessible & Elderly-Friendly Voice AI (`3,200ms` Stutter-Safe VAD + Dysarthria/Dialect `LoRA` + Presbycusis EQ + `WCAG 2.2 / FINRA 4512`) Selection Guide: `<800ms` Glottal-Block Profiler + Digit Deduplicator (`68.4% → 1.9%` Cut-Offs), `Speech Accessibility Project` `LoRA` (`46.5% → 6.8% WER`), `0.82x` Warm `155Hz` TTS + `24pt RTT` & `FINRA Rule 4512` Trusted-Contact Scam Shield (`34.2% → 91.8%` Completion, `+$3.11M/1M Calls`)**: [EN](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.en.md) | [中文](./docs/accessible-elderly-friendly-stutter-dysarthria-dialect-wcag-voice-agent-selection-faq.md)
 635. **Enterprise IT Service Desk (`ITSM / ServiceNow`) & HR Voice AI (Anti-`Scattered Spider` MFA Reset Gate + `<90ms` `Intune / Nexthink` Pre-Diagnosis + `58s` Zero-Touch Heal) Selection Guide: Zero Verbal-KBA MFA Resets (`Entra Verified ID` 3D `FaceCheck` / Manager Video Co-Sign + `Tier-0` Block), `<90ms` Ring-Time Telemetry + `SHA-256` Signed Runbooks (`74.6%` L1 Deflection, `14.2m → 58s` MTTR) & `$22.40 → $1.15` Cost/Ticket (`+$1.27M/Yr` per 50k Staff)**: [EN](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.en.md) | [中文](./docs/it-service-desk-anti-scattered-spider-mfa-reset-intune-precheck-servicenow-voice-selection-faq.md)
 636. **Supply Chain, Freight Brokerage & Last-Mile Voice AI (`<60ms` `FMCSA / Highway` Anti-Fraud Gate + Deterministic `DAT / SONAR` Rate FSM + `>5mph ELD` Hands-Free Dispatch) Selection Guide: `<60ms` `ANI`-to-`Highway` Vetting + Pre-RateCon Address Masking (`0.00%` Double-Brokering Cargo Theft), External 3-Round Rate FSM (`-4.8% / -$68` Freight Cost), `FMCSA § 392.82` `>5mph` Screen Lock & `<3s` Last-Mile Gate Bridge (`3.1x` Broker Output, `+$2.98M/Yr` per 120k Loads)**: [EN](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.en.md) | [中文](./docs/freight-brokerage-fmcsa-anti-double-brokering-dat-sonar-rate-fsm-eld-handsfree-voice-selection-faq.md)
+637. **Government Citizen Hotline (`311 / 12345`) & Public Utility (`Electric / Gas / Water`) Voice AI (`<80ms` Gas-Leak Preemptor + `<65ms` `AMI Smart-Meter` Triage + `Medical Baseline` Moratorium Lock) Selection Guide: `<80ms` Physical LLM Preemption + Evacuation Audio + `<150ms` CAD Bridge on Gas/`3.1kHz` CO Alarms, `<65ms` `AMI 240V` Ping vs. `OMS` Feeder Match (`89.4%` Storm Surge Containment in `38s`, `-64.0%` False Breaker Truck Rolls) & Life-Support Shutoff Lock (`+$3.64M/Yr` per 2M Meters)**: [EN](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.en.md) | [中文](./docs/government-12345-311-hotline-utility-outage-storm-80ms-gas-leak-preemption-voice-selection-faq.md)
 
 ---
 
