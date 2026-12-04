@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 672 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 672 篇选型指南](#-二672-篇企业级语音架构选型指南中英双语) |
+| **🧭 673 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 673 篇选型指南](#-二673-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、672 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、673 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（649 篇）
+### 3.3 高价值企业行业解决方案蓝图（650 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -746,6 +746,7 @@ flowchart LR
 670. **电信宽带运营商（`TR-069/TR-369` 光猫秒级自愈 + `SIM Swap` 防劫持硬件锁）与宠物医疗急诊 / 智慧牧场（`ASPCA` 毒物胃扭转 `<80ms` 抢占 + 免提耳标休药期锁）实战指南（里程碑 `#670`：振铃 `<85ms` 查 `OLT` 光衰 `Rx < -27dBm` 免重启直派熔接配 `TR-369` `18s` 信道自愈将宽带 FCR 从 `34.0%` 提至 `81.6%` 砍掉 `62.4%` 装维上门、`VoWiFi` 重启 90s 蜂窝回呼与禁纯语音换 `eSIM`/携转锁、以及 `<80ms` 犬胃扭转/猫百合急诊抢占、猫禁氯菊酯硬锁与牧场 `<120ms` `FDA CVM` 弃奶期挤奶厅排废阀联锁实现 `0.00%` 大罐污染）方案**：[中文](./docs/telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.md) | [EN](./docs/telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.en.md)
 671. **海运港口码头调度（`Navis N4 TOS` + 甚高频 `VHF` 抗风浪 + `ISO 6346` 箱号校验锁）与航空机务维修 `MRO`（`AMOS/TRAX` + `ATA-100` 航材 + `FOD` 工具清点零遗留）实战指南（`88dB` 海风下 `ISO 6346` 第 11 位模 11 多项式解码将集装箱号错识率从 `19.4%` 压至 `0.18%`、`[集卡旋锁解锁 ∩ 地面工人 UWB 净空]` 起升防倾覆锁配 `28秒` 智能闸口异常放行、以及按飞机 `MSN` 批次硬隔离 `AMM` 扭矩检索、智能工具车 `RFID 100%` 归位零 `FOD` 闭锁与必检项 `RII` 主修+检验员异构双声纹会签锁单机过站省 `4.2分钟`）方案**：[中文](./docs/maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.md) | [EN](./docs/maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.en.md)
 672. **临床试验受试者随访（`ePRO` 零诱导提问 + `FDA 21 CFR Part 11` + `MedDRA` 严重不良事件 `<90ms` 抢占）与快消 `B2B` 批零订货（箱/托量纲 `AST` + 空瓶押金促销状态机）实战指南（`SHA-256` 锁定 `IRB` 获批 `SSML` 题干实现 `0.00%` 改写偏倚并将脱落率从 `26.4%` 压至 `3.1%`、`<90ms` 捕获黑便/晕厥 `SAE` 桥接 `PI` 并 `15秒` 生成 `MedDRA E2B(R3)` 快报、以及快消四级包装 `UoM AST` 配 `>3σ` 常备量暴增复诵锁砍掉 `94.8%` 错发拒收与满赠凑单提客单毛利 `+16.4%`）方案**：[中文](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.md) | [EN](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.en.md)
+673. **豪华邮轮与主题乐园导览（卫星断网端侧船上 `PBX` + `SOLAS` 救生演习 `<50ms` 抢占 + 虚拟排队 `DAS` 无障碍锁）及体育场馆演艺票务（`DOJ ADA` 轮椅伴侣座原子锁 + `FTC` 防黄牛抢票）实战指南（船载双 `L40S` 集群实现公海暴雨断网 `340ms` 全自治配单舱增收 `+$118`、`<50ms SOLAS` 集合站抢占与岸上游 `>=60m` 防误船锁、以及票务 `<80ms PAD` 拦截 `99.6%` 黄牛语音脚本、原子锁定 `[1轮椅+3伴侣]` 平价连座与首句必报 `FTC` 全包总价）方案**：[中文](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.md) | [EN](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.en.md)
 
 ---
 

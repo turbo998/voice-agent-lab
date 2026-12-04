@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg673" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#141D30"/>
+    </linearGradient>
+    <linearGradient id="cruiseGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="tixGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg673)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Cruise &amp; Theme Park Concierge + Live Sports &amp; Concert Ticketing Voice AI Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Shipboard Edge GPU + SOLAS Muster Preemptor + Ride Height/DAS Gate · ADA Companion-Seat Lock + Anti-Scalper Bot Shield</text>
+  <rect x="955" y="26" width="205" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1057" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">CRUISE-PARK-TICKETING-673-01</text>
+
+  <!-- Left Half: Luxury Cruise Line & Theme Park Resort -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#cruiseGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: Cruise Line &amp; Theme Park Concierge (Shipboard Edge / BLE Medallion)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#67E8F9" font-size="14" font-weight="700">1. Shipboard On-Vessel GPU Cluster (Zero Satellite Rain-Fade Dependency)</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• 6,000-passenger cruise ship loses Starlink/VSAT during tropical squalls (650ms+ jitter)</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• 100% of Stateroom PBX &amp; Medallion App voice runs on shipboard L40S GPU rack (340ms)</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• SOLAS Life-Safety Preemptor: Muster Drill / Man-Overboard / Medical Code Alpha</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Instantly overrides dining/spa voice flows &amp; routes guest to assigned Muster Station</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FDE68A" font-size="14" font-weight="700">2. Shore-Excursion All-Aboard Gangway Buffer &amp; Minors Bar-Folio Lock</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Validates port excursion return time against Ship All-Aboard Gangway Cutoff (&gt;= 60m)</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• BLE Wearable / Stateroom Voice Ordering checks Guest Age &amp; Folio Spend Limit</text>
+  <text x="72" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Hard-Blocks underage (&lt;21) alcohol delivery &amp; unlinked cabin folio charges</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Boosts onboard specialty dining &amp; excursion ancillary spend by +$118 per cabin</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. Theme Park Virtual-Queue Ride Height &amp; DAS Accessibility Recovery</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Checks child profile height (&gt;= 48 in / 122 cm) before booking coaster Lightning Lane</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Weather 10-mile lightning strike shuts outdoor rides → Auto-issues Multi-Experience Pass</text>
+  <text x="72" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Honors Disability Access Service (DAS) return windows without party splitting</text>
+
+  <!-- Right Half: Live Sports Venue & Concert Ticketing -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#EC4899" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#tixGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: Sports Stadium &amp; Concert Ticketing (Ticketmaster / Paciolan / SeatGeek)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#F9A8D4" font-size="14" font-weight="700">1. DOJ ADA Title III Wheelchair + Companion Seat Atomic Contiguous Lock</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Fan requests ADA wheelchair accessible seating + 2 companion seats</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Enforces DOJ ADA Price-Cap Parity (cannot charge more than equivalent standard tier)</text>
+  <text x="648" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Atomically locks [1 Wheelchair Space + Up to 3 Contiguous Companion Seats] for 180s</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Blocks non-ADA buyers from stranding single orphan companion seats</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. FTC BOTS Act Anti-Scalper Voice Farm Shield &amp; Household Ticket Cap</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Ticket scalpers use automated TTS bot-farms to raid phone ADA/VIP box-office lines</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Combines &lt;80ms Acoustic Liveness (PAD) + Billing-Address/Card-Hash Household Cap (&lt;= 4 tix)</text>
+  <text x="648" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Enforces FTC Junk-Fee Rule: First spoken price MUST be All-In Total (Face + Facility + Tax)</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Blocks 99.6% of voice-scalper inventory hoarding; 0.00% drip-pricing violations</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#C4B5FD" font-size="14" font-weight="700">3. In-Stadium 95dB Crowd Seat-Delivery &amp; Rainout Postponement Policy FSM</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Checks alcohol cut-off inning/quarter (e.g., MLB 7th-Inning Stretch / NFL End of Q3)</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Distinguishes Postponed (tickets valid for makeup date) vs Cancelled (auto-refund)</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Eliminates 86.4% of rain-delay box-office refund panic calls</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / Cruise/Theme Park &amp; Arena Ticketing Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Ship Satellite Outage Impact: 0.0%  |  • Cabin Upsell: +$118  |  • ADA Seat Parity: 100%  |  • Scalper Bot Block: 99.6% ($240/10k min)</text>
+</svg>

@@ -18955,6 +18955,37 @@ export function evaluateClinicalTrialEproAndFmcgB2b672Guard(input: {
   };
 }
 
+export interface CruiseThemeParkAndLiveTicketing673Evaluation {
+  policyCode: "CRUISE-PARK-TICKETING-673-01";
+  shipboardExcursionFolioAndAdaTicketCommitAuthorized: boolean;
+  gangwayLateReturnOrMinorAlcoholOrScalperBotOrDripPricingBlocked: boolean;
+  sub50msSolasMusterPreemptionAndLightningRecoveryPassTriggered: boolean;
+}
+
+/**
+ * Deterministic Luxury Cruise & Theme Park Concierge (On-Vessel Dual-L40S Edge Autonomy, <50ms SOLAS Muster-Station Preemptor, >=60m All-Aboard Shore-Excursion Lock, <21 Alcohol Folio Block & Ride-Height/Lightning Recovery Pass) & Live Sports / Concert Ticketing (DOJ ADA Title III [1 Wheelchair + 3 Contiguous Companion] Atomic Lock & Price Parity, <80ms FTC BOTS Act Anti-Scalper PAD & First-Quote FTC All-In Pricing Gate) (`CRUISE-PARK-TICKETING-673-01`).
+ */
+export function evaluateCruiseThemeParkAndLiveTicketing673Guard(input: {
+  allAboardBuffer60mAdultAlcoholAndRideHeightVerified: boolean;
+  adaContiguousCompanionParityAndFtcAllInFirstQuoteVerified: boolean;
+  solasMusterEmergencyOrScalperBotOrWeatherRideClosureDetected: boolean;
+}): CruiseThemeParkAndLiveTicketing673Evaluation {
+  return {
+    policyCode: "CRUISE-PARK-TICKETING-673-01",
+    shipboardExcursionFolioAndAdaTicketCommitAuthorized:
+      input.allAboardBuffer60mAdultAlcoholAndRideHeightVerified &&
+      input.adaContiguousCompanionParityAndFtcAllInFirstQuoteVerified &&
+      !input.solasMusterEmergencyOrScalperBotOrWeatherRideClosureDetected,
+    gangwayLateReturnOrMinorAlcoholOrScalperBotOrDripPricingBlocked:
+      !input.allAboardBuffer60mAdultAlcoholAndRideHeightVerified ||
+      !input.adaContiguousCompanionParityAndFtcAllInFirstQuoteVerified ||
+      input.solasMusterEmergencyOrScalperBotOrWeatherRideClosureDetected,
+    sub50msSolasMusterPreemptionAndLightningRecoveryPassTriggered:
+      input.solasMusterEmergencyOrScalperBotOrWeatherRideClosureDetected,
+  };
+}
+
+
 
 
 

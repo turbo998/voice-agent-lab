@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **672 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **673 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（672 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（673 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（649 篇）
+### 3.3 高价值企业行业解决方案蓝图（650 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -716,3 +716,4 @@
 670. **电信宽带运营商（`TR-069/TR-369` 光猫秒级自愈 + `SIM Swap` 防劫持硬件锁）与宠物医疗急诊 / 智慧牧场（`ASPCA` 毒物胃扭转 `<80ms` 抢占 + 免提耳标休药期锁）实战指南（里程碑 `#670`：振铃 `<85ms` 查 `OLT` 光衰 `Rx < -27dBm` 免重启直派熔接配 `TR-369` `18s` 信道自愈将宽带 FCR 从 `34.0%` 提至 `81.6%` 砍掉 `62.4%` 装维上门、`VoWiFi` 重启 90s 蜂窝回呼与禁纯语音换 `eSIM`/携转锁、以及 `<80ms` 犬胃扭转/猫百合急诊抢占、猫禁氯菊酯硬锁与牧场 `<120ms` `FDA CVM` 弃奶期挤奶厅排废阀联锁实现 `0.00%` 大罐污染）方案**：[中文](./telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.md) | [EN](./telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.en.md)
 671. **海运港口码头调度（`Navis N4 TOS` + 甚高频 `VHF` 抗风浪 + `ISO 6346` 箱号校验锁）与航空机务维修 `MRO`（`AMOS/TRAX` + `ATA-100` 航材 + `FOD` 工具清点零遗留）实战指南（`88dB` 海风下 `ISO 6346` 第 11 位模 11 多项式解码将集装箱号错识率从 `19.4%` 压至 `0.18%`、`[集卡旋锁解锁 ∩ 地面工人 UWB 净空]` 起升防倾覆锁配 `28秒` 智能闸口异常放行、以及按飞机 `MSN` 批次硬隔离 `AMM` 扭矩检索、智能工具车 `RFID 100%` 归位零 `FOD` 闭锁与必检项 `RII` 主修+检验员异构双声纹会签锁单机过站省 `4.2分钟`）方案**：[中文](./maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.md) | [EN](./maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.en.md)
 672. **临床试验受试者随访（`ePRO` 零诱导提问 + `FDA 21 CFR Part 11` + `MedDRA` 严重不良事件 `<90ms` 抢占）与快消 `B2B` 批零订货（箱/托量纲 `AST` + 空瓶押金促销状态机）实战指南（`SHA-256` 锁定 `IRB` 获批 `SSML` 题干实现 `0.00%` 改写偏倚并将脱落率从 `26.4%` 压至 `3.1%`、`<90ms` 捕获黑便/晕厥 `SAE` 桥接 `PI` 并 `15秒` 生成 `MedDRA E2B(R3)` 快报、以及快消四级包装 `UoM AST` 配 `>3σ` 常备量暴增复诵锁砍掉 `94.8%` 错发拒收与满赠凑单提客单毛利 `+16.4%`）方案**：[中文](./clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.md) | [EN](./clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.en.md)
+673. **豪华邮轮与主题乐园导览（卫星断网端侧船上 `PBX` + `SOLAS` 救生演习 `<50ms` 抢占 + 虚拟排队 `DAS` 无障碍锁）及体育场馆演艺票务（`DOJ ADA` 轮椅伴侣座原子锁 + `FTC` 防黄牛抢票）实战指南（船载双 `L40S` 集群实现公海暴雨断网 `340ms` 全自治配单舱增收 `+$118`、`<50ms SOLAS` 集合站抢占与岸上游 `>=60m` 防误船锁、以及票务 `<80ms PAD` 拦截 `99.6%` 黄牛语音脚本、原子锁定 `[1轮椅+3伴侣]` 平价连座与首句必报 `FTC` 全包总价）方案**：[中文](./cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.md) | [EN](./cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.en.md)
