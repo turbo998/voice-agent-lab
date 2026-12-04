@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **657 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **658 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (657 Bilingual Guides)
+## 3. Solution Architect Selection Guides (658 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (634 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (635 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -701,3 +701,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 655. **Microsoft Enterprise Voice AI Stack Selection Guide (`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit`): `150,000-Min/Mo` Low-Code vs. Pro-Code FinOps Inflection, "Better Together" Hybrid (`310ms` `Foundry PTU` Hot Path + Async `Copilot Studio` `1,400+` Connectors + `<150ms` `D365 CIF v2` Screen-Pop), `$0.116 → $0.049/min` (`-$486.2k/Yr` @ 600k Mins/Mo) & Unified `Microsoft Entra Agent ID` + `Purview` Governance**: [EN](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.en.md) | [中文](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.md)
 656. **Global Cloud Contact Center (`CCaaS`) & Voice AI Platform Selection Guide (`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect + Nova Sonic` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI`): `$0.135/Call` Cloud-Native vs. `$1.10/Resolution` Flat Outcome Markup (`-$1.498M/Yr` @ 2M Calls), Brownfield Front-Door `SBC` `68.4%` Deflection + `0ms SIP REFER` Release (`$0` `AudioHook` Tax, `-$819.3k/Yr`) & `140+` Locale `CNV` + `Teams Swarming` (`72h → 4m`)**: [EN](./cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.en.md) | [中文](./cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.md)
 657. **Financial & Healthcare Regulated Real-Time Voice AI Selection Guide (Wealth Dual-Recording `SHA-256` Locked-`SSML` `20s` Checkpoints + Insurance Anti-Estoppel FNOL + `HIPAA` Clinical Red-Flag & `LASA` Rx Lock): `64.0% → 99.7%` 1st-Pass Dual-Recording QA (`-54.2%` Duration), `120ms` Anti-Estoppel Shield + `<100ms` Flooded-Engine Hydro-Lock Preemptor & `<100ms` Chest-Pain RN Bridge + Active-Rx `LASA` Lock & `[mm:ss]` `FHIR draft` Sandbox (`+$392.0k/10k Hrs`)**: [EN](./bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.md)
+658. **Enterprise Voice-Native RAG (`Azure AI Search / Qdrant`) & Voice FinOps Capacity Planning (`Azure PTU` vs. `PayGo` Spillover) Selection Guide: `T-300ms` Speculative Partial-ASR Prefetch (`1,850ms → 85ms` Net Lag), 3-Way Phonetic `RRF` (`64.0% → 98.2%` Homophone Recall), Pre-Compiled `<=35-Word` Spoken Cards (`-88.4%` RAG Tokens) & Daytime `P65 PTU` + `>=92%` `<5ms` `PayGo` Spillover + Night QA Valley-Filling (`$0.145 → $0.039/min`, `+$1.06M/10M Mins`)**: [EN](./voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.en.md) | [中文](./voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.md)

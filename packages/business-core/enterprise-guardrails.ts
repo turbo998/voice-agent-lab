@@ -18505,6 +18505,36 @@ export function evaluateBfsiHealthcareRegulated657Guard(input: {
   };
 }
 
+export interface VoiceRagAndFinOpsPtu658Evaluation {
+  policyCode: "VOICE-RAG-FINOPS-658-01";
+  speculativePhoneticRagAndP65PtuRoutingAuthorized: boolean;
+  expiredPolicyOrRawLongPdfChunkOrUnspilled429Blocked: boolean;
+  payGoBurstSpilloverAndNightQaValleyFillingTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice-Native RAG & FinOps Capacity Guardrail (T-300ms Partial-ASR Speculative Prefetch, 3-Way Phonetic RRF, Pre-Compiled <=35-Word Spoken Cards, Bitemporal Validity Filter & Daytime P65 PTU + >=92% <5ms PayGo Spillover) (`VOICE-RAG-FINOPS-658-01`).
+ */
+export function evaluateVoiceRagAndFinOpsPtu658Guard(input: {
+  bitemporalValidityVerifiedAndSpokenCardWithin35Words: boolean;
+  phoneticRrfScoreAbove078AndThreeTurnCompactionActive: boolean;
+  ptuUtilizationAtOrAbove92PercentOrNightValleyWindowActive: boolean;
+}): VoiceRagAndFinOpsPtu658Evaluation {
+  return {
+    policyCode: "VOICE-RAG-FINOPS-658-01",
+    speculativePhoneticRagAndP65PtuRoutingAuthorized:
+      input.bitemporalValidityVerifiedAndSpokenCardWithin35Words &&
+      input.phoneticRrfScoreAbove078AndThreeTurnCompactionActive &&
+      !input.ptuUtilizationAtOrAbove92PercentOrNightValleyWindowActive,
+    expiredPolicyOrRawLongPdfChunkOrUnspilled429Blocked:
+      !input.bitemporalValidityVerifiedAndSpokenCardWithin35Words ||
+      !input.phoneticRrfScoreAbove078AndThreeTurnCompactionActive ||
+      input.ptuUtilizationAtOrAbove92PercentOrNightValleyWindowActive,
+    payGoBurstSpilloverAndNightQaValleyFillingTriggered:
+      input.ptuUtilizationAtOrAbove92PercentOrNightValleyWindowActive,
+  };
+}
+
 
 
 

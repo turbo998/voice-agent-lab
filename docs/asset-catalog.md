@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **657 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **658 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（657 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（658 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（634 篇）
+### 3.3 高价值企业行业解决方案蓝图（635 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -701,3 +701,4 @@
 655. **微软企业级实时语音 AI 全栈选型对比指南：`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit`（确立月通话 `150,000 分钟` 低代码 Credit 计费向 `Azure PTU + SLM` 专业热路径迁移的 FinOps 拐点、“Foundry `310ms` 语音热路径 + 异步复用 `Copilot Studio` 1,400+ 企业连接器 + `D365 CIF v2` `<150ms` 零复述弹屏”强强联合架构在 60 万分钟/月下将单价从 `$0.116/min` 压至 `$0.049/min` 年省 `$48.62万`、以及统一 `Microsoft Entra Agent ID` 与 `Purview` 敏感度标签治理）方案**：[中文](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.md) | [EN](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.en.md)
 656. **全球主流云联络中心（`CCaaS`）与 AI 语音平台选型对比指南：`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect (Nova Sonic)` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI`（拆解 `$1.10/单` 按结果收费在占 80% 简单查单电话上高达 `8.1倍` 的黑盒溢价并切回 `$0.135/通` 透明云原生底座在年 200 万通下净省 `$149.8万`、存量 `Genesys/NICE` 前置企业 SBC 拦截 `68.4%` 话务配 `0ms SIP REFER` 释放免除 `$81.93万/年` `AudioHook` 过路税、以及 `140+` 语种定制 `CNV` 与 `D365 + Teams Swarming` 将二线专家协同从 `72h` 压至 `4m`）方案**：[中文](./cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.md) | [EN](./cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.en.md)
 657. **金融与医疗强监管实时语音 AI 选型与架构设计指南：何时用原生端到端语音追求共情，何时必须切受控级联保障双录、理赔与临床话术 `100%` 受控（银行财富 `R1–R5` 适当性硬锁 + `SHA-256` 锁定 `SSML` 与 `20秒` 段落书签断点续录将双录一次合格率从 `64.0%` 提至 `99.7%`、车险报案 S2S 共情与 `120ms` 反“禁止反言”标准话术分离配暴雨涉水 `<100ms` 禁二次打火锁、以及医疗 `<100ms` 胸痛/卒中急诊护士抢占、在用处方集交集防 `LASA` 串药与 `[mm:ss]` 零查体编造 `FHIR draft` 沙箱每万小时净创效 `$39.2万`）方案**：[中文](./bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.en.md)
+658. **企业实时语音知识库检索（`Voice-Native RAG`）与语音成本容量规划（`Voice FinOps：Azure PTU vs. PayGo`）选型指南（`T-300ms` 流式 `Partial-ASR` 投机预取将句末净检索延迟从 `1,850ms` 压至 `85ms`、稠密向量 + BM25 + 拼音/音素三路 `RRF` 将同音错别字召回率从 `64.0%` 提至 `98.2%`、入库预编译 `<=35字` 口语摘要卡省 `88.4%` RAG Token、以及日间 `P65` 基荷采购 `PTU` 配 `>=92%` 水位 `<5ms` 溢流 `PayGo` 与夜间填谷跑全量话后 QA 将单价从 `$0.145/min` 压至 `$0.039/min` 每千万分钟净省 `$106.0万`）方案**：[中文](./voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.md) | [EN](./voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.en.md)
