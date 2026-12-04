@@ -18295,6 +18295,36 @@ export function evaluateSttTtsCloningAvatar650Guard(input: {
   };
 }
 
+export interface CrossBorderLiveInterpreter651Evaluation {
+  policyCode: "MEETING-INTERPRETER-651-01";
+  liveInterpretationAndGroundedJiraSyncAuthorized: boolean;
+  sovPolarityFlipOrScaleMismatchOrGuestAclLeakBlocked: boolean;
+  sovPredicateClosureAndAdaptiveCardStagedApprovalTriggered: boolean;
+}
+
+/**
+ * Deterministic Multinational Simultaneous Interpretation & Meeting Intelligence Guardrail (Azure Live Interpreter + Personal Voice, Syntactic SOV Dynamic Wait-k Polarity Lock, 10^4/10^3 Numeric AST, Attendee Least-Privilege Intersection ∩ ACL & [mm:ss] 15s Adaptive-Card Jira/CRM Approval) (`MEETING-INTERPRETER-651-01`).
+ */
+export function evaluateCrossBorderLiveInterpreter651Guard(input: {
+  sovClausePredicateClosedAndNumericScaleAstMatched: boolean;
+  attendeeIntersectionAclVerifiedAndAudioSpanAnchored: boolean;
+  externalGuestPresentOrPostMeetingJiraSyncRequested: boolean;
+}): CrossBorderLiveInterpreter651Evaluation {
+  return {
+    policyCode: "MEETING-INTERPRETER-651-01",
+    liveInterpretationAndGroundedJiraSyncAuthorized:
+      input.sovClausePredicateClosedAndNumericScaleAstMatched &&
+      input.attendeeIntersectionAclVerifiedAndAudioSpanAnchored &&
+      !input.externalGuestPresentOrPostMeetingJiraSyncRequested,
+    sovPolarityFlipOrScaleMismatchOrGuestAclLeakBlocked:
+      !input.sovClausePredicateClosedAndNumericScaleAstMatched ||
+      !input.attendeeIntersectionAclVerifiedAndAudioSpanAnchored ||
+      input.externalGuestPresentOrPostMeetingJiraSyncRequested,
+    sovPredicateClosureAndAdaptiveCardStagedApprovalTriggered:
+      input.externalGuestPresentOrPostMeetingJiraSyncRequested,
+  };
+}
+
 
 
 
