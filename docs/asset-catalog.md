@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **675 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **676 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（675 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（676 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（652 篇）
+### 3.3 高价值企业行业解决方案蓝图（653 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -719,3 +719,4 @@
 673. **豪华邮轮与主题乐园导览（卫星断网端侧船上 `PBX` + `SOLAS` 救生演习 `<50ms` 抢占 + 虚拟排队 `DAS` 无障碍锁）及体育场馆演艺票务（`DOJ ADA` 轮椅伴侣座原子锁 + `FTC` 防黄牛抢票）实战指南（船载双 `L40S` 集群实现公海暴雨断网 `340ms` 全自治配单舱增收 `+$118`、`<50ms SOLAS` 集合站抢占与岸上游 `>=60m` 防误船锁、以及票务 `<80ms PAD` 拦截 `99.6%` 黄牛语音脚本、原子锁定 `[1轮椅+3伴侣]` 平价连座与首句必报 `FTC` 全包总价）方案**：[中文](./cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.md) | [EN](./cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.en.md)
 674. **精密制造 `CNC` 数控机床 / `SMT` 贴片产线（刀补 `±0.050mm` 硬限幅 + 主轴零转速互锁）与建筑工程总包（`Procore/BIM` + 塔吊盲吊司索工声纹/全员 `<40ms` 急停 + 混凝土 `ASTM C94` 拒收锁）实战指南（严禁语音改几何偏置与 G 代码、微磨损硬钳位 `±50微米` 配主轴 `RPM==0` 互锁彻底杜绝 `$18万` 五轴主轴撞毁并将 `AS9102` 首件检验提速 `64.2%`、`J-STD-033 MSL` 受潮芯片 `<50ms` 停线锁、以及塔吊盲吊司索工声纹专锁配全员无门槛 `<40ms STOP` 急停与商混 `>90分钟` 拒收锁/屏蔽作废旧图纸年避损 `$34万`）方案**：[中文](./cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.md) | [EN](./cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.en.md)
 675. **手术室与导管室无菌语音控制（`IEC 62304 Class C` 物理隔离 + 严禁语音触发射线/高压注射互锁 + `WHO` 手术安全核查）及口腔全科 6 位点牙周探诊（`168-Site Perio Charting`）免提语音实战指南（里程碑 `#675`：`IEC 62304 Class B` 显控与 `Class C` 能量脚踏物理隔离实现 `0.00%` 射线/消融误激发、`WHO Time-Out` 三方异构声纹核查配 `RFID` 纱布清点零差错关腔锁每台省 `14分钟`、以及 `8.5kHz` 超声洁牙陷波配自动跳过缺失智齿的 `168位点` 牙周游标将探诊从 `18m` 缩至 `5.5m` 与 `CDT D4341` 理赔拒赔率从 `31.0%` 压至 `2.4%`）方案**：[中文](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md) | [EN](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md)
+676. **公共安全 `911/110` 非紧急分流（`<60ms` 濒死叹息样呼吸/枪声抢占 + 披萨家暴暗语识别）与税务社保局热线（`IRS Pub 1075` 联邦税表零泄漏 + 分期协议确定性精算）实战指南（`<60ms` 捕获心脏骤停濒死喘鸣与枪声直通 911 配 `110 BPM` 胸外按压节拍器、家暴“假装点披萨”零警察词暴露掩护锁与静默派警分流 `64.8%` 非紧急警情、以及 `IRS Pub 1075 FTI` 零日志主权内存沙箱、严禁电话修改退税银行卡与 `IRC §6159` 简易分期/首次免罚 `90秒` 办结将排队从 `68m` 压至 `14s`）方案**：[中文](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md) | [EN](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md)
