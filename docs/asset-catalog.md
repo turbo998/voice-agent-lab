@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **663 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **664 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（663 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（664 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（640 篇）
+### 3.3 高价值企业行业解决方案蓝图（641 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -707,3 +707,4 @@
 661. **主权云与物理断网内网实时语音智能体（`Sovereign / Air-Gapped On-Premises Voice AI`）：开源模型选型、GPU 显存 `15/55/30` 硬隔离与 `490ms` 极速推理架构指南（`SenseVoice / Whisper-Turbo` + `vLLM Qwen2.5-32B-FP8 Chunked Prefill` + `VoxCPM-2 / CosyVoice 2.0` 首 `4-Token` 双向流式直推实现 `490ms` 断网首字延迟、`15% / 55% / 30%` 显存硬隔离将单台 `96GB` 节点并发从 `16路` 提升 `6.5倍` 至 `105路` 且 72h 零 OOM、以及 `PKCS#11 HSM` 声纹加密与 `$0.0085/分钟` 3 年摊销成本较云端降本 `79.8%` 净省 `$121.0万`）方案**：[中文](./air-gapped-sovereign-on-prem-voice-ai-15-55-30-gpu-vram-voxcpm2-cosyvoice-vllm-selection-faq.md) | [EN](./air-gapped-sovereign-on-prem-voice-ai-15-55-30-gpu-vram-voxcpm2-cosyvoice-vllm-selection-faq.en.md)
 662. **企业语音智能体长程记忆、口语打断指代消解与跨渠道会话接续（`Long-Horizon Voice Memory & Omnichannel Continuity`：`L1` 播放书签 + `L2` 24h 断点 + `L3` `Zep / Mem0` 双时态图谱）架构选型指南（`L1` `<5ms` `RTP` 播放时间戳书签对齐将列表播报中途打断“就选这个/便宜那个”指代准确率从 `71.4%` 拉升至 `98.9%`、`L2` `24h` Redis 掉线热断点配 App 报错 `<80ms` 预拉取将客户重复口述率从 `48.2%` 压至 `1.9%` 每通省 `62秒`、以及 `L3` `Zep / Mem0` 双时态图谱在振铃期预热 `<=180-Token` 画像实现通话中 `0ms` 检索开销与家庭共号验身前隐私锁每百万通净省 `$38.4万`）方案**：[中文](./long-horizon-voice-memory-rtp-bookmark-pronoun-resolution-zep-mem0-continuity-selection-faq.md) | [EN](./long-horizon-voice-memory-rtp-bookmark-pronoun-resolution-zep-mem0-continuity-selection-faq.en.md)
 663. **航司大面积航延改签（`Airline IRROPS` 万人脉冲）与全球连锁酒店多语种 AI 礼宾（`Oracle Opera PMS`）语音架构设计与选型指南（开口播报前 `<150ms` 先挂 `120秒 Hold-Before-Speak` GDS 原子占座软锁配 `Hold-Before-Cancel` 与机场 `MCT`/过境签校验将抢票改签成功率从 `61.0%` 提至 `99.5%` 耗时从 `140m` 缩至 `65s`、绑定运控 `IOC` 延误码硬锁 `$0` 非自愿差价配无陪儿童 `UMNR` `0ms` 特服专席桥接、以及酒店外线防跟踪狂零房号披露锁与内线 `Stay_ID` 退房 `0ms` 擦除每万小时净省 `$33.4万`）方案**：[中文](./airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.md) | [EN](./airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.en.md)
+664. **工业高噪 `98dB` 现场运维 AR 头盔与餐饮得来速（`QSR Drive-Thru`）点餐语音实战指南：骨传导高低频融合降噪、`OSHA 1910.147 LOTO` 危险操作二次锁与 `1.2m` 锥形波束 `POS Modifier-DAG` 状态机（颅骨骨传导 `<800Hz` + 4 麦端射阵列 `>800Hz` 子带融合将 `98dB` 厂房 WER 从 `41.8%` 压至 `5.4%` 并阻断 `99.6%` 邻位工友喊话、`OSHA LOTO` 电子挂牌联锁 + 4 位安全码复诵实现 `0.00%` 危险误动作配 `0-bps` 头盔端侧 NPU 与 `SAP PM / Maximo CRDT` 同步、以及得来速 `1.2m` 主驾声学锥 + `DRR` 后排串音剥离将幽灵加菜从 `18.4%` 压至 `0.7%` 配 `Toast/Simphony POS Modifier-DAG`、`<60ms OCB` 高亮与 `<250ms` 店员耳麦无感接管单车省 `29秒` 客单提 `+$1.45`）方案**：[中文](./industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.md) | [EN](./industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.en.md)

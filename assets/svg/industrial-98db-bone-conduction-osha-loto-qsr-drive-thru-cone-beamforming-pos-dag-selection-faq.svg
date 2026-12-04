@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg664" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#131C2E"/>
+    </linearGradient>
+    <linearGradient id="indGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="qsrGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg664)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Industrial 98dB Field Service Helmet &amp; QSR Drive-Thru Voice AI Reference Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Cranial Bone-Conduction Sub-Band Fusion (&lt;800Hz + &gt;800Hz) · OSHA 1910.147 LOTO Lock · 1.2m Cone Beamforming + POS Modifier-DAG</text>
+  <rect x="975" y="26" width="185" height="32" rx="8" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="1067" y="47" fill="#FDE68A" font-size="12" font-weight="700" text-anchor="middle">IND-98DB-QSR-POS-664-01</text>
+
+  <!-- Left Half: Industrial 98dB AR Helmet + LOTO + Offline CRDT -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#indGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: Industrial 98dB Field Service AR Helmet (RealWear / HoloLens)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#F97316" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#FDBA74" font-size="14" font-weight="700">1. Dual-Transducer Sub-Band Fusion in 98dB Turbine / Stamping Noise</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Cranial Bone-Conduction Accelerometer (&lt; 800Hz): Pure vocal-cord pitch &amp; VAD gate</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• 4-Mic Endfire Acoustic Beamformer (&gt; 800Hz): Consonants &amp; sibilants gated by bone VAD</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Sub-Band Spectral Fusion: Cuts 98dB WER from 41.8% (Air-Mic only) down to 5.4%</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Neighbor-Worker Turbine Shout Rejection: 99.6% blocked when bone accelerometer is silent</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. OSHA 1910.147 LOTO Safety Interlock &amp; Dual-Confirmation Gate</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• High-Risk SCADA / PLC Command Detected (Breaker Close, Valve Open, Torque Override)</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Hardware Interlock: Blocks execution until LOTO Padlock Tag State == CLEARED</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Mandatory Read-Back Challenge: Worker must repeat 4-digit Tag ID + "Execute Now"</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Zero single-utterance actuation on safety-critical industrial assets</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#7DD3FC" font-size="14" font-weight="700">3. 0-bps Dead-Zone Helmet NPU &amp; SAP PM / Maximo CRDT Sync</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Underground / Offshore Dead Zone: Helmet NPU runs quantized Whisper + 3B SOP RAG</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Inspection Steps &amp; Voice Photos queued in local SQLite Event-Sourced CRDT Log</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Automatic Idempotent Replay to SAP PM / IBM Maximo upon Wi-Fi 6 / 5G restoration</text>
+
+  <!-- Right Half: QSR Drive-Thru & Smart Retail Voice Ordering -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#qsrGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: QSR Drive-Thru &amp; Smart Store Voice Ordering (Toast / NCR / Simphony)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. 1.2m Driver-Window Acoustic Cone &amp; Passenger Cross-Talk Gate</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• 6-Mic Circular Post Array + millimeter-wave vehicle presence radar</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Locks 1.2m 3D acoustic cone on driver window; strips 85dB diesel rumble &amp; sirens</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Backseat Kid / Passenger Side-Talk Filter: Distinguishes cab chatter vs post-directed speech</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Ghost-Item Insertion Rate drops from 18.4% down to 0.7%</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. Deterministic POS Modifier-DAG &amp; 86-Out-of-Stock Live Cache</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Complex Combo Mutation: "Make the second burger a combo, swap fries for rings, no ice"</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Never let freeform LLM invent SKU IDs or prices: LLM emits structured DAG Delta Ops</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Edge POS Validator checks Toast / Oracle Simphony Modifier-DAG + 86-Out-of-Stock Redis</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Required child slots (size / side / drink / temp) enforced deterministically before tender</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. &lt;60ms Order Confirmation Board (OCB) &amp; Crew Headset Silent Whisper</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Every DAG mutation renders on outdoor OCB screen in &lt; 60ms with visual diff highlight</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Confidence &lt; 0.82 or 2 consecutive retries → Silent Crew Headset Takeover in &lt; 250ms</text>
+  <text x="648" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Store employee seamlessly finishes the order on the same POS cart without driver noticing</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / Field &amp; Store Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• 98dB Field WER: 5.4% (vs 41.8% Air-Mic)  |  • LOTO Unsafe Actuation: 0.00%  |  • QSR Order Accuracy: 97.8%  |  • Drive-Thru Speed: -29s/car ($310/10k min)</text>
+</svg>

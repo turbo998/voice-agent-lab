@@ -18685,6 +18685,37 @@ export function evaluateAirlineIrropsHotelPms663Guard(input: {
   };
 }
 
+export interface Industrial98dbQsrDriveThru664Evaluation {
+  policyCode: "IND-98DB-QSR-POS-664-01";
+  industrialScadaActuationAndPosDagOrderCommitAuthorized: boolean;
+  lotoUnsafeActuationOrGhostPassengerItemOr86OutOfStockBlocked: boolean;
+  zeroBpsHelmetNpuCrdtAndSub250msCrewWhisperTakeoverTriggered: boolean;
+}
+
+/**
+ * Deterministic Industrial 98dB Field Service AR Helmet (<800Hz Cranial Bone-Conduction + >800Hz Air Sub-Band Fusion, OSHA 1910.147 LOTO Tag Interlock & 4-Digit Read-Back Challenge, 0-bps Edge NPU CRDT Sync) & QSR Drive-Thru Voice Ordering (1.2m Driver-Window Cone + DRR Passenger Cross-Talk Gate, Toast/Simphony POS Modifier-DAG + 86-Out-of-Stock Lock & <250ms Silent Crew Whisper Takeover) (`IND-98DB-QSR-POS-664-01`).
+ */
+export function evaluateIndustrial98dbQsrDriveThru664Guard(input: {
+  boneSubBandVadAndOshaLotoTagClearedWithReadBackVerified: boolean;
+  driver12mConeDrrVerifiedAndPosModifierDag86InStockValid: boolean;
+  zeroBpsDeadZoneOrLowConfidenceCrewWhisperTakeoverDetected: boolean;
+}): Industrial98dbQsrDriveThru664Evaluation {
+  return {
+    policyCode: "IND-98DB-QSR-POS-664-01",
+    industrialScadaActuationAndPosDagOrderCommitAuthorized:
+      input.boneSubBandVadAndOshaLotoTagClearedWithReadBackVerified &&
+      input.driver12mConeDrrVerifiedAndPosModifierDag86InStockValid &&
+      !input.zeroBpsDeadZoneOrLowConfidenceCrewWhisperTakeoverDetected,
+    lotoUnsafeActuationOrGhostPassengerItemOr86OutOfStockBlocked:
+      !input.boneSubBandVadAndOshaLotoTagClearedWithReadBackVerified ||
+      !input.driver12mConeDrrVerifiedAndPosModifierDag86InStockValid ||
+      input.zeroBpsDeadZoneOrLowConfidenceCrewWhisperTakeoverDetected,
+    zeroBpsHelmetNpuCrdtAndSub250msCrewWhisperTakeoverTriggered:
+      input.zeroBpsDeadZoneOrLowConfidenceCrewWhisperTakeoverDetected,
+  };
+}
+
+
 
 
 
