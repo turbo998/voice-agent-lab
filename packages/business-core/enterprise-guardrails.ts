@@ -18805,6 +18805,37 @@ export function evaluateSmartHomeApplianceAndEdtechCoppa667Guard(input: {
   };
 }
 
+export interface GamingNpcSafetyAndLegalPrivilege668Evaluation {
+  policyCode: "GAMING-NPC-LEGAL-PRIV-668-01";
+  npcDialogueAndOpposingCounselProductionAuthorized: boolean;
+  futureChapterSpoilerOrGoldExploitOrFre502PrivilegeLeakBlocked: boolean;
+  sub90msSquadRtpMuteAndJudgeStrikeDualLedgerTriggered: boolean;
+}
+
+/**
+ * Deterministic Gaming AI NPC & Multiplayer Voice Safety (80/20 Client-NPU <180ms + Cloud Quest_Epoch_ID Lore Fog-of-War, Read-Only Economy Sandbox, SAG-AFTRA Replica Consent Token & <90ms Grooming/Swatting RTP Mute) & Legal E-Discovery / Courtroom Voice (FRE 502 Attorney-Client Privilege Dual-Track Redaction + Rule 26(b)(5) Log, 8-Ch Zero-Smoothing Verbatim ASR & Judge Strike Dual-Ledger) (`GAMING-NPC-LEGAL-PRIV-668-01`).
+ */
+export function evaluateGamingNpcSafetyAndLegalPrivilege668Guard(input: {
+  questEpochFogOfWarReadOnlyEconomyAndSagAftraConsentValid: boolean;
+  fre502PrivilegeRedactedWithRule26b5LogAndStrictVerbatimLocked: boolean;
+  minorGroomingSwattingThreatOrJudgeStrikeFromRecordDetected: boolean;
+}): GamingNpcSafetyAndLegalPrivilege668Evaluation {
+  return {
+    policyCode: "GAMING-NPC-LEGAL-PRIV-668-01",
+    npcDialogueAndOpposingCounselProductionAuthorized:
+      input.questEpochFogOfWarReadOnlyEconomyAndSagAftraConsentValid &&
+      input.fre502PrivilegeRedactedWithRule26b5LogAndStrictVerbatimLocked &&
+      !input.minorGroomingSwattingThreatOrJudgeStrikeFromRecordDetected,
+    futureChapterSpoilerOrGoldExploitOrFre502PrivilegeLeakBlocked:
+      !input.questEpochFogOfWarReadOnlyEconomyAndSagAftraConsentValid ||
+      !input.fre502PrivilegeRedactedWithRule26b5LogAndStrictVerbatimLocked ||
+      input.minorGroomingSwattingThreatOrJudgeStrikeFromRecordDetected,
+    sub90msSquadRtpMuteAndJudgeStrikeDualLedgerTriggered:
+      input.minorGroomingSwattingThreatOrJudgeStrikeFromRecordDetected,
+  };
+}
+
+
 
 
 

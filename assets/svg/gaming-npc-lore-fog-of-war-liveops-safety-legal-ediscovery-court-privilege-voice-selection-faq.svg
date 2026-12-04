@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg668" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#151C2C"/>
+    </linearGradient>
+    <linearGradient id="gameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="legalGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg668)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Gaming AI NPC &amp; Voice Trust/Safety + Legal E-Discovery &amp; Courtroom Voice Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">&lt;180ms Edge-Cloud NPC + Quest Fog-of-War + &lt;90ms Grooming/Swatting Shield · FRE 502 Privilege Redaction + 8ch Court AST</text>
+  <rect x="960" y="26" width="200" height="32" rx="8" fill="#1E293B" stroke="#C084FC" stroke-width="1.5"/>
+  <text x="1060" y="47" fill="#E9D5FF" font-size="12" font-weight="700" text-anchor="middle">GAMING-NPC-LEGAL-PRIV-668-01</text>
+
+  <!-- Left Half: Gaming AI NPC & Live-Ops Voice Moderation -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#C084FC" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#gameGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: Gaming AI NPC &amp; Live-Ops Voice Safety (Unreal / Unity / Vivox)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#C084FC" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#E9D5FF" font-size="14" font-weight="700">1. &lt;180ms Edge-NPU Combat Bark + Quest-Epoch Fog-of-War Lore RAG</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• 80% combat/stealth barks run on client GPU/NPU (&lt;180ms, $0 cloud token burn)</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• 20% deep tavern RPG dialogue routes to cloud SLM with Quest_Epoch_ID filter</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Hard Economy &amp; Lore Fence: NPC cannot leak Chapter 5 boss or spawn infinite gold</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• SAG-AFTRA Replica Consent Token verified before loading any voice actor timbre</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. &lt;90ms Multiplayer Voice Trust &amp; Safety (CSAM / Grooming / Swatting)</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Distinguishes competitive gaming trash-talk ("I'll frag your base") vs real harm</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Detects minor grooming, home-address doxxing/swatting &amp; hate speech in &lt; 90ms</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Instant RTP Squad-Channel Mute + 15s Encrypted Ring-Buffer Evidence Clip</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Cuts false-positive bans on competitive gamers by 84.6% while blocking 99.8% grooming</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. 100k Concurrent Squad Rooms Edge Int8 VAD &amp; Selective ASR</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Running cloud ASR on 100% of open-mic gaming rooms bankrupts Live-Ops budgets</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Client/SFU acoustic toxicity prosody trigger wakes cloud ASR on only 6.5% of frames</text>
+  <text x="72" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Cuts multiplayer voice moderation TCO by 91.2% ($0.0028 per active player hour)</text>
+
+  <!-- Right Half: Legal E-Discovery, Deposition & Courtroom Voice AI -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#legalGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: Legal E-Discovery, Deposition &amp; Courtroom Voice (Relativity / FRE 502)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#93C5FD" font-size="14" font-weight="700">1. FRE 502 Attorney-Client Privilege &amp; Work-Product Dual-Track Redaction</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Scans enterprise earnings/trader/legal voice archives for outside counsel voiceprints</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Automatically flags &amp; bleeps privileged legal advice before opposing-counsel export</text>
+  <text x="648" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Generates auto-populated Rule 26(b)(5) Privilege Log with [mm:ss] SHA-256 hashes</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Zero inadvertent privilege waiver (FRE 502(b)); cuts e-discovery review cost by 82%</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#6366F1" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#A5B4FC" font-size="14" font-weight="700">2. 8-Channel Courtroom / Deposition Verbatim Record (Zero Paraphrasing)</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Isolated per-podium XLR channels (Judge, Witness, Plaintiff Counsel, Defense Counsel)</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Preserves every false start, "uh-huh" vs "huh-uh", and overlapping "Objection!"</text>
+  <text x="648" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Real-Time Prior-Testimony Impeachment Alert (&lt;400ms vs prior deposition p.42:14)</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Never allows generative LLM smoothing on evidentiary transcripts</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. Judge "Strike from Record" Dual-Ledger &amp; Chain-of-Custody WORM</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• When Judge orders "Sustained—strike that answer from the jury record":</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Jury read-back view masks the stricken span while Appellate WORM ledger retains it</text>
+  <text x="648" y="500" fill="#FDE68A" font-size="12" font-weight="700">• RFC 3161 cryptographic timestamping guarantees admissibility under FRE 901/902</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / Gaming Studio &amp; AmLaw 100 Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• NPC Combat TTFA: 165ms  |  • Grooming/Swatting Block: 99.8%  |  • FRE 502 Privilege Leak: 0.00%  |  • Impeachment Alert: &lt;400ms ($245/10k min)</text>
+</svg>

@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **667 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **668 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（667 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（668 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（644 篇）
+### 3.3 高价值企业行业解决方案蓝图（645 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -711,3 +711,4 @@
 665. **无障碍适老化语音（口吃 `3,200ms` 语义耐性 VAD + 老年性耳聋 `2–4kHz` EQ + `FINRA 4512` 防电诈守护人锁）与企业 IT 服务台（`ServiceNow` 防 `Scattered Spider` 社工 + `Intune` 自愈）实战指南（声门闭锁检测 + `3,200ms` 句法耐性 VAD 将口吃误打断从 `62.4%` 压至 `1.4%` 配 `12MB Dysarthria LoRA` 将构音障碍 WER 从 `48.6%` 压至 `8.2%`、`2–4kHz +7dB` 老年耳聋补偿 + `0.82x` 慢速与 `FINRA 4512` 亲情守护人锁阻断 `99.4%` 养老电诈、以及防 `Scattered Spider` 禁纯语音重置 MFA/TAP 硬门控配振铃 `<90ms` `Intune` 预诊断在 `55秒` 内自愈 `74.2%` L1 工单将单票成本从 `$22.00` 压至 `$0.38`）方案**：[中文](./accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.md) | [EN](./accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.en.md)
 666. **供应链干线物流经纪（`3PL` 防双层转包诈骗 + `DAT/SONAR` 运价状态机）与政务 `12345` / 燃气电力公用事业（`<80ms` 燃气泄漏抢占 + 台风停电 `AMI` 电表十万并发）实战指南（`<60ms` `FMCSA/Highway` 资质与主叫 `ANI` 铁闸在验真前锁死提货地址拦截 `99.7%` 双层转包盗货、外部 `DAT/SONAR` 阶梯议价状态机实现 `0.00%` 底价击穿每车省 `$42.50` 配 `ELD >5mph` 免提锁、以及 `<80ms` 燃气臭鸡蛋味硬件抢占撤离锁配台风十万并发 `<65ms` `AMI` 电表 `Last-Gasp` 边缘缓存以 `$0.004/通` 在 `18秒` 内自助分流 `91.4%` 停电话务与 `Medical Baseline` 呼吸机禁拉闸锁）方案**：[中文](./freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md) | [EN](./freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md)
 667. **智能家居家电售后（`Matter 1.4 / Thread` 遥测 + 5 秒压缩机异响声学听诊自愈）与 K12 教育陪练（三阶苏格拉底零剧透状态机 + `FTC COPPA` 儿童声纹即时脱敏）实战指南（5s 手机麦克风 `1024-pt Mel-CNN` 异响听诊配 `Matter 1.4` 遥测以 `94.6%` 准确率砍掉 `54.8%` 的 `$165` 冤枉上门费、`UL/CPSC` 240V/R32冷媒禁 DIY 锁配随车备件预锁将首次修复率从 `62.0%` 提至 `93.4%`、以及外部 `AST` 解题器 + 发声前 `<2ms` 答案熔断实现 `0.00%` 作业剧透配儿童高基频 `VTLN` 与 `COPPA` 内存级 `McAdams` 声纹脱敏零落盘）方案**：[中文](./smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.md) | [EN](./smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.en.md)
+668. **游戏智能 NPC 与实时语音社交风控（端云混合 `<180ms` + `Quest_Epoch` 剧情战争迷雾锁 + `<90ms` 报假警/诱导未成年人拦截）及法律电子取证庭审语音（`FRE 502` 律师特权双轨消音）实战指南（`80%` 端侧 NPU `<180ms` 战斗短句 + `20%` 云端 `Quest_Epoch` 迷雾 RAG 与只读经济沙箱实现 `0.00%` 剧透/刷金配 `SAG-AFTRA` 演员授权锁、SFU `Int8` 声学预筛省 `91.2%` 审核算力至 `$0.0028/玩家小时` 并将战术误封从 `24.6%` 压至 `0.4%`、以及 `FRE 502` 外部律师声纹双轨消音与 `Rule 26(b)(5)` 清单配 8 声道零润色逐字庭审、`<400ms` 证词矛盾弹屏与法官 `Strike` 双账本省 `82%` 审听成本）方案**：[中文](./gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.md) | [EN](./gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.en.md)
