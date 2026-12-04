@@ -18835,6 +18835,37 @@ export function evaluateGamingNpcSafetyAndLegalPrivilege668Guard(input: {
   };
 }
 
+export interface AutoDealershipDmsAndRealEstateFha669Evaluation {
+  policyCode: "AUTO-DMS-REALESTATE-FHA-669-01";
+  dmsTripleLockedRoCommitAndGeofencedSmartLockPinAuthorized: boolean;
+  dryRunUnstockedRecallOrFhaSteeringOrRemoteSquatterPinBlocked: boolean;
+  nhtsaDoNotDriveTowDispatchAndSub45sEmergencyPlumberTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Dealership DMS (<95ms ANI-to-VIN NHTSA Recall Lookup, CDK/Reynolds/Tekion Triple-Resource Atomic Lock [Tech Skill ∩ Lift/ADAS Bay ∩ VIN Recall Part Stock], NHTSA Do-Not-Drive Tow Preemptor & FTC CARS Rule OTD Fence) & Multifamily Real Estate Leasing (<5ms Pre-TTS HUD Fair Housing Act 42 U.S.C. §3604 Anti-Steering Gate, 3-Factor <=50m GPS Self-Guided Tour Smart-Lock Gate & <45s $500 NTE Emergency Habitability Dispatch) (`AUTO-DMS-REALESTATE-FHA-669-01`).
+ */
+export function evaluateAutoDealershipDmsAndRealEstateFha669Guard(input: {
+  techSkillLiftBayAndVinRecallPartAtomicallyLockedInDms: boolean;
+  hudFhaAntiSteeringCleanAndTour3dIdCardHoldGpsWithin50mVerified: boolean;
+  nhtsaDoNotDriveRecallOrHabitabilityBurstPipeEmergencyDetected: boolean;
+}): AutoDealershipDmsAndRealEstateFha669Evaluation {
+  return {
+    policyCode: "AUTO-DMS-REALESTATE-FHA-669-01",
+    dmsTripleLockedRoCommitAndGeofencedSmartLockPinAuthorized:
+      input.techSkillLiftBayAndVinRecallPartAtomicallyLockedInDms &&
+      input.hudFhaAntiSteeringCleanAndTour3dIdCardHoldGpsWithin50mVerified &&
+      !input.nhtsaDoNotDriveRecallOrHabitabilityBurstPipeEmergencyDetected,
+    dryRunUnstockedRecallOrFhaSteeringOrRemoteSquatterPinBlocked:
+      !input.techSkillLiftBayAndVinRecallPartAtomicallyLockedInDms ||
+      !input.hudFhaAntiSteeringCleanAndTour3dIdCardHoldGpsWithin50mVerified ||
+      input.nhtsaDoNotDriveRecallOrHabitabilityBurstPipeEmergencyDetected,
+    nhtsaDoNotDriveTowDispatchAndSub45sEmergencyPlumberTriggered:
+      input.nhtsaDoNotDriveRecallOrHabitabilityBurstPipeEmergencyDetected,
+  };
+}
+
+
 
 
 

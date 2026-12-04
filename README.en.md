@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 668 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 668 Guides](#-2-668-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 669 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 669 Guides](#-2-669-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 668 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 669 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (645 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (646 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -742,6 +742,7 @@ flowchart LR
 666. **Supply Chain `3PL` Freight Brokerage (`<60ms` `FMCSA/Highway` Anti-Double-Brokering + `DAT/SONAR` Rate FSM) & Gov `311` / Public Utility (`<80ms` Gas-Leak Preemptor + `100k` `AMI` Storm-Surge Triage) Voice Selection Guide: `<60ms` `MC# + Highway ANI` Gate (`99.7%` Cargo Theft Block), External `DAT/SONAR` Rate-Walk FSM (`0.00%` Ceiling Breach, `-$42.50/load`) + `ELD >5mph` Hands-Free Lock & `<80ms` Gas-Leak Evac Preemptor + `<65ms` `AMI Last-Gasp` Edge Storm Cache (`91.4%` Containment in `18s` @ `$0.004/call`, `Medical Baseline` Moratorium Lock)**: [EN](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md) | [中文](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md)
 667. **Smart Home & White-Goods After-Sales (`Matter 1.4 / Thread` Telemetry + 5s `Mel-CNN` Acoustic Stethoscope) & K12 EdTech Voice Tutor (`3-Rung Socratic` Zero-Spoiler FSM + `FTC COPPA` In-RAM Voice Anonymization) Selection Guide: 5s Phone-Mic `Mel-CNN` + `Matter 1.4` Triage (`94.6%` Acc, `-54.8%` `$165` Truck Rolls), `UL/CPSC` 240V/R32 DIY Lock + Van SKU Pre-Stage (`62.0% → 93.4% FTFR`) & External `AST` + `<2ms` Pre-TTS Spoiler Gate (`0.00%` Answer Leaks) + Child `250–450Hz VTLN` ASR (`29.8% → 4.1% WER`) & `COPPA` In-RAM `McAdams` Anonymizer (`0s` Disk Write)**: [EN](./docs/smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.en.md) | [中文](./docs/smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.md)
 668. **Gaming AI NPC & Live-Ops Voice Trust/Safety (`<180ms` Edge-Cloud Split + `Quest_Epoch` Lore Fog-of-War + `<90ms` Grooming/Swatting Shield) & Legal E-Discovery / Courtroom Voice (`FRE 502` Dual-Track Privilege Redaction) Selection Guide: `80%` Client-NPU (`165ms`, `$0` Cloud Cost) + `20%` `Quest_Epoch` RAG (`0.00%` Spoilers/Gold Exploits) + `SAG-AFTRA` Token, Edge `Int8` Safety Gate (`-91.2%` TCO, `24.6% → 0.4%` False Bans, `<90ms` Threat Mute) & `FRE 502` Counsel Voiceprint Bleep + `Rule 26(b)(5)` Log + 8-Ch Verbatim ASR & `<400ms` Impeachment Alert (`-82%` Review Cost)**: [EN](./docs/gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.en.md) | [中文](./docs/gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.md)
+669. **Automotive Dealership `DMS` (`CDK/Reynolds/Tekion` Triple-Lock + `NHTSA` Recall & Loaner Gate) & Real Estate Property Management (`Yardi/AppFolio` `HUD Fair Housing Act` Shield + `50m GPS` Smart-Lock Gate) Selection Guide: `<95ms` `ANI-to-VIN` Recall Lookup + `[Tech ∩ Bay ∩ Part]` Atomic Lock (`22.4% → 0.00%` Dry-Run Visits, `+$310/RO`), `Do-Not-Drive` Tow Preemptor & `<5ms` Pre-TTS `HUD FHA` Anti-Steering Gate (`100%` Audit Pass) + `3D ID + $1 Hold + <=50m GPS` Tour Lock (`0.00%` Squatting) & `<45s` `$500 NTE` Emergency Dispatch**: [EN](./docs/auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.en.md) | [中文](./docs/auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.md)
 
 ---
 

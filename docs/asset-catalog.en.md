@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **668 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **669 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (668 Bilingual Guides)
+## 3. Solution Architect Selection Guides (669 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (645 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (646 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -712,3 +712,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 666. **Supply Chain `3PL` Freight Brokerage (`<60ms` `FMCSA/Highway` Anti-Double-Brokering + `DAT/SONAR` Rate FSM) & Gov `311` / Public Utility (`<80ms` Gas-Leak Preemptor + `100k` `AMI` Storm-Surge Triage) Voice Selection Guide: `<60ms` `MC# + Highway ANI` Gate (`99.7%` Cargo Theft Block), External `DAT/SONAR` Rate-Walk FSM (`0.00%` Ceiling Breach, `-$42.50/load`) + `ELD >5mph` Hands-Free Lock & `<80ms` Gas-Leak Evac Preemptor + `<65ms` `AMI Last-Gasp` Edge Storm Cache (`91.4%` Containment in `18s` @ `$0.004/call`, `Medical Baseline` Moratorium Lock)**: [EN](./freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md) | [中文](./freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md)
 667. **Smart Home & White-Goods After-Sales (`Matter 1.4 / Thread` Telemetry + 5s `Mel-CNN` Acoustic Stethoscope) & K12 EdTech Voice Tutor (`3-Rung Socratic` Zero-Spoiler FSM + `FTC COPPA` In-RAM Voice Anonymization) Selection Guide: 5s Phone-Mic `Mel-CNN` + `Matter 1.4` Triage (`94.6%` Acc, `-54.8%` `$165` Truck Rolls), `UL/CPSC` 240V/R32 DIY Lock + Van SKU Pre-Stage (`62.0% → 93.4% FTFR`) & External `AST` + `<2ms` Pre-TTS Spoiler Gate (`0.00%` Answer Leaks) + Child `250–450Hz VTLN` ASR (`29.8% → 4.1% WER`) & `COPPA` In-RAM `McAdams` Anonymizer (`0s` Disk Write)**: [EN](./smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.en.md) | [中文](./smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.md)
 668. **Gaming AI NPC & Live-Ops Voice Trust/Safety (`<180ms` Edge-Cloud Split + `Quest_Epoch` Lore Fog-of-War + `<90ms` Grooming/Swatting Shield) & Legal E-Discovery / Courtroom Voice (`FRE 502` Dual-Track Privilege Redaction) Selection Guide: `80%` Client-NPU (`165ms`, `$0` Cloud Cost) + `20%` `Quest_Epoch` RAG (`0.00%` Spoilers/Gold Exploits) + `SAG-AFTRA` Token, Edge `Int8` Safety Gate (`-91.2%` TCO, `24.6% → 0.4%` False Bans, `<90ms` Threat Mute) & `FRE 502` Counsel Voiceprint Bleep + `Rule 26(b)(5)` Log + 8-Ch Verbatim ASR & `<400ms` Impeachment Alert (`-82%` Review Cost)**: [EN](./gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.en.md) | [中文](./gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.md)
+669. **Automotive Dealership `DMS` (`CDK/Reynolds/Tekion` Triple-Lock + `NHTSA` Recall & Loaner Gate) & Real Estate Property Management (`Yardi/AppFolio` `HUD Fair Housing Act` Shield + `50m GPS` Smart-Lock Gate) Selection Guide: `<95ms` `ANI-to-VIN` Recall Lookup + `[Tech ∩ Bay ∩ Part]` Atomic Lock (`22.4% → 0.00%` Dry-Run Visits, `+$310/RO`), `Do-Not-Drive` Tow Preemptor & `<5ms` Pre-TTS `HUD FHA` Anti-Steering Gate (`100%` Audit Pass) + `3D ID + $1 Hold + <=50m GPS` Tour Lock (`0.00%` Squatting) & `<45s` `$500 NTE` Emergency Dispatch**: [EN](./auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.en.md) | [中文](./auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.md)
