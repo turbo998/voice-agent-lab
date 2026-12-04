@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 645 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 645 Guides](#-2-645-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 646 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 646 Guides](#-2-646-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 645 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 646 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (622 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (623 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -719,6 +719,7 @@ flowchart LR
 643. **Smart Luxury Mall 3D Wayfinding Kiosk, VIC Clienteling Copilot & Airport Duty-Free (`VAT Refund`) Voice AI Selection Guide: `<1.2m` `ToF` Lip-Gated Kiosk + `<1.5s` Walk-Away Wipe (`34.0% → 1.9%` Bystander Hijack), 400-Maison `IPA` Lexicon + SA Whisper Earpiece & Quota-Vault Lock (`+42.4%` Salon Conversion) & `>=45m` `AODB` Flight Gate Cut-Off + `28s` 18-Lang Customs `e-Tax Free` (`38m → 28s` Queue, `+$2.44M/Yr`)**: [EN](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.en.md) | [中文](./docs/smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.md)
 644. **Semiconductor Fab Cleanroom (`SECS/GEM`), Industrial Robotics & Tier-IV Data Center (`MOP / SOP`) Voice AI Selection Guide: Bunny-Suit Bone-Conduction + Mask Formant DSP (`21.8% → 1.4% WER`), Hands-Free `SECS/GEM` `OCAP` Triage + `$250k` `FOUP` Recipe & `N2 Purge` Interlock (`-46.2%` Tool `MTTR`) & Zero-Skip `MOP` Breaker Vision + `Two-Man Rule` Voiceprint (`+$4.12M/Yr`)**: [EN](./docs/semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.en.md) | [中文](./docs/semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.md)
 645. **Commercial Real Estate Smart Building (`BMS / BACnet`), Elevator Emergency Intercom (`ASME A17.1 / EN 81-28`) & Facility `CMMS` (`Yardi / ServiceNow`) Voice AI Selection Guide: `<1.2s` Entrapment Triage + `94.2%` False-Alarm Filter (`42m → 14m` Rescue), 5s `BACnet VAV` Auto-Heal (`79.0%` Zero-Dispatch) + 8s Pipe-Burst Valve Shutoff (`-68.4%` Flood Loss) & `Yardi` `NNN` Lease Matrix (`+$2.16M/Yr`)**: [EN](./docs/commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.en.md) | [中文](./docs/commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.md)
+646. **Native Speech-to-Speech (`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`) vs. Cascaded (`STT + LLM + TTS`) vs. Hybrid Dual-Track Dynamic Hot-Switch & FinOps Selection Guide: `75%` `310ms` S2S Fast Track + `25%` `<15ms` Shared-CNV `SHA-256` Locked-`SSML` Safe Track (`64.0% → 99.8%` Compliance QA), 3-Turn Rolling Audio Compaction (`$1,480 → $540` per 10k Mins, `-63.8%` TCO) & `T-300ms` Speculative RAG + First-Comma TTS (`660ms` Latency, `+$1.64M/Yr` @ 1M Mins/Mo)**: [EN](./docs/native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.en.md) | [中文](./docs/native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.md)
 
 ---
 

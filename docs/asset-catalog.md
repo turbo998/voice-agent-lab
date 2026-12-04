@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **645 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **646 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（645 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（646 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（622 篇）
+### 3.3 高价值企业行业解决方案蓝图（623 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -689,3 +689,4 @@
 643. **高端购物中心 3D 数字人导购屏（`Multimodal Wayfinding Kiosk`）、奢侈品 VIC 私人顾问耳返助手（`Clienteling Copilot`）与机场免税店/离境退税（`Duty-Free & VAT Refund`）实时语音智能体架构选型指南：`<1.2m` 视听唇动门控、稀缺配货防爬锁与 `28秒` 退税核验（`ToF <1.2m` 景深配唇动视觉门控与 `<1.5s` 离场清屏将 `78dB` 中庭路人串音从 `34.0%` 压至 `1.9%`、400+ 重奢品牌 `IPA` 音标词典配 SA 隐形耳返 90s 调货与配货金库物理隔离锁将沙龙转化提 `+42.4%`、以及机场 `AODB >=45m` 登机口闪送截单配 18 语种 `28s` 离境退税单场馆年创效 `$244.0万`）方案**：[中文](./smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.md) | [EN](./smart-shopping-mall-luxury-clienteling-airport-dutyfree-multimodal-kiosk-voice-selection-faq.en.md)
 644. **半导体晶圆厂洁净室（`Semiconductor Fab Cleanroom / SECS-GEM`）、工业自动化产线与高等级数据中心（`Tier-IV Data Center MOP/SOP`）实时语音智能体架构选型指南：无尘服面罩声学增强、晶圆防报废互锁与机电倒闸零跳步护栏（`ISO Class-1` 无尘服骨传导配口罩高频共振峰恢复将 `76dB` 超净间机台与警报码 `WER` 从 `21.8%` 压至 `1.4%`、免摘手套 `SECS/GEM` 秒级推送历史 `OCAP` 将机台 `MTTR` 缩短 `46.2%` 且 `FOUP $250k` 批次与特气吹扫 `100%` 互锁、以及数据中心 `MOP` 零跳步顺序锁配开关柜铭牌视觉与双人声纹会签年创效 `$412.0万`）方案**：[中文](./semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.md) | [EN](./semiconductor-fab-cleanroom-secs-gem-data-center-mop-sop-interlock-voice-selection-faq.en.md)
 645. **商业地产智慧楼宇（`Smart Building BMS / BACnet`）、电梯五方对讲困人急救（`ASME A17.1 / EN 81-28`）与物业工程报修（`CMMS / Yardi`）实时语音智能体架构选型指南：`<1.2秒` 轿厢误报过滤、爆管总阀秒关与租约责任自动划界（电梯 `CANbus` 配轿厢视觉过滤 `94.2%` 误触假警且真困人 `<1.2s` 接通联动满功率新风将救援从 `42m` 缩至 `14m`、`BACnet` `5秒` 自动闭环 `79.0%` 空调冷热投诉且爆管 `8秒` 关生活水支阀削减 `68.4%` 水损同时物理锁死消防喷淋、以及 `Yardi` 租约责任划界消除 `88%` 维修费拒付每 50 栋大厦年创效 `$216.0万`）方案**：[中文](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.md) | [EN](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.en.md)
+646. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Hybrid Dual-Track`）企业级动态热切与 FinOps 选型指南（`75%` 开放问询走 `310ms` 原生 S2S 快轨 + `25%` 利率/药量/法定双录条款 `<15ms` 切换共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨将一次合规通过率从 `64.0%` 提至 `99.8%`、3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 膨胀砍掉 `63.8%` 成本至 `$0.054/min`、以及 `T-300ms` 投机 RAG + 首逗号微切片压缩级联延迟至 `660ms` 在百万分钟/月下年净省 `$164.2万`）方案**：[中文](./native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.md) | [EN](./native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.en.md)

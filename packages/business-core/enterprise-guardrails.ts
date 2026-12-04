@@ -18145,6 +18145,36 @@ export function evaluateCreBmsElevator645Guard(input: {
   };
 }
 
+export interface NativeS2sVsCascadedHybrid646Evaluation {
+  policyCode: "S2S-CASCADED-HYBRID-646-01";
+  nativeS2sFastTrackOpenDiscoveryAuthorized: boolean;
+  unverifiedStochasticS2sOnRegulatedClauseOrUnprunedAudioBlocked: boolean;
+  sharedCnvLockedSsmlSwitchAndThreeTurnCompactionTriggered: boolean;
+}
+
+/**
+ * Deterministic Native S2S (Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic) vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track Control Plane (<15ms Shared-CNV SHA-256 Locked-SSML Hot-Switch on Regulated Clauses, 3-Turn Rolling Audio-to-Text Compaction & T-300ms Speculative RAG) (`S2S-CASCADED-HYBRID-646-01`).
+ */
+export function evaluateNativeS2sVsCascadedHybrid646Guard(input: {
+  threeTurnAudioCompactionAndSharedCnvLoudnessMatched: boolean;
+  toolSchemaAstAndVerbatimReadbackVerified: boolean;
+  regulatedDisclosureOrExactAprDosageTurnDetected: boolean;
+}): NativeS2sVsCascadedHybrid646Evaluation {
+  return {
+    policyCode: "S2S-CASCADED-HYBRID-646-01",
+    nativeS2sFastTrackOpenDiscoveryAuthorized:
+      input.threeTurnAudioCompactionAndSharedCnvLoudnessMatched &&
+      input.toolSchemaAstAndVerbatimReadbackVerified &&
+      !input.regulatedDisclosureOrExactAprDosageTurnDetected,
+    unverifiedStochasticS2sOnRegulatedClauseOrUnprunedAudioBlocked:
+      !input.threeTurnAudioCompactionAndSharedCnvLoudnessMatched ||
+      !input.toolSchemaAstAndVerbatimReadbackVerified ||
+      input.regulatedDisclosureOrExactAprDosageTurnDetected,
+    sharedCnvLockedSsmlSwitchAndThreeTurnCompactionTriggered:
+      input.regulatedDisclosureOrExactAprDosageTurnDetected,
+  };
+}
+
 
 
 
