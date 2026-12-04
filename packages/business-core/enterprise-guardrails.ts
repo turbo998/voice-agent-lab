@@ -18565,6 +18565,36 @@ export function evaluateOutboundAmdAndVisionCobrowsing659Guard(input: {
   };
 }
 
+export interface VoiceEvalOpsAndSecurity660Evaluation {
+  policyCode: "EVALOPS-VOICE-SEC-660-01";
+  canaryReleaseAndPrivilegedToolCallAuthorized: boolean;
+  loopbackSttFailureOrDeepfakeCloneOrIndirectInjectionBlocked: boolean;
+  lkgAutoRollbackAnd120msAudioHoldbackTruncationTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice EvalOps & Zero-Trust Security Guardrail (500-Call 5dB-SNR Acoustic CI with Loopback STT Verification, Unified voice.turn.id 7-Hop OpenTelemetry Waterfall, <15s Call-ID Sticky Canary Rollback, <80ms ISO 30107-3 Vocoder PAD, Quarantined Dual-LLM & 120ms Audio Holdback Breaker) (`EVALOPS-VOICE-SEC-660-01`).
+ */
+export function evaluateVoiceEvalOpsAndSecurity660Guard(input: {
+  fiveHundredCallAcousticCiAndLoopbackSttPassed: boolean;
+  iso30107VocoderPadAndQuarantinedDualLlmOpaVerified: boolean;
+  canaryAcousticRegressionOrHallucinatedPromiseDetected: boolean;
+}): VoiceEvalOpsAndSecurity660Evaluation {
+  return {
+    policyCode: "EVALOPS-VOICE-SEC-660-01",
+    canaryReleaseAndPrivilegedToolCallAuthorized:
+      input.fiveHundredCallAcousticCiAndLoopbackSttPassed &&
+      input.iso30107VocoderPadAndQuarantinedDualLlmOpaVerified &&
+      !input.canaryAcousticRegressionOrHallucinatedPromiseDetected,
+    loopbackSttFailureOrDeepfakeCloneOrIndirectInjectionBlocked:
+      !input.fiveHundredCallAcousticCiAndLoopbackSttPassed ||
+      !input.iso30107VocoderPadAndQuarantinedDualLlmOpaVerified ||
+      input.canaryAcousticRegressionOrHallucinatedPromiseDetected,
+    lkgAutoRollbackAnd120msAudioHoldbackTruncationTriggered:
+      input.canaryAcousticRegressionOrHallucinatedPromiseDetected,
+  };
+}
+
 
 
 

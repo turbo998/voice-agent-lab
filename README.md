@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 659 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 659 篇选型指南](#-二659-篇企业级语音架构选型指南中英双语) |
+| **🧭 660 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 660 篇选型指南](#-二660-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、659 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、660 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（636 篇）
+### 3.3 高价值企业行业解决方案蓝图（637 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -733,6 +733,7 @@ flowchart LR
 657. **金融与医疗强监管实时语音 AI 选型与架构设计指南：何时用原生端到端语音追求共情，何时必须切受控级联保障双录、理赔与临床话术 `100%` 受控（银行财富 `R1–R5` 适当性硬锁 + `SHA-256` 锁定 `SSML` 与 `20秒` 段落书签断点续录将双录一次合格率从 `64.0%` 提至 `99.7%`、车险报案 S2S 共情与 `120ms` 反“禁止反言”标准话术分离配暴雨涉水 `<100ms` 禁二次打火锁、以及医疗 `<100ms` 胸痛/卒中急诊护士抢占、在用处方集交集防 `LASA` 串药与 `[mm:ss]` 零查体编造 `FHIR draft` 沙箱每万小时净创效 `$39.2万`）方案**：[中文](./docs/bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.en.md)
 658. **企业实时语音知识库检索（`Voice-Native RAG`）与语音成本容量规划（`Voice FinOps：Azure PTU vs. PayGo`）选型指南（`T-300ms` 流式 `Partial-ASR` 投机预取将句末净检索延迟从 `1,850ms` 压至 `85ms`、稠密向量 + BM25 + 拼音/音素三路 `RRF` 将同音错别字召回率从 `64.0%` 提至 `98.2%`、入库预编译 `<=35字` 口语摘要卡省 `88.4%` RAG Token、以及日间 `P65` 基荷采购 `PTU` 配 `>=92%` 水位 `<5ms` 溢流 `PayGo` 与夜间填谷跑全量话后 QA 将单价从 `$0.145/min` 压至 `$0.039/min` 每千万分钟净省 `$106.0万`）方案**：[中文](./docs/voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.md) | [EN](./docs/voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.en.md)
 659. **企业合规智能外呼（`Outbound Voice AI`：`<380ms` 投机式信箱检测 `Speculative AMD` / `STIR/SHAKEN + TCPA`）与语音+视觉相机看图同屏（`Voice + 1.8s Camera Co-Browsing`）架构选型指南（`<380ms` 投机式问候将前 3 秒死寂秒挂率从 `78.4%` 压至 `3.8%` 并 `<650ms` 识破信箱释放大模型省 `74.0%` Token、呼前 `PEWC` 授权哈希 + 双时区宵禁锁与 `<100ms` 零挽留 `DNC` 熔断、以及通话不断线免 App 下发相机短链 `1.8秒` 解码 17 位铭牌并画 AR 红圈砍掉 `48.2%` 的 `$180` 冤枉上门费配截图前浏览器本地 `DOM` 密码硬涂黑合计创效 `$79.1万`）方案**：[中文](./docs/compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.md) | [EN](./docs/compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.en.md)
+660. **企业实时语音智能体评测工程（`Voice EvalOps：Coval / Cekura / Roark / Foundry Eval`）、7 跳 `OpenTelemetry` 瀑布图与防深伪/越狱安全防御（`ISO 30107-3 PAD + Quarantined Dual-LLM`）选型指南（里程碑 `#660`：`500路` 带 `5dB SNR` 底噪与打断改口的声学仿真 CI 配回环 STT 在 `4.2分钟 / $18.50` 内拦截 `96.9%` 语音 Bug、统一 `voice.turn.id` 7 跳 OTel 火焰图将慢通话排障 `MTTR` 从 `4.5小时` 压至 `90秒`、以及前 `1.2s` `<80ms` 声码器活体 `PAD` 拦截 `99.6%` 3 秒克隆音配 `Quarantined Dual-LLM` 与 `120ms` 音频滞留截断每年净创效止损 `$66.98万`）方案**：[中文](./docs/voice-evalops-500-call-acoustic-ci-otel-waterfall-anti-deepfake-dual-llm-security-selection-faq.md) | [EN](./docs/voice-evalops-500-call-acoustic-ci-otel-waterfall-anti-deepfake-dual-llm-security-selection-faq.en.md)
 
 ---
 
