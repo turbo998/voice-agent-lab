@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **654 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **655 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（654 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（655 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（631 篇）
+### 3.3 高价值企业行业解决方案蓝图（632 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -698,3 +698,4 @@
 652. **AI 金牌销售对练（`Sales Roleplay`）、结构化模拟面试（`STAR Mock Interview`）与语言陪练（`Phoneme GOP Coach`）快慢双脑架构选型指南（前台 `350ms` 快脑 `S2S Actor` + 后台异步慢脑 `Critic` 解耦与抗讨好异议状态锁将 AI 买家过早妥协率从 `68.0%` 压至 `0.0%` 并缩短新人开单周期 `46.8%`、医药超适应症/金融保本诱饵 `<100ms` 红牌吹哨中断、并行 `Azure Speech GOP` 帧级对齐将音素错音检出率从 `42.0%` 提至 `96.8%` 配 `1,800ms` 耐性 VAD、以及 `EEOC` 去口音盲评 `[mm:ss]` `BARS` 量表（`0.94 Kappa`）将单场成本从 `$45` 压至 `$0.38` 每万场净创效 `$61.52万`）方案**：[中文](./sales-roleplay-star-interview-language-gop-coach-actor-critic-dual-brain-selection-faq.md) | [EN](./sales-roleplay-star-interview-language-gop-coach-actor-critic-dual-brain-selection-faq.en.md)
 653. **电商直播与线下展厅实时语音数字人（`Voice + Avatar`）导购方案架构设计与选型指南：`80/20` 预烘焙关键帧 `Push/Pop` 插答栈、端侧 `55维 Viseme` 渲染与改价/广告法护栏（直播间 `80%` 预烘焙切片 + `20%` `2.5s` 中性呼吸关键帧 `Push/Pop` 实时点名插答将夜间开播成本从 `$35/h` 压至 `$2.15/h` 并提闲时 GMV `+39.4%`、端侧 `<22ms` `55维 Viseme` 口型驱动将数字人算力从 `$2,200/万分钟` 砍至 `$160/万分钟` 降本 `92.7%`、`<15ms` Redis 底价锁 + 发声前 `<3ms`《广告法》极限词过滤实现 `0` 封号、以及展厅 `ToF <=1.5m + 正视` 唤醒（误唤醒 `0.5%`）配离场 `3.0秒` 隐私清零每万小时净创效 `$32.41万`）方案**：[中文](./livestream-ecommerce-showroom-voice-avatar-push-pop-viseme-price-floor-selection-faq.md) | [EN](./livestream-ecommerce-showroom-voice-avatar-push-pop-viseme-price-floor-selection-faq.en.md)
 654. **车载智能座舱（四音区）与智能硬件（`AI 眼镜 / 随身多模态助手`）端云协同语音架构设计与选型指南：端侧 NPU `155ms` 离线卸载、`ISO 26262` 行车安全互锁与指代单帧抽拍省电 `84.0%`（座舱端侧 NPU `155ms` 离线卸载 `78%` 车控指令配 `<350ms` 隧道双路竞速降级实现地库 `100.0%` 可用并为百万辆车年省 `$1,188万` 云算力、四音区后排儿童权限沙箱与 `ISO 26262 Gear != P` 独立 MCU 互锁实现 `0.00%` 高速越权误动作、以及 AI 眼镜骨传导 `IMU` 唤醒配指代词事件触发 `80KB` 单帧抽拍省电 `84.0%` 将续航从 `38分钟` 拉升至 `8.5小时` 每 10 万台年省 `$153.2万`）方案**：[中文](./in-vehicle-four-zone-cockpit-ai-glasses-edge-npu-iso26262-multimodal-voice-selection-faq.md) | [EN](./in-vehicle-four-zone-cockpit-ai-glasses-edge-npu-iso26262-multimodal-voice-selection-faq.en.md)
+655. **微软企业级实时语音 AI 全栈选型对比指南：`Microsoft Copilot Studio + Dynamics 365 Contact Center` vs. `Azure AI Foundry + ACS + LiveKit`（确立月通话 `150,000 分钟` 低代码 Credit 计费向 `Azure PTU + SLM` 专业热路径迁移的 FinOps 拐点、“Foundry `310ms` 语音热路径 + 异步复用 `Copilot Studio` 1,400+ 企业连接器 + `D365 CIF v2` `<150ms` 零复述弹屏”强强联合架构在 60 万分钟/月下将单价从 `$0.116/min` 压至 `$0.049/min` 年省 `$48.62万`、以及统一 `Microsoft Entra Agent ID` 与 `Purview` 敏感度标签治理）方案**：[中文](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.md) | [EN](./copilot-studio-d365-contact-center-vs-azure-foundry-acs-livekit-better-together-selection-faq.en.md)

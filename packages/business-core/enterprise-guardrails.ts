@@ -18415,6 +18415,36 @@ export function evaluateInVehicleCockpitAiGlasses654Guard(input: {
   };
 }
 
+export interface MicrosoftVoiceStack655Evaluation {
+  policyCode: "MS-VOICE-STACK-655-01";
+  foundryHotPathAndAsyncConnectorAuthorized: boolean;
+  unscopedServicePrincipalOrPurviewConfidentialLeakBlocked: boolean;
+  d365CifV2ScreenPopAndTeamsSwarmingTriggered: boolean;
+}
+
+/**
+ * Deterministic Microsoft Enterprise Voice AI Stack Guardrail (150k-Min/Mo Foundry PTU Hot-Path + Async Copilot Studio Connector Bus, Microsoft Entra Agent ID OBO Scoping, Purview Sensitivity Label RAG Trimming & D365 CIF v2 <150ms Screen-Pop) (`MS-VOICE-STACK-655-01`).
+ */
+export function evaluateMicrosoftVoiceStack655Guard(input: {
+  entraAgentIdOboVerifiedAndPurviewConfidentialTrimmed: boolean;
+  foundryHotPathPtuSizedAndAsyncCommitConnectorScoped: boolean;
+  d365WarmHandoffOrL2TeamsSwarmRequested: boolean;
+}): MicrosoftVoiceStack655Evaluation {
+  return {
+    policyCode: "MS-VOICE-STACK-655-01",
+    foundryHotPathAndAsyncConnectorAuthorized:
+      input.entraAgentIdOboVerifiedAndPurviewConfidentialTrimmed &&
+      input.foundryHotPathPtuSizedAndAsyncCommitConnectorScoped &&
+      !input.d365WarmHandoffOrL2TeamsSwarmRequested,
+    unscopedServicePrincipalOrPurviewConfidentialLeakBlocked:
+      !input.entraAgentIdOboVerifiedAndPurviewConfidentialTrimmed ||
+      !input.foundryHotPathPtuSizedAndAsyncCommitConnectorScoped ||
+      input.d365WarmHandoffOrL2TeamsSwarmRequested,
+    d365CifV2ScreenPopAndTeamsSwarmingTriggered:
+      input.d365WarmHandoffOrL2TeamsSwarmRequested,
+  };
+}
+
 
 
 
