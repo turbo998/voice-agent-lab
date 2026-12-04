@@ -18595,6 +18595,36 @@ export function evaluateVoiceEvalOpsAndSecurity660Guard(input: {
   };
 }
 
+export interface AirGappedSovereignOnPrem661Evaluation {
+  policyCode: "SOVEREIGN-ONPREM-GPU-661-01";
+  fourTokenBiStreamAndXgrammarToolAuthorized: boolean;
+  unisolatedGpuOomRiskOrPlaintextVoiceWeightsBlocked: boolean;
+  redisNPlusOneSub180msFailoverTriggered: boolean;
+}
+
+/**
+ * Deterministic Sovereign & Air-Gapped On-Premises Real-Time Voice AI Guardrail (Hard 15% STT / 55% vLLM / 30% TTS GPU VRAM Isolation, Chunked Prefill=512, First-4-Token Bi-Streaming 490ms TTFA, XGrammar 100% Valid JSON, PKCS#11 HSM Voice Vault & <180ms Redis N+1 Failover) (`SOVEREIGN-ONPREM-GPU-661-01`).
+ */
+export function evaluateAirGappedSovereignOnPrem661Guard(input: {
+  hard15_55_30GpuVramSplitAndChunkedPrefill512Configured: boolean;
+  pkcs11HsmVoiceWeightsInVramAndXgrammarJsonVerified: boolean;
+  primaryGpuNodeHeartbeatLostOrFailoverRequested: boolean;
+}): AirGappedSovereignOnPrem661Evaluation {
+  return {
+    policyCode: "SOVEREIGN-ONPREM-GPU-661-01",
+    fourTokenBiStreamAndXgrammarToolAuthorized:
+      input.hard15_55_30GpuVramSplitAndChunkedPrefill512Configured &&
+      input.pkcs11HsmVoiceWeightsInVramAndXgrammarJsonVerified &&
+      !input.primaryGpuNodeHeartbeatLostOrFailoverRequested,
+    unisolatedGpuOomRiskOrPlaintextVoiceWeightsBlocked:
+      !input.hard15_55_30GpuVramSplitAndChunkedPrefill512Configured ||
+      !input.pkcs11HsmVoiceWeightsInVramAndXgrammarJsonVerified ||
+      input.primaryGpuNodeHeartbeatLostOrFailoverRequested,
+    redisNPlusOneSub180msFailoverTriggered:
+      input.primaryGpuNodeHeartbeatLostOrFailoverRequested,
+  };
+}
+
 
 
 
