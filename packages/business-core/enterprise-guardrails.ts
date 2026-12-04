@@ -18445,6 +18445,36 @@ export function evaluateMicrosoftVoiceStack655Guard(input: {
   };
 }
 
+export interface CloudCcaasComparison656Evaluation {
+  policyCode: "CLOUD-CCAAS-TCO-656-01";
+  frontDoorSbcDeflectionAndCloudNativeVoiceAuthorized: boolean;
+  audioHookDoubleBillingOrFlatOutcomeMarkupBlocked: boolean;
+  zeroMsSipReferTransferAndTeamsSwarmingTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Cloud CCaaS & Voice AI Platform Selection Guardrail ($0.135/Call Transparent Cloud-Native vs. $1.10/Resolution Flat Outcome Gate, Front-Door Enterprise SBC 68.4% Deflection Eliminating AudioHook Tax & 0ms SIP REFER Release) (`CLOUD-CCAAS-TCO-656-01`).
+ */
+export function evaluateCloudCcaasComparison656Guard(input: {
+  frontDoorSbcDeflectionActiveAndZeroAudioHookTaxOnSelfService: boolean;
+  transparentPerMinuteComputeVerifiedWithout8xOutcomeMarkup: boolean;
+  humanSpecialistSipReferTransferOrTeamsSwarmRequested: boolean;
+}): CloudCcaasComparison656Evaluation {
+  return {
+    policyCode: "CLOUD-CCAAS-TCO-656-01",
+    frontDoorSbcDeflectionAndCloudNativeVoiceAuthorized:
+      input.frontDoorSbcDeflectionActiveAndZeroAudioHookTaxOnSelfService &&
+      input.transparentPerMinuteComputeVerifiedWithout8xOutcomeMarkup &&
+      !input.humanSpecialistSipReferTransferOrTeamsSwarmRequested,
+    audioHookDoubleBillingOrFlatOutcomeMarkupBlocked:
+      !input.frontDoorSbcDeflectionActiveAndZeroAudioHookTaxOnSelfService ||
+      !input.transparentPerMinuteComputeVerifiedWithout8xOutcomeMarkup ||
+      input.humanSpecialistSipReferTransferOrTeamsSwarmRequested,
+    zeroMsSipReferTransferAndTeamsSwarmingTriggered:
+      input.humanSpecialistSipReferTransferOrTeamsSwarmRequested,
+  };
+}
+
 
 
 

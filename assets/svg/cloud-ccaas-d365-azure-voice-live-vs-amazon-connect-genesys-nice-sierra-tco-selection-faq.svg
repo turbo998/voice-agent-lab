@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg656" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent656" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg656)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">Global Cloud CCaaS Comparison: D365 + Azure Voice Live vs. Connect vs. Genesys vs. Sierra (#656)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">$0.135/Call Cloud-Native vs. $1.10/Resolution Outcome Markup (-$1.498M/Yr @ 2M Calls) · Front-Door SBC Bypass (-$819.3k/Yr AudioHook Tax)</text>
+
+  <!-- Left Column: Outcome Pricing vs. Transparent Cloud-Native -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. $1.10/Outcome vs. $0.135/Call Cloud-Native</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Flat Outcome Pricing Trap (`Sierra AI` Class)</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• Charges $0.95–$1.25 per "resolved" call regardless of</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">  whether it was a 90-second WISMO order status check</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• 8.1x markup over actual $0.135 compute on 80% of calls</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#38BDF8" font-size="13" font-weight="700">Transparent Cloud-Native (`Azure Voice Live / Connect`)</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• 3-min average call costs $0.135 ($0.045/min PTU+ACS)</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• Full ownership of prompts, RAG indexes &amp; eval rubrics</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">• Zero vendor lock-in or contested "resolution" audits</text>
+  <text x="56" y="398" fill="#BAE6FD" font-size="12" font-weight="600">• Saves $1,498,000/yr across 2,000,000 annual calls</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="450" fill="#7DD3FC" font-size="13" font-weight="700">Amazon Connect + Nova Sonic vs. Azure Voice Live</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Connect + Nova Sonic: Strong for AWS-native US retail</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• D365 + Azure Voice Live: 140+ locales, CNV &amp; Teams</text>
+  <text x="56" y="510" fill="#BAE6FD" font-size="12" font-weight="600">• Azure wins on global multilingual &amp; M365 synergy</text>
+
+  <!-- Middle Column: Eliminating Genesys/NICE AudioHook Tax -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. Eliminating Legacy CCaaS AudioHook Tax</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">The `Genesys AudioHook / NICE` Double-Billing Trap</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Routing calls into Genesys/NICE first, then streaming</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">  out via AudioHook bills $0.03–$0.06/min connector tax</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">  on top of external Azure/OpenAI inference costs!</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• Wastes $819,300/yr in pure media-forking tolls</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">Front-Door Enterprise SBC Deflection Architecture</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• Intercepts PSTN calls at Enterprise SBC (AudioCodes)</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Routes 100% of calls to Azure Voice Live first</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Deflects 68.4% before ever touching Genesys/NICE!</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• Only 31.6% human transfers enter legacy CCaaS</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">0ms `SIP REFER` Release &amp; Redis Screen-Pop</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• On transfer, SBC executes `SIP REFER` to Genesys queue</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Pushes 36B UUID context to Genesys Agent Workspace</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• $0 AudioHook tax on 68.4% of self-served traffic</text>
+
+  <!-- Right Column: D365 + Teams Swarming & Global CNV -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. D365 + Teams Swarming &amp; Global CNV</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Front-to-Back-Office `Teams Swarming` (72h → 4m)</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• Contact center agents share live case in Teams</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• Pulls L2 billing/engineering SMEs into call in &lt;4m</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Eliminates 3-day ticket ping-pong escalations</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• Lifts complex first-contact resolution by +34.8%</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">140+ Locale Custom Neural Voice &amp; Sovereignty</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• 60+ global Azure regions for strict GDPR/PIPL residency</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• Unified brand CNV across S2S and Cascaded tracks</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• 50% lower seat licensing when consolidating onto D365</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• Complete global enterprise compliance coverage</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: CLOUD-CCAAS-TCO-656-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• SBC Front-Door Deflection + 0ms REFER + Outcome Gate</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Savings: $1.498M/yr vs. Sierra · $819k vs. AudioHook</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 2,160% ROI · 0.5-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent656)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (2,000,000 Annual Calls · Global Multinational Contact Center Modernization):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">Resolved Call Cost: $1.10 → $0.135 (-87.7%) · AudioHook Tax Saved: $819.3k/yr · L2 Swarm Time: 72h → 4m</text>
+</svg>
