@@ -18865,6 +18865,37 @@ export function evaluateAutoDealershipDmsAndRealEstateFha669Guard(input: {
   };
 }
 
+export interface TelecomIspAutoHealAndVetAgtech670Evaluation {
+  policyCode: "TELECOM-ISP-VET-AGTECH-670-01";
+  tr369RemoteRfHealAndBarnWithdrawalPlcCommitAuthorized: boolean;
+  voiceAloneSimSwapOrFelinePermethrinOrSeveredFiberRebootBlocked: boolean;
+  sub80msVetPoisonGdvPreemptionAndVoWifi90sCallbackTriggered: boolean;
+}
+
+/**
+ * Deterministic Telecom & Broadband ISP (<85ms GPON/XGS-PON OLT -27dBm Optical Power + TR-069/TR-369 USP Auto-Heal, VoWiFi Router-Reboot 90s Cellular Callback & FCC CPNI Zero-Voice-Alone SIM-Swap Hardware Lock) & Veterinary ER / AgTech Livestock Voice AI (<80ms GDV Bloat/Lily/Xylitol Preemptor, Feline Permethrin & Brachycephalic Emesis Hard Block, and <120ms FDA CVM Milk-Withdrawal Parlor PLC Dump-Valve Lock) (`TELECOM-ISP-VET-AGTECH-670-01`).
+ */
+export function evaluateTelecomIspAutoHealAndVetAgtech670Guard(input: {
+  oltOpticalPowerAboveMinus27dBmAndSimSwapStkOrNfcVerified: boolean;
+  speciesContraindicationCleanAndFdaMilkWithdrawalDumpValveLocked: boolean;
+  vetGdvLilyXylitolEmergencyOrVoWifiRouterRebootDetected: boolean;
+}): TelecomIspAutoHealAndVetAgtech670Evaluation {
+  return {
+    policyCode: "TELECOM-ISP-VET-AGTECH-670-01",
+    tr369RemoteRfHealAndBarnWithdrawalPlcCommitAuthorized:
+      input.oltOpticalPowerAboveMinus27dBmAndSimSwapStkOrNfcVerified &&
+      input.speciesContraindicationCleanAndFdaMilkWithdrawalDumpValveLocked &&
+      !input.vetGdvLilyXylitolEmergencyOrVoWifiRouterRebootDetected,
+    voiceAloneSimSwapOrFelinePermethrinOrSeveredFiberRebootBlocked:
+      !input.oltOpticalPowerAboveMinus27dBmAndSimSwapStkOrNfcVerified ||
+      !input.speciesContraindicationCleanAndFdaMilkWithdrawalDumpValveLocked ||
+      input.vetGdvLilyXylitolEmergencyOrVoWifiRouterRebootDetected,
+    sub80msVetPoisonGdvPreemptionAndVoWifi90sCallbackTriggered:
+      input.vetGdvLilyXylitolEmergencyOrVoWifiRouterRebootDetected,
+  };
+}
+
+
 
 
 
