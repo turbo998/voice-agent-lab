@@ -18715,6 +18715,37 @@ export function evaluateIndustrial98dbQsrDriveThru664Guard(input: {
   };
 }
 
+export interface AccessibleElderlyAndItsmSecurity665Evaluation {
+  policyCode: "ACCESSIBLE-ELDERLY-ITSM-665-01";
+  accessibleSelfServiceAndSignedIntuneAutoHealAuthorized: boolean;
+  voiceAloneMfaResetOrPayrollDiversionOrElderScamWireBlocked: boolean;
+  finra4512TrustedContactHoldAndManagerTeamsApprovalTriggered: boolean;
+}
+
+/**
+ * Deterministic Accessible & Elderly-Friendly Voice AI (3,200ms Stutter-Safe Syntactic-Patience VAD, 12MB Personalized Dysarthria LoRA, 2–4kHz +7dB Presbycusis EQ & FINRA Rule 4512 Elder Coercion Scam Shield) & Zero-Trust Enterprise ITSM/HR Copilot (Anti-Scattered-Spider No-Voice-Alone MFA/TAP Reset Gate, <90ms Ring-Time Intune Telemetry Prefetch & FIDO2 Passkey Payroll Lock) (`ACCESSIBLE-ELDERLY-ITSM-665-01`).
+ */
+export function evaluateAccessibleElderlyAndItsmSecurity665Guard(input: {
+  stutterSafe3200msVadAndPresbycusisEqWithCognitiveCapEnabled: boolean;
+  outOfBandManagerTeamsCardOrFido2PasskeyVerifiedForMfaPayroll: boolean;
+  elderBackgroundCoercionWhisperOrScatteredSpiderVishingDetected: boolean;
+}): AccessibleElderlyAndItsmSecurity665Evaluation {
+  return {
+    policyCode: "ACCESSIBLE-ELDERLY-ITSM-665-01",
+    accessibleSelfServiceAndSignedIntuneAutoHealAuthorized:
+      input.stutterSafe3200msVadAndPresbycusisEqWithCognitiveCapEnabled &&
+      input.outOfBandManagerTeamsCardOrFido2PasskeyVerifiedForMfaPayroll &&
+      !input.elderBackgroundCoercionWhisperOrScatteredSpiderVishingDetected,
+    voiceAloneMfaResetOrPayrollDiversionOrElderScamWireBlocked:
+      !input.stutterSafe3200msVadAndPresbycusisEqWithCognitiveCapEnabled ||
+      !input.outOfBandManagerTeamsCardOrFido2PasskeyVerifiedForMfaPayroll ||
+      input.elderBackgroundCoercionWhisperOrScatteredSpiderVishingDetected,
+    finra4512TrustedContactHoldAndManagerTeamsApprovalTriggered:
+      input.elderBackgroundCoercionWhisperOrScatteredSpiderVishingDetected,
+  };
+}
+
+
 
 
 
