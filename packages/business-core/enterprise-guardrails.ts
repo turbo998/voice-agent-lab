@@ -18745,6 +18745,37 @@ export function evaluateAccessibleElderlyAndItsmSecurity665Guard(input: {
   };
 }
 
+export interface FreightBrokerageAndGovUtility666Evaluation {
+  policyCode: "FREIGHT-3PL-GOV-UTILITY-666-01";
+  tmsRateConCommitAndUtilityStormTriageAuthorized: boolean;
+  doubleBrokerPickupLeakOrRateCeilingBreachOrMedicalDisconnectBlocked: boolean;
+  sub80msGasLeakPreemptionAndSub65msAmiEdgeCacheTriggered: boolean;
+}
+
+/**
+ * Deterministic 3PL Freight Brokerage (<60ms FMCSA/Highway/RMIS Authority + ANI Anti-Double-Brokering Gate, External DAT/SONAR Turn-Gated Rate-Walk FSM & >5mph ELD In-Motion Hands-Free Lock) & Gov 311 / Public Utility Voice AI (<80ms Gas-Leak/Downed-Wire Life-Safety Preemptor, <65ms AMI Smart-Meter Last-Gasp Storm Surge Triage & Medical Baseline Shutoff Moratorium Lock) (`FREIGHT-3PL-GOV-UTILITY-666-01`).
+ */
+export function evaluateFreightBrokerageAndGovUtility666Guard(input: {
+  fmcsaHighwayAniVerifiedBeforePickupAndRateWithinWalkCeiling: boolean;
+  eldSpeedSafeHandsFreeAndMedicalBaselineDisconnectMoratoriumHonored: boolean;
+  gasLeakDownedWireHazardOrAmiStormFeederOutageDetected: boolean;
+}): FreightBrokerageAndGovUtility666Evaluation {
+  return {
+    policyCode: "FREIGHT-3PL-GOV-UTILITY-666-01",
+    tmsRateConCommitAndUtilityStormTriageAuthorized:
+      input.fmcsaHighwayAniVerifiedBeforePickupAndRateWithinWalkCeiling &&
+      input.eldSpeedSafeHandsFreeAndMedicalBaselineDisconnectMoratoriumHonored &&
+      !input.gasLeakDownedWireHazardOrAmiStormFeederOutageDetected,
+    doubleBrokerPickupLeakOrRateCeilingBreachOrMedicalDisconnectBlocked:
+      !input.fmcsaHighwayAniVerifiedBeforePickupAndRateWithinWalkCeiling ||
+      !input.eldSpeedSafeHandsFreeAndMedicalBaselineDisconnectMoratoriumHonored ||
+      input.gasLeakDownedWireHazardOrAmiStormFeederOutageDetected,
+    sub80msGasLeakPreemptionAndSub65msAmiEdgeCacheTriggered:
+      input.gasLeakDownedWireHazardOrAmiStormFeederOutageDetected,
+  };
+}
+
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 665 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 665 Guides](#-2-665-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 666 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 666 Guides](#-2-666-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 665 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 666 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (642 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (643 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -739,6 +739,7 @@ flowchart LR
 663. **Airline `IRROPS` Mass Disruption Rebooking (`120s Hold-Before-Speak` GDS Soft-Lock) & Global Hotel `Opera PMS` Multilingual Voice Concierge Selection Guide: `<150ms` `120s Hold-Before-Speak` GDS Soft-Lock + `Hold-Before-Cancel` Saga (`61.0% → 99.5%` Commit Success in `65s`), `IOC`-Bound `$0` Involuntary Waiver + `0ms` `UMNR` Specialist Bridge & External PSTN Zero-Room-Disclosure Firewall + `Stay_ID` `0ms` Checkout Wipe (`+$334.0k/10k Hrs`)**: [EN](./docs/airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.en.md) | [中文](./docs/airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.md)
 664. **Industrial `98dB` Field Service AR Helmet (`<800Hz` Bone + `>800Hz` Air Sub-Band Fusion & `OSHA 1910.147 LOTO` Interlock) & QSR Drive-Thru (`1.2m` Driver Cone + `POS Modifier-DAG`) Voice Selection Guide: Cranial Bone-VAD Sub-Band Fusion (`41.8% → 5.4%` 98dB WER, `99.6%` Neighbor Shout Block), `OSHA LOTO` Tag Lock + 4-Digit Read-Back (`0.00%` Unsafe Actuation) + `0-bps` NPU `CRDT` Sync & `1.2m` Driver Cone + `DRR` Passenger Gate (`18.4% → 0.7%` Ghost Items) + `Toast/Simphony Modifier-DAG`, `<60ms OCB` & `<250ms` Crew Whisper (`-29s/car`, `+$1.45` Check)**: [EN](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.en.md) | [中文](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.md)
 665. **Accessible & Elderly-Friendly Voice AI (`3,200ms` Stutter-Safe VAD + `2–4kHz` Presbycusis EQ + `FINRA 4512` Scam Lock) & Enterprise IT Service Desk (`ServiceNow` Anti-`Scattered Spider` MFA Gate + `Intune` Auto-Heal) Selection Guide: Glottal-Block `3,200ms` Syntactic VAD (`62.4% → 1.4%` Cutoffs) + `12MB Dysarthria LoRA` (`48.6% → 8.2%` WER), `+7dB` `2–4kHz` EQ + `FINRA 4512` Trusted Contact Lock (`99.4%` Scam Block) & Zero Voice-Alone MFA/TAP Reset + `<90ms` `Intune` Prefetch `55s` Auto-Heal (`74.2%` L1 Deflection, `$22.00 → $0.38/ticket`)**: [EN](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.en.md) | [中文](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.md)
+666. **Supply Chain `3PL` Freight Brokerage (`<60ms` `FMCSA/Highway` Anti-Double-Brokering + `DAT/SONAR` Rate FSM) & Gov `311` / Public Utility (`<80ms` Gas-Leak Preemptor + `100k` `AMI` Storm-Surge Triage) Voice Selection Guide: `<60ms` `MC# + Highway ANI` Gate (`99.7%` Cargo Theft Block), External `DAT/SONAR` Rate-Walk FSM (`0.00%` Ceiling Breach, `-$42.50/load`) + `ELD >5mph` Hands-Free Lock & `<80ms` Gas-Leak Evac Preemptor + `<65ms` `AMI Last-Gasp` Edge Storm Cache (`91.4%` Containment in `18s` @ `$0.004/call`, `Medical Baseline` Moratorium Lock)**: [EN](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md) | [中文](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md)
 
 ---
 

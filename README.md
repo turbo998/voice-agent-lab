@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 665 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 665 篇选型指南](#-二665-篇企业级语音架构选型指南中英双语) |
+| **🧭 666 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 666 篇选型指南](#-二666-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、665 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、666 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（642 篇）
+### 3.3 高价值企业行业解决方案蓝图（643 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -739,6 +739,7 @@ flowchart LR
 663. **航司大面积航延改签（`Airline IRROPS` 万人脉冲）与全球连锁酒店多语种 AI 礼宾（`Oracle Opera PMS`）语音架构设计与选型指南（开口播报前 `<150ms` 先挂 `120秒 Hold-Before-Speak` GDS 原子占座软锁配 `Hold-Before-Cancel` 与机场 `MCT`/过境签校验将抢票改签成功率从 `61.0%` 提至 `99.5%` 耗时从 `140m` 缩至 `65s`、绑定运控 `IOC` 延误码硬锁 `$0` 非自愿差价配无陪儿童 `UMNR` `0ms` 特服专席桥接、以及酒店外线防跟踪狂零房号披露锁与内线 `Stay_ID` 退房 `0ms` 擦除每万小时净省 `$33.4万`）方案**：[中文](./docs/airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.md) | [EN](./docs/airline-irrops-hold-before-speak-gds-softlock-hotel-opera-pms-voice-concierge-selection-faq.en.md)
 664. **工业高噪 `98dB` 现场运维 AR 头盔与餐饮得来速（`QSR Drive-Thru`）点餐语音实战指南：骨传导高低频融合降噪、`OSHA 1910.147 LOTO` 危险操作二次锁与 `1.2m` 锥形波束 `POS Modifier-DAG` 状态机（颅骨骨传导 `<800Hz` + 4 麦端射阵列 `>800Hz` 子带融合将 `98dB` 厂房 WER 从 `41.8%` 压至 `5.4%` 并阻断 `99.6%` 邻位工友喊话、`OSHA LOTO` 电子挂牌联锁 + 4 位安全码复诵实现 `0.00%` 危险误动作配 `0-bps` 头盔端侧 NPU 与 `SAP PM / Maximo CRDT` 同步、以及得来速 `1.2m` 主驾声学锥 + `DRR` 后排串音剥离将幽灵加菜从 `18.4%` 压至 `0.7%` 配 `Toast/Simphony POS Modifier-DAG`、`<60ms OCB` 高亮与 `<250ms` 店员耳麦无感接管单车省 `29秒` 客单提 `+$1.45`）方案**：[中文](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.md) | [EN](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.en.md)
 665. **无障碍适老化语音（口吃 `3,200ms` 语义耐性 VAD + 老年性耳聋 `2–4kHz` EQ + `FINRA 4512` 防电诈守护人锁）与企业 IT 服务台（`ServiceNow` 防 `Scattered Spider` 社工 + `Intune` 自愈）实战指南（声门闭锁检测 + `3,200ms` 句法耐性 VAD 将口吃误打断从 `62.4%` 压至 `1.4%` 配 `12MB Dysarthria LoRA` 将构音障碍 WER 从 `48.6%` 压至 `8.2%`、`2–4kHz +7dB` 老年耳聋补偿 + `0.82x` 慢速与 `FINRA 4512` 亲情守护人锁阻断 `99.4%` 养老电诈、以及防 `Scattered Spider` 禁纯语音重置 MFA/TAP 硬门控配振铃 `<90ms` `Intune` 预诊断在 `55秒` 内自愈 `74.2%` L1 工单将单票成本从 `$22.00` 压至 `$0.38`）方案**：[中文](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.md) | [EN](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.en.md)
+666. **供应链干线物流经纪（`3PL` 防双层转包诈骗 + `DAT/SONAR` 运价状态机）与政务 `12345` / 燃气电力公用事业（`<80ms` 燃气泄漏抢占 + 台风停电 `AMI` 电表十万并发）实战指南（`<60ms` `FMCSA/Highway` 资质与主叫 `ANI` 铁闸在验真前锁死提货地址拦截 `99.7%` 双层转包盗货、外部 `DAT/SONAR` 阶梯议价状态机实现 `0.00%` 底价击穿每车省 `$42.50` 配 `ELD >5mph` 免提锁、以及 `<80ms` 燃气臭鸡蛋味硬件抢占撤离锁配台风十万并发 `<65ms` `AMI` 电表 `Last-Gasp` 边缘缓存以 `$0.004/通` 在 `18秒` 内自助分流 `91.4%` 停电话务与 `Medical Baseline` 呼吸机禁拉闸锁）方案**：[中文](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md) | [EN](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md)
 
 ---
 
