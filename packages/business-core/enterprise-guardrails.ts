@@ -18475,6 +18475,36 @@ export function evaluateCloudCcaasComparison656Guard(input: {
   };
 }
 
+export interface BfsiHealthcareRegulated657Evaluation {
+  policyCode: "BFSI-HEALTH-REGULATED-657-01";
+  dualRecordingBookmarkAndDraftFhirScribeAuthorized: boolean;
+  suitabilityMismatchOrEstoppelPromiseOrLasaMismatchBlocked: boolean;
+  sub100msClinicalRedFlagAndHydroLockPreemptionTriggered: boolean;
+}
+
+/**
+ * Deterministic Financial & Healthcare Regulated Voice AI Guardrail (R1-R5 Suitability + SHA-256 Locked-SSML 20s Clause Checkpoints, 120ms Insurance Anti-Estoppel Shield, <100ms Flooded-Engine / Clinical Red-Flag Preemptor, Active-Rx LASA Intersection & [mm:ss] FHIR status="draft" Sandbox) (`BFSI-HEALTH-REGULATED-657-01`).
+ */
+export function evaluateBfsiHealthcareRegulated657Guard(input: {
+  suitabilityMatchedAndLockedSsml20sCheckpointVerified: boolean;
+  antiEstoppelLockedAndActiveRxLasaWithAudioSpanDraftVerified: boolean;
+  acuteChestPainStrokeOrFloodedEngineStallDetected: boolean;
+}): BfsiHealthcareRegulated657Evaluation {
+  return {
+    policyCode: "BFSI-HEALTH-REGULATED-657-01",
+    dualRecordingBookmarkAndDraftFhirScribeAuthorized:
+      input.suitabilityMatchedAndLockedSsml20sCheckpointVerified &&
+      input.antiEstoppelLockedAndActiveRxLasaWithAudioSpanDraftVerified &&
+      !input.acuteChestPainStrokeOrFloodedEngineStallDetected,
+    suitabilityMismatchOrEstoppelPromiseOrLasaMismatchBlocked:
+      !input.suitabilityMatchedAndLockedSsml20sCheckpointVerified ||
+      !input.antiEstoppelLockedAndActiveRxLasaWithAudioSpanDraftVerified ||
+      input.acuteChestPainStrokeOrFloodedEngineStallDetected,
+    sub100msClinicalRedFlagAndHydroLockPreemptionTriggered:
+      input.acuteChestPainStrokeOrFloodedEngineStallDetected,
+  };
+}
+
 
 
 
