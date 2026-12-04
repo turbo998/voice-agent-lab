@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **651 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **652 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（651 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（652 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（628 篇）
+### 3.3 高价值企业行业解决方案蓝图（629 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -695,3 +695,4 @@
 649. **实时语音开发与编排框架选型对比指南：`LiveKit Agents` vs. `Pipecat` vs. `Azure Communication Services (ACS) Call Automation` vs. `Twilio Voice / Vapi / Retell AI`（确立月通话 `100,000 分钟` 从 `$0.119/min` 全托管套壳迁向 `$0.045/min` 自建开源编排的 FinOps 拐点在 50 万分钟/月下年省 `$44.4万`、明确 App/多模态/数字人同房选 `LiveKit` vs 帧级声学 DSP 与 40+ 模型混搭选 `Pipecat` vs 微软同机房与 `Teams Phone` 直连选 `Azure ACS`、内网 `Private VNet` 直调省去 `120ms` 公网 Webhook 折返、以及 K8s `preStop=1800s` 有状态排空实现滚动发版 `0.00%` 掉线）方案**：[中文](./livekit-agents-vs-pipecat-vs-azure-acs-call-automation-twilio-vapi-retell-selection-faq.md) | [EN](./livekit-agents-vs-pipecat-vs-azure-acs-call-automation-twilio-vapi-retell-selection-faq.en.md)
 650. **语音识别（`STT`）、语音合成（`TTS`）、品牌音色克隆与数字人（`Avatar`）选型对比指南：`Azure AI Speech (CNV / Live Interpreter / Avatar)` vs. `ElevenLabs` vs. `Deepgram Aura/Nova` vs. 开源 `Whisper / CosyVoice / Fish Speech / VoxCPM-2`（`Azure Custom Speech` 5,000 热词将行业术语 WER 从 `14.2%` 压至 `2.8%`、`<10ms Silero VAD + 压缩比<=2.4` `100%` 根治开源 Whisper 电话静音字幕幻觉、`<2ms` 剥离 Markdown 星号配 `W3C PLS <phoneme>` 与 `SpeakerConsentToken` 活体声纹水印实现 `99.9%` 零错读、以及端侧 `<22ms` `55维 Viseme` 口型渲染将数字人算力从 `$0.22/min` 砍至 `$0.016/min` 在 200 万分钟/月下年省 `$225.9万`）方案**：[中文](./azure-speech-cnv-avatar-vs-elevenlabs-deepgram-whisper-cosyvoice-fish-voxcpm2-selection-faq.md) | [EN](./azure-speech-cnv-avatar-vs-elevenlabs-deepgram-whisper-cosyvoice-fish-voxcpm2-selection-faq.en.md)
 651. **跨国企业实时多语种同传与会议纪要应用架构指南：`Azure Live Interpreter + Personal Voice` vs. `Teams Interpreter` vs. 自建同传管线选型对比（`Azure Live Interpreter + Personal Voice` 将 6 语种同传成本从 `$4,500/h` 压至 `$16.80/h` 降本 `99.6%`、日/德/韩 `SOV` 句尾否定词动态 `Wait-k` 闭合锁与“万/亿 ↔ Million”量纲 `AST` 核验实现 `0.00%` 极性与量级错译、线下 8 人共麦会议室 `7麦 DoA + Entra 声纹` 将 `DER` 从 `26.8%` 压至 `1.9%` 配来宾最小权限交集锁、以及绑定 `[mm:ss]` 原音证据经散会 `15秒` `Adaptive Card` 审批写 `Jira/CRM` 每万会议小时净省 `$38.8万`）方案**：[中文](./cross-border-meeting-live-interpreter-personal-voice-sov-waitk-jira-minutes-selection-faq.md) | [EN](./cross-border-meeting-live-interpreter-personal-voice-sov-waitk-jira-minutes-selection-faq.en.md)
+652. **AI 金牌销售对练（`Sales Roleplay`）、结构化模拟面试（`STAR Mock Interview`）与语言陪练（`Phoneme GOP Coach`）快慢双脑架构选型指南（前台 `350ms` 快脑 `S2S Actor` + 后台异步慢脑 `Critic` 解耦与抗讨好异议状态锁将 AI 买家过早妥协率从 `68.0%` 压至 `0.0%` 并缩短新人开单周期 `46.8%`、医药超适应症/金融保本诱饵 `<100ms` 红牌吹哨中断、并行 `Azure Speech GOP` 帧级对齐将音素错音检出率从 `42.0%` 提至 `96.8%` 配 `1,800ms` 耐性 VAD、以及 `EEOC` 去口音盲评 `[mm:ss]` `BARS` 量表（`0.94 Kappa`）将单场成本从 `$45` 压至 `$0.38` 每万场净创效 `$61.52万`）方案**：[中文](./sales-roleplay-star-interview-language-gop-coach-actor-critic-dual-brain-selection-faq.md) | [EN](./sales-roleplay-star-interview-language-gop-coach-actor-critic-dual-brain-selection-faq.en.md)

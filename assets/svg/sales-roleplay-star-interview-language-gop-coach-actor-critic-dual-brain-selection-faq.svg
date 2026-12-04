@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg652" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent652" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg652)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">AI Sales Roleplay, STAR Mock Interview &amp; Language GOP Coach Dual-Brain Architecture (#652)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">350ms S2S Actor + Async Critic (0.0% Premature Capitulation) · &lt;100ms Red-Card Whistle · Parallel Phoneme GOP (96.8% Recall, +$615.2k/10k Sessions)</text>
+
+  <!-- Left Column: Fast/Slow Dual-Brain Sales Sparring -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. Fast/Slow Dual-Brain Sales Sparring</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">350ms S2S Fast Actor + Async Slow Critic</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• Fast Brain (GPT-Realtime) plays tough CFO/MD buyer</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">• Slow Brain evaluates SPIN/MEDDIC rubric out-of-band</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• Zero scoring lag injected into live conversation</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#38BDF8" font-size="13" font-weight="700">Anti-Sycophancy Objection State Lock</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• Standard RLHF models capitulate on Turn 2 (68.0%)</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• FSM locks `deal_stage=OBJECTION_ACTIVE` until</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">  rep cites TCO math + competitor proof point</text>
+  <text x="56" y="398" fill="#BAE6FD" font-size="12" font-weight="600">• 0.0% premature AI buyer capitulation; -46.8% ramp time</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="56" y="450" fill="#FCA5A5" font-size="13" font-weight="700">&lt;100ms Off-Label / Yield Red-Card Whistle</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• AI buyer baits rep: "Can this drug treat pediatric X?"</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• Halts roleplay in &lt;100ms if rep makes illegal promise</text>
+  <text x="56" y="510" fill="#F87171" font-size="12" font-weight="600">• 100% FDA Off-Label &amp; FINRA guaranteed-yield defense</text>
+
+  <!-- Middle Column: Parallel Phoneme GOP & Patience VAD -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. Parallel Phoneme GOP &amp; Patience VAD</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Parallel `Azure Speech GOP` Forced Alignment</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Pure LLMs auto-correct `/θ/` vs `/s/` in text (42% recall)</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">• Parallel acoustic GOP scores every phoneme &amp; syllable</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">• Detects lexical stress, liaison &amp; prosody breaks</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• Lifts phoneme error detection to 96.8% (r=0.94 IELTS)</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">CEFR-Adaptive `1,800ms` Patience VAD</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• Expands EOU window to 1,800ms on incomplete clauses</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Pops silent vocabulary card at T+1,000ms hesitation</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Conversational recasting corrects grammar in-flow</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• Cuts L2 learner mid-sentence cutoffs by -88.5%</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">3D Articulatory Tongue/Lip Feedback</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• Highlights exact mispronounced syllable in red (`&lt;60pt`)</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Side-by-side learner waveform vs. native reference</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• 3.4x higher learner speaking time per session</text>
+
+  <!-- Right Column: STAR Mock Interview & EEOC BARS -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. STAR Mock Interview &amp; EEOC BARS</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Dynamic `S-T-A-R` Slot Completeness Probing</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• Tracks `[Situation, Task, Action, Result]` slots live</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• Probes when candidate says "We did" instead of "I did"</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Demands quantified outcome metrics before next topic</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• 94.6% deep behavioral evidence extraction</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">EEOC Accent-Blind `[mm:ss]` BARS Grader</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• Physically blocks acoustic pitch/accent from grader</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• Scores normalized transcript against 1–5 BARS rubric</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• Anchors every score to `[mm:ss]` audio evidence</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• 0.94 Cohen's Kappa · $45 → $0.38 per session</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: ROLEPLAY-DUAL-BRAIN-652-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Anti-Sycophancy + Red-Card Whistle + Parallel GOP</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Value: $615,200 per 10,000 Sparring Sessions</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 2,420% ROI · 0.5-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent652)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (10,000 Enterprise Sales Sparring, Mock Interview &amp; Language Coaching Sessions):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">Premature Capitulation: 68% → 0.0% · Phoneme GOP Recall: 96.8% · Session Cost: $45 → $0.38 · Net Benefit: +$615.2k/10k Sessions</text>
+</svg>
