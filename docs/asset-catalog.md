@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **677 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **678 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（677 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（678 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（654 篇）
+### 3.3 高价值企业行业解决方案蓝图（655 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -721,3 +721,4 @@
 675. **手术室与导管室无菌语音控制（`IEC 62304 Class C` 物理隔离 + 严禁语音触发射线/高压注射互锁 + `WHO` 手术安全核查）及口腔全科 6 位点牙周探诊（`168-Site Perio Charting`）免提语音实战指南（里程碑 `#675`：`IEC 62304 Class B` 显控与 `Class C` 能量脚踏物理隔离实现 `0.00%` 射线/消融误激发、`WHO Time-Out` 三方异构声纹核查配 `RFID` 纱布清点零差错关腔锁每台省 `14分钟`、以及 `8.5kHz` 超声洁牙陷波配自动跳过缺失智齿的 `168位点` 牙周游标将探诊从 `18m` 缩至 `5.5m` 与 `CDT D4341` 理赔拒赔率从 `31.0%` 压至 `2.4%`）方案**：[中文](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md) | [EN](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md)
 676. **公共安全 `911/110` 非紧急分流（`<60ms` 濒死叹息样呼吸/枪声抢占 + 披萨家暴暗语识别）与税务社保局热线（`IRS Pub 1075` 联邦税表零泄漏 + 分期协议确定性精算）实战指南（`<60ms` 捕获心脏骤停濒死喘鸣与枪声直通 911 配 `110 BPM` 胸外按压节拍器、家暴“假装点披萨”零警察词暴露掩护锁与静默派警分流 `64.8%` 非紧急警情、以及 `IRS Pub 1075 FTI` 零日志主权内存沙箱、严禁电话修改退税银行卡与 `IRC §6159` 简易分期/首次免罚 `90秒` 办结将排队从 `68m` 压至 `14s`）方案**：[中文](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md) | [EN](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md)
 677. **2026 企业实时语音 AI 平台、模型与编排框架全景选型总指南：`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs` 拐点精算与六大核心业务场景架构决断（`75%` `310ms` 原生 S2S 快轨 + `25%` `<15ms` 共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨将合规通过率从 `64.0%` 提至 `99.8%`、确立 `100,000分钟/月` 套壳迁自建与 `150,000分钟/月` `PTU` 两大 FinOps 拐点年省 `$90万–$125万`、以及 `<35ms` 附和词过滤、`Turn_Epoch_ID` 防脏写、`T+650ms` 慢接口安抚与 `<150ms` 零复述热转接全栈标准）方案**：[中文](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md) | [EN](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md)
+678. **企业多模态“语音 + 视觉/屏幕/数字人”协同应用架构与选型指南：客户 App 同屏看图排障、坐席实时胶囊推荐（`Agent Assist`）、跨国会议同传与穿戴式多模态助手横向对比（指代词+陀螺仪稳态触发 `80KB` 单帧抽拍省 `88.6%` 视觉 Token 并砍掉 `48.2%` `$180` 上门费、截图前客户端本地 `<3ms` `DOM/CV` 涂黑实现 `0.00%` 密码/卡号像素上云、端侧 `<22ms` `55D Viseme` 口型渲染将数字人算力从 `$0.22/min` 砍至 `$0.016/min` 降本 `92.7%`、以及坐席 `<320ms` `<=25字` 胶囊卡与会议室来宾最小权限交集锁）方案**：[中文](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md) | [EN](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md)

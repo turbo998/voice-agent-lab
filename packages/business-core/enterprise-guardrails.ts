@@ -19105,6 +19105,37 @@ export function evaluateEnterpriseVoiceMasterSelection677Guard(input: {
   };
 }
 
+export interface MultimodalVoiceVisionCopilot678Evaluation {
+  policyCode: "MULTIMODAL-VOICE-VISION-678-01";
+  arOverlayAndClientVisemeAvatarStreamAuthorized: boolean;
+  unmaskedPiiPixelUploadOrPriceFloorBreachOrGuestAclLeakBlocked: boolean;
+  kioskWalkAway3sWipeAndNeutralKeyframePushPopTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Multimodal Voice + Vision / Screen / Avatar Guardrail (Deictic + IMU Stability 80KB Single-Frame Vision Snap, Pre-Capture Client <3ms DOM/CV PII Masking, Client-Side <22ms 55D ARKit Viseme Avatar with Redis Price-Floor + <3ms Ad-Law Filter, Kiosk ToF <=1.5m + 3.0s Walk-Away Wipe & Meeting Guest ACL Intersection Lock) (`MULTIMODAL-VOICE-VISION-678-01`).
+ */
+export function evaluateMultimodalVoiceVisionCopilot678Guard(input: {
+  deictic80kbSingleFrameAndPreCaptureClientDomCvMasked: boolean;
+  client55dVisemePriceFloorAdLawAndGuestAclIntersectionValid: boolean;
+  kioskUserWalkAway3sOrLiveViewerKeyframeQnaDetected: boolean;
+}): MultimodalVoiceVisionCopilot678Evaluation {
+  return {
+    policyCode: "MULTIMODAL-VOICE-VISION-678-01",
+    arOverlayAndClientVisemeAvatarStreamAuthorized:
+      input.deictic80kbSingleFrameAndPreCaptureClientDomCvMasked &&
+      input.client55dVisemePriceFloorAdLawAndGuestAclIntersectionValid &&
+      !input.kioskUserWalkAway3sOrLiveViewerKeyframeQnaDetected,
+    unmaskedPiiPixelUploadOrPriceFloorBreachOrGuestAclLeakBlocked:
+      !input.deictic80kbSingleFrameAndPreCaptureClientDomCvMasked ||
+      !input.client55dVisemePriceFloorAdLawAndGuestAclIntersectionValid ||
+      input.kioskUserWalkAway3sOrLiveViewerKeyframeQnaDetected,
+    kioskWalkAway3sWipeAndNeutralKeyframePushPopTriggered:
+      input.kioskUserWalkAway3sOrLiveViewerKeyframeQnaDetected,
+  };
+}
+
+
 
 
 

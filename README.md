@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 677 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 677 篇选型指南](#-二677-篇企业级语音架构选型指南中英双语) |
+| **🧭 678 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 678 篇选型指南](#-二678-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、677 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、678 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（654 篇）
+### 3.3 高价值企业行业解决方案蓝图（655 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -751,6 +751,7 @@ flowchart LR
 675. **手术室与导管室无菌语音控制（`IEC 62304 Class C` 物理隔离 + 严禁语音触发射线/高压注射互锁 + `WHO` 手术安全核查）及口腔全科 6 位点牙周探诊（`168-Site Perio Charting`）免提语音实战指南（里程碑 `#675`：`IEC 62304 Class B` 显控与 `Class C` 能量脚踏物理隔离实现 `0.00%` 射线/消融误激发、`WHO Time-Out` 三方异构声纹核查配 `RFID` 纱布清点零差错关腔锁每台省 `14分钟`、以及 `8.5kHz` 超声洁牙陷波配自动跳过缺失智齿的 `168位点` 牙周游标将探诊从 `18m` 缩至 `5.5m` 与 `CDT D4341` 理赔拒赔率从 `31.0%` 压至 `2.4%`）方案**：[中文](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md) | [EN](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md)
 676. **公共安全 `911/110` 非紧急分流（`<60ms` 濒死叹息样呼吸/枪声抢占 + 披萨家暴暗语识别）与税务社保局热线（`IRS Pub 1075` 联邦税表零泄漏 + 分期协议确定性精算）实战指南（`<60ms` 捕获心脏骤停濒死喘鸣与枪声直通 911 配 `110 BPM` 胸外按压节拍器、家暴“假装点披萨”零警察词暴露掩护锁与静默派警分流 `64.8%` 非紧急警情、以及 `IRS Pub 1075 FTI` 零日志主权内存沙箱、严禁电话修改退税银行卡与 `IRC §6159` 简易分期/首次免罚 `90秒` 办结将排队从 `68m` 压至 `14s`）方案**：[中文](./docs/public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md) | [EN](./docs/public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md)
 677. **2026 企业实时语音 AI 平台、模型与编排框架全景选型总指南：`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs` 拐点精算与六大核心业务场景架构决断（`75%` `310ms` 原生 S2S 快轨 + `25%` `<15ms` 共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨将合规通过率从 `64.0%` 提至 `99.8%`、确立 `100,000分钟/月` 套壳迁自建与 `150,000分钟/月` `PTU` 两大 FinOps 拐点年省 `$90万–$125万`、以及 `<35ms` 附和词过滤、`Turn_Epoch_ID` 防脏写、`T+650ms` 慢接口安抚与 `<150ms` 零复述热转接全栈标准）方案**：[中文](./docs/enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md) | [EN](./docs/enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md)
+678. **企业多模态“语音 + 视觉/屏幕/数字人”协同应用架构与选型指南：客户 App 同屏看图排障、坐席实时胶囊推荐（`Agent Assist`）、跨国会议同传与穿戴式多模态助手横向对比（指代词+陀螺仪稳态触发 `80KB` 单帧抽拍省 `88.6%` 视觉 Token 并砍掉 `48.2%` `$180` 上门费、截图前客户端本地 `<3ms` `DOM/CV` 涂黑实现 `0.00%` 密码/卡号像素上云、端侧 `<22ms` `55D Viseme` 口型渲染将数字人算力从 `$0.22/min` 砍至 `$0.016/min` 降本 `92.7%`、以及坐席 `<320ms` `<=25字` 胶囊卡与会议室来宾最小权限交集锁）方案**：[中文](./docs/multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md) | [EN](./docs/multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md)
 
 ---
 
