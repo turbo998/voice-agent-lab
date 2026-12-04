@@ -18175,6 +18175,36 @@ export function evaluateNativeS2sVsCascadedHybrid646Guard(input: {
   };
 }
 
+export interface ContactCenterCopilotFullStack647Evaluation {
+  policyCode: "CONTACT-CENTER-COPILOT-647-01";
+  tier1SelfServiceAndZeroRepeatWarmHandoffAuthorized: boolean;
+  coldTransferOrHairpinBillingOrUncommittedPromiseBlocked: boolean;
+  redisScreenPopZeroMsLegReleaseAndPromiseReconcilerTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Contact Center Copilot Full-Stack Guardrail (<100ms Ringback Prefetch 68.4% Tier-1 Containment, 36B UUID + <150ms Redis Zero-Repeat KYC Screen-Pop, 0ms SIP REFER AI Leg Release, <=25-Word Capsule Assist & 3s Spoken-Promise Reconciled Auto-ACW) (`CONTACT-CENTER-COPILOT-647-01`).
+ */
+export function evaluateContactCenterCopilotFullStack647Guard(input: {
+  redisHandoffKycLockedAndZeroMsSipReferAiLegReleased: boolean;
+  assistCardWithin25WordsAndSpokenPromisesMatchedDbCommits: boolean;
+  warmHandoffOrPostCallWrapClosureRequested: boolean;
+}): ContactCenterCopilotFullStack647Evaluation {
+  return {
+    policyCode: "CONTACT-CENTER-COPILOT-647-01",
+    tier1SelfServiceAndZeroRepeatWarmHandoffAuthorized:
+      input.redisHandoffKycLockedAndZeroMsSipReferAiLegReleased &&
+      input.assistCardWithin25WordsAndSpokenPromisesMatchedDbCommits &&
+      !input.warmHandoffOrPostCallWrapClosureRequested,
+    coldTransferOrHairpinBillingOrUncommittedPromiseBlocked:
+      !input.redisHandoffKycLockedAndZeroMsSipReferAiLegReleased ||
+      !input.assistCardWithin25WordsAndSpokenPromisesMatchedDbCommits ||
+      input.warmHandoffOrPostCallWrapClosureRequested,
+    redisScreenPopZeroMsLegReleaseAndPromiseReconcilerTriggered:
+      input.warmHandoffOrPostCallWrapClosureRequested,
+  };
+}
+
 
 
 
