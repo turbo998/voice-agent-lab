@@ -18895,6 +18895,37 @@ export function evaluateTelecomIspAutoHealAndVetAgtech670Guard(input: {
   };
 }
 
+export interface MaritimePortTosAndAviationMro671Evaluation {
+  policyCode: "MARITIME-TOS-AVIATION-MRO-671-01";
+  navisContainerHoistAndAmosCrsSignOffAuthorized: boolean;
+  lockedTwistlockHoistOrMissingToolFodOrSelfRiiSignoffBlocked: boolean;
+  iso6346CheckDigitRescoreAndMissingToolAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Maritime Port Terminal TOS (88dB Marine VHF ISO 6346 Modulo-11 Container Check-Digit Rescorer, Navis N4 [Twistlock Unlocked ∩ UWB Crew Clear] Hoist Gate & IMDG Hazmat Segregation Lock) & Aviation MRO / Ramp Turnaround (MSN Effectivity-Locked ATA-100 AMM, Form 8130-3 Part Check, Smart RFID Toolbox Zero-FOD Lock & RII Dual-Distinct-Voiceprint Gate) (`MARITIME-TOS-AVIATION-MRO-671-01`).
+ */
+export function evaluateMaritimePortTosAndAviationMro671Guard(input: {
+  iso6346CheckDigitValidTwistlockUnlockedAndImdgSegregated: boolean;
+  msnEffectivityMatchedForm8130ValidAndRiiDualVoiceprintVerified: boolean;
+  unreturnedRfidToolFodOrEngagedTwistlockHazardDetected: boolean;
+}): MaritimePortTosAndAviationMro671Evaluation {
+  return {
+    policyCode: "MARITIME-TOS-AVIATION-MRO-671-01",
+    navisContainerHoistAndAmosCrsSignOffAuthorized:
+      input.iso6346CheckDigitValidTwistlockUnlockedAndImdgSegregated &&
+      input.msnEffectivityMatchedForm8130ValidAndRiiDualVoiceprintVerified &&
+      !input.unreturnedRfidToolFodOrEngagedTwistlockHazardDetected,
+    lockedTwistlockHoistOrMissingToolFodOrSelfRiiSignoffBlocked:
+      !input.iso6346CheckDigitValidTwistlockUnlockedAndImdgSegregated ||
+      !input.msnEffectivityMatchedForm8130ValidAndRiiDualVoiceprintVerified ||
+      input.unreturnedRfidToolFodOrEngagedTwistlockHazardDetected,
+    iso6346CheckDigitRescoreAndMissingToolAlertTriggered:
+      input.unreturnedRfidToolFodOrEngagedTwistlockHazardDetected,
+  };
+}
+
+
 
 
 

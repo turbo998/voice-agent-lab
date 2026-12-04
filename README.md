@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 670 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 670 篇选型指南](#-二670-篇企业级语音架构选型指南中英双语) |
+| **🧭 671 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 671 篇选型指南](#-二671-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、670 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、671 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（647 篇）
+### 3.3 高价值企业行业解决方案蓝图（648 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -744,6 +744,7 @@ flowchart LR
 668. **游戏智能 NPC 与实时语音社交风控（端云混合 `<180ms` + `Quest_Epoch` 剧情战争迷雾锁 + `<90ms` 报假警/诱导未成年人拦截）及法律电子取证庭审语音（`FRE 502` 律师特权双轨消音）实战指南（`80%` 端侧 NPU `<180ms` 战斗短句 + `20%` 云端 `Quest_Epoch` 迷雾 RAG 与只读经济沙箱实现 `0.00%` 剧透/刷金配 `SAG-AFTRA` 演员授权锁、SFU `Int8` 声学预筛省 `91.2%` 审核算力至 `$0.0028/玩家小时` 并将战术误封从 `24.6%` 压至 `0.4%`、以及 `FRE 502` 外部律师声纹双轨消音与 `Rule 26(b)(5)` 清单配 8 声道零润色逐字庭审、`<400ms` 证词矛盾弹屏与法官 `Strike` 双账本省 `82%` 审听成本）方案**：[中文](./docs/gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.md) | [EN](./docs/gaming-npc-lore-fog-of-war-liveops-safety-legal-ediscovery-court-privilege-voice-selection-faq.en.md)
 669. **汽车 4S 经销商集团（`CDK/Reynolds/Tekion DMS` 维修工位 + `NHTSA` 召回代步车双锁）与房地产长租公寓（`Yardi/AppFolio` 公平住房法 `FHA` 反歧视 + `50m GPS` 无人看房门锁防骗）实战指南（振铃 `<95ms` 主叫查 17 位 `VIN` 与 `NHTSA` 召回配 `[认证技师 ∩ 特种工位 ∩ 备件在库]` 三源原子交集锁将车主缺件白跑从 `22.4%` 清零并顺带创收 `+$310/单`、`Do-Not-Drive` 禁驾强转拖车、以及发声前 `<5ms` `HUD FHA` 反引导栅栏 `100%` 通过暗访配 `3D 活体 + $1 绑卡 + <=50m GPS` 门锁防霸房锁与凌晨爆管 `<45s` `$500` 应急派单）方案**：[中文](./docs/auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.md) | [EN](./docs/auto-dealership-cdk-dms-nhtsa-recall-loaner-real-estate-yardi-fair-housing-voice-selection-faq.en.md)
 670. **电信宽带运营商（`TR-069/TR-369` 光猫秒级自愈 + `SIM Swap` 防劫持硬件锁）与宠物医疗急诊 / 智慧牧场（`ASPCA` 毒物胃扭转 `<80ms` 抢占 + 免提耳标休药期锁）实战指南（里程碑 `#670`：振铃 `<85ms` 查 `OLT` 光衰 `Rx < -27dBm` 免重启直派熔接配 `TR-369` `18s` 信道自愈将宽带 FCR 从 `34.0%` 提至 `81.6%` 砍掉 `62.4%` 装维上门、`VoWiFi` 重启 90s 蜂窝回呼与禁纯语音换 `eSIM`/携转锁、以及 `<80ms` 犬胃扭转/猫百合急诊抢占、猫禁氯菊酯硬锁与牧场 `<120ms` `FDA CVM` 弃奶期挤奶厅排废阀联锁实现 `0.00%` 大罐污染）方案**：[中文](./docs/telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.md) | [EN](./docs/telecom-isp-tr069-tr369-pon-auto-heal-sim-swap-lock-vet-poison-gdv-agtech-voice-selection-faq.en.md)
+671. **海运港口码头调度（`Navis N4 TOS` + 甚高频 `VHF` 抗风浪 + `ISO 6346` 箱号校验锁）与航空机务维修 `MRO`（`AMOS/TRAX` + `ATA-100` 航材 + `FOD` 工具清点零遗留）实战指南（`88dB` 海风下 `ISO 6346` 第 11 位模 11 多项式解码将集装箱号错识率从 `19.4%` 压至 `0.18%`、`[集卡旋锁解锁 ∩ 地面工人 UWB 净空]` 起升防倾覆锁配 `28秒` 智能闸口异常放行、以及按飞机 `MSN` 批次硬隔离 `AMM` 扭矩检索、智能工具车 `RFID 100%` 归位零 `FOD` 闭锁与必检项 `RII` 主修+检验员异构双声纹会签锁单机过站省 `4.2分钟`）方案**：[中文](./docs/maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.md) | [EN](./docs/maritime-port-tos-navis-vhf-iso6346-aviation-mro-ata100-tool-fod-voice-selection-faq.en.md)
 
 ---
 
