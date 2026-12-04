@@ -18385,6 +18385,36 @@ export function evaluateLivestreamShowroomAvatar653Guard(input: {
   };
 }
 
+export interface InVehicleCockpitAiGlasses654Evaluation {
+  policyCode: "COCKPIT-GLASSES-EDGE-654-01";
+  edgeNpuCabinControlAndDeicticSnapAuthorized: boolean;
+  nonParkTrunkOrRearChildHijackOrContinuousVideoBlocked: boolean;
+  tunnelEdgeFailoverAndSingleFrame80kbSnapTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive 4-Zone Smart Cockpit & Wearable AI Glasses Guardrail (155ms Edge-NPU 78% Control Offload, <350ms Tunnel Failover, 4-Zone Child RBAC, ISO 26262 Gear!=P MCU Interlock & Bone-IMU Deictic 80KB Single-Frame Vision Burst) (`COCKPIT-GLASSES-EDGE-654-01`).
+ */
+export function evaluateInVehicleCockpitAiGlasses654Guard(input: {
+  gearInParkForHighRiskActuatorsAndDriverZoneRbacVerified: boolean;
+  boneImuWearerVerifiedAndNoContinuous30fpsVideoStream: boolean;
+  tunnelPacketLossAbove350msOrDeicticVisualPronounDetected: boolean;
+}): InVehicleCockpitAiGlasses654Evaluation {
+  return {
+    policyCode: "COCKPIT-GLASSES-EDGE-654-01",
+    edgeNpuCabinControlAndDeicticSnapAuthorized:
+      input.gearInParkForHighRiskActuatorsAndDriverZoneRbacVerified &&
+      input.boneImuWearerVerifiedAndNoContinuous30fpsVideoStream &&
+      !input.tunnelPacketLossAbove350msOrDeicticVisualPronounDetected,
+    nonParkTrunkOrRearChildHijackOrContinuousVideoBlocked:
+      !input.gearInParkForHighRiskActuatorsAndDriverZoneRbacVerified ||
+      !input.boneImuWearerVerifiedAndNoContinuous30fpsVideoStream ||
+      input.tunnelPacketLossAbove350msOrDeicticVisualPronounDetected,
+    tunnelEdgeFailoverAndSingleFrame80kbSnapTriggered:
+      input.tunnelPacketLossAbove350msOrDeicticVisualPronounDetected,
+  };
+}
+
 
 
 
