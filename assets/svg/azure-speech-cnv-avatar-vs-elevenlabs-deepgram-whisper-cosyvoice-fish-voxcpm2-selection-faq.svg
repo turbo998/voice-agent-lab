@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg650" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent650" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg650)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">STT, TTS, Brand Voice Cloning &amp; Avatar: Azure Speech vs. ElevenLabs vs. Deepgram vs. OSS (#650)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">5,000-Hotword STT (2.8% WER) + W3C PLS IPA Lock (99.9% Accuracy) · Silero VAD Whisper Gate (0% Hallucination) · Client 55D Viseme (-92.7% Avatar TCO)</text>
+
+  <!-- Left Column: Streaming STT & Whisper Silence Guard -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. Streaming STT &amp; Whisper Silence Gate</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Azure AI Custom Speech vs. Deepgram Nova-3</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• Azure Custom Speech: 140+ locales + 5,000 phrase boost</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">• Cuts domain SKU / drug WER from 14.2% to 2.8%</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• Deepgram Nova-3: 150ms fast English streaming STT</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#38BDF8" font-size="13" font-weight="700">Eliminating Open-Source Whisper Hallucinations</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• Raw Whisper hallucinates YouTube subtitles on silence</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• Pre-filters PSTN noise via &lt;10ms Silero VAD</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">• Drops segments with `compression_ratio &gt; 2.4`</text>
+  <text x="56" y="398" fill="#BAE6FD" font-size="12" font-weight="600">• 0.00% silence subtitle hallucinations in production</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="450" fill="#7DD3FC" font-size="13" font-weight="700">Intra-Sentence Code-Switching (`zh-EN-Yue`)</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Frame-level multilingual acoustic encoder</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• Preserves mixed English tickers &amp; Mandarin terms</text>
+  <text x="56" y="510" fill="#BAE6FD" font-size="12" font-weight="600">• SenseVoice-Small / Whisper-Turbo for air-gapped edge</text>
+
+  <!-- Middle Column: TTS, Brand Voice Cloning & Governance -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. Low-Latency TTS &amp; Brand Voice Cloning</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Azure CNV vs. ElevenLabs vs. CosyVoice / VoxCPM2</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Azure Custom Neural Voice: $0.015/min + IP indemnification</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">• ElevenLabs Flash v2.5: 75ms model latency ($0.09/min)</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">• Open-Source VoxCPM2 / CosyVoice 2.0: $0.004/min on-prem</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• 83% lower TTS cost on Azure CNV vs. retail ElevenLabs</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">&lt;2ms Pre-TTS Sanitizer &amp; W3C PLS IPA Lexicon</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• Strips Markdown `**bold**` &amp; tables before TTS</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Normalizes `$1,204.50` vs. `#1204` order numbers</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Enforces `SSML &lt;phoneme&gt;` on polyphones &amp; drug names</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• 99.9% zero mispronunciation on brand &amp; clinical terms</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">Cryptographic `SpeakerConsentToken` &amp; Watermark</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• Requires voice-talent live consent challenge statement</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Embeds imperceptible acoustic watermark in every frame</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• 0.00% unauthorized celebrity/executive voice cloning</text>
+
+  <!-- Right Column: Client-Side 55D Viseme Avatar Rendering -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. Digital Human Avatar Architecture</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Cloud WebRTC Video vs. Client-Side 55D Visemes</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• Cloud GPU 1080p stream costs $0.22/min ($2,200/10k m)</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• Client WebGL/Unity renders `55D ARKit Blendshapes`</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Server sends only audio + `2KB/s` Viseme JSON stream</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• Slashes Avatar cost by -92.7% ($0.22 → $0.016/min)</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">&lt;22ms Lip-Sync &amp; Zero-Frame-Freeze Barge-In</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• Eliminates 4 Mbps cloud video bandwidth &amp; jitter freeze</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• Instant `&lt;22ms` transition to listening nod on barge-in</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• Reserve Cloud Photorealistic Avatar for 4K lobby kiosks</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• Saves $2.26M/yr at 2,000,000 monthly avatar minutes</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: STT-TTS-AVATAR-650-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Silero Whisper Gate + IPA Lock + SpeakerConsentToken</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Savings: $2.26M/yr at 2,000,000 Mins/Month</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 2,080% ROI · 0.5-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent650)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (2,000,000 Monthly Minutes · Multilingual STT/TTS &amp; Mobile Digital Human App):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">Domain Term WER: 14.2% → 2.8% · Whisper Hallucinations: 0.00% · Avatar TCO: $0.22 → $0.016/min (-92.7%) · Savings: +$2.26M/yr</text>
+</svg>

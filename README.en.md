@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 649 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 649 Guides](#-2-649-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 650 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 650 Guides](#-2-650-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 649 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 650 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (626 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (627 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -723,6 +723,7 @@ flowchart LR
 647. **Enterprise Contact Center Copilot Full-Stack Architecture & Selection Guide (Tier-1 AI Reception + Zero-Repeat Warm Handoff + Real-Time Agent Assist & `3s` `Auto-ACW`): `<100ms` Ringback Order Prefetch + `68.4%` Tier-1 Containment (`$6.80 → $0.24/Call`), In-Band `36B UUID` + `<150ms` Redis `kyc_verified=true` Screen-Pop & `0ms SIP REFER` Leg Release (`0.00%` Repetition, `-78s` AHT) & Stereo `SIPREC` `<320ms` `<=25-Word` Capsule Cards + `3s` Promise-Reconciled `Auto-ACW` (`95s → 8s`, `+$426.8k/100k Calls`)**: [EN](./docs/contact-center-copilot-tier1-triage-zero-repeat-warm-handoff-agent-assist-auto-acw-selection-faq.en.md) | [中文](./docs/contact-center-copilot-tier1-triage-zero-repeat-warm-handoff-agent-assist-auto-acw-selection-faq.md)
 648. **End-to-End Real-Time Voice Application Architecture Selection Guide (Multichannel Ingress → Semantic Barge-In, `T+650ms` Slow-API Filler & `42ms` Multi-Agent Handoff → Two-Phase ERP Integration & `SIPREC PCI-DSS` QA): `<35ms` Backchannel Filter (`28.4% → 1.1%` False Cutoffs) + `Turn_Epoch_ID` Write Fence (`0.00%` Ghost Writes), `T+650ms` Non-Promissory Filler (`-79.6%` Dead-Air Hang-Ups), `<=6`-Tool `42ms` Specialist Swap (`61.0% → 98.4%` Tool Accuracy) & Pre-Disk `8s` In-RAM `PCI` Scrub (`+$316.4k/10k Hrs`)**: [EN](./docs/multichannel-voice-barge-in-slow-api-filler-multi-agent-handoff-siprec-qa-architecture-selection-faq.en.md) | [中文](./docs/multichannel-voice-barge-in-slow-api-filler-multi-agent-handoff-siprec-qa-architecture-selection-faq.md)
 649. **Real-Time Voice Development & Orchestration Frameworks Selection Guide (`LiveKit Agents` vs. `Pipecat` vs. `Azure ACS Call Automation` vs. `Twilio Voice / Vapi / Retell AI`): `100,000-Min/Mo` Wrapper-to-Self-Hosted TCO Inflection (`$0.119 → $0.045/min`, `-62.2%` TCO, `-$444k/Yr` @ 500k Mins/Mo), `LiveKit` WebRTC SFU Rooms vs. `Pipecat` Frame-DAG DSP vs. `Azure ACS` Co-Location, Private `VNet` `<12ms` Tools (`-120ms` Hairpin) & K8s `preStop=1800s` Zero-Drop Drain**: [EN](./docs/livekit-agents-vs-pipecat-vs-azure-acs-call-automation-twilio-vapi-retell-selection-faq.en.md) | [中文](./docs/livekit-agents-vs-pipecat-vs-azure-acs-call-automation-twilio-vapi-retell-selection-faq.md)
+650. **Speech Recognition (`STT`), Synthesis (`TTS`), Brand Voice Cloning & Digital Human Avatar Selection Guide (`Azure AI Speech` vs. `ElevenLabs` vs. `Deepgram` vs. Open-Source `Whisper / CosyVoice 2.0 / Fish Speech / VoxCPM-2`): `5,000`-Hotword Custom STT (`14.2% → 2.8% WER`), `<10ms Silero VAD + compression_ratio <= 2.4` (`0.00%` Whisper Silence Hallucinations), `<2ms` Pre-TTS Strip + `W3C PLS <phoneme>` & `SpeakerConsentToken` (`99.9%` Accuracy) & Client `<22ms` `55D Viseme` Avatar Rendering (`$0.22 → $0.016/min`, `-92.7%` TCO, `+$2.26M/Yr`)**: [EN](./docs/azure-speech-cnv-avatar-vs-elevenlabs-deepgram-whisper-cosyvoice-fish-voxcpm2-selection-faq.en.md) | [中文](./docs/azure-speech-cnv-avatar-vs-elevenlabs-deepgram-whisper-cosyvoice-fish-voxcpm2-selection-faq.md)
 
 ---
 

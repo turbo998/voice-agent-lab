@@ -18265,6 +18265,36 @@ export function evaluateVoiceFrameworkSelection649Guard(input: {
   };
 }
 
+export interface SttTtsCloningAvatar650Evaluation {
+  policyCode: "STT-TTS-AVATAR-650-01";
+  customSttAndClientVisemeAvatarAuthorized: boolean;
+  whisperSilenceHallucinationOrUnconsentedCloneOrRawMarkdownBlocked: boolean;
+  sileroVadGateW3cPlsLexiconAndClientVisemeTriggered: boolean;
+}
+
+/**
+ * Deterministic STT, TTS, Brand Voice Cloning & Digital Human Avatar Guardrail (<10ms Silero VAD + compression_ratio<=2.4 Whisper Gate, <2ms Pre-TTS Markdown Strip + W3C PLS IPA Lexicon, Cryptographic SpeakerConsentToken & Client-Side <22ms 55D Viseme Rendering) (`STT-TTS-AVATAR-650-01`).
+ */
+export function evaluateSttTtsCloningAvatar650Guard(input: {
+  sileroVadAndCompressionRatioVerifiedAndMarkdownStripped: boolean;
+  w3cPlsPhonemeLockedAndSpeakerConsentTokenVerified: boolean;
+  mobileAvatarSessionOrBargeInNodRequested: boolean;
+}): SttTtsCloningAvatar650Evaluation {
+  return {
+    policyCode: "STT-TTS-AVATAR-650-01",
+    customSttAndClientVisemeAvatarAuthorized:
+      input.sileroVadAndCompressionRatioVerifiedAndMarkdownStripped &&
+      input.w3cPlsPhonemeLockedAndSpeakerConsentTokenVerified &&
+      !input.mobileAvatarSessionOrBargeInNodRequested,
+    whisperSilenceHallucinationOrUnconsentedCloneOrRawMarkdownBlocked:
+      !input.sileroVadAndCompressionRatioVerifiedAndMarkdownStripped ||
+      !input.w3cPlsPhonemeLockedAndSpeakerConsentTokenVerified ||
+      input.mobileAvatarSessionOrBargeInNodRequested,
+    sileroVadGateW3cPlsLexiconAndClientVisemeTriggered:
+      input.mobileAvatarSessionOrBargeInNodRequested,
+  };
+}
+
 
 
 
