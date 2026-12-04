@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg649" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent649" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg649)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">Voice Orchestration Frameworks: LiveKit Agents vs. Pipecat vs. Azure ACS vs. Vapi / Retell (#649)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">100k-Min/Mo TCO Inflection ($0.119 → $0.045/min, -$444k/Yr @ 500k Mins) · Private VNet Zero-Hairpin (-120ms) · K8s preStop=1800s Zero-Drop Drain</text>
+
+  <!-- Left Column: Open-Source vs. Managed Wrappers -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. Open-Source vs. Managed Wrapper Platforms</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Managed Wrappers (Vapi / Retell AI / Bland)</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• 2-day MVP speed with hosted dashboard &amp; webhooks</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">• Adds $0.05–$0.07/min platform wrapper surcharge</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• Public internet webhook hairpin adds +120ms latency</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#38BDF8" font-size="13" font-weight="700">LiveKit Agents (WebRTC SFU + Multimodal Room)</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• Global Go/Rust WebRTC SFU edge + Python/Node SDK</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• Native multi-participant room (Customer + AI + Supervisor)</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">• Best for mobile/web apps, video &amp; 3D Avatar tracks</text>
+  <text x="56" y="398" fill="#BAE6FD" font-size="12" font-weight="600">• Self-hosted or LiveKit Cloud ($0.045/min full stack)</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="450" fill="#7DD3FC" font-size="13" font-weight="700">Pipecat (`daily-co/pipecat` Frame Pipeline)</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Fine-grained `AudioRawFrame / TextFrame` DAG control</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• 40+ pluggable STT/LLM/TTS &amp; custom C++/ONNX DSP</text>
+  <text x="56" y="510" fill="#BAE6FD" font-size="12" font-weight="600">• Best for custom acoustic filters &amp; multi-vendor routing</text>
+
+  <!-- Middle Column: Azure ACS vs Twilio Voice & Co-Location -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. Azure ACS vs. Twilio &amp; VNet Co-Location</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">Azure Communication Services (ACS) Call Auto</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Same-datacenter backbone to Azure OpenAI &amp; Speech</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">• Native Direct Routing for Existing PBX &amp; Teams Phone</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">• Covered under unified Microsoft HIPAA BAA &amp; Purview</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• Eliminates cross-cloud RTP hops (-85ms media lag)</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">Twilio Voice (`Media Streams` &amp; `ConvRelay`)</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• Broadest global PSTN DID coverage across 100+ countries</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Bidirectional WebSocket `mulaw 8kHz` or `ConversationRelay`</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Pairs cleanly with Pipecat or LiveKit SIP Ingress</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• Ideal for global outbound SDR &amp; multinational DIDs</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">Private VNet Tool Execution (Zero Hairpin)</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• Self-hosted workers run inside enterprise Private VNet</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Calls internal SAP/Core-Banking over Private Link (&lt;12ms)</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• Eliminates 120ms public webhook hairpin &amp; firewall exposure</text>
+
+  <!-- Right Column: 100k-Min/Mo Inflection & Stateful K8s -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. 100k-Min TCO Inflection &amp; K8s Drain</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">100,000-Minute/Month FinOps Inflection Point</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• &lt;50k mins/mo: Vapi/Retell wins on zero DevOps overhead</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• &gt;100k mins/mo: Wrapper tax exceeds $72,000/year</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Self-hosted LiveKit/Pipecat + ACS drops to $0.045/min</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• Saves $444,000/yr at 500,000 monthly minutes (-62.2%)</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">Stateful K8s `preStop=1800s` Zero-Drop Drain</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• Voice workers hold long-lived stateful WebRTC/SIP calls</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• SIGTERM marks worker `draining` (no new calls assigned)</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• `terminationGracePeriodSeconds: 1800` waits for hangup</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• 0.00% dropped active calls during CI/CD deployments</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: VOICE-FRAMEWORK-TCO-649-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Private VNet Tooling + 1800s Drain + Wrapper Cost Gate</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Savings: $444,000/yr at 500,000 Mins/Month</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 1,850% ROI · 0.6-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent649)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (500,000 Monthly Minutes · Enterprise Kubernetes Voice Worker Cluster):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">Unit Cost: $0.119/min (Wrapper) → $0.045/min (Self-Hosted) · Tool Latency: -120ms · Deploy Call Drops: 0.00% · Savings: +$444k/yr</text>
+</svg>

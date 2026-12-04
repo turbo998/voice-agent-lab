@@ -18235,6 +18235,36 @@ export function evaluateEndToEndVoiceOrchestration648Guard(input: {
   };
 }
 
+export interface VoiceFrameworkSelection649Evaluation {
+  policyCode: "VOICE-FRAMEWORK-TCO-649-01";
+  privateVnetWorkerAndGracefulK8sRolloutAuthorized: boolean;
+  publicWebhookHairpinOrShortGraceKillOrWrapperOverpayBlocked: boolean;
+  statefulPreStop1800sDrainAndVnetRoutingTriggered: boolean;
+}
+
+/**
+ * Deterministic Real-Time Voice Orchestration Framework Selection & Stateful K8s Guardrail (100,000-Min/Mo Wrapper-to-Self-Hosted TCO Gate, Private VNet <12ms Tool Execution & K8s terminationGracePeriodSeconds >= 1800s Zero-Drop Session Drain) (`VOICE-FRAMEWORK-TCO-649-01`).
+ */
+export function evaluateVoiceFrameworkSelection649Guard(input: {
+  privateVnetToolLinkVerifiedAndNoPublicWebhookHairpin: boolean;
+  k8sPreStop1800sDrainConfiguredAndTcoInflectionEvaluated: boolean;
+  rollingDeploymentSigtermOrScaleInDetected: boolean;
+}): VoiceFrameworkSelection649Evaluation {
+  return {
+    policyCode: "VOICE-FRAMEWORK-TCO-649-01",
+    privateVnetWorkerAndGracefulK8sRolloutAuthorized:
+      input.privateVnetToolLinkVerifiedAndNoPublicWebhookHairpin &&
+      input.k8sPreStop1800sDrainConfiguredAndTcoInflectionEvaluated &&
+      !input.rollingDeploymentSigtermOrScaleInDetected,
+    publicWebhookHairpinOrShortGraceKillOrWrapperOverpayBlocked:
+      !input.privateVnetToolLinkVerifiedAndNoPublicWebhookHairpin ||
+      !input.k8sPreStop1800sDrainConfiguredAndTcoInflectionEvaluated ||
+      input.rollingDeploymentSigtermOrScaleInDetected,
+    statefulPreStop1800sDrainAndVnetRoutingTriggered:
+      input.rollingDeploymentSigtermOrScaleInDetected,
+  };
+}
+
 
 
 
