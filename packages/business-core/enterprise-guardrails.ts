@@ -19135,6 +19135,37 @@ export function evaluateMultimodalVoiceVisionCopilot678Guard(input: {
   };
 }
 
+export interface CrossBorderEcomAndSaasRenewal679Evaluation {
+  policyCode: "ECOMMERCE-SAAS-RENEWAL-679-01";
+  keepItStoreCreditAndSeatRightSizingOfferAuthorized: boolean;
+  negativeRoiReturnLabelOrMultiOfferDarkPatternOrVerbalMsaEditBlocked: boolean;
+  sub15sFtcClickToCancelAndChargebackPreemptionTriggered: boolean;
+}
+
+/**
+ * Deterministic Cross-Border E-Commerce 20-Lang Concierge & RMA (Reverse-Freight Net-Recovery ROI Calculator, 2-Frame 15-Deg 3D-Parallax Defect Check, Brazil CPF / Korea PCCC Modulo-11 Tax-ID Gate & <100ms Chargeback Preemptor) & Enterprise B2B SaaS Renewal Copilot (<80ms Gainsight Telemetry Seat Right-Sizing, FTC Click-to-Cancel 16 CFR Part 425 Single-Offer Cap & Zero Verbal MSA/DPA Liability Edit Lock) (`ECOMMERCE-SAAS-RENEWAL-679-01`).
+ */
+export function evaluateCrossBorderEcomAndSaasRenewal679Guard(input: {
+  reverseFreightRoiPositiveOrKeepItCreditAndCpfMod11Valid: boolean;
+  ftcSingleSaveOfferCapHonoredAndVerbalMsaEditLocked: boolean;
+  customerDeclinedSaveOfferOrThreatenedBankChargebackDetected: boolean;
+}): CrossBorderEcomAndSaasRenewal679Evaluation {
+  return {
+    policyCode: "ECOMMERCE-SAAS-RENEWAL-679-01",
+    keepItStoreCreditAndSeatRightSizingOfferAuthorized:
+      input.reverseFreightRoiPositiveOrKeepItCreditAndCpfMod11Valid &&
+      input.ftcSingleSaveOfferCapHonoredAndVerbalMsaEditLocked &&
+      !input.customerDeclinedSaveOfferOrThreatenedBankChargebackDetected,
+    negativeRoiReturnLabelOrMultiOfferDarkPatternOrVerbalMsaEditBlocked:
+      !input.reverseFreightRoiPositiveOrKeepItCreditAndCpfMod11Valid ||
+      !input.ftcSingleSaveOfferCapHonoredAndVerbalMsaEditLocked ||
+      input.customerDeclinedSaveOfferOrThreatenedBankChargebackDetected,
+    sub15sFtcClickToCancelAndChargebackPreemptionTriggered:
+      input.customerDeclinedSaveOfferOrThreatenedBankChargebackDetected,
+  };
+}
+
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 678 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 678 Guides](#-2-678-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 679 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 679 Guides](#-2-679-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 678 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 679 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (655 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (656 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -752,6 +752,7 @@ flowchart LR
 676. **Public Safety `911/112` Non-Emergency Triage (`<60ms` Agonal-Breathing/Gunshot Preemptor + Silent-DV Pizza Code) & Tax/Pension Agency (`IRS Pub 1075 FTI` Zero-Leak + `IRC §6159` Installment FSM) Selection Guide: `<60ms` Agonal Gasping / Gunshot 911 Bridge + `110-BPM` CPR Metronome, Covert `"Pizza Order"` DV Protocol (`0.00%` Cover Blown, `64.8%` CAD Offload) & `IRS Pub 1075` Ephemeral Enclave (`0.00%` `FTI` Log Leak) + `100%` Refund Bank-Edit Block & `90s` `IRC §6159 / FTA` Approval (`68m → 14s` Hold)**: [EN](./docs/public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md) | [中文](./docs/public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md)
 677. **2026 Enterprise Real-Time Voice AI Platform, Model & Framework Master Selection Guide (`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs`): `75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track (`64.0% → 99.8%` Compliance QA), `100k-Min/Mo` Wrapper-to-Self-Hosted & `150k-Min/Mo` `PTU` FinOps Inflections (`-$900k–$1.25M/yr` Saved @ 1M Mins/Mo), `<35ms` Backchannel Filter + `Turn_Epoch_ID` Write Fence (`0.00%` Ghost Writes) & `<150ms` Zero-Repeat Warm Handoff**: [EN](./docs/enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md) | [中文](./docs/enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md)
 678. **Enterprise Multimodal Voice + Vision / Screen / Avatar Application Architecture & Selection Guide (Deictic `80KB` Single-Frame Vision + Pre-Capture Client `DOM/CV` Mask + `<320ms` Agent Assist Capsule + Client `<22ms` `55D Viseme` Avatar): `-88.6%` Vision Token Burn (`-48.2%` `$180` Truck Rolls), `0.00%` Unmasked PII Pixel Uploads, Client `<22ms` `55D Viseme` Rendering (`$0.22 → $0.016/min`, `-92.7%` Avatar TCO) & `<320ms` `<=25-Word` Stereo `SIPREC` Capsules + Meeting Guest `∩ ACL` Lock**: [EN](./docs/multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md) | [中文](./docs/multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md)
+679. **Cross-Border E-Commerce 20-Lang Concierge & Reverse-Freight ROI + Enterprise `B2B SaaS` Renewal Copilot (`Gainsight` Telemetry Save + `FTC Click-to-Cancel` Guard) Selection Guide: Reverse-Freight `NetRecovery <= $0` Keep-It Store Credit (`-64.2%` Return Loss, `$6.40 → $0.19/call`), In-Flight `CPF/PCCC Modulo-11` Customs Cure (`32.0% → 4.1%` RTS Abandonment) & `<80ms` Telemetry Seat Right-Sizing (`+6.8 pts` SaaS NDR) + `FTC 16 CFR Part 425` Single-Offer Cap (`<15s` Instant Cancel)**: [EN](./docs/cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md)
 
 ---
 

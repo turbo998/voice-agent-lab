@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **678 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **679 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (678 Bilingual Guides)
+## 3. Solution Architect Selection Guides (679 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (655 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (656 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -722,3 +722,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 676. **Public Safety `911/112` Non-Emergency Triage (`<60ms` Agonal-Breathing/Gunshot Preemptor + Silent-DV Pizza Code) & Tax/Pension Agency (`IRS Pub 1075 FTI` Zero-Leak + `IRC §6159` Installment FSM) Selection Guide: `<60ms` Agonal Gasping / Gunshot 911 Bridge + `110-BPM` CPR Metronome, Covert `"Pizza Order"` DV Protocol (`0.00%` Cover Blown, `64.8%` CAD Offload) & `IRS Pub 1075` Ephemeral Enclave (`0.00%` `FTI` Log Leak) + `100%` Refund Bank-Edit Block & `90s` `IRC §6159 / FTA` Approval (`68m → 14s` Hold)**: [EN](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md) | [中文](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md)
 677. **2026 Enterprise Real-Time Voice AI Platform, Model & Framework Master Selection Guide (`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs`): `75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track (`64.0% → 99.8%` Compliance QA), `100k-Min/Mo` Wrapper-to-Self-Hosted & `150k-Min/Mo` `PTU` FinOps Inflections (`-$900k–$1.25M/yr` Saved @ 1M Mins/Mo), `<35ms` Backchannel Filter + `Turn_Epoch_ID` Write Fence (`0.00%` Ghost Writes) & `<150ms` Zero-Repeat Warm Handoff**: [EN](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md) | [中文](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md)
 678. **Enterprise Multimodal Voice + Vision / Screen / Avatar Application Architecture & Selection Guide (Deictic `80KB` Single-Frame Vision + Pre-Capture Client `DOM/CV` Mask + `<320ms` Agent Assist Capsule + Client `<22ms` `55D Viseme` Avatar): `-88.6%` Vision Token Burn (`-48.2%` `$180` Truck Rolls), `0.00%` Unmasked PII Pixel Uploads, Client `<22ms` `55D Viseme` Rendering (`$0.22 → $0.016/min`, `-92.7%` Avatar TCO) & `<320ms` `<=25-Word` Stereo `SIPREC` Capsules + Meeting Guest `∩ ACL` Lock**: [EN](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md) | [中文](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md)
+679. **Cross-Border E-Commerce 20-Lang Concierge & Reverse-Freight ROI + Enterprise `B2B SaaS` Renewal Copilot (`Gainsight` Telemetry Save + `FTC Click-to-Cancel` Guard) Selection Guide: Reverse-Freight `NetRecovery <= $0` Keep-It Store Credit (`-64.2%` Return Loss, `$6.40 → $0.19/call`), In-Flight `CPF/PCCC Modulo-11` Customs Cure (`32.0% → 4.1%` RTS Abandonment) & `<80ms` Telemetry Seat Right-Sizing (`+6.8 pts` SaaS NDR) + `FTC 16 CFR Part 425` Single-Offer Cap (`<15s` Instant Cancel)**: [EN](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md) | [中文](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md)
