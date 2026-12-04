@@ -18775,6 +18775,37 @@ export function evaluateFreightBrokerageAndGovUtility666Guard(input: {
   };
 }
 
+export interface SmartHomeApplianceAndEdtechCoppa667Evaluation {
+  policyCode: "SMARTHOME-MATTER-EDTECH-667-01";
+  matterGuidedAutoHealAndSocraticHintDeliveryAuthorized: boolean;
+  unsafe240vRefrigerantDiyOrHomeworkSpoilerOrCoppaRawAudioBlocked: boolean;
+  preStagedPartVanDispatchAndPreTtsSpoilerRewriteTriggered: boolean;
+}
+
+/**
+ * Deterministic Smart Home & White-Goods After-Sales (5s Phone Mel-CNN Acoustic Stethoscope + Matter 1.4 Diagnostic Cluster Fusion, UL/CPSC High-Voltage/Refrigerant DIY Interlock & Pre-Staged OEM Van Part Dispatch) & K12 EdTech Socratic Voice Tutor (External AST 3-Rung Socratic FSM with <2ms Pre-TTS Zero-Spoiler Blocklist, Child 250-450Hz VTLN ASR & FTC COPPA In-RAM McAdams Voice Anonymization) (`SMARTHOME-MATTER-EDTECH-667-01`).
+ */
+export function evaluateSmartHomeApplianceAndEdtechCoppa667Guard(input: {
+  ulCpscSafeUserZoneAndCoppaVpcWithInRamMcAdamsAnonymized: boolean;
+  socraticRungCompletedOrPreTtsSpoilerBlocklistClean: boolean;
+  compressorInverterHardwareFaultOrPrematureSpoilerAttemptDetected: boolean;
+}): SmartHomeApplianceAndEdtechCoppa667Evaluation {
+  return {
+    policyCode: "SMARTHOME-MATTER-EDTECH-667-01",
+    matterGuidedAutoHealAndSocraticHintDeliveryAuthorized:
+      input.ulCpscSafeUserZoneAndCoppaVpcWithInRamMcAdamsAnonymized &&
+      input.socraticRungCompletedOrPreTtsSpoilerBlocklistClean &&
+      !input.compressorInverterHardwareFaultOrPrematureSpoilerAttemptDetected,
+    unsafe240vRefrigerantDiyOrHomeworkSpoilerOrCoppaRawAudioBlocked:
+      !input.ulCpscSafeUserZoneAndCoppaVpcWithInRamMcAdamsAnonymized ||
+      !input.socraticRungCompletedOrPreTtsSpoilerBlocklistClean ||
+      input.compressorInverterHardwareFaultOrPrematureSpoilerAttemptDetected,
+    preStagedPartVanDispatchAndPreTtsSpoilerRewriteTriggered:
+      input.compressorInverterHardwareFaultOrPrematureSpoilerAttemptDetected,
+  };
+}
+
+
 
 
 

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg667" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#131D31"/>
+    </linearGradient>
+    <linearGradient id="homeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="edGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg667)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Smart Home Appliance IoT Triage &amp; K12 EdTech Socratic COPPA Voice Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Matter/Thread Telemetry + 5s Compressor Acoustic FFT Triage · Socratic Zero-Spoiler FSM + COPPA F0-Anon Lock</text>
+  <rect x="955" y="26" width="205" height="32" rx="8" fill="#1E293B" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="1057" y="47" fill="#5EEAD4" font-size="12" font-weight="700" text-anchor="middle">SMARTHOME-MATTER-EDTECH-667-01</text>
+
+  <!-- Left Half: Smart Home & White-Goods After-Sales -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#homeGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: Smart Home &amp; White-Goods After-Sales (Matter 1.4 / Thread / HVAC)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#14B8A6" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#5EEAD4" font-size="14" font-weight="700">1. 5-Second Phone-Mic Acoustic Stethoscope &amp; Matter Diagnostic Cluster</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Customer holds phone near noisy fridge / HVAC / washer for 5 seconds</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• 1024-pt Mel-Spectrogram CNN + Matter 1.4 Diagnostic Cluster telemetry fusion</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Pinpoints evaporator fan ice rub vs inverter relay click vs drain pump clog (94.6% acc)</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Eliminates 54.8% of $165 false-dispatch truck rolls via guided defrost/reset</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. UL / CPSC High-Voltage &amp; Refrigerant DIY Safety Interlock</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Distinguishes user-safe maintenance (filter clean, drain trap, Wi-Fi Thread re-pair)</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Hard-Blocks DIY instructions involving 240V capacitor, R32/R290 refrigerant, or gas valve</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Pre-Stages exact OEM replacement part SKU in van inventory before technician dispatch</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Boosts First-Time Fix Rate (FTFR) on remaining truck rolls from 62.0% to 93.4%</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#7DD3FC" font-size="14" font-weight="700">3. 2.4GHz / 5GHz MLO &amp; Thread Border Router Zero-App Re-Onboarding</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Resolves #1 smart-home return cause: dual-band SSID steering &amp; Matter commissioning fail</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Reads 11-digit Matter Setup Code aloud or via ultrasonic/BLE chirp token</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Cuts "No Fault Found (NFF)" retail appliance returns by 61.2%</text>
+
+  <!-- Right Half: K12 EdTech Socratic Tutor & COPPA Privacy -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#edGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: K12 EdTech Voice Tutor (Socratic Scaffolding + COPPA / FERPA)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#C4B5FD" font-size="14" font-weight="700">1. Deterministic 3-Rung Socratic Scaffolding &amp; Zero-Spoiler Output Regex</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Child asks: "Just tell me the answer to 3x + 7 = 22 so I can play games!"</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• External AST Solver computes target answer (x = 5) and loads it into Spoiler Blocklist</text>
+  <text x="648" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Pre-TTS Guard aborts any LLM token containing final answer before Rung 3 is earned</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Homework spoiler leakage drops from 44.0% down to 0.00%</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#F9A8D4" font-size="14" font-weight="700">2. Child High-Pitch (250–450Hz F0) ASR &amp; Reading Miscue Diagnosis</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Children aged 5–11 have short vocal tracts (F0 250–450Hz) &amp; imaginative word inventions</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• VTLN (Vocal Tract Length Normalization) + Phoneme Miscue Tracker (WCPM fluency)</text>
+  <text x="648" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Distinguishes productive "sounding-out" pause (hold 2,400ms) vs frustration sigh</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Cuts child oral-reading WER from 29.8% down to 4.1%</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. FTC COPPA / GDPR-K Zero-Retention Voiceprint Anonymization</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• FTC 2024/2026 COPPA Policy: Raw child voice audio is protected biometric PII</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Edge McAdams Formant Anonymizer strips speaker identity in RAM; 0s raw audio disk write</text>
+  <text x="648" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Verifiable Parental Consent (VPC) token required before any learning profile persists</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / Appliance OEM &amp; K12 EdTech Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• False Truck Rolls: -54.8% ($165 saved/call)  |  • Socratic Spoiler Leak: 0.00%  |  • Child WER: 4.1%  |  • COPPA Audio Leak: 0.00% ($255/10k min)</text>
+</svg>

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 666 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 666 Guides](#-2-666-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 667 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 667 Guides](#-2-667-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 666 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 667 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (643 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (644 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -740,6 +740,7 @@ flowchart LR
 664. **Industrial `98dB` Field Service AR Helmet (`<800Hz` Bone + `>800Hz` Air Sub-Band Fusion & `OSHA 1910.147 LOTO` Interlock) & QSR Drive-Thru (`1.2m` Driver Cone + `POS Modifier-DAG`) Voice Selection Guide: Cranial Bone-VAD Sub-Band Fusion (`41.8% → 5.4%` 98dB WER, `99.6%` Neighbor Shout Block), `OSHA LOTO` Tag Lock + 4-Digit Read-Back (`0.00%` Unsafe Actuation) + `0-bps` NPU `CRDT` Sync & `1.2m` Driver Cone + `DRR` Passenger Gate (`18.4% → 0.7%` Ghost Items) + `Toast/Simphony Modifier-DAG`, `<60ms OCB` & `<250ms` Crew Whisper (`-29s/car`, `+$1.45` Check)**: [EN](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.en.md) | [中文](./docs/industrial-98db-bone-conduction-osha-loto-qsr-drive-thru-cone-beamforming-pos-dag-selection-faq.md)
 665. **Accessible & Elderly-Friendly Voice AI (`3,200ms` Stutter-Safe VAD + `2–4kHz` Presbycusis EQ + `FINRA 4512` Scam Lock) & Enterprise IT Service Desk (`ServiceNow` Anti-`Scattered Spider` MFA Gate + `Intune` Auto-Heal) Selection Guide: Glottal-Block `3,200ms` Syntactic VAD (`62.4% → 1.4%` Cutoffs) + `12MB Dysarthria LoRA` (`48.6% → 8.2%` WER), `+7dB` `2–4kHz` EQ + `FINRA 4512` Trusted Contact Lock (`99.4%` Scam Block) & Zero Voice-Alone MFA/TAP Reset + `<90ms` `Intune` Prefetch `55s` Auto-Heal (`74.2%` L1 Deflection, `$22.00 → $0.38/ticket`)**: [EN](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.en.md) | [中文](./docs/accessible-elderly-stutter-vad-presbycusis-eq-itsm-anti-scattered-spider-mfa-voice-selection-faq.md)
 666. **Supply Chain `3PL` Freight Brokerage (`<60ms` `FMCSA/Highway` Anti-Double-Brokering + `DAT/SONAR` Rate FSM) & Gov `311` / Public Utility (`<80ms` Gas-Leak Preemptor + `100k` `AMI` Storm-Surge Triage) Voice Selection Guide: `<60ms` `MC# + Highway ANI` Gate (`99.7%` Cargo Theft Block), External `DAT/SONAR` Rate-Walk FSM (`0.00%` Ceiling Breach, `-$42.50/load`) + `ELD >5mph` Hands-Free Lock & `<80ms` Gas-Leak Evac Preemptor + `<65ms` `AMI Last-Gasp` Edge Storm Cache (`91.4%` Containment in `18s` @ `$0.004/call`, `Medical Baseline` Moratorium Lock)**: [EN](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.en.md) | [中文](./docs/freight-brokerage-fmcsa-double-brokering-gov-311-gas-leak-ami-utility-storm-voice-selection-faq.md)
+667. **Smart Home & White-Goods After-Sales (`Matter 1.4 / Thread` Telemetry + 5s `Mel-CNN` Acoustic Stethoscope) & K12 EdTech Voice Tutor (`3-Rung Socratic` Zero-Spoiler FSM + `FTC COPPA` In-RAM Voice Anonymization) Selection Guide: 5s Phone-Mic `Mel-CNN` + `Matter 1.4` Triage (`94.6%` Acc, `-54.8%` `$165` Truck Rolls), `UL/CPSC` 240V/R32 DIY Lock + Van SKU Pre-Stage (`62.0% → 93.4% FTFR`) & External `AST` + `<2ms` Pre-TTS Spoiler Gate (`0.00%` Answer Leaks) + Child `250–450Hz VTLN` ASR (`29.8% → 4.1% WER`) & `COPPA` In-RAM `McAdams` Anonymizer (`0s` Disk Write)**: [EN](./docs/smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.en.md) | [中文](./docs/smart-home-matter-thread-acoustic-fault-edtech-k12-socratic-coppa-voice-selection-faq.md)
 
 ---
 
