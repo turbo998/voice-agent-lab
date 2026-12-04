@@ -18625,6 +18625,36 @@ export function evaluateAirGappedSovereignOnPrem661Guard(input: {
   };
 }
 
+export interface LongHorizonVoiceMemory662Evaluation {
+  policyCode: "VOICE-MEMORY-CONTINUITY-662-01";
+  rtpBookmarkPronounAndL3MemoryInjectionAuthorized: boolean;
+  unalignedPronounBindOrPreKycHouseholdLeakBlocked: boolean;
+  l2DroppedCallCheckpointResumeTriggered: boolean;
+}
+
+/**
+ * Deterministic Long-Horizon Voice Memory, RTP Playout-Synced Pronoun Resolution & Omnichannel Continuity Guardrail (L1 <5ms RTP Playout Bookmark Stack, L2 24h Redis Dropped-Call & <80ms App Snapshot Resume, L3 Zep/Mem0 Bi-Temporal Ring-Time Pre-Hydration & Pre-KYC Shared-Phone Privacy Gate) (`VOICE-MEMORY-CONTINUITY-662-01`).
+ */
+export function evaluateLongHorizonVoiceMemory662Guard(input: {
+  rtpPlayoutTimestampBookmarkAlignedAndBiTemporalValid: boolean;
+  callerKycVerifiedBeforeL3PersonalHistoryUnmasked: boolean;
+  interruptedInFlightRedialOrAppErrorSnapshotDetected: boolean;
+}): LongHorizonVoiceMemory662Evaluation {
+  return {
+    policyCode: "VOICE-MEMORY-CONTINUITY-662-01",
+    rtpBookmarkPronounAndL3MemoryInjectionAuthorized:
+      input.rtpPlayoutTimestampBookmarkAlignedAndBiTemporalValid &&
+      input.callerKycVerifiedBeforeL3PersonalHistoryUnmasked &&
+      !input.interruptedInFlightRedialOrAppErrorSnapshotDetected,
+    unalignedPronounBindOrPreKycHouseholdLeakBlocked:
+      !input.rtpPlayoutTimestampBookmarkAlignedAndBiTemporalValid ||
+      !input.callerKycVerifiedBeforeL3PersonalHistoryUnmasked ||
+      input.interruptedInFlightRedialOrAppErrorSnapshotDetected,
+    l2DroppedCallCheckpointResumeTriggered:
+      input.interruptedInFlightRedialOrAppErrorSnapshotDetected,
+  };
+}
+
 
 
 

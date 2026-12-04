@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **661 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **662 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（661 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（662 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（638 篇）
+### 3.3 高价值企业行业解决方案蓝图（639 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -705,3 +705,4 @@
 659. **企业合规智能外呼（`Outbound Voice AI`：`<380ms` 投机式信箱检测 `Speculative AMD` / `STIR/SHAKEN + TCPA`）与语音+视觉相机看图同屏（`Voice + 1.8s Camera Co-Browsing`）架构选型指南（`<380ms` 投机式问候将前 3 秒死寂秒挂率从 `78.4%` 压至 `3.8%` 并 `<650ms` 识破信箱释放大模型省 `74.0%` Token、呼前 `PEWC` 授权哈希 + 双时区宵禁锁与 `<100ms` 零挽留 `DNC` 熔断、以及通话不断线免 App 下发相机短链 `1.8秒` 解码 17 位铭牌并画 AR 红圈砍掉 `48.2%` 的 `$180` 冤枉上门费配截图前浏览器本地 `DOM` 密码硬涂黑合计创效 `$79.1万`）方案**：[中文](./compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.md) | [EN](./compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.en.md)
 660. **企业实时语音智能体评测工程（`Voice EvalOps：Coval / Cekura / Roark / Foundry Eval`）、7 跳 `OpenTelemetry` 瀑布图与防深伪/越狱安全防御（`ISO 30107-3 PAD + Quarantined Dual-LLM`）选型指南（里程碑 `#660`：`500路` 带 `5dB SNR` 底噪与打断改口的声学仿真 CI 配回环 STT 在 `4.2分钟 / $18.50` 内拦截 `96.9%` 语音 Bug、统一 `voice.turn.id` 7 跳 OTel 火焰图将慢通话排障 `MTTR` 从 `4.5小时` 压至 `90秒`、以及前 `1.2s` `<80ms` 声码器活体 `PAD` 拦截 `99.6%` 3 秒克隆音配 `Quarantined Dual-LLM` 与 `120ms` 音频滞留截断每年净创效止损 `$66.98万`）方案**：[中文](./voice-evalops-500-call-acoustic-ci-otel-waterfall-anti-deepfake-dual-llm-security-selection-faq.md) | [EN](./voice-evalops-500-call-acoustic-ci-otel-waterfall-anti-deepfake-dual-llm-security-selection-faq.en.md)
 661. **主权云与物理断网内网实时语音智能体（`Sovereign / Air-Gapped On-Premises Voice AI`）：开源模型选型、GPU 显存 `15/55/30` 硬隔离与 `490ms` 极速推理架构指南（`SenseVoice / Whisper-Turbo` + `vLLM Qwen2.5-32B-FP8 Chunked Prefill` + `VoxCPM-2 / CosyVoice 2.0` 首 `4-Token` 双向流式直推实现 `490ms` 断网首字延迟、`15% / 55% / 30%` 显存硬隔离将单台 `96GB` 节点并发从 `16路` 提升 `6.5倍` 至 `105路` 且 72h 零 OOM、以及 `PKCS#11 HSM` 声纹加密与 `$0.0085/分钟` 3 年摊销成本较云端降本 `79.8%` 净省 `$121.0万`）方案**：[中文](./air-gapped-sovereign-on-prem-voice-ai-15-55-30-gpu-vram-voxcpm2-cosyvoice-vllm-selection-faq.md) | [EN](./air-gapped-sovereign-on-prem-voice-ai-15-55-30-gpu-vram-voxcpm2-cosyvoice-vllm-selection-faq.en.md)
+662. **企业语音智能体长程记忆、口语打断指代消解与跨渠道会话接续（`Long-Horizon Voice Memory & Omnichannel Continuity`：`L1` 播放书签 + `L2` 24h 断点 + `L3` `Zep / Mem0` 双时态图谱）架构选型指南（`L1` `<5ms` `RTP` 播放时间戳书签对齐将列表播报中途打断“就选这个/便宜那个”指代准确率从 `71.4%` 拉升至 `98.9%`、`L2` `24h` Redis 掉线热断点配 App 报错 `<80ms` 预拉取将客户重复口述率从 `48.2%` 压至 `1.9%` 每通省 `62秒`、以及 `L3` `Zep / Mem0` 双时态图谱在振铃期预热 `<=180-Token` 画像实现通话中 `0ms` 检索开销与家庭共号验身前隐私锁每百万通净省 `$38.4万`）方案**：[中文](./long-horizon-voice-memory-rtp-bookmark-pronoun-resolution-zep-mem0-continuity-selection-faq.md) | [EN](./long-horizon-voice-memory-rtp-bookmark-pronoun-resolution-zep-mem0-continuity-selection-faq.en.md)
