@@ -18655,6 +18655,36 @@ export function evaluateLongHorizonVoiceMemory662Guard(input: {
   };
 }
 
+export interface AirlineIrropsHotelPms663Evaluation {
+  policyCode: "AIRLINE-IRROPS-HOTEL-663-01";
+  gdsSoftLockedRebookAndInRoomPmsFanOutAuthorized: boolean;
+  unlockedSeatSpeakOrUmnrAutoRebookOrExternalRoomLeakBlocked: boolean;
+  zeroMsUmnrSpecialistBridgeAndStayIdCheckoutWipeTriggered: boolean;
+}
+
+/**
+ * Deterministic Airline IRROPS Mass Rebooking (<150ms 120s Hold-Before-Speak GDS Seat Soft-Lock, Hold-Before-Cancel Saga, IOC $0 Involuntary Waiver & 0ms UMNR Specialist Bridge) & Global Hotel Opera PMS Voice Concierge (External PSTN Zero-Room-Disclosure Firewall & 0ms Stay_ID Checkout Memory Wipe) (`AIRLINE-IRROPS-HOTEL-663-01`).
+ */
+export function evaluateAirlineIrropsHotelPms663Guard(input: {
+  gds120sHoldBeforeSpeakAcquiredAndHoldBeforeCancelVerified: boolean;
+  externalPstnRoomNumberMaskedAndMctTransitVisaVerified: boolean;
+  umnrSpecialAssistanceOrStayIdCheckoutWipeDetected: boolean;
+}): AirlineIrropsHotelPms663Evaluation {
+  return {
+    policyCode: "AIRLINE-IRROPS-HOTEL-663-01",
+    gdsSoftLockedRebookAndInRoomPmsFanOutAuthorized:
+      input.gds120sHoldBeforeSpeakAcquiredAndHoldBeforeCancelVerified &&
+      input.externalPstnRoomNumberMaskedAndMctTransitVisaVerified &&
+      !input.umnrSpecialAssistanceOrStayIdCheckoutWipeDetected,
+    unlockedSeatSpeakOrUmnrAutoRebookOrExternalRoomLeakBlocked:
+      !input.gds120sHoldBeforeSpeakAcquiredAndHoldBeforeCancelVerified ||
+      !input.externalPstnRoomNumberMaskedAndMctTransitVisaVerified ||
+      input.umnrSpecialAssistanceOrStayIdCheckoutWipeDetected,
+    zeroMsUmnrSpecialistBridgeAndStayIdCheckoutWipeTriggered:
+      input.umnrSpecialAssistanceOrStayIdCheckoutWipeDetected,
+  };
+}
+
 
 
 
