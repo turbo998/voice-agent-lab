@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 674 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 674 篇选型指南](#-二674-篇企业级语音架构选型指南中英双语) |
+| **🧭 675 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 675 篇选型指南](#-二675-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、674 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、675 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（651 篇）
+### 3.3 高价值企业行业解决方案蓝图（652 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -748,6 +748,7 @@ flowchart LR
 672. **临床试验受试者随访（`ePRO` 零诱导提问 + `FDA 21 CFR Part 11` + `MedDRA` 严重不良事件 `<90ms` 抢占）与快消 `B2B` 批零订货（箱/托量纲 `AST` + 空瓶押金促销状态机）实战指南（`SHA-256` 锁定 `IRB` 获批 `SSML` 题干实现 `0.00%` 改写偏倚并将脱落率从 `26.4%` 压至 `3.1%`、`<90ms` 捕获黑便/晕厥 `SAE` 桥接 `PI` 并 `15秒` 生成 `MedDRA E2B(R3)` 快报、以及快消四级包装 `UoM AST` 配 `>3σ` 常备量暴增复诵锁砍掉 `94.8%` 错发拒收与满赠凑单提客单毛利 `+16.4%`）方案**：[中文](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.md) | [EN](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.en.md)
 673. **豪华邮轮与主题乐园导览（卫星断网端侧船上 `PBX` + `SOLAS` 救生演习 `<50ms` 抢占 + 虚拟排队 `DAS` 无障碍锁）及体育场馆演艺票务（`DOJ ADA` 轮椅伴侣座原子锁 + `FTC` 防黄牛抢票）实战指南（船载双 `L40S` 集群实现公海暴雨断网 `340ms` 全自治配单舱增收 `+$118`、`<50ms SOLAS` 集合站抢占与岸上游 `>=60m` 防误船锁、以及票务 `<80ms PAD` 拦截 `99.6%` 黄牛语音脚本、原子锁定 `[1轮椅+3伴侣]` 平价连座与首句必报 `FTC` 全包总价）方案**：[中文](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.md) | [EN](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.en.md)
 674. **精密制造 `CNC` 数控机床 / `SMT` 贴片产线（刀补 `±0.050mm` 硬限幅 + 主轴零转速互锁）与建筑工程总包（`Procore/BIM` + 塔吊盲吊司索工声纹/全员 `<40ms` 急停 + 混凝土 `ASTM C94` 拒收锁）实战指南（严禁语音改几何偏置与 G 代码、微磨损硬钳位 `±50微米` 配主轴 `RPM==0` 互锁彻底杜绝 `$18万` 五轴主轴撞毁并将 `AS9102` 首件检验提速 `64.2%`、`J-STD-033 MSL` 受潮芯片 `<50ms` 停线锁、以及塔吊盲吊司索工声纹专锁配全员无门槛 `<40ms STOP` 急停与商混 `>90分钟` 拒收锁/屏蔽作废旧图纸年避损 `$34万`）方案**：[中文](./docs/cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.md) | [EN](./docs/cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.en.md)
+675. **手术室与导管室无菌语音控制（`IEC 62304 Class C` 物理隔离 + 严禁语音触发射线/高压注射互锁 + `WHO` 手术安全核查）及口腔全科 6 位点牙周探诊（`168-Site Perio Charting`）免提语音实战指南（里程碑 `#675`：`IEC 62304 Class B` 显控与 `Class C` 能量脚踏物理隔离实现 `0.00%` 射线/消融误激发、`WHO Time-Out` 三方异构声纹核查配 `RFID` 纱布清点零差错关腔锁每台省 `14分钟`、以及 `8.5kHz` 超声洁牙陷波配自动跳过缺失智齿的 `168位点` 牙周游标将探诊从 `18m` 缩至 `5.5m` 与 `CDT D4341` 理赔拒赔率从 `31.0%` 压至 `2.4%`）方案**：[中文](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md) | [EN](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md)
 
 ---
 

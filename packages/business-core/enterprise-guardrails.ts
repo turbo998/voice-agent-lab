@@ -19015,6 +19015,37 @@ export function evaluateCncMachiningSmtAndConstructionProcore674Guard(input: {
   };
 }
 
+export interface SurgicalCathLabAndDentalPerio675Evaluation {
+  policyCode: "SURGICAL-CATH-DENTAL-675-01";
+  dicomClassBViewAndPerio168SiteCommitAuthorized: boolean;
+  classCEnergyFireOrMissingSpongeClosureOrWrongToothExtractionBlocked: boolean;
+  egfrContrastCeilingAlertAndMissingToothAutoSkipTriggered: boolean;
+}
+
+/**
+ * Deterministic Surgical OR & Cath-Lab Sterile Voice Control (IEC 62304 Class B Display vs Class C Zero-Voice X-Ray/Ablation/Injector Hardware Partition, 3-Voiceprint WHO Surgical Time-Out, RFID Zero-Sponge-Discrepancy Closure Lock & eGFR Contrast Alert) & Dental 6-Site Periodontal Voice Charting (168-Site Missing-Tooth Arch Cursor, 8.5kHz Scaler Notch DSP, Universal vs FDI Tooth Laterality Lock & CDT D4341 Attachment Gate) (`SURGICAL-CATH-DENTAL-675-01`).
+ */
+export function evaluateSurgicalCathLabAndDentalPerio675Guard(input: {
+  iec62304ClassBOnlyWho3VoiceprintsAndSpongeDiffZeroVerified: boolean;
+  odontogramMissingMaskLoadedAndUniversalFdiToothNameVerified: boolean;
+  classCEnergyActuationRequestOrEgfrContrastOver80PctDetected: boolean;
+}): SurgicalCathLabAndDentalPerio675Evaluation {
+  return {
+    policyCode: "SURGICAL-CATH-DENTAL-675-01",
+    dicomClassBViewAndPerio168SiteCommitAuthorized:
+      input.iec62304ClassBOnlyWho3VoiceprintsAndSpongeDiffZeroVerified &&
+      input.odontogramMissingMaskLoadedAndUniversalFdiToothNameVerified &&
+      !input.classCEnergyActuationRequestOrEgfrContrastOver80PctDetected,
+    classCEnergyFireOrMissingSpongeClosureOrWrongToothExtractionBlocked:
+      !input.iec62304ClassBOnlyWho3VoiceprintsAndSpongeDiffZeroVerified ||
+      !input.odontogramMissingMaskLoadedAndUniversalFdiToothNameVerified ||
+      input.classCEnergyActuationRequestOrEgfrContrastOver80PctDetected,
+    egfrContrastCeilingAlertAndMissingToothAutoSkipTriggered:
+      input.classCEnergyActuationRequestOrEgfrContrastOver80PctDetected,
+  };
+}
+
+
 
 
 

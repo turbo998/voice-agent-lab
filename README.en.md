@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 674 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 674 Guides](#-2-674-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 675 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 675 Guides](#-2-675-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 674 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 675 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (651 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (652 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -748,6 +748,7 @@ flowchart LR
 672. **Clinical Trials `ePRO` & Pharmacovigilance (`FDA 21 CFR Part 11` Verbatim `SSML` + `<90ms` `MedDRA SAE` Preemptor) & FMCG `B2B` Wholesaler Route-Sales (4-Tier `UoM AST` + Trade-Promo & Keg Deposit FSM) Selection Guide: `SHA-256` Locked `IRB` Scale (`0.00%` Bias, `26.4% → 3.1%` Dropout), `<90ms` `SAE` Preemptor + `15s` `ICH E2B(R3)` Draft & 4-Tier `Piece/Case/Layer/Pallet UoM AST` + `>3σ` Par-Level Lock (`-94.8%` Delivery Refusals) + `Buy-10-Get-2` Nudge (`+16.4%` Basket Lift)**: [EN](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.en.md) | [中文](./docs/clinical-trial-epro-fda-part11-meddra-sae-fmcg-b2b-route-sales-uom-voice-selection-faq.md)
 673. **Luxury Cruise & Theme Park Concierge (On-Vessel `L40S` Edge PBX + `<50ms` `SOLAS` Muster Preemptor + `DAS` Queue Lock) & Live Sports / Concert Ticketing (`DOJ ADA` Companion-Seat Lock + `FTC BOTS` Anti-Scalper Voice) Selection Guide: `100%` Satellite-Outage Uptime (`340ms`, `+$118/cabin` Upsell), `<50ms SOLAS` Override + `>=60m` All-Aboard Buffer & `<80ms PAD` Anti-Scalper Gate (`99.6%` Bot Block) + Atomic `[1 WC + 3 Companion]` Price-Parity Lock & First-Quote `FTC All-In Pricing`**: [EN](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.en.md) | [中文](./docs/cruise-solas-muster-theme-park-virtual-queue-das-sports-ticketing-ada-bot-voice-selection-faq.md)
 674. **Precision `CNC` Machining & `SMT` Line (`±0.050mm` Tool-Wear Clamp + `Spindle RPM == 0` Interlock) & Construction General Contracting (`Procore BIM` + `OSHA 1926.1419` Blind-Lift Voice + `ASTM C94` Concrete Lock) Selection Guide: `±50µm` Wear Clamp (`0.00%` `$180k` Spindle Crashes, `-64.2%` `AS9102 FAI` Time), `<50ms` `J-STD-033 MSL` Feeder Lock & Signalperson Voiceprint Hoist Lock + Universal `<40ms STOP` Override + `>90m` Concrete Reject & `Superseded` Drawing Block (`-$340k/yr` Rework)**: [EN](./docs/cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.en.md) | [中文](./docs/cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.md)
+675. **Surgical OR & Cath-Lab Sterile Voice Control (`IEC 62304 Class B/C` Partition + Zero-Voice X-Ray/Ablation Lock + `WHO Time-Out`) & Dental `168-Site` Periodontal Voice Charting Selection Guide (Milestone `#675`): `IEC 62304 Class C` Foot-Pedal Isolation (`0.00%` Accidental Energy Fire, `-14m/case`), 3-Voiceprint `WHO Time-Out` + `RFID` Zero-Sponge Closure Lock & `8.5kHz` Scaler Notch + Missing-Tooth Auto-Skip Cursor (`18m → 5.5m` Exam, `1.1%` WER, `31.0% → 2.4%` `CDT D4341` Claim Denials)**: [EN](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md) | [中文](./docs/surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md)
 
 ---
 
