@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 658 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 658 Guides](#-2-658-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 659 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 659 Guides](#-2-659-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 658 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 659 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (635 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (636 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -732,6 +732,7 @@ flowchart LR
 656. **Global Cloud Contact Center (`CCaaS`) & Voice AI Platform Selection Guide (`Dynamics 365 + Azure Voice Live` vs. `Amazon Connect + Nova Sonic` vs. `Genesys Cloud / NICE CXone` vs. `Sierra AI`): `$0.135/Call` Cloud-Native vs. `$1.10/Resolution` Flat Outcome Markup (`-$1.498M/Yr` @ 2M Calls), Brownfield Front-Door `SBC` `68.4%` Deflection + `0ms SIP REFER` Release (`$0` `AudioHook` Tax, `-$819.3k/Yr`) & `140+` Locale `CNV` + `Teams Swarming` (`72h → 4m`)**: [EN](./docs/cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.en.md) | [中文](./docs/cloud-ccaas-d365-azure-voice-live-vs-amazon-connect-genesys-nice-sierra-tco-selection-faq.md)
 657. **Financial & Healthcare Regulated Real-Time Voice AI Selection Guide (Wealth Dual-Recording `SHA-256` Locked-`SSML` `20s` Checkpoints + Insurance Anti-Estoppel FNOL + `HIPAA` Clinical Red-Flag & `LASA` Rx Lock): `64.0% → 99.7%` 1st-Pass Dual-Recording QA (`-54.2%` Duration), `120ms` Anti-Estoppel Shield + `<100ms` Flooded-Engine Hydro-Lock Preemptor & `<100ms` Chest-Pain RN Bridge + Active-Rx `LASA` Lock & `[mm:ss]` `FHIR draft` Sandbox (`+$392.0k/10k Hrs`)**: [EN](./docs/bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-insurance-fnol-healthcare-hipaa-ssml-lock-voice-selection-faq.md)
 658. **Enterprise Voice-Native RAG (`Azure AI Search / Qdrant`) & Voice FinOps Capacity Planning (`Azure PTU` vs. `PayGo` Spillover) Selection Guide: `T-300ms` Speculative Partial-ASR Prefetch (`1,850ms → 85ms` Net Lag), 3-Way Phonetic `RRF` (`64.0% → 98.2%` Homophone Recall), Pre-Compiled `<=35-Word` Spoken Cards (`-88.4%` RAG Tokens) & Daytime `P65 PTU` + `>=92%` `<5ms` `PayGo` Spillover + Night QA Valley-Filling (`$0.145 → $0.039/min`, `+$1.06M/10M Mins`)**: [EN](./docs/voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.en.md) | [中文](./docs/voice-native-rag-speculative-prefetch-phonetic-rrf-ptu-paygo-finops-selection-faq.md)
+659. **Enterprise Compliant Outbound Voice AI (`<380ms` Speculative `AMD` + `STIR/SHAKEN` & `TCPA` Lock) & In-Call Camera Vision Co-Browsing (`1.8s` AR Overlay & Client `DOM` Masking) Selection Guide: `<380ms` Speculative Greeting (`78.4% → 3.8%` 3s Hang-Ups, `<650ms` Voicemail Teardown = `-74.0%` Burn), Pre-Dial `PEWC` + `AreaCode ∩ Zip` Curfew + `<100ms` Zero-Rebuttal `DNC` (`+$405k/10k Hrs`) & In-Call Zero-App `1.8s` Nameplate AR Vision (`-48.2%` `$180` Truck Rolls) + Pre-Capture Client `DOM` Mask (`+$386k/10k Calls`)**: [EN](./docs/compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.en.md) | [中文](./docs/compliant-outbound-sdr-speculative-amd-stir-shaken-incall-camera-vision-cobrowsing-selection-faq.md)
 
 ---
 

@@ -18535,6 +18535,36 @@ export function evaluateVoiceRagAndFinOpsPtu658Guard(input: {
   };
 }
 
+export interface OutboundAmdAndVisionCobrowsing659Evaluation {
+  policyCode: "OUTBOUND-VISION-659-01";
+  speculativeOutboundDialAndVisionArTriageAuthorized: boolean;
+  curfewViolationOrDncRebuttalOrUnmaskedDomOr2dSpoofBlocked: boolean;
+  voicemailS2sTeardownAndZeroRebuttalDncCommitTriggered: boolean;
+}
+
+/**
+ * Deterministic Compliant Outbound Voice AI (<380ms Speculative AMD, <650ms Voicemail S2S Teardown, Pre-Dial PEWC + AreaCode∩Zip Curfew & <100ms Zero-Rebuttal DNC) & In-Call 1.8s Camera Vision Co-Browsing (Pre-Capture Client DOM Secret Masking & 2-Frame 3D Parallax Anti-Spoofing) (`OUTBOUND-VISION-659-01`).
+ */
+export function evaluateOutboundAmdAndVisionCobrowsing659Guard(input: {
+  preDialPewcHashAndDualTimezoneCurfewVerified: boolean;
+  clientDomSecretsMaskedAndThreeDParallaxLivenessVerified: boolean;
+  voicemailDetectedOrCallerSpokeOptOutDnc: boolean;
+}): OutboundAmdAndVisionCobrowsing659Evaluation {
+  return {
+    policyCode: "OUTBOUND-VISION-659-01",
+    speculativeOutboundDialAndVisionArTriageAuthorized:
+      input.preDialPewcHashAndDualTimezoneCurfewVerified &&
+      input.clientDomSecretsMaskedAndThreeDParallaxLivenessVerified &&
+      !input.voicemailDetectedOrCallerSpokeOptOutDnc,
+    curfewViolationOrDncRebuttalOrUnmaskedDomOr2dSpoofBlocked:
+      !input.preDialPewcHashAndDualTimezoneCurfewVerified ||
+      !input.clientDomSecretsMaskedAndThreeDParallaxLivenessVerified ||
+      input.voicemailDetectedOrCallerSpokeOptOutDnc,
+    voicemailS2sTeardownAndZeroRebuttalDncCommitTriggered:
+      input.voicemailDetectedOrCallerSpokeOptOutDnc,
+  };
+}
+
 
 
 
