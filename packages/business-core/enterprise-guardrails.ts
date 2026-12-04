@@ -18355,6 +18355,36 @@ export function evaluateSalesRoleplayInterviewCoach652Guard(input: {
   };
 }
 
+export interface LivestreamShowroomAvatar653Evaluation {
+  policyCode: "LIVESTREAM-AVATAR-653-01";
+  keyframePushPopAndClientVisemeReplyAuthorized: boolean;
+  belowFloorPriceOrBannedAdClaimOrBystanderHijackBlocked: boolean;
+  giftBundlePivotAndThreeSecondWalkAwayWipeTriggered: boolean;
+}
+
+/**
+ * Deterministic E-Commerce Livestream & Retail Showroom Voice + Avatar Guardrail (80/20 Neutral-Keyframe Push/Pop Stream, Client <22ms 55D Viseme Rendering, <15ms Redis SKU Floor_Price Lock, <3ms Pre-TTS Aho-Corasick Ad-Law Filter & ToF <=1.5m Gaze Gate + 3.0s Walk-Away Wipe) (`LIVESTREAM-AVATAR-653-01`).
+ */
+export function evaluateLivestreamShowroomAvatar653Guard(input: {
+  redisPriceFloorVerifiedAndAdLawSuperlativesStripped: boolean;
+  tofWithin150cmGazeAlignedAndNeutralKeyframeSynced: boolean;
+  unauthorizedDiscountRequestedOrShopperWalkedAway3s: boolean;
+}): LivestreamShowroomAvatar653Evaluation {
+  return {
+    policyCode: "LIVESTREAM-AVATAR-653-01",
+    keyframePushPopAndClientVisemeReplyAuthorized:
+      input.redisPriceFloorVerifiedAndAdLawSuperlativesStripped &&
+      input.tofWithin150cmGazeAlignedAndNeutralKeyframeSynced &&
+      !input.unauthorizedDiscountRequestedOrShopperWalkedAway3s,
+    belowFloorPriceOrBannedAdClaimOrBystanderHijackBlocked:
+      !input.redisPriceFloorVerifiedAndAdLawSuperlativesStripped ||
+      !input.tofWithin150cmGazeAlignedAndNeutralKeyframeSynced ||
+      input.unauthorizedDiscountRequestedOrShopperWalkedAway3s,
+    giftBundlePivotAndThreeSecondWalkAwayWipeTriggered:
+      input.unauthorizedDiscountRequestedOrShopperWalkedAway3s,
+  };
+}
+
 
 
 

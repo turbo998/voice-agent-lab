@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg653" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131C"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent653" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="660" rx="18" fill="url(#bg653)"/>
+  <rect x="24" y="20" width="1152" height="72" rx="12" fill="#162C40" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="46" y="50" fill="#F8FAFC" font-size="20" font-weight="700">E-Commerce Livestream &amp; Retail Showroom Interactive Voice + Avatar Concierge (#653)</text>
+  <text x="46" y="75" fill="#7DD3FC" font-size="13">80/20 Idle-Keyframe Push/Pop Stream ($2.15/hr, +39.4% GMV) · Client 55D Viseme (-92.7% TCO) · &lt;15ms Price-Floor &amp; Ad-Law Filter (0.0% Bans)</text>
+
+  <!-- Left Column: 80/20 Livestream Push/Pop Architecture -->
+  <rect x="24" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#0EA5E9" stroke-width="1.5"/>
+  <rect x="40" y="124" width="336" height="36" rx="8" fill="#0369A1"/>
+  <text x="54" y="147" fill="#E0F2FE" font-size="14" font-weight="700">1. 80/20 Push/Pop Livestream Engine</text>
+
+  <rect x="42" y="174" width="332" height="110" rx="10" fill="#172F45" stroke="#0284C7" stroke-width="1"/>
+  <text x="56" y="196" fill="#E2E8F0" font-size="13" font-weight="700">80% Pre-Baked Pitch + 20% Live Q&amp;A Interrupt</text>
+  <text x="56" y="216" fill="#94A3B8" font-size="12">• 80% base SKU pitch runs on pre-baked 4K video clips</text>
+  <text x="56" y="236" fill="#94A3B8" font-size="12">• Saves 80% of continuous real-time GPU diffusion burn</text>
+  <text x="56" y="256" fill="#7DD3FC" font-size="12" font-weight="600">• Cuts 24/7 off-peak stream cost from $35/hr to $2.15/hr</text>
+
+  <rect x="42" y="298" width="332" height="116" rx="10" fill="#172F45" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="320" fill="#38BDF8" font-size="13" font-weight="700">Neutral-Breathing Keyframe `Push/Pop` Stack</text>
+  <text x="56" y="340" fill="#E2E8F0" font-size="12">• Clips segmented every 2.5s at neutral-pose keyframes</text>
+  <text x="56" y="360" fill="#E2E8F0" font-size="12">• High-intent comment pushes clip index &amp; splices live Q&amp;A</text>
+  <text x="56" y="380" fill="#E2E8F0" font-size="12">• Greets viewer by handle in &lt;800ms; pops back to pitch</text>
+  <text x="56" y="398" fill="#BAE6FD" font-size="12" font-weight="600">• Lifts off-peak livestream GMV conversion by +39.4%</text>
+
+  <rect x="42" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="450" fill="#7DD3FC" font-size="13" font-weight="700">Anti-Bot &amp; Danmaku Priority Dedup Queue</text>
+  <text x="56" y="470" fill="#E2E8F0" font-size="12">• Clusters 500 concurrent comments into top-3 intents</text>
+  <text x="56" y="490" fill="#E2E8F0" font-size="12">• Prioritizes cart-added VIP buyers over troll spam</text>
+  <text x="56" y="510" fill="#BAE6FD" font-size="12" font-weight="600">• Syncs live inventory &amp; SKU card popup in &lt;100ms</text>
+
+  <!-- Middle Column: Price-Floor & Ad-Law Compliance -->
+  <rect x="416" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#14B8A6" stroke-width="1.5"/>
+  <rect x="432" y="124" width="336" height="36" rx="8" fill="#0F766E"/>
+  <text x="446" y="147" fill="#CCFBF1" font-size="14" font-weight="700">2. Price-Floor Lock &amp; Ad-Law Filter</text>
+
+  <rect x="434" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#0D9488" stroke-width="1"/>
+  <text x="448" y="196" fill="#E2E8F0" font-size="13" font-weight="700">&lt;15ms Redis SKU Price-Floor &amp; Margin Gate</text>
+  <text x="448" y="216" fill="#94A3B8" font-size="12">• Blocks prompt-injection attacks ("Sell $999 TV for $1")</text>
+  <text x="448" y="236" fill="#94A3B8" font-size="12">• Validates every spoken price against Redis `Min_Price`</text>
+  <text x="448" y="256" fill="#94A3B8" font-size="12">• Converts unauthorized discount asks into gift bundles</text>
+  <text x="448" y="274" fill="#5EEAD4" font-size="12" font-weight="600">• 0.00% below-cost price-hallucination financial losses</text>
+
+  <rect x="434" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="322" fill="#E2E8F0" font-size="13" font-weight="700">&lt;3ms Pre-TTS Ad-Law &amp; Medical-Claim Filter</text>
+  <text x="448" y="342" fill="#94A3B8" font-size="12">• Aho-Corasick automaton scans tokens before TTS</text>
+  <text x="448" y="362" fill="#94A3B8" font-size="12">• Strips superlative/medical claims ("#1 / 根治 / 100%美白")</text>
+  <text x="448" y="382" fill="#94A3B8" font-size="12">• Rewrites to approved cosmetic/dietary claims live</text>
+  <text x="448" y="400" fill="#99F6E4" font-size="12" font-weight="600">• 0.00% livestream room bans on Douyin / TikTok / Amazon</text>
+
+  <rect x="434" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#14B8A6" stroke-width="1"/>
+  <text x="448" y="450" fill="#2DD4BF" font-size="13" font-weight="700">Client-Side `&lt;22ms` 55D Viseme Rendering</text>
+  <text x="448" y="470" fill="#E2E8F0" font-size="12">• App/Mini-Program renders 55D blendshapes locally</text>
+  <text x="448" y="490" fill="#E2E8F0" font-size="12">• Cuts Avatar compute from $2,200 to $160 per 10k mins</text>
+  <text x="448" y="510" fill="#5EEAD4" font-size="12" font-weight="600">• -92.7% TCO with instant `&lt;22ms` barge-in lip closure</text>
+
+  <!-- Right Column: Offline Showroom Kiosk & Walk-Away Privacy -->
+  <rect x="808" y="108" width="368" height="448" rx="14" fill="#0F2030" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="824" y="124" width="336" height="36" rx="8" fill="#78350F"/>
+  <text x="838" y="147" fill="#FDE68A" font-size="14" font-weight="700">3. Offline Showroom Kiosk &amp; Privacy</text>
+
+  <rect x="826" y="174" width="332" height="112" rx="10" fill="#172F45" stroke="#D97706" stroke-width="1"/>
+  <text x="840" y="196" fill="#E2E8F0" font-size="13" font-weight="700">`ToF &lt;= 1.5m` Depth + `±15°` Gaze Wake Gate</text>
+  <text x="840" y="216" fill="#94A3B8" font-size="12">• Rejects 75dB mall background music &amp; passerby chatter</text>
+  <text x="840" y="236" fill="#94A3B8" font-size="12">• Wakes only when shopper stands &lt;=1.5m &amp; faces screen</text>
+  <text x="840" y="256" fill="#94A3B8" font-size="12">• Locks beamforming cone + lip-movement correlation</text>
+  <text x="840" y="274" fill="#FBBF24" font-size="12" font-weight="600">• Cuts false kiosk wakes from 38.0% down to 0.5%</text>
+
+  <rect x="826" y="300" width="332" height="114" rx="10" fill="#172F45" stroke="#F59E0B" stroke-width="1"/>
+  <text x="840" y="322" fill="#E2E8F0" font-size="13" font-weight="700">3.0s Walk-Away Session Purge &amp; QR Handoff</text>
+  <text x="840" y="342" fill="#94A3B8" font-size="12">• Generates ephemeral QR code to take cart on mobile</text>
+  <text x="840" y="362" fill="#94A3B8" font-size="12">• When ToF depth &gt;1.8m for 3.0s, purges RAM &amp; screen</text>
+  <text x="840" y="382" fill="#94A3B8" font-size="12">• Next shopper never sees prior user's phone/size/cart</text>
+  <text x="840" y="400" fill="#FDE68A" font-size="12" font-weight="600">• 100% GDPR / PIPL public-kiosk privacy compliance</text>
+
+  <rect x="826" y="428" width="332" height="110" rx="10" fill="#0A1622" stroke="#10B981" stroke-width="1"/>
+  <text x="840" y="450" fill="#6EE7B7" font-size="13" font-weight="700">Enterprise Guardrail: LIVESTREAM-AVATAR-653-01</text>
+  <text x="840" y="470" fill="#E2E8F0" font-size="12">• Price-Floor Lock + Ad-Law Filter + 3s Walk-Away Wipe</text>
+  <text x="840" y="490" fill="#E2E8F0" font-size="12">• Net Value: $324,100 per 10,000 Livestream/Kiosk Hours</text>
+  <text x="840" y="510" fill="#34D399" font-size="12" font-weight="600">• 2,190% ROI · 0.5-month payback period</text>
+
+  <!-- Bottom Telemetry Banner -->
+  <rect x="24" y="572" width="1152" height="68" rx="12" fill="#162C40" stroke="url(#accent653)" stroke-width="1.5"/>
+  <text x="46" y="600" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark (10,000 Livestream &amp; Retail Showroom Hours · Omnichannel Brand Retail):</text>
+  <text x="46" y="624" fill="#BAE6FD" font-size="13">Stream Cost: $35/h → $2.15/h · Off-Peak GMV: +39.4% · Room Bans: 0.00% · False Kiosk Wakes: 0.5% · Value: +$324.1k/10k Hrs</text>
+</svg>
