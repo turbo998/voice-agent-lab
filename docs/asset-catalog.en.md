@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **676 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **677 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (676 Bilingual Guides)
+## 3. Solution Architect Selection Guides (677 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (653 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (654 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -720,3 +720,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 674. **Precision `CNC` Machining & `SMT` Line (`±0.050mm` Tool-Wear Clamp + `Spindle RPM == 0` Interlock) & Construction General Contracting (`Procore BIM` + `OSHA 1926.1419` Blind-Lift Voice + `ASTM C94` Concrete Lock) Selection Guide: `±50µm` Wear Clamp (`0.00%` `$180k` Spindle Crashes, `-64.2%` `AS9102 FAI` Time), `<50ms` `J-STD-033 MSL` Feeder Lock & Signalperson Voiceprint Hoist Lock + Universal `<40ms STOP` Override + `>90m` Concrete Reject & `Superseded` Drawing Block (`-$340k/yr` Rework)**: [EN](./cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.en.md) | [中文](./cnc-machining-gcode-spindle-lock-smt-aoi-construction-procore-crane-lift-voice-selection-faq.md)
 675. **Surgical OR & Cath-Lab Sterile Voice Control (`IEC 62304 Class B/C` Partition + Zero-Voice X-Ray/Ablation Lock + `WHO Time-Out`) & Dental `168-Site` Periodontal Voice Charting Selection Guide (Milestone `#675`): `IEC 62304 Class C` Foot-Pedal Isolation (`0.00%` Accidental Energy Fire, `-14m/case`), 3-Voiceprint `WHO Time-Out` + `RFID` Zero-Sponge Closure Lock & `8.5kHz` Scaler Notch + Missing-Tooth Auto-Skip Cursor (`18m → 5.5m` Exam, `1.1%` WER, `31.0% → 2.4%` `CDT D4341` Claim Denials)**: [EN](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.en.md) | [中文](./surgical-cathlab-iec62304-sterile-voice-dental-perio-6site-charting-selection-faq.md)
 676. **Public Safety `911/112` Non-Emergency Triage (`<60ms` Agonal-Breathing/Gunshot Preemptor + Silent-DV Pizza Code) & Tax/Pension Agency (`IRS Pub 1075 FTI` Zero-Leak + `IRC §6159` Installment FSM) Selection Guide: `<60ms` Agonal Gasping / Gunshot 911 Bridge + `110-BPM` CPR Metronome, Covert `"Pizza Order"` DV Protocol (`0.00%` Cover Blown, `64.8%` CAD Offload) & `IRS Pub 1075` Ephemeral Enclave (`0.00%` `FTI` Log Leak) + `100%` Refund Bank-Edit Block & `90s` `IRC §6159 / FTA` Approval (`68m → 14s` Hold)**: [EN](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.en.md) | [中文](./public-safety-911-cad-agonal-breathing-preemptor-tax-irs-pub1075-voice-selection-faq.md)
+677. **2026 Enterprise Real-Time Voice AI Platform, Model & Framework Master Selection Guide (`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs`): `75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track (`64.0% → 99.8%` Compliance QA), `100k-Min/Mo` Wrapper-to-Self-Hosted & `150k-Min/Mo` `PTU` FinOps Inflections (`-$900k–$1.25M/yr` Saved @ 1M Mins/Mo), `<35ms` Backchannel Filter + `Turn_Epoch_ID` Write Fence (`0.00%` Ghost Writes) & `<150ms` Zero-Repeat Warm Handoff**: [EN](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md) | [中文](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md)

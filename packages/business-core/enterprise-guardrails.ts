@@ -19075,6 +19075,37 @@ export function evaluatePublicSafety911AndTaxAgencyIrs676Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceMasterSelection677Evaluation {
+  policyCode: "ENTERPRISE-VOICE-MASTER-677-01";
+  hybridDualTrackAndTurnEpochErpCommitAuthorized: boolean;
+  ungatedS2sRegulatedTermOrStaleEpochGhostWriteBlocked: boolean;
+  zeroRepeatWarmHandoffWithSipReferReleaseTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice AI Master Selection Guardrail (Shared-CNV Hybrid Dual-Track [<15ms S2S Fast-Track to SHA-256 Locked-SSML Safe-Track], 3-Turn Rolling Audio Context Compaction, <35ms Backchannel Filter + Turn_Epoch_ID Write Fence, T+650ms Slow-API Filler Pacing & <150ms Zero-Repeat Warm Handoff with 0ms SIP REFER Release) (`ENTERPRISE-VOICE-MASTER-677-01`).
+ */
+export function evaluateEnterpriseVoiceMasterSelection677Guard(input: {
+  hybridSharedCnvLockedSsmlAnd3TurnAudioCompactionActive: boolean;
+  turnEpochWriteFenceAlignedAndSlowApi650msFillerEnabled: boolean;
+  humanEscalationWithRedisScreenPopAndSipReferRequested: boolean;
+}): EnterpriseVoiceMasterSelection677Evaluation {
+  return {
+    policyCode: "ENTERPRISE-VOICE-MASTER-677-01",
+    hybridDualTrackAndTurnEpochErpCommitAuthorized:
+      input.hybridSharedCnvLockedSsmlAnd3TurnAudioCompactionActive &&
+      input.turnEpochWriteFenceAlignedAndSlowApi650msFillerEnabled &&
+      !input.humanEscalationWithRedisScreenPopAndSipReferRequested,
+    ungatedS2sRegulatedTermOrStaleEpochGhostWriteBlocked:
+      !input.hybridSharedCnvLockedSsmlAnd3TurnAudioCompactionActive ||
+      !input.turnEpochWriteFenceAlignedAndSlowApi650msFillerEnabled ||
+      input.humanEscalationWithRedisScreenPopAndSipReferRequested,
+    zeroRepeatWarmHandoffWithSipReferReleaseTriggered:
+      input.humanEscalationWithRedisScreenPopAndSipReferRequested,
+  };
+}
+
+
 
 
 

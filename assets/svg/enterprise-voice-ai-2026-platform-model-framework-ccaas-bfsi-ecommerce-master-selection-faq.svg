@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg677" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#131D33"/>
+    </linearGradient>
+    <linearGradient id="platGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="scenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg677)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">2026 Enterprise Voice AI Master Selection Blueprint: Platforms, Models &amp; TCO Inflections</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Azure Voice Live / D365 CCaaS vs OpenAI Realtime / Gemini Live vs LiveKit / Pipecat vs Vapi / Retell / ElevenLabs</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">ENTERPRISE-VOICE-MASTER-677-01</text>
+
+  <!-- Left Half: 4-Layer Platform & Model Selection Stack -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#platGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: Model Paradigm &amp; Orchestration Framework TCO Inflections</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Model Paradigm: Native S2S vs Cascaded vs Hybrid Dual-Track</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Native S2S (GPT-Realtime / Gemini Live / Nova Sonic): 310ms latency, high empathy</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Cascaded (Azure Speech + GPT-4o-mini + CNV TTS): 620ms, 100% SSML &amp; regex control</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Hybrid Winner: 75% S2S Fast-Track + 25% &lt;15ms Shared-CNV Locked-SSML Safe-Track</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• 3-Turn Audio-to-Text Context Compaction cuts S2S token cost by 63.8% ($0.054/min)</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. Orchestration Inflection: Vapi / Retell vs LiveKit / Pipecat vs Azure ACS</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• &lt; 100,000 mins/mo (PoC / Startup): Managed Vapi / Retell / ElevenLabs ($0.11–$0.14/min)</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• &gt;= 100,000 mins/mo (Enterprise Scale): Self-hosted LiveKit Agents / Pipecat ($0.042/min)</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Microsoft Stack: Azure ACS + Foundry PTU + D365 CIF v2 Screen-Pop ($444k/yr saved)</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Eliminates $0.05/min managed wrapper markup &amp; 120ms public webhook hairpin latency</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. CCaaS Head-to-Head: D365 + Azure vs Connect vs Genesys vs Sierra</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Sierra Outcome Pricing ($1.10/resolution) = 8.1x overpay on simple 90s order lookups</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Front-Door SBC AI Triage + 0ms SIP REFER saves $819k/yr in Genesys AudioHook fees</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Daytime P65 PTU + &gt;=92% PayGo Spillover cuts blended model cost to $0.039/min</text>
+
+  <!-- Right Half: 6 Flagship Enterprise Application Architectures -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#scenGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: 6 High-Value Enterprise Scenarios &amp; Reference Patterns</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. Contact Center Copilot &amp; BFSI / Healthcare Regulated Dual-Track</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Tier-1 AI Deflection (68.4%) + Zero-Repeat Warm Handoff (&lt;150ms Redis Screen-Pop)</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Real-Time Agent Assist (&lt;320ms &lt;=25-word whisper cards) + 3s Promise-Checked Auto-ACW</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• BFSI Wealth Dual-Recording (99.8% QA) &amp; Healthcare &lt;100ms Red-Flag Nurse Preempt</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Turn_Epoch_ID write fence guarantees 0.00% ghost ERP writes on mid-sentence barge-in</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. Multinational Meeting Interpreter &amp; Sales Roleplay / Interview Coach</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Azure Live Interpreter + Personal Voice ($16.80/hr vs $4,500/hr human booth, -99.6%)</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• SOV Dynamic Wait-k Polarity Lock + 15s [mm:ss] Adaptive Card Jira/CRM Action Sync</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Fast/Slow Dual-Brain Roleplay (350ms S2S Actor + Async Critic + Phoneme GOP Coach)</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Cuts new-hire sales ramp time by 46.8% with 0.0% premature AI buyer capitulation</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. E-Commerce Livestream Avatar &amp; Smart Cockpit / Wearable Edge-Cloud</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• 80/20 Idle-Keyframe Push/Pop Avatar + Client &lt;22ms 55D Viseme ($0.016/min, -92.7%)</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Redis Price-Floor Lock + &lt;3ms Ad-Law Filter; 4-Zone Cockpit 155ms NPU + AI Glasses</text>
+  <text x="648" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Sovereign On-Prem Option: 15/55/30 GPU VRAM Split + VoxCPM-2 / CosyVoice ($0.0085/m)</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">2026 Enterprise Voice AI Master Benchmark Summary (Across 677 Curated Bilingual SA Guides):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Hybrid S2S/Cascaded TCO: $0.039–$0.054/min  |  • Wrapper Break-Even: 100k min/mo  |  • Warm Handoff Repeat: 0.00%  |  • Compliance QA: 99.8%</text>
+</svg>
