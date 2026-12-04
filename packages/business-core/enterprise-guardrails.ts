@@ -18985,6 +18985,37 @@ export function evaluateCruiseThemeParkAndLiveTicketing673Guard(input: {
   };
 }
 
+export interface CncMachiningSmtAndConstructionProcore674Evaluation {
+  policyCode: "CNC-SMT-CONSTRUCTION-674-01";
+  focasWearOffsetCommitAndConcretePourSignOffAuthorized: boolean;
+  over50MicronOffsetOrSpinningSpindleOrExpiredConcreteOrSupersededSheetBlocked: boolean;
+  sub40msUniversalCraneStopAndIpcCfxMslFeederLockTriggered: boolean;
+}
+
+/**
+ * Deterministic Precision CNC Machining & PCB SMT Line (±0.050mm / 50-Micron Tool-Wear Offset Clamp, Zero G00/G01 or Geometry Access, MTConnect Spindle RPM == 0 Interlock & IPC/JEDEC J-STD-033 MSL Floor-Life Feeder Lock) & Construction General Contracting (OSHA 1926.1419 Signalperson Voiceprint Hoist Lock + <40ms Universal STOP Override, ASTM C94 90-Min/300-Rev Concrete Pour Lock & Procore Current-IFC Revision Filter) (`CNC-SMT-CONSTRUCTION-674-01`).
+ */
+export function evaluateCncMachiningSmtAndConstructionProcore674Guard(input: {
+  wearOffsetWithin50MicronsSpindleZeroRpmAndMslFloorLifeValid: boolean;
+  signalpersonVoiceprintMatchedAstmC94Under90mAndProcoreIfcCurrent: boolean;
+  universalCraneStopShoutedOrMslExpiredOrOpenRfiConflictDetected: boolean;
+}): CncMachiningSmtAndConstructionProcore674Evaluation {
+  return {
+    policyCode: "CNC-SMT-CONSTRUCTION-674-01",
+    focasWearOffsetCommitAndConcretePourSignOffAuthorized:
+      input.wearOffsetWithin50MicronsSpindleZeroRpmAndMslFloorLifeValid &&
+      input.signalpersonVoiceprintMatchedAstmC94Under90mAndProcoreIfcCurrent &&
+      !input.universalCraneStopShoutedOrMslExpiredOrOpenRfiConflictDetected,
+    over50MicronOffsetOrSpinningSpindleOrExpiredConcreteOrSupersededSheetBlocked:
+      !input.wearOffsetWithin50MicronsSpindleZeroRpmAndMslFloorLifeValid ||
+      !input.signalpersonVoiceprintMatchedAstmC94Under90mAndProcoreIfcCurrent ||
+      input.universalCraneStopShoutedOrMslExpiredOrOpenRfiConflictDetected,
+    sub40msUniversalCraneStopAndIpcCfxMslFeederLockTriggered:
+      input.universalCraneStopShoutedOrMslExpiredOrOpenRfiConflictDetected,
+  };
+}
+
+
 
 
 

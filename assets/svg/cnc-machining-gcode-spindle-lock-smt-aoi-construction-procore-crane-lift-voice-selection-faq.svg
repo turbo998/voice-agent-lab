@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg674" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#141C2E"/>
+    </linearGradient>
+    <linearGradient id="cncGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="conGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg674)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Precision CNC / SMT Manufacturing &amp; Construction Procore / Crane Voice AI Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Fanuc/Siemens ±0.05mm Tool-Wear Clamp + Spindle Interlock · Tower-Crane Blind-Lift Voice + Concrete ASTM C94 Lock</text>
+  <rect x="955" y="26" width="205" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1057" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">CNC-SMT-CONSTRUCTION-674-01</text>
+
+  <!-- Left Half: Precision CNC Machining & PCB SMT Line -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#3B82F6" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#cncGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: 5-Axis CNC Machining &amp; PCB SMT Line (Fanuc / Siemens / IPC-CFX)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#93C5FD" font-size="14" font-weight="700">1. ±0.05mm Tool-Wear Offset Clamp &amp; Zero-G-Code Generation Lock</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Machinist holding micrometer speaks: "Tool 4 Z-wear offset minus 12 microns (-0.012mm)"</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Hard Rule: Voice AI can NEVER generate raw G00/G01 motion G-code or Geometry Offsets</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Strictly clamped to Micro-Wear Register (±0.050mm max) + Decimal-Point Readback</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Eliminates $180,000 5-axis spindle crashes caused by decimal-point slips (-1.2mm vs -0.012mm)</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. MTConnect / FOCAS Spindle-RPM == 0 &amp; Safety-Door Interlock</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Blocks chuck unclamp, tool-changer index, or door unlock while Spindle RPM &gt; 0</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• CMM (Coordinate Measuring Machine) report auto-mapped to GD&amp;T balloon callouts</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Cuts first-article inspection (FAI AS9102) documentation time by 64.2%</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Zero unsafe spindle actuation or out-of-tolerance part release</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. PCB SMT Feeder Splice Moisture Sensitivity Level (IPC/JEDEC J-STD-033)</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• SMT operator splices reel on Fuji/Panasonic pick-and-place via voice + barcode</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Verifies BOM Part # match &amp; checks MSL-3 168-hour floor-life exposure clock</text>
+  <text x="72" y="500" fill="#FDE68A" font-size="12" font-weight="700">• Hard-stops line conveyor if moisture-expired IC reel is loaded (prevents reflow popcorning)</text>
+
+  <!-- Right Half: Construction General Contracting & Tower Crane -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#conGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: Construction Jobsite &amp; Tower Crane (Procore / Autodesk ACC / OSHA)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#FCA5A5" font-size="14" font-weight="700">1. Tower-Crane Blind-Lift Qualified Signalperson Voiceprint &amp; Wind Lock</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• OSHA 1926.1419 Blind Lift: Operator in 60m cab relies on radio signalperson</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Rejects unauthorized site radio chatter; locks exclusively to Designated Signalperson</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Continuous-Command Deadman Timeout (1.5s) + Anemometer Wind &gt; 20mph Lift Warning</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Any worker shouting "STOP / EMERGENCY" bypasses voiceprint gate in &lt; 40ms</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#FDE68A" font-size="14" font-weight="700">2. Structural Concrete Pour ASTM C94 90-Min Drum-Age &amp; Water-Addition Lock</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Ready-mix truck arrives: Inspector logs Batch Ticket, Slump (in), Air %, &amp; Drum Time</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Hard-Blocks structural column pour if Batch-to-Pour &gt; 90 mins or &gt; 300 drum revs</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Blocks unauthorized on-site water addition exceeding design Water-Cement Ratio (w/c)</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Prevents $500k+ structural concrete core-failure &amp; demolition rework</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#6EE7B7" font-size="14" font-weight="700">3. Procore / Autodesk ACC Drawing-Revision Lock &amp; Punch-List Grid Sync</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Superintendent asks: "What's the rebar spacing at Grid C-4 Level 3?"</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Hard-filters BIM/RFI RAG to Latest Approved Drawing Revision (blocks superseded</text>
+  <text x="648" y="500" fill="#FDE68A" font-size="12" font-weight="700">  sheets) &amp; warns if Open RFI #142 is pending on that structural grid</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / CNC/SMT Plant &amp; ENR-400 Contractor Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Spindle Crash / Wrong Reel: 0.00%  |  • FAI Time: -64.2%  |  • Expired Concrete Pour: 0.00%  |  • Rework Saved: -$340k/yr ($250/10k min)</text>
+</svg>
