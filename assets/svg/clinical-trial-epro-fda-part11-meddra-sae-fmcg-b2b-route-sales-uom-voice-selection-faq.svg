@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg672" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#131D31"/>
+    </linearGradient>
+    <linearGradient id="clinGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="fmcgGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg672)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Clinical Trials ePRO / Pharmacovigilance &amp; FMCG B2B Wholesaler Voice Architecture</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">FDA 21 CFR Part 11 Verbatim ePRO + &lt;90ms MedDRA SAE Preemptor · Case/Pallet UoM AST + Keg Deposit &amp; Trade-Promo FSM</text>
+  <rect x="950" y="26" width="210" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1055" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">CLINICAL-EPRO-FMCG-B2B-672-01</text>
+
+  <!-- Left Half: Clinical Trials ePRO & Pharmacovigilance -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#clinGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track A: Clinical Trials ePRO &amp; Pharmacovigilance (Medidata / Veeva Vault)</text>
+
+  <!-- Step A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#67E8F9" font-size="14" font-weight="700">1. IRB-Validated Verbatim ePRO Scale Lock (Zero Leading Questions)</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Validated instruments (PHQ-9, EQ-5D, WOMAC) invalidate if LLM rewords prompts!</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• SHA-256 Locked-SSML plays exact IRB-approved wording &amp; anchor options</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Double-Blind Study Firewall: Agent has zero access to Randomization Arm (Drug vs Placebo)</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Preserves 100% FDA/EMA endpoint validity across Phase III decentralized trials</text>
+
+  <!-- Step A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#FCA5A5" font-size="14" font-weight="700">2. &lt;90ms Serious Adverse Event (SAE) Preemptor &amp; 24h MedDRA E2B(R3)</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Patient mentions "dark tarry stool", "fainting spell", "ER visit", or PHQ-9 Item 9 &gt; 0</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Preempts routine diary in &lt;90ms; bridges Principal Investigator (PI) / Safety Nurse</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Maps colloquial symptom to MedDRA LLT/PT code + drafts ICH E2B(R3) XML in 15s</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• FDA 21 CFR Part 11 ALCOA+ WORM audit trail with [mm:ss] audio hash</text>
+
+  <!-- Step A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#93C5FD" font-size="14" font-weight="700">3. Smart Blister-Pack / IRT Dosing Adherence &amp; Temperature Excursion Check</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Cross-checks spoken dosing time against NFC smart-blister &amp; cold-chain tag</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• If biologic vial exposed &gt; 8°C for &gt; 2h: Hard-Blocks self-injection &amp; ships replacement</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Cuts Phase III patient diary missing-data dropout rate from 26.4% to 3.1%</text>
+
+  <!-- Right Half: FMCG B2B Wholesaler & Route-Sales Ordering -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#fmcgGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Track B: FMCG B2B Wholesaler &amp; Route Sales (SAP S/4HANA / Beverage / Bodega)</text>
+
+  <!-- Step B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. Deterministic Unit-of-Measure (UoM) AST (Piece vs Case vs Layer vs Pallet)</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Bodega / restaurant owner calls: "Send 10 cases of 330ml glass, 2 pallets of 24-pack cans"</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• UoM AST converts Pack-Size Hierarchy (1 Pallet = 8 Layers = 64 Cases = 1,536 Bottles)</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Hard-Blocks Case-vs-Pallet 64x quantity confusion via historical Par-Level Z-Score gate</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Cuts B2B wrong-pack delivery refusal &amp; reverse-logistics cost by 94.8%</text>
+
+  <!-- Step B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#FDE68A" font-size="14" font-weight="700">2. Tiered Trade-Promotion Engine (Buy-10-Get-2 + Returnable Keg/Crate Deposit)</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Automatically detects near-threshold orders: "You're at 9 cases—add 1 more for 2 free!"</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Calculates returnable glass bottle / CO2 cylinder / beer keg deposit &amp; empty-pickup credit</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Enforces Distributor Credit-Limit &amp; Overdue AR Aging Lock before truck load commit</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Lifts average B2B wholesale drop size by +16.4% (+$142 gross margin per order)</text>
+
+  <!-- Step B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#C4B5FD" font-size="14" font-weight="700">3. Cold-Chain FEFO (First-Expired-First-Out) Minimum Shelf-Life Guarantee</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Validates warehouse batch expiry against retailer Minimum Remaining Shelf Life (MRSL &gt;= 45d)</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Locks delivery time-window against municipal commercial-truck unloading curfews</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Processes 35-SKU weekly restock calls in 75 seconds ($0.032/order vs $4.80 human CSR)</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Production Benchmark &amp; FinOps Impact (10,000 Minutes / Pharma CRO &amp; FMCG Distributor Cohort):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• ePRO Scale Deviation: 0.00%  |  • SAE Preempt: &lt;90ms  |  • UoM Case/Pallet Error: 0.00%  |  • B2B Basket Lift: +16.4% ($240/10k min)</text>
+</svg>

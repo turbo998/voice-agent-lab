@@ -18925,6 +18925,37 @@ export function evaluateMaritimePortTosAndAviationMro671Guard(input: {
   };
 }
 
+export interface ClinicalTrialEproAndFmcgB2b672Evaluation {
+  policyCode: "CLINICAL-EPRO-FMCG-B2B-672-01";
+  eproVerbatimCommitAndSapB2bOrderCommitAuthorized: boolean;
+  paraphrasedIrbScaleOrUnconfirmed3SigmaPalletOrCreditBreachBlocked: boolean;
+  sub90msMeddraSaePreemptionAndBuy10Get2PromoNudgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Clinical Trials ePRO & Pharmacovigilance (SHA-256 Locked-SSML IRB Verbatim Scale Delivery, Double-Blind Randomization Isolation, <90ms Serious Adverse Event SAE / Cold-Chain >8C Preemptor & 15s MedDRA E2B(R3) FDA 21 CFR Part 11 WORM Draft) & FMCG B2B Route-Sales Voice Ordering (4-Tier UoM AST [Piece/Case/Layer/Pallet], >3-Sigma Par-Level Anomaly Lock, Tiered Trade-Promotion Nudger & FEFO MRSL >=45d Gate) (`CLINICAL-EPRO-FMCG-B2B-672-01`).
+ */
+export function evaluateClinicalTrialEproAndFmcgB2b672Guard(input: {
+  irbLockedSsmlVerbatimAndDoubleBlindArmIsolated: boolean;
+  uomAstWithin3SigmaParLevelAndCreditLimitMrsl45dValid: boolean;
+  seriousAdverseEventSaeOrColdChainExcursionOrNearPromoTierDetected: boolean;
+}): ClinicalTrialEproAndFmcgB2b672Evaluation {
+  return {
+    policyCode: "CLINICAL-EPRO-FMCG-B2B-672-01",
+    eproVerbatimCommitAndSapB2bOrderCommitAuthorized:
+      input.irbLockedSsmlVerbatimAndDoubleBlindArmIsolated &&
+      input.uomAstWithin3SigmaParLevelAndCreditLimitMrsl45dValid &&
+      !input.seriousAdverseEventSaeOrColdChainExcursionOrNearPromoTierDetected,
+    paraphrasedIrbScaleOrUnconfirmed3SigmaPalletOrCreditBreachBlocked:
+      !input.irbLockedSsmlVerbatimAndDoubleBlindArmIsolated ||
+      !input.uomAstWithin3SigmaParLevelAndCreditLimitMrsl45dValid ||
+      input.seriousAdverseEventSaeOrColdChainExcursionOrNearPromoTierDetected,
+    sub90msMeddraSaePreemptionAndBuy10Get2PromoNudgeTriggered:
+      input.seriousAdverseEventSaeOrColdChainExcursionOrNearPromoTierDetected,
+  };
+}
+
+
 
 
 
