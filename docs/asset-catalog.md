@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **647 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **648 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（647 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（648 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（624 篇）
+### 3.3 高价值企业行业解决方案蓝图（625 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -691,3 +691,4 @@
 645. **商业地产智慧楼宇（`Smart Building BMS / BACnet`）、电梯五方对讲困人急救（`ASME A17.1 / EN 81-28`）与物业工程报修（`CMMS / Yardi`）实时语音智能体架构选型指南：`<1.2秒` 轿厢误报过滤、爆管总阀秒关与租约责任自动划界（电梯 `CANbus` 配轿厢视觉过滤 `94.2%` 误触假警且真困人 `<1.2s` 接通联动满功率新风将救援从 `42m` 缩至 `14m`、`BACnet` `5秒` 自动闭环 `79.0%` 空调冷热投诉且爆管 `8秒` 关生活水支阀削减 `68.4%` 水损同时物理锁死消防喷淋、以及 `Yardi` 租约责任划界消除 `88%` 维修费拒付每 50 栋大厦年创效 `$216.0万`）方案**：[中文](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.md) | [EN](./commercial-real-estate-smart-building-elevator-emergency-intercom-cmms-voice-selection-faq.en.md)
 646. **原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Hybrid Dual-Track`）企业级动态热切与 FinOps 选型指南（`75%` 开放问询走 `310ms` 原生 S2S 快轨 + `25%` 利率/药量/法定双录条款 `<15ms` 切换共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨将一次合规通过率从 `64.0%` 提至 `99.8%`、3 轮滑动音频转文本蒸馏消除 `$O(N^2)$` 膨胀砍掉 `63.8%` 成本至 `$0.054/min`、以及 `T-300ms` 投机 RAG + 首逗号微切片压缩级联延迟至 `660ms` 在百万分钟/月下年净省 `$164.2万`）方案**：[中文](./native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.md) | [EN](./native-s2s-gpt-realtime-gemini-live-nova-sonic-vs-cascaded-stt-llm-tts-hybrid-routing-selection-faq.en.md)
 647. **智能联络中心升级全栈架构与平台选型指南（`Contact Center Copilot`）：AI 首线接待分流 + 复杂问题无缝带上下文转人工（`Zero-Repeat Warm Handoff`）+ 坐席实时话术推荐与 `3秒` 自动小结（振铃 `<100ms` 订单预判 + 两阶段幂等写库实现 `68.4%` 首线自助闭环将单通成本从 `$6.80` 压至 `$0.24`、带内 `36B UUID` + 带外 `<150ms` Redis 弹屏锁定 `kyc_verified=true` 配 `6秒` 私密耳语与 `0ms SIP REFER` 释放 AI 计费腿实现 `0.00%` 重复盘问省 `78秒 AHT`、以及 `SIPREC Ch0/Ch1` 双声道 `<320ms` `<=25字` 胶囊微卡片与 `3秒` 口头承诺对账小结每 10 万通净省 `$42.68万`）方案**：[中文](./contact-center-copilot-tier1-triage-zero-repeat-warm-handoff-agent-assist-auto-acw-selection-faq.md) | [EN](./contact-center-copilot-tier1-triage-zero-repeat-warm-handoff-agent-assist-auto-acw-selection-faq.en.md)
+648. **端到端实时语音应用架构设计指南：多渠道接入（`WebRTC / SIP`）→ 实时编排与状态管理（打断处理 `Barge-in` + 慢速 API/RAG 异步安抚“请稍等我帮您查一下” + 多智能体转接 `Handoff`）→ 业务集成与合规录音质检（`<35ms` 附和词过滤将误打断率从 `28.4%` 压至 `1.1%` + `played_ms` 截断与单调递增 `Turn_Epoch_ID` 写栅栏实现改口 `0.00%` 幽灵脏写、`T+650ms` 零承诺异步安抚话术砍掉 `79.6%` 慢接口死寂挂机、`<=6` 工具专家子智能体 `42ms` 同音色交接将调用准确率从 `61.0%` 提至 `98.4%`、以及落盘前 `8s` 内存 `PCI-DSS` 擦除配挂机 `30s` 100% 自动对账每万小时净省 `$31.64万`）方案**：[中文](./multichannel-voice-barge-in-slow-api-filler-multi-agent-handoff-siprec-qa-architecture-selection-faq.md) | [EN](./multichannel-voice-barge-in-slow-api-filler-multi-agent-handoff-siprec-qa-architecture-selection-faq.en.md)

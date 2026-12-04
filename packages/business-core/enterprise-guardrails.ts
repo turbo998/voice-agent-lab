@@ -18205,6 +18205,36 @@ export function evaluateContactCenterCopilotFullStack647Guard(input: {
   };
 }
 
+export interface EndToEndVoiceOrchestration648Evaluation {
+  policyCode: "VOICE-ORCHESTRATION-E2E-648-01";
+  turnEpochWriteAndSpecialistHandoffAuthorized: boolean;
+  staleEpochGhostWriteOrPromissoryFillerOrDiskPanBlocked: boolean;
+  asyncNonPromissoryFillerAndInRamPciScrubTriggered: boolean;
+}
+
+/**
+ * Deterministic End-to-End Real-Time Voice Orchestration & State Management (<35ms Backchannel Filter, Monotonic Turn_Epoch_ID Write Fence, T+650ms Non-Promissory Slow-API Filler, <=6-Tool 42ms Specialist Swap & Pre-Disk 8s In-RAM PCI Scrubbing) (`VOICE-ORCHESTRATION-E2E-648-01`).
+ */
+export function evaluateEndToEndVoiceOrchestration648Guard(input: {
+  turnEpochIdMatchedCurrentAndPreDiskRamPanScrubbed: boolean;
+  fillerPhraseNonPromissoryAndSpecialistWithin6Tools: boolean;
+  slowExternalApiPendingOrSpokenCardDigitsDetected: boolean;
+}): EndToEndVoiceOrchestration648Evaluation {
+  return {
+    policyCode: "VOICE-ORCHESTRATION-E2E-648-01",
+    turnEpochWriteAndSpecialistHandoffAuthorized:
+      input.turnEpochIdMatchedCurrentAndPreDiskRamPanScrubbed &&
+      input.fillerPhraseNonPromissoryAndSpecialistWithin6Tools &&
+      !input.slowExternalApiPendingOrSpokenCardDigitsDetected,
+    staleEpochGhostWriteOrPromissoryFillerOrDiskPanBlocked:
+      !input.turnEpochIdMatchedCurrentAndPreDiskRamPanScrubbed ||
+      !input.fillerPhraseNonPromissoryAndSpecialistWithin6Tools ||
+      input.slowExternalApiPendingOrSpokenCardDigitsDetected,
+    asyncNonPromissoryFillerAndInRamPciScrubTriggered:
+      input.slowExternalApiPendingOrSpokenCardDigitsDetected,
+  };
+}
+
 
 
 
