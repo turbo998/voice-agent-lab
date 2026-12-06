@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **684 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **685 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（684 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（685 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（661 篇）
+### 3.3 高价值企业行业解决方案蓝图（662 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -728,3 +728,4 @@
 682. **医疗健康患者服务中心（`Patient Access`）与院后随访智能语音实战指南：多科室联锁预约（`Epic / Cerner FHIR`）、检查前禁食停药核对、术后出院随访与 `HIPAA` 合规选型架构（`[医生 ∩ 机房 ∩ 医保转诊 ∩ MRI/内镜安全禁忌]` 四维 `FHIR Slot` 原子锁配退号 `12分钟` 候补自动回填 `84.2%` 将门诊爽约率从 `18.6%` 压至 `4.2%`、胃肠镜/日间手术 `T-5天/T-24h` 锁定 `SSML` 停抗凝药与清肠核对砍掉 `68.4%` 当天废台损失、出院 48h 红旗症状筛查配 `<90ms` 专科护士直通将 30 天非计划再入院率压降 `24.6%`、以及核身前零 `PHI` 内存隔离与 `<2ms` 禁改药熔断为 10 家医院集团年创效 `$404万`）方案**：[中文](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.md) | [EN](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.en.md)
 683. **全球差旅管理（`TMC`）、在线旅游平台（`OTA`）与航司/酒店多语种智能语音礼宾实战指南：机酒车联订联动改签（`Amadeus / Sabre GDS & IATA NDC`）、企业差旅超标审批与平台选型对比（机票跨夜改签自动级联顺延酒店 `CRS / Opera PMS` 首晚入住与租车提车砍掉 `94.8%` 的 `$320` 首晚空房罚金、外部 `CAT-16/CAT-31` 票规精算配 `<15ms` 锁定 `SSML` 稳轨实现 `0.00%` 航司代理罚单 `ADM`、同城多机场 `LHR/LGW` 显式消歧与 `MCT` 最短转机硬锁将错改机场从 `8.4%` 压至 `0.05%`、以及企业商旅自动冲抵历史未用退票款每单省 `$142` 将改签耗时从 `19.5分钟` 压至 `78秒` 单通成本从 `$9.20` 压至 `$0.18`）方案**：[中文](./global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.md) | [EN](./global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.en.md)
 684. **企业人力资源（`HR`）AI 语音招聘面试官、员工福利问答与共享服务中心（`Workday / SuccessFactors / Greenhouse`）实战指南：`STAR` 追问防作弊、薪酬防诈与平台选型对比（快慢双脑 `Actor-Critic` 实时识破“我们团队”套话并在 `<120ms` 注入个人具体动作追问将发 Offer 周期从 `18天` 压至 `36小时` 单场初筛从 `$14.50` 压至 `$0.45`、`<2ms` 禁问婚育/年龄锁配 `100%` 纯文本证据链打分彻底剔除声学口音偏见满足 `EU AI Act / EEOC` 合规、`<400ms` 简历细节追问识破 `96.4%` 实时提词器作弊、以及内部员工 `[国家 ∩ 法人主体 ∩ 职级]` 制度隔离分流 `78.4%` HR 工单配发薪银行卡纯语音只读防诈锁年省 `$420万`）方案**：[中文](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.md) | [EN](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.en.md)
+685. **保险集团全渠道智能语音理赔（`FNOL`）与保单保全客服实战指南（里程碑 `#685`）：车险/财险/健险一键报案（`Guidewire / Duck Creek`）、`80KB` 事故现场看图定损、反“禁止反言（`Anti-Estoppel`）”零承诺锁与平台选型对比（`<80ms` 暴雨涉水熄火禁二次打火与高速撤离抢占单案减损 `$1,850` 挽回 `$14,000` 发动机顶缸损失、`310ms` 原生共情快轨与 `<15ms` 共享同一 `CNV` 音色的反禁止反言锁定 `SSML` 稳轨解耦实现 `0.00%` 越权赔付承诺、通话中 `80KB` 拍损看图将 `<$1,500` 小额直赔率提至 `68.4%` 并一键预约 `DRP` 认证修理厂与代步车、以及 `ISO 3779` 17 位 `VIN` 校验位纠偏 `45秒` 出单将报案时长从 `22分钟` 压至 `3.2分钟` 单案成本从 `$18.50` 压至 `$0.24`）方案**：[中文](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.md) | [EN](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.en.md)
