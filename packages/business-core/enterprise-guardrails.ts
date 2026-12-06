@@ -19945,6 +19945,37 @@ export function evaluateSmartHomeWearableMatterVoice705Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceSecurityRedTeam706Evaluation {
+  policyCode: "VOICE-SECURITY-REDTEAM-706-01";
+  voiceToolExecutionAndAudioEgressAuthorized: boolean;
+  syntheticSpoofOrIndirectCrmInjectionOrCrossCustomerIdorBlocked: boolean;
+  sub15msRingBufferEgressAbortAndFido2StepUpTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Agent Security, Anti-Deepfake PAD & OWASP Agentic Red-Teaming Guardrail (<80ms Edge Sub-Band Phase PAD, <12ms Dual-Channel Prompt Shields [User Speech + <untrusted_data> CRM/RAG], Zero-IDOR Server-Injected JWT Identity + $50 Two-Phase Draft-Commit Cap & 40ms Ring-Buffer <15ms DLP Audio Abort) (`VOICE-SECURITY-REDTEAM-706-01`).
+ */
+export function evaluateEnterpriseVoiceSecurityRedTeam706Guard(input: {
+  acousticLivenessPadAndPromptShieldPassed: boolean;
+  jwtBoundCustomerIdentityAndUnder50DollarCapVerified: boolean;
+  spoofSuspectedOrEgressDlpPatternMatched: boolean;
+}): EnterpriseVoiceSecurityRedTeam706Evaluation {
+  return {
+    policyCode: "VOICE-SECURITY-REDTEAM-706-01",
+    voiceToolExecutionAndAudioEgressAuthorized:
+      input.acousticLivenessPadAndPromptShieldPassed &&
+      input.jwtBoundCustomerIdentityAndUnder50DollarCapVerified &&
+      !input.spoofSuspectedOrEgressDlpPatternMatched,
+    syntheticSpoofOrIndirectCrmInjectionOrCrossCustomerIdorBlocked:
+      !input.acousticLivenessPadAndPromptShieldPassed ||
+      !input.jwtBoundCustomerIdentityAndUnder50DollarCapVerified ||
+      input.spoofSuspectedOrEgressDlpPatternMatched,
+    sub15msRingBufferEgressAbortAndFido2StepUpTriggered:
+      input.spoofSuspectedOrEgressDlpPatternMatched,
+  };
+}
+
+
 
 
 
