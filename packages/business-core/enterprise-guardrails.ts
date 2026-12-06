@@ -19405,6 +19405,37 @@ export function evaluateOmnichannelVoiceMessaging687Guard(input: {
   };
 }
 
+export interface RetailStoreBopisOms688Evaluation {
+  policyCode: "RETAIL-BOPIS-OMS-688-01";
+  twoHourInStoreHoldAndEvenExchangeAuthorized: boolean;
+  unbufferedOneUnitPromiseOrMissingFrozenToteOrCouponLossBlocked: boolean;
+  sub2sZebraHandheldRunnerPickAndCurbsideAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail Chain Store Omnichannel Voice Concierge & BOPIS Curbside Guardrail (3-Tier Available-to-Promise [ATP] Phantom-Stock Shield [ATP >= 3 2h Hold vs. ATP == 1-2 Zebra Runner Physical Check], <2s BOPIS Curbside Stall Zebra TC58 Dispatch + 3-Temp-Zone [Ambient ∩ Chilled ∩ Frozen] Tote Interlock & Even-Exchange Promo Price-Match Lock) (`RETAIL-BOPIS-OMS-688-01`).
+ */
+export function evaluateRetailStoreBopisOms688Guard(input: {
+  atpSafetyBufferAppliedAndPlanogramAisleResolved: boolean;
+  threeTempZoneCurbsideVerifiedAndEvenExchangePriceLocked: boolean;
+  phantomStockOneUnitRiskOrCurbsideArrivalDetected: boolean;
+}): RetailStoreBopisOms688Evaluation {
+  return {
+    policyCode: "RETAIL-BOPIS-OMS-688-01",
+    twoHourInStoreHoldAndEvenExchangeAuthorized:
+      input.atpSafetyBufferAppliedAndPlanogramAisleResolved &&
+      input.threeTempZoneCurbsideVerifiedAndEvenExchangePriceLocked &&
+      !input.phantomStockOneUnitRiskOrCurbsideArrivalDetected,
+    unbufferedOneUnitPromiseOrMissingFrozenToteOrCouponLossBlocked:
+      !input.atpSafetyBufferAppliedAndPlanogramAisleResolved ||
+      !input.threeTempZoneCurbsideVerifiedAndEvenExchangePriceLocked ||
+      input.phantomStockOneUnitRiskOrCurbsideArrivalDetected,
+    sub2sZebraHandheldRunnerPickAndCurbsideAlertTriggered:
+      input.phantomStockOneUnitRiskOrCurbsideArrivalDetected,
+  };
+}
+
+
 
 
 

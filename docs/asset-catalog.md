@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **687 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **688 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（687 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（688 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（664 篇）
+### 3.3 高价值企业行业解决方案蓝图（665 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -731,3 +731,4 @@
 685. **保险集团全渠道智能语音理赔（`FNOL`）与保单保全客服实战指南（里程碑 `#685`）：车险/财险/健险一键报案（`Guidewire / Duck Creek`）、`80KB` 事故现场看图定损、反“禁止反言（`Anti-Estoppel`）”零承诺锁与平台选型对比（`<80ms` 暴雨涉水熄火禁二次打火与高速撤离抢占单案减损 `$1,850` 挽回 `$14,000` 发动机顶缸损失、`310ms` 原生共情快轨与 `<15ms` 共享同一 `CNV` 音色的反禁止反言锁定 `SSML` 稳轨解耦实现 `0.00%` 越权赔付承诺、通话中 `80KB` 拍损看图将 `<$1,500` 小额直赔率提至 `68.4%` 并一键预约 `DRP` 认证修理厂与代步车、以及 `ISO 3779` 17 位 `VIN` 校验位纠偏 `45秒` 出单将报案时长从 `22分钟` 压至 `3.2分钟` 单案成本从 `$18.50` 压至 `$0.24`）方案**：[中文](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.md) | [EN](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.en.md)
 686. **企业实时语音编排框架与云原生托管选型指南：自建 `LiveKit Agents / Pipecat` 跑在 `AKS` vs. `Azure Container Apps (ACA)` vs. 全托管 `ACS Call Automation` vs. `Vapi / Retell` 弹性扩缩与 TCO 拐点（`KEDA active_voice_sessions` 自定义会话数扩缩替代 CPU HPA 配 `3600s SIGTERM` 优雅排空与蓝绿会话钉死将日间发版/缩容掉线率从 `12.4%` 清零至 `0.00%`、纯电话 PSTN/SIP 选 `ACS + ACA` 省 `68%` 运维工作量达 `$0.004/min` 而多模态 App 选 `LiveKit/Pipecat + AKS` 达 `$0.0018/min` 百万分钟年省 `$84.2万` 平台抽成、以及同可用区 `<2ms` 就近部署与企业防火墙 `<250ms` 自动回退 `TURN/TLS TCP 443` 将政企内网接通率从 `72.0%` 提至 `99.94%`）方案**：[中文](./enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.md) | [EN](./enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.en.md)
 687. **企业“实时语音 + WhatsApp / 微信 / RCS 短信”全渠道协同架构与选型指南：通话中实时推卡（选座/地址/二维码）、免报卡号一键支付与跨渠道无损接续（通话不断线 `<400ms` 推送微信/WhatsApp/RCS 交互卡片配 `<85ms` 屏幕点击回调唤醒语音将长串地址/邮箱错误率从 `19.4%` 压至 `0.02%` 单通省 `42秒`、免报 16 位卡号 `6秒` FaceID/微信支付将电话付款转化率从 `68.2%` 拉升至 `95.4%` 且语音链路 `0%` 触碰 `PCI-DSS` 卡号、`<40ms` 座机固话识别自动回退音标复诵、以及挂机自动沉淀电子回执卡砍掉 `41.8%` 重复来电百万通/月年创效 `$268万`）方案**：[中文](./omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.md) | [EN](./omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.en.md)
+688. **连锁商超、百货与品牌门店全渠道智能语音导购与到店自提（`BOPIS / Curbside`）实战指南：门店实时库存（`ATP`）防白跑锁、停车位秒级送货、无损换码与平台选型对比（卸载 `82.4%` 门店收银台杂务电话每店每天释放 `2.4小时` 导购工时、三级 `ATP` 库存缓冲拦截 `On_Hand == 1–2` 幽灵库存陷阱触发 `<2秒` `Zebra` 巴枪实物核查或邻店锁货将顾客白跑投诉率从 `17.8%` 压至 `0.4%`、路边自提车位 `<2秒` 推送巴枪配常温/冷藏/冷冻三温区齐套扫码锁将等待从 `7.8分钟` 压至 `1.9分钟`、以及大促优惠平换锁码为 500 家连锁店年创效 `$991万`）方案**：[中文](./retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.md) | [EN](./retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.en.md)
