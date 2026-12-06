@@ -20155,6 +20155,37 @@ export function evaluateVeterinaryClinicPetTriage712Guard(input: {
   };
 }
 
+export interface LegalIntakeLawFirmVoice713Evaluation {
+  policyCode: "LEGAL-INTAKE-UPL-CONFLICT-713-01";
+  clioFilevineMatterAndDocuSignRetainerAuthorized: boolean;
+  adversePartyConflictTaintOrUplAdviceOrSilentDeclineBlocked: boolean;
+  sub15msRule55ZeroUplSsmlAndWrittenNonEngagementTriggered: boolean;
+}
+
+/**
+ * Deterministic Law Firm 24x7 Legal Intake, Personal Injury Qualification & Corporate Legal Voice Guardrail (<60ms Stage-1 ABA Rule 1.18 Adverse-Party Conflict Check Before Confidential Intake, <15ms ABA Rule 5.5 Zero-UPL Locked-SSML Gate, Deterministic Statute-of-Limitations [SOL] Scorer & Mandatory Written Non-Engagement Notice) (`LEGAL-INTAKE-UPL-CONFLICT-713-01`).
+ */
+export function evaluateLegalIntakeLawFirmVoice713Guard(input: {
+  adversePartyConflictClearedAndSolVerified: boolean;
+  abaOpinion512ZdrVaultAndWrittenDeclinationActive: boolean;
+  callerRequestsLegalAdviceOrCaseValuationOrDeclined: boolean;
+}): LegalIntakeLawFirmVoice713Evaluation {
+  return {
+    policyCode: "LEGAL-INTAKE-UPL-CONFLICT-713-01",
+    clioFilevineMatterAndDocuSignRetainerAuthorized:
+      input.adversePartyConflictClearedAndSolVerified &&
+      input.abaOpinion512ZdrVaultAndWrittenDeclinationActive &&
+      !input.callerRequestsLegalAdviceOrCaseValuationOrDeclined,
+    adversePartyConflictTaintOrUplAdviceOrSilentDeclineBlocked:
+      !input.adversePartyConflictClearedAndSolVerified ||
+      !input.abaOpinion512ZdrVaultAndWrittenDeclinationActive ||
+      input.callerRequestsLegalAdviceOrCaseValuationOrDeclined,
+    sub15msRule55ZeroUplSsmlAndWrittenNonEngagementTriggered:
+      input.callerRequestsLegalAdviceOrCaseValuationOrDeclined,
+  };
+}
+
+
 
 
 

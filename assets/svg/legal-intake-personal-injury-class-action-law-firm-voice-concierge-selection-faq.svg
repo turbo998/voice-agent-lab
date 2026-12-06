@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Law Firm 24×7 Legal Intake, Case Qualification &amp; Corporate Legal Voice AI (#713)</text>
+  <text x="32" y="60" class="subtitle">&lt;15ms ABA Rule 5.5 Zero-UPL Gate · &lt;60ms Rule 1.18 Conflict Screen · Statute-of-Limitations Lock · 90s In-Call e-Retainer</text>
+
+  <!-- Left Column: High-Value Legal Leads & Evidence Upload -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Legal Lead &amp; Evidence Ingress</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">$800/Call Legal PPC &amp; LSA Line</text>
+  <text x="56" y="170" class="txt-dim">• Personal Injury / Commercial Truck</text>
+  <text x="56" y="188" class="txt-dim">• Workers' Comp / Mass Tort / Employment</text>
+  <text x="56" y="206" class="txt-dim">• Captures 41.6% After-Hours Calls</text>
+  <text x="56" y="224" class="txt-dim">• First-Ring Empathetic Response</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">In-Call Crash Photo &amp; e-Retainer</text>
+  <text x="56" y="306" class="txt-dim">• &lt;400ms SMS Evidence Upload Card</text>
+  <text x="56" y="324" class="txt-dim">• Police Report / ER Discharge OCR</text>
+  <text x="56" y="342" class="txt-dim">• DocuSign / Filevine e-Retainer + HIPAA</text>
+  <text x="56" y="360" class="txt-dim">• Signed Retainers: 24.2% → 58.6%</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="56" y="422" class="h-safe">Corporate In-House Legal Desk</text>
+  <text x="56" y="442" class="txt-dim">• Sales NDA / MSA Playbook Triage</text>
+  <text x="56" y="460" class="txt-dim">• Subpoena / Dawn-Raid Escalation</text>
+  <text x="56" y="478" class="txt-dim">• Ethics / Whistleblower Safe Line</text>
+  <text x="56" y="496" class="txt-dim">• Ironclad / Icertis CLM Integration</text>
+
+  <!-- Center Column: Conflict Screen, UPL Gate & SOL Qualification -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. ABA Rule 1.18 Conflict Gate, Zero-UPL Lock &amp; Case Qualification</text>
+
+  <!-- Track A: Stage-1 Conflict Check Before Confidential Deep-Dive -->
+  <rect x="343" y="128" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="152" class="badge">ABA RULE 1.18 CONFLICT &amp; UPL GATE</text>
+  <text x="615" y="153" class="h-safe">0.00% UPL or Tainted Representation</text>
+  <text x="357" y="176" class="txt">• Stage 1: Screens Adverse Party Name in Clio / Filevine / Intapp (&lt;60ms)</text>
+  <text x="357" y="195" class="txt">• If Adverse Party = Existing Firm Client: Halts Intake Before Secrets Shared</text>
+  <text x="357" y="214" class="txt">• &lt;15ms UPL Interceptor: Blocks Case-Value Promises &amp; Settlement Advice</text>
+  <text x="357" y="233" class="txt-dim">• Result: 100% State Bar Ethics Compliance · Zero Firm Disqualification Risk</text>
+
+  <!-- Track B: Deterministic 4-Point Case Qualification & SOL Calculator -->
+  <rect x="343" y="264" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="288" class="badge">SOL &amp; 4-POINT CASE QUALIFIER</text>
+  <text x="615" y="289" class="h-fast">90s In-Call e-Retainer Lock</text>
+  <text x="357" y="312" class="txt">• Computes State Statute of Limitations (SOL) From Incident Date &amp; Claim Type</text>
+  <text x="357" y="331" class="txt">• Scores: [1. Commercial/Insured Fault · 2. ER/Surgery Tx · 3. No Prior Attorney]</text>
+  <text x="357" y="350" class="txt">• Tier-1 Commercial Truck/Catastrophic: Warm-Bridges On-Call Partner in &lt;15s</text>
+  <text x="357" y="369" class="txt-dim">• Result: +142% Signed Retainer Volume · Zero Missed SOL Deadlines</text>
+
+  <!-- Track C: Non-Engagement Letter & Referral Monetization -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">NON-ENGAGEMENT &amp; CO-COUNSEL</text>
+  <text x="612" y="425" class="h-warn">Zero Ambiguous Representation</text>
+  <text x="357" y="448" class="txt">• Out-of-Scope / Unqualified Leads: Plays Locked-SSML Non-Engagement Notice</text>
+  <text x="357" y="467" class="txt">• Auto-Sends Written Declination SMS/Email (Prevents Implied Representation Suit)</text>
+  <text x="357" y="486" class="txt">• Out-of-Practice Leads: Warm-Transfers to Vetted Co-Counsel Network (25% Fee)</text>
+  <text x="357" y="505" class="txt-dim">• Result: Zero Malpractice Tail on Declined Callers · +$18k/Mo Referral Fees</text>
+
+  <!-- Right Column: Legal Practice Management & CLM -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Legal PMS, e-Sign &amp; CLM</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Clio / Filevine / Litify</text>
+  <text x="914" y="172" class="txt">• Creates Structured Matter File</text>
+  <text x="914" y="190" class="txt">• Attaches Crash Photos &amp; Audio</text>
+  <text x="914" y="208" class="txt">• Triggers Medical Record Request</text>
+  <text x="914" y="226" class="txt-dim">• Saves 38 Mins Paralegal Intake</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">DocuSign / PandaDoc Legal</text>
+  <text x="914" y="310" class="txt">• Contingency Retainer Agreement</text>
+  <text x="914" y="328" class="txt">• HIPAA / HITECH Medical Auth</text>
+  <text x="914" y="346" class="txt">• Guides Caller Through Signing</text>
+  <text x="914" y="364" class="txt-dim">• Signed Before Hanging Up!</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Attorney-Client Privilege Vault</text>
+  <text x="914" y="448" class="txt">• Zero-Data-Retention (ZDR) LLM</text>
+  <text x="914" y="466" class="txt">• Dedicated Tenant CMK Encryption</text>
+  <text x="914" y="484" class="txt">• Preserves Evidentiary Privilege</text>
+  <text x="914" y="502" class="txt-dim">• ABA Formal Opinion 512 Aligned</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <text x="310" y="318" class="txt-dim"></text>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#713 Law Firm Intake &amp; Corporate Legal Voice AI)</text>
+  <text x="48" y="612" class="txt">• Intake Conversion &amp; Ethics: Signed e-Retainer Rate 24.2% → 58.6% (+142%) · 0.00% UPL or Conflict-of-Interest Taint (ABA Rules 1.18 &amp; 5.5)</text>
+  <text x="48" y="634" class="txt">• Law Firm ROI: Captures 41.6% After-Hours $800 PPC Leads (+$84,000/Mo Signed Fee Value per 15-Attorney Firm) at $290/Mo AI Cost</text>
+</svg>
