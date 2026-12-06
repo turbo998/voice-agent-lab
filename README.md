@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 688 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 688 篇选型指南](#-二688-篇企业级语音架构选型指南中英双语) |
+| **🧭 689 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 689 篇选型指南](#-二689-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、688 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、689 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（665 篇）
+### 3.3 高价值企业行业解决方案蓝图（666 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -762,6 +762,7 @@ flowchart LR
 686. **企业实时语音编排框架与云原生托管选型指南：自建 `LiveKit Agents / Pipecat` 跑在 `AKS` vs. `Azure Container Apps (ACA)` vs. 全托管 `ACS Call Automation` vs. `Vapi / Retell` 弹性扩缩与 TCO 拐点（`KEDA active_voice_sessions` 自定义会话数扩缩替代 CPU HPA 配 `3600s SIGTERM` 优雅排空与蓝绿会话钉死将日间发版/缩容掉线率从 `12.4%` 清零至 `0.00%`、纯电话 PSTN/SIP 选 `ACS + ACA` 省 `68%` 运维工作量达 `$0.004/min` 而多模态 App 选 `LiveKit/Pipecat + AKS` 达 `$0.0018/min` 百万分钟年省 `$84.2万` 平台抽成、以及同可用区 `<2ms` 就近部署与企业防火墙 `<250ms` 自动回退 `TURN/TLS TCP 443` 将政企内网接通率从 `72.0%` 提至 `99.94%`）方案**：[中文](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.md) | [EN](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.en.md)
 687. **企业“实时语音 + WhatsApp / 微信 / RCS 短信”全渠道协同架构与选型指南：通话中实时推卡（选座/地址/二维码）、免报卡号一键支付与跨渠道无损接续（通话不断线 `<400ms` 推送微信/WhatsApp/RCS 交互卡片配 `<85ms` 屏幕点击回调唤醒语音将长串地址/邮箱错误率从 `19.4%` 压至 `0.02%` 单通省 `42秒`、免报 16 位卡号 `6秒` FaceID/微信支付将电话付款转化率从 `68.2%` 拉升至 `95.4%` 且语音链路 `0%` 触碰 `PCI-DSS` 卡号、`<40ms` 座机固话识别自动回退音标复诵、以及挂机自动沉淀电子回执卡砍掉 `41.8%` 重复来电百万通/月年创效 `$268万`）方案**：[中文](./docs/omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.md) | [EN](./docs/omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.en.md)
 688. **连锁商超、百货与品牌门店全渠道智能语音导购与到店自提（`BOPIS / Curbside`）实战指南：门店实时库存（`ATP`）防白跑锁、停车位秒级送货、无损换码与平台选型对比（卸载 `82.4%` 门店收银台杂务电话每店每天释放 `2.4小时` 导购工时、三级 `ATP` 库存缓冲拦截 `On_Hand == 1–2` 幽灵库存陷阱触发 `<2秒` `Zebra` 巴枪实物核查或邻店锁货将顾客白跑投诉率从 `17.8%` 压至 `0.4%`、路边自提车位 `<2秒` 推送巴枪配常温/冷藏/冷冻三温区齐套扫码锁将等待从 `7.8分钟` 压至 `1.9分钟`、以及大促优惠平换锁码为 500 家连锁店年创效 `$991万`）方案**：[中文](./docs/retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.md) | [EN](./docs/retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.en.md)
+689. **财富管理与私人银行智能语音陪伴及理财师实时辅助（`Advisor Whisper`）实战指南：持仓归因问答、市场震荡安抚、分段书签双录（`R1–R5` 适当性锁）与平台选型对比（检索前 `Product_Risk <= Client_KYC_Tier` 硬交集锁配发声前 `<2ms` 禁保本承诺拦截实现 `0.00%` 越级推荐与收益误导、真实持仓归因与投委会观点将大跌日恐慌性割肉赎回压降 `34.2%`、`20秒` 段落书签 `SHA-256` 锁定 `SSML` 双录遇打断 `<15ms` 切同音色快轨答疑后原位续录将一次质检合格率从 `64.0%` 提至 `99.7%` 耗时缩 `54.2%`、以及理财师 `<320ms` 投研胶囊与 `15秒` `WORM` 纪要将人均服务客户数提升 `+75%`）方案**：[中文](./docs/wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.md) | [EN](./docs/wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.en.md)
 
 ---
 

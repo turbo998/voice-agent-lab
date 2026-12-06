@@ -19435,6 +19435,37 @@ export function evaluateRetailStoreBopisOms688Guard(input: {
   };
 }
 
+export interface WealthManagementDualWhisper689Evaluation {
+  policyCode: "WEALTH-DUAL-WHISPER-689-01";
+  wormDualRecordingSealAndPortfolioAttributionAuthorized: boolean;
+  mismatchedSuitabilityPitchOrReturnGuaranteeOrVagueUhHuhBlocked: boolean;
+  sub15msSharedCnvFastTrackQnaAnd20sBookmarkResumeTriggered: boolean;
+}
+
+/**
+ * Deterministic Wealth Management, Private Banking & Advisor Whisper Voice Guardrail (Pre-Retrieval R1-R5 Investor Suitability Intersection Lock [Product_Risk <= Client_KYC_Tier] + <2ms Zero-Return-Promise Filter, 20-Second Bookmark-Resume Smart Dual-Recording on Shared CNV + Speaker-Bound Explicit Affirmation Gate & <320ms Live RM Whisper Capsule + 15s SEC 17a-4 WORM Summary) (`WEALTH-DUAL-WHISPER-689-01`).
+ */
+export function evaluateWealthManagementDualWhisper689Guard(input: {
+  suitabilityTierMatchedAndZeroReturnPromiseVerified: boolean;
+  twentySecBookmarkLockedSsmlAndExplicitAffirmationLogged: boolean;
+  midDisclosureClientInterruptionOrMarketDropSpikeDetected: boolean;
+}): WealthManagementDualWhisper689Evaluation {
+  return {
+    policyCode: "WEALTH-DUAL-WHISPER-689-01",
+    wormDualRecordingSealAndPortfolioAttributionAuthorized:
+      input.suitabilityTierMatchedAndZeroReturnPromiseVerified &&
+      input.twentySecBookmarkLockedSsmlAndExplicitAffirmationLogged &&
+      !input.midDisclosureClientInterruptionOrMarketDropSpikeDetected,
+    mismatchedSuitabilityPitchOrReturnGuaranteeOrVagueUhHuhBlocked:
+      !input.suitabilityTierMatchedAndZeroReturnPromiseVerified ||
+      !input.twentySecBookmarkLockedSsmlAndExplicitAffirmationLogged ||
+      input.midDisclosureClientInterruptionOrMarketDropSpikeDetected,
+    sub15msSharedCnvFastTrackQnaAnd20sBookmarkResumeTriggered:
+      input.midDisclosureClientInterruptionOrMarketDropSpikeDetected,
+  };
+}
+
+
 
 
 

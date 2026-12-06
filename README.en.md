@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 688 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 688 Guides](#-2-688-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 689 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 689 Guides](#-2-689-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 688 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 689 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (665 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (666 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -762,6 +762,7 @@ flowchart LR
 686. **Enterprise Voice Orchestration & Cloud Hosting Selection Guide (`LiveKit Agents / Pipecat` on `AKS` vs. `Azure Container Apps [ACA]` + `ACS Call Automation` vs. `Vapi / Retell`): `KEDA active_voice_sessions` Autoscaling + `3600s SIGTERM` Graceful Session Drain (`12.4% → 0.00%` Mid-Call Deploy Drops), Serverless `ACS + ACA` for PSTN/SIP (`-68%` Ops Toil, `$0.004/min`) vs. `AKS` for Multimodal `WebRTC` (`$0.0018/min`, `-$842k/Yr` vs. Wrappers @ 1M Mins/Mo), `<250ms` `TURN/TLS 443` Firewall Fallback (`72.0% → 99.94%` Connect Rate) & Same-Region `<2ms` VNet Co-Location**: [EN](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.en.md) | [中文](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.md)
 687. **Enterprise Omnichannel "Voice + WhatsApp / WeChat / RCS / SMS" Synchronization Guide (In-Call `<400ms` Rich Card Push + `<85ms` Tap-to-Voice Wakeup + Zero-PAN Biometric Checkout): Address/Email Error Reduction (`19.4% → 0.02%`, `-42s` AHT), `6s` FaceID / Apple / WeChat Pay Link (`68.2% → 95.4%` Checkout Conversion, `0.00%` PAN in Voice Audio), `<40ms` HLR Landline/CarPlay Auto-Fallback, Dual-Modality `CAS` Conflict Disambiguation & Post-Call Persistent Receipt Card (`-41.8%` Repeat Calls, `+$2.68M/Yr` per 1M Calls/Mo)**: [EN](./docs/omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.en.md) | [中文](./docs/omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.md)
 688. **Retail Chain Store Omnichannel Voice Concierge & `BOPIS` Curbside Guide (3-Tier `ATP` Phantom-Stock Shield + `<2s` `Zebra` Handheld Dispatch + Even-Exchange Price Lock): `82.4%` Store Associate Phone Offload (`+2.4 hrs/store/day`), `ATP == 1–2` Phantom-Stock `Zebra` Runner Verification (`17.8% → 0.4%` Customer Dry-Run Trips, `+$1,120/store/wk` Saved Sales), `<2s` Curbside Stall `Zebra` Push + 3-Temp-Zone Tote Lock (`7.8m → 1.9m` Wait, `0.00%` Missing Frozen Bags) & Promo Price-Protected Size Exchanges (`+$9.91M/Yr` Across 500 Stores)**: [EN](./docs/retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.en.md) | [中文](./docs/retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.md)
+689. **Wealth Management, Private Banking & Advisor Whisper Voice Guide (Pre-RAG `R1–R5` Suitability Gate + `20s` Bookmark-Resume Dual-Recording + `<320ms` Live RM Whisper): `0.00%` Mismatched Suitability Pitches or Return Guarantees, API-Grounded Portfolio Attribution (`-34.2%` Market-Drop Panic Redemptions), `20s` `SHA-256` Bookmark Dual-Recording with `<15ms` Shared-`CNV` Barge-In Q&A (`64.0% → 99.7%` 1st-Pass QA, `-54.2%` Duration) & `<320ms` RM Whisper + `15s` `SEC 17a-4 WORM` Notes (`+75%` RM Book Capacity, `+$5.81M/Yr` per 500 RMs)**: [EN](./docs/wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.en.md) | [中文](./docs/wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.md)
 
 ---
 

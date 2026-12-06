@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg689" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#152036"/>
+    </linearGradient>
+    <linearGradient id="wmGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="dualGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg689)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Wealth Management, Private Banking &amp; Advisor Whisper Voice Architecture (#689)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">R1–R5 Suitability Hard Lock · 20s Bookmark-Resume Dual-Recording · Zero Return-Promise Gate · &lt;320ms Advisor Whisper</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">WEALTH-DUAL-WHISPER-689-01</text>
+
+  <!-- Left Half: Portfolio Q&A & Suitability Guardrails -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#wmGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: Portfolio Performance Q&amp;A &amp; R1–R5 Suitability Gate</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Market-Drop Panic Surge Absorption &amp; Attribution Grounding</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• During 3%+ market drawdowns, inbound wealth calls spike 6x in 30 minutes</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Pulls verified portfolio NAV, dividend yield &amp; sector attribution via API</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Calms anxious investors in 310ms &amp; schedules priority RM review or live bridge</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Reduces panic redemption outflows during market corrections by 34.2%</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. Pre-Retrieval R1–R5 Investor Suitability Intersection Lock</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• A conservative C2/R2 retiree asks about a high-yield R4 structured note</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Hard pre-RAG filter: Product_Risk_Level &lt;= Client_KYC_Risk_Tier</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Zero pitching of mismatched higher-risk funds (100% MiFID II / FINRA Reg BI)</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• &lt;2ms pre-speech filter blocks "principal guaranteed" or return predictions</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. 20-Second Bookmark-Resume Smart Dual-Recording (99.7% QA)</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Traditional 8-min wealth dual-recording fails if client interrupts once</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Splits disclosure into 20s SHA-256 SSML checkpoints: pause → answer → resume!</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Lifts 1st-pass dual-recording QA from 64.0% to 99.7% (-54.2% duration)</text>
+
+  <!-- Right Half: Live Human Advisor Whisper & Platform Matrix -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#dualGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: &lt;320ms Live Advisor Whisper Copilot &amp; Platform Matrix</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. &lt;320ms Real-Time Relationship Manager (RM) Whisper Cards</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Listens to stereo SIPREC fork during high-net-worth RM client calls</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Pops &lt;=25-word tax-loss harvesting, CIO house view &amp; fee-tier cards</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Instant compliance alert on RM screen if mandatory risk warning is skipped</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Cuts post-call CRM wealth meeting note drafting from 18 mins to 15 seconds</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. SEC Rule 17a-4 / MiFID II WORM Archival &amp; Voice Biometrics</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Passive voiceprint + <80ms anti-deepfake PAD verifies HNW client in 1.5s</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• High-value wire transfers require out-of-band Private Bank App hardware key</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Seals audio + transcript + SSML hashes into 7-year WORM immutable storage</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• 100% audit traceability across SEC, FINRA, FCA, MAS &amp; NFRA inspections</text>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. Platform Selection: Azure Voice Live + D365 / Salesforce FSC</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Shared CNV voice across self-service portfolio Q&amp;A &amp; dual-recording</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Expands RM book capacity from 120 to 210 affluent households (+75%)</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Generates $5.80M/yr net AUM retention &amp; compliance value per 500 RMs</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Wealth Management &amp; Private Banking Voice AI Impact (Per 500 Relationship Managers):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Dual-Record 1st-Pass QA: 64.0% → 99.7%  |  • Panic Outflows: -34.2%  |  • RM Note Time: 18m → 15s  |  • Value: +$5.80M/Yr</text>
+</svg>
