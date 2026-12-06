@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 701 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 701 篇选型指南](#-二701-篇企业级语音架构选型指南中英双语) |
+| **🧭 702 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 702 篇选型指南](#-二702-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、701 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、702 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（678 篇）
+### 3.3 高价值企业行业解决方案蓝图（679 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -775,6 +775,7 @@ flowchart LR
 699. **跨国药企医学信息联络（`MedInfo`）、医生学术查询（`Veeva CRM / HCP`）与患者援助项目（`PSP` 共付卡/冷链直达）智能语音实战指南：说明书零超适应症硬锁、不良事件（`AE`）`90ms` 捕获与平台选型对比（检索源物理锁死 `MLR` 获批说明书配 `<15ms` 锁定 `SSML` 稳轨宣读黑框警告实现 `0.00%` 超适应症推广并将非主动 `Off-Label` 提问秒转 `Veeva CRM MSL`、全程常驻 `<90ms` 药物警戒探针 `100%` 捕获顺口提及的副作用并在 `15秒` 内自动生成 `MedDRA E2B(R3)` 报告写入 `Veeva Vault Safety`、以及排除 `Medicare` 反回扣法限制 `30秒` 激活 `$0` 共付卡配 `2°C–8°C` 冷链本人签收锁将单通成本从 `$38.00` 压至 `$0.32`）方案**：[中文](./docs/pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.md) | [EN](./docs/pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.en.md)
 700. **企业实时语音与多模态 AI 架构师选型圣经（700 篇里程碑收官总纲 `#700`）：十二大高价值行业场景、五层标准参考架构与主流平台/模型全维度拍板字典（浓缩十二大核心行业场景痛点与确定性架构解法年创效 `$246万–$685万`、确立“75% `310ms` 原生 S2S 快轨 + 25% `<15ms` 共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨 + 3 轮音频上下文蒸馏省 `63.8%` Token + 通话不断线 `<400ms` 手机推卡 + `KEDA 3600s` 零掉线排空 + 双声道 `Fast STT` 夜间闲置 `PTU` `$0` 跑 100% 全量质检”五层黄金标准，以及 `5万/15万/30万分钟` 三大 FinOps 成本拐点拍板总表）方案**：[中文](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.md) | [EN](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.en.md)
 701. **企业实时语音 AI 售前立项（`Business Case`）、并发容量精算（`Erlang-C + PTU Sizing`）与两周 PoC 必胜打单实战指南：从月度通话量反推并发与 `PTU` 配额、算清 ROI 回收期与 15 分钟 CXO 现场演示剧本（确立 `Peak_Channels = Monthly_Mins / 2,640` 忙时 `3.2x` 并发换算公式杜绝早高峰限流、日间 `P65` 基荷采购 `PTU` 配 `<5ms` `PayGo` 溢流与夜间免费跑全量质检将算力成本压降 `73.6%` 至 `$0.039/min`、配套 `site/index.html#enterpriseRoiSizerCard` 交互式立项精算器、以及 10 天 PoC 500 路声学 CI 与 15 分钟四幕真机演示将立项赢单率提至 `86.4%`）方案**：[中文](./docs/enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.md) | [EN](./docs/enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.en.md)
+702. **企业实时语音数字人（`Voice + Avatar`）、线下展厅迎宾大屏与电商直播导购架构设计及选型指南：从“声画割裂 600ms”到“WebRTC 零抖动唇形同步与端云混合渲染”（对比 `Azure AI Speech Avatar / HeyGen` 云端超写实像素流与端侧 `<4kbps 55D ARKit / Viseme` 渲染的 `1.5万分钟/月` TCO 拐点省 `71.9%` 算力与 `99.3%` 带宽、单连接 `WebRTC ±18ms` 音画对齐与打断 `<50ms` 闭嘴清零、大屏端侧 `<10ms` 视觉注视区锁定将路人误打断从 `42.8%` 压至 `0.3%`、以及直播间 `P0/P1/P2` 抢占调度与 `SKU` 价格底线锁提升 `+31.8%` GMV 转化）方案**：[中文](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.md) | [EN](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.en.md)
 
 ---
 

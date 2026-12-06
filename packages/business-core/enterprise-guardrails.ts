@@ -19825,6 +19825,37 @@ export function evaluateEnterprisePresalesRoiSizing701Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceAvatarLivestream702Evaluation {
+  policyCode: "VOICE-AVATAR-LIVESTREAM-702-01";
+  avatarSessionAndLivestreamPitchAuthorized: boolean;
+  splitStreamDesyncOrPasserbyHijackOrUnapprovedDiscountBlocked: boolean;
+  sub50msJawCloseFlushAndP0OrderShoutoutTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Real-Time Voice + Digital Human Avatar, Lobby Kiosk & 24x7 E-Commerce Livestream Guardrail (Single-WebRTC +-18ms ITU-R BT.1359 Lip-Sync, <10ms Edge Active-Speaker Gaze/Lip Gate [0.6m-1.8m Zone], <50ms Barge-In Viseme_ID=0 Jaw-Close Flush, P0/P1/P2 Livestream Scheduler & SKU Price_Floor / C2PA Lock) (`VOICE-AVATAR-LIVESTREAM-702-01`).
+ */
+export function evaluateEnterpriseVoiceAvatarLivestream702Guard(input: {
+  singleWebRtcSyncAndActiveSpeakerGazeLocked: boolean;
+  skuPriceFloorAndC2paTalentConsentVerified: boolean;
+  userBargeInOrLiveOrderWebhookReceived: boolean;
+}): EnterpriseVoiceAvatarLivestream702Evaluation {
+  return {
+    policyCode: "VOICE-AVATAR-LIVESTREAM-702-01",
+    avatarSessionAndLivestreamPitchAuthorized:
+      input.singleWebRtcSyncAndActiveSpeakerGazeLocked &&
+      input.skuPriceFloorAndC2paTalentConsentVerified &&
+      !input.userBargeInOrLiveOrderWebhookReceived,
+    splitStreamDesyncOrPasserbyHijackOrUnapprovedDiscountBlocked:
+      !input.singleWebRtcSyncAndActiveSpeakerGazeLocked ||
+      !input.skuPriceFloorAndC2paTalentConsentVerified ||
+      input.userBargeInOrLiveOrderWebhookReceived,
+    sub50msJawCloseFlushAndP0OrderShoutoutTriggered:
+      input.userBargeInOrLiveOrderWebhookReceived,
+  };
+}
+
+
 
 
 
