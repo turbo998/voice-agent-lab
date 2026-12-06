@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 722 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 722 Guides](#-2-722-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 723 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 723 Guides](#-2-723-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 722 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 723 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (699 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (700 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -796,6 +796,7 @@ flowchart LR
 720. **Enterprise Real-Time Voice Agent Sub-350ms Latency Engineering, Semantic End-of-Turn (`EoT`) Detection & Zero-Bleed Full-Duplex Barge-In Guide (Milestone `#720`: `1,850ms → 315ms` P50 Waterfall + 10 Production Optimization Recipes): Combines `140ms` Semantic+`F0` `EoT` Detection With `1,800ms` Digit-Slot Patience (`-86.4%` Premature Cutoffs), Two-Stage Backchannel Immunity (`"uh-huh / 嗯"` False Stops `41.2% → 1.4%`), Monotonic `Turn_Epoch_ID` `<5ms` Flush (`0.00ms` Zombie Audio) & `played_ms` `conversation.item.truncate` Cursor Rollback**: [EN](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.md)
 721. **Enterprise Multi-Agent Voice Orchestration, `MCP` Tool-Calling Governance & Zero-Drop Sub-Agent Handoff Selection Guide (Single-Voice Host + `<15ms` Hot-Swapped Sub-Agents [`<=8` `MCP` Tools/Agent] + `<5ms` Barge-In `AbortSignal` & `Tool_Epoch` Fence): Lifts 60-Tool Catalog Selection Accuracy from `76.6% → 99.1%`, Cuts Sub-Agent Handoff Lag from `3,800ms → 12ms` (`-71.4%` Prompt Token Burn), Eliminates Stale In-Flight `MCP` Mutations (`0.00%` Corruption) & Pairs `310ms` `GPT-Realtime` With Async `o3-mini` Blackboard Reasoning**: [EN](./docs/enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.en.md) | [中文](./docs/enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.md)
 722. **Cross-Border E-Commerce & DTC Brand (`Shopify Plus / Loop Returns / DHL Express`) Multilingual Shopping, `RMA` Return-to-Exchange Save & Customs Duty (`DDP/DDU`) Selection Guide (SKU Fit-Matrix `+15%` Bonus Exchange + `<5ms` `Net_Recovery` Returnless `Keep-It` Math + Live-Camera Hangtag Gate + 10m Customs Rescue): Lifts Return-to-Exchange Save Rate from `16.8% → 44.2%`, Saves `$18.40/order` on Negative-Margin Reverse Freight, Cuts Wardrobing Fraud by `-68.4%` & Slashes Held-Customs `RTS` Abandonment by `-74.2%` (`+$1.68M/yr` Net Profit per `$20M` Brand)**: [EN](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.md)
+723. **B2B Wholesale Distribution (Foodservice, HVAC/Plumbing & Industrial Supply `SAP S/4HANA / NetSuite / Epicor Prophet 21`) Rapid Reorder, Credit-Hold Cure & `UOM` Substitution Selection Guide (`<60ms` 90-Day Customer `Order Guide` Hydration + `UOM` `>2.5x` Anomaly Readback Lock + In-Call `<400ms` `Credit-Hold` ACH Release): Achieves `96.4%` Zero-Error Reorder Containment (`0.00%` `Case-vs-Pallet UOM` Mistakes), Saves `88.4%` of Out-of-Stock Lines via Price-Matched Substitutions & Unblocks `91.2%` of Credit-Held Orders Before Truck Cutoff (`+$2.14M/yr` Net Gain)**: [EN](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.en.md) | [中文](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.md)
 
 ---
 

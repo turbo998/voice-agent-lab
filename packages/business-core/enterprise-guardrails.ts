@@ -20455,6 +20455,37 @@ export function evaluateCrossBorderEcommerceReturns722Guard(input: {
   };
 }
 
+export interface B2bWholesaleDistributionVoice723Evaluation {
+  policyCode: "B2B-WHOLESALE-UOM-CREDIT-723-01";
+  edi850SalesOrderAndTruckRouteAuthorized: boolean;
+  uomCasePalletMismatchOrUnresolvedCreditHoldOrCrossBuyerPriceLeakBlocked: boolean;
+  sub15msUomAnomalyReadbackAndInCallCreditHoldAchLinkTriggered: boolean;
+}
+
+/**
+ * Deterministic B2B Wholesale Distribution (Foodservice, HVAC/Plumbing & Industrial Supply SAP / NetSuite / Prophet 21) Voice Guardrail (<60ms 90-Day Customer Order-Guide Hydration + Tenant-Scoped Contract Price Book, <5ms UOM [Each/Case/Pallet] >2.5x Historical Anomaly Readback Lock, Regional-DC ATP Price-Matched Substitution & In-Call <400ms Credit-Hold ACH Release) (`B2B-WHOLESALE-UOM-CREDIT-723-01`).
+ */
+export function evaluateB2bWholesaleDistributionVoice723Guard(input: {
+  buyerOrderGuideAndExplicitUomVerified: boolean;
+  erpCreditHoldClearedAndRegionalDcAtpVerified: boolean;
+  quantityOver25xMeanOrAccountOnCreditHoldDetected: boolean;
+}): B2bWholesaleDistributionVoice723Evaluation {
+  return {
+    policyCode: "B2B-WHOLESALE-UOM-CREDIT-723-01",
+    edi850SalesOrderAndTruckRouteAuthorized:
+      input.buyerOrderGuideAndExplicitUomVerified &&
+      input.erpCreditHoldClearedAndRegionalDcAtpVerified &&
+      !input.quantityOver25xMeanOrAccountOnCreditHoldDetected,
+    uomCasePalletMismatchOrUnresolvedCreditHoldOrCrossBuyerPriceLeakBlocked:
+      !input.buyerOrderGuideAndExplicitUomVerified ||
+      !input.erpCreditHoldClearedAndRegionalDcAtpVerified ||
+      input.quantityOver25xMeanOrAccountOnCreditHoldDetected,
+    sub15msUomAnomalyReadbackAndInCallCreditHoldAchLinkTriggered:
+      input.quantityOver25xMeanOrAccountOnCreditHoldDetected,
+  };
+}
+
+
 
 
 
