@@ -19975,6 +19975,37 @@ export function evaluateEnterpriseVoiceSecurityRedTeam706Guard(input: {
   };
 }
 
+export interface QsrDriveThruRestaurantVoice707Evaluation {
+  policyCode: "QSR-DRIVETHRU-RESTAURANT-707-01";
+  posOrderCommitAndKdsPreFireAuthorized: boolean;
+  unverifiedAllergenGuessOr86dItemSaleOrBackseatNoiseBlocked: boolean;
+  lockedSsmlAllergenKdsBannerAnd200msHeadsetBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic QSR Drive-Thru, Fine-Dining Reservation & Food-Delivery Voice Concierge Guardrail (35-Degree Driver-Window Beamforming, <5ms In-Memory POS Menu-DAG + Live 86-List Constraint Solver, FDA Top-9 Allergen Zero-Guess Locked-SSML + Red KDS Prep Flag & <200ms Crew Headset Whisper Takeover) (`QSR-DRIVETHRU-RESTAURANT-707-01`).
+ */
+export function evaluateQsrDriveThruRestaurantVoice707Guard(input: {
+  driverWindowBeamAndPosMenuDag86ListVerified: boolean;
+  packingScaleWeightOrPartyDepositVerified: boolean;
+  fdaTop9AllergenMentionedOrTwoLowConfidenceTurns: boolean;
+}): QsrDriveThruRestaurantVoice707Evaluation {
+  return {
+    policyCode: "QSR-DRIVETHRU-RESTAURANT-707-01",
+    posOrderCommitAndKdsPreFireAuthorized:
+      input.driverWindowBeamAndPosMenuDag86ListVerified &&
+      input.packingScaleWeightOrPartyDepositVerified &&
+      !input.fdaTop9AllergenMentionedOrTwoLowConfidenceTurns,
+    unverifiedAllergenGuessOr86dItemSaleOrBackseatNoiseBlocked:
+      !input.driverWindowBeamAndPosMenuDag86ListVerified ||
+      !input.packingScaleWeightOrPartyDepositVerified ||
+      input.fdaTop9AllergenMentionedOrTwoLowConfidenceTurns,
+    lockedSsmlAllergenKdsBannerAnd200msHeadsetBridgeTriggered:
+      input.fdaTop9AllergenMentionedOrTwoLowConfidenceTurns,
+  };
+}
+
+
 
 
 

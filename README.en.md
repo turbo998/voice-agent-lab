@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 706 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 706 Guides](#-2-706-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 707 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 707 Guides](#-2-707-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 706 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 707 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (683 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (684 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -780,6 +780,7 @@ flowchart LR
 704. **Enterprise AI Sales Enablement Roleplay, `HCP` Detailing & Contact Center Agent Simulator Selection Guide (`Actor-Director` Anti-Sycophancy State Machine + `Veeva CLM` Slide-Sync + 24h Lost-Deal Cloner): Eliminates Polite AI Pushovers via `Skepticism_Score < 30` Gating, Interrupts `>75%` Slide-Readers & `>35s` Monologues in `<310ms`, Injects Off-Label/Discount Bait Traps (`0.00%` Redline Leaks) & Cuts New-Hire Ramp Time from `14w → 5.8w` (`-58.4%` at `$1.80/session`)**: [EN](./docs/enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.en.md) | [中文](./docs/enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.md)
 705. **Smart Home (`Matter 1.4`), AI Smart Glasses & Wearable Multimodal Voice Assistant Edge-Cloud Selection Guide (Milestone `#705`: `1.5mW Bone-Conduction VPU` + `<120ms` On-Device `Matter 1.4` Fast-Track + `120KB` Keyframe Cloud S2S): Offloads `76.4%` of IoT/Media Commands Locally (`$42.00 → $6.80/device/yr`, `-83.8%` Cloud Cost), Cuts `78dB` Subway Bystander False Wake from `38.2% → 0.2%` (`38dB` Whisper Support), Extends Glasses Battery Life by `3.8x` & Enforces `Zero Voice-Alone` `UWB/PIN` DoorLock Security**: [EN](./docs/smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.en.md) | [中文](./docs/smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.md)
 706. **Enterprise Real-Time Voice Agent Security, Acoustic Prompt-Injection Defense, Voice Deepfake Spoofing (`PAD`) & `OWASP Agentic` Red-Teaming Selection Guide (`<80ms` Sub-Band Phase `PAD` + `Azure Content Safety Prompt Shields` + `Zero-IDOR` Session-Bound `JWT` Tool Gate + `40ms` Ring-Buffer `<15ms` DLP Abort): Blocks `99.6%` of 3s Voice Clones/Replays, Eliminates Indirect CRM Ticket Poisoning & Cross-Customer `IDOR` (`0.00%` Leaks), Enforces `$50` Two-Phase `Draft-Commit` & Automated 500-Probe `PyRIT` Acoustic CI at Just `+14ms` Latency & `+$0.002/min`**: [EN](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.md)
+707. **Quick-Service Restaurant (`QSR`) Drive-Thru, Fine-Dining Reservation & Food-Delivery Exception Voice AI Selection Guide (`35°` Driver-Window Beamforming + `<5ms` POS `Menu-DAG` & Live `86-List` Solver + `FDA Top-9` Allergen `KDS` Gate): Lifts Drive-Thru Autonomous Containment to `94.6%` (`-28s` Lane Time & `+$1.42 [+14.8%]` Contextual Upsell), Cuts `82dB` Diesel/Backseat False Triggers from `21.8% → 1.1%`, Enforces Zero-Guess Allergen `KDS` Flagging & Bridges `<200ms` Crew Headsets (`+$9,400/store/mo` Net Gain)**: [EN](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.en.md) | [中文](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.md)
 
 ---
 

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">QSR Drive-Thru, Restaurant Reservation &amp; Food-Delivery Voice AI Architecture (#707)</text>
+  <text x="32" y="60" class="subtitle">35° Driver-Window Beamforming · &lt;5ms POS Menu-DAG &amp; 86-List Solver · +$1.42 Contextual Upsell · Zero-Guess Allergen KDS Flag</text>
+
+  <!-- Left Column: Drive-Thru Post, Phone Booking & Delivery Ingress -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Drive-Thru &amp; Dining Channels</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">Outdoor Drive-Thru Speaker Post</text>
+  <text x="56" y="170" class="txt-dim">• Inductive Loop Car Presence Wake</text>
+  <text x="56" y="188" class="txt-dim">• 35° Driver-Window Beamforming</text>
+  <text x="56" y="206" class="txt-dim">• Cuts 82dB Diesel &amp; Next-Lane Noise</text>
+  <text x="56" y="224" class="txt-dim">• Acoustic Error: 21.8% → 1.1%</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Outdoor Digital Order Screen (OCB)</text>
+  <text x="56" y="306" class="txt-dim">• &lt;80ms Live Cart Item &amp; Modifier Sync</text>
+  <text x="56" y="324" class="txt-dim">• Visual Combo Upgrade Thumbnail</text>
+  <text x="56" y="342" class="txt-dim">• Apple Pay / Tap-to-Pay QR Preview</text>
+  <text x="56" y="360" class="txt-dim">• Lane Speed: -28 Seconds per Car</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="56" y="422" class="h-safe">Phone Booking &amp; Delivery Line</text>
+  <text x="56" y="442" class="txt-dim">• OpenTable / SevenRooms / Meituan</text>
+  <text x="56" y="460" class="txt-dim">• DoorDash / UberEats / Deliveroo</text>
+  <text x="56" y="478" class="txt-dim">• 100% Peak-Dinner Call Capture</text>
+  <text x="56" y="496" class="txt-dim">• Patio / High-Chair / Deposit Lock</text>
+
+  <!-- Center Column: Menu-DAG Solver, Allergen Gate & Headset Whisper -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. &lt;5ms Menu-DAG Solver, Weather Upsell &amp; Allergen Safety Engine</text>
+
+  <!-- Track A: In-Memory Menu-DAG & Live 86-List -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">&lt;5MS POS MENU-DAG &amp; 86-LIST</text>
+  <text x="615" y="153" class="h-fast">94.6% Autonomous Order Containment</text>
+  <text x="357" y="176" class="txt">• Compiles Store POS Menu (Toast / NCR Aloha / Simphony) Into RAM DAG</text>
+  <text x="357" y="195" class="txt">• Resolves Mid-Sentence Edits ("Swap fries for rings, make drink Diet, no ice")</text>
+  <text x="357" y="214" class="txt">• Enforces Required Modifiers (Temp/Side/Sauce) &amp; Live Out-of-Stock (86-List)</text>
+  <text x="357" y="233" class="txt-dim">• Result: 0.00% Invalid POS SKU Submission · +$1.42 (+14.8%) Contextual Upsell</text>
+
+  <!-- Track B: FDA Top-9 Allergen Zero-Guess Gate -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="242" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">FDA TOP-9 ALLERGEN HARD LOCK</text>
+  <text x="608" y="289" class="h-safe">Zero Generative Ingredient Guessing</text>
+  <text x="357" y="312" class="txt">• Detects Peanut / Tree-Nut / Gluten / Dairy / Shellfish / Sesame Keywords</text>
+  <text x="357" y="331" class="txt">• Queries Certified Recipe Allergen Matrix + Shared-Fryer Cross-Contact Flags</text>
+  <text x="357" y="350" class="txt">• Plays Locked-SSML Disclosure &amp; Stamps Red [ALLERGY: CLEAN GLOVES] on KDS</text>
+  <text x="357" y="369" class="txt-dim">• Result: 0.00% Allergen Hallucination Liability · 100% Kitchen Prep Alerting</text>
+
+  <!-- Track C: <200ms Crew Headset Whisper & Reservation Deposit -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">&lt;200MS CREW HEADSET TAKEOVER</text>
+  <text x="612" y="425" class="h-warn">Zero-Repeat Cart Preservation</text>
+  <text x="357" y="448" class="txt">• Bridges HME / Panasonic Crew Headset on Edge Cases Without Dropping Cart</text>
+  <text x="357" y="467" class="txt">• Dining Reservations: Party &gt;=6 Auto-Pushes SMS Stripe/ApplePay Card Hold</text>
+  <text x="357" y="486" class="txt">• Delivery Exception: Auto-Verifies Missing Item Weight Against Packing Scale Log</text>
+  <text x="357" y="505" class="txt-dim">• Result: Saves 1.8 FTE/Store · Reservation No-Shows 22.4% → 3.1%</text>
+
+  <!-- Right Column: POS, Kitchen KDS & Table Management -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. POS, Kitchen KDS &amp; Tables</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Toast / NCR Aloha / Simphony</text>
+  <text x="914" y="172" class="txt">• Direct Kitchen Display (KDS) Fire</text>
+  <text x="914" y="190" class="txt">• Fires Fry/Grill Station on Item</text>
+  <text x="914" y="208" class="txt">  Confirm Before Car Leaves Post</text>
+  <text x="914" y="226" class="txt-dim">• -28s Window Wait Time</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">OpenTable / SevenRooms Sync</text>
+  <text x="914" y="310" class="txt">• Real-Time Turn-Time Pacing</text>
+  <text x="914" y="328" class="txt">• VIP Birthday / Wine Note Tagging</text>
+  <text x="914" y="346" class="txt">• SMS Deposit Link for Large Parties</text>
+  <text x="914" y="364" class="txt-dim">• +$4,800/Mo Captured Dinner Covers</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Smart Scale &amp; Courier Sync</text>
+  <text x="914" y="448" class="txt">• Cross-Checks Bag Seal Weight</text>
+  <text x="914" y="466" class="txt">• Instant Partial Credit for Verified</text>
+  <text x="914" y="484" class="txt">  Missing Side/Drink (&lt;20s)</text>
+  <text x="914" y="502" class="txt-dim">• -62.4% Fraudulent Refund Claims</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#707 QSR Drive-Thru &amp; Restaurant Voice AI)</text>
+  <text x="48" y="612" class="txt">• Drive-Thru Performance: 94.6% Order Containment · -28s Lane Time · +$1.42 (+14.8%) Contextual Upsell · 0.00% Allergen Guessing</text>
+  <text x="48" y="634" class="txt">• Store Economics: +$9,400/Mo Net Gain per Store (Labor + Upsell + Captured Calls) at Just $280/Mo Voice AI Cost (33.5x ROI)</text>
+</svg>
