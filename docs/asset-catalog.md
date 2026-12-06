@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **681 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **682 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（681 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（682 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（658 篇）
+### 3.3 高价值企业行业解决方案蓝图（659 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -725,3 +725,4 @@
 679. **跨境电商 20 语种智能导购与逆向退货风控（逆向运费盈亏精算 + `3D 视差` 验伤 + 巴西/韩国税号 `Modulo-11` 追缴）及企业 `B2B SaaS` 客户成功续费（`Gainsight` 用量挽留 + `FTC Click-to-Cancel` 一键退订合规）实战指南（逆向运费 `Net Recovery <= $0` 自动转免寄回 `115%` 储值卡砍掉 `64.2%` 退运亏损并把单通客服从 `$6.40` 压至 `$0.19`、起飞期母语追缴 `CPF/PCCC` 税号将海关弃件率从 `32.0%` 压至 `4.1%`、以及振铃 `<80ms` 遥测缩减闲置席位拉升 SaaS 净留存 `NDR +6.8 pts` 配 `FTC` 最多 1 次挽留被拒 `<15秒` 必退锁）方案**：[中文](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md) | [EN](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md)
 680. **2026 主流企业实时语音大模型深度横评与选型实战指南（里程碑 `#680`）：`Azure OpenAI GPT-Realtime (Voice Live)` vs. `Google Gemini 2.5 Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / GLM-4-Voice` vs. 受控级联架构（`Azure Voice Live` 融合 `GPT-Realtime` `310ms` 原生全双工与 `97.8%` 复杂工具调用准确率、挂载 `140+` 语种定制 `CNV` 品牌音色与 5,000 热词表将专有名词 WER 从 `14.2%` 压至 `2.8%`、`<15ms` 共享同一 `CNV` 音色切换 `SHA-256` 锁定 `SSML` 稳轨实现 `99.8%` 合规通过率、3 轮滑动窗口音频转文本蒸馏省 `63.8%` Token 将万分钟成本从 `$1,480` 压至 `$440`、以及 `T-300ms` 投机预取 RAG 与首逗号微切片将级联稳轨从 `1,450ms` 压至 `580ms`）方案**：[中文](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.md) | [EN](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.en.md)
 681. **零售银行与信用卡中心全天候智能语音客服实战指南：挂失秒级锁卡、账单争议分流（`Reg E`）、消贷/按揭预审与“共情快轨 + 双录稳轨”混合选型架构（`<60ms` 丢卡盗刷越权抢占在 `8 秒` 内冻结实体卡保留水电代扣并直推手机 `Apple Pay / 快捷支付` 新 Token 将盗刷窗口从 `14分钟` 压至 `8秒`、账单不明扣款 `Visa VMPI / 银联` 商户招牌与时空增强播报当场化解 `44.6%` 乌龙争议省 `$18–$25/单` 拒付工单费并精准区分盗刷与退货纠纷免误销卡、外部确定性利息精算配征信软查询口头授权哈希与 `<15ms` 切共享 `CNV` 的锁定 `SSML` 稳轨宣读 `APR` 提升分期转化 `+22.4%`、以及前置企业 SBC 自助闭环 `71.8%` 话务百万通/月年净省 `$246万`）方案**：[中文](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.md) | [EN](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.en.md)
+682. **医疗健康患者服务中心（`Patient Access`）与院后随访智能语音实战指南：多科室联锁预约（`Epic / Cerner FHIR`）、检查前禁食停药核对、术后出院随访与 `HIPAA` 合规选型架构（`[医生 ∩ 机房 ∩ 医保转诊 ∩ MRI/内镜安全禁忌]` 四维 `FHIR Slot` 原子锁配退号 `12分钟` 候补自动回填 `84.2%` 将门诊爽约率从 `18.6%` 压至 `4.2%`、胃肠镜/日间手术 `T-5天/T-24h` 锁定 `SSML` 停抗凝药与清肠核对砍掉 `68.4%` 当天废台损失、出院 48h 红旗症状筛查配 `<90ms` 专科护士直通将 30 天非计划再入院率压降 `24.6%`、以及核身前零 `PHI` 内存隔离与 `<2ms` 禁改药熔断为 10 家医院集团年创效 `$404万`）方案**：[中文](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.md) | [EN](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.en.md)

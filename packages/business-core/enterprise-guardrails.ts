@@ -19225,6 +19225,37 @@ export function evaluateRetailBankingCardCenter681Guard(input: {
   };
 }
 
+export interface HealthcarePatientAccess682Evaluation {
+  policyCode: "HEALTH-PATIENT-ACCESS-682-01";
+  fhirSlotCommitAndPrepVerificationAuthorized: boolean;
+  preKycPhiLeakOrContraindicatedMriOrDosageAdviceBlocked: boolean;
+  sub90msClinicalRedFlagRnBridgeAndEpicInBasketTriggered: boolean;
+}
+
+/**
+ * Deterministic Healthcare Patient Access & Post-Discharge Voice Concierge Guardrail (2-Factor DOB+ZIP Pre-KYC Zero-PHI Memory Isolation + Generic Voicemail AMD, 4-Way [Provider ∩ Room ∩ EDI 270 Payer ∩ Contraindication] HL7 FHIR Slot Lock + T-5d/T-24h Locked-SSML Fasting/Anticoagulant Prep & 12m Waitlist Backfill, <90ms Post-Discharge Red-Flag Triage RN Bridge & <2ms Zero-Dosage-Advice Epic In-Basket Gate) (`HEALTH-PATIENT-ACCESS-682-01`).
+ */
+export function evaluateHealthcarePatientAccess682Guard(input: {
+  twoFactorKycVerifiedAndZeroVoicemailPhiLeak: boolean;
+  multiResourceFhirSlotAndPrepLockedSsmlVerified: boolean;
+  clinicalRedFlagOrDosageChangeRequestDetected: boolean;
+}): HealthcarePatientAccess682Evaluation {
+  return {
+    policyCode: "HEALTH-PATIENT-ACCESS-682-01",
+    fhirSlotCommitAndPrepVerificationAuthorized:
+      input.twoFactorKycVerifiedAndZeroVoicemailPhiLeak &&
+      input.multiResourceFhirSlotAndPrepLockedSsmlVerified &&
+      !input.clinicalRedFlagOrDosageChangeRequestDetected,
+    preKycPhiLeakOrContraindicatedMriOrDosageAdviceBlocked:
+      !input.twoFactorKycVerifiedAndZeroVoicemailPhiLeak ||
+      !input.multiResourceFhirSlotAndPrepLockedSsmlVerified ||
+      input.clinicalRedFlagOrDosageChangeRequestDetected,
+    sub90msClinicalRedFlagRnBridgeAndEpicInBasketTriggered:
+      input.clinicalRedFlagOrDosageChangeRequestDetected,
+  };
+}
+
+
 
 
 

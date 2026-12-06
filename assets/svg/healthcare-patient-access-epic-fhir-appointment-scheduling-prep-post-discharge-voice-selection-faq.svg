@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg682" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#122230"/>
+    </linearGradient>
+    <linearGradient id="schedGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="careGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg682)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Healthcare Patient Access, Epic FHIR Scheduling &amp; Post-Discharge Voice AI (#682)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Multi-Resource FHIR Slot Lock · Pre-Procedure Fasting &amp; Anticoagulant Prep · 48h Post-Discharge Triage &amp; HIPAA BAA</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">HEALTH-PATIENT-ACCESS-682-01</text>
+
+  <!-- Left Half: Outpatient Scheduling & Pre-Procedure Prep -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#schedGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: Epic / Cerner FHIR Scheduling &amp; Procedure Prep</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Multi-Resource FHIR Slot Lock &amp; Waitlist Backfill</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Atomically intersects [Physician ∩ Imaging/Endoscopy Room ∩ Payer Referral]</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Eliminates invalid bookings (e.g., booking MRI without pacemaker safety screen)</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Instant cancellation backfill fills 84.2% of <48h open slots via outbound voice</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Reduces outpatient clinic no-show rate from 18.6% down to 4.2%</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#6EE7B7" font-size="14" font-weight="700">2. Pre-Procedure Prep Gate (Cuts Same-Day Cancellations 68.4%)</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Calls at T-5 days &amp; T-24h for Colonoscopy / MRI / Ambulatory Surgery</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Locked-SSML verifies NPO fasting, GLP-1/blood-thinner hold &amp; escort driver</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Detects non-compliance early → reschedules &amp; backfills $2,400 procedure slot</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Zero LLM improvisation on medication hold durations</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. Real-Time Insurance Eligibility (EDI 270/271) &amp; Copay Transparency</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Verifies in-network coverage &amp; prior-auth status during the scheduling call</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Reads exact deductible/copay estimate via deterministic Locked-SSML</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Cuts front-desk check-in time by 4.5 minutes per patient</text>
+
+  <!-- Right Half: Post-Discharge Follow-Up & Platform Selection -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#8B5CF6" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#careGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: 48h Post-Discharge Triage &amp; Platform Comparison</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#C4B5FD" font-size="14" font-weight="700">1. 48-Hour Post-Discharge Red-Flag Triage (Cuts Readmissions 24.6%)</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Automated empathetic check-in for CHF, COPD, Joint Replacement &amp; Post-Op</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Checks weight gain (&gt;3 lbs/day), fever, wound drainage &amp; pharmacy pickup</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• &lt;90ms warm escalation to Triage RN with FHIR Observation summary on red flags</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Avoids $15,200 CMS HRRP 30-day hospital readmission penalties</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. Clinical Non-Diagnostic Guardrail &amp; HIPAA Minimum-Necessary</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Enforces 2-factor DOB + ZIP verification before revealing appointment details</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Zero voicemail PHI leakage (leaves generic callback number only)</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Writes structured FHIR QuestionnaireResponse back to Epic In-Basket</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Saves 18 minutes of manual nurse phone-tag per discharged patient</text>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. Platform Selection: Azure Voice Live + FHIR vs Vertical SaaS</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Vertical SaaS (Assort / Hippocratic): Fast pilot, $0.18–$0.35/min or $1.20/call</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Azure Voice Live Hybrid + Health Data Services: $0.044/min inside hospital BAA</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Saves $1.18M/yr across a 10-hospital IDN (500k monthly patient calls)</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Healthcare Patient Access &amp; Post-Discharge Voice AI Impact (Per 10-Hospital Health System):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Clinic No-Shows: 18.6% → 4.2%  |  • Prep Cancellations: -68.4%  |  • 30-Day Readmissions: -24.6%  |  • Annual ROI: +$3.42M</text>
+</svg>

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 681 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 681 Guides](#-2-681-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 682 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 682 Guides](#-2-682-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 681 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 682 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (658 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (659 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -755,6 +755,7 @@ flowchart LR
 679. **Cross-Border E-Commerce 20-Lang Concierge & Reverse-Freight ROI + Enterprise `B2B SaaS` Renewal Copilot (`Gainsight` Telemetry Save + `FTC Click-to-Cancel` Guard) Selection Guide: Reverse-Freight `NetRecovery <= $0` Keep-It Store Credit (`-64.2%` Return Loss, `$6.40 → $0.19/call`), In-Flight `CPF/PCCC Modulo-11` Customs Cure (`32.0% → 4.1%` RTS Abandonment) & `<80ms` Telemetry Seat Right-Sizing (`+6.8 pts` SaaS NDR) + `FTC 16 CFR Part 425` Single-Offer Cap (`<15s` Instant Cancel)**: [EN](./docs/cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md)
 680. **2026 Enterprise Real-Time Voice Models Head-to-Head Selection Guide (Milestone `#680`: `Azure OpenAI GPT-Realtime [Voice Live]` vs. `Google Gemini 2.5 Live` vs. `Amazon Nova Sonic` vs. Open-Weights `Qwen2.5-Omni / GLM-4-Voice` vs. Controlled Cascaded): `310ms` `GPT-Realtime` (`97.8%` Multi-Tool Accuracy) + `140+` Locale Custom `CNV` & 5,000-Term Phrase Boost (`14.2% → 2.8%` Domain WER), `<15ms` Shared-`CNV` Locked-`SSML` Switch (`99.8%` Compliance QA), 3-Turn Audio-to-Text Compaction (`-63.8%` Token Burn, `$1,480 → $440/10k mins`) & `T-300ms` Speculative RAG + First-Comma TTS (`1,450ms → 580ms` Safe-Track Lag)**: [EN](./docs/enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.en.md) | [中文](./docs/enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.md)
 681. **Retail Banking & Credit Card 24×7 Intelligent Voice Service Guide (`8s` Lost-Card Freeze + `Reg E / Reg Z` Dispute Triage + Loan Pre-Qualification & Shared-`CNV` Hybrid Architecture): `<60ms` Fraud Preemptor + `8s` PAN Freeze & Apple/Google Pay Token Push (`14m → 8s` Exposure Window), `Visa VMPI / Ethoca` Merchant Descriptor Enrichment (`-44.6%` Friendly-Fraud Chargebacks) + Fraud-vs-Dispute Branching (`$0` Unnecessary Card Re-Issues), External `Loan_Pricing_Engine` + `FCRA` Soft-Pull Consent + `<15ms` Locked-`SSML` `TILA` APR Readback (`+22.4%` Installment Conversion, `99.9%` QA) & Front-Door SBC `71.8%` Containment (`-$2.46M/Yr` per 1M Calls/Mo)**: [EN](./docs/retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.en.md) | [中文](./docs/retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.md)
+682. **Healthcare Patient Access & Post-Discharge Voice Concierge Guide (`Epic / Cerner FHIR` 4-Way Slot Lock + `T-5d/T-24h` Pre-Procedure Prep + `48h` Readmission Triage & `HIPAA` Architecture): `[Provider ∩ Room ∩ EDI 270 Payer ∩ Contraindication]` `FHIR` Lock + `12m` Waitlist Backfill (`18.6% → 4.2%` No-Shows, `84.2%` Canceled-Slot Fill), Locked-`SSML` Anticoagulant/Fasting Check (`-68.4%` Same-Day Cancellations), `<90ms` Post-Discharge Red-Flag RN Bridge (`-24.6%` 30-Day Readmissions) & Pre-KYC Zero-`PHI` Memory Gate (`+$4.04M/Yr` Value per 10-Hospital IDN)**: [EN](./docs/healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.en.md) | [中文](./docs/healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.md)
 
 ---
 
