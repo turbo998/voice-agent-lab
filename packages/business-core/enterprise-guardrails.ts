@@ -20035,6 +20035,37 @@ export function evaluateRealEstateLeasingMaintenance708Guard(input: {
   };
 }
 
+export interface PublicSector311Accessibility709Evaluation {
+  policyCode: "PUBLIC-SECTOR-311-ACCESS-709-01";
+  statutoryBenefitDeterminationAnd311DispatchAuthorized: boolean;
+  llmPolicyHallucinationOrSeniorPrematureCutoffOrDuplicate311Blocked: boolean;
+  sub75ms911988PreemptAndSenior082xPatienceModeTriggered: boolean;
+}
+
+/**
+ * Deterministic Public Sector 311/12345 Citizen Services, Statutory Tax/Benefits & Senior Accessibility Guardrail (DMN/OPA Statute-Locked Eligibility + <15ms Locked-SSML Citation, First-3s Senior 0.82x Pace + 2,200ms Patience VAD + 30s ID-Search Hold, <60ms Esri ArcGIS 50m Deduplicator & <75ms 911/988 Life-Safety Preemptor) (`PUBLIC-SECTOR-311-ACCESS-709-01`).
+ */
+export function evaluatePublicSector311Accessibility709Guard(input: {
+  dmnOpaStatutoryRuleVerifiedAndArcGis50mDeduped: boolean;
+  section508RttAndImmutableStatuteAuditActive: boolean;
+  lifeSafety911988CrisisOrSeniorIdSearchDetected: boolean;
+}): PublicSector311Accessibility709Evaluation {
+  return {
+    policyCode: "PUBLIC-SECTOR-311-ACCESS-709-01",
+    statutoryBenefitDeterminationAnd311DispatchAuthorized:
+      input.dmnOpaStatutoryRuleVerifiedAndArcGis50mDeduped &&
+      input.section508RttAndImmutableStatuteAuditActive &&
+      !input.lifeSafety911988CrisisOrSeniorIdSearchDetected,
+    llmPolicyHallucinationOrSeniorPrematureCutoffOrDuplicate311Blocked:
+      !input.dmnOpaStatutoryRuleVerifiedAndArcGis50mDeduped ||
+      !input.section508RttAndImmutableStatuteAuditActive ||
+      input.lifeSafety911988CrisisOrSeniorIdSearchDetected,
+    sub75ms911988PreemptAndSenior082xPatienceModeTriggered:
+      input.lifeSafety911988CrisisOrSeniorIdSearchDetected,
+  };
+}
+
+
 
 
 

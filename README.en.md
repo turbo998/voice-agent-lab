@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 708 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 708 Guides](#-2-708-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 709 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 709 Guides](#-2-709-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 708 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 709 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (685 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (686 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -782,6 +782,7 @@ flowchart LR
 706. **Enterprise Real-Time Voice Agent Security, Acoustic Prompt-Injection Defense, Voice Deepfake Spoofing (`PAD`) & `OWASP Agentic` Red-Teaming Selection Guide (`<80ms` Sub-Band Phase `PAD` + `Azure Content Safety Prompt Shields` + `Zero-IDOR` Session-Bound `JWT` Tool Gate + `40ms` Ring-Buffer `<15ms` DLP Abort): Blocks `99.6%` of 3s Voice Clones/Replays, Eliminates Indirect CRM Ticket Poisoning & Cross-Customer `IDOR` (`0.00%` Leaks), Enforces `$50` Two-Phase `Draft-Commit` & Automated 500-Probe `PyRIT` Acoustic CI at Just `+14ms` Latency & `+$0.002/min`**: [EN](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.md)
 707. **Quick-Service Restaurant (`QSR`) Drive-Thru, Fine-Dining Reservation & Food-Delivery Exception Voice AI Selection Guide (`35°` Driver-Window Beamforming + `<5ms` POS `Menu-DAG` & Live `86-List` Solver + `FDA Top-9` Allergen `KDS` Gate): Lifts Drive-Thru Autonomous Containment to `94.6%` (`-28s` Lane Time & `+$1.42 [+14.8%]` Contextual Upsell), Cuts `82dB` Diesel/Backseat False Triggers from `21.8% → 1.1%`, Enforces Zero-Guess Allergen `KDS` Flagging & Bridges `<200ms` Crew Headsets (`+$9,400/store/mo` Net Gain)**: [EN](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.en.md) | [中文](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.md)
 708. **Real Estate Leasing, Multifamily Property Management & 24×7 Tenant Maintenance Voice Concierge Selection Guide (`<15ms` `Fair Housing Act [FHA]` Zero-Steering Gate + IDV-Gated `SmartRent` Self-Guided Tour Lock + `<70ms` Unit Shutoff-Valve Coaching): Captures `48.2%` Missed Leasing Leads to Lift Tour Conversion from `29.4% → 64.8%` (`-11.4` Vacancy Days), Achieves `0.00%` `HUD/FHA` Steering or `ESA` Pet-Fee Violations, Cuts Pipe-Burst Flood Damage by `-68.4%` (`2.5m` Valve Shutoff) & Eliminates `-81.2%` False 2:00 AM Tech Wake-Ups**: [EN](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.en.md) | [中文](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.md)
+709. **Public Sector `311 / 12345` Citizen Services, Tax/Benefits Eligibility & Senior-Accessible (`Section 508 / WCAG 2.2`) Voice Concierge Selection Guide (Statute-Locked `DMN/OPA` Engine + Senior `0.82x` Pace & `2,200ms` Patience VAD + `<60ms` `Esri ArcGIS` `50m` Deduplicator): Guarantees `0.00%` Statutory Policy Hallucination (`-82.6%` Form Rejections), Cuts Senior Call Abandonment from `52.4% → 4.1%`, Eliminates `-79.4%` Duplicate Storm/Pothole Work Orders & Bridges `<75ms` `911/988` Life-Safety Calls at `$0.24/call` (`-97.9%` vs. `$11.80` Bureau Cost)**: [EN](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md) | [中文](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md)
 
 ---
 

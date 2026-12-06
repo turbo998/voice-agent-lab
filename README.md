@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 708 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 708 篇选型指南](#-二708-篇企业级语音架构选型指南中英双语) |
+| **🧭 709 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 709 篇选型指南](#-二709-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、708 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、709 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（685 篇）
+### 3.3 高价值企业行业解决方案蓝图（686 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -782,6 +782,7 @@ flowchart LR
 706. **企业实时语音 Agent 安全防护、声纹深伪反欺诈（`Anti-Deepfake PAD`）与语音越狱红队测试（`Voice Red-Teaming / OWASP Agentic`）架构设计及选型指南：从“一句话套出系统底牌与克隆声音盗刷”到“<15ms 双轨输出门禁与工具权限最小化”（对齐 `OWASP Agentic Top 10`，通过边缘 `<80ms` 声学子带相位活体检测拦截 `99.6%` 克隆音与录音重放、`Azure Content Safety Prompt Shields` 双模阻断口头倍速越狱与 CRM 工单备注间接注入、工具层物理剥离 `customer_id` 改由 `JWT` 硬注入配 `$50` 两阶段审批彻底根治跨客户越权 `IDOR`、以及下行 `40ms` 环形缓冲配 `<15ms` 出口 DLP 熔断与 `PyRIT` 500 路声学红队 CI 门禁仅增加 `+14ms` 延迟与 `+$0.002/min`）方案**：[中文](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-security-prompt-injection-deepfake-red-teaming-selection-faq.en.md)
 707. **连锁餐饮得来速（`QSR Drive-Thru`）、餐厅订座（`OpenTable / 美团`）与外卖异常协调实时语音 AI 架构设计及选型指南：从“引擎轰鸣点错汉堡与过敏原漏报”到“94.6% 免人工点餐与后厨 KDS 秒级同步”（基于主驾车窗 `35°` 声锥降噪将 `82dB` 柴油引擎与后排杂音误加购从 `21.8%` 压至 `1.1%`、内存 `<5ms` `POS Menu-DAG` 与实时 `86-List` 沽清求解器实现 `94.6%` 免人工点餐与每车提速 `-28s`、气温与时段顺手加购提升 `+$1.42/单`、`FDA Top-9` 过敏原零猜测红牌直打后厨 `KDS`、以及 `<200ms` 店员无线耳麦保留购物车无缝接管创效 `+$9,400/店/月`）方案**：[中文](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.md) | [EN](./docs/food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.en.md)
 708. **商业地产、长租公寓招租看房（`Leasing Concierge`）与物业报修应急调度（`Yardi / RealPage / AppFolio`）实时语音 AI 架构设计及选型指南：从“半夜漏水无人接与丢失 48% 看房线索”到“Fair Housing 零歧视围栏与 25 秒工单派发”（全天候秒接下班与周末 `48.2%` 漏接线索并结合通话中 `<400ms` 驾照+活体核身签发 1 小时 `SmartRent` 自助看房码将看房率从 `29.4%` 提至 `64.8%` 缩短空置期 `-11.4 天`、`<15ms` `Fair Housing Act` 零引导歧视锁与服务犬/ESA 免押金实现 `100%` 钓鱼测试合规、以及凌晨爆管 `<70ms` 调出户型水阀图指导租客 `2.5m` 内关死总阀将泡水损失压降 `-68.4%` 并砍掉 `-81.2%` 半夜无效叫醒）方案**：[中文](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.md) | [EN](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.en.md)
+709. **政务热线（`12345 / 311 Citizen Services`）、社保税务办理与适老化无障碍（`WCAG / Section 508`）实时语音 AI 架构设计及选型指南：从“占线 40 分钟与政策口径乱答”到“零幻觉红头文件锁与方言长者慢速陪伴”（通过“自然语言收集变量 + `DMN / OPA` 红头文件确定性法规引擎裁决 + `<15ms` 锁定 `SSML` 播报发文字号”实现 `0.00%` 政策幻觉与 `-82.6%` 申办退件率、首 3 秒适老化方言识别自动切入 `0.82x` 慢语速与 `2,200ms` 耐心等待窗将长者放弃率从 `52.4%` 压至 `4.1%`、`<60ms` `ArcGIS` 50 米空间并单砍掉 `-79.4%` 重复工单、以及 `<75ms` `110/120/911/988` 生命危急零秒抢占桥接将单通财政成本从 `$11.80` 压至 `$0.24`）方案**：[中文](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md) | [EN](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md)
 
 ---
 
