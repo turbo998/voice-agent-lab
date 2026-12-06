@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 682 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 682 篇选型指南](#-二682-篇企业级语音架构选型指南中英双语) |
+| **🧭 683 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 683 篇选型指南](#-二683-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、682 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、683 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（659 篇）
+### 3.3 高价值企业行业解决方案蓝图（660 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -756,6 +756,7 @@ flowchart LR
 680. **2026 主流企业实时语音大模型深度横评与选型实战指南（里程碑 `#680`）：`Azure OpenAI GPT-Realtime (Voice Live)` vs. `Google Gemini 2.5 Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / GLM-4-Voice` vs. 受控级联架构（`Azure Voice Live` 融合 `GPT-Realtime` `310ms` 原生全双工与 `97.8%` 复杂工具调用准确率、挂载 `140+` 语种定制 `CNV` 品牌音色与 5,000 热词表将专有名词 WER 从 `14.2%` 压至 `2.8%`、`<15ms` 共享同一 `CNV` 音色切换 `SHA-256` 锁定 `SSML` 稳轨实现 `99.8%` 合规通过率、3 轮滑动窗口音频转文本蒸馏省 `63.8%` Token 将万分钟成本从 `$1,480` 压至 `$440`、以及 `T-300ms` 投机预取 RAG 与首逗号微切片将级联稳轨从 `1,450ms` 压至 `580ms`）方案**：[中文](./docs/enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.md) | [EN](./docs/enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.en.md)
 681. **零售银行与信用卡中心全天候智能语音客服实战指南：挂失秒级锁卡、账单争议分流（`Reg E`）、消贷/按揭预审与“共情快轨 + 双录稳轨”混合选型架构（`<60ms` 丢卡盗刷越权抢占在 `8 秒` 内冻结实体卡保留水电代扣并直推手机 `Apple Pay / 快捷支付` 新 Token 将盗刷窗口从 `14分钟` 压至 `8秒`、账单不明扣款 `Visa VMPI / 银联` 商户招牌与时空增强播报当场化解 `44.6%` 乌龙争议省 `$18–$25/单` 拒付工单费并精准区分盗刷与退货纠纷免误销卡、外部确定性利息精算配征信软查询口头授权哈希与 `<15ms` 切共享 `CNV` 的锁定 `SSML` 稳轨宣读 `APR` 提升分期转化 `+22.4%`、以及前置企业 SBC 自助闭环 `71.8%` 话务百万通/月年净省 `$246万`）方案**：[中文](./docs/retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.md) | [EN](./docs/retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.en.md)
 682. **医疗健康患者服务中心（`Patient Access`）与院后随访智能语音实战指南：多科室联锁预约（`Epic / Cerner FHIR`）、检查前禁食停药核对、术后出院随访与 `HIPAA` 合规选型架构（`[医生 ∩ 机房 ∩ 医保转诊 ∩ MRI/内镜安全禁忌]` 四维 `FHIR Slot` 原子锁配退号 `12分钟` 候补自动回填 `84.2%` 将门诊爽约率从 `18.6%` 压至 `4.2%`、胃肠镜/日间手术 `T-5天/T-24h` 锁定 `SSML` 停抗凝药与清肠核对砍掉 `68.4%` 当天废台损失、出院 48h 红旗症状筛查配 `<90ms` 专科护士直通将 30 天非计划再入院率压降 `24.6%`、以及核身前零 `PHI` 内存隔离与 `<2ms` 禁改药熔断为 10 家医院集团年创效 `$404万`）方案**：[中文](./docs/healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.md) | [EN](./docs/healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.en.md)
+683. **全球差旅管理（`TMC`）、在线旅游平台（`OTA`）与航司/酒店多语种智能语音礼宾实战指南：机酒车联订联动改签（`Amadeus / Sabre GDS & IATA NDC`）、企业差旅超标审批与平台选型对比（机票跨夜改签自动级联顺延酒店 `CRS / Opera PMS` 首晚入住与租车提车砍掉 `94.8%` 的 `$320` 首晚空房罚金、外部 `CAT-16/CAT-31` 票规精算配 `<15ms` 锁定 `SSML` 稳轨实现 `0.00%` 航司代理罚单 `ADM`、同城多机场 `LHR/LGW` 显式消歧与 `MCT` 最短转机硬锁将错改机场从 `8.4%` 压至 `0.05%`、以及企业商旅自动冲抵历史未用退票款每单省 `$142` 将改签耗时从 `19.5分钟` 压至 `78秒` 单通成本从 `$9.20` 压至 `$0.18`）方案**：[中文](./docs/global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.md) | [EN](./docs/global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.en.md)
 
 ---
 

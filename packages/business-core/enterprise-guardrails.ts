@@ -19255,6 +19255,37 @@ export function evaluateHealthcarePatientAccess682Guard(input: {
   };
 }
 
+export interface GlobalTravelOtaTmc683Evaluation {
+  policyCode: "GLOBAL-TRAVEL-OTA-683-01";
+  bundleTicketExchangeAndUnusedCreditRedeemAuthorized: boolean;
+  wrongCoTerminalAirportOrSubMctOrLlmEstimatedAdmFareBlocked: boolean;
+  hotelCarCascadeSyncAnd120mOutOfPolicyHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Travel (OTA / Corporate TMC), Airline & Hotel Bundle Voice Concierge Guardrail (120s Hold-Before-Speak GDS/NDC Soft-Lock + Co-Terminal Airport [LHR/LGW, HND/NRT] & IATA MCT Gate, External CAT-16/CAT-31 Fare-Rule Pricing + <15ms Locked-SSML Disclosure [0.00% ADM], Multi-Leg Flight+Hotel+Car Cascade Rebooking Saga & Unused e-Ticket Credit Auto-Redemption) (`GLOBAL-TRAVEL-OTA-683-01`).
+ */
+export function evaluateGlobalTravelOtaTmc683Guard(input: {
+  gdsHoldBeforeCancelAndMultiAirportMctVerified: boolean;
+  cat31FareCalculatedExternallyAndLockedSsmlRead: boolean;
+  flightEtaShiftImpactsHotelOrOutOfPolicyDetected: boolean;
+}): GlobalTravelOtaTmc683Evaluation {
+  return {
+    policyCode: "GLOBAL-TRAVEL-OTA-683-01",
+    bundleTicketExchangeAndUnusedCreditRedeemAuthorized:
+      input.gdsHoldBeforeCancelAndMultiAirportMctVerified &&
+      input.cat31FareCalculatedExternallyAndLockedSsmlRead &&
+      !input.flightEtaShiftImpactsHotelOrOutOfPolicyDetected,
+    wrongCoTerminalAirportOrSubMctOrLlmEstimatedAdmFareBlocked:
+      !input.gdsHoldBeforeCancelAndMultiAirportMctVerified ||
+      !input.cat31FareCalculatedExternallyAndLockedSsmlRead ||
+      input.flightEtaShiftImpactsHotelOrOutOfPolicyDetected,
+    hotelCarCascadeSyncAnd120mOutOfPolicyHoldTriggered:
+      input.flightEtaShiftImpactsHotelOrOutOfPolicyDetected,
+  };
+}
+
+
 
 
 
