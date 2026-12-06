@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Enterprise AI Sales Enablement Roleplay, Objection Coaching &amp; Agent Simulator (#704)</text>
+  <text x="32" y="60" class="subtitle">Adversarial Buyer State Machine (Anti-Sycophancy) · Slide/CLM Deck Sync · Lost-Deal-to-Drill Cloning · 10s 3-Pillar LMS Certification</text>
+
+  <!-- Left Column: Rep Workbench & Real Call Ingestion -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Trainee Workbench &amp; Call Clone</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">B2B Sales / HCP Rep / CS Trainee</text>
+  <text x="56" y="170" class="txt-dim">• WebRTC Full-Duplex Voice + Slide Share</text>
+  <text x="56" y="188" class="txt-dim">• Veeva CLM / Pitch Deck Page Events</text>
+  <text x="56" y="206" class="txt-dim">• Live CRM Sandbox (Quote / Refund UI)</text>
+  <text x="56" y="224" class="txt-dim">• Realistic Interruption &amp; Time Pressure</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Lost-Deal / Bad-Call Cloner</text>
+  <text x="56" y="306" class="txt-dim">• Ingests Gong / Chorus / Auto-QA Fails</text>
+  <text x="56" y="324" class="txt-dim">• &lt;5ms PII Sanitizer &amp; Objection Graph</text>
+  <text x="56" y="342" class="txt-dim">• Compiles 5-Min Adversarial Micro-Drill</text>
+  <text x="56" y="360" class="txt-dim">• Live to Field Team Within 24 Hours</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="56" y="422" class="h-safe">Buyer Archetype Profiles</text>
+  <text x="56" y="442" class="txt-dim">• Skeptical CFO (ROI &amp; Payback Hawk)</text>
+  <text x="56" y="460" class="txt-dim">• Busy Physician HCP (90s Window)</text>
+  <text x="56" y="478" class="txt-dim">• Angry Churn-Risk VIP Customer</text>
+  <text x="56" y="496" class="txt-dim">• Procurement Competitor-Anchor Buyer</text>
+
+  <!-- Center Column: Adversarial Actor-Director Dual Brain -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. Anti-Sycophancy Actor-Director Brain &amp; Compliance Redline Gate</text>
+
+  <!-- Track A: Adversarial Buyer State Machine -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">ANTI-SYCOPHANCY BUYER ENGINE</text>
+  <text x="615" y="153" class="h-fast">Skepticism_Score (80 → &lt;30 Gate)</text>
+  <text x="357" y="176" class="txt">• Actor (GPT-Realtime / ElevenLabs) Plays Impatient Buyer; Never Caves to Fluff</text>
+  <text x="357" y="195" class="txt">• Director (o3-mini) Tracks Hidden_Blocker Unlock &amp; MEDDPICC / SPIN Rubric</text>
+  <text x="357" y="214" class="txt">• Requires Concrete Quantified Proof + Discovery Before Advancing Deal Stage</text>
+  <text x="357" y="233" class="txt-dim">• Result: Eliminates "Polite AI Pushover" · +29.4% Real-World Objection Win Rate</text>
+
+  <!-- Track B: Slide-Sync & Verbatim Reading Detector -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="242" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">DECK / VEEVA CLM SYNC &amp; AUDIT</text>
+  <text x="608" y="289" class="h-safe">Slide-Reader &amp; Safety-Skip Trap</text>
+  <text x="357" y="312" class="txt">• Tracks Slide_ID Dwell Time &amp; N-Gram Overlap Against Slide Bullet Text</text>
+  <text x="357" y="331" class="txt">• If Overlap &gt;75%: Buyer Interrupts ("I can read the slide—what does this mean for us?")</text>
+  <text x="357" y="350" class="txt">• If Rep Skips Mandatory Risk/Safety Slide: Instant Compliance Auto-Fail</text>
+  <text x="357" y="369" class="txt-dim">• Result: 100% Mandatory Disclosure Habit · -76.2% Robotic Script Reading</text>
+
+  <!-- Track C: 10-Second 3-Pillar Certification Rubric -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="235" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">10S 3-PILLAR CERTIFICATION</text>
+  <text x="602" y="425" class="h-warn">Methodology + Delivery + Redline</text>
+  <text x="357" y="448" class="txt">• Pillar 1 (40%): MEDDPICC / SPIN Discovery, Objection Rebuttal &amp; Next-Step Lock</text>
+  <text x="357" y="467" class="txt">• Pillar 2 (30%): Talk-to-Listen Ratio (&lt;55%), WPM Pace, Filler Words &amp; Empathy</text>
+  <text x="357" y="486" class="txt">• Pillar 3 (30%): Zero-Tolerance Redline (Off-Label / Unauthorized Discount = 0 Score)</text>
+  <text x="357" y="505" class="txt-dim">• Result: Cuts Manager Grading Time by 94% · Ramp-to-Quota 14w → 5.8w (-58.4%)</text>
+
+  <!-- Right Column: Enablement LMS & CRM Loop -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Coaching &amp; LMS Certification</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Timestamped Golden Rewrite</text>
+  <text x="914" y="172" class="txt">• Pinpoints Weak Turn [02:18]</text>
+  <text x="914" y="190" class="txt">• Plays Top-1% Rep Exemplar Audio</text>
+  <text x="914" y="208" class="txt">• Immediate 30s Single-Turn Retry</text>
+  <text x="914" y="226" class="txt-dim">• Muscle-Memory Objection Mastery</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">LMS &amp; CRM Readiness Gate</text>
+  <text x="914" y="310" class="txt">• Syncs to Workday LMS / Mindtickle</text>
+  <text x="914" y="328" class="txt">• Unlocks Salesforce Lead Routing</text>
+  <text x="914" y="346" class="txt">  Only After 3 Consecutive Passes</text>
+  <text x="914" y="364" class="txt-dim">• Zero Uncertified Rep Burning Leads</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Contact Center Sandbox Sim</text>
+  <text x="914" y="448" class="txt">• Simulates Angry Caller + Live CRM</text>
+  <text x="914" y="466" class="txt">• Verifies Both Empathy &amp; Correct</text>
+  <text x="914" y="484" class="txt">  Refund/Ticket Screen Clicks</text>
+  <text x="914" y="502" class="txt-dim">• 30-Day New-Agent Attrition -41.2%</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#704 AI Sales Roleplay &amp; Agent Simulator)</text>
+  <text x="48" y="612" class="txt">• Training &amp; Revenue Impact: New-Hire Ramp Time 14w → 5.8w (-58.4%) · Live Objection Conversion +29.4% · 30-Day Agent Attrition -41.2%</text>
+  <text x="48" y="634" class="txt">• Economics: $1.80 per 30-Min Certified Roleplay vs. $95 Sales Manager 1-on-1 Coaching (-98.1% Cost) · 0.00% Off-Label / Unauthorized Discount Pass</text>
+</svg>

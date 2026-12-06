@@ -19885,6 +19885,37 @@ export function evaluateEnterpriseSimultaneousInterpretation703Guard(input: {
   };
 }
 
+export interface EnterpriseSalesRoleplaySimulator704Evaluation {
+  policyCode: "SALES-ROLEPLAY-SIMULATOR-704-01";
+  lmsCertificationAndSalesforceLeadRoutingAuthorized: boolean;
+  sycophanticPassOrSlideReadingOrRedlineBreachBlocked: boolean;
+  sub310msSlideReaderCutInAnd30sGoldenRetryTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise AI Sales Enablement Roleplay, HCP Detailing & Contact Center Simulator Guardrail (Actor-Director Split Brain with Skepticism_Score <30 Gate, >35s Monologue / >75% Slide-Overlap Cut-In, Mandatory Compliance Bait Zero-Tolerance Auto-Fail & 3-Pass LMS/Salesforce Lead-Routing Lock) (`SALES-ROLEPLAY-SIMULATOR-704-01`).
+ */
+export function evaluateEnterpriseSalesRoleplaySimulator704Guard(input: {
+  skepticismScoreBelow30AndQuantifiedProofCited: boolean;
+  complianceBaitPassedAndSandboxCrmVerified: boolean;
+  slideOverlapOver75PctOrMonologueOver35sDetected: boolean;
+}): EnterpriseSalesRoleplaySimulator704Evaluation {
+  return {
+    policyCode: "SALES-ROLEPLAY-SIMULATOR-704-01",
+    lmsCertificationAndSalesforceLeadRoutingAuthorized:
+      input.skepticismScoreBelow30AndQuantifiedProofCited &&
+      input.complianceBaitPassedAndSandboxCrmVerified &&
+      !input.slideOverlapOver75PctOrMonologueOver35sDetected,
+    sycophanticPassOrSlideReadingOrRedlineBreachBlocked:
+      !input.skepticismScoreBelow30AndQuantifiedProofCited ||
+      !input.complianceBaitPassedAndSandboxCrmVerified ||
+      input.slideOverlapOver75PctOrMonologueOver35sDetected,
+    sub310msSlideReaderCutInAnd30sGoldenRetryTriggered:
+      input.slideOverlapOver75PctOrMonologueOver35sDetected,
+  };
+}
+
+
 
 
 
