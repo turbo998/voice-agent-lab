@@ -19465,6 +19465,37 @@ export function evaluateWealthManagementDualWhisper689Guard(input: {
   };
 }
 
+export interface EnterpriseItHelpdeskServiceNow690Evaluation {
+  policyCode: "ITSM-SERVICENOW-INTUNE-690-01";
+  intune55sAutoHealAndSoftwareProvisionAuthorized: boolean;
+  voiceAloneMfaResetOrSpoken48DigitBitlockerOrDuplicateP1Blocked: boolean;
+  sub50msP1OutageBroadcastAndSentinelSoarContainmentTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise IT Helpdesk (ServiceNow / Intune) & Security Voice Copilot Guardrail (Milestone #690: <90ms Ring-Window Intune/Jamf/Nexthink Telemetry Prefetch + 55s Remote Auto-Remediation, 12s ServiceNow P1 Major-Incident Outage Storm Shield, Anti-Scattered-Spider Zero Voice-Alone MFA/TAP Reset Lock & Out-of-Band 8x6-Digit BitLocker Recovery Key Card Push) (`ITSM-SERVICENOW-INTUNE-690-01`).
+ */
+export function evaluateEnterpriseItHelpdeskServiceNow690Guard(input: {
+  intuneTelemetryPrefetchedAndZeroVoiceMfaResetLocked: boolean;
+  bitlockerKeyPushedOutOfBandAndSoftwareAclVerified: boolean;
+  p1MajorIncidentStormOrPhishingContainmentDetected: boolean;
+}): EnterpriseItHelpdeskServiceNow690Evaluation {
+  return {
+    policyCode: "ITSM-SERVICENOW-INTUNE-690-01",
+    intune55sAutoHealAndSoftwareProvisionAuthorized:
+      input.intuneTelemetryPrefetchedAndZeroVoiceMfaResetLocked &&
+      input.bitlockerKeyPushedOutOfBandAndSoftwareAclVerified &&
+      !input.p1MajorIncidentStormOrPhishingContainmentDetected,
+    voiceAloneMfaResetOrSpoken48DigitBitlockerOrDuplicateP1Blocked:
+      !input.intuneTelemetryPrefetchedAndZeroVoiceMfaResetLocked ||
+      !input.bitlockerKeyPushedOutOfBandAndSoftwareAclVerified ||
+      input.p1MajorIncidentStormOrPhishingContainmentDetected,
+    sub50msP1OutageBroadcastAndSentinelSoarContainmentTriggered:
+      input.p1MajorIncidentStormOrPhishingContainmentDetected,
+  };
+}
+
+
 
 
 
