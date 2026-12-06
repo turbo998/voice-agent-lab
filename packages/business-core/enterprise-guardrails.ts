@@ -19855,6 +19855,37 @@ export function evaluateEnterpriseVoiceAvatarLivestream702Guard(input: {
   };
 }
 
+export interface EnterpriseSimultaneousInterpretation703Evaluation {
+  policyCode: "MULTILINGUAL-INTERP-COPILOT-703-01";
+  waitKSimultaneousStreamAndJiraTaskCommitAuthorized: boolean;
+  uncitedTaskOrUnverifiedNumericUnitOrShadowBotBlocked: boolean;
+  numericAstHighlightAndTeamsOwnerApprovalCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Enterprise Multilingual Simultaneous Interpretation & Meeting Action Copilot Guardrail (1.4s Wait-k Streaming + Personal Voice Consent_ID Gate, T-5m Slide Deck Glossary Prefetch + DNT Lock, <5ms Wan/Million Numeric AST Verifier & [mm:ss] Audio-Cited 1-Tap Owner Approval Before Jira/CRM Commit) (`MULTILINGUAL-INTERP-COPILOT-703-01`).
+ */
+export function evaluateEnterpriseSimultaneousInterpretation703Guard(input: {
+  slideGlossaryPrefetchedAndTenantZdrVerified: boolean;
+  diarizedAudioTimestampAndOwnerApprovalPresent: boolean;
+  crossLanguageNumericMagnitudeOrCommitmentDetected: boolean;
+}): EnterpriseSimultaneousInterpretation703Evaluation {
+  return {
+    policyCode: "MULTILINGUAL-INTERP-COPILOT-703-01",
+    waitKSimultaneousStreamAndJiraTaskCommitAuthorized:
+      input.slideGlossaryPrefetchedAndTenantZdrVerified &&
+      input.diarizedAudioTimestampAndOwnerApprovalPresent &&
+      !input.crossLanguageNumericMagnitudeOrCommitmentDetected,
+    uncitedTaskOrUnverifiedNumericUnitOrShadowBotBlocked:
+      !input.slideGlossaryPrefetchedAndTenantZdrVerified ||
+      !input.diarizedAudioTimestampAndOwnerApprovalPresent ||
+      input.crossLanguageNumericMagnitudeOrCommitmentDetected,
+    numericAstHighlightAndTeamsOwnerApprovalCardTriggered:
+      input.crossLanguageNumericMagnitudeOrCommitmentDetected,
+  };
+}
+
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 702 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 702 Guides](#-2-702-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 703 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 703 Guides](#-2-703-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 702 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 703 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (679 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (680 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -776,6 +776,7 @@ flowchart LR
 700. **Enterprise Real-Time Voice & Multimodal AI Solution Architect Bible (Historic Milestone `#700`: 12 Core Industry Scenarios + 5-Layer Reference Architecture + 2026 Model/Platform/Hosting Selection Dictionary): Synthesizes 12 Enterprise Vertical Playbooks (`$2.46M–$6.85M/Yr` Net Value), the 5-Layer Standard Architecture (`75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track + 3-Turn Audio Compaction `-63.8%` Burn + In-Call `<400ms` Card Co-Pilot + `KEDA 3600s` Zero-Drop Drain + Stereo `Fast STT` Night-`PTU` `$0` 100% Auto-QA) & the `50k / 150k / 300k-Min/Mo` FinOps Break-Evens**: [EN](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.en.md) | [中文](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.md)
 701. **Enterprise Voice AI Presales ROI Calculator, Concurrency (`Erlang-C + PTU`) Sizing & 2-Week PoC Playbook (`Peak_Channels = Monthly_Mins / 2,640` Formula + `P65 PTU` Allocation + 15-Min 4-Act Live CXO Demo): Sizes `3.2x` Busy-Hour Concurrency & `KEDA` Worker Pods, Cuts Inference Cost by `-73.6%` (`$0.039/min`) via `P65 PTU` + `<5ms` `PayGo` Spillover + Night Auto-QA, Ships Live Interactive Sizer (`site/index.html#enterpriseRoiSizerCard`) & Lifts PoC Win Rate to `86.4%` (`~2.9-Month` Payback)**: [EN](./docs/enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.en.md) | [中文](./docs/enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.md)
 702. **Enterprise Real-Time Voice + Digital Human Avatar, Retail/Showroom Kiosk & E-Commerce Livestream Concierge Selection Guide (`Azure AI Speech Avatar` vs. `HeyGen / Tavus` vs. Client-Side `55D ARKit Viseme` Streaming): Establishes the `15,000-Min/Mo` GPU Break-Even (`-71.9%` Cost & `-99.3%` Bandwidth via `<4kbps` Visemes), Single-`WebRTC` `±18ms` Lip-Sync & `<50ms` Barge-In Jaw-Close Flush, `<10ms` Edge Active-Speaker Gaze Lock (`42.8% → 0.3%` Passerby Hijack) & `P0/P1/P2` Livestream Scheduler (`+31.8%` GMV Conversion)**: [EN](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.en.md) | [中文](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.md)
+703. **Global Enterprise Real-Time Multilingual Simultaneous Interpretation, Executive Townhall & Meeting Action-Item Copilot Selection Guide (`Azure AI Speech Live Interpreter + Personal Voice` vs. `GPT-Realtime S2S` vs. Cascaded): Cuts `SOV↔SVO` Ear-Voice Span from `5.8s → 1.4s` (`Wait-k` Streaming) with Speaker Timbre Preservation, `T-5m` PPT Deck Glossary Prefetch (`41.2% → 0.8%` Jargon Error), `0.00%` `Wan/Million` Numeric AST Drift & `10s` Post-Call `[mm:ss]` Audio-Cited `Teams / Jira` Action Cards (`-95.7%` TCO)**: [EN](./docs/enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.en.md) | [中文](./docs/enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.md)
 
 ---
 

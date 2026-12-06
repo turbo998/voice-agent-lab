@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **702 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **703 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (702 Bilingual Guides)
+## 3. Solution Architect Selection Guides (703 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (679 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (680 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -746,3 +746,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 700. **Enterprise Real-Time Voice & Multimodal AI Solution Architect Bible (Historic Milestone `#700`: 12 Core Industry Scenarios + 5-Layer Reference Architecture + 2026 Model/Platform/Hosting Selection Dictionary): Synthesizes 12 Enterprise Vertical Playbooks (`$2.46M–$6.85M/Yr` Net Value), the 5-Layer Standard Architecture (`75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track + 3-Turn Audio Compaction `-63.8%` Burn + In-Call `<400ms` Card Co-Pilot + `KEDA 3600s` Zero-Drop Drain + Stereo `Fast STT` Night-`PTU` `$0` 100% Auto-QA) & the `50k / 150k / 300k-Min/Mo` FinOps Break-Evens**: [EN](./enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.en.md) | [中文](./enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.md)
 701. **Enterprise Voice AI Presales ROI Calculator, Concurrency (`Erlang-C + PTU`) Sizing & 2-Week PoC Playbook (`Peak_Channels = Monthly_Mins / 2,640` Formula + `P65 PTU` Allocation + 15-Min 4-Act Live CXO Demo): Sizes `3.2x` Busy-Hour Concurrency & `KEDA` Worker Pods, Cuts Inference Cost by `-73.6%` (`$0.039/min`) via `P65 PTU` + `<5ms` `PayGo` Spillover + Night Auto-QA, Ships Live Interactive Sizer (`site/index.html#enterpriseRoiSizerCard`) & Lifts PoC Win Rate to `86.4%` (`~2.9-Month` Payback)**: [EN](./enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.en.md) | [中文](./enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.md)
 702. **Enterprise Real-Time Voice + Digital Human Avatar, Retail/Showroom Kiosk & E-Commerce Livestream Concierge Selection Guide (`Azure AI Speech Avatar` vs. `HeyGen / Tavus` vs. Client-Side `55D ARKit Viseme` Streaming): Establishes the `15,000-Min/Mo` GPU Break-Even (`-71.9%` Cost & `-99.3%` Bandwidth via `<4kbps` Visemes), Single-`WebRTC` `±18ms` Lip-Sync & `<50ms` Barge-In Jaw-Close Flush, `<10ms` Edge Active-Speaker Gaze Lock (`42.8% → 0.3%` Passerby Hijack) & `P0/P1/P2` Livestream Scheduler (`+31.8%` GMV Conversion)**: [EN](./enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.en.md) | [中文](./enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.md)
+703. **Global Enterprise Real-Time Multilingual Simultaneous Interpretation, Executive Townhall & Meeting Action-Item Copilot Selection Guide (`Azure AI Speech Live Interpreter + Personal Voice` vs. `GPT-Realtime S2S` vs. Cascaded): Cuts `SOV↔SVO` Ear-Voice Span from `5.8s → 1.4s` (`Wait-k` Streaming) with Speaker Timbre Preservation, `T-5m` PPT Deck Glossary Prefetch (`41.2% → 0.8%` Jargon Error), `0.00%` `Wan/Million` Numeric AST Drift & `10s` Post-Call `[mm:ss]` Audio-Cited `Teams / Jira` Action Cards (`-95.7%` TCO)**: [EN](./enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.en.md) | [中文](./enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.md)
