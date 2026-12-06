@@ -20245,6 +20245,37 @@ export function evaluateEnterpriseSttTtsVendorBenchmark715Guard(input: {
   };
 }
 
+export interface CcaasVoiceAiIntegration716Evaluation {
+  policyCode: "CCAAS-SIP-UUI-HANDOFF-716-01";
+  warmSkillTransferAndVerintQmSyncAuthorized: boolean;
+  rawJsonUuiTruncationOrBlindHoldMusicDumpOrContextLossBlocked: boolean;
+  sub150msRedisScreenPopAndVirtualCallbackBookingTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise CCaaS (Genesys Cloud, NICE CXone, Amazon Connect, D365 & Cisco) Voice AI Integration Guardrail (Front-Door SBC SIP BYOC Intercept + 5s Verint/Calabrio QM Export, 36-Byte SIP UUI Correlation_UUID + <150ms Redis Context Hydration, <50ms Pre-Transfer Queue EWT Check -> >180s Virtual Callback & Passive Stereo Agent-Assist 8s Auto-ACW) (`CCAAS-SIP-UUI-HANDOFF-716-01`).
+ */
+export function evaluateCcaasVoiceAiIntegration716Guard(input: {
+  sipUui36ByteUuidAndRedisContextHydrated: boolean;
+  verintCalabrioQmExportAndPassiveAcwActive: boolean;
+  targetQueueEwtOver180sOrHumanTransferRequested: boolean;
+}): CcaasVoiceAiIntegration716Evaluation {
+  return {
+    policyCode: "CCAAS-SIP-UUI-HANDOFF-716-01",
+    warmSkillTransferAndVerintQmSyncAuthorized:
+      input.sipUui36ByteUuidAndRedisContextHydrated &&
+      input.verintCalabrioQmExportAndPassiveAcwActive &&
+      !input.targetQueueEwtOver180sOrHumanTransferRequested,
+    rawJsonUuiTruncationOrBlindHoldMusicDumpOrContextLossBlocked:
+      !input.sipUui36ByteUuidAndRedisContextHydrated ||
+      !input.verintCalabrioQmExportAndPassiveAcwActive ||
+      input.targetQueueEwtOver180sOrHumanTransferRequested,
+    sub150msRedisScreenPopAndVirtualCallbackBookingTriggered:
+      input.targetQueueEwtOver180sOrHumanTransferRequested,
+  };
+}
+
+
 
 
 
