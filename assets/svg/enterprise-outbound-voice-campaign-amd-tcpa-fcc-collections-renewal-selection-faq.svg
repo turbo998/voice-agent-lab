@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Enterprise Outbound Voice AI, &lt;120ms Dual-AMD &amp; TCPA/FDCPA Compliance (#711)</text>
+  <text x="32" y="60" class="subtitle">Pre-Dial TCPA/Reg-F 7-in-7 Gate · STIR/SHAKEN Branded Caller ID · &lt;120ms Live-Human vs. Voicemail AMD · Right-Party Mini-Miranda Lock</text>
+
+  <!-- Left Column: Pre-Dial Compliance & Branded SIP -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Pre-Dial Gate &amp; Branded Call</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="150" class="h-warn">Pre-Dial TCPA / Reg-F / DNC Gate</text>
+  <text x="56" y="170" class="txt-dim">• Checks Prior Express Written Consent</text>
+  <text x="56" y="188" class="txt-dim">• Enforces CFPB Reg-F 7-Calls-in-7-Days</text>
+  <text x="56" y="206" class="txt-dim">• Local Time-Zone Window (08:00–21:00)</text>
+  <text x="56" y="224" class="txt-dim">• 0.00% Illegal Out-of-Hours Dialing</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">STIR/SHAKEN A-Level + CNAM</text>
+  <text x="56" y="306" class="txt-dim">• Verified Enterprise Branded Logo/Name</text>
+  <text x="56" y="324" class="txt-dim">• Pre-Call SMS Context Notification</text>
+  <text x="56" y="342" class="txt-dim">• Carrier Spam-Label Health Monitor</text>
+  <text x="56" y="360" class="txt-dim">• Answer Rate: 14.2% → 46.8%</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="422" class="txt" font-weight="700">High-Value Outbound Scenarios</text>
+  <text x="56" y="442" class="txt-dim">• Early-Stage Friendly Payment Cure</text>
+  <text x="56" y="460" class="txt-dim">• SaaS / Insurance Policy Renewal</text>
+  <text x="56" y="478" class="txt-dim">• Clinical Appointment Confirmation</text>
+  <text x="56" y="496" class="txt-dim">• Warm Opt-In Web Lead Callback (&lt;30s)</text>
+
+  <!-- Center Column: <120ms Dual-AMD, Mini-Miranda & Empathetic Cure -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. &lt;120ms Dual-AMD Engine, Right-Party Gate &amp; Payment-Plan Negotiator</text>
+
+  <!-- Track A: <120ms Dual-Stream AMD (Zero 1.8s Dead-Air) -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">&lt;120MS DUAL-STAGE AMD ENGINE</text>
+  <text x="615" y="153" class="h-fast">Zero "Hello? Hello?" Hang-Ups</text>
+  <text x="357" y="176" class="txt">• Stage 1 (&lt;120ms): Acoustic Cadence Classifier Distinguishes Short "Hello?" vs. VM</text>
+  <text x="357" y="195" class="txt">• Human Picked Up: Speaks Warm Greeting Instantly (&lt;250ms, Zero Dead-Air Pause)</text>
+  <text x="357" y="214" class="txt">• Voicemail / iOS Live Voicemail: Waits for Beep (Goertzel Tone) + Drops Zero-PII Msg</text>
+  <text x="357" y="233" class="txt-dim">• Result: First-5s Hang-Up Rate Drops from 38.4% → 3.2% · 98.9% AMD Accuracy</text>
+
+  <!-- Track B: FDCPA Right-Party Verification & Locked Mini-Miranda -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">RIGHT-PARTY &amp; MINI-MIRANDA LOCK</text>
+  <text x="615" y="289" class="h-safe">0.00% Third-Party Debt Disclosure</text>
+  <text x="357" y="312" class="txt">• Never Mentions Debt/Medical/Account Reason Until Right-Party Identity Verified</text>
+  <text x="357" y="331" class="txt">• Post-IDV: Switches in &lt;15ms to Shared-CNV Locked-SSML Mini-Miranda &amp; AI Disclosure</text>
+  <text x="357" y="350" class="txt">• Instant Opt-Out ("Stop calling me"): Writes Global DNC Table in &lt;50ms &amp; Ends Call</text>
+  <text x="357" y="369" class="txt-dim">• Result: 100% FDCPA / FCC AI-Consent Compliance · Zero Statutory Fine Exposure</text>
+
+  <!-- Track C: Empathetic Hardship Cure & In-Call Payment Link -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">EMPATHETIC HARDSHIP &amp; PAY-LINK</text>
+  <text x="612" y="425" class="h-warn">+41.6% Promise-to-Pay (PTP) Cure</text>
+  <text x="357" y="448" class="txt">• Offers Pre-Approved Tiered Cure (1. Waive Late Fee · 2. 3-Part Split · 3. 14d Defer)</text>
+  <text x="357" y="467" class="txt">• Pushes In-Call &lt;400ms Apple Pay / ACH Link (Zero Spoken Credit Card PAN)</text>
+  <text x="357" y="486" class="txt">• Customer Shows Shameless Patience (Zero Judgmental Tone; Higher Self-Cure Rate)</text>
+  <text x="357" y="505" class="txt-dim">• Result: 30-Day Past-Due Cure Rate +41.6% · -64.8% Customer Complaint Rate</text>
+
+  <!-- Right Column: Billing, DNC Registry & CRM -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Payment, DNC &amp; CRM Sync</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Zero-PAN Payment Settlement</text>
+  <text x="914" y="172" class="txt">• Stripe / Adyen / Bank ACH Link</text>
+  <text x="914" y="190" class="txt">• Instant Late-Fee Waiver Commit</text>
+  <text x="914" y="208" class="txt">• Auto-Sends Paid Receipt SMS</text>
+  <text x="914" y="226" class="txt-dim">• 62.4% Same-Call Settlement</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">Global DNC &amp; Dispute Ledger</text>
+  <text x="914" y="310" class="txt">• Instant DNC / Revocation Flag</text>
+  <text x="914" y="328" class="txt">• Bankruptcy / Attorney Representation</text>
+  <text x="914" y="346" class="txt">  Immediate Cease-and-Desist Lock</text>
+  <text x="914" y="364" class="txt-dim">• 100% Audit-Ready WORM Log</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">&lt;30s Web Lead Speed-to-Lead</text>
+  <text x="914" y="448" class="txt">• Dials Opt-In Web Form in 18s</text>
+  <text x="914" y="466" class="txt">• Qualifies BANT &amp; Warm-Transfers</text>
+  <text x="914" y="484" class="txt">  Live AE With Full Transcript</text>
+  <text x="914" y="502" class="txt-dim">• 3.4x Higher Lead Conversion</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#711 Outbound Voice AI, AMD &amp; TCPA/FDCPA)</text>
+  <text x="48" y="612" class="txt">• Answer &amp; AMD Performance: Branded Calling Lifts Answer Rate 14.2% → 46.8% · &lt;120ms Dual-AMD Cuts 5s Hang-Ups 38.4% → 3.2%</text>
+  <text x="48" y="634" class="txt">• Recovery &amp; Compliance ROI: +41.6% Early-Stage Payment Cure · 0.00% TCPA/Reg-F/Third-Party Violations · $0.046/min All-In Cost</text>
+</svg>

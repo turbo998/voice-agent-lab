@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 710 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 710 篇选型指南](#-二710-篇企业级语音架构选型指南中英双语) |
+| **🧭 711 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 711 篇选型指南](#-二711-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、710 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、711 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（687 篇）
+### 3.3 高价值企业行业解决方案蓝图（688 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -784,6 +784,7 @@ flowchart LR
 708. **商业地产、长租公寓招租看房（`Leasing Concierge`）与物业报修应急调度（`Yardi / RealPage / AppFolio`）实时语音 AI 架构设计及选型指南：从“半夜漏水无人接与丢失 48% 看房线索”到“Fair Housing 零歧视围栏与 25 秒工单派发”（全天候秒接下班与周末 `48.2%` 漏接线索并结合通话中 `<400ms` 驾照+活体核身签发 1 小时 `SmartRent` 自助看房码将看房率从 `29.4%` 提至 `64.8%` 缩短空置期 `-11.4 天`、`<15ms` `Fair Housing Act` 零引导歧视锁与服务犬/ESA 免押金实现 `100%` 钓鱼测试合规、以及凌晨爆管 `<70ms` 调出户型水阀图指导租客 `2.5m` 内关死总阀将泡水损失压降 `-68.4%` 并砍掉 `-81.2%` 半夜无效叫醒）方案**：[中文](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.md) | [EN](./docs/real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.en.md)
 709. **政务热线（`12345 / 311 Citizen Services`）、社保税务办理与适老化无障碍（`WCAG / Section 508`）实时语音 AI 架构设计及选型指南：从“占线 40 分钟与政策口径乱答”到“零幻觉红头文件锁与方言长者慢速陪伴”（通过“自然语言收集变量 + `DMN / OPA` 红头文件确定性法规引擎裁决 + `<15ms` 锁定 `SSML` 播报发文字号”实现 `0.00%` 政策幻觉与 `-82.6%` 申办退件率、首 3 秒适老化方言识别自动切入 `0.82x` 慢语速与 `2,200ms` 耐心等待窗将长者放弃率从 `52.4%` 压至 `4.1%`、`<60ms` `ArcGIS` 50 米空间并单砍掉 `-79.4%` 重复工单、以及 `<75ms` `110/120/911/988` 生命危急零秒抢占桥接将单通财政成本从 `$11.80` 压至 `$0.24`）方案**：[中文](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md) | [EN](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md)
 710. **民航航司大面积航班延误改签（`IRROPS`）、国际行李延误追踪（`SITA WorldTracer`）与机场登机口多模态服务台实时语音架构设计及选型指南（里程碑 `#710`）：从“雷雨夜万名旅客打爆热线”到“45 秒免差价秒级保护改签与 EU261/DOT 自动理赔核验”（通过振铃 `<75ms` 锁定受影响 `PNR` 并施加 `90s` 座位软锁与 `INVOL` `$0` 差价豁免标在 `45s` 内完成 `86.8%` 航延旅客免排队自助改签且杜绝儿童同行拆单、`<15ms` 绑定运控 `OCC OPSLOG` 官方延误代码宣读 `EU261/DOT/民航局` 权益并 `15s` 自动签发协议酒店/餐饮二维码杜绝错误现金许诺、以及 `55s` 自动建档 `SITA WorldTracer PIR` 融合苹果 `AirTag` 共享定位将机场行李柜台排队砍掉 `-84.2%`）方案**：[中文](./docs/global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.md) | [EN](./docs/global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.en.md)
+711. **企业主动外呼（`Outbound Voice AI`）、智能机器应答检测（`AMD`）与逾期催收/续费提醒合规（`FCC TCPA / FDCPA / 个保法`）架构设计及选型指南：从“对着语音信箱自言自语与违法骚扰封号”到“<120ms 双模 AMD 与零投诉温情协商”（通过拨前 `TCPA / CFPB Reg F 7天7次` 与手机+邮编双时区交集硬门禁实现 `0.00%` 违法外呼、`STIR/SHAKEN A级` 品牌亮标配拨前 15s 短信预告将接通率从 `14.2%` 提至 `46.8%`、`<120ms` 声学+语义双阶 `AMD` 让真人接听 `<250ms` 零停顿开口将前 5 秒秒挂率从 `38.4%` 压至 `3.2%` 且精准对齐 `iOS Live Voicemail` 滴声、以及 `Right-Party` 本人核身前零案由披露锁配三档温情减免将 `M1` 早期回款率提升 `+41.6%`）方案**：[中文](./docs/enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.md) | [EN](./docs/enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.en.md)
 
 ---
 

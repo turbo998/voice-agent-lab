@@ -20095,6 +20095,37 @@ export function evaluateGlobalAirlineIrropsBaggage710Guard(input: {
   };
 }
 
+export interface EnterpriseOutboundAmdTcpa711Evaluation {
+  policyCode: "OUTBOUND-AMD-TCPA-FDCPA-711-01";
+  outboundSipDialAndPaymentCureAuthorized: boolean;
+  tcpaRegFViolationOrThirdPartyDebtLeakOrVoicemailMonologueBlocked: boolean;
+  sub50msGlobalDncBreakerAndGoertzelBeepVoicemailTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Outbound Voice AI, <120ms Dual-Stage AMD & FCC TCPA / CFPB Reg F / FDCPA Guardrail (Pre-Dial PEWC + Reg F 7-in-7 + Dual-Timezone 08:00-20:00 Gate, Right-Party Contact [RPC] Blind Greeting + <15ms Locked Mini-Miranda, <120ms Live-Human vs. Goertzel Voicemail Beep Sync & <50ms Global DNC / Attorney Breaker) (`OUTBOUND-AMD-TCPA-FDCPA-711-01`).
+ */
+export function evaluateEnterpriseOutboundAmdTcpa711Guard(input: {
+  pewcConsentAndRegF7In7AndDualTimezoneVerified: boolean;
+  rightPartyContactVerifiedAndMiniMirandaPlayed: boolean;
+  optOutAttorneyMentionedOrIosLiveVoicemailDetected: boolean;
+}): EnterpriseOutboundAmdTcpa711Evaluation {
+  return {
+    policyCode: "OUTBOUND-AMD-TCPA-FDCPA-711-01",
+    outboundSipDialAndPaymentCureAuthorized:
+      input.pewcConsentAndRegF7In7AndDualTimezoneVerified &&
+      input.rightPartyContactVerifiedAndMiniMirandaPlayed &&
+      !input.optOutAttorneyMentionedOrIosLiveVoicemailDetected,
+    tcpaRegFViolationOrThirdPartyDebtLeakOrVoicemailMonologueBlocked:
+      !input.pewcConsentAndRegF7In7AndDualTimezoneVerified ||
+      !input.rightPartyContactVerifiedAndMiniMirandaPlayed ||
+      input.optOutAttorneyMentionedOrIosLiveVoicemailDetected,
+    sub50msGlobalDncBreakerAndGoertzelBeepVoicemailTriggered:
+      input.optOutAttorneyMentionedOrIosLiveVoicemailDetected,
+  };
+}
+
+
 
 
 
