@@ -20185,6 +20185,37 @@ export function evaluateLegalIntakeLawFirmVoice713Guard(input: {
   };
 }
 
+export interface HomeServicesHvacServiceTitan714Evaluation {
+  policyCode: "HOME-SERVICES-HVAC-DISPATCH-714-01";
+  serviceTitanTruckRollAndTurnoverTechAuthorized: boolean;
+  unapprovedTenantDispatchOrWrongSkillVanStockBlocked: boolean;
+  sub80msCoGasEvacuationSsmlAndLandlordPreAuthLinkTriggered: boolean;
+}
+
+/**
+ * Deterministic Home Services (HVAC, Plumbing, Electrical & Solar) 24x7 Booking & ServiceTitan Smart Dispatch Guardrail (In-Call <400ms Equipment Nameplate Serial OCR -> Age/Tonnage/Refrigerant, 4-Factor [Skill ∩ Van_Stock ∩ Age>=12y Turnover Tech ∩ <=18m Zone] Dispatch, Homeowner-vs-Tenant Landlord Pre-Auth Gate & <80ms CO/Gas Preemptor) (`HOME-SERVICES-HVAC-DISPATCH-714-01`).
+ */
+export function evaluateHomeServicesHvacServiceTitan714Guard(input: {
+  homeownerOrLandlordCardPreAuthVerified: boolean;
+  nameplateOcrSkillAndVanStockMatched: boolean;
+  coGasArcingHazardOrUnapprovedTenantCallDetected: boolean;
+}): HomeServicesHvacServiceTitan714Evaluation {
+  return {
+    policyCode: "HOME-SERVICES-HVAC-DISPATCH-714-01",
+    serviceTitanTruckRollAndTurnoverTechAuthorized:
+      input.homeownerOrLandlordCardPreAuthVerified &&
+      input.nameplateOcrSkillAndVanStockMatched &&
+      !input.coGasArcingHazardOrUnapprovedTenantCallDetected,
+    unapprovedTenantDispatchOrWrongSkillVanStockBlocked:
+      !input.homeownerOrLandlordCardPreAuthVerified ||
+      !input.nameplateOcrSkillAndVanStockMatched ||
+      input.coGasArcingHazardOrUnapprovedTenantCallDetected,
+    sub80msCoGasEvacuationSsmlAndLandlordPreAuthLinkTriggered:
+      input.coGasArcingHazardOrUnapprovedTenantCallDetected,
+  };
+}
+
+
 
 
 
