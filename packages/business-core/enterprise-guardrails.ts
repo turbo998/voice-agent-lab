@@ -19495,6 +19495,37 @@ export function evaluateEnterpriseItHelpdeskServiceNow690Guard(input: {
   };
 }
 
+export interface AutomotiveCockpitDmsEv691Evaluation {
+  policyCode: "AUTO-COCKPIT-DMS-EV-691-01";
+  driveInDealerBookingAndOcppChargerHealAuthorized: boolean;
+  falseAlarmTowOrMissingPartDryRunOrLiveAmpUnlockBlocked: boolean;
+  sub85msRedFaultPullOverAndFlatbedTowPreemptTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Connected-Car Cockpit, EV Charging & Dealership DMS Voice Concierge Guardrail (<85ms CAN/OBD-II DTC Red-vs-Yellow Fault Triage + Speed > 5 mph <=18-Word Distraction Clamp, OCPP 2.0.1 Zero-Current [Amps == 0.0A] EV Connector Unlock Interlock & Dealership DMS [Certified Tech ∩ Lift Bay ∩ VIN Part in Stock] Atomic Lock) (`AUTO-COCKPIT-DMS-EV-691-01`).
+ */
+export function evaluateAutomotiveCockpitDmsEv691Guard(input: {
+  dtcTelemetryReadAndDriving18WordCapEnforced: boolean;
+  dmsTechBayPartTripleLockedAndZeroAmpEvUnlockVerified: boolean;
+  redCriticalBrakeBatteryFaultOrCrashEcallDetected: boolean;
+}): AutomotiveCockpitDmsEv691Evaluation {
+  return {
+    policyCode: "AUTO-COCKPIT-DMS-EV-691-01",
+    driveInDealerBookingAndOcppChargerHealAuthorized:
+      input.dtcTelemetryReadAndDriving18WordCapEnforced &&
+      input.dmsTechBayPartTripleLockedAndZeroAmpEvUnlockVerified &&
+      !input.redCriticalBrakeBatteryFaultOrCrashEcallDetected,
+    falseAlarmTowOrMissingPartDryRunOrLiveAmpUnlockBlocked:
+      !input.dtcTelemetryReadAndDriving18WordCapEnforced ||
+      !input.dmsTechBayPartTripleLockedAndZeroAmpEvUnlockVerified ||
+      input.redCriticalBrakeBatteryFaultOrCrashEcallDetected,
+    sub85msRedFaultPullOverAndFlatbedTowPreemptTriggered:
+      input.redCriticalBrakeBatteryFaultOrCrashEcallDetected,
+  };
+}
+
+
 
 
 

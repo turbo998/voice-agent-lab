@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **690 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **691 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (690 Bilingual Guides)
+## 3. Solution Architect Selection Guides (691 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (667 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (668 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -734,3 +734,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 688. **Retail Chain Store Omnichannel Voice Concierge & `BOPIS` Curbside Guide (3-Tier `ATP` Phantom-Stock Shield + `<2s` `Zebra` Handheld Dispatch + Even-Exchange Price Lock): `82.4%` Store Associate Phone Offload (`+2.4 hrs/store/day`), `ATP == 1–2` Phantom-Stock `Zebra` Runner Verification (`17.8% → 0.4%` Customer Dry-Run Trips, `+$1,120/store/wk` Saved Sales), `<2s` Curbside Stall `Zebra` Push + 3-Temp-Zone Tote Lock (`7.8m → 1.9m` Wait, `0.00%` Missing Frozen Bags) & Promo Price-Protected Size Exchanges (`+$9.91M/Yr` Across 500 Stores)**: [EN](./retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.en.md) | [中文](./retail-store-bopis-curbside-inventory-pos-loyalty-omnichannel-voice-concierge-selection-faq.md)
 689. **Wealth Management, Private Banking & Advisor Whisper Voice Guide (Pre-RAG `R1–R5` Suitability Gate + `20s` Bookmark-Resume Dual-Recording + `<320ms` Live RM Whisper): `0.00%` Mismatched Suitability Pitches or Return Guarantees, API-Grounded Portfolio Attribution (`-34.2%` Market-Drop Panic Redemptions), `20s` `SHA-256` Bookmark Dual-Recording with `<15ms` Shared-`CNV` Barge-In Q&A (`64.0% → 99.7%` 1st-Pass QA, `-54.2%` Duration) & `<320ms` RM Whisper + `15s` `SEC 17a-4 WORM` Notes (`+75%` RM Book Capacity, `+$5.81M/Yr` per 500 RMs)**: [EN](./wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.en.md) | [中文](./wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.md)
 690. **Enterprise IT Helpdesk (`ServiceNow / Intune`) & Security Voice Copilot Guide (Milestone `#690`: `<90ms` Endpoint Telemetry Auto-Heal + `12s` P1 Outage Shield + Zero Voice-Alone `MFA` Reset Lock): `<90ms` Ring-Window `Intune/Jamf/Nexthink` Prefetch + `55s` Remote Auto-Remediation (`74.2%` L1 Containment, `$22.00 → $0.38/ticket`), `12s` `ServiceNow P1` Outage Broadcast (`93.8%` Storm Offload @ `$0.02/call`), Anti-`Scattered Spider` Zero Voice-Alone `MFA/TAP` Reset (`0.00%` Account Takeovers) & Out-of-Band `48-Digit BitLocker` Card Push (`11m → 65s`, `-$5.72M/Yr` per 50k Employees)**: [EN](./enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.en.md) | [中文](./enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.md)
+691. **Automotive Connected-Car Cockpit, EV Charging & Dealership `DMS` Voice Concierge Guide (`<85ms` `DTC` Warning-Light Triage + `15s` `OCPP` Charger Heal + `[Tech ∩ Bay ∩ Part]` `DMS` Lock): Red-vs-Yellow `CAN/OBD DTC` Triage (`-64.8%` Unnecessary `$195` Tows) + `>5 mph <=18-Word` Distraction Clamp, `OCPP 2.0.1` Zero-Current (`Amps == 0.0A`) EV Connector Unlock (`81.4%` `15s` Self-Heal) & `CDK/Tekion DMS` 3-Way Atomic Booking (`22.4% → 0.00%` Missing-Part Visits, `+$310/RO` MPI Upsell, `-$8.64M/Yr` per 500k Vehicles)**: [EN](./automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.en.md) | [中文](./automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.md)
