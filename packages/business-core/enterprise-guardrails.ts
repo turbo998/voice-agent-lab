@@ -19585,6 +19585,37 @@ export function evaluateLogisticsParcelLastMile693Guard(input: {
   };
 }
 
+export interface HigherEdFerpaLanguageCoach694Evaluation {
+  policyCode: "HIGHER-ED-FERPA-COACH-694-01";
+  sisAidHoldReleaseAndPhonemeCoachingAuthorized: boolean;
+  unconsentedParentFerpaLeakOrLoanAsGrantConfusionBlocked: boolean;
+  student1TapProxyPushAnd2400msL2PatienceHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Higher Education Admissions, Financial Aid (FERPA) & AI Language Coach Voice Guardrail (FERPA 20 U.S.C. § 1232g Pre-Hydration Proxy-PIN Lock + <400ms Student 1-Tap Consent Push, Title IV Grant-vs-Loan Locked-SSML Separation + 45s Registration-Hold Release & Parallel Azure Speech GOP Phoneme Scoring + 2,400ms L2 Syntactic-Incomplete Patience VAD) (`HIGHER-ED-FERPA-COACH-694-01`).
+ */
+export function evaluateHigherEdFerpaLanguageCoach694Guard(input: {
+  ferpaProxyPinVerifiedAndGrantVsLoanSeparated: boolean;
+  parallelSpeechGopPhonemeAnd2400msPatienceActive: boolean;
+  unconsentedParentInquiryOrL2MidClausePauseDetected: boolean;
+}): HigherEdFerpaLanguageCoach694Evaluation {
+  return {
+    policyCode: "HIGHER-ED-FERPA-COACH-694-01",
+    sisAidHoldReleaseAndPhonemeCoachingAuthorized:
+      input.ferpaProxyPinVerifiedAndGrantVsLoanSeparated &&
+      input.parallelSpeechGopPhonemeAnd2400msPatienceActive &&
+      !input.unconsentedParentInquiryOrL2MidClausePauseDetected,
+    unconsentedParentFerpaLeakOrLoanAsGrantConfusionBlocked:
+      !input.ferpaProxyPinVerifiedAndGrantVsLoanSeparated ||
+      !input.parallelSpeechGopPhonemeAnd2400msPatienceActive ||
+      input.unconsentedParentInquiryOrL2MidClausePauseDetected,
+    student1TapProxyPushAnd2400msL2PatienceHoldTriggered:
+      input.unconsentedParentInquiryOrL2MidClausePauseDetected,
+  };
+}
+
+
 
 
 
