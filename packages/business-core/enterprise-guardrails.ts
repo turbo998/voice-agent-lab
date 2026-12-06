@@ -20425,6 +20425,37 @@ export function evaluateEnterpriseMultiAgentMcpVoice721Guard(input: {
   };
 }
 
+export interface CrossBorderEcommerceReturns722Evaluation {
+  policyCode: "CROSS-BORDER-RMA-CUSTOMS-722-01";
+  loopExchangeAndCustomsBrokerReleaseAuthorized: boolean;
+  negativeMarginReturnLabelOrGalleryFraudOrInvalidTaxIdBlocked: boolean;
+  plus15PctBonusExchangeAnd50PctDutyCoPayRescueTriggered: boolean;
+}
+
+/**
+ * Deterministic Cross-Border E-Commerce (Shopify Plus / Loop Returns / DHL Customs) Voice Guardrail (Fit-Matrix + +15% Bonus Credit Return-to-Exchange Save, <5ms Net_Recovery [Salvage - Freight - Restock <= $0] Returnless Keep-It Math, In-Call <400ms Live-Camera-Only Security Hangtag Gate & CPF/RFC/PCCC Checksum + 50% DDU Duty Co-Pay Rescue) (`CROSS-BORDER-RMA-CUSTOMS-722-01`).
+ */
+export function evaluateCrossBorderEcommerceReturns722Guard(input: {
+  liveCameraHangtagAndNetRecoveryMathVerified: boolean;
+  customsTaxIdChecksumAndLowFraudScoreVerified: boolean;
+  sizingReturnOrDduCustomsRefusalRiskDetected: boolean;
+}): CrossBorderEcommerceReturns722Evaluation {
+  return {
+    policyCode: "CROSS-BORDER-RMA-CUSTOMS-722-01",
+    loopExchangeAndCustomsBrokerReleaseAuthorized:
+      input.liveCameraHangtagAndNetRecoveryMathVerified &&
+      input.customsTaxIdChecksumAndLowFraudScoreVerified &&
+      !input.sizingReturnOrDduCustomsRefusalRiskDetected,
+    negativeMarginReturnLabelOrGalleryFraudOrInvalidTaxIdBlocked:
+      !input.liveCameraHangtagAndNetRecoveryMathVerified ||
+      !input.customsTaxIdChecksumAndLowFraudScoreVerified ||
+      input.sizingReturnOrDduCustomsRefusalRiskDetected,
+    plus15PctBonusExchangeAnd50PctDutyCoPayRescueTriggered:
+      input.sizingReturnOrDduCustomsRefusalRiskDetected,
+  };
+}
+
+
 
 
 

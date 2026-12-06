@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 721 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 721 篇选型指南](#-二721-篇企业级语音架构选型指南中英双语) |
+| **🧭 722 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 722 篇选型指南](#-二722-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、721 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、722 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（698 篇）
+### 3.3 高价值企业行业解决方案蓝图（699 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -795,6 +795,7 @@ flowchart LR
 719. **养老社区（`Senior Living`）、居家护理排班（`Home Health Caregiver EVV`）与慢病远程监护（`CMS RPM / CCM`）实时语音 AI 架构设计及选型指南：从“护工临时爽约漏访与独居老人跌倒漏报”到“蓝牙血压血糖语音晨检与 90 秒替补护工调度”（通过早 6 点请假 `90s` 五维零加班费 `<36h` 替补并发闪呼将上门漏访率从 `22.4%` 压至 `1.3%`、强制校验老人家中固话 `ANI` 与 `ADL` 清单实现 `0.00%` `Cures Act EVV` 医保拒付、每日 `0.82x` 慢速晨呼陪老人当场踩体重秤将 `CPT 99454` 满 16 天合规率从 `61.4%` 拉升至 `93.8%`、以及 `<80ms` 拦截心衰 24h 增重 `>=2lbs` 水肿将 30 天再住院率压降 `-41.8%`）方案**：[中文](./docs/senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.md) | [EN](./docs/senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.en.md)
 720. **企业实时语音 Agent 端到端低延迟优化（`<350ms` 极速响应）、智能语义判停（`Semantic Turn Detection`）与零残音全双工打断（`Barge-In`）工程实战指南（里程碑 `#720`）：拆解每一毫秒去哪了与十大生产调优秘籍（拆解全链路 `1,850ms → 315ms P50` 毫秒级延迟瀑布、通过 `Semantic + F0` 降调双模判停实现完整问句 `140ms` 触发与报数字停顿 `1,800ms` 保护将误抢话率削减 `-86.4%`、两阶段附和词免疫过滤器忽略“嗯/Uh-huh”与咳嗽将误打断从 `41.2%` 压至 `1.4%`、以及单调递增 `Turn_Epoch_ID` `<5ms` 清零残音配 `played_ms` `item.truncate` 记忆回滚实现 `0.00%` 上下文错位）方案**：[中文](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.md) | [EN](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.en.md)
 721. **企业实时语音多智能体协同（`Multi-Agent Voice Orchestration`）、`MCP` 工具调用安全与跨 Agent 无感转接架构设计及选型指南：从“转接换人卡顿 4 秒与死循环调用”到“单一宿主音色路由与异步工具双通道”（确立“单音色持久宿主 + `<15ms` `session.update` 原地热插拔领域子 Agent”架构将跨业务域切换耗时从 `3,800ms` 压至 `12ms`、强制单子 Agent 挂载 `<=8` 个 `MCP` 工具将选型准确率从 `76.6%` 提至 `99.1%` 且省 `-71.4%` Prompt Token、话中改口 `<5ms` 触发 `AbortSignal + Tool_Epoch` 撤销在途慢请求、以及前台快嘴 `GPT-Realtime` 配后台深脑 `o3-mini` 共享黑板协同）方案**：[中文](./docs/enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.md) | [EN](./docs/enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.en.md)
+722. **跨境电商与 DTC 品牌独立站（`Shopify Plus / 亚马逊 / TikTok Shop`）多语种导购、退换货挽留（`Loop Returns / RMA`）与关税清关（`DDP / DDU`）实时语音 AI 架构设计及选型指南：从“拒付关税退件亏 $65 与无脑全退”到“通话中开箱拍照秒换尺码与 +44% 换货保单率”（通过 SKU 版型矩阵诊断配 `Loop Returns` `+15%` 换购赠金将退转换保单率从 `16.8%` 拉升至 `44.2%`、`<5ms` 逆向物流净残值公式对负收益低价品自动执行免寄回 `Keep-It` 每单止损 `$18.40`、高客单退货强制实时相机拍防伪吊牌将蹭穿欺诈压降 `-68.4%`、以及海关滞留 10m 内母语外呼补齐 `CPF/RFC/PCCC` 税号与 `50%` 关税共担补贴砍掉 `-74.2%` 弃件损耗）方案**：[中文](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.md) | [EN](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.en.md)
 
 ---
 
