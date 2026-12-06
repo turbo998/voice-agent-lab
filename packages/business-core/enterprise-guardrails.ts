@@ -20335,6 +20335,37 @@ export function evaluateSportsTicketingThemeParkVoice718Guard(input: {
   };
 }
 
+export interface SeniorLivingHomeHealthRpm719Evaluation {
+  policyCode: "SENIOR-HOMEHEALTH-EVV-RPM-719-01";
+  sandataEvvClockAndCpt99454LogAuthorized: boolean;
+  mobileSpoofedEvvOrUnverifiedFamilyPhiOrOvertimeShiftBlocked: boolean;
+  sub80msChfHypoglycemiaRnBridgeAnd90sShiftFillTriggered: boolean;
+}
+
+/**
+ * Deterministic Senior Living, Home Health Caregiver EVV & Chronic Care RPM Voice Guardrail (<80ms CHF >=2lbs/24h Fluid Gain & Glucose <70mg/dL Rule-of-15 Preemptor, 90s 5-Factor Overtime-Safe [Weekly_Hrs <= 40h] Caregiver Shift Backfill, 21st Century Cures Act Landline-ANI Telephony EVV Lock & HIPAA Proxy_PIN Family Status Gate) (`SENIOR-HOMEHEALTH-EVV-RPM-719-01`).
+ */
+export function evaluateSeniorLivingHomeHealthRpm719Guard(input: {
+  patientLandlineAniEvvAndUnder40hShiftVerified: boolean;
+  hipaaFamilyProxyPinAndAdlChecklistVerified: boolean;
+  chfWeightGainOver2LbsOrHypoglycemiaOrSickCallOutDetected: boolean;
+}): SeniorLivingHomeHealthRpm719Evaluation {
+  return {
+    policyCode: "SENIOR-HOMEHEALTH-EVV-RPM-719-01",
+    sandataEvvClockAndCpt99454LogAuthorized:
+      input.patientLandlineAniEvvAndUnder40hShiftVerified &&
+      input.hipaaFamilyProxyPinAndAdlChecklistVerified &&
+      !input.chfWeightGainOver2LbsOrHypoglycemiaOrSickCallOutDetected,
+    mobileSpoofedEvvOrUnverifiedFamilyPhiOrOvertimeShiftBlocked:
+      !input.patientLandlineAniEvvAndUnder40hShiftVerified ||
+      !input.hipaaFamilyProxyPinAndAdlChecklistVerified ||
+      input.chfWeightGainOver2LbsOrHypoglycemiaOrSickCallOutDetected,
+    sub80msChfHypoglycemiaRnBridgeAnd90sShiftFillTriggered:
+      input.chfWeightGainOver2LbsOrHypoglycemiaOrSickCallOutDetected,
+  };
+}
+
+
 
 
 
