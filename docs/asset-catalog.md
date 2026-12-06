@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **695 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **696 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（695 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（696 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（672 篇）
+### 3.3 高价值企业行业解决方案蓝图（673 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -739,3 +739,4 @@
 693. **快递物流与同城即时配送（`顺丰 / 京东 / FedEx / DHL / UPS` 级架构）智能语音客服与末端派送实战指南：“已签收未收到”实拍图寻件、派送时间窗改约、防盗改址锁与平台选型对比（免背诵 15 位运单号振铃 `<70ms` 按手机号与始发地/品类 2 秒锁定运单、`<400ms` 推送 `ePOD` 签收实拍照片并口语指路门口放置点在 `25秒` 内当场化解 `63.4%` 乌龙丢件理赔、`GPS >35m` 错投邻楼 `<2秒` 震动召回派件员巴枪将追回率从 `38.0%` 提至 `89.4%`、以及快递柜格口预锁砍掉 `58.2%` 二次空跑配高价值件禁改址防盗锁将单通成本从 `$2.40` 压至 `$0.07`）方案**：[中文](./logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.md) | [EN](./logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.en.md)
 694. **高等院校招生办（`Admissions`）、奖助学金中心（`Financial Aid`）与 AI 口语陪练全渠道语音实战指南：`FERPA` 家长越权隐私锁、选课冻结 `45 秒` 解封、音素级（`GOP`）纠音与平台选型对比（家长来电未持 `FERPA_Proxy_PIN` 物理零加载学生档案配 `<400ms` 向学生手机秒推一键授权/代付卡实现 `0.00%` 隐私泄露、20 语种助学金补件引导配奖学金与贷款锁定 `SSML` 分离播报及 `45秒` 跨部门解封选课锁砍掉 `36.8%` 暑期新生流失、以及 `GPT-Realtime` 并行旁路 `Azure Speech GOP` 音素评估配 `2,400ms` 外语想词防打断窗口将误打断率从 `49.2%` 压至 `1.8%`）方案**：[中文](./higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.md) | [EN](./higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.en.md)
 695. **企业呼叫中心 100% 全量智能质检（`Auto-QA`）、AI 语音幻觉审计与闭环优化（`Closed-Loop EvalOps`）实战指南（里程碑 `#695`）：双声道极速转写（`RTF 0.057`）、夜间闲置 `PTU` 零成本填谷与坏例自动回归（双声道 `SIPREC` + `Azure Fast Transcription` 在 `12.9秒` 内转完 4 分钟电话且客户/坐席角色 `100%` 零串音、复用夜间 `22:00–06:00` 闲置 `PTU` 算力以 `$0.00` 增量 LLM 成本将质检覆盖率从 `1.5%` 拉满至 `100%` 全栈仅需 `$0.006/min`、自动比对 `MCP` 工具返回 `JSON` 与实际播报文字 `100%` 抓出数字幻觉、以及失败通话自动提取未登录热词并转入 500 路 CI 回归库在 60 天内提升自助率 `+11.6 pts`）方案**：[中文](./enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.md) | [EN](./enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.en.md)
+696. **全球连锁酒店集团、奢华度假村与综合娱乐城（`Integrated Resort`）多语种智能语音礼宾实战指南：客房/餐饮/SPA/演出四联订（`Oracle Opera PMS + SevenRooms`）、外线防跟踪狂零房号锁与平台选型对比（20 语种母语直订挽回 `31%` 入住高峰漏接电话并推荐行政房升舱、跨场馆 `>=30分钟` 步行缓冲锁在 `65秒` 内无冲突锁齐客房+米其林餐厅+SPA+演出拉动二次消费 `+$145/间晚`、外线物理严禁透露住客是否入住或房间号实现 `0.00%` 隐私泄露配 `Stay_ID` 退房 `0ms` 内存硬擦除、以及客房内线多意图原子拆单直推 `HotSOS` 与 `Simphony POS` 卸载 `79.4%` 总机话务）方案**：[中文](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.md) | [EN](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.en.md)

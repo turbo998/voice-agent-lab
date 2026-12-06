@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 695 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 695 Guides](#-2-695-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 696 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 696 Guides](#-2-696-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 695 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 696 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (672 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (673 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -769,6 +769,7 @@ flowchart LR
 693. **Express Parcel & Last-Mile Delivery Voice Concierge Guide (`<70ms` `ePOD` Photo Triage + Smart-Locker Rerouting + Anti-Hijack Redirect Gate): Zero 15-Char Tracking Dictation (`<2s` `ANI` + Origin/Brand Match), `<400ms` `ePOD` Photo Push & Visual Landmark Readback (`63.4%` Missing-Parcel Calls Resolved in `25s` @ `$0` Claim), `>35m` GPS Drift `<2s` Courier `PDA` Recall (`38.0% → 89.4%` Mis-Delivery Recovery), Smart-Locker Hold (`-58.2%` Failed 1st Drops) & Shipper Direct-Delivery Lock (`$2.40 → $0.07/call`, `-$20.05M/Yr` per 10M Calls/Mo)**: [EN](./docs/logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.en.md) | [中文](./docs/logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.md)
 694. **Higher Education Admissions, Financial Aid (`FERPA`) & AI Language Coach Voice Guide (`FERPA` Parent-Proxy Gate + `45s` Registration-Hold Release + Parallel `Azure Speech GOP` Phoneme Scoring): Pre-Hydration `FERPA_Proxy_PIN` Lock + `<400ms` Student 1-Tap Consent Push (`0.00%` Record Leaks), 20-Lang `FAFSA` Cure + Title IV Grant-vs-Loan Locked-`SSML` (`-36.8%` Summer-Melt Loss) & Dual-Stream `GPT-Realtime + Speech GOP` Coach with `2,400ms` `L2` Patience VAD (`49.2% → 1.8%` Learner Cutoffs, `+$4.86M/Yr` Value)**: [EN](./docs/higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.en.md) | [中文](./docs/higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.md)
 695. **Enterprise 100% Automated Voice QA (`Auto-QA`), Hallucination Audit & Closed-Loop `EvalOps` Guide (Milestone `#695`: Stereo `Fast Transcription RTF 0.057` + Zero-Cost Night `PTU` Batching + Bad-Call-to-CI Flywheel): `1.5% → 100%` Call Audit Coverage at `$0.006/min` (`$0` Incremental Nighttime `PTU` LLM Cost), `100%` Stereo Speaker Separation + `[mm:ss]` Evidence Citations (`-78.4%` Agent QA Disputes), Automated `MCP Tool JSON` vs. Spoken Transcript Verifier (`100%` Hallucination Catch) & Nightly Hotword/CI Flywheel (`+11.6 pts` Containment in 60d, `-$2.91M/Yr` Saved)**: [EN](./docs/enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.en.md) | [中文](./docs/enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.md)
+696. **Global Hospitality, Luxury Resort & Integrated Resort Voice Concierge Guide (`Oracle Opera Cloud PMS + SevenRooms + SpaSoft` 4-Venue Saga + External Anti-Stalking Firewall & `0ms` Checkout Wipe): Captures `31%` Missed Peak Direct Bookings in 20 Languages, Conflict-Free `>=30m` Inter-Venue Walking Buffer (`+$145/stay` Ancillary F&B/Spa Lift in `65s`), `0.00%` External Room-Number Disclosure + `0ms` `Stay_ID` Checkout Memory Wipe & `<2s` Multi-Department `HotSOS / Simphony POS` Fan-Out (`79.4%` Switchboard Offload, `+$7.53M/Yr` Across 50 Hotels)**: [EN](./docs/hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.en.md) | [中文](./docs/hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.md)
 
 ---
 

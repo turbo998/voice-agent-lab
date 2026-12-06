@@ -19645,6 +19645,37 @@ export function evaluateEnterpriseVoiceAutoQa695Guard(input: {
   };
 }
 
+export interface HospitalityResortPms696Evaluation {
+  policyCode: "HOSPITALITY-RESORT-PMS-696-01";
+  fourVenueItinerarySagaAndHotSosFanOutAuthorized: boolean;
+  externalRoomNumberLeakOrPriorGuestMemoryOrOverlappingVenueBlocked: boolean;
+  blindMessageRelayAnd30mWalkingBufferRescheduleTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Hospitality, Luxury Resort & Integrated Resort Voice Concierge Guardrail (External PSTN Anti-Stalking Zero-Room/Occupancy Disclosure Firewall + Ephemeral Opera_Stay_ID 0ms Checkout Memory Wipe, Conflict-Free 4-Venue Itinerary Saga [>=30m Inter-Venue Walking Buffer] across Opera Cloud + SevenRooms + SpaSoft & Multi-Intent HotSOS / Simphony POS Allergen Lock) (`HOSPITALITY-RESORT-PMS-696-01`).
+ */
+export function evaluateHospitalityResortPms696Guard(input: {
+  externalPstnZeroRoomLeakAndStayIdCheckoutWiped: boolean;
+  interVenue30mBufferAndAllergenPosLocked: boolean;
+  externalCallerProbingGuestOccupancyOrScheduleConflictDetected: boolean;
+}): HospitalityResortPms696Evaluation {
+  return {
+    policyCode: "HOSPITALITY-RESORT-PMS-696-01",
+    fourVenueItinerarySagaAndHotSosFanOutAuthorized:
+      input.externalPstnZeroRoomLeakAndStayIdCheckoutWiped &&
+      input.interVenue30mBufferAndAllergenPosLocked &&
+      !input.externalCallerProbingGuestOccupancyOrScheduleConflictDetected,
+    externalRoomNumberLeakOrPriorGuestMemoryOrOverlappingVenueBlocked:
+      !input.externalPstnZeroRoomLeakAndStayIdCheckoutWiped ||
+      !input.interVenue30mBufferAndAllergenPosLocked ||
+      input.externalCallerProbingGuestOccupancyOrScheduleConflictDetected,
+    blindMessageRelayAnd30mWalkingBufferRescheduleTriggered:
+      input.externalCallerProbingGuestOccupancyOrScheduleConflictDetected,
+  };
+}
+
+
 
 
 
