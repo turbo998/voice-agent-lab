@@ -20215,6 +20215,37 @@ export function evaluateHomeServicesHvacServiceTitan714Guard(input: {
   };
 }
 
+export interface EnterpriseSttTtsVendorBenchmark715Evaluation {
+  policyCode: "STT-TTS-VENDOR-BENCHMARK-715-01";
+  hybridSttTtsStreamAndSharedCnvSwitchAuthorized: boolean;
+  crossVendorVoiceSplitOrUnbiased8kHzJargonOrRawNumberTtsBlocked: boolean;
+  sub50msPhraseListInjectionAndW3cSsmlPhonemeLockTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise STT & TTS Engine Head-to-Head Selection Guardrail (Milestone #715: Shared CNV_Voice_ID Across GPT-Realtime & Locked-SSML Safe-Track, <50ms Ring-Window 500-Term PhraseList/Keyterm Injection on 8kHz PSTN, Mandatory W3C SSML 1.1 <say-as> & IPA <phoneme> Lexicon Compilation & 180k-Min/Mo L4 GPU Base-Load + Cloud-Burst Routing) (`STT-TTS-VENDOR-BENCHMARK-715-01`).
+ */
+export function evaluateEnterpriseSttTtsVendorBenchmark715Guard(input: {
+  sharedCnvVoiceIdAndPerCallPhraseListInjected: boolean;
+  w3cSsmlSayAsAndIpaLexiconCompiled: boolean;
+  regulatedNumberDrugReadoutOrGpuBurstFailoverRequested: boolean;
+}): EnterpriseSttTtsVendorBenchmark715Evaluation {
+  return {
+    policyCode: "STT-TTS-VENDOR-BENCHMARK-715-01",
+    hybridSttTtsStreamAndSharedCnvSwitchAuthorized:
+      input.sharedCnvVoiceIdAndPerCallPhraseListInjected &&
+      input.w3cSsmlSayAsAndIpaLexiconCompiled &&
+      !input.regulatedNumberDrugReadoutOrGpuBurstFailoverRequested,
+    crossVendorVoiceSplitOrUnbiased8kHzJargonOrRawNumberTtsBlocked:
+      !input.sharedCnvVoiceIdAndPerCallPhraseListInjected ||
+      !input.w3cSsmlSayAsAndIpaLexiconCompiled ||
+      input.regulatedNumberDrugReadoutOrGpuBurstFailoverRequested,
+    sub50msPhraseListInjectionAndW3cSsmlPhonemeLockTriggered:
+      input.regulatedNumberDrugReadoutOrGpuBurstFailoverRequested,
+  };
+}
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **714 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **715 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（714 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（715 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（691 篇）
+### 3.3 高价值企业行业解决方案蓝图（692 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -758,3 +758,4 @@
 712. **宠物医院（`Veterinary Clinic`）中毒急诊分诊、疫苗驱虫预约（`IDEXX Cornerstone / Covetrus / ezyVet`）与寄养美容实时语音 AI 架构设计及选型指南：从“狗狗误食巧克力无人接与漏接 38% 新客”到“<80ms 致命毒素抢占与疫苗记录硬锁”（通过 `<80ms` 兽医六大急症与 `mg/kg` 木糖醇/巧克力/猫百合毒理精算抢占杜绝致命急诊被误约普通号并拦截短鼻犬危险居家催吐、按 `Species_Code` 硬锁术前宣教杜绝兔子/豚鼠禁食死亡将手术当日取消率从 `19.4%` 压至 `2.1%`、以及 `Rabies + Bordetella` 寄养疫苗到期硬门禁与 `38.4%` 漏接电话全量捕获每院每月增收 `+$11,200`）方案**：[中文](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.md) | [EN](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.en.md)
 713. **律所案源接待（`Legal Intake`）、交通事故/工伤索赔初筛（`Clio / Filevine / Litify`）与企业法务合规咨询实时语音 AI 架构设计及选型指南：从“丢失 $1,200 获客线索与无证执业 UPL”到“零法律建议围栏与 90 秒电子委托签约”（通过第一阶段 `<60ms` 对方当事人利益冲突预检在听取机密前阻断 `ABA Rule 1.18` 污染、`<15ms` `ABA Rule 5.5` 零法律建议锁拦截个案估值与和解建议、确定性诉讼时效 `SOL` 精算与拒接案源 100% 自动下发书面《不予代理函》、以及通话中 `<400ms` 推送 `DocuSign` 风险代理合同与 `HIPAA` 授权书在 `90s` 内当场签完将签约率从 `24.2%` 拉升至 `58.6%` `+142%`）方案**：[中文](./legal-intake-personal-injury-class-action-law-firm-voice-concierge-selection-faq.md) | [EN](./legal-intake-personal-injury-class-action-law-firm-voice-concierge-selection-faq.en.md)
 714. **家庭到家服务（空调维修 `HVAC` / 水电抢修 / 光伏安装）24×7 预约报修与技师智能排班（`ServiceTitan / Housecall Pro / Salesforce Field Service`）实时语音架构设计及选型指南：从“酷暑天空调坏了打不通电话”到“铭牌拍照秒配零件车与 92% 首访修复”（通过通话中 `<400ms` 拍空调/热水器铭牌 `1.2s` 解码出厂年份、匹数与冷媒型号、联动 `ServiceTitan` 四维匹配 `[技能证书 ∩ 车载备件 ∩ 房龄>=12年换新顾问 ∩ 顺路<=18m]` 将首访修复率从 `68.6%` 提至 `92.4%` 且客单价提升 `+$285`、以及 `<70ms` 产权核验拦截无授权租客报修强制房东手机秒签预授权实现 `0.00%` 坏账每 20 车队月增收 `+$34,500`）方案**：[中文](./home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.md) | [EN](./home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.en.md)
+715. **2026 企业级语音识别（`STT`）与语音合成（`TTS`）核心引擎全维度实测对比及选型指南（里程碑 `#715`）：`Azure AI Speech` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. 开源 `Whisper-v3-Turbo / CosyVoice 2 / VoxCPM2`（确立混合双轨架构下唯有 `Azure Speech CNV` 能与 `GPT-Realtime` 共享同一 `CNV_Voice_ID` 杜绝中途变声、振铃 `<50ms` 动态注入 500 个专属药名/SKU 热词将 `8kHz` 电话线专有名词 `WER` 从 `26.4%` 压至 `1.8%`、强制 `W3C SSML 1.1 <say-as>` 与 `IPA` 音标词典实现 `0.00%` 多音字与金额读错、以及 `18万分钟/月` 自建 `NVIDIA L4` 开源基荷配云溢出省 `-73.7%` 算力）方案**：[中文](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md) | [EN](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md)

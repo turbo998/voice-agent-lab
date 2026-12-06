@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **714 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **715 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (714 Bilingual Guides)
+## 3. Solution Architect Selection Guides (715 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (691 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (692 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -758,3 +758,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 712. **Veterinary Clinic, 24×7 Emergency Pet Hospital Triage (`ASPCA Poison Control`) & Pet Boarding/Grooming Voice Concierge Selection Guide (`<80ms` Blocked-Cat / `GDV` / Feline-Lily / `Xylitol` `mg/kg` Toxin Preemptor + Species-Specific Surgical Fasting Lock + `IDEXX / Covetrus / ezyVet` Vaccine Gate): Captures `38.4%` Missed Front-Desk Calls (`+$11,200/clinic/mo`), Blocks Unsafe Brachycephalic Home Emesis & Fatal Rabbit Fasting (`0.00%` Error, Cutting Surgical Cancels from `19.4% → 2.1%`) & Enforces `Rabies + Bordetella` Boarding Contagion Locks**: [EN](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.en.md) | [中文](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.md)
 713. **Law Firm 24×7 Legal Intake, Personal Injury / Mass-Tort Qualification (`Clio / Filevine / Litify`) & Corporate Legal Helpdesk Selection Guide (`<60ms` Stage-1 `ABA Rule 1.18` Adverse-Party Conflict Screen + `<15ms` `Rule 5.5` Zero-`UPL` Lock + In-Call `<400ms` `DocuSign` e-Retainer): Captures `41.6%` After-Hours `$800` PPC Leads to Lift Signed-Retainer Conversion from `24.2% → 58.6%` (`+142%` in `90s`), Eliminates Conflict Taint & `UPL` Liability (`0.00%` Violations) & Automates Written Non-Engagement Notices (`+$84,000/mo` Net Fee Value per Firm)**: [EN](./legal-intake-personal-injury-class-action-law-firm-voice-concierge-selection-faq.en.md) | [中文](./legal-intake-personal-injury-class-action-law-firm-voice-concierge-selection-faq.md)
 714. **Home Services (`HVAC`, Plumbing, Electrical, Garage Door & Residential Solar) 24×7 Booking & `ServiceTitan / Housecall Pro` Field Dispatch Selection Guide (In-Call `<400ms` Equipment Nameplate Serial OCR + 4-Factor `[Skill ∩ Van_Stock ∩ Age>=12y Turnover Tech ∩ <=18m Zone]` Dispatch + Homeowner-vs-Tenant Billing Gate): Captures `39.2%` Missed Heatwave/Freeze Calls (`+$34,500/mo` per 20-Truck Fleet), Lifts First-Time Fix Rate from `68.6% → 92.4%` (`+$285 [+31.6%]` Ticket Lift) & Eliminates `14.8%` Unauthorized Tenant Bad Debt (`0.00%` Write-Offs)**: [EN](./home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.en.md) | [中文](./home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.md)
+715. **2026 Enterprise `STT` & `TTS` Engine Head-to-Head Benchmark & Selection Guide (Milestone `#715`: `Azure AI Speech [CNV / PhraseList / Fast STT]` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. Self-Hosted `Whisper-v3-Turbo / VoxCPM2`): Proves Shared-`CNV_Voice_ID` Eliminates Mid-Call Voice Splits With `GPT-Realtime`, Cuts `8kHz` PSTN Jargon `WER` from `26.4% → 1.8%` via `<50ms` Per-Call `PhraseList` Injection, Enforces `0.00%` Pronunciation Errors via `W3C SSML 1.1 / IPA` & Establishes the `180,000-Min/Mo` `NVIDIA L4` Hybrid GPU Break-Even (`-73.7%` Cost)**: [EN](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md) | [中文](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md)

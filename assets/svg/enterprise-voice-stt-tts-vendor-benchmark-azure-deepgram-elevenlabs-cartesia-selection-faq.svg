@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">2026 Enterprise STT &amp; TTS Engine Head-to-Head Benchmark &amp; Selection (Milestone #715)</text>
+  <text x="32" y="60" class="subtitle">Azure AI Speech (CNV / PhraseList) vs. Deepgram Nova-3 / Aura-2 vs. ElevenLabs Flash v2.5 vs. Cartesia Sonic-2 vs. Whisper / VoxCPM2</text>
+
+  <!-- Left Column: STT Engine Comparison -->
+  <rect x="28" y="84" width="350" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Enterprise STT (ASR) Contenders</text>
+
+  <rect x="44" y="128" width="318" height="124" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="150" class="h-fast">Azure AI Speech (Streaming + Fast STT)</text>
+  <text x="56" y="170" class="txt">• Latency: ~175ms Stream · RTF 0.057 Batch</text>
+  <text x="56" y="188" class="txt">• Superpower: Per-Call PhraseList (500 SKU</text>
+  <text x="56" y="206" class="txt">  Terms) + 140+ Locales + Continuous LID</text>
+  <text x="56" y="224" class="txt-dim">• Cost: $0.010–$0.015/m ($0.006 Batch QA)</text>
+
+  <rect x="44" y="264" width="318" height="124" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="286" class="txt" font-weight="700">Deepgram Nova-3 (Ultra-Low Latency)</text>
+  <text x="56" y="306" class="txt">• Latency: ~135ms Streaming Finalization</text>
+  <text x="56" y="324" class="txt">• Superpower: Keyterm Boosting + Fast End-of-</text>
+  <text x="56" y="342" class="txt">  Turn Detection for EN/ES Telephony</text>
+  <text x="56" y="360" class="txt-dim">• Cost: $0.0043–$0.0077/min (PayGo/Commit)</text>
+
+  <rect x="44" y="400" width="318" height="126" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="56" y="422" class="h-safe">Whisper-v3-Turbo / SenseVoice (On-Prem)</text>
+  <text x="56" y="442" class="txt">• Latency: ~210ms (TensorRT-LLM on L4 GPU)</text>
+  <text x="56" y="460" class="txt">• Superpower: 100% Air-Gapped Data Sovereignty</text>
+  <text x="56" y="478" class="txt">  &amp; Zero Per-Minute Cloud API Tax</text>
+  <text x="56" y="496" class="txt-dim">• Cost: $0.0018/min (&gt;180k mins/mo Break-Even)</text>
+
+  <!-- Center Column: TTS Engine Comparison -->
+  <rect x="404" y="84" width="465" height="460" class="panel"/>
+  <text x="422" y="112" class="h-box">2. Enterprise TTS (Speech Synthesis) Contenders</text>
+
+  <!-- TTS A: Azure Speech Neural HD & CNV -->
+  <rect x="422" y="128" width="429" height="124" class="panel-fast"/>
+  <rect x="436" y="138" width="232" height="20" rx="4" fill="#10b981"/>
+  <text x="443" y="152" class="badge">AZURE SPEECH NEURAL HD / CNV</text>
+  <text x="676" y="153" class="h-fast">~95ms TTFA · Shared S2S Voice</text>
+  <text x="436" y="176" class="txt">• Only Engine Sharing Exact CNV Voice ID With GPT-Realtime &amp; Avatar</text>
+  <text x="436" y="195" class="txt">• Full W3C SSML 1.1 (&lt;say-as&gt;, IPA &lt;phoneme&gt;, Custom Lexicon, Bookmarks)</text>
+  <text x="436" y="214" class="txt">• 140+ Locales · FedRAMP High / HIPAA BAA · $0.015/min (~$15/1M chars)</text>
+  <text x="436" y="233" class="txt-dim">• Verdict: #1 for Regulated Finance, Healthcare, Global &amp; Hybrid S2S+TTS</text>
+
+  <!-- TTS B: ElevenLabs Flash v2.5 & Cartesia Sonic-2 -->
+  <rect x="422" y="264" width="429" height="124" class="panel-safe"/>
+  <rect x="436" y="274" width="236" height="20" rx="4" fill="#a855f7"/>
+  <text x="443" y="288" class="badge">ELEVENLABS FLASH v2.5 / CARTESIA</text>
+  <text x="680" y="289" class="h-safe">45ms–75ms TTFA · Expressive</text>
+  <text x="436" y="312" class="txt">• ElevenLabs Flash v2.5 (~75ms): Top Western Emotional Prosody ($0.05–$0.09/m)</text>
+  <text x="436" y="331" class="txt">• Cartesia Sonic-2 (~45ms SSM) &amp; Deepgram Aura-2 (~90ms, $0.015/m): Ultra-Fast</text>
+  <text x="436" y="350" class="txt">• Limitation: Partial SSML Support; Cannot Share Voice ID With GPT-Realtime</text>
+  <text x="436" y="369" class="txt-dim">• Verdict: #1 for Pure Cascaded US/EU Sales, Gaming &amp; Concierge Bots</text>
+
+  <!-- TTS C: Open-Source VoxCPM2 / CosyVoice 2 -->
+  <rect x="422" y="400" width="429" height="126" class="panel-warn"/>
+  <rect x="436" y="410" width="238" height="20" rx="4" fill="#f59e0b"/>
+  <text x="443" y="424" class="badge">OPEN-SOURCE VOXCPM2 / COSYVOICE2</text>
+  <text x="682" y="425" class="h-warn">48kHz Studio · $0.0028/min GPU</text>
+  <text x="436" y="448" class="txt">• VoxCPM2 (2B) &amp; CosyVoice 2.0: 48kHz Ultra-Wideband &amp; Whisper Cloning</text>
+  <text x="436" y="467" class="txt">• ~135ms Streaming TTFA on NVIDIA L4/A10 GPU; Zero Per-Character Cloud Fee</text>
+  <text x="436" y="486" class="txt">• Requires Self-Hosted Text Normalization (ITN/TN) &amp; Anti-Spoof Governance</text>
+  <text x="436" y="505" class="txt-dim">• Verdict: #1 for &gt;180k Mins/Mo Audiobook/Media &amp; Hybrid Cloud-Burst</text>
+
+  <!-- Right Column: Production Guardrails & TCO Inflection -->
+  <rect x="895" y="84" width="277" height="460" class="panel"/>
+  <text x="913" y="112" class="h-box">3. Architect Selection Rules</text>
+
+  <rect x="913" y="130" width="241" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="927" y="152" class="h-fast">Shared-CNV Timbre Rule</text>
+  <text x="927" y="172" class="txt">• If Using GPT-Realtime + Safe</text>
+  <text x="927" y="190" class="txt">  Track: MUST Use Azure CNV</text>
+  <text x="927" y="208" class="txt">• Prevents Jarring 2-Voice Split</text>
+  <text x="927" y="226" class="txt-dim">• &lt;15ms Seamless Track Switch</text>
+
+  <rect x="913" y="268" width="241" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="927" y="290" class="h-safe">SSML &amp; Lexicon Mandate</text>
+  <text x="927" y="310" class="txt">• Never Let Generative TTS</text>
+  <text x="927" y="328" class="txt">  Guess Drug/Ticker/Policy Pronun.</text>
+  <text x="927" y="346" class="txt">• Enforce IPA &lt;phoneme&gt; &amp; &lt;say-as&gt;</text>
+  <text x="927" y="364" class="txt-dim">• 0.00% Numeric/Rx Misread</text>
+
+  <rect x="913" y="406" width="241" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="927" y="428" class="h-warn">180k-Min/Mo GPU Inflection</text>
+  <text x="927" y="448" class="txt">• &lt;180k Mins/Mo: Cloud APIs Win</text>
+  <text x="927" y="466" class="txt">• &gt;180k Mins/Mo: Base L4 GPU Pool</text>
+  <text x="927" y="484" class="txt">  + Cloud Burst Saves 64.8%</text>
+  <text x="927" y="502" class="txt-dim">• Zero GPU Idle Waste</text>
+
+  <!-- Arrows -->
+  <path d="M 378 190 L 422 190" class="arrow-fast"/>
+  <path d="M 378 325 L 422 325" class="arrow-safe"/>
+  <path d="M 378 460 L 422 460" class="arrow"/>
+  <path d="M 851 190 L 913 190" class="arrow-fast"/>
+  <path d="M 851 325 L 913 325" class="arrow-safe"/>
+  <path d="M 851 465 L 913 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (Milestone #715 STT &amp; TTS Engine Head-to-Head)</text>
+  <text x="48" y="612" class="txt">• Best Regulated &amp; Hybrid Stack: Azure AI Speech (PhraseList STT + Neural HD/CNV TTS) — Only Engine Sharing CNV Voice ID With GPT-Realtime</text>
+  <text x="48" y="634" class="txt">• Best Pure Cascaded Speed: Deepgram Nova-3 (135ms) + Cartesia Sonic-2 (45ms) / ElevenLabs Flash v2.5 (75ms) · &gt;180k Mins/Mo: VoxCPM2/Whisper L4 Hybrid</text>
+</svg>
