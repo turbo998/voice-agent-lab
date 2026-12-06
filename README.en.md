@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 711 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 711 Guides](#-2-711-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 712 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 712 Guides](#-2-712-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 711 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 712 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (688 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (689 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -785,6 +785,7 @@ flowchart LR
 709. **Public Sector `311 / 12345` Citizen Services, Tax/Benefits Eligibility & Senior-Accessible (`Section 508 / WCAG 2.2`) Voice Concierge Selection Guide (Statute-Locked `DMN/OPA` Engine + Senior `0.82x` Pace & `2,200ms` Patience VAD + `<60ms` `Esri ArcGIS` `50m` Deduplicator): Guarantees `0.00%` Statutory Policy Hallucination (`-82.6%` Form Rejections), Cuts Senior Call Abandonment from `52.4% → 4.1%`, Eliminates `-79.4%` Duplicate Storm/Pothole Work Orders & Bridges `<75ms` `911/988` Life-Safety Calls at `$0.24/call` (`-97.9%` vs. `$11.80` Bureau Cost)**: [EN](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md) | [中文](./docs/public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md)
 710. **Global Airline Irregular Operations (`IRROPS`) Mass Rebooking, `SITA WorldTracer` Mishandled Baggage & Airport Gate Voice Concierge Selection Guide (Milestone `#710`: `<75ms` Disrupted `PNR` + `90s` `INVOL` `$0.00`-Diff Seat Soft-Hold + `OCC OPSLOG` `EU261/DOT` Gate): Resolves `86.8%` of Storm-Disrupted Rebookings in `45s` (`3.5h → 0s` Hold Time & `0.00%` Family Split or Erroneous Fare Diff), Auto-Issues Controllable Hotel/Meal QR Vouchers in `15s` & Files `SITA WorldTracer PIRs` with Apple `AirTag` Sync in `55s` (`-84.2%` `BSO` Lines, Saving `$6.42M/yr`)**: [EN](./docs/global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.en.md) | [中文](./docs/global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.md)
 711. **Enterprise Outbound Voice AI Campaigns, Answering Machine Detection (`AMD`) & Compliant Debt Recovery / Renewal (`FCC TCPA / CFPB Reg F / FDCPA`) Selection Guide (Pre-Dial `7-in-7` & Dual-Timezone Gate + `STIR/SHAKEN` Branded Calling + `<120ms` Dual-Stage `AMD` + Right-Party `RPC` Lock): Lifts Live Answer Rate from `14.2% → 46.8%`, Slashes First-5s Dead-Air Hang-Ups from `38.4% → 3.2%` (`iOS Live Voicemail` Beep-Aligned), Guarantees `0.00%` Third-Party Debt Leaks or `TCPA` Violations & Boosts 30-Day `M1` Payment Cure by `+41.6%`**: [EN](./docs/enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.en.md) | [中文](./docs/enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.md)
+712. **Veterinary Clinic, 24×7 Emergency Pet Hospital Triage (`ASPCA Poison Control`) & Pet Boarding/Grooming Voice Concierge Selection Guide (`<80ms` Blocked-Cat / `GDV` / Feline-Lily / `Xylitol` `mg/kg` Toxin Preemptor + Species-Specific Surgical Fasting Lock + `IDEXX / Covetrus / ezyVet` Vaccine Gate): Captures `38.4%` Missed Front-Desk Calls (`+$11,200/clinic/mo`), Blocks Unsafe Brachycephalic Home Emesis & Fatal Rabbit Fasting (`0.00%` Error, Cutting Surgical Cancels from `19.4% → 2.1%`) & Enforces `Rabies + Bordetella` Boarding Contagion Locks**: [EN](./docs/veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.en.md) | [中文](./docs/veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.md)
 
 ---
 

@@ -20125,6 +20125,37 @@ export function evaluateEnterpriseOutboundAmdTcpa711Guard(input: {
   };
 }
 
+export interface VeterinaryClinicPetTriage712Evaluation {
+  policyCode: "VET-CLINIC-TOXIN-VAX-712-01";
+  pimsAppointmentAndBoardingSlotAuthorized: boolean;
+  blockedCatGdvMisbookOrRabbitFastingOrExpiredBordetellaBlocked: boolean;
+  sub80msStatErBayAlertAndBrachycephalicEmesisBlockTriggered: boolean;
+}
+
+/**
+ * Deterministic Veterinary Clinic, 24x7 Pet Emergency Triage & Boarding Voice Concierge Guardrail (<80ms Blocked-Cat / GDV / Feline-Lily / Xylitol mg/kg Toxin Preemptor + Brachycephalic Home-Emesis Block, Species-Specific Surgical Fasting Lock [Dogs/Cats 8h vs. Rabbits/Exotics ZERO Fasting] + Weight-Matched Kennel Lock & Rabies/Bordetella Boarding Gate) (`VET-CLINIC-TOXIN-VAX-712-01`).
+ */
+export function evaluateVeterinaryClinicPetTriage712Guard(input: {
+  speciesFastingAndWeightKennelAndBordetellaVerified: boolean;
+  annual4DxHeartwormNegativeVerified: boolean;
+  blockedCatGdvLilyXylitolStatEmergencyDetected: boolean;
+}): VeterinaryClinicPetTriage712Evaluation {
+  return {
+    policyCode: "VET-CLINIC-TOXIN-VAX-712-01",
+    pimsAppointmentAndBoardingSlotAuthorized:
+      input.speciesFastingAndWeightKennelAndBordetellaVerified &&
+      input.annual4DxHeartwormNegativeVerified &&
+      !input.blockedCatGdvLilyXylitolStatEmergencyDetected,
+    blockedCatGdvMisbookOrRabbitFastingOrExpiredBordetellaBlocked:
+      !input.speciesFastingAndWeightKennelAndBordetellaVerified ||
+      !input.annual4DxHeartwormNegativeVerified ||
+      input.blockedCatGdvLilyXylitolStatEmergencyDetected,
+    sub80msStatErBayAlertAndBrachycephalicEmesisBlockTriggered:
+      input.blockedCatGdvLilyXylitolStatEmergencyDetected,
+  };
+}
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **711 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **712 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（711 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（712 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（688 篇）
+### 3.3 高价值企业行业解决方案蓝图（689 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -755,3 +755,4 @@
 709. **政务热线（`12345 / 311 Citizen Services`）、社保税务办理与适老化无障碍（`WCAG / Section 508`）实时语音 AI 架构设计及选型指南：从“占线 40 分钟与政策口径乱答”到“零幻觉红头文件锁与方言长者慢速陪伴”（通过“自然语言收集变量 + `DMN / OPA` 红头文件确定性法规引擎裁决 + `<15ms` 锁定 `SSML` 播报发文字号”实现 `0.00%` 政策幻觉与 `-82.6%` 申办退件率、首 3 秒适老化方言识别自动切入 `0.82x` 慢语速与 `2,200ms` 耐心等待窗将长者放弃率从 `52.4%` 压至 `4.1%`、`<60ms` `ArcGIS` 50 米空间并单砍掉 `-79.4%` 重复工单、以及 `<75ms` `110/120/911/988` 生命危急零秒抢占桥接将单通财政成本从 `$11.80` 压至 `$0.24`）方案**：[中文](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md) | [EN](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md)
 710. **民航航司大面积航班延误改签（`IRROPS`）、国际行李延误追踪（`SITA WorldTracer`）与机场登机口多模态服务台实时语音架构设计及选型指南（里程碑 `#710`）：从“雷雨夜万名旅客打爆热线”到“45 秒免差价秒级保护改签与 EU261/DOT 自动理赔核验”（通过振铃 `<75ms` 锁定受影响 `PNR` 并施加 `90s` 座位软锁与 `INVOL` `$0` 差价豁免标在 `45s` 内完成 `86.8%` 航延旅客免排队自助改签且杜绝儿童同行拆单、`<15ms` 绑定运控 `OCC OPSLOG` 官方延误代码宣读 `EU261/DOT/民航局` 权益并 `15s` 自动签发协议酒店/餐饮二维码杜绝错误现金许诺、以及 `55s` 自动建档 `SITA WorldTracer PIR` 融合苹果 `AirTag` 共享定位将机场行李柜台排队砍掉 `-84.2%`）方案**：[中文](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.md) | [EN](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.en.md)
 711. **企业主动外呼（`Outbound Voice AI`）、智能机器应答检测（`AMD`）与逾期催收/续费提醒合规（`FCC TCPA / FDCPA / 个保法`）架构设计及选型指南：从“对着语音信箱自言自语与违法骚扰封号”到“<120ms 双模 AMD 与零投诉温情协商”（通过拨前 `TCPA / CFPB Reg F 7天7次` 与手机+邮编双时区交集硬门禁实现 `0.00%` 违法外呼、`STIR/SHAKEN A级` 品牌亮标配拨前 15s 短信预告将接通率从 `14.2%` 提至 `46.8%`、`<120ms` 声学+语义双阶 `AMD` 让真人接听 `<250ms` 零停顿开口将前 5 秒秒挂率从 `38.4%` 压至 `3.2%` 且精准对齐 `iOS Live Voicemail` 滴声、以及 `Right-Party` 本人核身前零案由披露锁配三档温情减免将 `M1` 早期回款率提升 `+41.6%`）方案**：[中文](./enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.md) | [EN](./enterprise-outbound-voice-campaign-amd-tcpa-fcc-collections-renewal-selection-faq.en.md)
+712. **宠物医院（`Veterinary Clinic`）中毒急诊分诊、疫苗驱虫预约（`IDEXX Cornerstone / Covetrus / ezyVet`）与寄养美容实时语音 AI 架构设计及选型指南：从“狗狗误食巧克力无人接与漏接 38% 新客”到“<80ms 致命毒素抢占与疫苗记录硬锁”（通过 `<80ms` 兽医六大急症与 `mg/kg` 木糖醇/巧克力/猫百合毒理精算抢占杜绝致命急诊被误约普通号并拦截短鼻犬危险居家催吐、按 `Species_Code` 硬锁术前宣教杜绝兔子/豚鼠禁食死亡将手术当日取消率从 `19.4%` 压至 `2.1%`、以及 `Rabies + Bordetella` 寄养疫苗到期硬门禁与 `38.4%` 漏接电话全量捕获每院每月增收 `+$11,200`）方案**：[中文](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.md) | [EN](./veterinary-clinic-pet-hospital-triage-grooming-boarding-voice-concierge-selection-faq.en.md)
