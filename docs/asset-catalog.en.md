@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **680 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **681 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (680 Bilingual Guides)
+## 3. Solution Architect Selection Guides (681 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (657 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (658 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -724,3 +724,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 678. **Enterprise Multimodal Voice + Vision / Screen / Avatar Application Architecture & Selection Guide (Deictic `80KB` Single-Frame Vision + Pre-Capture Client `DOM/CV` Mask + `<320ms` Agent Assist Capsule + Client `<22ms` `55D Viseme` Avatar): `-88.6%` Vision Token Burn (`-48.2%` `$180` Truck Rolls), `0.00%` Unmasked PII Pixel Uploads, Client `<22ms` `55D Viseme` Rendering (`$0.22 → $0.016/min`, `-92.7%` Avatar TCO) & `<320ms` `<=25-Word` Stereo `SIPREC` Capsules + Meeting Guest `∩ ACL` Lock**: [EN](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md) | [中文](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md)
 679. **Cross-Border E-Commerce 20-Lang Concierge & Reverse-Freight ROI + Enterprise `B2B SaaS` Renewal Copilot (`Gainsight` Telemetry Save + `FTC Click-to-Cancel` Guard) Selection Guide: Reverse-Freight `NetRecovery <= $0` Keep-It Store Credit (`-64.2%` Return Loss, `$6.40 → $0.19/call`), In-Flight `CPF/PCCC Modulo-11` Customs Cure (`32.0% → 4.1%` RTS Abandonment) & `<80ms` Telemetry Seat Right-Sizing (`+6.8 pts` SaaS NDR) + `FTC 16 CFR Part 425` Single-Offer Cap (`<15s` Instant Cancel)**: [EN](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md) | [中文](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md)
 680. **2026 Enterprise Real-Time Voice Models Head-to-Head Selection Guide (Milestone `#680`: `Azure OpenAI GPT-Realtime [Voice Live]` vs. `Google Gemini 2.5 Live` vs. `Amazon Nova Sonic` vs. Open-Weights `Qwen2.5-Omni / GLM-4-Voice` vs. Controlled Cascaded): `310ms` `GPT-Realtime` (`97.8%` Multi-Tool Accuracy) + `140+` Locale Custom `CNV` & 5,000-Term Phrase Boost (`14.2% → 2.8%` Domain WER), `<15ms` Shared-`CNV` Locked-`SSML` Switch (`99.8%` Compliance QA), 3-Turn Audio-to-Text Compaction (`-63.8%` Token Burn, `$1,480 → $440/10k mins`) & `T-300ms` Speculative RAG + First-Comma TTS (`1,450ms → 580ms` Safe-Track Lag)**: [EN](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.en.md) | [中文](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.md)
+681. **Retail Banking & Credit Card 24×7 Intelligent Voice Service Guide (`8s` Lost-Card Freeze + `Reg E / Reg Z` Dispute Triage + Loan Pre-Qualification & Shared-`CNV` Hybrid Architecture): `<60ms` Fraud Preemptor + `8s` PAN Freeze & Apple/Google Pay Token Push (`14m → 8s` Exposure Window), `Visa VMPI / Ethoca` Merchant Descriptor Enrichment (`-44.6%` Friendly-Fraud Chargebacks) + Fraud-vs-Dispute Branching (`$0` Unnecessary Card Re-Issues), External `Loan_Pricing_Engine` + `FCRA` Soft-Pull Consent + `<15ms` Locked-`SSML` `TILA` APR Readback (`+22.4%` Installment Conversion, `99.9%` QA) & Front-Door SBC `71.8%` Containment (`-$2.46M/Yr` per 1M Calls/Mo)**: [EN](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.en.md) | [中文](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.md)

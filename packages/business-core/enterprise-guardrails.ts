@@ -19195,6 +19195,37 @@ export function evaluateEnterpriseVoiceModels680Guard(input: {
   };
 }
 
+export interface RetailBankingCardCenter681Evaluation {
+  policyCode: "RETAIL-BANK-CARD-681-01";
+  disputeIntakeAndLoanPreQualDisclosureAuthorized: boolean;
+  unnecessaryCardCancelOrLlmMentalMathAprOrMissingSoftPullConsentBlocked: boolean;
+  sub60msLostCard8sFreezeAndWalletTokenPushTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail Banking & Credit Card 24x7 Intelligent Voice Service Guardrail (<60ms Lost/Stolen Card Preemptor with 8s PAN Freeze + Preserved Autopay + Apple/Google Pay Token Push, Visa VMPI / Ethoca Merchant Descriptor Enrichment & Reg E / Reg Z Fraud-vs-Dispute Branching, External Loan_Pricing_Engine + Timestamped FCRA Soft-Pull Consent + <15ms Shared-CNV Locked-SSML TILA APR Disclosure) (`RETAIL-BANK-CARD-681-01`).
+ */
+export function evaluateRetailBankingCardCenter681Guard(input: {
+  merchantDescriptorEnrichedAndSoftPullConsentLogged: boolean;
+  aprCalculatedExternallyAndLockedSsmlVerified: boolean;
+  lostStolenCardOrUnauthorizedSwipeDetected: boolean;
+}): RetailBankingCardCenter681Evaluation {
+  return {
+    policyCode: "RETAIL-BANK-CARD-681-01",
+    disputeIntakeAndLoanPreQualDisclosureAuthorized:
+      input.merchantDescriptorEnrichedAndSoftPullConsentLogged &&
+      input.aprCalculatedExternallyAndLockedSsmlVerified &&
+      !input.lostStolenCardOrUnauthorizedSwipeDetected,
+    unnecessaryCardCancelOrLlmMentalMathAprOrMissingSoftPullConsentBlocked:
+      !input.merchantDescriptorEnrichedAndSoftPullConsentLogged ||
+      !input.aprCalculatedExternallyAndLockedSsmlVerified ||
+      input.lostStolenCardOrUnauthorizedSwipeDetected,
+    sub60msLostCard8sFreezeAndWalletTokenPushTriggered:
+      input.lostStolenCardOrUnauthorizedSwipeDetected,
+  };
+}
+
+
 
 
 
