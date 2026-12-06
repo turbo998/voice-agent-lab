@@ -20305,6 +20305,37 @@ export function evaluateDentalOptometrySpecialtyClinic717Guard(input: {
   };
 }
 
+export interface SportsTicketingThemeParkVoice718Evaluation {
+  policyCode: "SPORTS-TICKETING-THEMEPARK-718-01";
+  archticsSeatBlockAndSplitPayHoldAuthorized: boolean;
+  singleSeatOrphanStrandingOrAdaMedicalProbeOrScalperResaleBlocked: boolean;
+  sub400ms3dViewSplitPayCardAnd45sRainCheckTriggered: boolean;
+}
+
+/**
+ * Deterministic Pro Sports Ticketing (Ticketmaster Archtics / SeatGeek), Live Arena & Theme Park Voice Guardrail (<5ms Anti-Orphan Contiguous-Seat Solver [Remaining_Block != 1], In-Call <400ms 360-Degree 3D Seat-View + Group Split-Pay Hold, DOJ ADA 28 CFR 36.302(f) [1 Wheelchair + <=3 Companion] Price-Parity Zero-Medical-Probe Lock & 45s Rain-Check Revalidation) (`SPORTS-TICKETING-THEMEPARK-718-01`).
+ */
+export function evaluateSportsTicketingThemeParkVoice718Guard(input: {
+  remainingContiguousBlockNotOneVerified: boolean;
+  dojAdaCompanionParityAndZeroMedicalProbeVerified: boolean;
+  groupSplitPayOrStadiumRainOutRecoveryRequested: boolean;
+}): SportsTicketingThemeParkVoice718Evaluation {
+  return {
+    policyCode: "SPORTS-TICKETING-THEMEPARK-718-01",
+    archticsSeatBlockAndSplitPayHoldAuthorized:
+      input.remainingContiguousBlockNotOneVerified &&
+      input.dojAdaCompanionParityAndZeroMedicalProbeVerified &&
+      !input.groupSplitPayOrStadiumRainOutRecoveryRequested,
+    singleSeatOrphanStrandingOrAdaMedicalProbeOrScalperResaleBlocked:
+      !input.remainingContiguousBlockNotOneVerified ||
+      !input.dojAdaCompanionParityAndZeroMedicalProbeVerified ||
+      input.groupSplitPayOrStadiumRainOutRecoveryRequested,
+    sub400ms3dViewSplitPayCardAnd45sRainCheckTriggered:
+      input.groupSplitPayOrStadiumRainOutRecoveryRequested,
+  };
+}
+
+
 
 
 

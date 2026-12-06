@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **717 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **718 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（717 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（718 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（694 篇）
+### 3.3 高价值企业行业解决方案蓝图（695 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -761,3 +761,4 @@
 715. **2026 企业级语音识别（`STT`）与语音合成（`TTS`）核心引擎全维度实测对比及选型指南（里程碑 `#715`）：`Azure AI Speech` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. 开源 `Whisper-v3-Turbo / CosyVoice 2 / VoxCPM2`（确立混合双轨架构下唯有 `Azure Speech CNV` 能与 `GPT-Realtime` 共享同一 `CNV_Voice_ID` 杜绝中途变声、振铃 `<50ms` 动态注入 500 个专属药名/SKU 热词将 `8kHz` 电话线专有名词 `WER` 从 `26.4%` 压至 `1.8%`、强制 `W3C SSML 1.1 <say-as>` 与 `IPA` 音标词典实现 `0.00%` 多音字与金额读错、以及 `18万分钟/月` 自建 `NVIDIA L4` 开源基荷配云溢出省 `-73.7%` 算力）方案**：[中文](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md) | [EN](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md)
 716. **企业联络中心平台（`CCaaS`：`Genesys Cloud` / `NICE CXone` / `Amazon Connect` / `Dynamics 365 Contact Center` / `Cisco Webex CC`）无缝接入实时语音大模型架构设计及选型指南：从“推翻重来换呼叫中心”到“SIP BYOC 前置分流与零丢单热转人工”（通过边缘 `SBC` 前置 `SIP BYOC` 首线拦截就地办结 `72%` 进线每年立省 `$64.8万` `CCaaS IVR` 端口过路费、转人工前 `<50ms` 核验技能组实时排队时长 `EWT > 180s` 自动触发虚拟占位回呼、在 `SIP UUI` 传递 `36字节 UUID` 从 `Redis` `<150ms` 还原完整核身绿标与工单草稿实现 `0.00%` 重复追问、以及转后自动切为旁路耳语配 `8s` 自动生成话后小结 `ACW` 将人工 `AHT` 缩短 `-38.4%`）方案**：[中文](./contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.md) | [EN](./contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.en.md)
 717. **口腔连锁（种植牙 / 正畸隐适美 / 根管急诊 `Dentrix / Open Dental`）与眼科视光中心（白内障 / 近视手术 / 视网膜脱落分诊）实时语音 AI 架构设计及选型指南：从“种植牙线索流失 44% 与保险额度算错”到“视网膜闪光黑影 <75ms 急诊抢占与 CDT 编码核保”（通过 `<75ms` 护眼保牙急症抢占指导脱落恒牙泡冷牛奶 `60m` 内回植、化学溅眼原地流动水冲 `15m` 并秒锁视网膜脱离眼底急诊、通话中 `<400ms` 拍医保卡 `<90ms` 核清牙科 `PPO/DHMO` 剩余年额度与眼科 `VSP/医疗险` 分流将账单纠纷压降 `-78.6%`、以及原子对齐 `[洁牙椅50m ∩ 牙医10m]` 与近视手术隐形眼镜停戴 `7/14/21天` 日历锁将术前废号率从 `26.8%` 压至 `1.2%` 单院月增收 `+$28,400`）方案**：[中文](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md) | [EN](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md)
+718. **职业体育赛事票务（`Ticketmaster Archtics / SeatGeek` 季票与包厢销售）、大型演唱会与主题乐园（`Theme Park` 尊享导览）实时语音与多模态 AI 架构设计及选型指南：从“开票日万通电话排队与包厢空置”到“通话中 3D 球场视角选座与雨天改期秒退”（通过通话中 `<400ms` 推送 `360° 3D 球场实景视角卡` 与好友 AA 分摊锁座 `Split-Pay` 将团票与豪华包厢转化率拉升 `+38.4%`、`<5ms` `Remaining_Block != 1` 零单数孤座约束求解每年保住 `$34万+` 座位残值、`DOJ ADA` 轮椅 `1+3` 同价陪同锁实现 `100%` 无障碍合规、以及季票闲置场次 `30s` 置换与乐园雷雨 `45s` 自动补券年创效 `+$286万`）方案**：[中文](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.md) | [EN](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.en.md)

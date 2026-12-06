@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **717 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **718 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (717 Bilingual Guides)
+## 3. Solution Architect Selection Guides (718 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (694 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (695 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -761,3 +761,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 715. **2026 Enterprise `STT` & `TTS` Engine Head-to-Head Benchmark & Selection Guide (Milestone `#715`: `Azure AI Speech [CNV / PhraseList / Fast STT]` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. Self-Hosted `Whisper-v3-Turbo / VoxCPM2`): Proves Shared-`CNV_Voice_ID` Eliminates Mid-Call Voice Splits With `GPT-Realtime`, Cuts `8kHz` PSTN Jargon `WER` from `26.4% → 1.8%` via `<50ms` Per-Call `PhraseList` Injection, Enforces `0.00%` Pronunciation Errors via `W3C SSML 1.1 / IPA` & Establishes the `180,000-Min/Mo` `NVIDIA L4` Hybrid GPU Break-Even (`-73.7%` Cost)**: [EN](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md) | [中文](./enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md)
 716. **Enterprise Contact Center (`CCaaS`: `Genesys Cloud`, `NICE CXone`, `Amazon Connect`, `Dynamics 365 Contact Center` & `Cisco Webex CC`) Voice AI Integration Selection Guide (Front-Door `SBC SIP BYOC` vs. `AudioHook` WebSocket + `36B SIP UUI` + `<150ms` `Redis` Screen-Pop): Deploys in `2 Weeks` Without Rip-and-Replace, Bypasses `72%` of Metered `CCaaS` IVR Ports (`-$648k/yr` Port Tax), Guarantees `0.00%` Context Loss on Transfer (`EWT > 180s` Virtual Callback) & Cuts Human `AHT` by `-38.4%` (`95s → 8s` Auto-`ACW`)**: [EN](./contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.en.md) | [中文](./contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.md)
 717. **Dental DSO (`Dentrix / Open Dental / Eaglesoft`) & Ophthalmology / Optometry Specialty Clinic Voice Concierge Selection Guide (`<75ms` Retinal-Detachment / Knocked-Out Tooth `60m` Cold-Milk Preemptor + `<90ms` `EDI 270/271` `CDT` Annual-Max & `VSP`/Medical Split + `[Hygiene 50m ∩ DDS 10m]` & `LASIK` Lens-Washout Gate): Captures `41.8%` Missed Implant/`Invisalign`/`LASIK` Leads (`+$28,400/clinic/mo`), Slashes Pre-Op Contact-Lens/Pre-Med Aborts from `26.8% → 1.2%` & Cuts Insurance Disputes by `-78.6%`**: [EN](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md) | [中文](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md)
+718. **Pro Sports Franchise Ticketing (`Ticketmaster Archtics / SeatGeek`), Live Arena Events & Theme Park VIP Concierge Selection Guide (In-Call `<400ms` `360°` 3D Seat-View & Group `Split-Pay` + `<5ms` Anti-Orphan Seat Solver + `DOJ ADA 28 CFR § 36.302(f)` Companion Lock): Lifts Group & Luxury Suite Conversion by `+38.4%`, Eliminates Single-Seat Orphan Stranding (`+$340k/yr` Saved Inventory), Boosts `STM` Renewals by `+9.4 pts` & Resolves `89.2%` of Storm Rain-Out Surges in `45s` (`+$2.86M/yr` Venue Gain)**: [EN](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.en.md) | [中文](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.md)
