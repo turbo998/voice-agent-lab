@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 692 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 692 篇选型指南](#-二692-篇企业级语音架构选型指南中英双语) |
+| **🧭 693 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 693 篇选型指南](#-二693-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、692 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、693 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（669 篇）
+### 3.3 高价值企业行业解决方案蓝图（670 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -766,6 +766,7 @@ flowchart LR
 690. **企业内部 IT 服务台（`ServiceNow / Jira`）与安全运营员工语音 Copilot 实战指南（里程碑 `#690`）：振铃期终端遥测自愈（`Intune / Jamf`）、全员断网风暴 `12 秒` 拦截与防社工 `MFA` 硬门控（振铃 `<90ms` 预拉取员工电脑 `Intune/Nexthink` 遥测在 `55秒` 内远程推送证书/重启服务自助办结 `74.2%` L1 工单将单票成本从 `$22.00` 压至 `$0.38`、全局 `ServiceNow P1` 故障 `12秒` 广播并自动挂载主故障单分流 `93.8%` 重复来电、严禁纯语音重置 `MFA/TAP` 强制主管 `Teams` 或 `Entra Verified ID` 联签实现 `0.00%` 社工夺权、以及 `48位 BitLocker` 密钥手机分块推卡将蓝屏救援从 `11m` 压至 `65s` 为 5 万员工企业年省 `$572万`）方案**：[中文](./docs/enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.md) | [EN](./docs/enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.en.md)
 691. **智能网联汽车（`Connected Car`）车载语音管家与 4S 店售后预约（`DMS`）端云协同实战指南：仪表盘故障灯诊断、超充桩 `15 秒` 自愈、维保三源交集锁与平台选型对比（`<85ms` 读取车辆 `CAN/OBD DTC` 故障码精准区分红灯立即靠边派拖车与黄灯安全驶入门店砍掉 `64.8%` 的 `$195` 冤枉拖车费、车速 `>5mph` 强制 `<=18字` 行车防分心极简播报、超充桩 `OCPP 2.0.1` 校验 `Amps == 0.0A` 零电流安全解枪锁在 `15秒` 内自愈 `81.4%` 充电故障、以及 4S 店 `DMS [认证技师 ∩ 工位 ∩ 备件在库]` 三源原子锁将缺件白跑从 `22.4%` 清零并带动在修工单 `RO` 增收 `+$310/台`）方案**：[中文](./docs/automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.md) | [EN](./docs/automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.en.md)
 692. **电信运营商与 5G 移动通信客服热线（`10086 / 10000 / Verizon / T-Mobile` 级架构）智能语音实战指南：漫游天价账单（`Bill Shock`）秒级拆解、追溯叠加包改批、携号转网挽留与平台选型对比（振铃 `<75ms` 在 `Amdocs/亚信 BSS` 中算清本月与上月唯一异动差额科目配手机可视化账单卡将账务一次解决率 `FCR` 从 `51.0%` 提至 `88.6%`、出国忘买包产生 `$180` 按量漫游费自动在 `25秒` 内追溯改批为 `$30` 漫游周包砍掉 `68.4%` 差旅后离网、基于近 6 个月真实用量单次精准降档合规挽留 `29.4%` 携转客户配 `<15ms` 锁定 `SSML` 合约播报、以及物理严禁纯语音换发 `eSIM` 实现 `0.00%` `SIM-Swap` 盗号）方案**：[中文](./docs/telecom-5g-mobile-carrier-bill-shock-roaming-pack-churn-retention-voice-selection-faq.md) | [EN](./docs/telecom-5g-mobile-carrier-bill-shock-roaming-pack-churn-retention-voice-selection-faq.en.md)
+693. **快递物流与同城即时配送（`顺丰 / 京东 / FedEx / DHL / UPS` 级架构）智能语音客服与末端派送实战指南：“已签收未收到”实拍图寻件、派送时间窗改约、防盗改址锁与平台选型对比（免背诵 15 位运单号振铃 `<70ms` 按手机号与始发地/品类 2 秒锁定运单、`<400ms` 推送 `ePOD` 签收实拍照片并口语指路门口放置点在 `25秒` 内当场化解 `63.4%` 乌龙丢件理赔、`GPS >35m` 错投邻楼 `<2秒` 震动召回派件员巴枪将追回率从 `38.0%` 提至 `89.4%`、以及快递柜格口预锁砍掉 `58.2%` 二次空跑配高价值件禁改址防盗锁将单通成本从 `$2.40` 压至 `$0.07`）方案**：[中文](./docs/logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.md) | [EN](./docs/logistics-express-parcel-last-mile-delivery-reschedule-proof-of-delivery-voice-selection-faq.en.md)
 
 ---
 

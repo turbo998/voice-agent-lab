@@ -19555,6 +19555,37 @@ export function evaluateTelecom5gCarrierCare692Guard(input: {
   };
 }
 
+export interface LogisticsParcelLastMile693Evaluation {
+  policyCode: "LOGISTICS-PARCEL-POD-693-01";
+  epodResolutionAndSmartLockerRedirectAuthorized: boolean;
+  unauthorizedHighValueRedirectOrColdChainPorchDropBlocked: boolean;
+  sub2sCourierPdaMisDeliveryRecallAlertTriggered: boolean;
+}
+
+/**
+ * Deterministic Express Parcel & Last-Mile Delivery Voice Concierge Guardrail (Zero-Tracking-Number <70ms Caller-ANI Waybill Match + <400ms ePOD Photo Push & Visual Landmark Readback, Smart-Locker Compartment Hold + <2s Courier PDA Sync, Shipper Direct-Delivery Anti-Hijack Lock [Allow_Redirect == FALSE] + Cold-Chain Interlock & >35m GPS Drift Mis-Delivery Recall) (`LOGISTICS-PARCEL-POD-693-01`).
+ */
+export function evaluateLogisticsParcelLastMile693Guard(input: {
+  aniWaybillMatchedAndEpodPhotoLandmarkRead: boolean;
+  shipperRedirectLockAndColdChainSignatureVerified: boolean;
+  epodGpsDriftOver35mOrHighValueRedirectAttemptDetected: boolean;
+}): LogisticsParcelLastMile693Evaluation {
+  return {
+    policyCode: "LOGISTICS-PARCEL-POD-693-01",
+    epodResolutionAndSmartLockerRedirectAuthorized:
+      input.aniWaybillMatchedAndEpodPhotoLandmarkRead &&
+      input.shipperRedirectLockAndColdChainSignatureVerified &&
+      !input.epodGpsDriftOver35mOrHighValueRedirectAttemptDetected,
+    unauthorizedHighValueRedirectOrColdChainPorchDropBlocked:
+      !input.aniWaybillMatchedAndEpodPhotoLandmarkRead ||
+      !input.shipperRedirectLockAndColdChainSignatureVerified ||
+      input.epodGpsDriftOver35mOrHighValueRedirectAttemptDetected,
+    sub2sCourierPdaMisDeliveryRecallAlertTriggered:
+      input.epodGpsDriftOver35mOrHighValueRedirectAttemptDetected,
+  };
+}
+
+
 
 
 

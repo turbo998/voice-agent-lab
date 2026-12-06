@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg693" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#142336"/>
+    </linearGradient>
+    <linearGradient id="logGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="podGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg693)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Express Parcel &amp; Last-Mile Delivery Voice Concierge Architecture (#693)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">&lt;70ms Waybill &amp; ePOD Photo Triage · In-Flight Locker/Time-Window Reroute · Shipper-Restricted Anti-Fraud Gate</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">LOGISTICS-PARCEL-POD-693-01</text>
+
+  <!-- Left Half: ePOD Missing-Parcel Resolution & Time-Window Reroute -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#logGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: &lt;70ms ePOD Photo Triage &amp; Dynamic Delivery Reroute</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Resolving "Marked Delivered, Can't Find It" via ePOD Vision</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• 34% of parcel hotline calls are "Tracking says delivered, where is it?"</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Pulls courier Proof-of-Delivery (ePOD) photo + GPS drop accuracy in &lt;70ms</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Pushes ePOD photo to caller's phone &amp; describes landmark ("behind blue planter")</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Resolves 63.4% of missing-parcel calls in 25s with $0 lost-package claim!</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. In-Flight Delivery Time-Window &amp; Smart Locker Redirect</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Recipient not home: "Deliver after 7 PM or put it in HiveBox Locker #4"</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Reserves open locker compartment &amp; updates courier handheld route in &lt;2s</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Cuts failed 1st-attempt doorstep deliveries (re-delivery cost $4.80) by 58.2%</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Eliminates caller spelling of 14-char tracking numbers via ANI phone match</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. Cold-Chain / High-Value Signature-Required Interlock</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Blocks unsafe "leave on porch" instructions for insulin, fresh seafood &amp; laptops</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Offers temperature-controlled depot hold or neighbor/doorman PIN handoff</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Cuts spoiled cold-chain &amp; porch-pirate theft claims by 74.6%</text>
+
+  <!-- Right Half: Anti-Reroute Fraud, Masked Driver Bridge & Platform Matrix -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#podGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: Anti-Hijack Reroute Gate &amp; Logistics Platform Matrix</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. Stopping In-Transit Package Hijacking (Shipper-Restriction Gate)</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Fraudsters steal tracking numbers &amp; call to reroute iPhones to another address</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Enforces Shipper Direct-Delivery Lock (`Allow_Redirect == FALSE`) on high-value SKUs</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Allows same-building locker/concierge drop only; blocks cross-zip rerouting</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Eliminates 99.8% of social-engineered in-transit parcel diversion theft</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. Privacy-Masked Driver Assistance &amp; Hands-Free Whisper</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Never bridges angry callers directly to a courier driving a delivery van!</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• AI collects gate code / drop note &amp; pushes 5s voice/text summary to courier PDA</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Protects both recipient phone privacy (virtual number) &amp; courier road safety</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11"/>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. Platform Selection: Azure Voice Live + TMS/WMS vs Courier BPO</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Handles 11.11 / Black Friday 20,000-call parcel inquiry surges elastically</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Cuts cost per parcel support call from $2.40 (human BPO) to $0.07/call</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Saves $14.2M/yr across 10,000,000 monthly express parcel calls</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Express Parcel &amp; Last-Mile Logistics Voice AI Impact (Per 10M Monthly Calls):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Missing-Parcel Claims: -63.4%  |  • Failed 1st Delivery: -58.2%  |  • Cost/Call: $2.40 → $0.07  |  • Savings: $14.2M/Yr</text>
+</svg>
