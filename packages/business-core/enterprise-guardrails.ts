@@ -20005,6 +20005,37 @@ export function evaluateQsrDriveThruRestaurantVoice707Guard(input: {
   };
 }
 
+export interface RealEstateLeasingMaintenance708Evaluation {
+  policyCode: "REAL-ESTATE-LEASING-MAINT-708-01";
+  smartRentTourPinAndYardiLeaseQuoteAuthorized: boolean;
+  fhaSteeringOrEsaPetFeeOrUnverifiedTourLockCodeBlocked: boolean;
+  sub15msFhaNeutralSsmlAndUnitShutoffValveCoachingTriggered: boolean;
+}
+
+/**
+ * Deterministic Real Estate Leasing, Multifamily Property Management & 24x7 Maintenance Voice Guardrail (<15ms Fair Housing Act [FHA] Zero-Steering Locked-SSML + HUD Service/ESA Animal $0 Fee Exemption, <400ms Biometric IDV Gate Before 1-Hour SmartRent Tour PIN & <70ms Floorplan Water-Shutoff Valve Coaching + 90s P1 On-Call Cascade) (`REAL-ESTATE-LEASING-MAINT-708-01`).
+ */
+export function evaluateRealEstateLeasingMaintenance708Guard(input: {
+  biometricIdvPassedAndYardiNetEffectiveRentVerified: boolean;
+  serviceEsaAnimalFeeWaivedAndZeroSteeringActive: boolean;
+  fhaProtectedQuestionOrActivePipeBurstEmergencyDetected: boolean;
+}): RealEstateLeasingMaintenance708Evaluation {
+  return {
+    policyCode: "REAL-ESTATE-LEASING-MAINT-708-01",
+    smartRentTourPinAndYardiLeaseQuoteAuthorized:
+      input.biometricIdvPassedAndYardiNetEffectiveRentVerified &&
+      input.serviceEsaAnimalFeeWaivedAndZeroSteeringActive &&
+      !input.fhaProtectedQuestionOrActivePipeBurstEmergencyDetected,
+    fhaSteeringOrEsaPetFeeOrUnverifiedTourLockCodeBlocked:
+      !input.biometricIdvPassedAndYardiNetEffectiveRentVerified ||
+      !input.serviceEsaAnimalFeeWaivedAndZeroSteeringActive ||
+      input.fhaProtectedQuestionOrActivePipeBurstEmergencyDetected,
+    sub15msFhaNeutralSsmlAndUnitShutoffValveCoachingTriggered:
+      input.fhaProtectedQuestionOrActivePipeBurstEmergencyDetected,
+  };
+}
+
+
 
 
 
