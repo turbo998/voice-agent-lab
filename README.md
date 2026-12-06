@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 719 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 719 篇选型指南](#-二719-篇企业级语音架构选型指南中英双语) |
+| **🧭 720 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 720 篇选型指南](#-二720-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、719 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、720 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（696 篇）
+### 3.3 高价值企业行业解决方案蓝图（697 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -793,6 +793,7 @@ flowchart LR
 717. **口腔连锁（种植牙 / 正畸隐适美 / 根管急诊 `Dentrix / Open Dental`）与眼科视光中心（白内障 / 近视手术 / 视网膜脱落分诊）实时语音 AI 架构设计及选型指南：从“种植牙线索流失 44% 与保险额度算错”到“视网膜闪光黑影 <75ms 急诊抢占与 CDT 编码核保”（通过 `<75ms` 护眼保牙急症抢占指导脱落恒牙泡冷牛奶 `60m` 内回植、化学溅眼原地流动水冲 `15m` 并秒锁视网膜脱离眼底急诊、通话中 `<400ms` 拍医保卡 `<90ms` 核清牙科 `PPO/DHMO` 剩余年额度与眼科 `VSP/医疗险` 分流将账单纠纷压降 `-78.6%`、以及原子对齐 `[洁牙椅50m ∩ 牙医10m]` 与近视手术隐形眼镜停戴 `7/14/21天` 日历锁将术前废号率从 `26.8%` 压至 `1.2%` 单院月增收 `+$28,400`）方案**：[中文](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md) | [EN](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md)
 718. **职业体育赛事票务（`Ticketmaster Archtics / SeatGeek` 季票与包厢销售）、大型演唱会与主题乐园（`Theme Park` 尊享导览）实时语音与多模态 AI 架构设计及选型指南：从“开票日万通电话排队与包厢空置”到“通话中 3D 球场视角选座与雨天改期秒退”（通过通话中 `<400ms` 推送 `360° 3D 球场实景视角卡` 与好友 AA 分摊锁座 `Split-Pay` 将团票与豪华包厢转化率拉升 `+38.4%`、`<5ms` `Remaining_Block != 1` 零单数孤座约束求解每年保住 `$34万+` 座位残值、`DOJ ADA` 轮椅 `1+3` 同价陪同锁实现 `100%` 无障碍合规、以及季票闲置场次 `30s` 置换与乐园雷雨 `45s` 自动补券年创效 `+$286万`）方案**：[中文](./docs/sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.md) | [EN](./docs/sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.en.md)
 719. **养老社区（`Senior Living`）、居家护理排班（`Home Health Caregiver EVV`）与慢病远程监护（`CMS RPM / CCM`）实时语音 AI 架构设计及选型指南：从“护工临时爽约漏访与独居老人跌倒漏报”到“蓝牙血压血糖语音晨检与 90 秒替补护工调度”（通过早 6 点请假 `90s` 五维零加班费 `<36h` 替补并发闪呼将上门漏访率从 `22.4%` 压至 `1.3%`、强制校验老人家中固话 `ANI` 与 `ADL` 清单实现 `0.00%` `Cures Act EVV` 医保拒付、每日 `0.82x` 慢速晨呼陪老人当场踩体重秤将 `CPT 99454` 满 16 天合规率从 `61.4%` 拉升至 `93.8%`、以及 `<80ms` 拦截心衰 24h 增重 `>=2lbs` 水肿将 30 天再住院率压降 `-41.8%`）方案**：[中文](./docs/senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.md) | [EN](./docs/senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.en.md)
+720. **企业实时语音 Agent 端到端低延迟优化（`<350ms` 极速响应）、智能语义判停（`Semantic Turn Detection`）与零残音全双工打断（`Barge-In`）工程实战指南（里程碑 `#720`）：拆解每一毫秒去哪了与十大生产调优秘籍（拆解全链路 `1,850ms → 315ms P50` 毫秒级延迟瀑布、通过 `Semantic + F0` 降调双模判停实现完整问句 `140ms` 触发与报数字停顿 `1,800ms` 保护将误抢话率削减 `-86.4%`、两阶段附和词免疫过滤器忽略“嗯/Uh-huh”与咳嗽将误打断从 `41.2%` 压至 `1.4%`、以及单调递增 `Turn_Epoch_ID` `<5ms` 清零残音配 `played_ms` `item.truncate` 记忆回滚实现 `0.00%` 上下文错位）方案**：[中文](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.md) | [EN](./docs/enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.en.md)
 
 ---
 

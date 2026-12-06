@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **719 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **720 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (719 Bilingual Guides)
+## 3. Solution Architect Selection Guides (720 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (696 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (697 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -763,3 +763,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 717. **Dental DSO (`Dentrix / Open Dental / Eaglesoft`) & Ophthalmology / Optometry Specialty Clinic Voice Concierge Selection Guide (`<75ms` Retinal-Detachment / Knocked-Out Tooth `60m` Cold-Milk Preemptor + `<90ms` `EDI 270/271` `CDT` Annual-Max & `VSP`/Medical Split + `[Hygiene 50m ∩ DDS 10m]` & `LASIK` Lens-Washout Gate): Captures `41.8%` Missed Implant/`Invisalign`/`LASIK` Leads (`+$28,400/clinic/mo`), Slashes Pre-Op Contact-Lens/Pre-Med Aborts from `26.8% → 1.2%` & Cuts Insurance Disputes by `-78.6%`**: [EN](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md) | [中文](./dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md)
 718. **Pro Sports Franchise Ticketing (`Ticketmaster Archtics / SeatGeek`), Live Arena Events & Theme Park VIP Concierge Selection Guide (In-Call `<400ms` `360°` 3D Seat-View & Group `Split-Pay` + `<5ms` Anti-Orphan Seat Solver + `DOJ ADA 28 CFR § 36.302(f)` Companion Lock): Lifts Group & Luxury Suite Conversion by `+38.4%`, Eliminates Single-Seat Orphan Stranding (`+$340k/yr` Saved Inventory), Boosts `STM` Renewals by `+9.4 pts` & Resolves `89.2%` of Storm Rain-Out Surges in `45s` (`+$2.86M/yr` Venue Gain)**: [EN](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.en.md) | [中文](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.md)
 719. **Senior Living Communities, Home Health Caregiver Dispatch (`PointClickCare / Homecare Homebase EVV`) & Chronic Care Remote Patient Monitoring (`CMS RPM / CCM CPT 99457`) Selection Guide (`<80ms` `CHF` `>=2lbs/24h` Fluid-Gain & Hypoglycemia Preemptor + `90s` 5-Factor Overtime-Safe Shift Backfill + `Cures Act` Landline-`ANI` `EVV` Lock): Cuts Caregiver Call-Out Missed Visits from `22.4% → 1.3%`, Lifts `>=16-Day` `CPT 99454` Compliance from `61.4% → 93.8%` & Reduces 30-Day `CHF` Hospital Readmissions by `-41.8%` (`+$1.46M/yr` per 2,000-Senior Agency)**: [EN](./senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.en.md) | [中文](./senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.md)
+720. **Enterprise Real-Time Voice Agent Sub-350ms Latency Engineering, Semantic End-of-Turn (`EoT`) Detection & Zero-Bleed Full-Duplex Barge-In Guide (Milestone `#720`: `1,850ms → 315ms` P50 Waterfall + 10 Production Optimization Recipes): Combines `140ms` Semantic+`F0` `EoT` Detection With `1,800ms` Digit-Slot Patience (`-86.4%` Premature Cutoffs), Two-Stage Backchannel Immunity (`"uh-huh / 嗯"` False Stops `41.2% → 1.4%`), Monotonic `Turn_Epoch_ID` `<5ms` Flush (`0.00ms` Zombie Audio) & `played_ms` `conversation.item.truncate` Cursor Rollback**: [EN](./enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.en.md) | [中文](./enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.md)
