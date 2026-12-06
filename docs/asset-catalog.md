@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **691 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **692 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（691 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（692 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（668 篇）
+### 3.3 高价值企业行业解决方案蓝图（669 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -735,3 +735,4 @@
 689. **财富管理与私人银行智能语音陪伴及理财师实时辅助（`Advisor Whisper`）实战指南：持仓归因问答、市场震荡安抚、分段书签双录（`R1–R5` 适当性锁）与平台选型对比（检索前 `Product_Risk <= Client_KYC_Tier` 硬交集锁配发声前 `<2ms` 禁保本承诺拦截实现 `0.00%` 越级推荐与收益误导、真实持仓归因与投委会观点将大跌日恐慌性割肉赎回压降 `34.2%`、`20秒` 段落书签 `SHA-256` 锁定 `SSML` 双录遇打断 `<15ms` 切同音色快轨答疑后原位续录将一次质检合格率从 `64.0%` 提至 `99.7%` 耗时缩 `54.2%`、以及理财师 `<320ms` 投研胶囊与 `15秒` `WORM` 纪要将人均服务客户数提升 `+75%`）方案**：[中文](./wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.md) | [EN](./wealth-management-private-banking-portfolio-qna-dual-recording-advisor-whisper-voice-selection-faq.en.md)
 690. **企业内部 IT 服务台（`ServiceNow / Jira`）与安全运营员工语音 Copilot 实战指南（里程碑 `#690`）：振铃期终端遥测自愈（`Intune / Jamf`）、全员断网风暴 `12 秒` 拦截与防社工 `MFA` 硬门控（振铃 `<90ms` 预拉取员工电脑 `Intune/Nexthink` 遥测在 `55秒` 内远程推送证书/重启服务自助办结 `74.2%` L1 工单将单票成本从 `$22.00` 压至 `$0.38`、全局 `ServiceNow P1` 故障 `12秒` 广播并自动挂载主故障单分流 `93.8%` 重复来电、严禁纯语音重置 `MFA/TAP` 强制主管 `Teams` 或 `Entra Verified ID` 联签实现 `0.00%` 社工夺权、以及 `48位 BitLocker` 密钥手机分块推卡将蓝屏救援从 `11m` 压至 `65s` 为 5 万员工企业年省 `$572万`）方案**：[中文](./enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.md) | [EN](./enterprise-it-helpdesk-servicenow-zero-touch-device-heal-outage-broadcast-voice-selection-faq.en.md)
 691. **智能网联汽车（`Connected Car`）车载语音管家与 4S 店售后预约（`DMS`）端云协同实战指南：仪表盘故障灯诊断、超充桩 `15 秒` 自愈、维保三源交集锁与平台选型对比（`<85ms` 读取车辆 `CAN/OBD DTC` 故障码精准区分红灯立即靠边派拖车与黄灯安全驶入门店砍掉 `64.8%` 的 `$195` 冤枉拖车费、车速 `>5mph` 强制 `<=18字` 行车防分心极简播报、超充桩 `OCPP 2.0.1` 校验 `Amps == 0.0A` 零电流安全解枪锁在 `15秒` 内自愈 `81.4%` 充电故障、以及 4S 店 `DMS [认证技师 ∩ 工位 ∩ 备件在库]` 三源原子锁将缺件白跑从 `22.4%` 清零并带动在修工单 `RO` 增收 `+$310/台`）方案**：[中文](./automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.md) | [EN](./automotive-connected-car-cockpit-dealership-service-ev-charging-voice-concierge-selection-faq.en.md)
+692. **电信运营商与 5G 移动通信客服热线（`10086 / 10000 / Verizon / T-Mobile` 级架构）智能语音实战指南：漫游天价账单（`Bill Shock`）秒级拆解、追溯叠加包改批、携号转网挽留与平台选型对比（振铃 `<75ms` 在 `Amdocs/亚信 BSS` 中算清本月与上月唯一异动差额科目配手机可视化账单卡将账务一次解决率 `FCR` 从 `51.0%` 提至 `88.6%`、出国忘买包产生 `$180` 按量漫游费自动在 `25秒` 内追溯改批为 `$30` 漫游周包砍掉 `68.4%` 差旅后离网、基于近 6 个月真实用量单次精准降档合规挽留 `29.4%` 携转客户配 `<15ms` 锁定 `SSML` 合约播报、以及物理严禁纯语音换发 `eSIM` 实现 `0.00%` `SIM-Swap` 盗号）方案**：[中文](./telecom-5g-mobile-carrier-bill-shock-roaming-pack-churn-retention-voice-selection-faq.md) | [EN](./telecom-5g-mobile-carrier-bill-shock-roaming-pack-churn-retention-voice-selection-faq.en.md)

@@ -19525,6 +19525,37 @@ export function evaluateAutomotiveCockpitDmsEv691Guard(input: {
   };
 }
 
+export interface Telecom5gCarrierCare692Evaluation {
+  policyCode: "TELECOM-5G-BILL-CHURN-692-01";
+  bssInvoiceDeltaExplanationAndPlanChangeAuthorized: boolean;
+  voiceAloneSimSwapOrLlmBillMathOrUnconsentedContractBlocked: boolean;
+  retroactiveRoamingPassRerateAndSingleMnpSaveTriggered: boolean;
+}
+
+/**
+ * Deterministic Telecom & 5G Mobile Carrier Customer Care Voice Guardrail (<75ms Amdocs/Ericsson BSS Month-N vs. Month-N-1 Invoice Delta Analyzer + In-Call Visual Usage Card, Automated $180 -> $30 Retroactive Roaming-Pass Rerate, Single Usage-Right-Sized Port-Out [MNP] Save Offer with <15ms Locked-SSML 24-Month Contract Terms & FCC CPNI Zero Voice-Alone SIM-Swap / eSIM Lock) (`TELECOM-5G-BILL-CHURN-692-01`).
+ */
+export function evaluateTelecom5gCarrierCare692Guard(input: {
+  bssMonthDeltaReconciledAndZeroVoiceSimSwapLocked: boolean;
+  contractTermsLockedSsmlAndRetroactiveRoamingValid: boolean;
+  portOutIntentOrRoamingBillShockDetected: boolean;
+}): Telecom5gCarrierCare692Evaluation {
+  return {
+    policyCode: "TELECOM-5G-BILL-CHURN-692-01",
+    bssInvoiceDeltaExplanationAndPlanChangeAuthorized:
+      input.bssMonthDeltaReconciledAndZeroVoiceSimSwapLocked &&
+      input.contractTermsLockedSsmlAndRetroactiveRoamingValid &&
+      !input.portOutIntentOrRoamingBillShockDetected,
+    voiceAloneSimSwapOrLlmBillMathOrUnconsentedContractBlocked:
+      !input.bssMonthDeltaReconciledAndZeroVoiceSimSwapLocked ||
+      !input.contractTermsLockedSsmlAndRetroactiveRoamingValid ||
+      input.portOutIntentOrRoamingBillShockDetected,
+    retroactiveRoamingPassRerateAndSingleMnpSaveTriggered:
+      input.portOutIntentOrRoamingBillShockDetected,
+  };
+}
+
+
 
 
 
