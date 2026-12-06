@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **698 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **699 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（698 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（699 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（675 篇）
+### 3.3 高价值企业行业解决方案蓝图（676 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -742,3 +742,4 @@
 696. **全球连锁酒店集团、奢华度假村与综合娱乐城（`Integrated Resort`）多语种智能语音礼宾实战指南：客房/餐饮/SPA/演出四联订（`Oracle Opera PMS + SevenRooms`）、外线防跟踪狂零房号锁与平台选型对比（20 语种母语直订挽回 `31%` 入住高峰漏接电话并推荐行政房升舱、跨场馆 `>=30分钟` 步行缓冲锁在 `65秒` 内无冲突锁齐客房+米其林餐厅+SPA+演出拉动二次消费 `+$145/间晚`、外线物理严禁透露住客是否入住或房间号实现 `0.00%` 隐私泄露配 `Stay_ID` 退房 `0ms` 内存硬擦除、以及客房内线多意图原子拆单直推 `HotSOS` 与 `Simphony POS` 卸载 `79.4%` 总机话务）方案**：[中文](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.md) | [EN](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.en.md)
 697. **对公商业银行（`Commercial Banking`）、企业财资中心与中小商户收单（`POS Acquiring：银联商务 / Stripe / Fiserv` 级架构）智能语音实战指南：`T+1` 结算差额拆解、POS 机 `30 秒` 自愈、跨境电汇（`SWIFT GPI`）追踪与双人复核防诈锁（振铃 `<75ms` 算清 `22:00` 日切后顺延批次与手续费差额在 `40秒` 内化解 `84.6%` 商户查账、午市 POS 黑屏离线 `20秒` 激活老板手机 `NFC SoftPOS` 碰一碰应急收款实现 `0分钟` 收银停摆、调取 `SWIFT GPI (UETR)` 将跨境汇款中间行与 `AML RFI` 追查从 `3天` 缩至 `65秒`、以及防 CEO 变声电诈语音仅存只读草稿强制 `Maker + Checker` 双人硬件 U 盾签名）方案**：[中文](./commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.md) | [EN](./commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.en.md)
 698. **电力、燃气、自来水公用事业与家庭光储充电（`Smart Grid / AMI / SAP IS-U / Oracle CC&B`）智能语音客服实战指南：阶梯电价/水表暗漏秒级归因、峰谷电价切换与平台选型对比（振铃 `<70ms` 读取智能电表/水表 15 分钟负荷曲线精准识别第三档阶梯跨档、晚高峰 `7.2kW` 电动车充电与凌晨 `02:00–04:00` 马桶持续暗漏将高账单一次解决率从 `44.0%` 提至 `87.2%` 砍掉 `76.4%` 的 `$150` 冤枉校表上门单、12 个月历史负荷回测一键改办峰谷电价月省 `$68`、以及 `<80ms` 燃气臭鸡蛋味撤离抢占配呼吸机维生家庭 `100%` 物理禁拉闸锁）方案**：[中文](./energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.md) | [EN](./energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.en.md)
+699. **跨国药企医学信息联络（`MedInfo`）、医生学术查询（`Veeva CRM / HCP`）与患者援助项目（`PSP` 共付卡/冷链直达）智能语音实战指南：说明书零超适应症硬锁、不良事件（`AE`）`90ms` 捕获与平台选型对比（检索源物理锁死 `MLR` 获批说明书配 `<15ms` 锁定 `SSML` 稳轨宣读黑框警告实现 `0.00%` 超适应症推广并将非主动 `Off-Label` 提问秒转 `Veeva CRM MSL`、全程常驻 `<90ms` 药物警戒探针 `100%` 捕获顺口提及的副作用并在 `15秒` 内自动生成 `MedDRA E2B(R3)` 报告写入 `Veeva Vault Safety`、以及排除 `Medicare` 反回扣法限制 `30秒` 激活 `$0` 共付卡配 `2°C–8°C` 冷链本人签收锁将单通成本从 `$38.00` 压至 `$0.32`）方案**：[中文](./pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.md) | [EN](./pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.en.md)

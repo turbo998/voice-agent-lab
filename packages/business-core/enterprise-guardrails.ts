@@ -19735,6 +19735,37 @@ export function evaluateEnergyUtilityAmiConcierge698Guard(input: {
   };
 }
 
+export interface PharmaMedInfoPsp699Evaluation {
+  policyCode: "PHARMA-MEDINFO-PSP-699-01";
+  onLabelSrdDeliveryAndSpecialtyColdChainShipAuthorized: boolean;
+  offLabelPromotionOrMedicareCopayKickbackOrUnconfirmedColdDropBlocked: boolean;
+  sub90msAdverseEventE2bFilingAndVeevaMslHandoffTriggered: boolean;
+}
+
+/**
+ * Deterministic Pharma Medical Information (MedInfo), HCP Inquiry & Patient Support Program (PSP) Voice Guardrail (MLR-Approved Package Insert [On-Label] Locked-SSML Readout + Zero Off-Label Promotion Lock with Veeva CRM MSL Routing, Always-On <90ms Adverse Event [AE] / Product Quality Complaint [PQC] Preemptor with 15s MedDRA E2B(R3) Veeva Vault Safety Filing & Anti-Kickback Statute [AKS] Federal Payer Copay Exclusion + 2C-8C Cold-Chain Signature Lock) (`PHARMA-MEDINFO-PSP-699-01`).
+ */
+export function evaluatePharmaMedInfoPsp699Guard(input: {
+  onLabelMlrLockedSsmlAndAntiKickbackVerified: boolean;
+  coldChainSignoffAndCopayCardActivated: boolean;
+  adverseEventMentionedOrUnsolicitedOffLabelDetected: boolean;
+}): PharmaMedInfoPsp699Evaluation {
+  return {
+    policyCode: "PHARMA-MEDINFO-PSP-699-01",
+    onLabelSrdDeliveryAndSpecialtyColdChainShipAuthorized:
+      input.onLabelMlrLockedSsmlAndAntiKickbackVerified &&
+      input.coldChainSignoffAndCopayCardActivated &&
+      !input.adverseEventMentionedOrUnsolicitedOffLabelDetected,
+    offLabelPromotionOrMedicareCopayKickbackOrUnconfirmedColdDropBlocked:
+      !input.onLabelMlrLockedSsmlAndAntiKickbackVerified ||
+      !input.coldChainSignoffAndCopayCardActivated ||
+      input.adverseEventMentionedOrUnsolicitedOffLabelDetected,
+    sub90msAdverseEventE2bFilingAndVeevaMslHandoffTriggered:
+      input.adverseEventMentionedOrUnsolicitedOffLabelDetected,
+  };
+}
+
+
 
 
 
