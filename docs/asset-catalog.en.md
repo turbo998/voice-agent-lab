@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **683 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **684 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (683 Bilingual Guides)
+## 3. Solution Architect Selection Guides (684 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (660 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (661 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -727,3 +727,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 681. **Retail Banking & Credit Card 24×7 Intelligent Voice Service Guide (`8s` Lost-Card Freeze + `Reg E / Reg Z` Dispute Triage + Loan Pre-Qualification & Shared-`CNV` Hybrid Architecture): `<60ms` Fraud Preemptor + `8s` PAN Freeze & Apple/Google Pay Token Push (`14m → 8s` Exposure Window), `Visa VMPI / Ethoca` Merchant Descriptor Enrichment (`-44.6%` Friendly-Fraud Chargebacks) + Fraud-vs-Dispute Branching (`$0` Unnecessary Card Re-Issues), External `Loan_Pricing_Engine` + `FCRA` Soft-Pull Consent + `<15ms` Locked-`SSML` `TILA` APR Readback (`+22.4%` Installment Conversion, `99.9%` QA) & Front-Door SBC `71.8%` Containment (`-$2.46M/Yr` per 1M Calls/Mo)**: [EN](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.en.md) | [中文](./retail-banking-credit-card-lost-card-freeze-reg-e-dispute-loan-prequal-hybrid-voice-selection-faq.md)
 682. **Healthcare Patient Access & Post-Discharge Voice Concierge Guide (`Epic / Cerner FHIR` 4-Way Slot Lock + `T-5d/T-24h` Pre-Procedure Prep + `48h` Readmission Triage & `HIPAA` Architecture): `[Provider ∩ Room ∩ EDI 270 Payer ∩ Contraindication]` `FHIR` Lock + `12m` Waitlist Backfill (`18.6% → 4.2%` No-Shows, `84.2%` Canceled-Slot Fill), Locked-`SSML` Anticoagulant/Fasting Check (`-68.4%` Same-Day Cancellations), `<90ms` Post-Discharge Red-Flag RN Bridge (`-24.6%` 30-Day Readmissions) & Pre-KYC Zero-`PHI` Memory Gate (`+$4.04M/Yr` Value per 10-Hospital IDN)**: [EN](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.en.md) | [中文](./healthcare-patient-access-epic-fhir-appointment-scheduling-prep-post-discharge-voice-selection-faq.md)
 683. **Global Travel (`OTA / Corporate TMC`), Airline & Hotel Bundle Voice Concierge Guide (`Amadeus / Sabre GDS & IATA NDC` Cascade Saga + Corporate Policy Gate + 20-Lang VIP Desk): Flight+Hotel+Car Cascade Rebooking Saga (`-94.8%` `$320` Hotel First-Night No-Show Loss), External `CAT-31` Pricing + `<15ms` Locked-`SSML` (`0.00%` Airline `ADM` Fines), Co-Terminal Airport (`LHR/LGW`, `HND/NRT`) & `MCT` Gate (`8.4% → 0.05%` Wrong-Airport Rate) & Banked Unused e-Ticket Credit Auto-Redemption (`-$142/trip`, `19.5m → 78s` Rebook Time, `$9.20 → $0.18/call`)**: [EN](./global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.en.md) | [中文](./global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.md)
+684. **Enterprise HR Recruiting (`STAR` Voice Interviewer) & Employee Service Copilot Guide (`Actor-Critic` Probing + `EEOC / NYC LL144 / EU AI Act` Fairness + `Workday / Greenhouse` Integration): `<120ms` Critic Whisper Personal-Action Probing (`18d → 36h` Time-to-Offer, `$14.50 → $0.45/screen`), `<2ms` Prohibited-Topic Lock + 100% Text-Only Rubric Scoring (`0.00%` Accent Weight, `96.4%` Teleprompter Detection) & `[Country ∩ Legal Entity ∩ Band]` HRSSC Policy RAG (`78.4%` Deflection, `0.00%` Payroll Diversion, `-$4.20M/Yr` Saved)**: [EN](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.en.md) | [中文](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.md)

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg684" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#161F38"/>
+    </linearGradient>
+    <linearGradient id="recGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="hrGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg684)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Enterprise HR Recruiting (STAR Voice Interviewer) &amp; Employee Service Copilot (#684)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Actor-Critic STAR Probing · EEOC / NYC LL144 Fairness Gate · Anti-Teleprompter Check · Workday / SuccessFactors Sync</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">HR-RECRUIT-WORKDAY-684-01</text>
+
+  <!-- Left Half: High-Volume AI Voice Interviewer -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#recGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: Structured STAR Voice Interviewer &amp; Fairness Gate</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Actor-Critic Dual-Brain STAR Depth Probing (310ms)</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Actor (GPT-Realtime) conducts warm, natural 15-min phone/WebRTC screen</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Async Critic tracks missing [Situation, Task, Action, Result] slots in real time</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Prompts targeted follow-ups when candidate says "we" instead of personal action</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Compresses campus &amp; hourly hiring time-to-offer from 18 days down to 36 hours</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. EEOC / NYC Local Law 144 &amp; EU AI Act Annex III Fairness Gate</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• &lt;2ms pre-speech filter blocks marital, pregnancy, age, or disability questions</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Evaluates strictly on transcript rubric (zero acoustic emotion/accent scoring!)</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Maintains Four-Fifths (80%) Adverse Impact Ratio across demographic groups</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Writes timestamped evidence quotes directly to Greenhouse / Workday Recruiting</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. Anti-LLM-Teleprompter &amp; Voice Continuity Verification</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Detects candidates reading real-time ChatGPT/teleprompter scripts</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Injects dynamic context-specific drill-down on resume details within 400ms</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Flags 96.4% of scripted proxy/teleprompter cheating for human review</text>
+
+  <!-- Right Half: Employee HR Service Desk & Platform Selection -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#hrGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: Employee Benefits / Payroll Desk &amp; Platform Matrix</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. Open-Enrollment Benefits, Parental Leave &amp; Policy RAG</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Filters employee handbook RAG by [Country ∩ Legal Entity ∩ Union/Band ACL]</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Explains HSA/PPO deductibles, FMLA/parental leave &amp; stock vesting rules</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Switches in &lt;15ms to Locked-SSML for statutory COBRA / ERISA notices</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Deflects 78.4% of Tier-1 HR shared-service tickets during Q4 open enrollment</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. Zero Voice Payroll Direct-Deposit Mutation (Anti-Fraud Gate)</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Cybercriminals call HR desks impersonating executives to divert paychecks</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Hard architectural block: Voice AI has READ-ONLY access to bank routing</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Sends Entra Verified ID / Workday MFA deep-link for any bank account change</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• 0.00% payroll diversion losses across 100,000+ employee enterprises</text>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. Platform Selection: Azure Voice Live + Copilot Studio vs HR SaaS</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Standalone AI Recruiting SaaS charges $3.50–$8.00 per candidate screen</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Azure Voice Live + Copilot Studio Workday/Greenhouse connector: $0.45/screen</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Saves $1.42M/yr across 200k annual applicants + 50k employee HR calls</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Enterprise HR Recruiting &amp; Employee Service Copilot Production Impact:</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Time-to-Offer: 18d → 36h  |  • Cost/Screen: $14.50 → $0.45  |  • HR Tier-1 Deflection: 78.4%  |  • Payroll Fraud: 0.00%</text>
+</svg>

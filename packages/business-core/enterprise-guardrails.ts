@@ -19285,6 +19285,37 @@ export function evaluateGlobalTravelOtaTmc683Guard(input: {
   };
 }
 
+export interface EnterpriseHrRecruitingWorkday684Evaluation {
+  policyCode: "HR-RECRUIT-WORKDAY-684-01";
+  starScorecardAndEntityScopedBenefitsAuthorized: boolean;
+  illegalEeocQuestionOrAcousticBiasOrVoicePayrollEditBlocked: boolean;
+  teleprompterHumanReviewFlagAndEntraVerifiedIdLinkTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise HR Recruiting (STAR Voice Interviewer) & Employee Service Copilot Guardrail (Actor-Critic Dual-Brain STAR Personal-Action Probing, <2ms EEOC / NYC LL144 / EU AI Act Annex III Prohibited-Question Filter + 100% Text-Only Rubric Scoring [Zero Acoustic/Accent Weight], [Country ∩ Legal Entity ∩ Job Band] Workday RAG Isolation & Zero Voice Payroll Bank-Routing Mutation Lock) (`HR-RECRUIT-WORKDAY-684-01`).
+ */
+export function evaluateEnterpriseHrRecruitingWorkday684Guard(input: {
+  eeocFairnessFilterAndTextOnlyRubricVerified: boolean;
+  starActionResultProbedAndEntityAclIsolated: boolean;
+  voicePayrollBankMutationOrTeleprompterAnomalyDetected: boolean;
+}): EnterpriseHrRecruitingWorkday684Evaluation {
+  return {
+    policyCode: "HR-RECRUIT-WORKDAY-684-01",
+    starScorecardAndEntityScopedBenefitsAuthorized:
+      input.eeocFairnessFilterAndTextOnlyRubricVerified &&
+      input.starActionResultProbedAndEntityAclIsolated &&
+      !input.voicePayrollBankMutationOrTeleprompterAnomalyDetected,
+    illegalEeocQuestionOrAcousticBiasOrVoicePayrollEditBlocked:
+      !input.eeocFairnessFilterAndTextOnlyRubricVerified ||
+      !input.starActionResultProbedAndEntityAclIsolated ||
+      input.voicePayrollBankMutationOrTeleprompterAnomalyDetected,
+    teleprompterHumanReviewFlagAndEntraVerifiedIdLinkTriggered:
+      input.voicePayrollBankMutationOrTeleprompterAnomalyDetected,
+  };
+}
+
+
 
 
 
