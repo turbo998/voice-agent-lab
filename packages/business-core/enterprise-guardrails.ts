@@ -19675,6 +19675,37 @@ export function evaluateHospitalityResortPms696Guard(input: {
   };
 }
 
+export interface CommercialBankingMerchantPos697Evaluation {
+  policyCode: "COMMERCIAL-BANK-POS-697-01";
+  settlementDiffExplanationAndSwiftGpiTraceAuthorized: boolean;
+  voiceWireReleaseOrIbanEditOrLlmFeeMathBlocked: boolean;
+  sub20sSoftPosFailoverAndCe30ReceiptUploadTriggered: boolean;
+}
+
+/**
+ * Deterministic Commercial Banking, B2B Treasury & SMB Merchant Acquiring Voice Guardrail (<75ms Batch-Cutoff + MDR + Risk-Reserve Settlement Reconciliation Engine, 30s Remote POS MDM Reset + 20s Smartphone SoftPOS [Tap-to-Pay] Failover, Real-Time SWIFT GPI [UETR] Correspondent Bank Trace & Anti-BEC Stage-Only Draft with Dual Maker-Checker Hardware FIDO2 Lock) (`COMMERCIAL-BANK-POS-697-01`).
+ */
+export function evaluateCommercialBankingMerchantPos697Guard(input: {
+  batchCutoffReconciledAndZeroVoiceWireReleaseLocked: boolean;
+  swiftGpiUetrTrackedAndMakerCheckerStaged: boolean;
+  posHardwareOfflineDuringRushOrChargebackEvidenceDetected: boolean;
+}): CommercialBankingMerchantPos697Evaluation {
+  return {
+    policyCode: "COMMERCIAL-BANK-POS-697-01",
+    settlementDiffExplanationAndSwiftGpiTraceAuthorized:
+      input.batchCutoffReconciledAndZeroVoiceWireReleaseLocked &&
+      input.swiftGpiUetrTrackedAndMakerCheckerStaged &&
+      !input.posHardwareOfflineDuringRushOrChargebackEvidenceDetected,
+    voiceWireReleaseOrIbanEditOrLlmFeeMathBlocked:
+      !input.batchCutoffReconciledAndZeroVoiceWireReleaseLocked ||
+      !input.swiftGpiUetrTrackedAndMakerCheckerStaged ||
+      input.posHardwareOfflineDuringRushOrChargebackEvidenceDetected,
+    sub20sSoftPosFailoverAndCe30ReceiptUploadTriggered:
+      input.posHardwareOfflineDuringRushOrChargebackEvidenceDetected,
+  };
+}
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **696 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **697 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (696 Bilingual Guides)
+## 3. Solution Architect Selection Guides (697 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (673 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (674 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -740,3 +740,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 694. **Higher Education Admissions, Financial Aid (`FERPA`) & AI Language Coach Voice Guide (`FERPA` Parent-Proxy Gate + `45s` Registration-Hold Release + Parallel `Azure Speech GOP` Phoneme Scoring): Pre-Hydration `FERPA_Proxy_PIN` Lock + `<400ms` Student 1-Tap Consent Push (`0.00%` Record Leaks), 20-Lang `FAFSA` Cure + Title IV Grant-vs-Loan Locked-`SSML` (`-36.8%` Summer-Melt Loss) & Dual-Stream `GPT-Realtime + Speech GOP` Coach with `2,400ms` `L2` Patience VAD (`49.2% → 1.8%` Learner Cutoffs, `+$4.86M/Yr` Value)**: [EN](./higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.en.md) | [中文](./higher-education-university-admissions-financial-aid-ferpa-language-coach-voice-selection-faq.md)
 695. **Enterprise 100% Automated Voice QA (`Auto-QA`), Hallucination Audit & Closed-Loop `EvalOps` Guide (Milestone `#695`: Stereo `Fast Transcription RTF 0.057` + Zero-Cost Night `PTU` Batching + Bad-Call-to-CI Flywheel): `1.5% → 100%` Call Audit Coverage at `$0.006/min` (`$0` Incremental Nighttime `PTU` LLM Cost), `100%` Stereo Speaker Separation + `[mm:ss]` Evidence Citations (`-78.4%` Agent QA Disputes), Automated `MCP Tool JSON` vs. Spoken Transcript Verifier (`100%` Hallucination Catch) & Nightly Hotword/CI Flywheel (`+11.6 pts` Containment in 60d, `-$2.91M/Yr` Saved)**: [EN](./enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.en.md) | [中文](./enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.md)
 696. **Global Hospitality, Luxury Resort & Integrated Resort Voice Concierge Guide (`Oracle Opera Cloud PMS + SevenRooms + SpaSoft` 4-Venue Saga + External Anti-Stalking Firewall & `0ms` Checkout Wipe): Captures `31%` Missed Peak Direct Bookings in 20 Languages, Conflict-Free `>=30m` Inter-Venue Walking Buffer (`+$145/stay` Ancillary F&B/Spa Lift in `65s`), `0.00%` External Room-Number Disclosure + `0ms` `Stay_ID` Checkout Memory Wipe & `<2s` Multi-Department `HotSOS / Simphony POS` Fan-Out (`79.4%` Switchboard Offload, `+$7.53M/Yr` Across 50 Hotels)**: [EN](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.en.md) | [中文](./hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.md)
+697. **Commercial Banking, B2B Treasury & SMB Merchant Acquiring Voice Guide (`<75ms` POS Batch Settlement Triage + `20s` `SoftPOS` Failover + `SWIFT GPI UETR` Wire Tracker & `Maker-Checker` `BEC` Shield): `84.6%` `T+1` Payout Variance `FCR` in `40s`, `20s` Smartphone `SoftPOS` (`Tap-to-Pay`) Emergency Rescue (`0m` Checkout Downtime), `65s` `SWIFT GPI` Correspondent Hop & `AML RFI` Cure (`3d → 65s`) & Zero Voice Wire Release / `IBAN` Edit (`0.00%` Deepfake `BEC` Loss, `$6.80 → $0.17/call`, `-$7.23M/Yr` per 500k Calls/Mo)**: [EN](./commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.en.md) | [中文](./commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.md)
