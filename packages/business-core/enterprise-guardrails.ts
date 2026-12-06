@@ -19345,6 +19345,37 @@ export function evaluateInsuranceFnolPolicy685Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceHosting686Evaluation {
+  policyCode: "VOICE-HOSTING-AKS-ACA-686-01";
+  statefulVoiceSessionRoutingAndScaleAuthorized: boolean;
+  naiveCpuHpaKillOrCrossRegionHairpinOrUdpBlackholeBlocked: boolean;
+  graceful3600sSessionDrainAndGreenRevisionPinningTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Orchestration & Cloud Hosting Selection Guardrail (LiveKit Agents / Pipecat on AKS vs. Azure Container Apps [ACA] + ACS Call Automation vs. Vapi / Retell; KEDA active_voice_sessions Custom Metric Autoscaler [Zero CPU HPA Mid-Call Kills], 3600s SIGTERM Graceful Session Drain + Blue-Green Call Pinning, Same-Region <2ms VNet Co-Location & <250ms TURN/TLS TCP 443 Corporate Firewall Fallback) (`VOICE-HOSTING-AKS-ACA-686-01`).
+ */
+export function evaluateEnterpriseVoiceHosting686Guard(input: {
+  kedaActiveSessionScalerAnd3600sDrainEnabled: boolean;
+  coLocatedRegionPinningAndTurnTls443Active: boolean;
+  podScaleInOrBlueGreenDeployInProgress: boolean;
+}): EnterpriseVoiceHosting686Evaluation {
+  return {
+    policyCode: "VOICE-HOSTING-AKS-ACA-686-01",
+    statefulVoiceSessionRoutingAndScaleAuthorized:
+      input.kedaActiveSessionScalerAnd3600sDrainEnabled &&
+      input.coLocatedRegionPinningAndTurnTls443Active &&
+      !input.podScaleInOrBlueGreenDeployInProgress,
+    naiveCpuHpaKillOrCrossRegionHairpinOrUdpBlackholeBlocked:
+      !input.kedaActiveSessionScalerAnd3600sDrainEnabled ||
+      !input.coLocatedRegionPinningAndTurnTls443Active ||
+      input.podScaleInOrBlueGreenDeployInProgress,
+    graceful3600sSessionDrainAndGreenRevisionPinningTriggered:
+      input.podScaleInOrBlueGreenDeployInProgress,
+  };
+}
+
+
 
 
 

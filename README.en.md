@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 685 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 685 Guides](#-2-685-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 686 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 686 Guides](#-2-686-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 685 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 686 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (662 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (663 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -759,6 +759,7 @@ flowchart LR
 683. **Global Travel (`OTA / Corporate TMC`), Airline & Hotel Bundle Voice Concierge Guide (`Amadeus / Sabre GDS & IATA NDC` Cascade Saga + Corporate Policy Gate + 20-Lang VIP Desk): Flight+Hotel+Car Cascade Rebooking Saga (`-94.8%` `$320` Hotel First-Night No-Show Loss), External `CAT-31` Pricing + `<15ms` Locked-`SSML` (`0.00%` Airline `ADM` Fines), Co-Terminal Airport (`LHR/LGW`, `HND/NRT`) & `MCT` Gate (`8.4% → 0.05%` Wrong-Airport Rate) & Banked Unused e-Ticket Credit Auto-Redemption (`-$142/trip`, `19.5m → 78s` Rebook Time, `$9.20 → $0.18/call`)**: [EN](./docs/global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.en.md) | [中文](./docs/global-travel-ota-airline-hotel-bundle-rebooking-gds-ndc-vip-loyalty-voice-selection-faq.md)
 684. **Enterprise HR Recruiting (`STAR` Voice Interviewer) & Employee Service Copilot Guide (`Actor-Critic` Probing + `EEOC / NYC LL144 / EU AI Act` Fairness + `Workday / Greenhouse` Integration): `<120ms` Critic Whisper Personal-Action Probing (`18d → 36h` Time-to-Offer, `$14.50 → $0.45/screen`), `<2ms` Prohibited-Topic Lock + 100% Text-Only Rubric Scoring (`0.00%` Accent Weight, `96.4%` Teleprompter Detection) & `[Country ∩ Legal Entity ∩ Band]` HRSSC Policy RAG (`78.4%` Deflection, `0.00%` Payroll Diversion, `-$4.20M/Yr` Saved)**: [EN](./docs/enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.en.md) | [中文](./docs/enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.md)
 685. **Insurance Omnichannel Claims (`FNOL`) & Policy Servicing Voice Guide (Milestone `#685`: `Guidewire / Duck Creek` Integration + `80KB` Damage Vision `STP` + Anti-Estoppel Coverage Shield): `<80ms` Flooded-Engine `Hydro-Lock` Preemptor (`-$1,850/claim` Secondary Loss, Saves `$14k` Engine Rebuild), Empathy-Coverage Decoupling via `<15ms` Shared-`CNV` Locked-`SSML` Reservation of Rights (`0.00%` Promissory Estoppel), In-Call `80KB` Vision `STP` (`68.4%` `<$1,500` Auto-Approval + `DRP` & Rental Dispatch) & `ISO 3779` 17-Char `VIN` `45s` Endorsement (`22m → 3.2m` FNOL Time, `$18.50 → $0.24/claim`)**: [EN](./docs/insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.en.md) | [中文](./docs/insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.md)
+686. **Enterprise Voice Orchestration & Cloud Hosting Selection Guide (`LiveKit Agents / Pipecat` on `AKS` vs. `Azure Container Apps [ACA]` + `ACS Call Automation` vs. `Vapi / Retell`): `KEDA active_voice_sessions` Autoscaling + `3600s SIGTERM` Graceful Session Drain (`12.4% → 0.00%` Mid-Call Deploy Drops), Serverless `ACS + ACA` for PSTN/SIP (`-68%` Ops Toil, `$0.004/min`) vs. `AKS` for Multimodal `WebRTC` (`$0.0018/min`, `-$842k/Yr` vs. Wrappers @ 1M Mins/Mo), `<250ms` `TURN/TLS 443` Firewall Fallback (`72.0% → 99.94%` Connect Rate) & Same-Region `<2ms` VNet Co-Location**: [EN](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.en.md) | [中文](./docs/enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.md)
 
 ---
 
