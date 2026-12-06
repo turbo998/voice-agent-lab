@@ -19165,6 +19165,37 @@ export function evaluateCrossBorderEcomAndSaasRenewal679Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceModels680Evaluation {
+  policyCode: "VOICE-MODELS-2026-680-01";
+  hybridS2sAndSpeculativeCascadedStreamAuthorized: boolean;
+  uncompactedQuadraticAudioBurnOrUngatedS2sRegulatedClauseBlocked: boolean;
+  sub15msSharedCnvLockedSsmlSwitchTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Real-Time Voice Foundation Models Head-to-Head Selection Guardrail (Milestone #680: Azure OpenAI GPT-Realtime [Voice Live] vs. Gemini 2.5 Live vs. Amazon Nova Sonic vs. Open-Weights Qwen2.5-Omni / GLM-4-Voice vs. Controlled Cascaded; 3-Turn Rolling Audio-to-Text Context Compaction + 5,000-Term Phrase List Boosting, <15ms Shared-CNV SHA-256 Locked-SSML Safe-Track Switch & T-300ms Speculative Partial-ASR RAG + First-Comma TTS Micro-Chunking) (`VOICE-MODELS-2026-680-01`).
+ */
+export function evaluateEnterpriseVoiceModels680Guard(input: {
+  threeTurnAudioCompactionAndHotwordBoostEnabled: boolean;
+  speculativeRag300msAndFirstCommaTtsActive: boolean;
+  regulatedFinancialOrMedicalClauseRequiresLockedSsml: boolean;
+}): EnterpriseVoiceModels680Evaluation {
+  return {
+    policyCode: "VOICE-MODELS-2026-680-01",
+    hybridS2sAndSpeculativeCascadedStreamAuthorized:
+      input.threeTurnAudioCompactionAndHotwordBoostEnabled &&
+      input.speculativeRag300msAndFirstCommaTtsActive &&
+      !input.regulatedFinancialOrMedicalClauseRequiresLockedSsml,
+    uncompactedQuadraticAudioBurnOrUngatedS2sRegulatedClauseBlocked:
+      !input.threeTurnAudioCompactionAndHotwordBoostEnabled ||
+      !input.speculativeRag300msAndFirstCommaTtsActive ||
+      input.regulatedFinancialOrMedicalClauseRequiresLockedSsml,
+    sub15msSharedCnvLockedSsmlSwitchTriggered:
+      input.regulatedFinancialOrMedicalClauseRequiresLockedSsml,
+  };
+}
+
+
 
 
 

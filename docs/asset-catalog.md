@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **679 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **680 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（679 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（680 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（656 篇）
+### 3.3 高价值企业行业解决方案蓝图（657 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -723,3 +723,4 @@
 677. **2026 企业实时语音 AI 平台、模型与编排框架全景选型总指南：`Azure Voice Live / D365 Contact Center` vs. `OpenAI Realtime / Gemini Live` vs. `LiveKit / Pipecat` vs. `Vapi / Retell / ElevenLabs` 拐点精算与六大核心业务场景架构决断（`75%` `310ms` 原生 S2S 快轨 + `25%` `<15ms` 共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨将合规通过率从 `64.0%` 提至 `99.8%`、确立 `100,000分钟/月` 套壳迁自建与 `150,000分钟/月` `PTU` 两大 FinOps 拐点年省 `$90万–$125万`、以及 `<35ms` 附和词过滤、`Turn_Epoch_ID` 防脏写、`T+650ms` 慢接口安抚与 `<150ms` 零复述热转接全栈标准）方案**：[中文](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.md) | [EN](./enterprise-voice-ai-2026-platform-model-framework-ccaas-bfsi-ecommerce-master-selection-faq.en.md)
 678. **企业多模态“语音 + 视觉/屏幕/数字人”协同应用架构与选型指南：客户 App 同屏看图排障、坐席实时胶囊推荐（`Agent Assist`）、跨国会议同传与穿戴式多模态助手横向对比（指代词+陀螺仪稳态触发 `80KB` 单帧抽拍省 `88.6%` 视觉 Token 并砍掉 `48.2%` `$180` 上门费、截图前客户端本地 `<3ms` `DOM/CV` 涂黑实现 `0.00%` 密码/卡号像素上云、端侧 `<22ms` `55D Viseme` 口型渲染将数字人算力从 `$0.22/min` 砍至 `$0.016/min` 降本 `92.7%`、以及坐席 `<320ms` `<=25字` 胶囊卡与会议室来宾最小权限交集锁）方案**：[中文](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.md) | [EN](./multimodal-voice-vision-cobrowsing-agent-assist-avatar-meeting-copilot-selection-faq.en.md)
 679. **跨境电商 20 语种智能导购与逆向退货风控（逆向运费盈亏精算 + `3D 视差` 验伤 + 巴西/韩国税号 `Modulo-11` 追缴）及企业 `B2B SaaS` 客户成功续费（`Gainsight` 用量挽留 + `FTC Click-to-Cancel` 一键退订合规）实战指南（逆向运费 `Net Recovery <= $0` 自动转免寄回 `115%` 储值卡砍掉 `64.2%` 退运亏损并把单通客服从 `$6.40` 压至 `$0.19`、起飞期母语追缴 `CPF/PCCC` 税号将海关弃件率从 `32.0%` 压至 `4.1%`、以及振铃 `<80ms` 遥测缩减闲置席位拉升 SaaS 净留存 `NDR +6.8 pts` 配 `FTC` 最多 1 次挽留被拒 `<15秒` 必退锁）方案**：[中文](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.md) | [EN](./cross-border-ecommerce-reverse-freight-roi-b2b-saas-renewal-click-to-cancel-voice-selection-faq.en.md)
+680. **2026 主流企业实时语音大模型深度横评与选型实战指南（里程碑 `#680`）：`Azure OpenAI GPT-Realtime (Voice Live)` vs. `Google Gemini 2.5 Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / GLM-4-Voice` vs. 受控级联架构（`Azure Voice Live` 融合 `GPT-Realtime` `310ms` 原生全双工与 `97.8%` 复杂工具调用准确率、挂载 `140+` 语种定制 `CNV` 品牌音色与 5,000 热词表将专有名词 WER 从 `14.2%` 压至 `2.8%`、`<15ms` 共享同一 `CNV` 音色切换 `SHA-256` 锁定 `SSML` 稳轨实现 `99.8%` 合规通过率、3 轮滑动窗口音频转文本蒸馏省 `63.8%` Token 将万分钟成本从 `$1,480` 压至 `$440`、以及 `T-300ms` 投机预取 RAG 与首逗号微切片将级联稳轨从 `1,450ms` 压至 `580ms`）方案**：[中文](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.md) | [EN](./enterprise-voice-models-gpt-realtime-gemini-live-nova-sonic-qwen-omni-cascaded-selection-faq.en.md)
