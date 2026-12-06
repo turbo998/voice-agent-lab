@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg698" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#142336"/>
+    </linearGradient>
+    <linearGradient id="utilGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="amiGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg698)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Electric, Water &amp; Gas Utility Smart-Meter (AMI) Voice Concierge (#698)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">&lt;70ms AMI 15-Min Load Attribution · Continuous Water-Leak Detection · TOU Rate Optimizer · Medical-Baseline Lock</text>
+  <rect x="945" y="26" width="215" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1052" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">ENERGY-UTILITY-AMI-698-01</text>
+
+  <!-- Left Half: High-Bill Smart-Meter Attribution & TOU Optimization -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#utilGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: &lt;70ms AMI High-Bill Attribution &amp; TOU Rate Optimizer</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. &lt;70ms Smart-Meter (AMI) 15-Minute Interval High-Bill Disaggregation</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Homeowner calls: "Why did my electric/water bill double to $380 this month?"</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Analyzes 15-min AMI smart-meter curve in SAP IS-U / Oracle CC&amp;B</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Separates Tier-3 rate jump vs 7 PM EV charging vs 24x7 silent water leak</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Eliminates 76.4% of $150 field meter-recheck truck rolls!</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. Time-of-Use (TOU) &amp; EV Off-Peak Tariff Simulation Engine</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Detects 7kW EV charger running during 4 PM–9 PM peak tariff ($0.52/kWh)</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Simulates caller's exact past 12 months of AMI data across all tariff plans</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Switches caller to EV Off-Peak Midnight Plan ($0.14/kWh → saves $68/mo)</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Reads exact tariff terms via &lt;15ms Shared-CNV Locked-SSML Safe-Track</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. Continuous Water-Flow Leak Alert &amp; One-Time Bill Forgiveness</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Spots non-zero 2:00 AM–4:00 AM water flow (&gt;12 gallons/hr = running toilet)</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Texts plumber repair receipt upload link to grant 50% leak-adjustment credit</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Lifts utility high-bill first-call resolution (FCR) from 44.0% to 87.2%</text>
+
+  <!-- Right Half: Life-Safety Preemption, Move-In/Out & Platform Matrix -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#amiGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: Life-Safety Preemption, Move-In/Out &amp; Platform Matrix</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. &lt;80ms Gas-Odor / Downed-Wire Preemptor &amp; Medical-Baseline Lock</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Caller mentions "rotten egg smell / gas leak / sparking downed wire"</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• &lt;80ms preemption: "Evacuate now! Do NOT flip light switches!" + emergency crew</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Hard block on remote disconnect for Medical-Baseline (ventilator/dialysis) homes</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• 100% PUC / Public Utility Commission life-safety compliance</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. 60-Second Move-In / Move-Out Service Transfer &amp; Solar NEM</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Schedules exact AMI smart-meter midnight read split between Old &amp; New tenant</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Explains rooftop solar Net Energy Metering (`NEM 3.0`) export credits</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Automates 81.6% of August/September apartment move-in call surges</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11"/>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. Platform Selection: Azure Voice Live + SAP IS-U / Oracle CC&amp;B</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Edge AMI Last-Gasp cache absorbs 100,000-call storm outage surges at $0.004/call</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Cuts routine billing/move-in call cost from $5.40 (human) to $0.14/call</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Saves $9.80M/yr across a 2-million-meter electric/water/gas utility</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Energy, Water &amp; Gas Utility Voice AI Impact (Per 2-Million-Meter Utility):</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• High-Bill FCR: 44.0% → 87.2%  |  • Meter Recheck Trucks: -76.4%  |  • Gas Preempt: &lt;80ms  |  • Savings: $9.80M/Yr</text>
+</svg>

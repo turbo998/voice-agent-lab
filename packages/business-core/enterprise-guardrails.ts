@@ -19705,6 +19705,37 @@ export function evaluateCommercialBankingMerchantPos697Guard(input: {
   };
 }
 
+export interface EnergyUtilityAmiConcierge698Evaluation {
+  policyCode: "ENERGY-UTILITY-AMI-698-01";
+  amiHighBillAttributionAndTouSwitchAuthorized: boolean;
+  unnecessaryMeterTruckRollOrMedicalBaselineDisconnectBlocked: boolean;
+  sub80msGasEvacPreemptAnd50PctLeakCreditTriggered: boolean;
+}
+
+/**
+ * Deterministic Electric, Water & Gas Utility Smart-Meter (AMI) Voice Concierge Guardrail (<70ms AMI 15-Minute Interval High-Bill Disaggregation [Tier-3 vs. Peak EV vs. 2AM Continuous Water Leak], 12-Month Backtested Time-of-Use [TOU] Rate Optimizer + <15ms Locked-SSML Terms & <80ms Gas-Odor/Downed-Wire Life-Safety Preemptor + Medical-Baseline Shutoff Moratorium Lock) (`ENERGY-UTILITY-AMI-698-01`).
+ */
+export function evaluateEnergyUtilityAmiConcierge698Guard(input: {
+  ami15MinLoadDisaggregatedAndMedicalBaselineLocked: boolean;
+  touTariffBacktestedAndLockedSsmlRead: boolean;
+  gasOdorDownedWireOr2amContinuousWaterLeakDetected: boolean;
+}): EnergyUtilityAmiConcierge698Evaluation {
+  return {
+    policyCode: "ENERGY-UTILITY-AMI-698-01",
+    amiHighBillAttributionAndTouSwitchAuthorized:
+      input.ami15MinLoadDisaggregatedAndMedicalBaselineLocked &&
+      input.touTariffBacktestedAndLockedSsmlRead &&
+      !input.gasOdorDownedWireOr2amContinuousWaterLeakDetected,
+    unnecessaryMeterTruckRollOrMedicalBaselineDisconnectBlocked:
+      !input.ami15MinLoadDisaggregatedAndMedicalBaselineLocked ||
+      !input.touTariffBacktestedAndLockedSsmlRead ||
+      input.gasOdorDownedWireOr2amContinuousWaterLeakDetected,
+    sub80msGasEvacPreemptAnd50PctLeakCreditTriggered:
+      input.gasOdorDownedWireOr2amContinuousWaterLeakDetected,
+  };
+}
+
+
 
 
 

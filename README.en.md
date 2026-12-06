@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 697 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 697 Guides](#-2-697-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 698 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 698 Guides](#-2-698-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 697 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 698 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (674 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (675 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -771,6 +771,7 @@ flowchart LR
 695. **Enterprise 100% Automated Voice QA (`Auto-QA`), Hallucination Audit & Closed-Loop `EvalOps` Guide (Milestone `#695`: Stereo `Fast Transcription RTF 0.057` + Zero-Cost Night `PTU` Batching + Bad-Call-to-CI Flywheel): `1.5% → 100%` Call Audit Coverage at `$0.006/min` (`$0` Incremental Nighttime `PTU` LLM Cost), `100%` Stereo Speaker Separation + `[mm:ss]` Evidence Citations (`-78.4%` Agent QA Disputes), Automated `MCP Tool JSON` vs. Spoken Transcript Verifier (`100%` Hallucination Catch) & Nightly Hotword/CI Flywheel (`+11.6 pts` Containment in 60d, `-$2.91M/Yr` Saved)**: [EN](./docs/enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.en.md) | [中文](./docs/enterprise-voice-auto-qa-post-call-analytics-hallucination-audit-closed-loop-evalops-selection-faq.md)
 696. **Global Hospitality, Luxury Resort & Integrated Resort Voice Concierge Guide (`Oracle Opera Cloud PMS + SevenRooms + SpaSoft` 4-Venue Saga + External Anti-Stalking Firewall & `0ms` Checkout Wipe): Captures `31%` Missed Peak Direct Bookings in 20 Languages, Conflict-Free `>=30m` Inter-Venue Walking Buffer (`+$145/stay` Ancillary F&B/Spa Lift in `65s`), `0.00%` External Room-Number Disclosure + `0ms` `Stay_ID` Checkout Memory Wipe & `<2s` Multi-Department `HotSOS / Simphony POS` Fan-Out (`79.4%` Switchboard Offload, `+$7.53M/Yr` Across 50 Hotels)**: [EN](./docs/hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.en.md) | [中文](./docs/hospitality-luxury-resort-integrated-casino-opera-pms-dining-spa-vip-voice-concierge-selection-faq.md)
 697. **Commercial Banking, B2B Treasury & SMB Merchant Acquiring Voice Guide (`<75ms` POS Batch Settlement Triage + `20s` `SoftPOS` Failover + `SWIFT GPI UETR` Wire Tracker & `Maker-Checker` `BEC` Shield): `84.6%` `T+1` Payout Variance `FCR` in `40s`, `20s` Smartphone `SoftPOS` (`Tap-to-Pay`) Emergency Rescue (`0m` Checkout Downtime), `65s` `SWIFT GPI` Correspondent Hop & `AML RFI` Cure (`3d → 65s`) & Zero Voice Wire Release / `IBAN` Edit (`0.00%` Deepfake `BEC` Loss, `$6.80 → $0.17/call`, `-$7.23M/Yr` per 500k Calls/Mo)**: [EN](./docs/commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.en.md) | [中文](./docs/commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.md)
+698. **Electric, Water & Gas Utility Smart-Meter (`AMI`) Voice Concierge Guide (`<70ms` 15-Minute Load Attribution + `2AM` Water-Leak Detection + `TOU` Rate Optimizer & Medical-Baseline Lock): `44.0% → 87.2%` High-Bill `FCR` (`-76.4%` `$150` Meter-Recheck Truck Rolls), 12-Month Backtested `TOU` EV Tariff Switch (`-$68/mo` Saved), `<80ms` Gas-Odor Evacuation Preemptor + `100%` Medical-Baseline Disconnect Moratorium Lock & `100k-Call` Edge Storm Cache (`$0.004/call`, `-$9.80M/Yr` Across 2M Meters)**: [EN](./docs/energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.en.md) | [中文](./docs/energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.md)
 
 ---
 
