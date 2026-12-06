@@ -19795,6 +19795,37 @@ export function evaluateEnterpriseVoiceCapstone700Guard(input: {
   };
 }
 
+export interface EnterprisePresalesRoiSizing701Evaluation {
+  policyCode: "PRESALES-ROI-PTU-SIZER-701-01";
+  ptuCapacityPlanAndCanaryGoLiveAuthorized: boolean;
+  naive24hAverageConcurrencyOr100PctPeakPtuWasteBlocked: boolean;
+  sub5msPayGoSpilloverAndNightAutoQaValleyFillTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice AI Presales ROI Calculator, Concurrency (Erlang-C + PTU) Sizing & 2-Week PoC Guardrail (Monthly_Mins / 2,640 Peak Concurrency Formula [3.2x Busy-Hour x 1.25x Erlang-C], Daytime P65 PTU Base Load + >=92% <5ms PayGo Spillover + Nighttime $0 Auto-QA Valley-Filling & Day-10 500-Call Acoustic CI Gate) (`PRESALES-ROI-PTU-SIZER-701-01`).
+ */
+export function evaluateEnterprisePresalesRoiSizing701Guard(input: {
+  busyHour32xErlangConcurrencySized: boolean;
+  twoWeekPoc500CallCiGateVerified: boolean;
+  p65PtuUtilizationOver92PctOrNightBatchWindowActive: boolean;
+}): EnterprisePresalesRoiSizing701Evaluation {
+  return {
+    policyCode: "PRESALES-ROI-PTU-SIZER-701-01",
+    ptuCapacityPlanAndCanaryGoLiveAuthorized:
+      input.busyHour32xErlangConcurrencySized &&
+      input.twoWeekPoc500CallCiGateVerified &&
+      !input.p65PtuUtilizationOver92PctOrNightBatchWindowActive,
+    naive24hAverageConcurrencyOr100PctPeakPtuWasteBlocked:
+      !input.busyHour32xErlangConcurrencySized ||
+      !input.twoWeekPoc500CallCiGateVerified ||
+      input.p65PtuUtilizationOver92PctOrNightBatchWindowActive,
+    sub5msPayGoSpilloverAndNightAutoQaValleyFillTriggered:
+      input.p65PtuUtilizationOver92PctOrNightBatchWindowActive,
+  };
+}
+
+
 
 
 

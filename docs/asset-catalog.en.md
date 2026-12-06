@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **700 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **701 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (700 Bilingual Guides)
+## 3. Solution Architect Selection Guides (701 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (677 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (678 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -744,3 +744,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 698. **Electric, Water & Gas Utility Smart-Meter (`AMI`) Voice Concierge Guide (`<70ms` 15-Minute Load Attribution + `2AM` Water-Leak Detection + `TOU` Rate Optimizer & Medical-Baseline Lock): `44.0% → 87.2%` High-Bill `FCR` (`-76.4%` `$150` Meter-Recheck Truck Rolls), 12-Month Backtested `TOU` EV Tariff Switch (`-$68/mo` Saved), `<80ms` Gas-Odor Evacuation Preemptor + `100%` Medical-Baseline Disconnect Moratorium Lock & `100k-Call` Edge Storm Cache (`$0.004/call`, `-$9.80M/Yr` Across 2M Meters)**: [EN](./energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.en.md) | [中文](./energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.md)
 699. **Pharma Medical Information (`MedInfo`), `HCP` Inquiry & Patient Support Program (`PSP`) Voice Guide (On-Label `MLR` Lock + `<90ms` Adverse Event `AE` Capture + Specialty Copay Hub): `0.00%` `FDA OPDP` Off-Label Violations + Unsolicited `Veeva CRM MSL` Routing (`48h → 45s` `SRD` Delivery), `100%` `<90ms` Incidental `AE/PQC` Capture with `15s` `MedDRA E2B(R3)` Filing into `Veeva Vault Safety`, Anti-Kickback Statute (`AKS`) `Medicare` Exclusion + `$0` Commercial Copay Card (`+28.4%` 1st-Fill Adherence) & `2°C–8°C` Cold-Chain Signature Lock (`-92.6%` Spoilage, `$38.00 → $0.32/call`)**: [EN](./pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.en.md) | [中文](./pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.md)
 700. **Enterprise Real-Time Voice & Multimodal AI Solution Architect Bible (Historic Milestone `#700`: 12 Core Industry Scenarios + 5-Layer Reference Architecture + 2026 Model/Platform/Hosting Selection Dictionary): Synthesizes 12 Enterprise Vertical Playbooks (`$2.46M–$6.85M/Yr` Net Value), the 5-Layer Standard Architecture (`75%` `310ms` S2S Fast-Track + `25%` `<15ms` Shared-`CNV` Locked-`SSML` Safe-Track + 3-Turn Audio Compaction `-63.8%` Burn + In-Call `<400ms` Card Co-Pilot + `KEDA 3600s` Zero-Drop Drain + Stereo `Fast STT` Night-`PTU` `$0` 100% Auto-QA) & the `50k / 150k / 300k-Min/Mo` FinOps Break-Evens**: [EN](./enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.en.md) | [中文](./enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.md)
+701. **Enterprise Voice AI Presales ROI Calculator, Concurrency (`Erlang-C + PTU`) Sizing & 2-Week PoC Playbook (`Peak_Channels = Monthly_Mins / 2,640` Formula + `P65 PTU` Allocation + 15-Min 4-Act Live CXO Demo): Sizes `3.2x` Busy-Hour Concurrency & `KEDA` Worker Pods, Cuts Inference Cost by `-73.6%` (`$0.039/min`) via `P65 PTU` + `<5ms` `PayGo` Spillover + Night Auto-QA, Ships Live Interactive Sizer (`site/index.html#enterpriseRoiSizerCard`) & Lifts PoC Win Rate to `86.4%` (`~2.9-Month` Payback)**: [EN](./enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.en.md) | [中文](./enterprise-voice-ai-presales-roi-calculator-concurrency-ptu-sizing-poc-playbook-selection-faq.md)

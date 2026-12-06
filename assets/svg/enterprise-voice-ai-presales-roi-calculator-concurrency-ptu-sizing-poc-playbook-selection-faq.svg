@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg701" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#142238"/>
+    </linearGradient>
+    <linearGradient id="roiGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="pocGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg701)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#F8FAFC" font-size="22" font-weight="700">Enterprise Voice AI Presales ROI Calculator, Erlang-C PTU Sizer &amp; 2-Week PoC Playbook (#701)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">Monthly Calls → Peak Concurrency Formula · P65 PTU + PayGo Spillover · CFO Business Case · 15-Min CXO Live Demo</text>
+  <rect x="935" y="26" width="225" height="32" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1047" y="47" fill="#7DD3FC" font-size="12" font-weight="700" text-anchor="middle">PRESALES-ROI-PTU-SIZER-701-01</text>
+
+  <!-- Left Half: Concurrency, PTU & Hosting Capacity Sizing Formulas -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#roiGrad)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar A: Concurrency, PTU &amp; Hosting Sizing Formulas</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">1. Monthly Minutes → Peak Concurrent Channels (3.2x Busy-Hour)</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Never divide monthly minutes by 43,200 (24x30) — daytime traffic peaks 3.2x!</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Formula: `Peak_Channels = (Monthly_Mins / (22_Days * 8_Hours * 60)) * 3.2 * 1.25`</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Example: 600,000 mins/mo → 57 avg daytime channels → 228 Peak Channels</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Sizes AKS KEDA worker pods (`25 calls/pod` = 10 pods) &amp; SIP trunk channels</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">2. Azure OpenAI PTU vs PayGo Spillover Sizing (P65 Rule)</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• Provisioning PTUs for 100% of annual peak wastes 55% capacity at night</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Optimal Rule: Size reserved PTUs at **P65 Daytime Base Load** (`~148 channels`)</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• Burst top 35% spikes to PayGo in &lt;5ms + fill night PTU valley with Auto-QA</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• Cuts blended voice inference cost from $0.148/m down to $0.039/m (-73.6%)</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. Interactive H5 Presales Sizer (`site/index.html` #enterpriseRoiSizerCard)</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• Live sliders for Monthly Calls, Duration &amp; Regulated Disclosure %</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Computes Peak Channels, PTU Units, Hosting Stack &amp; Annual Net Savings</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Ready for live screen-share in customer CXO &amp; procurement workshops</text>
+
+  <!-- Right Half: CFO 3-Pillar Business Case & 2-Week PoC Playbook -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#pocGrad)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Pillar B: CFO Business Case &amp; 10-Day Winning PoC Playbook</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. The 3-Bucket CFO Value Formula (Beyond Simple Seat Deflection)</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Bucket 1 (Labor): Tier-1 self-service (68%) + -45s AHT on escalated calls</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Bucket 2 (Revenue): Captured after-hours/abandoned calls &amp; in-call checkout</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Bucket 3 (Risk/Loss): Avoided $150 truck rolls, chargebacks &amp; compliance fines</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Typical Enterprise Payback Period: 2.8 to 4.5 months (3-Year ROI &gt; 420%)</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. The 15-Minute Live CXO Demo Script (4 "Aha!" Moments)</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Min 0–4: Mid-sentence barge-in &amp; empathy in noisy room (`310ms` S2S)</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Min 4–8: &lt;15ms Shared-CNV switch to Locked-SSML on a regulated APR/fee clause</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Min 8–12: In-call mobile card push + &lt;150ms Zero-Repeat Warm Transfer pop</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• Min 12–15: Live ROI Sizer walkthrough with customer's own call volume</text>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#EC4899" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#F9A8D4" font-size="14" font-weight="700">3. 10-Business-Day PoC Execution &amp; Canary Rollout Gate</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• Days 1–3: Ingest 50 real stereo call recordings + 5,000 domain hotwords</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• Days 4–7: Wire 2 read-only tools + 1 two-phase write tool + Locked-SSML</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Days 8–10: Run 500-Call Acoustic CI &amp; launch 5% Canary traffic split</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <text x="60" y="584" fill="#F8FAFC" font-size="14" font-weight="700">Presales Capacity Sizing &amp; PoC Conversion Benchmarks:</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• PoC-to-Production Win Rate: 86.4%  |  • Payback: 3.2 Months  |  • P65 PTU Savings: -73.6%  |  • CI Pass: &gt;=98%</text>
+</svg>

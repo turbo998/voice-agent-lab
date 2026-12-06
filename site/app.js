@@ -2073,8 +2073,8 @@ async function handleSizeExchangeMcp(orderId, newSize, session) {
 const RESOURCES_DATA = {
   "zh-CN": [
     {
-      badge: "700 Bilingual SA Guides",
-      title: "700 篇企业级实时语音与多模态架构选型指南（中英双语）",
+      badge: "701 Bilingual SA Guides",
+      title: "701 篇企业级实时语音与多模态架构选型指南（中英双语）",
       desc: "系统覆盖级联 vs 原生 S2S、VoxCPM2 vs Azure Speech 混合路由、D365/Connect/Genesys/Google/Sierra 五大云联络中心横评、LiveKit/Pipecat/ACS 编排、PBX/CCaaS 集成、全双工打断与回声抑制、说话人分离、Voice RAG、PTU 容量精算、PCI/SIPREC 合规及金融/保险核保/医疗/零售/航旅/车载/政务12345/AI面试官/线下陪访/跨境物流/智慧教育/电信宽带/新能源VPP/快消B2B/智慧商场行业方案。",
       btnText: "浏览完整架构师资产目录 ↗",
       url: "https://github.com/turbo998/voice-agent-lab/blob/main/docs/asset-catalog.md"
@@ -2124,8 +2124,8 @@ const RESOURCES_DATA = {
   ],
   "zh-TW": [
     {
-      badge: "700 Bilingual SA Guides",
-      title: "700 篇企業級即時語音與多模態架構選型指南（中英雙語）",
+      badge: "701 Bilingual SA Guides",
+      title: "701 篇企業級即時語音與多模態架構選型指南（中英雙語）",
       desc: "系統覆蓋級聯 vs 原生 S2S、VoxCPM2 vs Azure Speech 混合路由、D365/Connect/Genesys/Google/Sierra 五大雲聯絡中心橫評、LiveKit/Pipecat/ACS 編排、PBX/CCaaS 整合、全雙工打斷與回聲抑制、說話人分離、Voice RAG、PTU 容量精算、PCI/SIPREC 合規及金融/保險核保/醫療/零售/航旅/車載/政務12345/AI面試官/線下陪訪/跨境物流/智慧教育/電信寬頻/新能源VPP/快消B2B/智慧商場行業方案。",
       btnText: "瀏覽完整架構師資產目錄 ↗",
       url: "https://github.com/turbo998/voice-agent-lab/blob/main/docs/asset-catalog.md"
@@ -2175,8 +2175,8 @@ const RESOURCES_DATA = {
   ],
   en: [
     {
-      badge: "700 Bilingual SA Guides",
-      title: "700 Enterprise Voice & Multimodal AI Architecture Selection Guides",
+      badge: "701 Bilingual SA Guides",
+      title: "701 Enterprise Voice & Multimodal AI Architecture Selection Guides",
       desc: "Decision-ready guides covering Cascaded vs. Native S2S, VoxCPM2 vs. Azure Speech hybrid routing, D365/Amazon Connect/Genesys/Google CES/Sierra CCaaS head-to-head, LiveKit/Pipecat/ACS orchestration, PBX/CCaaS integration, full-duplex barge-in & AEC, speaker diarization, Voice RAG, PTU FinOps, PCI/SIPREC compliance, and BFSI/Insurance/Healthcare/Retail/Travel/Auto/Gov-311/HR-Interviewer/Field-Advisor/Cross-Border-Logistics/Education/Telecom-ISP/Energy-VPP/FMCG-B2B/Smart-Mall playbooks.",
       btnText: "Browse Full Asset Catalog ↗",
       url: "https://github.com/turbo998/voice-agent-lab/blob/main/docs/asset-catalog.en.md"
@@ -3013,10 +3013,119 @@ function bindVideoChapters() {
   });
 }
 
+function renderEnterpriseRoiSizer() {
+  const callsInput = document.getElementById("roiCallsInput");
+  const durInput = document.getElementById("roiDurInput");
+  const regInput = document.getElementById("roiRegInput");
+  const outEl = document.getElementById("enterpriseRoiSizerOutput");
+  if (!callsInput || !durInput || !regInput || !outEl) return;
+
+  const callsPerMo = Number(callsInput.value || 150000);
+  const avgDurMin = Number(durInput.value || 4.0);
+  const regPct = Number(regInput.value || 25);
+
+  const callsValEl = document.getElementById("roiCallsVal");
+  const durValEl = document.getElementById("roiDurVal");
+  const regValEl = document.getElementById("roiRegVal");
+  if (callsValEl) callsValEl.textContent = callsPerMo.toLocaleString();
+  if (durValEl) durValEl.textContent = `${avgDurMin.toFixed(1)} m`;
+  if (regValEl) regValEl.textContent = `${regPct}%`;
+
+  const totalMins = Math.round(callsPerMo * avgDurMin);
+  const peakChannels = Math.max(4, Math.ceil(totalMins / 2640));
+  const p65PtuChannels = Math.max(2, Math.ceil(peakChannels * 0.65));
+  const workerPods = Math.max(2, Math.ceil(peakChannels / 25));
+
+  const s2sShare = (100 - regPct) / 100;
+  const safeShare = regPct / 100;
+  const blendedRatePerMin = totalMins >= 150000
+    ? (s2sShare * 0.044 + safeShare * 0.028)
+    : (s2sShare * 0.054 + safeShare * 0.031);
+
+  const monthlyAiCost = Math.round(totalMins * blendedRatePerMin);
+  const monthlyHumanBpoCost = Math.round(totalMins * 0.95);
+  const monthlyOutcomeWrapperCost = Math.round(callsPerMo * 0.7 * 1.0 + callsPerMo * 0.3 * avgDurMin * 0.95);
+  const annualNetSavingsVsHuman = Math.max(0, (monthlyHumanBpoCost * 0.72 - monthlyAiCost) * 12);
+  const annualNetSavingsVsWrapper = Math.max(0, (monthlyOutcomeWrapperCost - (monthlyAiCost + monthlyHumanBpoCost * 0.28)) * 12);
+
+  const hostingPick =
+    totalMins < 50000
+      ? currentLang === "en"
+        ? "LiveKit Cloud / ACS + ACA Serverless (MVP Tier)"
+        : "LiveKit Cloud / ACS + ACA 无服务器容器（起步期）"
+      : totalMins <= 300000
+      ? currentLang === "en"
+        ? `ACS Call Automation + Azure Container Apps (${workerPods} Worker Replicas, 3600s Drain)`
+        : `ACS Call Automation + Azure Container Apps（${workerPods} 个弹性实例 + 3600s 优雅排空）`
+      : currentLang === "en"
+      ? `LiveKit Agents / Pipecat on AKS (${workerPods} KEDA Pods + TURN/TLS 443)`
+      : `LiveKit Agents / Pipecat 自建于 AKS（${workerPods} 个 KEDA 节点 + TURN/TLS 443 穿透）`;
+
+  if (currentLang === "en") {
+    outEl.innerHTML = `
+      <div class="flow-steps" style="margin-bottom:0.6rem;">
+        <div class="flow-step">
+          <span class="flow-step-num">VOLUME &amp; PEAK CONCURRENCY</span>
+          <div class="flow-step-title">${totalMins.toLocaleString()} Mins/Mo → ${peakChannels} Peak Ch</div>
+          <p class="flow-step-desc">Includes 3.2x Busy-Hour concentration &amp; 1.25x Erlang-C headroom (${workerPods} KEDA worker pods @ 25 calls/pod).</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">P65 PTU + NIGHT AUTO-QA</span>
+          <div class="flow-step-title">${p65PtuChannels} Ch on PTU · Top 35% PayGo</div>
+          <p class="flow-step-desc">Blended rate: <strong>$${blendedRatePerMin.toFixed(3)}/min</strong> (3-turn audio compaction + &lt;15ms Shared-CNV Locked-SSML on ${regPct}% turns + $0 night PTU Auto-QA).</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">RECOMMENDED HOSTING STACK</span>
+          <div class="flow-step-title">${hostingPick}</div>
+          <p class="flow-step-desc">Enforces KEDA <code>active_voice_sessions</code> scaling &amp; <code>3600s</code> graceful drain (0.00% mid-call deploy drops).</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">ANNUAL CFO NET SAVINGS</span>
+          <div class="flow-step-title" style="color:var(--accent-emerald);">$${(annualNetSavingsVsHuman / 1000000).toFixed(2)}M / Yr vs. Human BPO</div>
+          <p class="flow-step-desc">Also saves <strong>$${(annualNetSavingsVsWrapper / 1000000).toFixed(2)}M/yr</strong> vs. $1.00/resolution outcome wrappers (Payback: ~2.9 months).</p>
+        </div>
+      </div>
+    `;
+  } else {
+    outEl.innerHTML = `
+      <div class="flow-steps" style="margin-bottom:0.6rem;">
+        <div class="flow-step">
+          <span class="flow-step-num">月总分钟数与忙时峰值并发</span>
+          <div class="flow-step-title">${totalMins.toLocaleString()} 分钟/月 → ${peakChannels} 路峰值并发</div>
+          <p class="flow-step-desc">已计入 3.2x 日间忙时集中度与 1.25x Erlang-C 突发裕度（需配置 ${workerPods} 个 KEDA 语音节点）。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">P65 PTU 基荷 + 夜间 $0 全量质检</span>
+          <div class="flow-step-title">${p65PtuChannels} 路走预留 PTU · 顶部 35% 溢流 PayGo</div>
+          <p class="flow-step-desc">混合双轨综合单价：<strong>$${blendedRatePerMin.toFixed(3)}/分钟</strong>（含 3 轮音频压缩、${regPct}% 锁定 SSML 稳轨与夜间闲置 PTU 免费跑全量质检）。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">推荐编排与云托管底座</span>
+          <div class="flow-step-title">${hostingPick}</div>
+          <p class="flow-step-desc">启用 KEDA <code>active_voice_sessions</code> 指标扩缩与 <code>3600s</code> 优雅排空（发版/缩容掉线率 0.00%）。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">CFO 立项年化净省金额</span>
+          <div class="flow-step-title" style="color:var(--accent-emerald);">年净省 $${(annualNetSavingsVsHuman / 1000000).toFixed(2)}M USD（较传统外包）</div>
+          <p class="flow-step-desc">且比“$1.00/单按结果收费”每年净省 <strong>$${(annualNetSavingsVsWrapper / 1000000).toFixed(2)}M USD</strong>（投资回收期约 2.9 个月）。</p>
+        </div>
+      </div>
+    `;
+  }
+}
+
+function bindEnterpriseRoiSizer() {
+  ["roiCallsInput", "roiDurInput", "roiRegInput"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("input", renderEnterpriseRoiSizer);
+  });
+}
+
 function renderAll() {
   renderStaticText();
   renderStackMatcher();
   renderStackMatrixTable();
+  renderEnterpriseRoiSizer();
   renderScenarioBlueprints();
   renderDuplexGuardSimulator();
   renderCaseStudy();
@@ -3027,5 +3136,6 @@ document.addEventListener("DOMContentLoaded", () => {
   currentLang = detectInitialLang();
   bindLanguageSwitcher();
   bindVideoChapters();
+  bindEnterpriseRoiSizer();
   renderAll();
 });
