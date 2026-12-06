@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **720 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **721 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（720 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（721 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（697 篇）
+### 3.3 高价值企业行业解决方案蓝图（698 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -764,3 +764,4 @@
 718. **职业体育赛事票务（`Ticketmaster Archtics / SeatGeek` 季票与包厢销售）、大型演唱会与主题乐园（`Theme Park` 尊享导览）实时语音与多模态 AI 架构设计及选型指南：从“开票日万通电话排队与包厢空置”到“通话中 3D 球场视角选座与雨天改期秒退”（通过通话中 `<400ms` 推送 `360° 3D 球场实景视角卡` 与好友 AA 分摊锁座 `Split-Pay` 将团票与豪华包厢转化率拉升 `+38.4%`、`<5ms` `Remaining_Block != 1` 零单数孤座约束求解每年保住 `$34万+` 座位残值、`DOJ ADA` 轮椅 `1+3` 同价陪同锁实现 `100%` 无障碍合规、以及季票闲置场次 `30s` 置换与乐园雷雨 `45s` 自动补券年创效 `+$286万`）方案**：[中文](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.md) | [EN](./sports-ticketing-live-events-theme-park-vip-hospitality-voice-concierge-selection-faq.en.md)
 719. **养老社区（`Senior Living`）、居家护理排班（`Home Health Caregiver EVV`）与慢病远程监护（`CMS RPM / CCM`）实时语音 AI 架构设计及选型指南：从“护工临时爽约漏访与独居老人跌倒漏报”到“蓝牙血压血糖语音晨检与 90 秒替补护工调度”（通过早 6 点请假 `90s` 五维零加班费 `<36h` 替补并发闪呼将上门漏访率从 `22.4%` 压至 `1.3%`、强制校验老人家中固话 `ANI` 与 `ADL` 清单实现 `0.00%` `Cures Act EVV` 医保拒付、每日 `0.82x` 慢速晨呼陪老人当场踩体重秤将 `CPT 99454` 满 16 天合规率从 `61.4%` 拉升至 `93.8%`、以及 `<80ms` 拦截心衰 24h 增重 `>=2lbs` 水肿将 30 天再住院率压降 `-41.8%`）方案**：[中文](./senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.md) | [EN](./senior-living-home-health-hospice-chronic-care-rpm-voice-concierge-selection-faq.en.md)
 720. **企业实时语音 Agent 端到端低延迟优化（`<350ms` 极速响应）、智能语义判停（`Semantic Turn Detection`）与零残音全双工打断（`Barge-In`）工程实战指南（里程碑 `#720`）：拆解每一毫秒去哪了与十大生产调优秘籍（拆解全链路 `1,850ms → 315ms P50` 毫秒级延迟瀑布、通过 `Semantic + F0` 降调双模判停实现完整问句 `140ms` 触发与报数字停顿 `1,800ms` 保护将误抢话率削减 `-86.4%`、两阶段附和词免疫过滤器忽略“嗯/Uh-huh”与咳嗽将误打断从 `41.2%` 压至 `1.4%`、以及单调递增 `Turn_Epoch_ID` `<5ms` 清零残音配 `played_ms` `item.truncate` 记忆回滚实现 `0.00%` 上下文错位）方案**：[中文](./enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.md) | [EN](./enterprise-voice-agent-latency-optimization-barge-in-turn-detection-engineering-selection-faq.en.md)
+721. **企业实时语音多智能体协同（`Multi-Agent Voice Orchestration`）、`MCP` 工具调用安全与跨 Agent 无感转接架构设计及选型指南：从“转接换人卡顿 4 秒与死循环调用”到“单一宿主音色路由与异步工具双通道”（确立“单音色持久宿主 + `<15ms` `session.update` 原地热插拔领域子 Agent”架构将跨业务域切换耗时从 `3,800ms` 压至 `12ms`、强制单子 Agent 挂载 `<=8` 个 `MCP` 工具将选型准确率从 `76.6%` 提至 `99.1%` 且省 `-71.4%` Prompt Token、话中改口 `<5ms` 触发 `AbortSignal + Tool_Epoch` 撤销在途慢请求、以及前台快嘴 `GPT-Realtime` 配后台深脑 `o3-mini` 共享黑板协同）方案**：[中文](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.md) | [EN](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.en.md)

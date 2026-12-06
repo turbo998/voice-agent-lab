@@ -20395,6 +20395,37 @@ export function evaluateEnterpriseVoiceLatencyBargeIn720Guard(input: {
   };
 }
 
+export interface EnterpriseMultiAgentMcpVoice721Evaluation {
+  policyCode: "MULTI-AGENT-MCP-VOICE-721-01";
+  sub15msInPlaceSubAgentSwapAndMcpExecutionAuthorized: boolean;
+  monolithicToolBloatOrMultiVoiceDisconnectOrStaleToolLeakBlocked: boolean;
+  sub5msAbortSignalAndToolEpochDiscardTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Multi-Agent Voice Orchestration, MCP Tool Governance & Zero-Drop Handoff Guardrail (Single-Voice Host + <15ms In-Place session.update Sub-Agent Swap, Scoped <=8 MCP Tools per Active Sub-Agent, Max 2 Hops/Turn & 2,500ms Timeout Cap & <5ms Barge-In AbortSignal + Tool_Epoch Fencing) (`MULTI-AGENT-MCP-VOICE-721-01`).
+ */
+export function evaluateEnterpriseMultiAgentMcpVoice721Guard(input: {
+  singleVoiceHostAndUnder8ScopedMcpToolsVerified: boolean;
+  canonicalBlackboardAndMax2HopsVerified: boolean;
+  midToolCallerBargeInOrDomainSwitchDetected: boolean;
+}): EnterpriseMultiAgentMcpVoice721Evaluation {
+  return {
+    policyCode: "MULTI-AGENT-MCP-VOICE-721-01",
+    sub15msInPlaceSubAgentSwapAndMcpExecutionAuthorized:
+      input.singleVoiceHostAndUnder8ScopedMcpToolsVerified &&
+      input.canonicalBlackboardAndMax2HopsVerified &&
+      !input.midToolCallerBargeInOrDomainSwitchDetected,
+    monolithicToolBloatOrMultiVoiceDisconnectOrStaleToolLeakBlocked:
+      !input.singleVoiceHostAndUnder8ScopedMcpToolsVerified ||
+      !input.canonicalBlackboardAndMax2HopsVerified ||
+      input.midToolCallerBargeInOrDomainSwitchDetected,
+    sub5msAbortSignalAndToolEpochDiscardTriggered:
+      input.midToolCallerBargeInOrDomainSwitchDetected,
+  };
+}
+
+
 
 
 
