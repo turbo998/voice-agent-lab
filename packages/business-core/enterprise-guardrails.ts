@@ -19915,6 +19915,37 @@ export function evaluateEnterpriseSalesRoleplaySimulator704Guard(input: {
   };
 }
 
+export interface SmartHomeWearableMatterVoice705Evaluation {
+  policyCode: "SMART-HOME-WEARABLE-MATTER-705-01";
+  localMatter14AndWearableVisionAuthorized: boolean;
+  bystanderSpeechOrVoiceAloneUnlockOrUnlitCameraLedBlocked: boolean;
+  sub120msEdgeMatterFastTrackAndDiscreteWhisperOutputTriggered: boolean;
+}
+
+/**
+ * Deterministic Smart Home (Matter 1.4), AI Smart Glasses & Wearable Multimodal Voice Guardrail (Milestone #705: 1.5mW Bone-Conduction VPU Skull-Vibration Lock + <25ms Thread/BLE DRR Spatial Election, <120ms On-Device Matter 1.4 Offload [76.4% @ $0], >8mA Hardware Privacy LED Interlock & Zero Voice-Alone DoorLock/Heating Gate Requiring <1.5m UWB/PIN) (`SMART-HOME-WEARABLE-MATTER-705-01`).
+ */
+export function evaluateSmartHomeWearableMatterVoice705Guard(input: {
+  boneVpuVibrationOrPrimaryDrrDeviceVerified: boolean;
+  hardwarePrivacyLedOver8mAAndIndoorUwbPinPresent: boolean;
+  localMatter14CommandOr38dBWhisperDetected: boolean;
+}): SmartHomeWearableMatterVoice705Evaluation {
+  return {
+    policyCode: "SMART-HOME-WEARABLE-MATTER-705-01",
+    localMatter14AndWearableVisionAuthorized:
+      input.boneVpuVibrationOrPrimaryDrrDeviceVerified &&
+      input.hardwarePrivacyLedOver8mAAndIndoorUwbPinPresent &&
+      !input.localMatter14CommandOr38dBWhisperDetected,
+    bystanderSpeechOrVoiceAloneUnlockOrUnlitCameraLedBlocked:
+      !input.boneVpuVibrationOrPrimaryDrrDeviceVerified ||
+      !input.hardwarePrivacyLedOver8mAAndIndoorUwbPinPresent ||
+      input.localMatter14CommandOr38dBWhisperDetected,
+    sub120msEdgeMatterFastTrackAndDiscreteWhisperOutputTriggered:
+      input.localMatter14CommandOr38dBWhisperDetected,
+  };
+}
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **704 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **705 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（704 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（705 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（681 篇）
+### 3.3 高价值企业行业解决方案蓝图（682 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -748,3 +748,4 @@
 702. **企业实时语音数字人（`Voice + Avatar`）、线下展厅迎宾大屏与电商直播导购架构设计及选型指南：从“声画割裂 600ms”到“WebRTC 零抖动唇形同步与端云混合渲染”（对比 `Azure AI Speech Avatar / HeyGen` 云端超写实像素流与端侧 `<4kbps 55D ARKit / Viseme` 渲染的 `1.5万分钟/月` TCO 拐点省 `71.9%` 算力与 `99.3%` 带宽、单连接 `WebRTC ±18ms` 音画对齐与打断 `<50ms` 闭嘴清零、大屏端侧 `<10ms` 视觉注视区锁定将路人误打断从 `42.8%` 压至 `0.3%`、以及直播间 `P0/P1/P2` 抢占调度与 `SKU` 价格底线锁提升 `+31.8%` GMV 转化）方案**：[中文](./enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.md) | [EN](./enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.en.md)
 703. **跨国企业实时多语种同传（`Simultaneous Interpretation`）、高管跨国会议与智能会议纪要（`Meeting Action Copilot`）架构设计及选型指南：从“整句等 5 秒与专有名词乱翻”到“亚秒级 Wait-k 流式同传与原音色克隆”（基于 `Azure AI Speech Live Interpreter + Personal Voice` 将德/日/英/中 `SOV↔SVO` 耳语延迟从 `5.8s` 压至 `1.4s` 并保持发言高管原音色、会前 5 分钟自动抽取日历 PPT 注入 500 个热词将术语错译从 `41.2%` 压至 `0.8%`、跨语种 `万/亿 ↔ Million/Billion` 数字量级 `0.00%` 误差校验、以及 7 麦声纹分离配会后 10 秒带 `[mm:ss]` 原音时间戳的 `Teams / Jira` 行动项闭环成本直降 `-95.7%`）方案**：[中文](./enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.md) | [EN](./enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.en.md)
 704. **企业 AI 金牌销售对练（`Sales Enablement Roleplay`）、医药代表学术拜访（`HCP Detailing`）与客服坐席模拟上岗训战系统架构设计及选型指南：从“陪练总顺着销售说”到“对抗式买家状态机与 10 秒三维通关评分”（采用 `Actor-Director` 双脑物理分离与 `Skepticism_Score < 30` 怀疑度硬锁彻底根治大模型讨好病、实时监测 PPT/`Veeva CLM` 文本重合度 `>75%` 照本宣科与 `>35s` 啰嗦强行打断、将真实败单/差评录音在 24 小时内 `<5ms` 脱敏克隆为全员微关卡、以及内置合规诱捕一票否决锁将新人独立成单周期从 `14 周` 缩短至 `5.8 周` `-58.4%`）方案**：[中文](./enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.md) | [EN](./enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.en.md)
+705. **智能家居（`Matter 1.4`）、AI 眼镜与穿戴式多模态语音硬件（`Smart Glasses / Earbuds`）端云协同架构设计及选型指南（里程碑 `#705`）：从“开关灯都要上云等 2 秒与电量尿崩”到“端侧 18mW 离线快轨 + 视觉防误拍与声纹开锁围栏”（基于端侧 NPU 离线 `Matter 1.4` 快轨就地消化 `76.4%` 日常控制指令实现 `<120ms` 断网可用并将单台年云成本从 `$42.00` 压至 `$6.80` `-83.8%`、`1.5mW` 骨传导 `VPU` 锁定机主颅骨震动将 `78dB` 地铁旁人误触发从 `38.2%` 压至 `0.2%` 且支持 `38dB` 耳语输入、按需抓拍 `120KB` 关键帧配硬件隐私灯电流互锁将眼镜续航提升 `3.8 倍`、以及 `UWB <1.5m` 近场门禁杜绝窗外喊话/录音重放偷开门锁）方案**：[中文](./smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.md) | [EN](./smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.en.md)

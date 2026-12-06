@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 704 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 704 Guides](#-2-704-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 705 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 705 Guides](#-2-705-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 704 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 705 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (681 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (682 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -778,6 +778,7 @@ flowchart LR
 702. **Enterprise Real-Time Voice + Digital Human Avatar, Retail/Showroom Kiosk & E-Commerce Livestream Concierge Selection Guide (`Azure AI Speech Avatar` vs. `HeyGen / Tavus` vs. Client-Side `55D ARKit Viseme` Streaming): Establishes the `15,000-Min/Mo` GPU Break-Even (`-71.9%` Cost & `-99.3%` Bandwidth via `<4kbps` Visemes), Single-`WebRTC` `±18ms` Lip-Sync & `<50ms` Barge-In Jaw-Close Flush, `<10ms` Edge Active-Speaker Gaze Lock (`42.8% → 0.3%` Passerby Hijack) & `P0/P1/P2` Livestream Scheduler (`+31.8%` GMV Conversion)**: [EN](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.en.md) | [中文](./docs/enterprise-voice-digital-human-avatar-kiosk-livestream-concierge-selection-faq.md)
 703. **Global Enterprise Real-Time Multilingual Simultaneous Interpretation, Executive Townhall & Meeting Action-Item Copilot Selection Guide (`Azure AI Speech Live Interpreter + Personal Voice` vs. `GPT-Realtime S2S` vs. Cascaded): Cuts `SOV↔SVO` Ear-Voice Span from `5.8s → 1.4s` (`Wait-k` Streaming) with Speaker Timbre Preservation, `T-5m` PPT Deck Glossary Prefetch (`41.2% → 0.8%` Jargon Error), `0.00%` `Wan/Million` Numeric AST Drift & `10s` Post-Call `[mm:ss]` Audio-Cited `Teams / Jira` Action Cards (`-95.7%` TCO)**: [EN](./docs/enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.en.md) | [中文](./docs/enterprise-multilingual-simultaneous-interpretation-meeting-copilot-selection-faq.md)
 704. **Enterprise AI Sales Enablement Roleplay, `HCP` Detailing & Contact Center Agent Simulator Selection Guide (`Actor-Director` Anti-Sycophancy State Machine + `Veeva CLM` Slide-Sync + 24h Lost-Deal Cloner): Eliminates Polite AI Pushovers via `Skepticism_Score < 30` Gating, Interrupts `>75%` Slide-Readers & `>35s` Monologues in `<310ms`, Injects Off-Label/Discount Bait Traps (`0.00%` Redline Leaks) & Cuts New-Hire Ramp Time from `14w → 5.8w` (`-58.4%` at `$1.80/session`)**: [EN](./docs/enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.en.md) | [中文](./docs/enterprise-ai-sales-roleplay-objection-coaching-agent-onboarding-simulator-selection-faq.md)
+705. **Smart Home (`Matter 1.4`), AI Smart Glasses & Wearable Multimodal Voice Assistant Edge-Cloud Selection Guide (Milestone `#705`: `1.5mW Bone-Conduction VPU` + `<120ms` On-Device `Matter 1.4` Fast-Track + `120KB` Keyframe Cloud S2S): Offloads `76.4%` of IoT/Media Commands Locally (`$42.00 → $6.80/device/yr`, `-83.8%` Cloud Cost), Cuts `78dB` Subway Bystander False Wake from `38.2% → 0.2%` (`38dB` Whisper Support), Extends Glasses Battery Life by `3.8x` & Enforces `Zero Voice-Alone` `UWB/PIN` DoorLock Security**: [EN](./docs/smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.en.md) | [中文](./docs/smart-home-wearable-ai-glasses-matter-voice-assistant-selection-faq.md)
 
 ---
 
