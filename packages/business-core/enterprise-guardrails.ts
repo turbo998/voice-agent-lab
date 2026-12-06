@@ -20065,6 +20065,37 @@ export function evaluatePublicSector311Accessibility709Guard(input: {
   };
 }
 
+export interface GlobalAirlineIrropsBaggage710Evaluation {
+  policyCode: "AIRLINE-IRROPS-BAGGAGE-710-01";
+  involZeroFareDiffReissueAndWorldTracerPirAuthorized: boolean;
+  voluntaryFareChargeOnCanceledFlightOrChildSplitOrFalseEu261Blocked: boolean;
+  sub15msOpslogVoucherPushAnd90sSeatSoftHoldTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Airline IRROPS Mass Rebooking, SITA WorldTracer Baggage & Gate Voice Concierge Guardrail (Milestone #710: <75ms Disrupted PNR + Mandatory INVOL $0.00-Diff Waiver, 90s Seat Soft-Hold + Minor/Family Anti-Split + SSR/BSM Migration, <15ms OCC OPSLOG Delay-Code EU261/DOT Locked-SSML Voucher Gate & 55s SITA WorldTracer PIR + AirTag Sync) (`AIRLINE-IRROPS-BAGGAGE-710-01`).
+ */
+export function evaluateGlobalAirlineIrropsBaggage710Guard(input: {
+  involZeroDiffWaiverAnd90sSeatSoftHoldLocked: boolean;
+  familyMinorAntiSplitAndSsrBsmMigrated: boolean;
+  opslogControllableOvernightOrDelayedBagDetected: boolean;
+}): GlobalAirlineIrropsBaggage710Evaluation {
+  return {
+    policyCode: "AIRLINE-IRROPS-BAGGAGE-710-01",
+    involZeroFareDiffReissueAndWorldTracerPirAuthorized:
+      input.involZeroDiffWaiverAnd90sSeatSoftHoldLocked &&
+      input.familyMinorAntiSplitAndSsrBsmMigrated &&
+      !input.opslogControllableOvernightOrDelayedBagDetected,
+    voluntaryFareChargeOnCanceledFlightOrChildSplitOrFalseEu261Blocked:
+      !input.involZeroDiffWaiverAnd90sSeatSoftHoldLocked ||
+      !input.familyMinorAntiSplitAndSsrBsmMigrated ||
+      input.opslogControllableOvernightOrDelayedBagDetected,
+    sub15msOpslogVoucherPushAnd90sSeatSoftHoldTriggered:
+      input.opslogControllableOvernightOrDelayedBagDetected,
+  };
+}
+
+
 
 
 

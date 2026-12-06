@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **709 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **710 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（709 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（710 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（686 篇）
+### 3.3 高价值企业行业解决方案蓝图（687 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -753,3 +753,4 @@
 707. **连锁餐饮得来速（`QSR Drive-Thru`）、餐厅订座（`OpenTable / 美团`）与外卖异常协调实时语音 AI 架构设计及选型指南：从“引擎轰鸣点错汉堡与过敏原漏报”到“94.6% 免人工点餐与后厨 KDS 秒级同步”（基于主驾车窗 `35°` 声锥降噪将 `82dB` 柴油引擎与后排杂音误加购从 `21.8%` 压至 `1.1%`、内存 `<5ms` `POS Menu-DAG` 与实时 `86-List` 沽清求解器实现 `94.6%` 免人工点餐与每车提速 `-28s`、气温与时段顺手加购提升 `+$1.42/单`、`FDA Top-9` 过敏原零猜测红牌直打后厨 `KDS`、以及 `<200ms` 店员无线耳麦保留购物车无缝接管创效 `+$9,400/店/月`）方案**：[中文](./food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.md) | [EN](./food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.en.md)
 708. **商业地产、长租公寓招租看房（`Leasing Concierge`）与物业报修应急调度（`Yardi / RealPage / AppFolio`）实时语音 AI 架构设计及选型指南：从“半夜漏水无人接与丢失 48% 看房线索”到“Fair Housing 零歧视围栏与 25 秒工单派发”（全天候秒接下班与周末 `48.2%` 漏接线索并结合通话中 `<400ms` 驾照+活体核身签发 1 小时 `SmartRent` 自助看房码将看房率从 `29.4%` 提至 `64.8%` 缩短空置期 `-11.4 天`、`<15ms` `Fair Housing Act` 零引导歧视锁与服务犬/ESA 免押金实现 `100%` 钓鱼测试合规、以及凌晨爆管 `<70ms` 调出户型水阀图指导租客 `2.5m` 内关死总阀将泡水损失压降 `-68.4%` 并砍掉 `-81.2%` 半夜无效叫醒）方案**：[中文](./real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.md) | [EN](./real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.en.md)
 709. **政务热线（`12345 / 311 Citizen Services`）、社保税务办理与适老化无障碍（`WCAG / Section 508`）实时语音 AI 架构设计及选型指南：从“占线 40 分钟与政策口径乱答”到“零幻觉红头文件锁与方言长者慢速陪伴”（通过“自然语言收集变量 + `DMN / OPA` 红头文件确定性法规引擎裁决 + `<15ms` 锁定 `SSML` 播报发文字号”实现 `0.00%` 政策幻觉与 `-82.6%` 申办退件率、首 3 秒适老化方言识别自动切入 `0.82x` 慢语速与 `2,200ms` 耐心等待窗将长者放弃率从 `52.4%` 压至 `4.1%`、`<60ms` `ArcGIS` 50 米空间并单砍掉 `-79.4%` 重复工单、以及 `<75ms` `110/120/911/988` 生命危急零秒抢占桥接将单通财政成本从 `$11.80` 压至 `$0.24`）方案**：[中文](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md) | [EN](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md)
+710. **民航航司大面积航班延误改签（`IRROPS`）、国际行李延误追踪（`SITA WorldTracer`）与机场登机口多模态服务台实时语音架构设计及选型指南（里程碑 `#710`）：从“雷雨夜万名旅客打爆热线”到“45 秒免差价秒级保护改签与 EU261/DOT 自动理赔核验”（通过振铃 `<75ms` 锁定受影响 `PNR` 并施加 `90s` 座位软锁与 `INVOL` `$0` 差价豁免标在 `45s` 内完成 `86.8%` 航延旅客免排队自助改签且杜绝儿童同行拆单、`<15ms` 绑定运控 `OCC OPSLOG` 官方延误代码宣读 `EU261/DOT/民航局` 权益并 `15s` 自动签发协议酒店/餐饮二维码杜绝错误现金许诺、以及 `55s` 自动建档 `SITA WorldTracer PIR` 融合苹果 `AirTag` 共享定位将机场行李柜台排队砍掉 `-84.2%`）方案**：[中文](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.md) | [EN](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.en.md)

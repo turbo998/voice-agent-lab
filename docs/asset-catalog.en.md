@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **709 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **710 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (709 Bilingual Guides)
+## 3. Solution Architect Selection Guides (710 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (686 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (687 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -753,3 +753,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 707. **Quick-Service Restaurant (`QSR`) Drive-Thru, Fine-Dining Reservation & Food-Delivery Exception Voice AI Selection Guide (`35°` Driver-Window Beamforming + `<5ms` POS `Menu-DAG` & Live `86-List` Solver + `FDA Top-9` Allergen `KDS` Gate): Lifts Drive-Thru Autonomous Containment to `94.6%` (`-28s` Lane Time & `+$1.42 [+14.8%]` Contextual Upsell), Cuts `82dB` Diesel/Backseat False Triggers from `21.8% → 1.1%`, Enforces Zero-Guess Allergen `KDS` Flagging & Bridges `<200ms` Crew Headsets (`+$9,400/store/mo` Net Gain)**: [EN](./food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.en.md) | [中文](./food-delivery-qsr-drive-thru-restaurant-reservation-voice-concierge-selection-faq.md)
 708. **Real Estate Leasing, Multifamily Property Management & 24×7 Tenant Maintenance Voice Concierge Selection Guide (`<15ms` `Fair Housing Act [FHA]` Zero-Steering Gate + IDV-Gated `SmartRent` Self-Guided Tour Lock + `<70ms` Unit Shutoff-Valve Coaching): Captures `48.2%` Missed Leasing Leads to Lift Tour Conversion from `29.4% → 64.8%` (`-11.4` Vacancy Days), Achieves `0.00%` `HUD/FHA` Steering or `ESA` Pet-Fee Violations, Cuts Pipe-Burst Flood Damage by `-68.4%` (`2.5m` Valve Shutoff) & Eliminates `-81.2%` False 2:00 AM Tech Wake-Ups**: [EN](./real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.en.md) | [中文](./real-estate-property-management-leasing-tenant-maintenance-voice-concierge-selection-faq.md)
 709. **Public Sector `311 / 12345` Citizen Services, Tax/Benefits Eligibility & Senior-Accessible (`Section 508 / WCAG 2.2`) Voice Concierge Selection Guide (Statute-Locked `DMN/OPA` Engine + Senior `0.82x` Pace & `2,200ms` Patience VAD + `<60ms` `Esri ArcGIS` `50m` Deduplicator): Guarantees `0.00%` Statutory Policy Hallucination (`-82.6%` Form Rejections), Cuts Senior Call Abandonment from `52.4% → 4.1%`, Eliminates `-79.4%` Duplicate Storm/Pothole Work Orders & Bridges `<75ms` `911/988` Life-Safety Calls at `$0.24/call` (`-97.9%` vs. `$11.80` Bureau Cost)**: [EN](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.en.md) | [中文](./public-sector-311-citizen-services-tax-benefits-accessibility-voice-concierge-selection-faq.md)
+710. **Global Airline Irregular Operations (`IRROPS`) Mass Rebooking, `SITA WorldTracer` Mishandled Baggage & Airport Gate Voice Concierge Selection Guide (Milestone `#710`: `<75ms` Disrupted `PNR` + `90s` `INVOL` `$0.00`-Diff Seat Soft-Hold + `OCC OPSLOG` `EU261/DOT` Gate): Resolves `86.8%` of Storm-Disrupted Rebookings in `45s` (`3.5h → 0s` Hold Time & `0.00%` Family Split or Erroneous Fare Diff), Auto-Issues Controllable Hotel/Meal QR Vouchers in `15s` & Files `SITA WorldTracer PIRs` with Apple `AirTag` Sync in `55s` (`-84.2%` `BSO` Lines, Saving `$6.42M/yr`)**: [EN](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.en.md) | [中文](./global-airline-irrops-baggage-recovery-airport-gate-voice-concierge-selection-faq.md)
