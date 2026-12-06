@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **686 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **687 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (686 Bilingual Guides)
+## 3. Solution Architect Selection Guides (687 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (663 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (664 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -730,3 +730,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 684. **Enterprise HR Recruiting (`STAR` Voice Interviewer) & Employee Service Copilot Guide (`Actor-Critic` Probing + `EEOC / NYC LL144 / EU AI Act` Fairness + `Workday / Greenhouse` Integration): `<120ms` Critic Whisper Personal-Action Probing (`18d → 36h` Time-to-Offer, `$14.50 → $0.45/screen`), `<2ms` Prohibited-Topic Lock + 100% Text-Only Rubric Scoring (`0.00%` Accent Weight, `96.4%` Teleprompter Detection) & `[Country ∩ Legal Entity ∩ Band]` HRSSC Policy RAG (`78.4%` Deflection, `0.00%` Payroll Diversion, `-$4.20M/Yr` Saved)**: [EN](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.en.md) | [中文](./enterprise-hr-recruiting-star-voice-interviewer-employee-benefits-workday-copilot-selection-faq.md)
 685. **Insurance Omnichannel Claims (`FNOL`) & Policy Servicing Voice Guide (Milestone `#685`: `Guidewire / Duck Creek` Integration + `80KB` Damage Vision `STP` + Anti-Estoppel Coverage Shield): `<80ms` Flooded-Engine `Hydro-Lock` Preemptor (`-$1,850/claim` Secondary Loss, Saves `$14k` Engine Rebuild), Empathy-Coverage Decoupling via `<15ms` Shared-`CNV` Locked-`SSML` Reservation of Rights (`0.00%` Promissory Estoppel), In-Call `80KB` Vision `STP` (`68.4%` `<$1,500` Auto-Approval + `DRP` & Rental Dispatch) & `ISO 3779` 17-Char `VIN` `45s` Endorsement (`22m → 3.2m` FNOL Time, `$18.50 → $0.24/claim`)**: [EN](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.en.md) | [中文](./insurance-policy-servicing-claims-fnol-guidewire-anti-estoppel-vision-triage-voice-selection-faq.md)
 686. **Enterprise Voice Orchestration & Cloud Hosting Selection Guide (`LiveKit Agents / Pipecat` on `AKS` vs. `Azure Container Apps [ACA]` + `ACS Call Automation` vs. `Vapi / Retell`): `KEDA active_voice_sessions` Autoscaling + `3600s SIGTERM` Graceful Session Drain (`12.4% → 0.00%` Mid-Call Deploy Drops), Serverless `ACS + ACA` for PSTN/SIP (`-68%` Ops Toil, `$0.004/min`) vs. `AKS` for Multimodal `WebRTC` (`$0.0018/min`, `-$842k/Yr` vs. Wrappers @ 1M Mins/Mo), `<250ms` `TURN/TLS 443` Firewall Fallback (`72.0% → 99.94%` Connect Rate) & Same-Region `<2ms` VNet Co-Location**: [EN](./enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.en.md) | [中文](./enterprise-voice-hosting-livekit-pipecat-on-aks-vs-aca-vs-acs-call-automation-vapi-retell-selection-faq.md)
+687. **Enterprise Omnichannel "Voice + WhatsApp / WeChat / RCS / SMS" Synchronization Guide (In-Call `<400ms` Rich Card Push + `<85ms` Tap-to-Voice Wakeup + Zero-PAN Biometric Checkout): Address/Email Error Reduction (`19.4% → 0.02%`, `-42s` AHT), `6s` FaceID / Apple / WeChat Pay Link (`68.2% → 95.4%` Checkout Conversion, `0.00%` PAN in Voice Audio), `<40ms` HLR Landline/CarPlay Auto-Fallback, Dual-Modality `CAS` Conflict Disambiguation & Post-Call Persistent Receipt Card (`-41.8%` Repeat Calls, `+$2.68M/Yr` per 1M Calls/Mo)**: [EN](./omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.en.md) | [中文](./omnichannel-voice-whatsapp-sms-wechat-rcs-in-call-card-push-payment-handoff-selection-faq.md)

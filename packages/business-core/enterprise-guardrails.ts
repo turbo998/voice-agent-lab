@@ -19375,6 +19375,37 @@ export function evaluateEnterpriseVoiceHosting686Guard(input: {
   };
 }
 
+export interface OmnichannelVoiceMessaging687Evaluation {
+  policyCode: "OMNI-VOICE-MSG-SYNC-687-01";
+  inCallRichCardAndZeroPanCheckoutCommitAuthorized: boolean;
+  landlineSmsWasteOrBlindHangupOrCasConflictOverwriteBlocked: boolean;
+  verbalConflictDisambiguationAndVoiceFallbackTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Omnichannel "Voice + WhatsApp / WeChat / RCS / SMS" Synchronization Guardrail (<40ms HLR Line-Type Check [Mobile vs. Landline/CarPlay], In-Call <400ms Rich Card Push + <85ms Redis Tap-to-Voice Wakeup, Zero-PAN Apple/WeChat Pay Biometric Checkout & Dual-Modality CAS Version Lock with Verbal Conflict Disambiguation) (`OMNI-VOICE-MSG-SYNC-687-01`).
+ */
+export function evaluateOmnichannelVoiceMessaging687Guard(input: {
+  mobileLineVerifiedAndInCallCardPushedUnder400ms: boolean;
+  zeroPanPaymentWebhookSyncedAndCasVersionAligned: boolean;
+  verbalVsScreenTapConflictOrLandlineFallbackDetected: boolean;
+}): OmnichannelVoiceMessaging687Evaluation {
+  return {
+    policyCode: "OMNI-VOICE-MSG-SYNC-687-01",
+    inCallRichCardAndZeroPanCheckoutCommitAuthorized:
+      input.mobileLineVerifiedAndInCallCardPushedUnder400ms &&
+      input.zeroPanPaymentWebhookSyncedAndCasVersionAligned &&
+      !input.verbalVsScreenTapConflictOrLandlineFallbackDetected,
+    landlineSmsWasteOrBlindHangupOrCasConflictOverwriteBlocked:
+      !input.mobileLineVerifiedAndInCallCardPushedUnder400ms ||
+      !input.zeroPanPaymentWebhookSyncedAndCasVersionAligned ||
+      input.verbalVsScreenTapConflictOrLandlineFallbackDetected,
+    verbalConflictDisambiguationAndVoiceFallbackTriggered:
+      input.verbalVsScreenTapConflictOrLandlineFallbackDetected,
+  };
+}
+
+
 
 
 
