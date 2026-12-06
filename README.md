@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 699 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 699 篇选型指南](#-二699-篇企业级语音架构选型指南中英双语) |
+| **🧭 700 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 700 篇选型指南](#-二700-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、699 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、700 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（676 篇）
+### 3.3 高价值企业行业解决方案蓝图（677 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -773,6 +773,7 @@ flowchart LR
 697. **对公商业银行（`Commercial Banking`）、企业财资中心与中小商户收单（`POS Acquiring：银联商务 / Stripe / Fiserv` 级架构）智能语音实战指南：`T+1` 结算差额拆解、POS 机 `30 秒` 自愈、跨境电汇（`SWIFT GPI`）追踪与双人复核防诈锁（振铃 `<75ms` 算清 `22:00` 日切后顺延批次与手续费差额在 `40秒` 内化解 `84.6%` 商户查账、午市 POS 黑屏离线 `20秒` 激活老板手机 `NFC SoftPOS` 碰一碰应急收款实现 `0分钟` 收银停摆、调取 `SWIFT GPI (UETR)` 将跨境汇款中间行与 `AML RFI` 追查从 `3天` 缩至 `65秒`、以及防 CEO 变声电诈语音仅存只读草稿强制 `Maker + Checker` 双人硬件 U 盾签名）方案**：[中文](./docs/commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.md) | [EN](./docs/commercial-banking-b2b-treasury-smb-merchant-pos-acquiring-voice-concierge-selection-faq.en.md)
 698. **电力、燃气、自来水公用事业与家庭光储充电（`Smart Grid / AMI / SAP IS-U / Oracle CC&B`）智能语音客服实战指南：阶梯电价/水表暗漏秒级归因、峰谷电价切换与平台选型对比（振铃 `<70ms` 读取智能电表/水表 15 分钟负荷曲线精准识别第三档阶梯跨档、晚高峰 `7.2kW` 电动车充电与凌晨 `02:00–04:00` 马桶持续暗漏将高账单一次解决率从 `44.0%` 提至 `87.2%` 砍掉 `76.4%` 的 `$150` 冤枉校表上门单、12 个月历史负荷回测一键改办峰谷电价月省 `$68`、以及 `<80ms` 燃气臭鸡蛋味撤离抢占配呼吸机维生家庭 `100%` 物理禁拉闸锁）方案**：[中文](./docs/energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.md) | [EN](./docs/energy-electric-water-utility-smart-meter-high-bill-tou-solar-voice-concierge-selection-faq.en.md)
 699. **跨国药企医学信息联络（`MedInfo`）、医生学术查询（`Veeva CRM / HCP`）与患者援助项目（`PSP` 共付卡/冷链直达）智能语音实战指南：说明书零超适应症硬锁、不良事件（`AE`）`90ms` 捕获与平台选型对比（检索源物理锁死 `MLR` 获批说明书配 `<15ms` 锁定 `SSML` 稳轨宣读黑框警告实现 `0.00%` 超适应症推广并将非主动 `Off-Label` 提问秒转 `Veeva CRM MSL`、全程常驻 `<90ms` 药物警戒探针 `100%` 捕获顺口提及的副作用并在 `15秒` 内自动生成 `MedDRA E2B(R3)` 报告写入 `Veeva Vault Safety`、以及排除 `Medicare` 反回扣法限制 `30秒` 激活 `$0` 共付卡配 `2°C–8°C` 冷链本人签收锁将单通成本从 `$38.00` 压至 `$0.32`）方案**：[中文](./docs/pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.md) | [EN](./docs/pharma-medinfo-hcp-detailing-patient-support-copay-adverse-event-voice-selection-faq.en.md)
+700. **企业实时语音与多模态 AI 架构师选型圣经（700 篇里程碑收官总纲 `#700`）：十二大高价值行业场景、五层标准参考架构与主流平台/模型全维度拍板字典（浓缩十二大核心行业场景痛点与确定性架构解法年创效 `$246万–$685万`、确立“75% `310ms` 原生 S2S 快轨 + 25% `<15ms` 共享同一 `CNV` 音色的 `SHA-256` 锁定 `SSML` 稳轨 + 3 轮音频上下文蒸馏省 `63.8%` Token + 通话不断线 `<400ms` 手机推卡 + `KEDA 3600s` 零掉线排空 + 双声道 `Fast STT` 夜间闲置 `PTU` `$0` 跑 100% 全量质检”五层黄金标准，以及 `5万/15万/30万分钟` 三大 FinOps 成本拐点拍板总表）方案**：[中文](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.md) | [EN](./docs/enterprise-voice-ai-700-guide-capstone-architecture-scenario-platform-selection-bible-faq.en.md)
 
 ---
 

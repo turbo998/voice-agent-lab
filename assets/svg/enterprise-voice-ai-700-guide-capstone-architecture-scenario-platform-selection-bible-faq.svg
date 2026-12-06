@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg700" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#13223E"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="blueGrad700" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="emGrad700" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg700)" stroke="#F59E0B" stroke-width="2.5"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#FDE68A" font-size="22" font-weight="700">Enterprise Voice &amp; Multimodal AI Solution Architect Bible (Historic Milestone #700)</text>
+  <text x="40" y="72" fill="#94A3B8" font-size="14">12 Industry Scenario Playbooks · Shared-CNV Hybrid Reference Architecture · 2026 Model, Framework &amp; Hosting TCO Matrix</text>
+  <rect x="935" y="24" width="225" height="34" rx="8" fill="url(#goldGrad)"/>
+  <text x="1047" y="46" fill="#090D16" font-size="12" font-weight="800" text-anchor="middle">CAPSTONE-BIBLE-700-01</text>
+
+  <!-- Left Half: The 5-Layer Enterprise Voice Reference Architecture -->
+  <rect x="36" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="94" width="552" height="40" rx="14" fill="url(#blueGrad700)"/>
+  <text x="312" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Part A: The 5-Layer Enterprise Voice AI Reference Architecture</text>
+
+  <!-- Box A1 -->
+  <rect x="56" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="72" y="174" fill="#7DD3FC" font-size="14" font-weight="700">Layers 1–2: Unified Media Edge &amp; Shared-CNV Hybrid Dual-Track</text>
+  <text x="72" y="196" fill="#E2E8F0" font-size="12">• Edge SBC: &lt;80ms Vocoder PAD + PCI DTMF Strip + &lt;60ms Safety Preemptor</text>
+  <text x="72" y="216" fill="#E2E8F0" font-size="12">• Fast-Track (75%): GPT-Realtime (310ms) + 3-Turn Audio Compaction (-63.8% TCO)</text>
+  <text x="72" y="236" fill="#6EE7B7" font-size="12" font-weight="700">• Safe-Track (25%): &lt;15ms Shared-CNV Switch to SHA-256 Locked-SSML (99.8% QA)</text>
+  <text x="72" y="254" fill="#94A3B8" font-size="11">• Speculative T-300ms RAG + First-Comma TTS cuts cascaded lag from 1.45s to 580ms</text>
+
+  <!-- Box A2 -->
+  <rect x="56" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="72" y="302" fill="#C4B5FD" font-size="14" font-weight="700">Layers 3–4: Omnichannel Co-Pilot &amp; Deterministic Transaction Gates</text>
+  <text x="72" y="324" fill="#E2E8F0" font-size="12">• In-Call &lt;400ms WhatsApp/WeChat/RCS Card Push + &lt;85ms Tap-to-Voice Wakeup</text>
+  <text x="72" y="344" fill="#E2E8F0" font-size="12">• Turn_Epoch_ID Write Fence + External Pricing/Rate Math (0.00% Hallucination)</text>
+  <text x="72" y="364" fill="#FDE68A" font-size="12" font-weight="700">• &lt;150ms Zero-Repeat Warm Transfer + 0ms SIP REFER Release ($0 Relay Tax)</text>
+  <text x="72" y="386" fill="#94A3B8" font-size="11">• KEDA active_voice_sessions + 3600s SIGTERM Drain = 0.00% mid-call deploy drops</text>
+
+  <!-- Box A3 -->
+  <rect x="56" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="72" y="438" fill="#FDE68A" font-size="14" font-weight="700">Layer 5: 100% Stereo Auto-QA &amp; Closed-Loop EvalOps Flywheel</text>
+  <text x="72" y="460" fill="#E2E8F0" font-size="12">• 2-Ch Stereo Fast Transcription (RTF 0.057) + Nighttime Idle PTU ($0 LLM Cost)</text>
+  <text x="72" y="480" fill="#E2E8F0" font-size="12">• Diffs MCP Tool JSON vs Spoken Transcript + Auto-converts bad calls to 500-Call CI</text>
+  <text x="72" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• Lifts production AI containment by +11.6 pts within 60 days at $0.006/min</text>
+
+  <!-- Right Half: 12-Scenario & Platform Selection Cheat Sheet -->
+  <rect x="612" y="94" width="552" height="446" rx="14" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="612" y="94" width="552" height="40" rx="14" fill="url(#emGrad700)"/>
+  <text x="888" y="120" fill="#FFFFFF" font-size="15" font-weight="700" text-anchor="middle">Part B: 12-Scenario ROI &amp; Platform/FinOps Selection Rules</text>
+
+  <!-- Box B1 -->
+  <rect x="632" y="150" width="512" height="114" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+  <text x="648" y="174" fill="#6EE7B7" font-size="14" font-weight="700">1. BFSI, Insurance, Healthcare &amp; Pharma (Regulated Verticals)</text>
+  <text x="648" y="196" fill="#E2E8F0" font-size="12">• Retail Bank (#681): 8s card freeze + Visa VMPI (-44.6% false disputes)</text>
+  <text x="648" y="216" fill="#E2E8F0" font-size="12">• Wealth (#689) &amp; Insurance (#685): 20s bookmark dual-record &amp; 0% estoppel</text>
+  <text x="648" y="236" fill="#FDE68A" font-size="12" font-weight="700">• Health (#682) &amp; Pharma (#699): 4-way FHIR lock &amp; &lt;90ms AE E2B(R3) capture</text>
+  <text x="648" y="254" fill="#94A3B8" font-size="11">• Commercial Bank (#697): &lt;75ms POS batch diff + 20s SoftPOS + Maker-Checker</text>
+
+  <!-- Box B2 -->
+  <rect x="632" y="278" width="512" height="122" rx="10" fill="#1E293B" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="648" y="302" fill="#67E8F9" font-size="14" font-weight="700">2. Retail, Travel, Auto, Telecom, Logistics, Utility &amp; HR/IT</text>
+  <text x="648" y="324" fill="#E2E8F0" font-size="12">• Retail (#688) &amp; Parcel (#693): ATP phantom-stock shield &amp; ePOD photo triage</text>
+  <text x="648" y="344" fill="#E2E8F0" font-size="12">• Travel (#683) &amp; Resort (#696): Air+Hotel+Car &amp; 4-venue Opera/SevenRooms saga</text>
+  <text x="648" y="364" fill="#6EE7B7" font-size="12" font-weight="700">• Telecom (#692) &amp; Utility (#698): &lt;75ms bill-delta, $30 roaming rerate &amp; AMI curve</text>
+  <text x="648" y="386" fill="#94A3B8" font-size="11">• HR (#684) &amp; IT (#690): Actor-Critic STAR screen &amp; 55s Intune zero-touch heal</text>
+
+  <!-- Box B3 -->
+  <rect x="632" y="414" width="512" height="110" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="648" y="438" fill="#FDE68A" font-size="14" font-weight="700">3. The 3 Golden FinOps Break-Evens (50k / 150k / 300k Mins/Mo)</text>
+  <text x="648" y="460" fill="#E2E8F0" font-size="12">• &gt;50k–100k m/mo: Migrate off Vapi/Retell wrappers to ACS+ACA or LiveKit+AKS</text>
+  <text x="648" y="480" fill="#E2E8F0" font-size="12">• &gt;150k m/mo: Switch daytime P65 base load to Azure PTU + PayGo spillover</text>
+  <text x="648" y="500" fill="#6EE7B7" font-size="12" font-weight="700">• &gt;300k m/mo (or Air-Gapped): 15/55/30 GPU VRAM On-Prem ($0.0085/min)</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="36" y="556" width="1128" height="76" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="60" y="584" fill="#FDE68A" font-size="14" font-weight="700">Milestone #700 Enterprise Voice AI Benchmark Summary:</text>
+  <text x="60" y="610" fill="#6EE7B7" font-size="13" font-weight="600">• Fast-Track: 310ms  |  • Safe-Track Switch: &lt;15ms  |  • Compliance QA: 99.8%  |  • Full-Stack TCO: $0.039–$0.054/m</text>
+</svg>
