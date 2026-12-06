@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 716 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 716 Guides](#-2-716-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 717 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 717 Guides](#-2-717-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 716 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 717 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (693 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (694 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -790,6 +790,7 @@ flowchart LR
 714. **Home Services (`HVAC`, Plumbing, Electrical, Garage Door & Residential Solar) 24×7 Booking & `ServiceTitan / Housecall Pro` Field Dispatch Selection Guide (In-Call `<400ms` Equipment Nameplate Serial OCR + 4-Factor `[Skill ∩ Van_Stock ∩ Age>=12y Turnover Tech ∩ <=18m Zone]` Dispatch + Homeowner-vs-Tenant Billing Gate): Captures `39.2%` Missed Heatwave/Freeze Calls (`+$34,500/mo` per 20-Truck Fleet), Lifts First-Time Fix Rate from `68.6% → 92.4%` (`+$285 [+31.6%]` Ticket Lift) & Eliminates `14.8%` Unauthorized Tenant Bad Debt (`0.00%` Write-Offs)**: [EN](./docs/home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.en.md) | [中文](./docs/home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.md)
 715. **2026 Enterprise `STT` & `TTS` Engine Head-to-Head Benchmark & Selection Guide (Milestone `#715`: `Azure AI Speech [CNV / PhraseList / Fast STT]` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. Self-Hosted `Whisper-v3-Turbo / VoxCPM2`): Proves Shared-`CNV_Voice_ID` Eliminates Mid-Call Voice Splits With `GPT-Realtime`, Cuts `8kHz` PSTN Jargon `WER` from `26.4% → 1.8%` via `<50ms` Per-Call `PhraseList` Injection, Enforces `0.00%` Pronunciation Errors via `W3C SSML 1.1 / IPA` & Establishes the `180,000-Min/Mo` `NVIDIA L4` Hybrid GPU Break-Even (`-73.7%` Cost)**: [EN](./docs/enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md) | [中文](./docs/enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md)
 716. **Enterprise Contact Center (`CCaaS`: `Genesys Cloud`, `NICE CXone`, `Amazon Connect`, `Dynamics 365 Contact Center` & `Cisco Webex CC`) Voice AI Integration Selection Guide (Front-Door `SBC SIP BYOC` vs. `AudioHook` WebSocket + `36B SIP UUI` + `<150ms` `Redis` Screen-Pop): Deploys in `2 Weeks` Without Rip-and-Replace, Bypasses `72%` of Metered `CCaaS` IVR Ports (`-$648k/yr` Port Tax), Guarantees `0.00%` Context Loss on Transfer (`EWT > 180s` Virtual Callback) & Cuts Human `AHT` by `-38.4%` (`95s → 8s` Auto-`ACW`)**: [EN](./docs/contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.en.md) | [中文](./docs/contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.md)
+717. **Dental DSO (`Dentrix / Open Dental / Eaglesoft`) & Ophthalmology / Optometry Specialty Clinic Voice Concierge Selection Guide (`<75ms` Retinal-Detachment / Knocked-Out Tooth `60m` Cold-Milk Preemptor + `<90ms` `EDI 270/271` `CDT` Annual-Max & `VSP`/Medical Split + `[Hygiene 50m ∩ DDS 10m]` & `LASIK` Lens-Washout Gate): Captures `41.8%` Missed Implant/`Invisalign`/`LASIK` Leads (`+$28,400/clinic/mo`), Slashes Pre-Op Contact-Lens/Pre-Med Aborts from `26.8% → 1.2%` & Cuts Insurance Disputes by `-78.6%`**: [EN](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md) | [中文](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md)
 
 ---
 

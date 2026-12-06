@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 716 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 716 篇选型指南](#-二716-篇企业级语音架构选型指南中英双语) |
+| **🧭 717 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 717 篇选型指南](#-二717-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、716 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、717 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（693 篇）
+### 3.3 高价值企业行业解决方案蓝图（694 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -790,6 +790,7 @@ flowchart LR
 714. **家庭到家服务（空调维修 `HVAC` / 水电抢修 / 光伏安装）24×7 预约报修与技师智能排班（`ServiceTitan / Housecall Pro / Salesforce Field Service`）实时语音架构设计及选型指南：从“酷暑天空调坏了打不通电话”到“铭牌拍照秒配零件车与 92% 首访修复”（通过通话中 `<400ms` 拍空调/热水器铭牌 `1.2s` 解码出厂年份、匹数与冷媒型号、联动 `ServiceTitan` 四维匹配 `[技能证书 ∩ 车载备件 ∩ 房龄>=12年换新顾问 ∩ 顺路<=18m]` 将首访修复率从 `68.6%` 提至 `92.4%` 且客单价提升 `+$285`、以及 `<70ms` 产权核验拦截无授权租客报修强制房东手机秒签预授权实现 `0.00%` 坏账每 20 车队月增收 `+$34,500`）方案**：[中文](./docs/home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.md) | [EN](./docs/home-services-hvac-plumbing-solar-field-dispatch-servicetitan-voice-selection-faq.en.md)
 715. **2026 企业级语音识别（`STT`）与语音合成（`TTS`）核心引擎全维度实测对比及选型指南（里程碑 `#715`）：`Azure AI Speech` vs. `Deepgram Nova-3 / Aura-2` vs. `ElevenLabs Flash v2.5` vs. `Cartesia Sonic-2` vs. 开源 `Whisper-v3-Turbo / CosyVoice 2 / VoxCPM2`（确立混合双轨架构下唯有 `Azure Speech CNV` 能与 `GPT-Realtime` 共享同一 `CNV_Voice_ID` 杜绝中途变声、振铃 `<50ms` 动态注入 500 个专属药名/SKU 热词将 `8kHz` 电话线专有名词 `WER` 从 `26.4%` 压至 `1.8%`、强制 `W3C SSML 1.1 <say-as>` 与 `IPA` 音标词典实现 `0.00%` 多音字与金额读错、以及 `18万分钟/月` 自建 `NVIDIA L4` 开源基荷配云溢出省 `-73.7%` 算力）方案**：[中文](./docs/enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.md) | [EN](./docs/enterprise-voice-stt-tts-vendor-benchmark-azure-deepgram-elevenlabs-cartesia-selection-faq.en.md)
 716. **企业联络中心平台（`CCaaS`：`Genesys Cloud` / `NICE CXone` / `Amazon Connect` / `Dynamics 365 Contact Center` / `Cisco Webex CC`）无缝接入实时语音大模型架构设计及选型指南：从“推翻重来换呼叫中心”到“SIP BYOC 前置分流与零丢单热转人工”（通过边缘 `SBC` 前置 `SIP BYOC` 首线拦截就地办结 `72%` 进线每年立省 `$64.8万` `CCaaS IVR` 端口过路费、转人工前 `<50ms` 核验技能组实时排队时长 `EWT > 180s` 自动触发虚拟占位回呼、在 `SIP UUI` 传递 `36字节 UUID` 从 `Redis` `<150ms` 还原完整核身绿标与工单草稿实现 `0.00%` 重复追问、以及转后自动切为旁路耳语配 `8s` 自动生成话后小结 `ACW` 将人工 `AHT` 缩短 `-38.4%`）方案**：[中文](./docs/contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.md) | [EN](./docs/contact-center-ccaas-genesys-nice-amazon-connect-d365-voice-integration-selection-faq.en.md)
+717. **口腔连锁（种植牙 / 正畸隐适美 / 根管急诊 `Dentrix / Open Dental`）与眼科视光中心（白内障 / 近视手术 / 视网膜脱落分诊）实时语音 AI 架构设计及选型指南：从“种植牙线索流失 44% 与保险额度算错”到“视网膜闪光黑影 <75ms 急诊抢占与 CDT 编码核保”（通过 `<75ms` 护眼保牙急症抢占指导脱落恒牙泡冷牛奶 `60m` 内回植、化学溅眼原地流动水冲 `15m` 并秒锁视网膜脱离眼底急诊、通话中 `<400ms` 拍医保卡 `<90ms` 核清牙科 `PPO/DHMO` 剩余年额度与眼科 `VSP/医疗险` 分流将账单纠纷压降 `-78.6%`、以及原子对齐 `[洁牙椅50m ∩ 牙医10m]` 与近视手术隐形眼镜停戴 `7/14/21天` 日历锁将术前废号率从 `26.8%` 压至 `1.2%` 单院月增收 `+$28,400`）方案**：[中文](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.md) | [EN](./docs/dental-orthodontics-optometry-vision-specialty-clinic-voice-concierge-selection-faq.en.md)
 
 ---
 

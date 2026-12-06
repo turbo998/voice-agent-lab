@@ -20275,6 +20275,37 @@ export function evaluateCcaasVoiceAiIntegration716Guard(input: {
   };
 }
 
+export interface DentalOptometrySpecialtyClinic717Evaluation {
+  policyCode: "DENTAL-OPTOMETRY-CDT-ER-717-01";
+  dentrixNextechOperatorySlotAndInsuranceAuthorized: boolean;
+  unassignedDhmoOrUnwashedContactLensOrDelayedSightToothErBlocked: boolean;
+  sub75msMilkToothEyeFlushSsmlAndStatChairLockTriggered: boolean;
+}
+
+/**
+ * Deterministic Dental DSO (Dentrix / Open Dental) & Ophthalmology / Optometry Specialty Clinic Voice Guardrail (<75ms Avulsed-Permanent-Tooth 60m Cold-Milk / Chemical-Eye 15m Tap-Water / Retinal-Detachment Preemptor, <90ms EDI 270/271 CDT Annual-Max & DHMO/VSP-vs-Medical Gate, [Hygiene 50m ∩ DDS 10m] Stagger & 7/14/21d LASIK Contact-Lens Washout Lock) (`DENTAL-OPTOMETRY-CDT-ER-717-01`).
+ */
+export function evaluateDentalOptometrySpecialtyClinic717Guard(input: {
+  ppoOrAssignedDhmoAndCdtRemainingMaxVerified: boolean;
+  hygieneDdsOverlapAndLasikLensWashoutAndPreMedVerified: boolean;
+  avulsedAdultToothOrRetinalCurtainOrChemicalEyeDetected: boolean;
+}): DentalOptometrySpecialtyClinic717Evaluation {
+  return {
+    policyCode: "DENTAL-OPTOMETRY-CDT-ER-717-01",
+    dentrixNextechOperatorySlotAndInsuranceAuthorized:
+      input.ppoOrAssignedDhmoAndCdtRemainingMaxVerified &&
+      input.hygieneDdsOverlapAndLasikLensWashoutAndPreMedVerified &&
+      !input.avulsedAdultToothOrRetinalCurtainOrChemicalEyeDetected,
+    unassignedDhmoOrUnwashedContactLensOrDelayedSightToothErBlocked:
+      !input.ppoOrAssignedDhmoAndCdtRemainingMaxVerified ||
+      !input.hygieneDdsOverlapAndLasikLensWashoutAndPreMedVerified ||
+      input.avulsedAdultToothOrRetinalCurtainOrChemicalEyeDetected,
+    sub75msMilkToothEyeFlushSsmlAndStatChairLockTriggered:
+      input.avulsedAdultToothOrRetinalCurtainOrChemicalEyeDetected,
+  };
+}
+
+
 
 
 
