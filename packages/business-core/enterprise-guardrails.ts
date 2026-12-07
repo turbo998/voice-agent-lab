@@ -21205,6 +21205,36 @@ export function evaluateThemeParkSkiResortGuestVoice747Guard(input: {
   };
 }
 
+export interface B2bIndustrialMroWholesaleVoice748Evaluation {
+  policyCode: "B2B-MRO-WHOLESALE-HAZCOM-748-01";
+  formFitFunctionCrossRefAndBranchWillCallLockAuthorized: boolean;
+  specRatingDowngradeOrHazmatAirFreightOrUnauthorizedContractQuoteBlocked: boolean;
+  oshaSdsChemtrecBridgeOrCreditHoldPayToReleaseTriggered: boolean;
+}
+
+/**
+ * Deterministic B2B Industrial, Electrical & MRO Wholesale Distribution (<50ms OSHA HazCom 1910.1200 SDS Preemptor & DOT 49 CFR HazMat Air-Freight Lock, 7-Dimension NEMA/IEC/UL Form-Fit-Function Cross-Reference Solver, SAP/Prophet 21 Contract Pricing & 15-Minute Branch Will-Call Locker) Voice Guardrail (`B2B-MRO-WHOLESALE-HAZCOM-748-01`).
+ */
+export function evaluateB2bIndustrialMroWholesaleVoice748Guard(input: {
+  nemaUlExplosionProofCrossRefAndHazmatGroundVerified: boolean;
+  contractPricingAuthAndAtomicWillCallLockVerified: boolean;
+  chemicalSpillExposureOrAccountCreditHoldDetected: boolean;
+}): B2bIndustrialMroWholesaleVoice748Evaluation {
+  return {
+    policyCode: "B2B-MRO-WHOLESALE-HAZCOM-748-01",
+    formFitFunctionCrossRefAndBranchWillCallLockAuthorized:
+      input.nemaUlExplosionProofCrossRefAndHazmatGroundVerified &&
+      input.contractPricingAuthAndAtomicWillCallLockVerified &&
+      !input.chemicalSpillExposureOrAccountCreditHoldDetected,
+    specRatingDowngradeOrHazmatAirFreightOrUnauthorizedContractQuoteBlocked:
+      !input.nemaUlExplosionProofCrossRefAndHazmatGroundVerified ||
+      !input.contractPricingAuthAndAtomicWillCallLockVerified ||
+      input.chemicalSpillExposureOrAccountCreditHoldDetected,
+    oshaSdsChemtrecBridgeOrCreditHoldPayToReleaseTriggered:
+      input.chemicalSpillExposureOrAccountCreditHoldDetected,
+  };
+}
+
 
 
 

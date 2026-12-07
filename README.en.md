@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 747 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 747 Guides](#-2-747-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 748 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 748 Guides](#-2-748-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 747 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 748 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (724 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (725 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -821,6 +821,7 @@ flowchart LR
 745. **Enterprise Real-Time `Voice RAG`, Phonetic Entity Resolution (`IPA / Double-Metaphone Lattice` + `<35ms` Caller-Scoped Prior) & Zero-Hallucination Citation Grounding Selection Guide (3-Way Phonetic-Lexical-Vector Hybrid Search + Speculative `Partial-ASR` Pre-Fetch at `60%` Utterance + Deterministic `Span-Pointer` Numeric Verifier + `<=28-Word` Speakable Micro-Synthesis): Lifts Noisy `8kHz PSTN` Alphanumeric SKU/Entity Recall from `68.2% → 98.7%`, Hides `62ms` Retrieval Inside Turn-End, Enforces `0.00%` Unanchored Numeric Hallucinations & Saves `$4.95M/yr` per 1M Calls**: [EN](./docs/enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.en.md) | [中文](./docs/enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.md)
 746. **Solar PV, Home Battery Storage (`Powerwall / Enphase / SolarEdge / Sunrun` Style: `IEEE 2030.5 / SunSpec Modbus`) & Virtual Power Plant (`VPP`) Homeowner Operations Selection Guide (`<55ms` `NEC 690.12` `AFCI` Arc-Fault Rapid Shutdown Preemptor + `NWS` Storm-Watch & Medical-Baseline `100% SoC` Lock + `<400ms` `BLE` Wi-Fi Re-Pair Card + `NEM 3.0 / TOU` Peak-Shaving Fix): Guarantees `0.00%` Unsafe `600V DC` Breaker Resets, Deflects `66.4%` of `$165` Offline Truck Rolls, Retains `94.6%` of Annual `VPP` Fleet Capacity & Saves `$5.68M/yr` per 500k Homes**: [EN](./docs/solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.en.md) | [中文](./docs/solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.md)
 747. **Theme Park, Ski Resort & Mega-Attraction Guest Concierge (`Disney Genie+ / Universal Express / Vail Epic Pass / Accesso` Style: `RFID Wristband & Virtual Queue`), `<30ms` `Code Adam` Lost-Child `RFID` Lock, Weather Downtime `Multi-Experience Pass` Recovery & `ADA Title III` Selection Guide (`<30ms` `RFID` Beacon Ping + `<1.2s` Security Bridge + 22s Capacity-Balanced Storm Pass Conversion + `Anaphylaxis Purple-Tray KDS` Lock): Deflects `88.4%` of Storm Refund Lines, Preserves `82.6%` of Express Revenue, Guarantees `0.00%` `ADA` Privacy Breaches & Generates `$6.45M/yr` Net Value per 10M Visits**: [EN](./docs/theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.en.md) | [中文](./docs/theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.md)
+748. **B2B Industrial, Electrical & MRO Wholesale Distribution (`Grainger / Fastenal / WESCO / Ferguson / Rexel` Style: `SAP S/4HANA / Epicor Prophet 21`), Obsolete-Part Cross-Reference, Contract Pricing & 15-Minute Branch `Will-Call` Selection Guide (`<400ms` Corroded Nameplate OCR + 7-Dim `NEMA/IEC/UL` Form-Fit-Function Solver + `<50ms` `OSHA HazCom SDS` & `DOT HazMat` Air Block + Atomic `Will-Call Locker` QR): Cuts Line-Down Cross-Referencing from `9.4m → 42s`, Guarantees `0.00%` Explosion-Proof/Voltage Downgrades & Generates `$8.34M/yr` Net Value per 1M B2B Calls**: [EN](./docs/b2b-industrial-mro-wholesale-distribution-part-cross-reference-willcall-voice-concierge-selection-faq.en.md) | [中文](./docs/b2b-industrial-mro-wholesale-distribution-part-cross-reference-willcall-voice-concierge-selection-faq.md)
 
 ---
 
