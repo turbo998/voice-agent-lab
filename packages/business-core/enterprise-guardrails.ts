@@ -20995,6 +20995,36 @@ export function evaluateOmnichannelVoiceIngress740Guard(input: {
   };
 }
 
+export interface CarRentalAirportMobilityVoice741Evaluation {
+  policyCode: "CAR-RENTAL-MOBILITY-FLIGHT-741-01";
+  exitGateQrAndMidTripExtensionAuthorized: boolean;
+  delayedFlightNoShowCancelOrUnbackedExtensionOrPreExistingScratchBillBlocked: boolean;
+  oagFlightHoldKeyLockerAndUveyeDiffWaiverTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Car Rental & Airport Mobility (TSD / Thermeon RMS, <65ms OAG Flight-Delay VIN Lock, Skip-the-Counter PDF417 + 3D Selfie + 3DS2 Exit-Gate QR, Incremental Auth Extension & UVeye Pre-Existing Scratch / Minute-Exact Toll Audit) Voice Guardrail (`CAR-RENTAL-MOBILITY-FLIGHT-741-01`).
+ */
+export function evaluateCarRentalAirportMobilityVoice741Guard(input: {
+  oagFlightDelayHoldAndPdf417Selfie3ds2Verified: boolean;
+  incrementalCardAuthAndUveyeExitScanDiffVerified: boolean;
+  delayedFlightAfterMidnightOrPreExistingScratchTollDisputeDetected: boolean;
+}): CarRentalAirportMobilityVoice741Evaluation {
+  return {
+    policyCode: "CAR-RENTAL-MOBILITY-FLIGHT-741-01",
+    exitGateQrAndMidTripExtensionAuthorized:
+      input.oagFlightDelayHoldAndPdf417Selfie3ds2Verified &&
+      input.incrementalCardAuthAndUveyeExitScanDiffVerified &&
+      !input.delayedFlightAfterMidnightOrPreExistingScratchTollDisputeDetected,
+    delayedFlightNoShowCancelOrUnbackedExtensionOrPreExistingScratchBillBlocked:
+      !input.oagFlightDelayHoldAndPdf417Selfie3ds2Verified ||
+      !input.incrementalCardAuthAndUveyeExitScanDiffVerified ||
+      input.delayedFlightAfterMidnightOrPreExistingScratchTollDisputeDetected,
+    oagFlightHoldKeyLockerAndUveyeDiffWaiverTriggered:
+      input.delayedFlightAfterMidnightOrPreExistingScratchTollDisputeDetected,
+  };
+}
+
 
 
 
