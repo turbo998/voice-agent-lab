@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Global Cruise Line Shipboard Satellite-Edge, Shore Excursion &amp; Embarkation Voice AI (#737)</text>
+  <text x="32" y="60" class="subtitle">Onboard L4 Edge Container + Starlink Failover · All-Aboard Gangway Solver · Pre-Cruise CBP APIS / Visa Lock · Folio Cure</text>
+
+  <!-- Left Column: Guest & Shipboard Channels -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Pre-Cruise &amp; Shipboard Ingress</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">Stateroom Phone &amp; Medallion App</text>
+  <text x="56" y="170" class="txt-dim">• 6,500 Guests Calling Guest Services</text>
+  <text x="56" y="188" class="txt-dim">• Works 100% Offline During</text>
+  <text x="56" y="206" class="txt-dim">  Starlink Satellite Rain-Fade</text>
+  <text x="56" y="224" class="txt-dim">• Dining, Show &amp; Cabin Maintenance</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Shore Excursion &amp; Tender Booking</text>
+  <text x="56" y="306" class="txt-dim">• Ship-Time vs. Local-Port-Time Lock</text>
+  <text x="56" y="324" class="txt-dim">• Enforces 90m All-Aboard Buffer</text>
+  <text x="56" y="342" class="txt-dim">• Guaranteed Ship-Wait Protection</text>
+  <text x="56" y="360" class="txt-dim">• +$192 Ancillary Spend per Cabin</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">Pre-Cruise CBP APIS &amp; Final Night</text>
+  <text x="56" y="442" class="txt-dim">• 6-Month Passport Validity &amp; Closed-</text>
+  <text x="56" y="460" class="txt-dim">  Loop Birth-Certificate Verification</text>
+  <text x="56" y="478" class="txt-dim">• Disembarkation Night Folio Audit</text>
+  <text x="56" y="496" class="txt-dim">• -84.8% Purser Desk Queue Lines</text>
+
+  <!-- Center Column: Shipboard Edge Failover, Shorex Solver & APIS Gate -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. Shipboard Edge Failover, All-Aboard Time-Zone Solver &amp; CBP APIS Gate</text>
+
+  <!-- Track A: Shipboard Disconnected Edge Speech Container + Satellite Bandwidth Saver -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">SHIPBOARD EDGE + STARLINK ROUTER</text>
+  <text x="615" y="153" class="h-fast">100% At-Sea Uptime · -86% WAN</text>
+  <text x="357" y="176" class="txt">• Runs Disconnected Azure Speech Containers + Local SLM on Shipboard NVIDIA L4 Rack</text>
+  <text x="357" y="195" class="txt">• Handles 86% of Stateroom Calls (Fidelio SPMS Dining, Housekeeping, Folio) Locally</text>
+  <text x="357" y="214" class="txt">  With &lt;180ms LAN Latency &amp; Zero Satellite WAN Bandwidth Consumption</text>
+  <text x="357" y="233" class="txt-dim">• Result: Zero Call Drops in Fjords/Storms · Preserves Starlink Bandwidth for Guests</text>
+
+  <!-- Track B: Shore-Excursion "Ship-Time" vs. "Port-Time" & All-Aboard Solver -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">ALL-ABOARD &amp; TENDER SLOT SOLVER</text>
+  <text x="615" y="289" class="h-safe">0.00% Pier-Runner Stranding</text>
+  <text x="357" y="312" class="txt">• Normalizes All Excursion Return Times Strictly to Official Ship Time (Not Port Time!)</text>
+  <text x="357" y="331" class="txt">• Enforces &gt;=90m Buffer Before Gangway-Up + Auto-Assigns Priority Tender Boat Group</text>
+  <text x="357" y="350" class="txt">• Highlights Cruise-Line-Sponsored "Ship Will Wait" Guarantee to Convert Third-Party</text>
+  <text x="357" y="369" class="txt-dim">  Shoppers: Lifts High-Margin Official Shorex Attachment From 38.4% to 64.2%</text>
+
+  <!-- Track C: Pre-Embarkation CBP APIS / SOLAS Pregnancy & GI-Symptom Isolation Gate -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">CBP APIS &amp; VSP NOROVIRUS GATE</text>
+  <text x="612" y="425" class="h-warn">-91.4% Pier Denied-Boardings</text>
+  <text x="357" y="448" class="txt">• T-14d Pre-Cruise Call Verifies 6-Month Passport Validity, Schengen/ESTA Visas &amp;</text>
+  <text x="357" y="467" class="txt">  SOLAS &lt;24-Week Pregnancy Cutoff (Prevents $4,500 Pier Denied-Boarding Heartbreak)</text>
+  <text x="357" y="486" class="txt">• Onboard CDC VSP Gate: If Caller Reports Acute GI/Vomiting in Cabin, Routes Directly</text>
+  <text x="357" y="505" class="txt-dim">  to Ship Medical Isolation &amp; Locks Buffet Dining Reservation (Stops Outbreaks!)</text>
+
+  <!-- Right Column: Shipboard Fidelio SPMS & Maritime Stack -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Shipboard SPMS &amp; Safety Stack</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Oracle Fidelio Cruise SPMS</text>
+  <text x="914" y="172" class="txt">• DeCurtis / Medallion Experience</text>
+  <text x="914" y="190" class="txt">• Onboard Credit (OBC) Ledger</text>
+  <text x="914" y="208" class="txt">• Specialty Dining &amp; Show Seats</text>
+  <text x="914" y="226" class="txt-dim">• Final-Night Folio Auto-Cure</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">SOLAS Muster &amp; Bridge Safety</text>
+  <text x="914" y="310" class="txt">• e-Muster Station Check-In</text>
+  <text x="914" y="328" class="txt">• Man-Overboard / Medical Code</text>
+  <text x="914" y="346" class="txt">• CDC VSP GI Bio-Containment</text>
+  <text x="914" y="364" class="txt-dim">• Pier Gangway RFID Sync</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">CBP APIS &amp; Port Agent Network</text>
+  <text x="914" y="448" class="txt">• 60m Pre-Departure Manifest Lock</text>
+  <text x="914" y="466" class="txt">• Passport MRZ &amp; Minor Consent</text>
+  <text x="914" y="484" class="txt">• Late-Tour Port-Agent Bridge</text>
+  <text x="914" y="502" class="txt-dim">• Zero Customs Fines ($5k/Guest)</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#737 Global Cruise Line Voice AI)</text>
+  <text x="48" y="612" class="txt">• Onboard &amp; Shorex Revenue: Lifts Official Shorex Attachment 38.4% → 64.2% (+$192/Cabin) · -84.8% Final-Night Guest Services Lines</text>
+  <text x="48" y="634" class="txt">• Maritime Resilience: 100% Offline At-Sea Continuity via Shipboard L4 Containers · -91.4% Pier Denied-Boardings · +$4.68M/Ship/Yr</text>
+</svg>

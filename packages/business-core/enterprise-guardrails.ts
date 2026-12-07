@@ -20875,6 +20875,36 @@ export function evaluateAutoHomeInsuranceFnolVoice736Guard(input: {
   };
 }
 
+export interface CruiseLineShipboardEdgeVoice737Evaluation {
+  policyCode: "CRUISE-SHIPBOARD-EDGE-SOLAS-737-01";
+  shipboardShorexAndEmbarkationAuthorized: boolean;
+  portTimeConfusionOrPublicClinicNorovirusWalkOrOver24wBoardingBlocked: boolean;
+  onboardL4EdgeFailoverAndInCabinVspQuarantineTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Cruise Line Shipboard Satellite-Edge (Onboard NVIDIA L4 Disconnected Containers + Oracle Fidelio SPMS), Shore-Excursion Ship-Time All-Aboard Solver, CDC VSP Acute GI Quarantine & CBP APIS / SOLAS <24-Week Pregnancy Gate (`CRUISE-SHIPBOARD-EDGE-SOLAS-737-01`).
+ */
+export function evaluateCruiseLineShipboardEdgeVoice737Guard(input: {
+  onboardLanEdgeContainerAndShipTime90mBufferVerified: boolean;
+  cbpApis6MoPassportAndSolasUnder24wPregnancyVerified: boolean;
+  satelliteRainFadeOrAcuteGiVomitingSymptomDetected: boolean;
+}): CruiseLineShipboardEdgeVoice737Evaluation {
+  return {
+    policyCode: "CRUISE-SHIPBOARD-EDGE-SOLAS-737-01",
+    shipboardShorexAndEmbarkationAuthorized:
+      input.onboardLanEdgeContainerAndShipTime90mBufferVerified &&
+      input.cbpApis6MoPassportAndSolasUnder24wPregnancyVerified &&
+      !input.satelliteRainFadeOrAcuteGiVomitingSymptomDetected,
+    portTimeConfusionOrPublicClinicNorovirusWalkOrOver24wBoardingBlocked:
+      !input.onboardLanEdgeContainerAndShipTime90mBufferVerified ||
+      !input.cbpApis6MoPassportAndSolasUnder24wPregnancyVerified ||
+      input.satelliteRainFadeOrAcuteGiVomitingSymptomDetected,
+    onboardL4EdgeFailoverAndInCabinVspQuarantineTriggered:
+      input.satelliteRainFadeOrAcuteGiVomitingSymptomDetected,
+  };
+}
+
 
 
 

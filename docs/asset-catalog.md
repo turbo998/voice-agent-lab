@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **736 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **737 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（736 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（737 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（713 篇）
+### 3.3 高价值企业行业解决方案蓝图（714 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -780,3 +780,4 @@
 734. **企业 HR 员工服务中心、全球薪资核算（`Workday / ADP / SAP SuccessFactors / ServiceNow HRSD`）、带薪病假与医疗休假（`FMLA / ADA` 隐私脱敏锁）及年度福利选保（`Open Enrollment`）实时语音 AI 架构设计及选型指南：从“冒充员工改工资卡被盗领与误扣病假出勤分败诉”到“0.00% 病情泄露与 89.2% 发薪日秒级对账”（通过 `29 CFR § 825 / ADA` 物理剥离主管排班通知中的具体疾病名称并联动 `UKG / Kronos` 强制锁定 `0.0` 出勤扣分消除 `$18万` 违法辞退官司、语音通道物理禁用修改发薪银行卡强制 `FIDO2 + 旧卡完整尾号` 验证实现 `0.00%` 薪资盗领、`<65ms` 推送两期工资条逐项差异对比卡化解 `89.2%` 发薪日查询、以及 `PPO vs. HDHP+HSA` 自付精算配 `IRS § 125` 锁定 `SSML` 每 2.5 万员工年省 `+$294万`）方案**：[中文](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md) | [EN](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md)
 735. **企业实时语音合规录音（`Dual-Channel SIPREC / WebRTC`）、支付卡与敏感隐私实时声学消音脱敏（`PCI-DSS v4.0 / Acoustic PII Redaction`）、双方法定知情同意（`CIPA / BIPA / GDPR / 个保法`）与防篡改归档（`SEC 17a-4 WORM`）架构设计及选型指南（里程碑 `#735`）：从“录音存下银行卡密码违规重罚”到“内存级零明文落盘与全链路加密存证”（通过 `CIPA / BIPA` 告知语播毕前物理关闭录音缓冲实现 `0.00%` 抢跑窃听诉讼、边缘 `SBC` 物理劫持支付流直传持牌收单金库使整套 AI 集群 `100%` 豁免 `PCI-DSS` 审计、内存级双声道 `Ch0` `[start_ms-40ms, end_ms+40ms]` 扩边声学归零确保 `99.94%` 敏感音频擦除后才落盘、以及四位一体 `SHA-256` 哈希链写入 `WORM` 配一客一密钥 `Crypto-Shredding` 削减 `-88.4%` 存储成本年省 `+$142万`）方案**：[中文](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md) | [EN](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md)
 736. **财险车险与家财险第一现场报案（`P&C FNOL：Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`）、推定全损防天价停放费直拖、巨灾台风冰雹（`50x CAT Surge`）应急抢险与代步租车限额锁实时语音 AI 架构设计及选型指南：从“事故车停修理厂被敲诈 $1,800 停放费与台风夜排队 3 小时”到“90 秒立卷分流与每案立省 -$1,140 理赔渗漏”（通过报案通话中 `<400ms` 拍受损照秒算 `CCC` 全损概率将 `>=75%` 全损车直拖免停放费 `Copart / IAA` 中心每案立省 `-$1,140` 停放损耗并将可修车 `DRP` 导流率拉升 `+34.6 pts`、巨灾 `50x` 洪峰 `0s` 接起对漏雨户自动派发 4 小时防雨油布与 `$1,500 ALE` 应急酒店虚拟卡削减 `-62.4%` 二次霉变、以及责任保留零误承诺锁配 `<15ms` 锁定 `SSML` 宣读 `$40/天` 租车上限每 50 万案年省 `+$824万`）方案**：[中文](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md) | [EN](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md)
+737. **国际邮轮集团（`Royal Caribbean / Carnival / MSC / 爱达邮轮` 级架构：`Oracle Fidelio SPMS`）船端边缘离线容器与卫星协同（`Starlink Maritime`）、岸上观光（`Shore Excursion`）船时/港时防误船锁、登船证件预审（`CBP APIS`）与离船夜账单消歧实时语音 AI 架构设计及选型指南：从“公海断网瘫痪与搞错港口时区误船”到“100% 离线可用与单船年增收 +$468万”（通过船底机房 `NVIDIA L4` 离线语音容器直连 `Fidelio SPMS` 在局域网 `<180ms` 本地闭环处理 `86%` 客舱话务实现卫星暴雨断网 `100.0%` 可用并省 `-86.4%` 卫星带宽、强制对齐『船上时间』与 `>=90m` 登船缓冲配 `OBC` 抵用金自动抵扣将官方岸上游渗透率从 `38.4%` 提至 `64.2%` `+$192/舱`、`CDC VSP` 急性呕吐腹泻 `<75ms` 舱内隔离锁防疫情扩散、以及行前 `T-14d` 护照/签证/`<24周` 孕检砍掉 `-91.4%` 码头拒载）方案**：[中文](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.md) | [EN](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.en.md)

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 736 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 736 Guides](#-2-736-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 737 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 737 Guides](#-2-737-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 736 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 737 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (713 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (714 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -810,6 +810,7 @@ flowchart LR
 734. **Enterprise HR Shared Services (`Workday / SAP SuccessFactors / ServiceNow HRSD`), Global Payroll (`ADP / Dayforce`), Protected Medical Leave (`FMLA / ADA` Manager Privacy Firewall) & Annual Open Enrollment Selection Guide (`29 CFR § 825 / ADA` Supervisor `PHI` Stripper + `UKG` `0.0-Point` Attendance Shield + Zero-Voice Direct-Deposit Lock + `PPO vs. HDHP+HSA` Solver): Eliminates Manager Medical Leaks & Wrongful `FMLA` Terminations (`0.00%`), Blocks `100%` of Voice Direct-Deposit Fraud & Contains `89.2%` of Payday / `91.4%` of Open-Enrollment Calls (`-$2.94M/yr` per 25k Staff)**: [EN](./docs/enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md) | [中文](./docs/enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md)
 735. **Enterprise Contact Center Compliance Recording (`Dual-Channel SIPREC / WebRTC`), Real-Time `PCI-DSS v4.0` & Acoustic `PII` `WAV` Redaction, Two-Party Consent (`CIPA / BIPA / GDPR`) & `SEC 17a-4 WORM` Audit Selection Guide (Milestone `#735`: Post-Consent Zero-Buffer Gate + Edge-SBC `PCI` Media Clamp + In-RAM `±40ms` Stereo `WAV` Scrub + `KMS` Crypto-Shredding): Descopes `100%` of the Voice AI Cluster from `PCI-DSS` (`-$480k/yr`), Scrubs `99.94%` of Spoken `SSN/PII` in RAM Before Disk Flush, Eliminates `CIPA/BIPA` Pre-Consent Risk (`0.00%`) & Cuts 7-Year `WORM` Storage Cost by `-88.4%` (`-$1.42M/yr` Total Value)**: [EN](./docs/enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md) | [中文](./docs/enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md)
 736. **Property & Casualty (`P&C`) Auto & Home Insurance First Notice of Loss (`FNOL`: `Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`), Predatory Tow-Yard Bypass, `50x` Catastrophe (`CAT`) Surge Triage & Rental Sublimit Selection Guide (In-Call `<400ms` Crash-Photo `CCC` Total-Loss Scorer + Direct `Copart/IAA` Salvage Tow Bypass + `50x CAT` 4h Roof-Tarp & `$1,500 ALE` Virtual Card + `Non-Estoppel` Firewall): Saves `-$1,140/Claim` in Predatory Tow Storage, Lifts `DRP` Shop Steerage by `+34.6 pts`, Cuts Secondary `CAT` Water/Mold Damage by `-62.4%` & Saves `$8.24M/yr` per 500k Claims**: [EN](./docs/auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md) | [中文](./docs/auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md)
+737. **Global Cruise Line Shipboard Satellite-Edge (`Starlink Maritime + Onboard NVIDIA L4 Containers`), Shore-Excursion "All-Aboard" Guarantee (`Oracle Fidelio SPMS`), Pre-Cruise `CBP APIS` Document Gate & Folio Reconciliation Selection Guide (Onboard `<180ms` Disconnected Edge Containers + `Ship-Time` `>=90m` Gangway Solver + `<75ms` `CDC VSP` GI Quarantine Lock & `T-14d` `SOLAS <24w` Audit): Delivers `100.0%` Offline At-Sea Continuity (`-86.4%` Satellite WAN Saved), Lifts Official Shorex Attachment from `38.4% → 64.2%` (`+$192/Cabin`), Cuts Pier Denied-Boardings by `-91.4%` & Generates `+$4.68M/Ship/Yr`**: [EN](./docs/cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.en.md) | [中文](./docs/cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.md)
 
 ---
 
