@@ -21355,6 +21355,36 @@ export function evaluateAiSalesRoleplayInterviewCoaching752Guard(input: {
   };
 }
 
+export interface MultinationalSimultaneousInterpretation753Evaluation {
+  policyCode: "SIMULTANEOUS-INTERP-MEETING-753-01";
+  simultaneousPersonalVoiceDubbingAndBilingualMinutesAuthorized: boolean;
+  tenXNumeralScaleErrorOrUnattributedActionItemOrPrivilegeLeakBlocked: boolean;
+  dualUnitSubtitleBadgeOrOffTheRecordRamPurgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Multinational Enterprise Simultaneous Interpretation (Live Interpreter, <800ms Wait-k Clause Dubbing, 10^4/10^8 ↔ Million/Billion Numeral AST Exponent Lock, Slide-OCR TMX Glossary, Diarized Span Action Items & <25ms Attorney-Client Privilege RAM Purge) Voice Guardrail (`SIMULTANEOUS-INTERP-MEETING-753-01`).
+ */
+export function evaluateMultinationalSimultaneousInterpretation753Guard(input: {
+  myriadToShortScaleNumeralMathAndPolarityVerified: boolean;
+  diarizedSpanActionItemAndLegalPrivilegePurgeVerified: boolean;
+  cjkMyriadNumeralOrLegalPrivilegeOffTheRecordDetected: boolean;
+}): MultinationalSimultaneousInterpretation753Evaluation {
+  return {
+    policyCode: "SIMULTANEOUS-INTERP-MEETING-753-01",
+    simultaneousPersonalVoiceDubbingAndBilingualMinutesAuthorized:
+      input.myriadToShortScaleNumeralMathAndPolarityVerified &&
+      input.diarizedSpanActionItemAndLegalPrivilegePurgeVerified &&
+      !input.cjkMyriadNumeralOrLegalPrivilegeOffTheRecordDetected,
+    tenXNumeralScaleErrorOrUnattributedActionItemOrPrivilegeLeakBlocked:
+      !input.myriadToShortScaleNumeralMathAndPolarityVerified ||
+      !input.diarizedSpanActionItemAndLegalPrivilegePurgeVerified ||
+      input.cjkMyriadNumeralOrLegalPrivilegeOffTheRecordDetected,
+    dualUnitSubtitleBadgeOrOffTheRecordRamPurgeTriggered:
+      input.cjkMyriadNumeralOrLegalPrivilegeOffTheRecordDetected,
+  };
+}
+
 
 
 
