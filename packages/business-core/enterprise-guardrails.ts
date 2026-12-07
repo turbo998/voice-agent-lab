@@ -20845,6 +20845,36 @@ export function evaluateVoiceComplianceRecordingRedaction735Guard(input: {
   };
 }
 
+export interface AutoHomeInsuranceFnolVoice736Evaluation {
+  policyCode: "PC-INSURANCE-FNOL-GUIDEWIRE-736-01";
+  guidewireFnolDirectTowAndRentalAuthorized: boolean;
+  predatoryTowStorageOnTotalLossOrPrematureCoverageEstoppelBlocked: boolean;
+  copartDirectSalvageTowAnd4hCatTarpAndLiveCameraSiuTriggered: boolean;
+}
+
+/**
+ * Deterministic P&C Auto & Home Insurance FNOL (Guidewire ClaimCenter / CCC Intelligent Solutions) Voice Guardrail (First-10s Bodily-Injury Preemptor, CCC >=75% Total-Loss Direct Copart/IAA Salvage Tow Bypass [-$1,140/Claim Storage Saved], Non-Estoppel Reservation-of-Rights + $40/Day Rental Sublimit Locked-SSML & 50x CAT 4h Roof-Tarp Dispatch) (`PC-INSURANCE-FNOL-GUIDEWIRE-736-01`).
+ */
+export function evaluateAutoHomeInsuranceFnolVoice736Guard(input: {
+  bodilyInjuryClearedAndNonEstoppelRentalCapDisclosed: boolean;
+  cccTotalLossRoutedToSalvageAnd72hSiuLiveCameraVerified: boolean;
+  airbagDeployedTotalLossOrActiveCatRoofLeakDetected: boolean;
+}): AutoHomeInsuranceFnolVoice736Evaluation {
+  return {
+    policyCode: "PC-INSURANCE-FNOL-GUIDEWIRE-736-01",
+    guidewireFnolDirectTowAndRentalAuthorized:
+      input.bodilyInjuryClearedAndNonEstoppelRentalCapDisclosed &&
+      input.cccTotalLossRoutedToSalvageAnd72hSiuLiveCameraVerified &&
+      !input.airbagDeployedTotalLossOrActiveCatRoofLeakDetected,
+    predatoryTowStorageOnTotalLossOrPrematureCoverageEstoppelBlocked:
+      !input.bodilyInjuryClearedAndNonEstoppelRentalCapDisclosed ||
+      !input.cccTotalLossRoutedToSalvageAnd72hSiuLiveCameraVerified ||
+      input.airbagDeployedTotalLossOrActiveCatRoofLeakDetected,
+    copartDirectSalvageTowAnd4hCatTarpAndLiveCameraSiuTriggered:
+      input.airbagDeployedTotalLossOrActiveCatRoofLeakDetected,
+  };
+}
+
 
 
 

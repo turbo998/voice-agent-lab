@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 735 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 735 Guides](#-2-735-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 736 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 736 Guides](#-2-736-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 735 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 736 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (712 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (713 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -809,6 +809,7 @@ flowchart LR
 733. **EV Charging Network Operations (`OCPP 2.0.1 / ChargePoint / EVgo / Tesla Supercharger` Style: Zero-Load Connector Unlock, `ISO 15118` Triage & Idle-Fee Waivers) & Commercial Roadside Breakdown Rescue (`Agero / Towbook` Flatbed & Low-Clearance Garage Solver) Selection Guide (`<75ms` Thermal Shunt-Trip + `<0.5A` Zero-Current `OCPP UnlockConnector` Gate + `VIN` BEV Flatbed/Dolly & `<2.1m` Garage Solver): Lifts Stuck-Plug Remote Self-Healing from `44.0% → 91.8%` (`-85.4%` Tech Rolls), Eliminates `$18,000` EV Motor Tow Damage (`0.00%`) & Saves `$3.92M/yr` per 25,000 DCFC Ports**: [EN](./docs/ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.en.md) | [中文](./docs/ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.md)
 734. **Enterprise HR Shared Services (`Workday / SAP SuccessFactors / ServiceNow HRSD`), Global Payroll (`ADP / Dayforce`), Protected Medical Leave (`FMLA / ADA` Manager Privacy Firewall) & Annual Open Enrollment Selection Guide (`29 CFR § 825 / ADA` Supervisor `PHI` Stripper + `UKG` `0.0-Point` Attendance Shield + Zero-Voice Direct-Deposit Lock + `PPO vs. HDHP+HSA` Solver): Eliminates Manager Medical Leaks & Wrongful `FMLA` Terminations (`0.00%`), Blocks `100%` of Voice Direct-Deposit Fraud & Contains `89.2%` of Payday / `91.4%` of Open-Enrollment Calls (`-$2.94M/yr` per 25k Staff)**: [EN](./docs/enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md) | [中文](./docs/enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md)
 735. **Enterprise Contact Center Compliance Recording (`Dual-Channel SIPREC / WebRTC`), Real-Time `PCI-DSS v4.0` & Acoustic `PII` `WAV` Redaction, Two-Party Consent (`CIPA / BIPA / GDPR`) & `SEC 17a-4 WORM` Audit Selection Guide (Milestone `#735`: Post-Consent Zero-Buffer Gate + Edge-SBC `PCI` Media Clamp + In-RAM `±40ms` Stereo `WAV` Scrub + `KMS` Crypto-Shredding): Descopes `100%` of the Voice AI Cluster from `PCI-DSS` (`-$480k/yr`), Scrubs `99.94%` of Spoken `SSN/PII` in RAM Before Disk Flush, Eliminates `CIPA/BIPA` Pre-Consent Risk (`0.00%`) & Cuts 7-Year `WORM` Storage Cost by `-88.4%` (`-$1.42M/yr` Total Value)**: [EN](./docs/enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md) | [中文](./docs/enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md)
+736. **Property & Casualty (`P&C`) Auto & Home Insurance First Notice of Loss (`FNOL`: `Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`), Predatory Tow-Yard Bypass, `50x` Catastrophe (`CAT`) Surge Triage & Rental Sublimit Selection Guide (In-Call `<400ms` Crash-Photo `CCC` Total-Loss Scorer + Direct `Copart/IAA` Salvage Tow Bypass + `50x CAT` 4h Roof-Tarp & `$1,500 ALE` Virtual Card + `Non-Estoppel` Firewall): Saves `-$1,140/Claim` in Predatory Tow Storage, Lifts `DRP` Shop Steerage by `+34.6 pts`, Cuts Secondary `CAT` Water/Mold Damage by `-62.4%` & Saves `$8.24M/yr` per 500k Claims**: [EN](./docs/auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md) | [中文](./docs/auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md)
 
 ---
 

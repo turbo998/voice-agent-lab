@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **735 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **736 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (735 Bilingual Guides)
+## 3. Solution Architect Selection Guides (736 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (712 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (713 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -779,3 +779,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 733. **EV Charging Network Operations (`OCPP 2.0.1 / ChargePoint / EVgo / Tesla Supercharger` Style: Zero-Load Connector Unlock, `ISO 15118` Triage & Idle-Fee Waivers) & Commercial Roadside Breakdown Rescue (`Agero / Towbook` Flatbed & Low-Clearance Garage Solver) Selection Guide (`<75ms` Thermal Shunt-Trip + `<0.5A` Zero-Current `OCPP UnlockConnector` Gate + `VIN` BEV Flatbed/Dolly & `<2.1m` Garage Solver): Lifts Stuck-Plug Remote Self-Healing from `44.0% → 91.8%` (`-85.4%` Tech Rolls), Eliminates `$18,000` EV Motor Tow Damage (`0.00%`) & Saves `$3.92M/yr` per 25,000 DCFC Ports**: [EN](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.en.md) | [中文](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.md)
 734. **Enterprise HR Shared Services (`Workday / SAP SuccessFactors / ServiceNow HRSD`), Global Payroll (`ADP / Dayforce`), Protected Medical Leave (`FMLA / ADA` Manager Privacy Firewall) & Annual Open Enrollment Selection Guide (`29 CFR § 825 / ADA` Supervisor `PHI` Stripper + `UKG` `0.0-Point` Attendance Shield + Zero-Voice Direct-Deposit Lock + `PPO vs. HDHP+HSA` Solver): Eliminates Manager Medical Leaks & Wrongful `FMLA` Terminations (`0.00%`), Blocks `100%` of Voice Direct-Deposit Fraud & Contains `89.2%` of Payday / `91.4%` of Open-Enrollment Calls (`-$2.94M/yr` per 25k Staff)**: [EN](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md) | [中文](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md)
 735. **Enterprise Contact Center Compliance Recording (`Dual-Channel SIPREC / WebRTC`), Real-Time `PCI-DSS v4.0` & Acoustic `PII` `WAV` Redaction, Two-Party Consent (`CIPA / BIPA / GDPR`) & `SEC 17a-4 WORM` Audit Selection Guide (Milestone `#735`: Post-Consent Zero-Buffer Gate + Edge-SBC `PCI` Media Clamp + In-RAM `±40ms` Stereo `WAV` Scrub + `KMS` Crypto-Shredding): Descopes `100%` of the Voice AI Cluster from `PCI-DSS` (`-$480k/yr`), Scrubs `99.94%` of Spoken `SSN/PII` in RAM Before Disk Flush, Eliminates `CIPA/BIPA` Pre-Consent Risk (`0.00%`) & Cuts 7-Year `WORM` Storage Cost by `-88.4%` (`-$1.42M/yr` Total Value)**: [EN](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md) | [中文](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md)
+736. **Property & Casualty (`P&C`) Auto & Home Insurance First Notice of Loss (`FNOL`: `Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`), Predatory Tow-Yard Bypass, `50x` Catastrophe (`CAT`) Surge Triage & Rental Sublimit Selection Guide (In-Call `<400ms` Crash-Photo `CCC` Total-Loss Scorer + Direct `Copart/IAA` Salvage Tow Bypass + `50x CAT` 4h Roof-Tarp & `$1,500 ALE` Virtual Card + `Non-Estoppel` Firewall): Saves `-$1,140/Claim` in Predatory Tow Storage, Lifts `DRP` Shop Steerage by `+34.6 pts`, Cuts Secondary `CAT` Water/Mold Damage by `-62.4%` & Saves `$8.24M/yr` per 500k Claims**: [EN](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md) | [中文](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md)
