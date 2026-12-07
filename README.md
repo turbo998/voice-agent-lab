@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 732 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 732 篇选型指南](#-二732-篇企业级语音架构选型指南中英双语) |
+| **🧭 733 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 733 篇选型指南](#-二733-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、732 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、733 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（709 篇）
+### 3.3 高价值企业行业解决方案蓝图（710 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -806,6 +806,7 @@ flowchart LR
 730. **企业实时语音核心路线终极选型指南（里程碑 `#730`）：原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Voice Live / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构——何时用端到端追求极致拟人，何时用级联保障金融/医疗话术 100% 受控与低成本（确立 `75%` 开放探询轮次走 `310ms` 原生 S2S 快轨感知情绪韵律 + `25%` 法定免责/精确报价轮次在 `<15ms` 内切入绑定同一 `CNV_Voice_ID` 的 `SHA-256` 锁定 `SSML` 稳轨实现 `0.984` 声纹零割裂与 `100.0%` 逐字合规、切轨后通过 `conversation.item.create` 自动回写记忆、以及滑动 3 轮原生音频保留配旧轮次转文本蒸馏将 10 分钟通话成本从 `$0.184/min` 暴砍 `-69.6%` 至 `$0.056/min`）方案**：[中文](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.md) | [EN](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.en.md)
 731. **医疗集团收入周期管理（`RCM：Epic Resolute / Oracle Cerner / Waystar`）、医保理赔单（`EDI 835 EOB`）账单对账、非营利医院慈善减免（`IRS § 501(r)`）与《无意外账单法》（`No Surprises Act GFE`）实时语音 AI 架构设计及选型指南：从“38% 患者自付坏账与看不懂医保结算单吵架”到“95 秒账单消歧与 +44.8% 温情回款”（通过振铃 `<75ms` 解析 `X12 EDI 835` 理赔码配 `<400ms` 四栏可视化对账卡在 `95s` 内化解 `84.2%` 账单误解、通话中拍新医保卡 OCR 实时触发 `EDI 837` 重新向保险公司报销挽回 `68.4%` 拒付死账、`IRS § 501(r)` `<=250% FPL` 慈善医疗援助强制前置筛查配 `12期 0% APR` 免息分期将回款率拉升 `+44.8%`、以及术前 `T-72h` 打包 `GFE` 预估单每五院区年增回款 `+$492万`）方案**：[中文](./docs/healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.md) | [EN](./docs/healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.en.md)
 732. **顶奢零售、高级制表与高级珠宝（`LVMH / Richemont / Hermès / Chanel` 级架构：`Cegid Y2 / Salesforce Clienteling`）VIC 私享沙龙预约、配货防黄牛金库锁、跨国离境退税（`Global Blue / Planet VAT`）与工坊售后保养实时语音 AI 架构设计及选型指南：从“黄牛套取金库库存与机场退税失败投诉”到“0.00% 稀缺款库存泄露与 +41% 精品店邀约转化”（通过在网关层物理剥离配额稀缺款金库现货数实现 `0.00%` 黄牛套取、20 语种私享沙龙排程与 `3DS2` 远程购 `100%` 绑定客户专属 `SA` 提成归属将邀约转化率拉升 `+41.2%`、机场登机前 `<70ms` 诊断 `Global Blue` 税单护照号拼写错误并在 `90s` 内在线重发海关 `PABLO` 条码救回 `82.4%` 退税、以及 `Aura NFC` 验真配古董表“严禁抛光表壳”锁定 `SSML` 电子签每 30 店年增 `+$540万` GMV）方案**：[中文](./docs/luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.md) | [EN](./docs/luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.en.md)
+733. **新能源充电桩网络运营（`OCPP 2.0.1 / ChargePoint / 特来电 / 星星充电` 级架构：拔枪卡死、超时占位费与异地漫游）与商业车队道路救援调度（`Agero / 平安救援`：高速安全撤离、电车平板拖车与地库限高锁）实时语音 AI 架构设计及选型指南：从“带电强解充电枪拉弧烧伤与普通拖车拖废电车电机”到“<75ms 零电流安全拔枪与 91.8% 远程自愈”（通过强制校验 `OCPP MeterValues < 0.5A` 零电流配“双手内推半厘米卸力同步脉冲”将卡枪远程自愈率从 `44.0%` 提至 `91.8%` 且高压拉弧事故 `0.00%`、`VIN` 硬锁纯电/四驱全落地平板车配四轮滑车与 `<2.1m` 地库矮身牵引车彻底清零 `$18,000` 烧电机理赔、以及自动比对 `StatusNotification` 故障日志 25s 秒退误收占位费每 2.5 万枪年省 `+$392万`）方案**：[中文](./docs/ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.md) | [EN](./docs/ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.en.md)
 
 ---
 

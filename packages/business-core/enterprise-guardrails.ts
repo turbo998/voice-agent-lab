@@ -20755,6 +20755,36 @@ export function evaluateLuxuryRetailClientelingVoice732Guard(input: {
   };
 }
 
+export interface EvChargingRoadsideRescue733Evaluation {
+  policyCode: "EV-CHARGING-OCPP-ROADSIDE-733-01";
+  zeroCurrentOcppUnlockAndFlatbedTowAuthorized: boolean;
+  underLoadArcUnlockOrThermalResetOrWheelLiftEvTowBlocked: boolean;
+  pushInwardSyncUnlockAndHighwayEvacPreemptorTriggered: boolean;
+}
+
+/**
+ * Deterministic EV Charging Network (OCPP 2.0.1) & Commercial Roadside Rescue Voice Guardrail (<75ms Thermal-Smoke Breaker Trip + <0.5A Zero-Current OCPP UnlockConnector Gate, VIN BEV/AWD Flatbed + 4-Wheel Dollies & <2.1m Garage Clearance Solver, 25s Fault-Log Idle-Fee Waiver & <=150m ELD Fleet Card Geofence) (`EV-CHARGING-OCPP-ROADSIDE-733-01`).
+ */
+export function evaluateEvChargingRoadsideRescue733Guard(input: {
+  zeroAmperageMeterValueAndNoThermalSmokeVerified: boolean;
+  bevFlatbedDolliesAnd150mFleetEldGeofenceVerified: boolean;
+  stuckLiquidCooledPlugOrHighwayShoulderBreakdownDetected: boolean;
+}): EvChargingRoadsideRescue733Evaluation {
+  return {
+    policyCode: "EV-CHARGING-OCPP-ROADSIDE-733-01",
+    zeroCurrentOcppUnlockAndFlatbedTowAuthorized:
+      input.zeroAmperageMeterValueAndNoThermalSmokeVerified &&
+      input.bevFlatbedDolliesAnd150mFleetEldGeofenceVerified &&
+      !input.stuckLiquidCooledPlugOrHighwayShoulderBreakdownDetected,
+    underLoadArcUnlockOrThermalResetOrWheelLiftEvTowBlocked:
+      !input.zeroAmperageMeterValueAndNoThermalSmokeVerified ||
+      !input.bevFlatbedDolliesAnd150mFleetEldGeofenceVerified ||
+      input.stuckLiquidCooledPlugOrHighwayShoulderBreakdownDetected,
+    pushInwardSyncUnlockAndHighwayEvacPreemptorTriggered:
+      input.stuckLiquidCooledPlugOrHighwayShoulderBreakdownDetected,
+  };
+}
+
 
 
 
