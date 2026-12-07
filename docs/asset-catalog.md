@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **731 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **732 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（731 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（732 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（708 篇）
+### 3.3 高价值企业行业解决方案蓝图（709 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -775,3 +775,4 @@
 729. **财富管理与零售互联网券商（`Charles Schwab / Fidelity / Robinhood / 富途 / 老虎` 级架构）：养老金账户转托管（`401(k)-to-IRA Rollover`）、报税季 `1099-B` 洗售规则（`Wash Sale`）拆解与保证金追缴（`Reg T Margin Call`）实时语音 AI 架构设计及选型指南：从“支票抬头写错被扣 20% 冤枉税与下午 2 点强平客诉”到“84.6% 养老金入金转化与 0.00% 越界荐股”（通过 `<15ms` `FINRA Rule 2111 / SEC Reg BI` 零个股推荐熔断锁配 `DOL PTE 2020-02` 锁定 `SSML` 披露实现 `0.00%` 违规荐股、通话中 `<400ms` 推送 `Custodian FBO` 支票抬头模板与拍照 OCR 预审将 `401(k)` 转托管入金率从 `48.2%` 拉升至 `84.6%` 且零误扣 `20%` 预扣税、振铃 `<70ms` 调出 `IRC § 1091` 61天洗售交割批次链可视化解释成本递延卸载 `88.4%` 报税季话务、以及强平前 `90m` 闪呼配 `FedNow` 秒级入金砍掉 `-76.8%` 被动强平每百万户年创效 `+$648万`）方案**：[中文](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.md) | [EN](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.en.md)
 730. **企业实时语音核心路线终极选型指南（里程碑 `#730`）：原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Voice Live / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构——何时用端到端追求极致拟人，何时用级联保障金融/医疗话术 100% 受控与低成本（确立 `75%` 开放探询轮次走 `310ms` 原生 S2S 快轨感知情绪韵律 + `25%` 法定免责/精确报价轮次在 `<15ms` 内切入绑定同一 `CNV_Voice_ID` 的 `SHA-256` 锁定 `SSML` 稳轨实现 `0.984` 声纹零割裂与 `100.0%` 逐字合规、切轨后通过 `conversation.item.create` 自动回写记忆、以及滑动 3 轮原生音频保留配旧轮次转文本蒸馏将 10 分钟通话成本从 `$0.184/min` 暴砍 `-69.6%` 至 `$0.056/min`）方案**：[中文](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.md) | [EN](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.en.md)
 731. **医疗集团收入周期管理（`RCM：Epic Resolute / Oracle Cerner / Waystar`）、医保理赔单（`EDI 835 EOB`）账单对账、非营利医院慈善减免（`IRS § 501(r)`）与《无意外账单法》（`No Surprises Act GFE`）实时语音 AI 架构设计及选型指南：从“38% 患者自付坏账与看不懂医保结算单吵架”到“95 秒账单消歧与 +44.8% 温情回款”（通过振铃 `<75ms` 解析 `X12 EDI 835` 理赔码配 `<400ms` 四栏可视化对账卡在 `95s` 内化解 `84.2%` 账单误解、通话中拍新医保卡 OCR 实时触发 `EDI 837` 重新向保险公司报销挽回 `68.4%` 拒付死账、`IRS § 501(r)` `<=250% FPL` 慈善医疗援助强制前置筛查配 `12期 0% APR` 免息分期将回款率拉升 `+44.8%`、以及术前 `T-72h` 打包 `GFE` 预估单每五院区年增回款 `+$492万`）方案**：[中文](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.md) | [EN](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.en.md)
+732. **顶奢零售、高级制表与高级珠宝（`LVMH / Richemont / Hermès / Chanel` 级架构：`Cegid Y2 / Salesforce Clienteling`）VIC 私享沙龙预约、配货防黄牛金库锁、跨国离境退税（`Global Blue / Planet VAT`）与工坊售后保养实时语音 AI 架构设计及选型指南：从“黄牛套取金库库存与机场退税失败投诉”到“0.00% 稀缺款库存泄露与 +41% 精品店邀约转化”（通过在网关层物理剥离配额稀缺款金库现货数实现 `0.00%` 黄牛套取、20 语种私享沙龙排程与 `3DS2` 远程购 `100%` 绑定客户专属 `SA` 提成归属将邀约转化率拉升 `+41.2%`、机场登机前 `<70ms` 诊断 `Global Blue` 税单护照号拼写错误并在 `90s` 内在线重发海关 `PABLO` 条码救回 `82.4%` 退税、以及 `Aura NFC` 验真配古董表“严禁抛光表壳”锁定 `SSML` 电子签每 30 店年增 `+$540万` GMV）方案**：[中文](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.md) | [EN](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.en.md)

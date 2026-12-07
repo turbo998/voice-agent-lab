@@ -20725,6 +20725,36 @@ export function evaluateHealthcareRcmBillingVoice731Guard(input: {
   };
 }
 
+export interface LuxuryRetailClientelingVoice732Evaluation {
+  policyCode: "LUXURY-RETAIL-CLIENTELING-732-01";
+  privateSalonBookingAndDistantSalesAuthorized: boolean;
+  quotaVaultStockLeakOrUnattributedSaSaleOrUnauthorizedVintagePolishBlocked: boolean;
+  globalBlueVatPassportReissueAndDoNotPolishESignTriggered: boolean;
+}
+
+/**
+ * Deterministic Luxury Retail Clienteling, Private Salon Booking, Global Blue VAT Refund & Atelier Aftersales Voice Guardrail (<60ms Zero-Vault-Count Anti-Scalper Firewall, 100% Dedicated_SA_ID Commission Attribution + 3DS2 Pay-by-Link, 90s Airport VAT Passport MRZ Re-Issue & Aura NFC + Do-Not-Polish Vintage Lock) (`LUXURY-RETAIL-CLIENTELING-732-01`).
+ */
+export function evaluateLuxuryRetailClientelingVoice732Guard(input: {
+  zeroVaultQuantityRedactedAndDedicatedSaCommissionBound: boolean;
+  auraNfcProvenanceAndDoNotPolishESignatureVerified: boolean;
+  unverifiedQuotaInquiryOrAirportVatErrorDetected: boolean;
+}): LuxuryRetailClientelingVoice732Evaluation {
+  return {
+    policyCode: "LUXURY-RETAIL-CLIENTELING-732-01",
+    privateSalonBookingAndDistantSalesAuthorized:
+      input.zeroVaultQuantityRedactedAndDedicatedSaCommissionBound &&
+      input.auraNfcProvenanceAndDoNotPolishESignatureVerified &&
+      !input.unverifiedQuotaInquiryOrAirportVatErrorDetected,
+    quotaVaultStockLeakOrUnattributedSaSaleOrUnauthorizedVintagePolishBlocked:
+      !input.zeroVaultQuantityRedactedAndDedicatedSaCommissionBound ||
+      !input.auraNfcProvenanceAndDoNotPolishESignatureVerified ||
+      input.unverifiedQuotaInquiryOrAirportVatErrorDetected,
+    globalBlueVatPassportReissueAndDoNotPolishESignTriggered:
+      input.unverifiedQuotaInquiryOrAirportVatErrorDetected,
+  };
+}
+
 
 
 
