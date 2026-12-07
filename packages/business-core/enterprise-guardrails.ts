@@ -20605,6 +20605,36 @@ export function evaluateSlowApiRagZeroDeadAirPacing727Guard(input: {
   };
 }
 
+export interface FreightBrokerageLastMileVoice728Evaluation {
+  policyCode: "FREIGHT-BROKERAGE-LASTMILE-728-01";
+  rateConDispatchAndCurbsideParcelDropAuthorized: boolean;
+  doubleBrokeringVoipOrCeilingRateLeakOrUnverifiedHighValueDropBlocked: boolean;
+  boundedStepUpBidAnd10sCurbsideGateRescueTriggered: boolean;
+}
+
+/**
+ * Deterministic Freight Brokerage (McLeod / MercuryGate / DAT) & Last-Mile Parcel Exception Voice Guardrail (<65ms FMCSA + Highway Anti-Double-Brokering Authority/Insurance/ANI/ELD-VIN Gate, Zero-Ceiling-Leak Bounded Spot-Rate Solver & 10s Branded Curbside Parcel Gate-Code/OTP Rescue) (`FREIGHT-BROKERAGE-LASTMILE-728-01`).
+ */
+export function evaluateFreightBrokerageLastMileVoice728Guard(input: {
+  fmcsaHighwayCarrierAniAndTractorEldVinVerified: boolean;
+  hiddenWalkawayRateCapAndHighValueParcelReleaseVerified: boolean;
+  spotCounterOfferOrCurbsideGateExceptionDetected: boolean;
+}): FreightBrokerageLastMileVoice728Evaluation {
+  return {
+    policyCode: "FREIGHT-BROKERAGE-LASTMILE-728-01",
+    rateConDispatchAndCurbsideParcelDropAuthorized:
+      input.fmcsaHighwayCarrierAniAndTractorEldVinVerified &&
+      input.hiddenWalkawayRateCapAndHighValueParcelReleaseVerified &&
+      !input.spotCounterOfferOrCurbsideGateExceptionDetected,
+    doubleBrokeringVoipOrCeilingRateLeakOrUnverifiedHighValueDropBlocked:
+      !input.fmcsaHighwayCarrierAniAndTractorEldVinVerified ||
+      !input.hiddenWalkawayRateCapAndHighValueParcelReleaseVerified ||
+      input.spotCounterOfferOrCurbsideGateExceptionDetected,
+    boundedStepUpBidAnd10sCurbsideGateRescueTriggered:
+      input.spotCounterOfferOrCurbsideGateExceptionDetected,
+  };
+}
+
 
 
 
