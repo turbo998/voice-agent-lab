@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 743 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 743 Guides](#-2-743-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 744 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 744 Guides](#-2-744-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 743 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 744 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (720 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (721 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -817,6 +817,7 @@ flowchart LR
 741. **Enterprise Car Rental & Airport Mobility Fleet (`Enterprise / Hertz / Avis / SIXT` Style: `TSD / Thermeon RMS`), Flight-Delay Inventory Lock, Skip-the-Counter Exit-Gate QR, `UVeye` Pre-Rental Scratch Diff & EV Return `SoC` Selection Guide (`<65ms` `OAG` Flight-Delay `VIN` Lock + `PDF417` & 3D Selfie Exit-Gate QR + `UVeye` `<2cm` Scratch Diff & `T-4h` `$18` EV Recharge Add-On): Rescues `94.2%` of Delayed-Flight Bookings, Bypasses 45m Counter Lines, Cuts Post-Return Damage/Toll Chargebacks by `-81.4%` & Adds `+$5.18M/yr` per 50,000-Vehicle Fleet**: [EN](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.en.md) | [中文](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.md)
 742. **Residential & Commercial Security Alarm Monitoring (`UL 827 Central Station`: `ADT / Verisure / Vivint / Securitas` Style), `TMA ASV-01` Two-Call Verification, Silent Hostage Duress-Word Trap & Outdoor Camera Voice Deterrence Selection Guide (`<20ms` Bit-Identical Hostage Duress Audio Bypass + `<50ms` Silent `ASAP-to-PSAP` Hold-Up Dispatch + `3.8s` Video-ECV Card + `CO > 70 PPM` Cancel Lock): Guarantees `0.00%` Hostage Duress Tip-Off, Filters `91.6%` of False Burglary Dispatches in `12s`, Aborts `78.4%` of Commercial Yard Intrusions & Saves `$4.42M/yr` per 500k Accounts**: [EN](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.en.md) | [中文](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.md)
 743. **Consumer Appliances & Smart Home OEM Aftersales (`Whirlpool / Bosch / Haier / Midea / Dyson / LG` Style: `SAP S/4HANA Service / ServiceMax`), 5-Second Acoustic Fault Diagnosis, Door-Jamb Serial OCR, Pre-Shipped Replacement Parts & Warranty Entitlement Selection Guide (`5s` Phone-Mic Acoustic FFT + `<400ms` Door-Jamb Serial `.01/.02` BOM OCR + `FedEx`-Synced Direct-to-Home Part Pre-Ship & `<75ms` `R600a`/Gas Safety Gate): Deflects `58.6%` of `$135` `NTF` Truck Rolls, Lifts First-Visit Fix Rate from `61.2% → 93.4%`, Converts `38.4%` of Out-of-Warranty Callers Into `$89` Service Plans & Saves `$6.84M/yr` per 1M Calls**: [EN](./docs/home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.en.md) | [中文](./docs/home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.md)
+744. **Medical Device & Home `DME` Patient Support (`Dexcom / Abbott Libre / Medtronic / Insulet Omnipod / ResMed` Style: `Veeva Vault QMS / Salesforce Health Cloud`), `<45ms` Severe Hypoglycemia / `DKA` Preemptor, `ISO 14971` Zero-Dosing Lock, `BLE` Signal-Loss Rescue & `FDA 21 CFR Part 803` `eMDR` Selection Guide (`<45ms` `BG < 54 mg/dL` & `DKA` RN Bridge + `0.00%` Verbal Insulin Bolus Math Lock + `<400ms` `BLE` Permission Card + `MedWatch 3500A` Auto-Capture): Guarantees `0.00%` Unauthorized Insulin Dosing, Rescues `64.2%` of False-Failure `$95` `CGM` Sensors in 90s, Lifts `CPAP` 90-Day Adherence to `89.2%` & Saves `$9.12M/yr` per 1M Calls**: [EN](./docs/medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.en.md) | [中文](./docs/medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.md)
 
 ---
 

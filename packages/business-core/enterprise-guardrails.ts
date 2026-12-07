@@ -21085,6 +21085,36 @@ export function evaluateHomeApplianceOemWarrantyVoice743Guard(input: {
   };
 }
 
+export interface MedicalDeviceCgmCpapVoice744Evaluation {
+  policyCode: "MEDTECH-CGM-CPAP-DME-744-01";
+  bleSignalRescueOrGoodwillSensorRmaAuthorized: boolean;
+  unauthorizedInsulinDosingOrPrematureSensorPeelOrMissedEmdrBlocked: boolean;
+  clinicalRnHypoDkaBridgeOrFdaPart803EmdrTriggered: boolean;
+}
+
+/**
+ * Deterministic Medical Device & Home DME Patient Support (CGM / Insulin Pump / CPAP, <45ms Severe Hypo/DKA Preemptor, Zero Verbal Insulin Dosage Lock ISO 14971, BLE Signal-Loss Rescue & FDA 21 CFR Part 803 eMDR Auto-Capture) Voice Guardrail (`MEDTECH-CGM-CPAP-DME-744-01`).
+ */
+export function evaluateMedicalDeviceCgmCpapVoice744Guard(input: {
+  zeroVerbalInsulinDosageCalculationAndHypoDkaPreemptVerified: boolean;
+  fdaPart803AdverseEventAndUdiLotCaptureVerified: boolean;
+  severeHypoDkaOrDetachedWireAdverseEventDetected: boolean;
+}): MedicalDeviceCgmCpapVoice744Evaluation {
+  return {
+    policyCode: "MEDTECH-CGM-CPAP-DME-744-01",
+    bleSignalRescueOrGoodwillSensorRmaAuthorized:
+      input.zeroVerbalInsulinDosageCalculationAndHypoDkaPreemptVerified &&
+      input.fdaPart803AdverseEventAndUdiLotCaptureVerified &&
+      !input.severeHypoDkaOrDetachedWireAdverseEventDetected,
+    unauthorizedInsulinDosingOrPrematureSensorPeelOrMissedEmdrBlocked:
+      !input.zeroVerbalInsulinDosageCalculationAndHypoDkaPreemptVerified ||
+      !input.fdaPart803AdverseEventAndUdiLotCaptureVerified ||
+      input.severeHypoDkaOrDetachedWireAdverseEventDetected,
+    clinicalRnHypoDkaBridgeOrFdaPart803EmdrTriggered:
+      input.severeHypoDkaOrDetachedWireAdverseEventDetected,
+  };
+}
+
 
 
 
