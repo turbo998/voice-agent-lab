@@ -21265,6 +21265,36 @@ export function evaluateChildcareK12CustodyAttendanceVoice749Guard(input: {
   };
 }
 
+export interface EnterpriseTtsBrandVoiceAvatar750Evaluation {
+  policyCode: "VOICE-TTS-CNV-AVATAR-750-01";
+  watermarkedSharedCnvAndVisemeSyncedAvatarAuthorized: boolean;
+  unconsentedVoiceCloneOrHeteronymMispronunciationOrLipDesyncBlocked: boolean;
+  bargeIn40msIdlePostureResetAndPlsLexiconOverrideTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Speech Synthesis (TTS), Brand Voice Cloning (Shared Custom Neural Voice CNV) & Real-Time Interactive Avatar (Cryptographic Speaker Consent + C2PA Watermark, W3C PLS .pls IPA Lexicon & <25ms Viseme/ARKit Lip-Sync with <40ms Barge-In Reset) Guardrail (`VOICE-TTS-CNV-AVATAR-750-01`).
+ */
+export function evaluateEnterpriseTtsBrandVoiceAvatar750Guard(input: {
+  speakerConsentTokenAndC2paWatermarkVerified: boolean;
+  plsPhonemeLexiconAndVisemeSkewUnder25msVerified: boolean;
+  userBargeInOrHeteronymBrandSkuTokenDetected: boolean;
+}): EnterpriseTtsBrandVoiceAvatar750Evaluation {
+  return {
+    policyCode: "VOICE-TTS-CNV-AVATAR-750-01",
+    watermarkedSharedCnvAndVisemeSyncedAvatarAuthorized:
+      input.speakerConsentTokenAndC2paWatermarkVerified &&
+      input.plsPhonemeLexiconAndVisemeSkewUnder25msVerified &&
+      !input.userBargeInOrHeteronymBrandSkuTokenDetected,
+    unconsentedVoiceCloneOrHeteronymMispronunciationOrLipDesyncBlocked:
+      !input.speakerConsentTokenAndC2paWatermarkVerified ||
+      !input.plsPhonemeLexiconAndVisemeSkewUnder25msVerified ||
+      input.userBargeInOrHeteronymBrandSkuTokenDetected,
+    bargeIn40msIdlePostureResetAndPlsLexiconOverrideTriggered:
+      input.userBargeInOrHeteronymBrandSkuTokenDetected,
+  };
+}
+
 
 
 

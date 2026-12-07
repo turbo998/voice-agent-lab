@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **749 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **750 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（749 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（750 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（726 篇）
+### 3.3 高价值企业行业解决方案蓝图（727 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -793,3 +793,4 @@
 747. **主题乐园、滑雪度假村与大型景区游客服务（`Disney Genie+ / Universal Express / Vail Epic Pass / 长隆 / 华住度假` 级架构：`Accesso / RFID 手环`）实时语音 AI 架构设计及选型指南：从“雷暴停运 2,000 人冒雨排客服退票与儿童走失慌乱”到“22 秒自动补发全园通玩券、1.2 秒 RFID 寻人与 0.00% 残障隐私违规”（通过 `<30ms` `Code Adam` 走失儿童抢占毫秒级调取 `RFID` 手环基站坐标并在 `<1.2s` 内直连网格安保、雷暴停运 22 秒自动置换《多项目通玩券》配室内容量均衡分流化解 `88.4%` 窗口排队、`ADA Title III` 零疾病盘问无障碍预约及花生过敏后厨独立紫盘强锁每千万人次园区年增效 `+$645万`）方案**：[中文](./theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.md) | [EN](./theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.en.md)
 748. **B2B 工业品、电气与五金暖通分销（`Grainger / Fastenal / WESCO / Ferguson / 震坤行 / 固安捷` 级架构：`SAP S/4HANA / Epicor Prophet 21`）停产备件交叉选型（`Cross-Reference`）、客户协议价与门店急件自提（`Will-Call`）实时语音 AI 架构设计及选型指南：从“产线停机每小时亏 $18,000 等内勤查 9 分钟手册”到“42 秒替代件锁库、15 分钟闪提与 0.00% 防爆降级”（通过 `<400ms` 油污铭牌 OCR + `NEMA/IEC/UL` 7 维工程参数刚性求解器在 42 秒内锁定同机座同 `Class I Div 1` 防爆等级现货替代件、`<50ms` `OSHA SDS` 危化品暴露急救播报配 `DOT` 危险品禁航锁、以及采购员协议价鉴权与 15 分钟门店 24/7 自提柜原子锁库每百万通 B2B 来电年增效 `+$834万`）方案**：[中文](./b2b-industrial-mro-wholesale-distribution-part-cross-reference-willcall-voice-concierge-selection-faq.md) | [EN](./b2b-industrial-mro-wholesale-distribution-part-cross-reference-willcall-voice-concierge-selection-faq.en.md)
 749. **连锁托育早教中心与 K-12 学校考勤、抚养权防冒领接送与校园健康（`Bright Horizons / KinderCare / Procare / PowerSchool` 级架构）实时语音 AI 架构设计及选型指南：从“电话口头改接送人被非监护方带走风险与早高峰 2.5 小时人工核假”到“0.00% 抚养权泄密、11 分钟全校缺勤闭环与 6 分钟师幼比替补”（通过 `<25ms` 法院人身限制令拦截实现 `0.00%` `FERPA` 在校状态披露与 `0.00%` 口头越权添加接送人、发烧呕吐 24 小时无药观察期晨检门禁锁、结合校车 `RFID` 去重的 11 分钟全校缺勤安全核实及清晨 6 分钟持证替补教师自动调度每 500 所园校年增效 `+$486万`）方案**：[中文](./childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.md) | [EN](./childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.en.md)
+750. **2026 企业级语音合成（`TTS`）、品牌音色克隆（`Custom Neural Voice`）与实时交互数字人（`Real-Time Avatar`）横向选型指南（`Azure AI Speech CNV + Avatar` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Aura-2 / Cartesia Sonic-2` vs. 开源自建 `CosyVoice 2 / Fish Speech 1.5`）：从“双轨切换男女变声、多音字药名读错与数字人嘴型慢半拍”到“65–95ms 极速首包、99.94% 音标准确率与 <18ms 视素同步省 88% GPU 成本”（通过 `Azure Shared CNV` 实现原生 `S2S` 与 `SSML` 切换 `0.00 dB` 音色跳变、`W3C PLS (.pls)` 国际音标词典锁死品牌多音字与型号读音、流式 `60fps Viseme/ARKit` 客户端渲染将数字人单分钟成本从 `$0.12` 压至 `$0.018` 及 `C2PA` 声学暗水印每 6,000 万分钟年省 `+$679万`）方案**：[中文](./enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.md) | [EN](./enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.en.md)
