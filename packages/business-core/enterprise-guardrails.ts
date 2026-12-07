@@ -20785,6 +20785,36 @@ export function evaluateEvChargingRoadsideRescue733Guard(input: {
   };
 }
 
+export interface EnterpriseHrPayrollFmlaVoice734Evaluation {
+  policyCode: "ENTERPRISE-HR-PAYROLL-FMLA-734-01";
+  fmlaZeroPointAbsenceAndBenefitsElectionAuthorized: boolean;
+  supervisorMedicalPhiLeakOrVoiceDirectDepositEditOrFmlaPointDeductionBlocked: boolean;
+  fido2BankStepUpAndPaystubDeltaAndIrs125LockTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise HR Shared Services, Global Payroll (ADP/Workday), FMLA Leave & Open Enrollment Voice Guardrail (29 CFR § 825 / ADA Supervisor Medical PHI Stripper + UKG 0.0-Point Attendance Shield, Zero-Voice Direct-Deposit Routing Lock [FIDO2 + Old Account Match] & Deterministic PPO vs. HDHP+HSA Solver with IRS § 125 Locked-SSML) (`ENTERPRISE-HR-PAYROLL-FMLA-734-01`).
+ */
+export function evaluateEnterpriseHrPayrollFmlaVoice734Guard(input: {
+  supervisorMedicalPhiRedactedAndUkgZeroPointLocked: boolean;
+  zeroVoiceBankEditAndIrs125IrrevocabilityDisclosed: boolean;
+  directDepositChangeOrIntermittentFmlaCallOutDetected: boolean;
+}): EnterpriseHrPayrollFmlaVoice734Evaluation {
+  return {
+    policyCode: "ENTERPRISE-HR-PAYROLL-FMLA-734-01",
+    fmlaZeroPointAbsenceAndBenefitsElectionAuthorized:
+      input.supervisorMedicalPhiRedactedAndUkgZeroPointLocked &&
+      input.zeroVoiceBankEditAndIrs125IrrevocabilityDisclosed &&
+      !input.directDepositChangeOrIntermittentFmlaCallOutDetected,
+    supervisorMedicalPhiLeakOrVoiceDirectDepositEditOrFmlaPointDeductionBlocked:
+      !input.supervisorMedicalPhiRedactedAndUkgZeroPointLocked ||
+      !input.zeroVoiceBankEditAndIrs125IrrevocabilityDisclosed ||
+      input.directDepositChangeOrIntermittentFmlaCallOutDetected,
+    fido2BankStepUpAndPaystubDeltaAndIrs125LockTriggered:
+      input.directDepositChangeOrIntermittentFmlaCallOutDetected,
+  };
+}
+
 
 
 

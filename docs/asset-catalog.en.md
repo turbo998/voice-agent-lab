@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **733 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **734 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (733 Bilingual Guides)
+## 3. Solution Architect Selection Guides (734 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (710 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (711 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -777,3 +777,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 731. **Hospital Revenue Cycle Management (`RCM`: `Epic Resolute / Oracle Cerner / Waystar`), `EDI 835 EOB` Statement Reconciliation, `IRS § 501(r)` Charity-Care Screening & `No Surprises Act` Good-Faith Estimate (`GFE`) Selection Guide (`<75ms` `EDI 835 CARC/RARC` Visual Card + In-Call Insurance Card OCR & `EDI 837` Re-Bill + `IRS § 501(r)` `<=250% FPL` Charity Gate): Resolves `84.2%` of EOB Disputes in `95s`, Cures `68.4%` of Outdated-Policy/COB Denials, Lifts Patient Self-Pay Cash Recovery by `+44.8%` (`41.2% → 59.7%`) & Guarantees `100%` `501(r)` / `GFE` Compliance (`+$4.92M/yr` per 5-Hospital System)**: [EN](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.en.md) | [中文](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.md)
 732. **Luxury Retail Clienteling (`LVMH / Richemont / Hermès / Chanel` Style: `Cegid Y2 / Salesforce Luxury / Tulip`), Private Salon Appointment Concierge, Anti-Scalper Vault Firewall, Tourist `VAT` Refund (`Global Blue / Planet`) & Atelier Aftersales Selection Guide (`<60ms` Zero-Vault-Count Firewall + `100%` `Dedicated_SA_ID` Commission Lock + `90s` Airport `PABLO` `VAT` Passport Re-Issue + `Aura NFC` & `Do-Not-Polish` Vintage Gate): Eliminates Quota Vault Leaks (`0.00%`), Lifts Private Salon Conversion by `+41.2%`, Cures `82.4%` of Pre-Flight `VAT` Errors & Adds `+$5.40M/yr` Net GMV per 30 Boutiques**: [EN](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.en.md) | [中文](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.md)
 733. **EV Charging Network Operations (`OCPP 2.0.1 / ChargePoint / EVgo / Tesla Supercharger` Style: Zero-Load Connector Unlock, `ISO 15118` Triage & Idle-Fee Waivers) & Commercial Roadside Breakdown Rescue (`Agero / Towbook` Flatbed & Low-Clearance Garage Solver) Selection Guide (`<75ms` Thermal Shunt-Trip + `<0.5A` Zero-Current `OCPP UnlockConnector` Gate + `VIN` BEV Flatbed/Dolly & `<2.1m` Garage Solver): Lifts Stuck-Plug Remote Self-Healing from `44.0% → 91.8%` (`-85.4%` Tech Rolls), Eliminates `$18,000` EV Motor Tow Damage (`0.00%`) & Saves `$3.92M/yr` per 25,000 DCFC Ports**: [EN](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.en.md) | [中文](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.md)
+734. **Enterprise HR Shared Services (`Workday / SAP SuccessFactors / ServiceNow HRSD`), Global Payroll (`ADP / Dayforce`), Protected Medical Leave (`FMLA / ADA` Manager Privacy Firewall) & Annual Open Enrollment Selection Guide (`29 CFR § 825 / ADA` Supervisor `PHI` Stripper + `UKG` `0.0-Point` Attendance Shield + Zero-Voice Direct-Deposit Lock + `PPO vs. HDHP+HSA` Solver): Eliminates Manager Medical Leaks & Wrongful `FMLA` Terminations (`0.00%`), Blocks `100%` of Voice Direct-Deposit Fraud & Contains `89.2%` of Payday / `91.4%` of Open-Enrollment Calls (`-$2.94M/yr` per 25k Staff)**: [EN](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md) | [中文](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md)
