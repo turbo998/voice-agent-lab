@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 741 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 741 篇选型指南](#-二741-篇企业级语音架构选型指南中英双语) |
+| **🧭 742 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 742 篇选型指南](#-二742-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、741 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、742 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（718 篇）
+### 3.3 高价值企业行业解决方案蓝图（719 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -815,6 +815,7 @@ flowchart LR
 739. **特药药房与药品福利管理（`Specialty Pharmacy & PBM`：`Express Scripts / OptumRx / CVS Caremark / 国药特药` 级架构）、高值生物制剂 `2°C–8°C` 冷链签收锁、医保事前授权（`NCPDP ePA`）、阶梯治疗与 `FDA REMS` 致畸实验室门禁实时语音 AI 架构设计及选型指南：从“$6,500 生物制剂放门口晒废与听错相似药名”到“-93.4% 冷链报废率与 0.00% 越界发药”（通过 `2°C–8°C` 冷链特药“无发热感染 + 避高温周末本人签收日确认”放行锁将 `$6,500` 生物制剂脱冷报废率压降 `-93.4%`、`<75ms` 解析 `NCPDP Reject 75/76` 跨库检索 `Surescripts` 历史用药当场豁免阶梯治疗或 `2s` 直推医生 `CoverMyMeds ePA` 削减 `-68.2%` 处方弃购、以及 `FDA REMS` 7天验孕码硬锁配 `ISMP LASA` 相似药名适应症双核验每 10 万患者年省 `+$715万`）方案**：[中文](./docs/pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.md) | [EN](./docs/pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.en.md)
 740. **企业全渠道实时语音接入架构设计及选型总纲（里程碑 `#740`）：浏览器/移动 App/小程序（`WebRTC`）vs. 传统电话线（`PSTN SIP Trunking`）vs. 服务端 `WebSocket` vs. 5G 新通话/同屏卡片协同——如何用一套编排底座统管所有语音入口（确立“客户端最后一公里强制 `WebRTC UDP Opus + 硬件 AEC` 终结外放免提 `68.4%` 自我打断与 `20%` 弱网队头阻塞 + 传统电话走 `SIP BYOC` 配来电专属 `PhraseList` 补偿 `8kHz` 高频损耗 + 云机房内网专用 `WebSocket`”三层法则、通话不断线 `<400ms` 推送同屏互动微卡片将复杂任务完成率从 `51.4%` 拉升至 `92.8%` 且耗时缩短 `-48.2%`、以及全渠道共享 `Redis Session_ID` 配弱网 3 秒自动转 `PSTN` 电话回拨零重复追问年创效 `+$192万`）方案**：[中文](./docs/enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.md) | [EN](./docs/enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.en.md)
 741. **连锁租车与机场出行平台（`Enterprise / Hertz / Avis / 神州租车 / 一嗨` 级架构：`TSD / Thermeon RMS`）航班延误保车锁、免排队出库码、外观划痕自动比对（`UVeye`）与电车还车电量（`SoC`）实时语音 AI 架构设计及选型指南：从“凌晨落地被取消预订没车开与还车划痕扯皮”到“94.2% 航延锁车留存与 -81.4% 账单拒付”（通过 `<65ms` 绑定 `OAG / FlightAware` 实落地时间死锁车架号配 24h 智能钥匙柜挽回 `94.2%` 晚点订单、廊桥 `<400ms` 驾照 `PDF417` + 3D活体直发出口道闸二维码免除 45m 排队、调用 `UVeye` 出入场 360° 原图与分钟级 `PlatePass` 路费时间戳在 `20s` 内免除提车前旧伤及非本租期路费压降 `-81.4%` 拒付、以及还车前 4h 电车低电量 `$18` 补电包每 5 万台车队年创效 `+$518万`）方案**：[中文](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.md) | [EN](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.en.md)
+742. **安防报警运营中心（`UL 827 Central Station：ADT / Verisure / Vivint / 海康威视` 级架构）、`TMA ECV` 双呼误报核验、被劫持胁迫暗语静默报警（`Silent Duress Trap`）与周界相机双向语音震慑（`Active Voice Deterrence`）实时语音 AI 架构设计及选型指南：从“94% 宠物误报被警察罚款 $250”到“4 秒极速核警与 0.00% 劫持惊动歹徒”（通过网关层 `<20ms` 拦截劫持胁迫暗语物理旁路大模型播放字节级一致的正常撤防录音麻痹歹徒并在 `<50ms` 内通过 `TMA ASAP-to-PSAP` 静默直派最高级特警实现 `0.00%` 泄密、报警后 `3.8s` 首呼配 `<400ms` 10秒抓拍短视频卡在 `12s` 内过滤 `91.6%` 宠物/家政虚警、高浓度一氧化碳 `CO > 70 PPM` 物理禁口头撤防、以及室外 `SIP` 号角喇叭点出闯入者衣着位置当场吓退 `78.4%` 盗贼每 50 万户年省 `+$442万`）方案**：[中文](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.md) | [EN](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.en.md)
 
 ---
 

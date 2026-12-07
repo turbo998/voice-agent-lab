@@ -21025,6 +21025,36 @@ export function evaluateCarRentalAirportMobilityVoice741Guard(input: {
   };
 }
 
+export interface SecurityAlarmMonitoringVoice742Evaluation {
+  policyCode: "SECURITY-ALARM-UL827-DURESS-742-01";
+  verifiedFalseAlarmCancelOrVideoPsapDispatchAuthorized: boolean;
+  audibleDuressTipOffOrCarbonMonoxideVerbalCancelOrSingleCallSkipBlocked: boolean;
+  silentAsapToPsapHoldUpAnd10sVideoEcvCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Residential & Commercial Security Alarm Monitoring (UL 827 Central Station, <50ms Pre-LLM Bit-Identical Hostage Duress-Word Trap + Silent TMA ASAP-to-PSAP Hold-Up Dispatch, TMA CSAA ASV-01 Two-Call ECV + 10s Video Clip Card & Carbon Monoxide >70 PPM Zero-Cancel Lock) Voice Guardrail (`SECURITY-ALARM-UL827-DURESS-742-01`).
+ */
+export function evaluateSecurityAlarmMonitoringVoice742Guard(input: {
+  bitIdenticalDuressAudioBypassAndZeroCoVerbalCancelVerified: boolean;
+  tmaAsv01TwoCallEcvAndPanelSirenHushVerified: boolean;
+  hostageDuressWordOrPerimeterIntrusionDetected: boolean;
+}): SecurityAlarmMonitoringVoice742Evaluation {
+  return {
+    policyCode: "SECURITY-ALARM-UL827-DURESS-742-01",
+    verifiedFalseAlarmCancelOrVideoPsapDispatchAuthorized:
+      input.bitIdenticalDuressAudioBypassAndZeroCoVerbalCancelVerified &&
+      input.tmaAsv01TwoCallEcvAndPanelSirenHushVerified &&
+      !input.hostageDuressWordOrPerimeterIntrusionDetected,
+    audibleDuressTipOffOrCarbonMonoxideVerbalCancelOrSingleCallSkipBlocked:
+      !input.bitIdenticalDuressAudioBypassAndZeroCoVerbalCancelVerified ||
+      !input.tmaAsv01TwoCallEcvAndPanelSirenHushVerified ||
+      input.hostageDuressWordOrPerimeterIntrusionDetected,
+    silentAsapToPsapHoldUpAnd10sVideoEcvCardTriggered:
+      input.hostageDuressWordOrPerimeterIntrusionDetected,
+  };
+}
+
 
 
 

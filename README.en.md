@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 741 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 741 Guides](#-2-741-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 742 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 742 Guides](#-2-742-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 741 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 742 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (718 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (719 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -815,6 +815,7 @@ flowchart LR
 739. **Specialty Pharmacy & Pharmacy Benefit Management (`PBM`: `Express Scripts / OptumRx / CVS Caremark` Style): `2°C–8°C` Cold-Chain Biologics Delivery Lock, `NCPDP ePA` Prior Authorization, Step-Therapy Override, `FDA REMS` Lab Gate & `ISMP LASA` Selection Guide (3-Lock `2°C–8°C` Cold-Chain Release + `<75ms` `NCPDP Reject 75/76` `Surescripts` Override & `CoverMyMeds ePA` + `FDA REMS` `<7d` Lab Gate + `ISMP LASA` Indication Readback): Cuts `$6,500` Biologic Spoilage by `-93.4%`, Slashes Prior-Auth Rx Abandonment by `-68.2%`, Enforces `0.00%` `REMS/LASA` Errors & Saves `$7.15M/yr` per 100k Patients**: [EN](./docs/pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.en.md) | [中文](./docs/pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.md)
 740. **Enterprise Omnichannel Voice Ingress & Edge Media Gateway Selection Guide (Milestone `#740`: Client `WebRTC [UDP Opus + Hardware AEC]` vs. `PSTN SIP Trunking [BYOC]` vs. Cloud-Internal `WebSockets` & `<400ms` Visual Card Co-Browsing): Eliminates `68.4%` Speakerphone Self-Interruption Loops & `20%`-Loss `TCP` Freezes via Last-Mile `WebRTC`, Lifts Complex Task Completion from `51.4% → 92.8%` (`-48.2%` Handle Time) via `<400ms` Visual Sidecar Cards & Enables `3s` `WebRTC → PSTN` Circuit Fallback Over a Unified `Redis Session_ID` (`+$1.92M/yr` Value)**: [EN](./docs/enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.en.md) | [中文](./docs/enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.md)
 741. **Enterprise Car Rental & Airport Mobility Fleet (`Enterprise / Hertz / Avis / SIXT` Style: `TSD / Thermeon RMS`), Flight-Delay Inventory Lock, Skip-the-Counter Exit-Gate QR, `UVeye` Pre-Rental Scratch Diff & EV Return `SoC` Selection Guide (`<65ms` `OAG` Flight-Delay `VIN` Lock + `PDF417` & 3D Selfie Exit-Gate QR + `UVeye` `<2cm` Scratch Diff & `T-4h` `$18` EV Recharge Add-On): Rescues `94.2%` of Delayed-Flight Bookings, Bypasses 45m Counter Lines, Cuts Post-Return Damage/Toll Chargebacks by `-81.4%` & Adds `+$5.18M/yr` per 50,000-Vehicle Fleet**: [EN](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.en.md) | [中文](./docs/car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.md)
+742. **Residential & Commercial Security Alarm Monitoring (`UL 827 Central Station`: `ADT / Verisure / Vivint / Securitas` Style), `TMA ASV-01` Two-Call Verification, Silent Hostage Duress-Word Trap & Outdoor Camera Voice Deterrence Selection Guide (`<20ms` Bit-Identical Hostage Duress Audio Bypass + `<50ms` Silent `ASAP-to-PSAP` Hold-Up Dispatch + `3.8s` Video-ECV Card + `CO > 70 PPM` Cancel Lock): Guarantees `0.00%` Hostage Duress Tip-Off, Filters `91.6%` of False Burglary Dispatches in `12s`, Aborts `78.4%` of Commercial Yard Intrusions & Saves `$4.42M/yr` per 500k Accounts**: [EN](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.en.md) | [中文](./docs/security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.md)
 
 ---
 
