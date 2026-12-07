@@ -20515,6 +20515,36 @@ export function evaluateAutomotiveDealershipFixedOps724Guard(input: {
   };
 }
 
+export interface VoiceOrchestrationFramework725Evaluation {
+  policyCode: "VOICE-ORCHESTRATION-FRAMEWORK-725-01";
+  productionOrchestrationAndZeroDropRolloutAuthorized: boolean;
+  cpuOnlyPodKillOrPublicMultiTenantHipaaLeakOrRawTcpMobileVoiceBlocked: boolean;
+  keda3600sGracefulDrainAndSelfHostedAcsLiveKitCutoverTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice Orchestration Framework Selection & Kubernetes Runtime Guardrail (120,000-Min/Mo Wrapper-Tax Break-Even, KEDA active_voice_sessions + terminationGracePeriodSeconds: 3600 Zero-Drop Drain, Private VNet Sovereignty & Last-Mile WebRTC UDP Opus) (`VOICE-ORCHESTRATION-FRAMEWORK-725-01`).
+ */
+export function evaluateVoiceOrchestrationFramework725Guard(input: {
+  kedaActiveSessionDrain3600sAndWebRtcUdpLastMileVerified: boolean;
+  privateVnetSovereigntyAndPortableBusinessCoreVerified: boolean;
+  volumeAbove120kMinOrActiveCallRolloutDetected: boolean;
+}): VoiceOrchestrationFramework725Evaluation {
+  return {
+    policyCode: "VOICE-ORCHESTRATION-FRAMEWORK-725-01",
+    productionOrchestrationAndZeroDropRolloutAuthorized:
+      input.kedaActiveSessionDrain3600sAndWebRtcUdpLastMileVerified &&
+      input.privateVnetSovereigntyAndPortableBusinessCoreVerified &&
+      !input.volumeAbove120kMinOrActiveCallRolloutDetected,
+    cpuOnlyPodKillOrPublicMultiTenantHipaaLeakOrRawTcpMobileVoiceBlocked:
+      !input.kedaActiveSessionDrain3600sAndWebRtcUdpLastMileVerified ||
+      !input.privateVnetSovereigntyAndPortableBusinessCoreVerified ||
+      input.volumeAbove120kMinOrActiveCallRolloutDetected,
+    keda3600sGracefulDrainAndSelfHostedAcsLiveKitCutoverTriggered:
+      input.volumeAbove120kMinOrActiveCallRolloutDetected,
+  };
+}
+
 
 
 

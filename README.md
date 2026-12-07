@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 724 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 724 篇选型指南](#-二724-篇企业级语音架构选型指南中英双语) |
+| **🧭 725 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 725 篇选型指南](#-二725-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、724 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、725 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（701 篇）
+### 3.3 高价值企业行业解决方案蓝图（702 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -798,6 +798,7 @@ flowchart LR
 722. **跨境电商与 DTC 品牌独立站（`Shopify Plus / 亚马逊 / TikTok Shop`）多语种导购、退换货挽留（`Loop Returns / RMA`）与关税清关（`DDP / DDU`）实时语音 AI 架构设计及选型指南：从“拒付关税退件亏 $65 与无脑全退”到“通话中开箱拍照秒换尺码与 +44% 换货保单率”（通过 SKU 版型矩阵诊断配 `Loop Returns` `+15%` 换购赠金将退转换保单率从 `16.8%` 拉升至 `44.2%`、`<5ms` 逆向物流净残值公式对负收益低价品自动执行免寄回 `Keep-It` 每单止损 `$18.40`、高客单退货强制实时相机拍防伪吊牌将蹭穿欺诈压降 `-68.4%`、以及海关滞留 10m 内母语外呼补齐 `CPF/RFC/PCCC` 税号与 `50%` 关税共担补贴砍掉 `-74.2%` 弃件损耗）方案**：[中文](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.md) | [EN](./docs/cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.en.md)
 723. **B2B 工业品/食材/建材批发分销（`SAP S/4HANA / NetSuite / Epicor`）老客户语音极速复购、信用额度锁解冻与冷链缺货替代（`UOM` 箱/托盘换算）实时语音 AI 架构设计及选型指南：从“凌晨 4 点餐厅主厨语音报货漏单”到“<60ms 常购 BOM 记忆与 96.4% 零错单复购”（通过振铃 `<60ms` 挂载客户近 90 天常购目录 `Order Guide` 与口语黑话词表实现 `98.8%` 物料匹配、强制 `UOM` 箱/件/托盘超历史均值 `2.5x` 复诵锁将错发退运清零、分仓缺货当场推荐同规格平替并锁原协议价挽回 `88.4%` 缺货行、以及通话中 `<400ms` 结清逾期发票秒解 `SAP Credit Hold` 确保 `91.2%` 冻结单准点装车年创效 `+$214万`）方案**：[中文](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.md) | [EN](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.en.md)
 724. **汽车经销商集团 4S 店售后维保接车（`CDK Global / Reynolds & Reynolds / Tekion DMS`）、`NHTSA/主机厂 VIN` 召回备件锁、代步车（`Dealerware`）调度与车间多点检测（`Video-MPI`）增项转化实时语音 AI 架构设计及选型指南：从“早高峰漏接 35% 预约电话与召回白跑一趟”到“0.00% 缺件空跑与 +$164/台工单增收”（通过振铃 `<65ms` `17位 VIN` 召回备件库位 `OH >= 1` 硬门禁配无现货自动下达 `VIN-SOP` 专车订货将召回白跑率从 `28.4%` 清零、四维 `[顾问接车档 ∩ 认证高压/机电技师工时桶 ∩ 专用举升架 ∩ 代步车池]` 求解配驾照/车险 OCR 锁提升工时利用率 `+21.6%`、以及技师上传 `Video-MPI` 15m 未读自动语音解读配 `<15ms` `CA BAR` 法定分项报价电子签将增项批准率从 `31.2%` 拉升至 `68.4%` 单店月增毛利 `+$38,600`）方案**：[中文](./docs/automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md) | [EN](./docs/automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md)
+725. **2026 企业实时语音开发与编排框架全维度横评及选型指南（里程碑 `#725`）：`LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services (ACS) + Voice Live` vs. `Twilio ConversationRelay` vs. 全托管 `Retell AI / Vapi`——自建开源编排 vs. 云原生底座 vs. 全托管商业平台怎么选（算清 `120,000 分钟/月` 平台抽成拐点将编排层成本从 `$0.080/min` 压至 `$0.004/min` `-95%` 在 40 万分钟规模年省 `$41.76万`、通过 `KEDA active_voice_sessions` 指标与 `terminationGracePeriodSeconds: 3600` 优雅排空实现全年容器滚动发版 `0.00%` 掐断在途电话、客户端移动弱网强制 `WebRTC UDP Opus` 抗 `20%` 丢包配云端 `Private Link` 内网直连、以及将业务护栏内核 `business-core` 与传输层解耦实现 1 天无感迁移）方案**：[中文](./docs/enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.md) | [EN](./docs/enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.en.md)
 
 ---
 
