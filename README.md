@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 730 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 730 篇选型指南](#-二730-篇企业级语音架构选型指南中英双语) |
+| **🧭 731 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 731 篇选型指南](#-二731-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、730 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、731 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（707 篇）
+### 3.3 高价值企业行业解决方案蓝图（708 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -804,6 +804,7 @@ flowchart LR
 728. **干线物流货运经纪（`McLeod / MercuryGate / DAT` 运力询价与防转包欺诈）与同城/快递末端派送异常（`FedEx / DHL / 顺丰 / 京东物流` 级架构：门禁卡死、改址与代收锁）实时语音 AI 架构设计及选型指南：从“整车货被幽灵车队骗走与二次派送亏 $14”到“<65ms FMCSA 验真与 60 秒门口即时救件”（通过振铃 `<65ms` `FMCSA + Highway` 资质/货损险/备案电话匹配与 `ELD` 车头 `VIN` 硬门禁实现 `0.00%` 恶意二次转包、物理隔离最高封顶价的回合制阶梯议价求解器每车多保 `+$118` 毛利、比对 `Samsara ELD` 围栏时间戳自动批复压车费与卸货码、以及快递员门口受阻 `10s` 品牌亮标闪呼配门禁码/智能柜改派当场救活 `79.4%` 退回件年创效 `+$364万`）方案**：[中文](./docs/freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.md) | [EN](./docs/freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.en.md)
 729. **财富管理与零售互联网券商（`Charles Schwab / Fidelity / Robinhood / 富途 / 老虎` 级架构）：养老金账户转托管（`401(k)-to-IRA Rollover`）、报税季 `1099-B` 洗售规则（`Wash Sale`）拆解与保证金追缴（`Reg T Margin Call`）实时语音 AI 架构设计及选型指南：从“支票抬头写错被扣 20% 冤枉税与下午 2 点强平客诉”到“84.6% 养老金入金转化与 0.00% 越界荐股”（通过 `<15ms` `FINRA Rule 2111 / SEC Reg BI` 零个股推荐熔断锁配 `DOL PTE 2020-02` 锁定 `SSML` 披露实现 `0.00%` 违规荐股、通话中 `<400ms` 推送 `Custodian FBO` 支票抬头模板与拍照 OCR 预审将 `401(k)` 转托管入金率从 `48.2%` 拉升至 `84.6%` 且零误扣 `20%` 预扣税、振铃 `<70ms` 调出 `IRC § 1091` 61天洗售交割批次链可视化解释成本递延卸载 `88.4%` 报税季话务、以及强平前 `90m` 闪呼配 `FedNow` 秒级入金砍掉 `-76.8%` 被动强平每百万户年创效 `+$648万`）方案**：[中文](./docs/wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.md) | [EN](./docs/wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.en.md)
 730. **企业实时语音核心路线终极选型指南（里程碑 `#730`）：原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Voice Live / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构——何时用端到端追求极致拟人，何时用级联保障金融/医疗话术 100% 受控与低成本（确立 `75%` 开放探询轮次走 `310ms` 原生 S2S 快轨感知情绪韵律 + `25%` 法定免责/精确报价轮次在 `<15ms` 内切入绑定同一 `CNV_Voice_ID` 的 `SHA-256` 锁定 `SSML` 稳轨实现 `0.984` 声纹零割裂与 `100.0%` 逐字合规、切轨后通过 `conversation.item.create` 自动回写记忆、以及滑动 3 轮原生音频保留配旧轮次转文本蒸馏将 10 分钟通话成本从 `$0.184/min` 暴砍 `-69.6%` 至 `$0.056/min`）方案**：[中文](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.md) | [EN](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.en.md)
+731. **医疗集团收入周期管理（`RCM：Epic Resolute / Oracle Cerner / Waystar`）、医保理赔单（`EDI 835 EOB`）账单对账、非营利医院慈善减免（`IRS § 501(r)`）与《无意外账单法》（`No Surprises Act GFE`）实时语音 AI 架构设计及选型指南：从“38% 患者自付坏账与看不懂医保结算单吵架”到“95 秒账单消歧与 +44.8% 温情回款”（通过振铃 `<75ms` 解析 `X12 EDI 835` 理赔码配 `<400ms` 四栏可视化对账卡在 `95s` 内化解 `84.2%` 账单误解、通话中拍新医保卡 OCR 实时触发 `EDI 837` 重新向保险公司报销挽回 `68.4%` 拒付死账、`IRS § 501(r)` `<=250% FPL` 慈善医疗援助强制前置筛查配 `12期 0% APR` 免息分期将回款率拉升 `+44.8%`、以及术前 `T-72h` 打包 `GFE` 预估单每五院区年增回款 `+$492万`）方案**：[中文](./docs/healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.md) | [EN](./docs/healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.en.md)
 
 ---
 

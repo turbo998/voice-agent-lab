@@ -20695,6 +20695,36 @@ export function evaluateS2sCascadedHybridDualTrack730Guard(input: {
   };
 }
 
+export interface HealthcareRcmBillingVoice731Evaluation {
+  policyCode: "HEALTHCARE-RCM-BILLING-501R-731-01";
+  patientPaymentPlanOrInsuranceReBillAuthorized: boolean;
+  unscreened501rCharityCollectionOrUnbundledGfeOrCreditReportThreatBlocked: boolean;
+  inCallInsuranceCardOcrReBillAnd501rCharityCareTriggered: boolean;
+}
+
+/**
+ * Deterministic Healthcare Revenue Cycle Management (RCM: Epic Resolute / Cerner / Waystar) & Medical Billing Voice Guardrail (<75ms X12 EDI 835 EOB Visual Breakdown + In-Call Insurance Card OCR & EDI 837 Re-Bill, Mandatory IRS § 501(r) Charity-Care [FAP <=250% FPL] Gate & CMS No Surprises Act Good-Faith Estimate Locked-SSML Disclosure) (`HEALTHCARE-RCM-BILLING-501R-731-01`).
+ */
+export function evaluateHealthcareRcmBillingVoice731Guard(input: {
+  irs501rCharityCareScreenedAndNoSurprisesGfeDisclosed: boolean;
+  edi835EobReconciledAndPciHsaPaymentIsolated: boolean;
+  lapsedInsuranceCobDenialOrPatientFinancialHardshipDetected: boolean;
+}): HealthcareRcmBillingVoice731Evaluation {
+  return {
+    policyCode: "HEALTHCARE-RCM-BILLING-501R-731-01",
+    patientPaymentPlanOrInsuranceReBillAuthorized:
+      input.irs501rCharityCareScreenedAndNoSurprisesGfeDisclosed &&
+      input.edi835EobReconciledAndPciHsaPaymentIsolated &&
+      !input.lapsedInsuranceCobDenialOrPatientFinancialHardshipDetected,
+    unscreened501rCharityCollectionOrUnbundledGfeOrCreditReportThreatBlocked:
+      !input.irs501rCharityCareScreenedAndNoSurprisesGfeDisclosed ||
+      !input.edi835EobReconciledAndPciHsaPaymentIsolated ||
+      input.lapsedInsuranceCobDenialOrPatientFinancialHardshipDetected,
+    inCallInsuranceCardOcrReBillAnd501rCharityCareTriggered:
+      input.lapsedInsuranceCobDenialOrPatientFinancialHardshipDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 14px; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 14px; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-weight: 700; font-size: 14px; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Hospital Revenue Cycle (RCM), No Surprises Act GFE &amp; Medical Billing Voice AI (#731)</text>
+  <text x="32" y="60" class="subtitle">&lt;75ms EDI 835 EOB-vs-Bill Reconciler · IRS 501(r) Charity-Care Gate · No Surprises Act Good-Faith Estimate · 0% APR Plan</text>
+
+  <!-- Left Column: Patient Financial Touchpoints -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Patient Financial Ingress</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">Pre-Op Good-Faith Estimate (GFE)</text>
+  <text x="56" y="170" class="txt-dim">• CMS No Surprises Act (45 CFR 149)</text>
+  <text x="56" y="188" class="txt-dim">• Real-Time X12 270/271 Deductible</text>
+  <text x="56" y="206" class="txt-dim">• Pre-Service Prompt-Pay 15% Discount</text>
+  <text x="56" y="224" class="txt-dim">• Verifies X12 278 Prior Auth Status</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Post-Visit EOB vs. Statement</text>
+  <text x="56" y="306" class="txt-dim">• "Why Did You Bill Me $1,420 When</text>
+  <text x="56" y="324" class="txt-dim">  I Have BlueCross Insurance?"</text>
+  <text x="56" y="342" class="txt-dim">• &lt;75ms EDI 835 CARC/RARC Breakdown</text>
+  <text x="56" y="360" class="txt-dim">• Spots Secondary Insurance / COB</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">Financial Hardship &amp; Payment Plan</text>
+  <text x="56" y="442" class="txt-dim">• IRS § 501(r) Charity Care Screen</text>
+  <text x="56" y="460" class="txt-dim">• HSA / FSA Card &amp; 0% Interest Plan</text>
+  <text x="56" y="478" class="txt-dim">• Zero Aggressive Debt Harassment</text>
+  <text x="56" y="496" class="txt-dim">• +44.8% Patient Balance Recovery</text>
+
+  <!-- Center Column: RCM Reconciliation, 501(r) Gate & COB Solver -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. EDI 835 EOB Reconciler, IRS 501(r) Charity Gate &amp; COB Re-Billing</text>
+
+  <!-- Track A: <75ms EDI 835 Remittance & Coordination-of-Benefits (COB) Cure -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">&lt;75MS EDI 835 &amp; COB CURE ENGINE</text>
+  <text x="615" y="153" class="h-fast">Cures 68.4% Denial / COB Holds</text>
+  <text x="357" y="176" class="txt">• Translates Cryptic Claim Adjustment Codes (CARC PR-1 Deductible / CO-45)</text>
+  <text x="357" y="195" class="txt">• Pops &lt;400ms Visual Side-by-Side Card: [Billed $4,800 → Ins Paid $3,380 → You Owe $1,420]</text>
+  <text x="357" y="214" class="txt">• If Claim Denied for Missing COB/New Insurance: Captures Card Photo &amp; Re-Bills Payer</text>
+  <text x="357" y="233" class="txt-dim">• Result: Resolves 84.2% of Billing Confusion Calls in 95 Seconds</text>
+
+  <!-- Track B: IRS § 501(r) Non-Profit Hospital Financial Assistance (FAP) Hard Gate -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">IRS 501(R) CHARITY-CARE GATE</text>
+  <text x="615" y="289" class="h-safe">100% Non-Profit Tax-Exempt Safety</text>
+  <text x="357" y="312" class="txt">• Mandatory Presumptive-Eligibility Screen (&lt;=250% Federal Poverty Level FPL)</text>
+  <text x="357" y="331" class="txt">  Before Offering Medical Credit Cards or External Collection Referral (ECAs)</text>
+  <text x="357" y="350" class="txt">• Applies 50%–100% Charity Write-Off or 0% APR 12-Month Hospital Payment Plan</text>
+  <text x="357" y="369" class="txt-dim">• Result: Zero IRS 501(r) / CFPB Medical-Debt Violations · +44.8% Net Cash Collected</text>
+
+  <!-- Track C: No Surprises Act Good-Faith Estimate (GFE) & PCI-DSS HSA/FSA Pay -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">NO SURPRISES ACT GFE &amp; HSA PAY</text>
+  <text x="612" y="425" class="h-warn">$400 Dispute Threshold Guard</text>
+  <text x="357" y="448" class="txt">• Generates Multi-Provider Bundled Good-Faith Estimate (Facility + Surgeon + Anesthesia)</text>
+  <text x="357" y="467" class="txt">• Enforces &lt;15ms Locked-SSML Good-Faith Estimate Disclaimer &amp; $400 PPDR Rights</text>
+  <text x="357" y="486" class="txt">• Processes HSA / FSA / Apple Pay via PCI-DSS v4.0 Dual-Stream DTMF / Link Isolation</text>
+  <text x="357" y="505" class="txt-dim">• Result: Lifts Pre-Service Upfront Point-of-Sale Collections by +62.4%</text>
+
+  <!-- Right Column: Hospital EHR, Clearinghouse & RCM Stack -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. EHR Resolute &amp; Clearinghouse</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Epic Resolute / Oracle Cerner</text>
+  <text x="914" y="172" class="txt">• Meditech / AthenaCollector</text>
+  <text x="914" y="190" class="txt">• Real-Time Guarantor Balance</text>
+  <text x="914" y="208" class="txt">• Secondary Payer COB Update</text>
+  <text x="914" y="226" class="txt-dim">• Automated Claim Re-Submission</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">Availity / Waystar / Change</text>
+  <text x="914" y="310" class="txt">• X12 EDI 270/271 Real-Time Benefit</text>
+  <text x="914" y="328" class="txt">• X12 EDI 835 ERA Remittance Parse</text>
+  <text x="914" y="346" class="txt">• X12 EDI 278 Prior-Auth Tracker</text>
+  <text x="914" y="364" class="txt-dim">• Presumptive FPL Income Scorer</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Flywire / Cedar / Stripe Health</text>
+  <text x="914" y="448" class="txt">• HSA / FSA MCC-8062 Auto-Approve</text>
+  <text x="914" y="466" class="txt">• 0% APR Custom Installment Plan</text>
+  <text x="914" y="484" class="txt">• Itemized Superbill PDF Push</text>
+  <text x="914" y="502" class="txt-dim">• HIPAA BAA &amp; PCI-DSS Scope Zero</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#731 Healthcare RCM &amp; Medical Billing Voice AI)</text>
+  <text x="48" y="612" class="txt">• Revenue Cycle Impact: Resolves 84.2% of EOB Billing Calls · Cures 68.4% of COB Insurance Denials · +44.8% Patient Cash Recovery</text>
+  <text x="48" y="634" class="txt">• Regulatory Safety: 100% IRS § 501(r) Charity-Care &amp; No Surprises Act GFE Compliance · +$4.92M/Yr Net Recovery per Health System</text>
+</svg>

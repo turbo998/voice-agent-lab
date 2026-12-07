@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **730 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **731 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (730 Bilingual Guides)
+## 3. Solution Architect Selection Guides (731 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (707 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (708 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -774,3 +774,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 728. **Freight Brokerage (`McLeod / MercuryGate / DAT` Spot-Rate Negotiation, `FMCSA / Highway` Anti-Double-Brokering Gate & `ELD` Detention) & Last-Mile Parcel Delivery (`FedEx / UPS / DHL` Style Curbside Gate-Code & Exception Rescue) Selection Guide (`<65ms` `FMCSA/Highway` ANI & `ELD VIN` Lock + Zero-Ceiling-Leak Bounded Rate Solver + `10s` Curbside Branded Call & Locker Card): Eliminates Double-Brokered Cargo Theft (`0.00%`), Preserves `+$118 / Load` (`+3.8 pts`) Net Margin, Automates `94.6%` of Detention/Lumper Calls & Rescues `79.4%` of Curbside Parcel Failures Within `60s` (`+$3.64M/yr` Value)**: [EN](./freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.en.md) | [中文](./freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.md)
 729. **Wealth Management & Retail Brokerage (`Charles Schwab / Fidelity / Robinhood / Futu` Style): `401(k)-to-IRA` Rollover Concierge, `Form 1099-B` Wash-Sale (`IRC § 1091`) Explainer & `Reg T` Margin-Call Cure Selection Guide (`<15ms` `FINRA Reg BI` Zero-Advice Gate + `"Custodian FBO"` Rollover Check OCR Lock + `<70ms` 61-Day Wash-Sale Lot-Pair Card & `T-90m` Margin Cure): Lifts `401(k)` Rollover Completion from `48.2% → 84.6%` (`0.00%` `20%` IRS Tax Traps), Contains `88.4%` of Q1 `1099-B` Calls & Cuts Forced 2:00 PM Margin Sell-Outs by `-76.8%` (`+$6.48M/yr` per 1M Accounts)**: [EN](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.en.md) | [中文](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.md)
 730. **2026 Enterprise Core Voice Architecture Selection Guide (Milestone `#730`: Native Speech-to-Speech [`GPT-Realtime / Voice Live / Gemini Live / Nova Sonic`] vs. Cascaded [`STT + LLM + TTS`] vs. Shared-`CNV` Hybrid Dual-Track): Pairs `310ms` Native S2S on `75%` Open Discovery Turns With `<15ms` Shared-`CNV_Voice_ID` Locked-`SSML` Safe-Track on `25%` Statutory/Quote Turns (`>0.98` Voice Similarity, `100.0%` Verbatim Compliance), Syncs Interrupted Memory via `played_ms` `conversation.item.create` & Cuts 10-Min Call Cost from `$0.184 → $0.056/min` (`-69.6%`) via Rolling 3-Turn Audio Compaction**: [EN](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.en.md) | [中文](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-switching-selection-faq.md)
+731. **Hospital Revenue Cycle Management (`RCM`: `Epic Resolute / Oracle Cerner / Waystar`), `EDI 835 EOB` Statement Reconciliation, `IRS § 501(r)` Charity-Care Screening & `No Surprises Act` Good-Faith Estimate (`GFE`) Selection Guide (`<75ms` `EDI 835 CARC/RARC` Visual Card + In-Call Insurance Card OCR & `EDI 837` Re-Bill + `IRS § 501(r)` `<=250% FPL` Charity Gate): Resolves `84.2%` of EOB Disputes in `95s`, Cures `68.4%` of Outdated-Policy/COB Denials, Lifts Patient Self-Pay Cash Recovery by `+44.8%` (`41.2% → 59.7%`) & Guarantees `100%` `501(r)` / `GFE` Compliance (`+$4.92M/yr` per 5-Hospital System)**: [EN](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.en.md) | [中文](./healthcare-rcm-medical-billing-no-surprises-act-payment-plan-voice-concierge-selection-faq.md)
