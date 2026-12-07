@@ -21115,6 +21115,36 @@ export function evaluateMedicalDeviceCgmCpapVoice744Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceRagPhoneticGrounding745Evaluation {
+  policyCode: "VOICE-RAG-PHONETIC-GROUNDING-745-01";
+  groundedSpeakableVoiceSynthesisAuthorized: boolean;
+  unanchoredNumericHallucinationOrStalePolicyOrMonologueBlocked: boolean;
+  homophoneDisambiguationPromptAndVisualCitationCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice RAG, Phonetic Entity Resolution (IPA / Double-Metaphone Lattice + <35ms Caller-Scoped Prior), Speculative Partial-ASR Pre-Fetch & Span-Pointer Numeric Grounding Guardrail (`VOICE-RAG-PHONETIC-GROUNDING-745-01`).
+ */
+export function evaluateEnterpriseVoiceRagPhoneticGrounding745Guard(input: {
+  phoneticLatticeAndCallerScopedPriorVerified: boolean;
+  spanPointerNumericAndTemporalAuthorityVerified: boolean;
+  homophoneScoreCollisionOrUnanchoredSpanDetected: boolean;
+}): EnterpriseVoiceRagPhoneticGrounding745Evaluation {
+  return {
+    policyCode: "VOICE-RAG-PHONETIC-GROUNDING-745-01",
+    groundedSpeakableVoiceSynthesisAuthorized:
+      input.phoneticLatticeAndCallerScopedPriorVerified &&
+      input.spanPointerNumericAndTemporalAuthorityVerified &&
+      !input.homophoneScoreCollisionOrUnanchoredSpanDetected,
+    unanchoredNumericHallucinationOrStalePolicyOrMonologueBlocked:
+      !input.phoneticLatticeAndCallerScopedPriorVerified ||
+      !input.spanPointerNumericAndTemporalAuthorityVerified ||
+      input.homophoneScoreCollisionOrUnanchoredSpanDetected,
+    homophoneDisambiguationPromptAndVisualCitationCardTriggered:
+      input.homophoneScoreCollisionOrUnanchoredSpanDetected,
+  };
+}
+
 
 
 
