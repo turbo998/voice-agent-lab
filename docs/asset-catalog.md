@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **742 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **743 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（742 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（743 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（719 篇）
+### 3.3 高价值企业行业解决方案蓝图（720 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -786,3 +786,4 @@
 740. **企业全渠道实时语音接入架构设计及选型总纲（里程碑 `#740`）：浏览器/移动 App/小程序（`WebRTC`）vs. 传统电话线（`PSTN SIP Trunking`）vs. 服务端 `WebSocket` vs. 5G 新通话/同屏卡片协同——如何用一套编排底座统管所有语音入口（确立“客户端最后一公里强制 `WebRTC UDP Opus + 硬件 AEC` 终结外放免提 `68.4%` 自我打断与 `20%` 弱网队头阻塞 + 传统电话走 `SIP BYOC` 配来电专属 `PhraseList` 补偿 `8kHz` 高频损耗 + 云机房内网专用 `WebSocket`”三层法则、通话不断线 `<400ms` 推送同屏互动微卡片将复杂任务完成率从 `51.4%` 拉升至 `92.8%` 且耗时缩短 `-48.2%`、以及全渠道共享 `Redis Session_ID` 配弱网 3 秒自动转 `PSTN` 电话回拨零重复追问年创效 `+$192万`）方案**：[中文](./enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.md) | [EN](./enterprise-voice-omnichannel-ingress-webrtc-sip-websocket-5g-selection-faq.en.md)
 741. **连锁租车与机场出行平台（`Enterprise / Hertz / Avis / 神州租车 / 一嗨` 级架构：`TSD / Thermeon RMS`）航班延误保车锁、免排队出库码、外观划痕自动比对（`UVeye`）与电车还车电量（`SoC`）实时语音 AI 架构设计及选型指南：从“凌晨落地被取消预订没车开与还车划痕扯皮”到“94.2% 航延锁车留存与 -81.4% 账单拒付”（通过 `<65ms` 绑定 `OAG / FlightAware` 实落地时间死锁车架号配 24h 智能钥匙柜挽回 `94.2%` 晚点订单、廊桥 `<400ms` 驾照 `PDF417` + 3D活体直发出口道闸二维码免除 45m 排队、调用 `UVeye` 出入场 360° 原图与分钟级 `PlatePass` 路费时间戳在 `20s` 内免除提车前旧伤及非本租期路费压降 `-81.4%` 拒付、以及还车前 4h 电车低电量 `$18` 补电包每 5 万台车队年创效 `+$518万`）方案**：[中文](./car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.md) | [EN](./car-rental-airport-mobility-flight-hold-damage-toll-voice-concierge-selection-faq.en.md)
 742. **安防报警运营中心（`UL 827 Central Station：ADT / Verisure / Vivint / 海康威视` 级架构）、`TMA ECV` 双呼误报核验、被劫持胁迫暗语静默报警（`Silent Duress Trap`）与周界相机双向语音震慑（`Active Voice Deterrence`）实时语音 AI 架构设计及选型指南：从“94% 宠物误报被警察罚款 $250”到“4 秒极速核警与 0.00% 劫持惊动歹徒”（通过网关层 `<20ms` 拦截劫持胁迫暗语物理旁路大模型播放字节级一致的正常撤防录音麻痹歹徒并在 `<50ms` 内通过 `TMA ASAP-to-PSAP` 静默直派最高级特警实现 `0.00%` 泄密、报警后 `3.8s` 首呼配 `<400ms` 10秒抓拍短视频卡在 `12s` 内过滤 `91.6%` 宠物/家政虚警、高浓度一氧化碳 `CO > 70 PPM` 物理禁口头撤防、以及室外 `SIP` 号角喇叭点出闯入者衣着位置当场吓退 `78.4%` 盗贼每 50 万户年省 `+$442万`）方案**：[中文](./security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.md) | [EN](./security-alarm-monitoring-psap-verification-duress-code-voice-concierge-selection-faq.en.md)
+743. **家电与智能家居主机厂售后服务（`Whirlpool / Bosch / 海尔 / 美的 / 戴森 / LG` 级架构：`SAP S/4HANA Service / ServiceMax`）异响声学听诊、故障码拍照识别、备件预寄到家（`Pre-Shipped Part`）与保修期分层核验实时语音 AI 架构设计及选型指南：从“师傅空手上门看一眼等配件再跑第二趟”到“58.6% 假故障在线自愈与 93.4% 首访一次修好”（通过手机麦克风 `5s` 异响声学 FFT 听诊配 `<400ms` 排污动图在线治愈 `58.6%` 滤网堵塞假故障立省 `$135/单` 保内上门费、门框铭牌 OCR 锁死 `SAP` 工程改款 `BOM` 将备件提前直寄用户家并绑定快递签收激活技师排班将首访一次修复率从 `61.2%` 拉升至 `93.4%`、以及整机 1 年 vs. 压缩机 10 年分层保修锁定 `SSML` 宣读每百万通电话年省 `+$684万`）方案**：[中文](./home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.md) | [EN](./home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.en.md)

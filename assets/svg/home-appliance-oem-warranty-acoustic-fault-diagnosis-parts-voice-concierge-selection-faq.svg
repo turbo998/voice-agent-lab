@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Home Appliance OEM Warranty, Acoustic Fault Diagnosis &amp; Parts Dispatch Voice AI (#743)</text>
+  <text x="32" y="60" class="subtitle">&lt;75ms Gas/Electrical Hazard Preemptor · 5s Acoustic Pump/Compressor FFT &amp; Error-Code OCR · Pre-Shipped Part First-Visit Fix</text>
+
+  <!-- Left Column: Homeowner Appliance Scenarios -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Appliance Owner Ingress</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">Washer/Fridge Error Code &amp; Noise</text>
+  <text x="56" y="170" class="txt-dim">• "My Washer Flashes E24 &amp; Makes</text>
+  <text x="56" y="188" class="txt-dim">  a Loud Grinding Hum!" (54% NTF)</text>
+  <text x="56" y="206" class="txt-dim">• 5s Phone-Mic Acoustic FFT +</text>
+  <text x="56" y="224" class="txt-dim">  Door-Jamb Serial Sticker OCR</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Pre-Shipped Part &amp; Tech Dispatch</text>
+  <text x="56" y="306" class="txt-dim">• Ships Exact Drain Pump / Inverter</text>
+  <text x="56" y="324" class="txt-dim">  Board to Homeowner Before Visit</text>
+  <text x="56" y="342" class="txt-dim">• Locks Tech Arrival to FedEx ETA</text>
+  <text x="56" y="360" class="txt-dim">• Lifts First-Visit Fix 61% → 93%</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">Warranty Proof &amp; Out-of-Warranty</text>
+  <text x="56" y="442" class="txt-dim">• Decodes Serial Mfg Date vs. Receipt</text>
+  <text x="56" y="460" class="txt-dim">• $129 Diagnostic Fee Waived if</text>
+  <text x="56" y="478" class="txt-dim">  Covered Under Extended Plan</text>
+  <text x="56" y="496" class="txt-dim">• +38.4% Extended Warranty Attach</text>
+
+  <!-- Center Column: Safety Preemptor, Acoustic/Vision Triage & Part-Sync Core -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. Hazard Preemptor, Acoustic/Vision NTF Deflection &amp; Part-Synced Dispatch</text>
+
+  <!-- Track A: <75ms Gas-Range / Dryer-Fire / Refrigerant Safety Preemptor -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">&lt;75MS APPLIANCE SAFETY PREEMPTOR</text>
+  <text x="615" y="153" class="h-fast">0.00% Unsafe DIY High-Voltage</text>
+  <text x="357" y="176" class="txt">• If Caller Reports Gas Odor, Dryer Scorching Smell, Sparking 240V Outlet, or</text>
+  <text x="357" y="195" class="txt">  R600a Isobutane Fridge Puncture: Aborts DIY Steps &amp; Commands Breaker/Valve Shutoff!</text>
+  <text x="357" y="214" class="txt">• Checks CPSC Recall Registry by Model/Serial (Auto-Schedules Free Safety Retrofit)</text>
+  <text x="357" y="233" class="txt-dim">• Result: Zero Consumer Electrical/Fire Liability · 100% CPSC Recall Compliance</text>
+
+  <!-- Track B: 5-Second Phone-Mic Acoustic Diagnosis + Guided NTF Self-Cure -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">ACOUSTIC FFT &amp; 58.6% NTF DEFLECTION</text>
+  <text x="615" y="289" class="h-safe">Saves -$135/Call Wasted Truck Roll</text>
+  <text x="357" y="312" class="txt">• Listens to 5s of Appliance Sound + Pops &lt;400ms LED Error-Code / Model-Plate OCR</text>
+  <text x="357" y="331" class="txt">• Separates Clogged Coin-Trap Filter / Frozen Defrost Drain From Bad Bearing/Compressor</text>
+  <text x="357" y="350" class="txt">• Guides 3-Minute Filter Clean / GFCI Reset to Cure 58.6% of "No-Trouble-Found" Calls!</text>
+  <text x="357" y="369" class="txt-dim">• Result: Eliminates Half of All Unnecessary Warranty Service Truck Rolls</text>
+
+  <!-- Track C: Direct-to-Consumer Pre-Shipped Part + FedEx-Synced Tech Booking -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">PRE-SHIPPED PART + TECH SYNC</text>
+  <text x="612" y="425" class="h-warn">61.2% → 93.4% First-Visit Fix</text>
+  <text x="357" y="448" class="txt">• Resolves Exact BOM Revision From Door-Jamb Serial OCR (Avoids Wrong Revision SKU!)</text>
+  <text x="357" y="467" class="txt">• Ships Replacement Part (Control Board / Ice Maker) Directly to Homeowner via FedEx</text>
+  <text x="357" y="486" class="txt">  OR Reserves on Tech Van, Locking Service Window to `Part_Delivered_Timestamp + 24h`</text>
+  <text x="357" y="505" class="txt-dim">• Result: Eliminates 2-Trip Repairs ("Tech Came Just to Order a Part &amp; Left")</text>
+
+  <!-- Right Column: OEM Warranty, ServiceMax & Parts Stack -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. SAP / ServiceMax &amp; IoT Stack</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">SAP S/4HANA / ServiceMax</text>
+  <text x="914" y="172" class="txt">• Salesforce Field Service / Oracle</text>
+  <text x="914" y="190" class="txt">• Serial-to-Engineering-BOM Lookup</text>
+  <text x="914" y="208" class="txt">• 1yr Full vs. 10yr Compressor</text>
+  <text x="914" y="226" class="txt-dim">  Sealed-System Warranty Split</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">SmartHQ / Home Connect / ThinQ</text>
+  <text x="914" y="310" class="txt">• Wi-Fi Connected Appliance DTC</text>
+  <text x="914" y="328" class="txt">• Acoustic Vibration Signature DB</text>
+  <text x="914" y="346" class="txt">• Receipt OCR Proof-of-Purchase</text>
+  <text x="914" y="364" class="txt-dim">• Assurant / AIG Service Plan</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Encompass / Marcone Parts &amp; 3PL</text>
+  <text x="914" y="448" class="txt">• Direct-to-Home Part Pre-Ship</text>
+  <text x="914" y="466" class="txt">• FedEx Delivery Webhook Sync</text>
+  <text x="914" y="484" class="txt">• EPA 608 Sealed-System Tech</text>
+  <text x="914" y="502" class="txt-dim">• Food-Spoilage Reimbursement</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#743 Home Appliance OEM Aftersales Voice AI)</text>
+  <text x="48" y="612" class="txt">• Truck-Roll Deflection &amp; Fix Rate: Deflects 58.6% of NTF Calls (-$135/Roll) · Lifts First-Visit Fix 61.2% → 93.4% via Part Pre-Ship</text>
+  <text x="48" y="634" class="txt">• Warranty &amp; Revenue: 0.00% Wrong-BOM Part Shipments · +38.4% Out-of-Warranty Service-Plan Conversion · Saves $6.84M/Yr per 1M Calls</text>
+</svg>

@@ -21055,6 +21055,36 @@ export function evaluateSecurityAlarmMonitoringVoice742Guard(input: {
   };
 }
 
+export interface HomeApplianceOemWarrantyVoice743Evaluation {
+  policyCode: "APPLIANCE-OEM-WARRANTY-ACOUSTIC-743-01";
+  ntfSelfCureOrPartSyncedTechDispatchAuthorized: boolean;
+  unsafeGasR600aDiyOrUnverifiedBomPartOrBlindTwoTripRollBlocked: boolean;
+  acoustic5sFftTriageAndFedexPartPreShipTriggered: boolean;
+}
+
+/**
+ * Deterministic Home Appliance & Smart Home OEM Aftersales (SAP S/4HANA Service / ServiceMax, <75ms Gas/240V/R600a Refrigerant Hazard Preemptor, 5s Phone-Mic Acoustic FFT + Door-Jamb Serial Engineering-BOM OCR & FedEx-Synced Pre-Shipped Part Dispatch) Voice Guardrail (`APPLIANCE-OEM-WARRANTY-ACOUSTIC-743-01`).
+ */
+export function evaluateHomeApplianceOemWarrantyVoice743Guard(input: {
+  zeroGasElectricalR600aHazardAndCpscRecallChecked: boolean;
+  serialEngineeringBomOcrAndFedexPartDeliverySyncVerified: boolean;
+  pumpCoinTrapNoiseOrBoardPartReplacementRequiredDetected: boolean;
+}): HomeApplianceOemWarrantyVoice743Evaluation {
+  return {
+    policyCode: "APPLIANCE-OEM-WARRANTY-ACOUSTIC-743-01",
+    ntfSelfCureOrPartSyncedTechDispatchAuthorized:
+      input.zeroGasElectricalR600aHazardAndCpscRecallChecked &&
+      input.serialEngineeringBomOcrAndFedexPartDeliverySyncVerified &&
+      !input.pumpCoinTrapNoiseOrBoardPartReplacementRequiredDetected,
+    unsafeGasR600aDiyOrUnverifiedBomPartOrBlindTwoTripRollBlocked:
+      !input.zeroGasElectricalR600aHazardAndCpscRecallChecked ||
+      !input.serialEngineeringBomOcrAndFedexPartDeliverySyncVerified ||
+      input.pumpCoinTrapNoiseOrBoardPartReplacementRequiredDetected,
+    acoustic5sFftTriageAndFedexPartPreShipTriggered:
+      input.pumpCoinTrapNoiseOrBoardPartReplacementRequiredDetected,
+  };
+}
+
 
 
 
