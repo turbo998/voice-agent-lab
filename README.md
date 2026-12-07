@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 745 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 745 篇选型指南](#-二745-篇企业级语音架构选型指南中英双语) |
+| **🧭 746 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 746 篇选型指南](#-二746-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、745 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、746 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（722 篇）
+### 3.3 高价值企业行业解决方案蓝图（723 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -819,6 +819,7 @@ flowchart LR
 743. **家电与智能家居主机厂售后服务（`Whirlpool / Bosch / 海尔 / 美的 / 戴森 / LG` 级架构：`SAP S/4HANA Service / ServiceMax`）异响声学听诊、故障码拍照识别、备件预寄到家（`Pre-Shipped Part`）与保修期分层核验实时语音 AI 架构设计及选型指南：从“师傅空手上门看一眼等配件再跑第二趟”到“58.6% 假故障在线自愈与 93.4% 首访一次修好”（通过手机麦克风 `5s` 异响声学 FFT 听诊配 `<400ms` 排污动图在线治愈 `58.6%` 滤网堵塞假故障立省 `$135/单` 保内上门费、门框铭牌 OCR 锁死 `SAP` 工程改款 `BOM` 将备件提前直寄用户家并绑定快递签收激活技师排班将首访一次修复率从 `61.2%` 拉升至 `93.4%`、以及整机 1 年 vs. 压缩机 10 年分层保修锁定 `SSML` 宣读每百万通电话年省 `+$684万`）方案**：[中文](./docs/home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.md) | [EN](./docs/home-appliance-oem-warranty-acoustic-fault-diagnosis-parts-voice-concierge-selection-faq.en.md)
 744. **家用慢病医疗器械与 `DME` 患者全天候支持（`Dexcom / Abbott Libre / Medtronic / Insulet Omnipod / ResMed` 级架构：`Veeva Vault QMS / Salesforce Health Cloud`）实时语音 AI 架构设计及选型指南：从“凌晨 3 点动态血糖仪断连排队 38 分钟与乱撕 $95 传感器”到“0.00% 违规算胰岛素剂量、64.2% 断连在线救回与 84 秒免责补寄”（通过 `<45ms` 重度低血糖 `<54 mg/dL` 与 `DKA` 急救抢占直转 24/7 临床护士、`ISO 14971` 物理封禁 `0.00%` 胰岛素追加剂量口算、`<400ms` 手机蓝牙常驻权限卡在 90 秒内救回 `64.2%` `Signal Loss` 假坏探头免于拔除、`FDA 21 CFR Part 803` 不良事件 `100%` 自动建档及 `CPAP` 90 天医保依从性护航每百万通来电年省 `+$912万`）方案**：[中文](./docs/medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.md) | [EN](./docs/medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.en.md)
 745. **企业实时语音知识检索（`Voice RAG`）、音素级模糊实体对齐（`Phonetic Entity Resolution`）与零幻觉溯源（`Citation Grounding`）架构设计及选型指南：从“把型号 WPW10348269 听成 WBW 查不到、背诵 300 字长段落与胡编违约金”到“98.7% 抗噪实体召回、62ms 预检索与 0.00% 数字幻觉”（通过 `ASR N-Best` 音素格 `IPA/Double-Metaphone` + 精确 `BM25` + `<35ms` 来电者名下设备先验将 `8kHz PSTN` 型号召回率从 `68.2%` 拉升至 `98.7%`、话语 `60%` 处 `Partial-ASR` 投机预检索将 `62ms` 搜索延迟完全隐藏、以及 `Span-Pointer` 数字强校验配 `<=28 词` 口语微合成每百万通来电年省 `+$495万`）方案**：[中文](./docs/enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.md) | [EN](./docs/enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.en.md)
+746. **户用光伏（`Solar PV`）、家庭储能电池（`Powerwall / Enphase / SolarEdge / 华为户用储能` 级架构）与虚拟电厂（`VPP`）实时语音 AI 架构设计及选型指南：从“装完光伏电费还交 $280 怒打客服、台风天电池被虚拟电厂放空与 $165 假断网派工”到“66.4% 零上门自愈、94.6% VPP 保活与 0.00% 直流电弧复燃”（通过 `<55ms` 拦截 `AFCI` 直流电弧故障自动下发 `NEC 690.12` 屋顶 `<30V` 快速关断并 `100%` 封禁业主手动合闸、蜂窝心跳核验配 `<400ms` 蓝牙配网卡片免上门救回 `66.4%` `$165` 离线派工、`NEM 3.0 / TOU` 晚高峰削峰模式一键切换及雷暴/医疗户 `100% SoC` 满电锁配 18 秒单次 `VPP` 豁免每 50 万户电站年省 `+$568万`）方案**：[中文](./docs/solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.md) | [EN](./docs/solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.en.md)
 
 ---
 

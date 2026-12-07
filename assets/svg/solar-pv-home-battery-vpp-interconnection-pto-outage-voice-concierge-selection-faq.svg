@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad746" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad746" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad746" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad746" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad746)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad746)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Solar PV, Home Battery Storage (BESS) &amp; Virtual Power Plant (VPP) Voice AI Architecture</text>
+  <text x="48" y="75" fill="#FEF3C7" font-size="13">&lt;55ms NEC 690.12 AFCI Arc-Fault Preemptor · NWS Storm-Watch 100% SoC Lock · Utility PTO Tracker · NEM 3.0 / TOU Optimizer</text>
+  <rect x="968" y="34" width="186" height="44" rx="8" fill="#0F172A" fill-opacity="0.6" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1061" y="53" fill="#FBBF24" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1061" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">SOLAR-BATTERY-VPP-NEC690-746-01</text>
+
+  <!-- Column 1: Homeowner & Inverter Telemetry Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Homeowner &amp; DER Telemetry Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCD34D" font-size="13" font-weight="700">Inverter &amp; Battery Gateway Stream</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• SunSpec Modbus / IEEE 2030.5 telemetry</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Live PV kW, Battery SoC %, Grid Island status</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">Utility PTO &amp; NEM 3.0 Billing Query</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• "Why is my electric bill still $280 after install?"</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Municipal permit, bi-directional meter &amp; PTO stage</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="380" fill="#6EE7B7" font-size="13" font-weight="700">VPP Dispatch &amp; Storm Outage Calls</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Peak grid export event vs. thunderstorm panic</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Medical baseline (CPAP/O2) 100% reserve lock</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="476" fill="#D8B4FE" font-size="13" font-weight="700">&lt;400ms Visual Energy &amp; Wi-Fi Card</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Gateway Wi-Fi BLE re-pair without truck roll</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• NEM 3.0 Peak (4–9 PM) battery discharge chart</text>
+
+  <!-- Column 2: Deterministic Electrical Safety & VPP Orchestration -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Electrical Safety, VPP &amp; Tariff State Machine</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad746)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;55ms NEC 690.12 AFCI / Thermal Runaway Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Detects DC Arc-Fault (AFCI), isolation fault, burning smell, or BESS</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">  cell temp &gt; 60°C → remote Rapid Shutdown (&lt;30V in 30s)</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• HARD BLOCK: Zero DIY 600V DC breaker reset on arc/ground faults</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Storm-Watch / PSPS &amp; Medical Reserve Floor</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Cross-checks NWS severe weather, utility PSPS &amp; Medical Baseline</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Auto-suspends VPP grid export &amp; pre-charges battery to 100% SoC</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Enforces &gt;=20% hard backup reserve floor during normal VPP dispatch</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Wi-Fi Telemetry Loss vs. True Inverter Fault</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Verifies cellular sub-GHz heartbeat: panels still generating 99% of time</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Pushes &lt;400ms BLE Wi-Fi credential update card to homeowner phone</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Deflects 66.4% of $165 "system offline" truck rolls in 75 seconds</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad746)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Pre-PTO Zero-Export &amp; NEM 3.0 TOU Mode Fix</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Explains exact utility PTO queue date + verhindert pre-PTO backfeed fees</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Switches BESS from Backup-Only to Self-Powered TOU Peak Shaving</text>
+
+  <!-- Column 3: Utility & DERMS Backends -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. DERMS, Utility PTO &amp; Field Ops</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">IEEE 2030.5 / OpenADR 2.0b DERMS</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Fleet VPP dispatch &amp; single-event opt-out</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Retains 94.6% of homeowners in annual VPP</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Utility Interconnection &amp; Tariff Engine</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• PG&amp;E / SCE / Oncor / ConEd PTO status API</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Genability / Arcadia live TOU tariff sync</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Salesforce Field Service / ServiceTitan</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Pre-stages RMA microinverter / gateway SKU</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Dispatches NABCEP-certified PV crew</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">24/7 NOC &amp; Fire-Safety Escalation</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Instant telemetry packet to Fleet NOC</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Verbatim SSML safety &amp; SREC/VPP terms</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#34D399" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FINOPS IMPACT (PER 500,000 SOLAR + HOME BATTERY HOUSEHOLDS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">66.4% Truck-Roll Deflection</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Wi-Fi re-pair &amp; TOU mode fix without site visit</text>
+
+  <text x="340" y="624" fill="#34D399" font-size="18" font-weight="700">94.6% VPP Fleet Retention</text>
+  <text x="340" y="644" fill="#94A3B8" font-size="11">Single-event storm skip saves annual VPP MWs</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">0.00% Arc-Fault Re-Close</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;55ms NEC 690.12 rapid shutdown &amp; DIY block</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$5.68M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Avoided $165 rolls + retained VPP grid revenue</text>
+</svg>

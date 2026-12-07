@@ -21145,6 +21145,36 @@ export function evaluateEnterpriseVoiceRagPhoneticGrounding745Guard(input: {
   };
 }
 
+export interface SolarBatteryVppHomeownerVoice746Evaluation {
+  policyCode: "SOLAR-BATTERY-VPP-NEC690-746-01";
+  bleWifiSelfCureOrTouModeSwitchOrSingleEventSkipAuthorized: boolean;
+  unsafeAfciBreakerResetOrPrePtoBackfeedOrStormBatteryDrainBlocked: boolean;
+  nec690RapidShutdownAndNabcepDispatchOrStorm100SoCLockTriggered: boolean;
+}
+
+/**
+ * Deterministic Solar PV, Home Battery Storage (BESS) & Virtual Power Plant (VPP) Homeowner Operations (<55ms NEC 690.12 AFCI Arc-Fault Rapid Shutdown Preemptor, NWS Storm-Watch / Medical Baseline 100% SoC Lock, Pre-PTO Zero-Export & BLE Wi-Fi Self-Cure) Voice Guardrail (`SOLAR-BATTERY-VPP-NEC690-746-01`).
+ */
+export function evaluateSolarBatteryVppHomeownerVoice746Guard(input: {
+  zeroAfciArcFaultResetAndRapidShutdownVerified: boolean;
+  stormWatchMedicalSoCFloorAndPtoZeroExportVerified: boolean;
+  afciGroundFaultOrActiveStormWatchMedicalAlertDetected: boolean;
+}): SolarBatteryVppHomeownerVoice746Evaluation {
+  return {
+    policyCode: "SOLAR-BATTERY-VPP-NEC690-746-01",
+    bleWifiSelfCureOrTouModeSwitchOrSingleEventSkipAuthorized:
+      input.zeroAfciArcFaultResetAndRapidShutdownVerified &&
+      input.stormWatchMedicalSoCFloorAndPtoZeroExportVerified &&
+      !input.afciGroundFaultOrActiveStormWatchMedicalAlertDetected,
+    unsafeAfciBreakerResetOrPrePtoBackfeedOrStormBatteryDrainBlocked:
+      !input.zeroAfciArcFaultResetAndRapidShutdownVerified ||
+      !input.stormWatchMedicalSoCFloorAndPtoZeroExportVerified ||
+      input.afciGroundFaultOrActiveStormWatchMedicalAlertDetected,
+    nec690RapidShutdownAndNabcepDispatchOrStorm100SoCLockTriggered:
+      input.afciGroundFaultOrActiveStormWatchMedicalAlertDetected,
+  };
+}
+
 
 
 
