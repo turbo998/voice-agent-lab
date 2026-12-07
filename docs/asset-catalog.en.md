@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **751 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **752 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (751 Bilingual Guides)
+## 3. Solution Architect Selection Guides (752 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (728 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (729 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -795,3 +795,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 749. **Childcare, Early Learning Centers & K-12 School District Attendance, Custody Pickup Firewall & Campus Health (`Bright Horizons / KinderCare / Procare / PowerSchool` Style) Selection Guide (`<25ms` Court Restraining-Order Firewall + `0.00%` Verbal Pickup Override + 24-Hour Med-Free Fever Lock + 6-Min State Licensing Ratio Substitute Dispatch): Guarantees `0.00%` Custody/`FERPA` Breaches, Reconciles Morning Unexcused Absences in `11m`, Prevents `99.4%` of Ratio-Shortage Classroom Closures & Saves `$4.86M/yr` per 500 Schools**: [EN](./childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.en.md) | [中文](./childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.md)
 750. **2026 Enterprise Speech Synthesis (`TTS`), Brand Voice Cloning (`Custom Neural Voice`) & Real-Time Interactive Avatar Selection Guide (`Azure AI Speech CNV + Avatar` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Aura-2 / Cartesia Sonic-2` vs. Self-Hosted `CosyVoice 2 / Fish Speech 1.5` + `W3C PLS .pls` `IPA` Lexicon + `60fps Viseme / ARKit` Sync + `C2PA` Watermark): Achieves `65–95ms` Streaming `TTFA`, `99.94%` Brand/SKU Pronunciation Accuracy, `<18ms` Avatar Lip-Sync Skew & `85%` Lower Mobile Avatar GPU TCO (`+$6.79M/yr` per 60M Mins)**: [EN](./enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.en.md) | [中文](./enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.md)
 751. **Veterinary Hospital Networks, 24/7 Pet Emergency ER & Toxicology Triage (`Mars Veterinary Health: Banfield / VCA / BluePearl / IDEXX Neo / ezyVet` Style) Selection Guide (`<35ms` `GDV` Bloat / Blocked-Tomcat / Lily Preemptor + `0.00%` Feline/Brachycephalic Home `H2O2` Emesis Lock + `PIMS` `mg/kg` Toxin Solver + `VCPR` Lab Gate + 5s `Trupanion` Direct-Pay): Captures `100%` of Disguised `STAT-Red` Emergencies, Converts `94.8%` of Overdue Bloodwork Checks & Generates `$5.92M/yr` Net Value per 250 Clinics**: [EN](./veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.en.md) | [中文](./veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.md)
+752. **AI Sales Roleplay Coaching (`MEDDPICC`), Mock-Interview & Language Sparring (`Gong / Mindtickle / Second Nature / Hyperbound` Style: `Salesforce & Workday LMS`) Selection Guide (Adversarial Buyer Persona Anti-Sycophancy FSM + `>45s` Monologue CFO Interruption + Span-Locked `MEDDPICC / STAR` Rubric `<1.1 pt` Variance + `EEOC / EU AI Act Annex III` Zero-Accent-Bias Firewall): Cuts New-Hire Quota Ramp by `42%` (`5.8 → 3.4 mos`), Lifts Pre-Call Deal-Twin Win Rate by `+24.5%` & Generates `$7.45M/yr` Net Value per 1,000 Reps**: [EN](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md) | [中文](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md)

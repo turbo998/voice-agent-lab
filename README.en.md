@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 751 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 751 Guides](#-2-751-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 752 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 752 Guides](#-2-752-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 751 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 752 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (728 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (729 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -825,6 +825,7 @@ flowchart LR
 749. **Childcare, Early Learning Centers & K-12 School District Attendance, Custody Pickup Firewall & Campus Health (`Bright Horizons / KinderCare / Procare / PowerSchool` Style) Selection Guide (`<25ms` Court Restraining-Order Firewall + `0.00%` Verbal Pickup Override + 24-Hour Med-Free Fever Lock + 6-Min State Licensing Ratio Substitute Dispatch): Guarantees `0.00%` Custody/`FERPA` Breaches, Reconciles Morning Unexcused Absences in `11m`, Prevents `99.4%` of Ratio-Shortage Classroom Closures & Saves `$4.86M/yr` per 500 Schools**: [EN](./docs/childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.en.md) | [中文](./docs/childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.md)
 750. **2026 Enterprise Speech Synthesis (`TTS`), Brand Voice Cloning (`Custom Neural Voice`) & Real-Time Interactive Avatar Selection Guide (`Azure AI Speech CNV + Avatar` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Aura-2 / Cartesia Sonic-2` vs. Self-Hosted `CosyVoice 2 / Fish Speech 1.5` + `W3C PLS .pls` `IPA` Lexicon + `60fps Viseme / ARKit` Sync + `C2PA` Watermark): Achieves `65–95ms` Streaming `TTFA`, `99.94%` Brand/SKU Pronunciation Accuracy, `<18ms` Avatar Lip-Sync Skew & `85%` Lower Mobile Avatar GPU TCO (`+$6.79M/yr` per 60M Mins)**: [EN](./docs/enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.en.md) | [中文](./docs/enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.md)
 751. **Veterinary Hospital Networks, 24/7 Pet Emergency ER & Toxicology Triage (`Mars Veterinary Health: Banfield / VCA / BluePearl / IDEXX Neo / ezyVet` Style) Selection Guide (`<35ms` `GDV` Bloat / Blocked-Tomcat / Lily Preemptor + `0.00%` Feline/Brachycephalic Home `H2O2` Emesis Lock + `PIMS` `mg/kg` Toxin Solver + `VCPR` Lab Gate + 5s `Trupanion` Direct-Pay): Captures `100%` of Disguised `STAT-Red` Emergencies, Converts `94.8%` of Overdue Bloodwork Checks & Generates `$5.92M/yr` Net Value per 250 Clinics**: [EN](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.en.md) | [中文](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.md)
+752. **AI Sales Roleplay Coaching (`MEDDPICC`), Mock-Interview & Language Sparring (`Gong / Mindtickle / Second Nature / Hyperbound` Style: `Salesforce & Workday LMS`) Selection Guide (Adversarial Buyer Persona Anti-Sycophancy FSM + `>45s` Monologue CFO Interruption + Span-Locked `MEDDPICC / STAR` Rubric `<1.1 pt` Variance + `EEOC / EU AI Act Annex III` Zero-Accent-Bias Firewall): Cuts New-Hire Quota Ramp by `42%` (`5.8 → 3.4 mos`), Lifts Pre-Call Deal-Twin Win Rate by `+24.5%` & Generates `$7.45M/yr` Net Value per 1,000 Reps**: [EN](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md) | [中文](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md)
 
 ---
 

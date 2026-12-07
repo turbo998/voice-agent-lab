@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 751 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 751 篇选型指南](#-二751-篇企业级语音架构选型指南中英双语) |
+| **🧭 752 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 752 篇选型指南](#-二752-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、751 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、752 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（728 篇）
+### 3.3 高价值企业行业解决方案蓝图（729 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -825,6 +825,7 @@ flowchart LR
 749. **连锁托育早教中心与 K-12 学校考勤、抚养权防冒领接送与校园健康（`Bright Horizons / KinderCare / Procare / PowerSchool` 级架构）实时语音 AI 架构设计及选型指南：从“电话口头改接送人被非监护方带走风险与早高峰 2.5 小时人工核假”到“0.00% 抚养权泄密、11 分钟全校缺勤闭环与 6 分钟师幼比替补”（通过 `<25ms` 法院人身限制令拦截实现 `0.00%` `FERPA` 在校状态披露与 `0.00%` 口头越权添加接送人、发烧呕吐 24 小时无药观察期晨检门禁锁、结合校车 `RFID` 去重的 11 分钟全校缺勤安全核实及清晨 6 分钟持证替补教师自动调度每 500 所园校年增效 `+$486万`）方案**：[中文](./docs/childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.md) | [EN](./docs/childcare-early-learning-k12-attendance-custody-pickup-epipen-voice-concierge-selection-faq.en.md)
 750. **2026 企业级语音合成（`TTS`）、品牌音色克隆（`Custom Neural Voice`）与实时交互数字人（`Real-Time Avatar`）横向选型指南（`Azure AI Speech CNV + Avatar` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Aura-2 / Cartesia Sonic-2` vs. 开源自建 `CosyVoice 2 / Fish Speech 1.5`）：从“双轨切换男女变声、多音字药名读错与数字人嘴型慢半拍”到“65–95ms 极速首包、99.94% 音标准确率与 <18ms 视素同步省 88% GPU 成本”（通过 `Azure Shared CNV` 实现原生 `S2S` 与 `SSML` 切换 `0.00 dB` 音色跳变、`W3C PLS (.pls)` 国际音标词典锁死品牌多音字与型号读音、流式 `60fps Viseme/ARKit` 客户端渲染将数字人单分钟成本从 `$0.12` 压至 `$0.018` 及 `C2PA` 声学暗水印每 6,000 万分钟年省 `+$679万`）方案**：[中文](./docs/enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.md) | [EN](./docs/enterprise-voice-tts-custom-neural-voice-avatar-elevenlabs-azure-deepgram-cosyvoice-selection-faq.en.md)
 751. **连锁宠物医院、24 小时动物急诊中心与毒物抢救分诊（`Mars Veterinary Health：Banfield / VCA / BluePearl / 新瑞鹏 / 瑞派` 级架构：`IDEXX Neo / ezyVet / Covetrus`）实时语音 AI 架构设计及选型指南：从“胃扭转/公猫闭尿被排去三天后普通门诊与双氧水乱催吐”到“<35ms 急危重症抢占、mg/kg 毒量精算与 0.00% 违规催吐”（通过 `<35ms` 锁定大型犬干呕胃扭转 `GDV`、公猫蹲砂盆尿闭与猫舔百合花自动预留最近 24/7 急诊抢救台、物理封禁 `0.00%` 猫科与法斗短头犬家庭双氧水催吐、拉取 `PIMS` 精确 `kg` 体重配包装 OCR 精算 `mg/kg` 毒量及 `VCPR` 半年肝肾生化血检一键转化每 250 家宠物医院年增效 `+$592万`）方案**：[中文](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.md) | [EN](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.en.md)
+752. **AI 金牌销售对练（`MEDDPICC Sales Roleplay`）、模拟面试与商务语言陪练（`Gong / Mindtickle / Second Nature / Hyperbound / 飞书妙记+对练` 级架构）实时语音 AI 架构设计及选型指南：从“大模型当老好人随便夸两句就通关与打分摇摆 ±18 分”到“刁钻 CFO 对抗状态机、<1.1 分证据锚定评分与新销售开单提速 42%”（通过受控对抗买方状态机 `Adversarial Persona FSM` 消除大模型讨好型放水并在独白 `>45s` 时 `<310ms` 逼真打断、`Span-Pointer` 原文切片锚定将 `MEDDPICC / STAR` 复测评分方差压至 `<1.1 分`、`EEOC / EU AI Act Annex III` 零口音歧视防火墙及 `Salesforce` 商机考前 8 分钟数字孪生热身每千名销售年增效 `+$745万`）方案**：[中文](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md) | [EN](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md)
 
 ---
 

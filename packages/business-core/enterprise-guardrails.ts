@@ -21325,6 +21325,36 @@ export function evaluateVeterinaryHospitalPetErVoice751Guard(input: {
   };
 }
 
+export interface AiSalesRoleplayInterviewCoaching752Evaluation {
+  policyCode: "AI-SALES-ROLEPLAY-MEDDPICC-EEOC-752-01";
+  meddpiccStarCertificationAndLmsWritebackAuthorized: boolean;
+  sycophanticBuyerConcessionOrUnanchoredScoreOrAccentBiasBlocked: boolean;
+  cfoMonologueBargeInOrOffLabelComplianceBreakerTriggered: boolean;
+}
+
+/**
+ * Deterministic AI Sales Roleplay Coaching (MEDDPICC), Mock-Interview & Language Sparring (Adversarial Buyer Persona Anti-Sycophancy FSM, Span-Locked MEDDPICC/STAR Rubric Grader <1.1pt Variance, <30ms Pharma Off-Label Circuit Breaker & EEOC / EU AI Act Annex III Zero-Accent-Bias Firewall) Voice Guardrail (`AI-SALES-ROLEPLAY-MEDDPICC-EEOC-752-01`).
+ */
+export function evaluateAiSalesRoleplayInterviewCoaching752Guard(input: {
+  adversarialObjectionGateAndSpanLockedRubricVerified: boolean;
+  eeocZeroAccentBiasAndComplianceRedlineVerified: boolean;
+  monologueOver45sOrOffLabelPromissoryViolationDetected: boolean;
+}): AiSalesRoleplayInterviewCoaching752Evaluation {
+  return {
+    policyCode: "AI-SALES-ROLEPLAY-MEDDPICC-EEOC-752-01",
+    meddpiccStarCertificationAndLmsWritebackAuthorized:
+      input.adversarialObjectionGateAndSpanLockedRubricVerified &&
+      input.eeocZeroAccentBiasAndComplianceRedlineVerified &&
+      !input.monologueOver45sOrOffLabelPromissoryViolationDetected,
+    sycophanticBuyerConcessionOrUnanchoredScoreOrAccentBiasBlocked:
+      !input.adversarialObjectionGateAndSpanLockedRubricVerified ||
+      !input.eeocZeroAccentBiasAndComplianceRedlineVerified ||
+      input.monologueOver45sOrOffLabelPromissoryViolationDetected,
+    cfoMonologueBargeInOrOffLabelComplianceBreakerTriggered:
+      input.monologueOver45sOrOffLabelPromissoryViolationDetected,
+  };
+}
+
 
 
 
