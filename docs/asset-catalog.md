@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **726 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **727 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（726 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（727 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（703 篇）
+### 3.3 高价值企业行业解决方案蓝图（704 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -770,3 +770,4 @@
 724. **汽车经销商集团 4S 店售后维保接车（`CDK Global / Reynolds & Reynolds / Tekion DMS`）、`NHTSA/主机厂 VIN` 召回备件锁、代步车（`Dealerware`）调度与车间多点检测（`Video-MPI`）增项转化实时语音 AI 架构设计及选型指南：从“早高峰漏接 35% 预约电话与召回白跑一趟”到“0.00% 缺件空跑与 +$164/台工单增收”（通过振铃 `<65ms` `17位 VIN` 召回备件库位 `OH >= 1` 硬门禁配无现货自动下达 `VIN-SOP` 专车订货将召回白跑率从 `28.4%` 清零、四维 `[顾问接车档 ∩ 认证高压/机电技师工时桶 ∩ 专用举升架 ∩ 代步车池]` 求解配驾照/车险 OCR 锁提升工时利用率 `+21.6%`、以及技师上传 `Video-MPI` 15m 未读自动语音解读配 `<15ms` `CA BAR` 法定分项报价电子签将增项批准率从 `31.2%` 拉升至 `68.4%` 单店月增毛利 `+$38,600`）方案**：[中文](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md) | [EN](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md)
 725. **2026 企业实时语音开发与编排框架全维度横评及选型指南（里程碑 `#725`）：`LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services (ACS) + Voice Live` vs. `Twilio ConversationRelay` vs. 全托管 `Retell AI / Vapi`——自建开源编排 vs. 云原生底座 vs. 全托管商业平台怎么选（算清 `120,000 分钟/月` 平台抽成拐点将编排层成本从 `$0.080/min` 压至 `$0.004/min` `-95%` 在 40 万分钟规模年省 `$41.76万`、通过 `KEDA active_voice_sessions` 指标与 `terminationGracePeriodSeconds: 3600` 优雅排空实现全年容器滚动发版 `0.00%` 掐断在途电话、客户端移动弱网强制 `WebRTC UDP Opus` 抗 `20%` 丢包配云端 `Private Link` 内网直连、以及将业务护栏内核 `business-core` 与传输层解耦实现 1 天无感迁移）方案**：[中文](./enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.md) | [EN](./enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.en.md)
 726. **数字银行（`Neobank：Revolut / Chime / WeBank` 级架构）、移动支付钱包与先买后付（`BNPL：Affirm / Klarna`）反电诈诱导劝阻（`APP Scam`）、令牌级锁卡换卡与争议拒付（`Reg E Dispute`）实时语音 AI 架构设计及选型指南：从“被骗子洗脑要求提额汇款与乱报盗刷亏 $35”到“<80ms 电诈同伙声学侦测与 64% 乌龙拒付当场化解”（通过 `<80ms` 通话背景耳语提词与 `AnyDesk/三方通话` 遥测融合强制 `24h` 冷静期锁拦截 `94.8%` 被洗脑大额转账、前置 `<400ms` 弹出 `Ethoca/Verifi` 门店街景地图与 `FaceID` 消费小票当场化解 `64.2%` 乌龙拒付立省 `$35/单` 争议罚金、`Visa VTS / MDES` 单商户令牌精准熔断配 `15s` 新卡直推 `Apple/Google Pay` 保住 `91.6%` 主力卡留存、以及 `BNPL` 核验退货快递揽收秒停下期扣款每 500 万钱包年止损 `+$412万`）方案**：[中文](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.md) | [EN](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.en.md)
+727. **企业实时语音慢速外部 API（`SAP ERP / 银行核心 CICS / 医保 EDI 270 / 航司 GDS`）与多跳 `RAG` 异步安抚话术（“请稍等我帮您查一下”）、投机预取与零冷场节拍器（`Zero-Dead-Air Pacing`）架构设计及选型指南：从“干等 5 秒喂喂喂挂机”到“<310ms 体感响应与 -94.8% 等待掉线率”（通过只读半句实体投机预取在客户话音落定前偷跑 `-1,450ms`、`800ms / 3,500ms / 8,000ms` 三阶动态节拍器实现快接口零废话秒回与慢接口顺手采集下一槽位、等待期“喂？还在吗？”在途工具保护锁将误杀请求从 `48.2%` 清零、以及 `Clause-Boundary` 垫音整句边界平滑拼接与两级渐进式 `Voice RAG` 将慢接口挂机率从 `34.6%` 压至 `1.8%`）方案**：[中文](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.md) | [EN](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.en.md)

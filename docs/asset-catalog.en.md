@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **726 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **727 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (726 Bilingual Guides)
+## 3. Solution Architect Selection Guides (727 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (703 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (704 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -770,3 +770,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 724. **Automotive Dealership Service Lane (`CDK Global / Reynolds & Reynolds / Tekion DMS`), `NHTSA VIN` Recall Part Lock, Courtesy Loaner Fleet (`Dealerware`) & Video Multi-Point Inspection (`Video-MPI`) Upsell Selection Guide (`<65ms` `17-Char VIN` Recall Part `Bin_On_Hand >= 1` Lock + 4-Constraint Bay/Skill-Tech/Loaner Solver + `T+15m` Unread `Video-MPI` Voice Walkthrough & `<15ms` `CA BAR` Locked-`SSML` E-Signature): Captures `34.8%` Missed Service Calls, Eliminates `28.4%` Unstocked Recall Walk-Outs (`0.00%` Dry Runs) & Lifts `Video-MPI` Approval from `31.2% → 68.4%` (`+$164 / RO`, `+$38,600/mo` Net Fixed-Ops Gross per Rooftop)**: [EN](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md) | [中文](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md)
 725. **2026 Enterprise Real-Time Voice Orchestration Frameworks Head-to-Head Benchmark & Selection Guide (Milestone `#725`: `LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services [ACS] + Voice Live` vs. `Twilio ConversationRelay` vs. Managed `Retell AI / Vapi`): Establishes the `120,000-Min/Mo` Wrapper-Tax Break-Even (`$0.080 → $0.004/min` Orchestration Overhead, Saving `$417,600/yr` at `400k Min/Mo`), `KEDA active_voice_sessions` + `3600s` Graceful Pod Drain (`0.00%` Rollout Call Drops), `20%`-Loss-Tolerant `WebRTC UDP Opus` Last-Mile & Portable `business-core` Guardrail Adapters**: [EN](./enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.en.md) | [中文](./enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.md)
 726. **Consumer Fintech, Neobank (`Revolut / Chime / Monzo` Style), Digital Wallet & Buy-Now-Pay-Later (`BNPL` `Affirm / Klarna` Style) Scam-Victim Intervention (`APP Scam`), Token-Scoped Card Freeze & `Reg E` Dispute Selection Guide (`<80ms` Whisper-Coaching & Screen-Share Shield + `VTS/MDES` Single-Token Surgery + `<400ms` `Verifi/Ethoca` Receipt Card): Blocks `94.8%` of Coached `APP` Scam Wires via Mandatory `24h` Cooling-Off Locks, Deflects `64.2%` of Unrecognized-DBA Chargebacks (`-$35/case`), Retains `91.6%` Top-of-Wallet Spend via `15s` `Apple/Google Pay` Push Provisioning & Saves `$4.12M/yr` per 5M Active Wallets**: [EN](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.en.md) | [中文](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.md)
+727. **Enterprise Slow-API, Legacy ERP (`SAP BAPI / Mainframe CICS / EDI 270 / Airline GDS`) & Multi-Hop Voice `RAG` Asynchronous Pacing ("Zero-Dead-Air"), Speculative Pre-Fetch & Mid-Wait Barge-In Selection Guide (Read-Only Partial-ASR Speculative Pre-Fetch [`-1,450ms`] + `800ms / 3,500ms / 8,000ms` Three-Stage Pacer + In-Flight Liveness-Probe Shield & `Clause-Boundary` Splice): Cuts Perceived `4.5s` ERP Wait to `310ms`, Slashes Mid-Tool Hang-Ups from `34.6% → 1.8%` (`-94.8%`), Eliminates `"Hello?"` False Tool Aborts (`48.2% → 0.00%`) & Delivers `420ms` Two-Tier Progressive `Voice RAG`**: [EN](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.en.md) | [中文](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.md)

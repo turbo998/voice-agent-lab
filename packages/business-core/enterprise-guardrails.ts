@@ -20575,6 +20575,36 @@ export function evaluateFintechWalletBnplScamDispute726Guard(input: {
   };
 }
 
+export interface SlowApiRagZeroDeadAirPacing727Evaluation {
+  policyCode: "SLOW-API-RAG-ZERO-DEAD-AIR-727-01";
+  zeroDeadAirPacedResponseAndClauseSpliceAuthorized: boolean;
+  speculativeWriteMutationOrLivenessProbeAbortOrSelfCutoffBlocked: boolean;
+  stage800msBridgeAnd3500msProductiveMicroTurnTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Slow-API, Legacy ERP & Multi-Hop Voice RAG Zero-Dead-Air Pacing Guardrail (Read-Only Speculative Partial-ASR Pre-Fetch [-1,450ms], 800ms/3,500ms/8,000ms Three-Stage Pacer, In-Flight Liveness-Probe Shield & Clause-Boundary Audio Splicing) (`SLOW-API-RAG-ZERO-DEAD-AIR-727-01`).
+ */
+export function evaluateSlowApiRagZeroDeadAirPacing727Guard(input: {
+  readOnlySpeculativePreFetchAndClauseBoundarySpliceVerified: boolean;
+  inFlightLivenessProbeShieldAnd8000msAsyncCeilingVerified: boolean;
+  toolLatencyOver800msOrMidWaitCallerLivenessProbeDetected: boolean;
+}): SlowApiRagZeroDeadAirPacing727Evaluation {
+  return {
+    policyCode: "SLOW-API-RAG-ZERO-DEAD-AIR-727-01",
+    zeroDeadAirPacedResponseAndClauseSpliceAuthorized:
+      input.readOnlySpeculativePreFetchAndClauseBoundarySpliceVerified &&
+      input.inFlightLivenessProbeShieldAnd8000msAsyncCeilingVerified &&
+      !input.toolLatencyOver800msOrMidWaitCallerLivenessProbeDetected,
+    speculativeWriteMutationOrLivenessProbeAbortOrSelfCutoffBlocked:
+      !input.readOnlySpeculativePreFetchAndClauseBoundarySpliceVerified ||
+      !input.inFlightLivenessProbeShieldAnd8000msAsyncCeilingVerified ||
+      input.toolLatencyOver800msOrMidWaitCallerLivenessProbeDetected,
+    stage800msBridgeAnd3500msProductiveMicroTurnTriggered:
+      input.toolLatencyOver800msOrMidWaitCallerLivenessProbeDetected,
+  };
+}
+
 
 
 
