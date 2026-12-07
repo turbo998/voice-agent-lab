@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 760 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 760 篇选型指南](#-二760-篇企业级语音架构选型指南中英双语) |
+| **🧭 761 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 761 篇选型指南](#-二761-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、760 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、761 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（737 篇）
+### 3.3 高价值企业行业解决方案蓝图（738 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -834,6 +834,7 @@ flowchart LR
 758. **企业实时语音多智能体编排与跨专员转接（`Multi-Agent Voice Handoff`：`LiveKit Agents / LangGraph / Pipecat` 级状态图架构）设计及选型指南：从“70 个工具塞进单 Agent 频繁调错 API 与多级代理转发卡顿 3 秒”到“<18ms 活跃指针移交、99.3% 工具准确率与 Token 成本暴降 68%”（通过 `<18ms` 单跳活跃所有权指针切换取代多跳总管传话将响应延迟稳在 `340ms`、将每名专员收敛至 `5–8 个` 正交工具使工具调用准确率从 `76.4%` 跃升至 `99.3%`、强类型共享黑板内存实现 `0.00%` 重复提问及 `<25ms` 跨专员打断 `Saga` 回滚每百万通复合来电年省 `+$462万`）方案**：[中文](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.md) | [EN](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.en.md)
 759. **企业实时语音全双工打断（`Barge-In`）、附和词过滤（`Backchannel Filtering`：“嗯/对/Uh-huh”不截断）与已播字数上下文对齐（`Played-Word Truncation`）架构设计及选型指南：从“客户礼貌回一声‘嗯’就把 AI 憋回去与幽灵上下文错乱”到“-91.4% 误打断、0.00% 未听条款漏读与毫秒级事务回滚”（通过 `<25ms` `-12dB` 两阶段软压低与 `<150ms` 附和词分类将礼貌“嗯/对/uh-huh”误打断率从 `38.6%` 压至 `3.3%`、按实际已播毫秒数 `played_audio_ms` 精确词级截断大模型历史消除 `100%` 幽灵上下文、单调递增 `Turn-Epoch` 栅栏拦截在途僵尸提交及法定条款末字节回执每百万通来电年省 `+$374万`）方案**：[中文](./docs/enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.md) | [EN](./docs/enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.en.md)
 760. **2026 企业级原生语音与多模态大模型（`Voice Foundation Models`）横向选型指南（`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / Ultravox`）：从“12 分钟长通话音频 Token 二次方暴涨 5.4 倍与单点限流掉线”到“K=3 滑动音转文压缩省 64.8% 成本与 <180ms 跨轨热备”（通过 `K=3` 滑动窗口音转文压缩将第 12 分钟单分成本从 `28.4 美分` 压回 `5.6 美分`、按场景将高精准交易路由至 `GPT-Realtime`（工具准确率 `98.2%`）而将 `2fps` 连续摄像头排障路由至 `Gemini Live`、以及 `<180ms` 跨区域/同音色级联热备每 5,000 万分钟年省 `+$548万`）方案**：[中文](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md) | [EN](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md)
+761. **连锁快餐得来速车道点餐桩（`QSR Drive-Thru`：`McDonald's / Wendy's / Taco Bell / 肯德基 / 麦当劳` 级架构：`NCR Voyix Aloha / Oracle Simphony / PAR Brink POS`）实时语音 AI 架构设计及选型指南：从“往甜筒上加培根、错录 18,000 杯水与柴油皮卡轰鸣听不清”到“98.9% 复杂客制化准确率、车道提速 26 秒与千店年增效 $2,840 万”（通过点餐桩 4 麦端射波束成形滤除 `+80dB` 柴油皮卡怠速与邻道串音、确定性 `POS` 菜单配料有向无环图 `Modifier DAG` 与单品 `<=10份` 上限锁实现 `0.00%` 荒谬错单、主食边点边进后厨 `KDS` 预烤缩短通行时间 `26秒`、以及 `<30ms` 共用油锅过敏原披露配 `0.8s` 店员耳机无感接管每千家门店年增效 `+$2,840万`）方案**：[中文](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md) | [EN](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md)
 
 ---
 

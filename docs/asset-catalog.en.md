@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **760 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **761 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (760 Bilingual Guides)
+## 3. Solution Architect Selection Guides (761 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (737 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (738 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -804,3 +804,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 758. **Enterprise Multi-Agent Voice Orchestration, Sub-Agent Routing & Specialist Handoff (`LiveKit Agents / LangGraph / Pipecat` State-Graph Style) Selection Guide (`<18ms` Single-Hop Active-Ownership Pointer Swap + Scoped `5–8 Tool` Specialists + Shared `Typed JSON Blackboard` + `Shared CNV` Invisible Switching + `<25ms` Epoch-Fenced Barge-In `Saga` Rollback): Lifts Tool Selection Accuracy from `76.4% → 99.3%`, Cuts `TTFT` from `2,650ms → 340ms`, Reduces Prompt Token Cost by `68.4%` & Saves `$4.62M/yr` per 1M Multi-Intent Calls**: [EN](./enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.en.md) | [中文](./enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.md)
 759. **Enterprise Full-Duplex Voice Barge-In, Cooperative Backchannel Filtering (`"Uh-huh / Yeah"` Non-Interruption) & Played-Word Context Truncation Selection Guide (`<25ms` `-12dB` Two-Phase Soft-Duck + `<150ms` Semantic Backchannel Arbiter + `played_audio_ms` Word-Boundary Context Truncation + Monotonic `Turn-Epoch` Tool Fence): Cuts Polite Backchannel False Cutoffs by `91.4%` (`38.6% → 3.3%`), Eliminates `100%` of Ghost-Context Drift & Zombie Tool Commits, and Saves `$3.74M/yr` per 1M Calls**: [EN](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.en.md) | [中文](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.md)
 760. **2026 Enterprise Real-Time Voice & Multimodal Foundation Models Selection Guide (`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. Self-Hosted `Qwen2.5-Omni / Ultravox` + `K=3` Sliding Audio-to-Text Context Compaction + `<180ms` 3-Tier Hot Failover): Cuts Long-Call S2S Token Bills by `64.8%` (`28.4¢ → 5.6¢/min` at Min 12), Matches `98.2%` Tooling & `2fps` Live Video to Optimal Workloads, and Saves `$5.48M/yr` per 50M Mins**: [EN](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md) | [中文](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md)
+761. **Quick-Service Restaurant (`QSR`) Drive-Thru Speaker Post, `POS` Modifier Graph & Allergen Safety (`McDonald's / Wendy's / Taco Bell / Starbucks / NCR Voyix Aloha / Oracle Simphony / PAR Brink` Style) Selection Guide (4-Mic Endfire Driver-Window Beamforming + Deterministic `POS Modifier DAG` & `<=10` Quantity Ceiling + `<30ms` `FDA FALCPA` Shared-Fryer Allergen Gate + Speculative `KDS` Pre-Firing & `<0.8s` `DECT` Crew Headset Takeover): Guarantees `0.00%` Viral "18,000 Waters" Errors, Hits `98.9%` Custom Modifier Accuracy, Shaves `26s` off Lane Time & Generates `$28.4M/yr` Net Value per 1,000 Stores**: [EN](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md) | [中文](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md)

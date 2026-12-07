@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 760 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 760 Guides](#-2-760-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 761 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 761 Guides](#-2-761-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 760 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 761 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (737 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (738 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -834,6 +834,7 @@ flowchart LR
 758. **Enterprise Multi-Agent Voice Orchestration, Sub-Agent Routing & Specialist Handoff (`LiveKit Agents / LangGraph / Pipecat` State-Graph Style) Selection Guide (`<18ms` Single-Hop Active-Ownership Pointer Swap + Scoped `5–8 Tool` Specialists + Shared `Typed JSON Blackboard` + `Shared CNV` Invisible Switching + `<25ms` Epoch-Fenced Barge-In `Saga` Rollback): Lifts Tool Selection Accuracy from `76.4% → 99.3%`, Cuts `TTFT` from `2,650ms → 340ms`, Reduces Prompt Token Cost by `68.4%` & Saves `$4.62M/yr` per 1M Multi-Intent Calls**: [EN](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.en.md) | [中文](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.md)
 759. **Enterprise Full-Duplex Voice Barge-In, Cooperative Backchannel Filtering (`"Uh-huh / Yeah"` Non-Interruption) & Played-Word Context Truncation Selection Guide (`<25ms` `-12dB` Two-Phase Soft-Duck + `<150ms` Semantic Backchannel Arbiter + `played_audio_ms` Word-Boundary Context Truncation + Monotonic `Turn-Epoch` Tool Fence): Cuts Polite Backchannel False Cutoffs by `91.4%` (`38.6% → 3.3%`), Eliminates `100%` of Ghost-Context Drift & Zombie Tool Commits, and Saves `$3.74M/yr` per 1M Calls**: [EN](./docs/enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.en.md) | [中文](./docs/enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.md)
 760. **2026 Enterprise Real-Time Voice & Multimodal Foundation Models Selection Guide (`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. Self-Hosted `Qwen2.5-Omni / Ultravox` + `K=3` Sliding Audio-to-Text Context Compaction + `<180ms` 3-Tier Hot Failover): Cuts Long-Call S2S Token Bills by `64.8%` (`28.4¢ → 5.6¢/min` at Min 12), Matches `98.2%` Tooling & `2fps` Live Video to Optimal Workloads, and Saves `$5.48M/yr` per 50M Mins**: [EN](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md) | [中文](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md)
+761. **Quick-Service Restaurant (`QSR`) Drive-Thru Speaker Post, `POS` Modifier Graph & Allergen Safety (`McDonald's / Wendy's / Taco Bell / Starbucks / NCR Voyix Aloha / Oracle Simphony / PAR Brink` Style) Selection Guide (4-Mic Endfire Driver-Window Beamforming + Deterministic `POS Modifier DAG` & `<=10` Quantity Ceiling + `<30ms` `FDA FALCPA` Shared-Fryer Allergen Gate + Speculative `KDS` Pre-Firing & `<0.8s` `DECT` Crew Headset Takeover): Guarantees `0.00%` Viral "18,000 Waters" Errors, Hits `98.9%` Custom Modifier Accuracy, Shaves `26s` off Lane Time & Generates `$28.4M/yr` Net Value per 1,000 Stores**: [EN](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md) | [中文](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md)
 
 ---
 

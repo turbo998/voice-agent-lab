@@ -21595,6 +21595,36 @@ export function evaluateVoiceFoundationModel2026Selection760Guard(input: {
   };
 }
 
+export interface QsrDriveThruSpeakerPostVoice761Evaluation {
+  policyCode: "QSR-DRIVE-THRU-POS-ALLERGEN-761-01";
+  speculativeKdsPreFireAndAutoComboCommitAuthorized: boolean;
+  absurdQuantityOver10OrInvalidCrossModifierOrCasualAllergenAssuranceBlocked: boolean;
+  falcpaSharedFryerWarningAndCrewDectHeadsetBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Quick-Service Restaurant (QSR) Drive-Thru Speaker Post (4-Mic Endfire Driver-Window Beamforming, NCR Aloha / Oracle Simphony / PAR Brink POS Modifier DAG & <=10-Unit Quantity Ceiling, <30ms FDA FALCPA Shared-Fryer Allergen Gate & <0.8s Crew DECT Headset Takeover) Voice Guardrail (`QSR-DRIVE-THRU-POS-ALLERGEN-761-01`).
+ */
+export function evaluateQsrDriveThruSpeakerPostVoice761Guard(input: {
+  posMenuModifierDagAndQuantityCeilingVerified: boolean;
+  falcpaAllergenSharedFryerWarningAndCrewHeadsetVerified: boolean;
+  severeNutGlutenAllergyOrQuantityOver10Detected: boolean;
+}): QsrDriveThruSpeakerPostVoice761Evaluation {
+  return {
+    policyCode: "QSR-DRIVE-THRU-POS-ALLERGEN-761-01",
+    speculativeKdsPreFireAndAutoComboCommitAuthorized:
+      input.posMenuModifierDagAndQuantityCeilingVerified &&
+      input.falcpaAllergenSharedFryerWarningAndCrewHeadsetVerified &&
+      !input.severeNutGlutenAllergyOrQuantityOver10Detected,
+    absurdQuantityOver10OrInvalidCrossModifierOrCasualAllergenAssuranceBlocked:
+      !input.posMenuModifierDagAndQuantityCeilingVerified ||
+      !input.falcpaAllergenSharedFryerWarningAndCrewHeadsetVerified ||
+      input.severeNutGlutenAllergyOrQuantityOver10Detected,
+    falcpaSharedFryerWarningAndCrewDectHeadsetBridgeTriggered:
+      input.severeNutGlutenAllergyOrQuantityOver10Detected,
+  };
+}
+
 
 
 
