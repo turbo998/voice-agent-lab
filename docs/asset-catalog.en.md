@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **723 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **724 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (723 Bilingual Guides)
+## 3. Solution Architect Selection Guides (724 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (700 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (701 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -767,3 +767,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 721. **Enterprise Multi-Agent Voice Orchestration, `MCP` Tool-Calling Governance & Zero-Drop Sub-Agent Handoff Selection Guide (Single-Voice Host + `<15ms` Hot-Swapped Sub-Agents [`<=8` `MCP` Tools/Agent] + `<5ms` Barge-In `AbortSignal` & `Tool_Epoch` Fence): Lifts 60-Tool Catalog Selection Accuracy from `76.6% → 99.1%`, Cuts Sub-Agent Handoff Lag from `3,800ms → 12ms` (`-71.4%` Prompt Token Burn), Eliminates Stale In-Flight `MCP` Mutations (`0.00%` Corruption) & Pairs `310ms` `GPT-Realtime` With Async `o3-mini` Blackboard Reasoning**: [EN](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.en.md) | [中文](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.md)
 722. **Cross-Border E-Commerce & DTC Brand (`Shopify Plus / Loop Returns / DHL Express`) Multilingual Shopping, `RMA` Return-to-Exchange Save & Customs Duty (`DDP/DDU`) Selection Guide (SKU Fit-Matrix `+15%` Bonus Exchange + `<5ms` `Net_Recovery` Returnless `Keep-It` Math + Live-Camera Hangtag Gate + 10m Customs Rescue): Lifts Return-to-Exchange Save Rate from `16.8% → 44.2%`, Saves `$18.40/order` on Negative-Margin Reverse Freight, Cuts Wardrobing Fraud by `-68.4%` & Slashes Held-Customs `RTS` Abandonment by `-74.2%` (`+$1.68M/yr` Net Profit per `$20M` Brand)**: [EN](./cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.en.md) | [中文](./cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.md)
 723. **B2B Wholesale Distribution (Foodservice, HVAC/Plumbing & Industrial Supply `SAP S/4HANA / NetSuite / Epicor Prophet 21`) Rapid Reorder, Credit-Hold Cure & `UOM` Substitution Selection Guide (`<60ms` 90-Day Customer `Order Guide` Hydration + `UOM` `>2.5x` Anomaly Readback Lock + In-Call `<400ms` `Credit-Hold` ACH Release): Achieves `96.4%` Zero-Error Reorder Containment (`0.00%` `Case-vs-Pallet UOM` Mistakes), Saves `88.4%` of Out-of-Stock Lines via Price-Matched Substitutions & Unblocks `91.2%` of Credit-Held Orders Before Truck Cutoff (`+$2.14M/yr` Net Gain)**: [EN](./b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.en.md) | [中文](./b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.md)
+724. **Automotive Dealership Service Lane (`CDK Global / Reynolds & Reynolds / Tekion DMS`), `NHTSA VIN` Recall Part Lock, Courtesy Loaner Fleet (`Dealerware`) & Video Multi-Point Inspection (`Video-MPI`) Upsell Selection Guide (`<65ms` `17-Char VIN` Recall Part `Bin_On_Hand >= 1` Lock + 4-Constraint Bay/Skill-Tech/Loaner Solver + `T+15m` Unread `Video-MPI` Voice Walkthrough & `<15ms` `CA BAR` Locked-`SSML` E-Signature): Captures `34.8%` Missed Service Calls, Eliminates `28.4%` Unstocked Recall Walk-Outs (`0.00%` Dry Runs) & Lifts `Video-MPI` Approval from `31.2% → 68.4%` (`+$164 / RO`, `+$38,600/mo` Net Fixed-Ops Gross per Rooftop)**: [EN](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md) | [中文](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md)

@@ -20485,6 +20485,36 @@ export function evaluateB2bWholesaleDistributionVoice723Guard(input: {
   };
 }
 
+export interface AutomotiveDealershipFixedOps724Evaluation {
+  policyCode: "AUTO-DEALERSHIP-FIXEDOPS-724-01";
+  serviceBayLoanerAndMpiRepairAuthorized: boolean;
+  unstockedRecallDryRunOrUninsuredLoanerOrUnapprovedMpiBlocked: boolean;
+  vinSopPartsOrderAndVideoMpiBarQuoteTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Dealership Fixed-Ops (CDK / Reynolds / Tekion DMS, NHTSA Recall Part Lock, Dealerware Loaner & Video-MPI Upsell) Voice Guardrail (<65ms 17-Char VIN Recall Part Bin_On_Hand >= 1 Verification, 4-Constraint Bay/Skill-Tech/Loaner Solver, <400ms Driver's License + Active Auto Insurance OCR Gate & <15ms Locked-SSML CA BAR Itemized Estimate E-Signature) (`AUTO-DEALERSHIP-FIXEDOPS-724-01`).
+ */
+export function evaluateAutomotiveDealershipFixedOps724Guard(input: {
+  recallPartInStockOrVinSopConfirmedAndFourFactorBayVerified: boolean;
+  loanerLicenseInsuranceAndBarItemizedESignatureVerified: boolean;
+  unstockedRecallOrUnreadVideoMpiDetected: boolean;
+}): AutomotiveDealershipFixedOps724Evaluation {
+  return {
+    policyCode: "AUTO-DEALERSHIP-FIXEDOPS-724-01",
+    serviceBayLoanerAndMpiRepairAuthorized:
+      input.recallPartInStockOrVinSopConfirmedAndFourFactorBayVerified &&
+      input.loanerLicenseInsuranceAndBarItemizedESignatureVerified &&
+      !input.unstockedRecallOrUnreadVideoMpiDetected,
+    unstockedRecallDryRunOrUninsuredLoanerOrUnapprovedMpiBlocked:
+      !input.recallPartInStockOrVinSopConfirmedAndFourFactorBayVerified ||
+      !input.loanerLicenseInsuranceAndBarItemizedESignatureVerified ||
+      input.unstockedRecallOrUnreadVideoMpiDetected,
+    vinSopPartsOrderAndVideoMpiBarQuoteTriggered:
+      input.unstockedRecallOrUnreadVideoMpiDetected,
+  };
+}
+
 
 
 

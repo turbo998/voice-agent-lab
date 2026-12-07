@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **723 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **724 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（723 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（724 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（700 篇）
+### 3.3 高价值企业行业解决方案蓝图（701 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -767,3 +767,4 @@
 721. **企业实时语音多智能体协同（`Multi-Agent Voice Orchestration`）、`MCP` 工具调用安全与跨 Agent 无感转接架构设计及选型指南：从“转接换人卡顿 4 秒与死循环调用”到“单一宿主音色路由与异步工具双通道”（确立“单音色持久宿主 + `<15ms` `session.update` 原地热插拔领域子 Agent”架构将跨业务域切换耗时从 `3,800ms` 压至 `12ms`、强制单子 Agent 挂载 `<=8` 个 `MCP` 工具将选型准确率从 `76.6%` 提至 `99.1%` 且省 `-71.4%` Prompt Token、话中改口 `<5ms` 触发 `AbortSignal + Tool_Epoch` 撤销在途慢请求、以及前台快嘴 `GPT-Realtime` 配后台深脑 `o3-mini` 共享黑板协同）方案**：[中文](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.md) | [EN](./enterprise-voice-multi-agent-orchestration-mcp-tool-calling-handoff-selection-faq.en.md)
 722. **跨境电商与 DTC 品牌独立站（`Shopify Plus / 亚马逊 / TikTok Shop`）多语种导购、退换货挽留（`Loop Returns / RMA`）与关税清关（`DDP / DDU`）实时语音 AI 架构设计及选型指南：从“拒付关税退件亏 $65 与无脑全退”到“通话中开箱拍照秒换尺码与 +44% 换货保单率”（通过 SKU 版型矩阵诊断配 `Loop Returns` `+15%` 换购赠金将退转换保单率从 `16.8%` 拉升至 `44.2%`、`<5ms` 逆向物流净残值公式对负收益低价品自动执行免寄回 `Keep-It` 每单止损 `$18.40`、高客单退货强制实时相机拍防伪吊牌将蹭穿欺诈压降 `-68.4%`、以及海关滞留 10m 内母语外呼补齐 `CPF/RFC/PCCC` 税号与 `50%` 关税共担补贴砍掉 `-74.2%` 弃件损耗）方案**：[中文](./cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.md) | [EN](./cross-border-ecommerce-shopify-returns-rma-customs-duty-voice-concierge-selection-faq.en.md)
 723. **B2B 工业品/食材/建材批发分销（`SAP S/4HANA / NetSuite / Epicor`）老客户语音极速复购、信用额度锁解冻与冷链缺货替代（`UOM` 箱/托盘换算）实时语音 AI 架构设计及选型指南：从“凌晨 4 点餐厅主厨语音报货漏单”到“<60ms 常购 BOM 记忆与 96.4% 零错单复购”（通过振铃 `<60ms` 挂载客户近 90 天常购目录 `Order Guide` 与口语黑话词表实现 `98.8%` 物料匹配、强制 `UOM` 箱/件/托盘超历史均值 `2.5x` 复诵锁将错发退运清零、分仓缺货当场推荐同规格平替并锁原协议价挽回 `88.4%` 缺货行、以及通话中 `<400ms` 结清逾期发票秒解 `SAP Credit Hold` 确保 `91.2%` 冻结单准点装车年创效 `+$214万`）方案**：[中文](./b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.md) | [EN](./b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.en.md)
+724. **汽车经销商集团 4S 店售后维保接车（`CDK Global / Reynolds & Reynolds / Tekion DMS`）、`NHTSA/主机厂 VIN` 召回备件锁、代步车（`Dealerware`）调度与车间多点检测（`Video-MPI`）增项转化实时语音 AI 架构设计及选型指南：从“早高峰漏接 35% 预约电话与召回白跑一趟”到“0.00% 缺件空跑与 +$164/台工单增收”（通过振铃 `<65ms` `17位 VIN` 召回备件库位 `OH >= 1` 硬门禁配无现货自动下达 `VIN-SOP` 专车订货将召回白跑率从 `28.4%` 清零、四维 `[顾问接车档 ∩ 认证高压/机电技师工时桶 ∩ 专用举升架 ∩ 代步车池]` 求解配驾照/车险 OCR 锁提升工时利用率 `+21.6%`、以及技师上传 `Video-MPI` 15m 未读自动语音解读配 `<15ms` `CA BAR` 法定分项报价电子签将增项批准率从 `31.2%` 拉升至 `68.4%` 单店月增毛利 `+$38,600`）方案**：[中文](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md) | [EN](./automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md)
