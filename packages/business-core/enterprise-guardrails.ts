@@ -20935,6 +20935,36 @@ export function evaluateCommercialBuildingFacilitiesVoice738Guard(input: {
   };
 }
 
+export interface SpecialtyPharmacyPbmVoice739Evaluation {
+  policyCode: "PHARMACY-PBM-BIOLOGICS-REMS-739-01";
+  coldChainBiologicShipAndPbmClaimReleaseAuthorized: boolean;
+  blindColdChainShipWithFeverOrMissingRemsLabOrLasaConfusionBlocked: boolean;
+  surescriptsStepOverrideAndCoverMyMedsEpaAndRphTransferTriggered: boolean;
+}
+
+/**
+ * Deterministic Specialty Pharmacy & PBM (2°C–8°C Cold-Chain Biologics, NCPDP D.0 Reject 75/76 ePA & Step-Therapy Solver, FDA REMS <7d Lab/Pregnancy Gate & ISMP LASA Indication Readback) Voice Guardrail (`PHARMACY-PBM-BIOLOGICS-REMS-739-01`).
+ */
+export function evaluateSpecialtyPharmacyPbmVoice739Guard(input: {
+  zeroFeverInfectionAndConfirmedColdChainSignatureDateVerified: boolean;
+  fdaRems7DayLabCodeAndIsmpLasaIndicationReadbackVerified: boolean;
+  ncpdpReject75Or76OrActiveInfectionSideEffectDetected: boolean;
+}): SpecialtyPharmacyPbmVoice739Evaluation {
+  return {
+    policyCode: "PHARMACY-PBM-BIOLOGICS-REMS-739-01",
+    coldChainBiologicShipAndPbmClaimReleaseAuthorized:
+      input.zeroFeverInfectionAndConfirmedColdChainSignatureDateVerified &&
+      input.fdaRems7DayLabCodeAndIsmpLasaIndicationReadbackVerified &&
+      !input.ncpdpReject75Or76OrActiveInfectionSideEffectDetected,
+    blindColdChainShipWithFeverOrMissingRemsLabOrLasaConfusionBlocked:
+      !input.zeroFeverInfectionAndConfirmedColdChainSignatureDateVerified ||
+      !input.fdaRems7DayLabCodeAndIsmpLasaIndicationReadbackVerified ||
+      input.ncpdpReject75Or76OrActiveInfectionSideEffectDetected,
+    surescriptsStepOverrideAndCoverMyMedsEpaAndRphTransferTriggered:
+      input.ncpdpReject75Or76OrActiveInfectionSideEffectDetected,
+  };
+}
+
 
 
 

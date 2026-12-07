@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **738 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **739 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（738 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（739 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（715 篇）
+### 3.3 高价值企业行业解决方案蓝图（716 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -782,3 +782,4 @@
 736. **财险车险与家财险第一现场报案（`P&C FNOL：Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`）、推定全损防天价停放费直拖、巨灾台风冰雹（`50x CAT Surge`）应急抢险与代步租车限额锁实时语音 AI 架构设计及选型指南：从“事故车停修理厂被敲诈 $1,800 停放费与台风夜排队 3 小时”到“90 秒立卷分流与每案立省 -$1,140 理赔渗漏”（通过报案通话中 `<400ms` 拍受损照秒算 `CCC` 全损概率将 `>=75%` 全损车直拖免停放费 `Copart / IAA` 中心每案立省 `-$1,140` 停放损耗并将可修车 `DRP` 导流率拉升 `+34.6 pts`、巨灾 `50x` 洪峰 `0s` 接起对漏雨户自动派发 4 小时防雨油布与 `$1,500 ALE` 应急酒店虚拟卡削减 `-62.4%` 二次霉变、以及责任保留零误承诺锁配 `<15ms` 锁定 `SSML` 宣读 `$40/天` 租车上限每 50 万案年省 `+$824万`）方案**：[中文](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md) | [EN](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md)
 737. **国际邮轮集团（`Royal Caribbean / Carnival / MSC / 爱达邮轮` 级架构：`Oracle Fidelio SPMS`）船端边缘离线容器与卫星协同（`Starlink Maritime`）、岸上观光（`Shore Excursion`）船时/港时防误船锁、登船证件预审（`CBP APIS`）与离船夜账单消歧实时语音 AI 架构设计及选型指南：从“公海断网瘫痪与搞错港口时区误船”到“100% 离线可用与单船年增收 +$468万”（通过船底机房 `NVIDIA L4` 离线语音容器直连 `Fidelio SPMS` 在局域网 `<180ms` 本地闭环处理 `86%` 客舱话务实现卫星暴雨断网 `100.0%` 可用并省 `-86.4%` 卫星带宽、强制对齐『船上时间』与 `>=90m` 登船缓冲配 `OBC` 抵用金自动抵扣将官方岸上游渗透率从 `38.4%` 提至 `64.2%` `+$192/舱`、`CDC VSP` 急性呕吐腹泻 `<75ms` 舱内隔离锁防疫情扩散、以及行前 `T-14d` 护照/签证/`<24周` 孕检砍掉 `-91.4%` 码头拒载）方案**：[中文](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.md) | [EN](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.en.md)
 738. **商业地产写字楼、产业园区与智慧楼宇设施管理（`CBRE / JLL / 万科万物梁行` 级架构：`IBM Maximo / Corrigo / Honeywell BACnet`）中央空调温控（`VAV`）调优、加时空调计费锁、电梯困人求救（`ASME A17.1`）与货梯施工保单（`ACORD 25 COI`）门禁实时语音 AI 架构设计及选型指南：从“电梯误报罚款与漏收百万加时空调费”到“76.4% 空调报修免跑腿自愈与 0.00% 无证施工进场”（通过租户房间级 `BACnet VAV` `[20.0°C, 24.5°C]` 硬件钳位在 `30s` 内远程解决 `76.4%` 冷热报修免除技师跑腿、核验 `Yardi` 租约授权签字人配 `<15ms` 锁定 `SSML` 确认 `$85/小时` 加时空调费实现 `100%` 自动入账、`ASME A17.1` 融合平层传感器将沉默未平层轿厢 `100%` 按真困人秒转救援同时过滤 `86%` 背包误触、以及卸货区 `ACORD 25 COI` 保单门禁每 50 栋楼年省 `+$268万`）方案**：[中文](./commercial-building-facilities-hvac-elevator-asme-visitor-access-voice-concierge-selection-faq.md) | [EN](./commercial-building-facilities-hvac-elevator-asme-visitor-access-voice-concierge-selection-faq.en.md)
+739. **特药药房与药品福利管理（`Specialty Pharmacy & PBM`：`Express Scripts / OptumRx / CVS Caremark / 国药特药` 级架构）、高值生物制剂 `2°C–8°C` 冷链签收锁、医保事前授权（`NCPDP ePA`）、阶梯治疗与 `FDA REMS` 致畸实验室门禁实时语音 AI 架构设计及选型指南：从“$6,500 生物制剂放门口晒废与听错相似药名”到“-93.4% 冷链报废率与 0.00% 越界发药”（通过 `2°C–8°C` 冷链特药“无发热感染 + 避高温周末本人签收日确认”放行锁将 `$6,500` 生物制剂脱冷报废率压降 `-93.4%`、`<75ms` 解析 `NCPDP Reject 75/76` 跨库检索 `Surescripts` 历史用药当场豁免阶梯治疗或 `2s` 直推医生 `CoverMyMeds ePA` 削减 `-68.2%` 处方弃购、以及 `FDA REMS` 7天验孕码硬锁配 `ISMP LASA` 相似药名适应症双核验每 10 万患者年省 `+$715万`）方案**：[中文](./pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.md) | [EN](./pharmacy-pbm-specialty-biologics-prior-auth-step-therapy-coldchain-voice-concierge-selection-faq.en.md)
