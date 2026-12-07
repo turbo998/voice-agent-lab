@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **754 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **755 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (754 Bilingual Guides)
+## 3. Solution Architect Selection Guides (755 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (731 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (732 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -798,3 +798,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 752. **AI Sales Roleplay Coaching (`MEDDPICC`), Mock-Interview & Language Sparring (`Gong / Mindtickle / Second Nature / Hyperbound` Style: `Salesforce & Workday LMS`) Selection Guide (Adversarial Buyer Persona Anti-Sycophancy FSM + `>45s` Monologue CFO Interruption + Span-Locked `MEDDPICC / STAR` Rubric `<1.1 pt` Variance + `EEOC / EU AI Act Annex III` Zero-Accent-Bias Firewall): Cuts New-Hire Quota Ramp by `42%` (`5.8 → 3.4 mos`), Lifts Pre-Call Deal-Twin Win Rate by `+24.5%` & Generates `$7.45M/yr` Net Value per 1,000 Reps**: [EN](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md) | [中文](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md)
 753. **Multinational Enterprise Simultaneous Interpretation (`Live Interpreter`), Zero-Shot Personal Voice & Bilingual Meeting Minutes (`Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` Style) Selection Guide (`740ms` Clause-Level `Wait-k` Dubbing + Consented `Personal Voice` + Deterministic `10^4/10^8 ↔ Million/Billion` Numeral `AST` Lock + `<400ms` Slide-OCR `TMX` Glossary + `<25ms` Privilege RAM Purge): Cuts Ear-to-Ear Lag from `4.8s → 740ms`, Guarantees `0.00%` `10x` Scale Errors, Hits `99.1%` Term Accuracy & Generates `$6.18M/yr` Net Value per 50,000 Meeting Hours**: [EN](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.en.md) | [中文](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.md)
 754. **In-Vehicle Smart Cockpit & Multimodal Hardware Voice Assistant (`Mercedes MBUX / BMW iDrive / Tesla / NIO NOMI / Cerence` Style: `On-SoC Snapdragon 8295 / Orin NPU + Cloud 5G`) Selection Guide (`75ms` Local `NPU` `3B Int4 SLM` Cabin Fast-Track + `<20ms` `ISO 26262` Speed-Interlock & 6-Zone Seat `DOA` `RBAC` + Reference-Channel `AEC` + `NHTSA <=22-Word` `DRIVE` Mode): Guarantees `100%` Offline Garage/Tunnel Uptime, `0.00%` Unsafe Moving Actuation, Offloads `78%` of Cloud Token/5G Traffic & Saves `$11.4M/yr` per 1M Vehicles**: [EN](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.en.md) | [中文](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.md)
+755. **Enterprise Contact Center Copilot (`Tier-1 Voice AI + Zero-Repeat Warm Handoff + Real-Time Agent Assist & 3-Second ACW`: `Genesys Cloud CX / NICE CXone / Amazon Connect / Dynamics 365` Style) Selection Guide (`72.4%` Tier-1 Containment + `<250ms` `SIP UUI / CTI` Deep-Link Screen-Pop & `4s` Headset Whisper + Event-Driven `<280ms` `<=18-Word` Speakable Whisper Cards + `3s` Incremental `ACW` Pre-Fill): Eliminates `100%` of Post-Transfer Repeat Authentication, Lifts Agent Whisper Adoption from `10.8% → 81.6%`, Cuts Post-Call `ACW` from `58s → 3s` & Generates `$14.2M/yr` Net Value per 500 Seats**: [EN](./contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.en.md) | [中文](./contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.md)

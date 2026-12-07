@@ -21415,6 +21415,36 @@ export function evaluateAutomotiveCockpitVoiceAssistant754Guard(input: {
   };
 }
 
+export interface ContactCenterCopilotWarmHandoff755Evaluation {
+  policyCode: "CONTACT-CENTER-COPILOT-HANDOFF-755-01";
+  zeroRepeatWarmHandoffAndThreeSecondAcwAuthorized: boolean;
+  blindTransferRepeatAuthOrTextWallAgentSidebarOrMissedDisclosureBlocked: boolean;
+  fourSecondHeadsetWhisperAndOneClickRetentionCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Contact Center Copilot (Tier-1 Hybrid Voice AI Containment + <250ms SIP UUI / CTI Deep-Link Screen-Pop & 4-Second Audio Whisper Zero-Repeat Warm Handoff + Event-Driven <=18-Word Live Agent Whisper & Mandatory Disclosure Guard + 3-Second Incremental ACW Wrap-Up) Guardrail (`CONTACT-CENTER-COPILOT-HANDOFF-755-01`).
+ */
+export function evaluateContactCenterCopilotWarmHandoff755Guard(input: {
+  ctiContextPacketAndZeroRepeatAuthVerified: boolean;
+  sub280msGlanceableWhisperAndComplianceChecklistVerified: boolean;
+  humanEscalationOrChurnObjectionMomentDetected: boolean;
+}): ContactCenterCopilotWarmHandoff755Evaluation {
+  return {
+    policyCode: "CONTACT-CENTER-COPILOT-HANDOFF-755-01",
+    zeroRepeatWarmHandoffAndThreeSecondAcwAuthorized:
+      input.ctiContextPacketAndZeroRepeatAuthVerified &&
+      input.sub280msGlanceableWhisperAndComplianceChecklistVerified &&
+      !input.humanEscalationOrChurnObjectionMomentDetected,
+    blindTransferRepeatAuthOrTextWallAgentSidebarOrMissedDisclosureBlocked:
+      !input.ctiContextPacketAndZeroRepeatAuthVerified ||
+      !input.sub280msGlanceableWhisperAndComplianceChecklistVerified ||
+      input.humanEscalationOrChurnObjectionMomentDetected,
+    fourSecondHeadsetWhisperAndOneClickRetentionCardTriggered:
+      input.humanEscalationOrChurnObjectionMomentDetected,
+  };
+}
+
 
 
 
