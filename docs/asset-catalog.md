@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **753 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **754 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（753 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（754 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（730 篇）
+### 3.3 高价值企业行业解决方案蓝图（731 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -797,3 +797,4 @@
 751. **连锁宠物医院、24 小时动物急诊中心与毒物抢救分诊（`Mars Veterinary Health：Banfield / VCA / BluePearl / 新瑞鹏 / 瑞派` 级架构：`IDEXX Neo / ezyVet / Covetrus`）实时语音 AI 架构设计及选型指南：从“胃扭转/公猫闭尿被排去三天后普通门诊与双氧水乱催吐”到“<35ms 急危重症抢占、mg/kg 毒量精算与 0.00% 违规催吐”（通过 `<35ms` 锁定大型犬干呕胃扭转 `GDV`、公猫蹲砂盆尿闭与猫舔百合花自动预留最近 24/7 急诊抢救台、物理封禁 `0.00%` 猫科与法斗短头犬家庭双氧水催吐、拉取 `PIMS` 精确 `kg` 体重配包装 OCR 精算 `mg/kg` 毒量及 `VCPR` 半年肝肾生化血检一键转化每 250 家宠物医院年增效 `+$592万`）方案**：[中文](./veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.md) | [EN](./veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.en.md)
 752. **AI 金牌销售对练（`MEDDPICC Sales Roleplay`）、模拟面试与商务语言陪练（`Gong / Mindtickle / Second Nature / Hyperbound / 飞书妙记+对练` 级架构）实时语音 AI 架构设计及选型指南：从“大模型当老好人随便夸两句就通关与打分摇摆 ±18 分”到“刁钻 CFO 对抗状态机、<1.1 分证据锚定评分与新销售开单提速 42%”（通过受控对抗买方状态机 `Adversarial Persona FSM` 消除大模型讨好型放水并在独白 `>45s` 时 `<310ms` 逼真打断、`Span-Pointer` 原文切片锚定将 `MEDDPICC / STAR` 复测评分方差压至 `<1.1 分`、`EEOC / EU AI Act Annex III` 零口音歧视防火墙及 `Salesforce` 商机考前 8 分钟数字孪生热身每千名销售年增效 `+$745万`）方案**：[中文](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md) | [EN](./ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md)
 753. **跨国企业实时多语种同声传译（`Live Interpreter`）、零样本原声复刻与双语结构化会议纪要（`Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` 级架构）设计及选型指南：从“等讲完一整句才翻滞后 5 秒与把 12 亿元翻成 12 Billion”到“740ms 意群同传、0.00% 万亿量级错译与声纹锚定待办”（通过 3–5 词意群 `Wait-k` 流式预测配 `Personal Voice` 发言人原声保留将同传延迟从 `4.8s` 压至 `740ms`、数词 `AST` 科学计数法锁死 `万/亿 (10^4/10^8) ↔ Million/Billion` 实现 `0.00%` 10倍错译、投屏 PPT `<400ms` 视觉 OCR 术语锁及声纹切片绑定双语待办每 5 万小时会议年增效 `+$618万`）方案**：[中文](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.md) | [EN](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.en.md)
+754. **车载智能座舱（`Smart Cockpit`）与智能硬件多模态语音助手（`Mercedes MBUX / BMW iDrive / 理想同学 / 蔚来 NOMI / 小鹏天玑 / Cerence` 级架构：`车端高通 8295/Orin NPU + 云端大模型协同`）设计及选型指南：从“进地下车库断网连空调都开不了、后排熊孩子乱喊打开后备箱与高速看大屏分心”到“75ms 车端离线秒控、0.00% 越权控车与年省 $1,140 万云流量费”（通过车端 `8295/Orin NPU` 本地 `3B Int4 SLM` 在 `75ms` 内离线闭环 `78%` 车控指令省掉云端账单、`<20ms` `ISO 26262` 车速互锁与 6 音区波束成形物理封禁行车开舱盖与后排儿童篡改导航、功放数字参考信道 `AEC` 实现 `0.00%` 电台播客误唤醒及 `NHTSA` 行车 `<=22字` `AR-HUD` 极简播报每百万辆车年省 `+$1,140万`）方案**：[中文](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.md) | [EN](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.en.md)

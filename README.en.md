@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 753 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 753 Guides](#-2-753-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 754 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 754 Guides](#-2-754-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 753 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 754 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (730 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (731 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -827,6 +827,7 @@ flowchart LR
 751. **Veterinary Hospital Networks, 24/7 Pet Emergency ER & Toxicology Triage (`Mars Veterinary Health: Banfield / VCA / BluePearl / IDEXX Neo / ezyVet` Style) Selection Guide (`<35ms` `GDV` Bloat / Blocked-Tomcat / Lily Preemptor + `0.00%` Feline/Brachycephalic Home `H2O2` Emesis Lock + `PIMS` `mg/kg` Toxin Solver + `VCPR` Lab Gate + 5s `Trupanion` Direct-Pay): Captures `100%` of Disguised `STAT-Red` Emergencies, Converts `94.8%` of Overdue Bloodwork Checks & Generates `$5.92M/yr` Net Value per 250 Clinics**: [EN](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.en.md) | [中文](./docs/veterinary-hospital-pet-er-toxicology-triage-pims-scheduling-voice-concierge-selection-faq.md)
 752. **AI Sales Roleplay Coaching (`MEDDPICC`), Mock-Interview & Language Sparring (`Gong / Mindtickle / Second Nature / Hyperbound` Style: `Salesforce & Workday LMS`) Selection Guide (Adversarial Buyer Persona Anti-Sycophancy FSM + `>45s` Monologue CFO Interruption + Span-Locked `MEDDPICC / STAR` Rubric `<1.1 pt` Variance + `EEOC / EU AI Act Annex III` Zero-Accent-Bias Firewall): Cuts New-Hire Quota Ramp by `42%` (`5.8 → 3.4 mos`), Lifts Pre-Call Deal-Twin Win Rate by `+24.5%` & Generates `$7.45M/yr` Net Value per 1,000 Reps**: [EN](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.en.md) | [中文](./docs/ai-sales-roleplay-coaching-meddpicc-mock-interview-simulation-voice-architecture-selection-faq.md)
 753. **Multinational Enterprise Simultaneous Interpretation (`Live Interpreter`), Zero-Shot Personal Voice & Bilingual Meeting Minutes (`Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` Style) Selection Guide (`740ms` Clause-Level `Wait-k` Dubbing + Consented `Personal Voice` + Deterministic `10^4/10^8 ↔ Million/Billion` Numeral `AST` Lock + `<400ms` Slide-OCR `TMX` Glossary + `<25ms` Privilege RAM Purge): Cuts Ear-to-Ear Lag from `4.8s → 740ms`, Guarantees `0.00%` `10x` Scale Errors, Hits `99.1%` Term Accuracy & Generates `$6.18M/yr` Net Value per 50,000 Meeting Hours**: [EN](./docs/multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.en.md) | [中文](./docs/multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.md)
+754. **In-Vehicle Smart Cockpit & Multimodal Hardware Voice Assistant (`Mercedes MBUX / BMW iDrive / Tesla / NIO NOMI / Cerence` Style: `On-SoC Snapdragon 8295 / Orin NPU + Cloud 5G`) Selection Guide (`75ms` Local `NPU` `3B Int4 SLM` Cabin Fast-Track + `<20ms` `ISO 26262` Speed-Interlock & 6-Zone Seat `DOA` `RBAC` + Reference-Channel `AEC` + `NHTSA <=22-Word` `DRIVE` Mode): Guarantees `100%` Offline Garage/Tunnel Uptime, `0.00%` Unsafe Moving Actuation, Offloads `78%` of Cloud Token/5G Traffic & Saves `$11.4M/yr` per 1M Vehicles**: [EN](./docs/automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.en.md) | [中文](./docs/automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.md)
 
 ---
 

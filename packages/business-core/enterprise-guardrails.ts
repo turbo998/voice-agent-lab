@@ -21385,6 +21385,36 @@ export function evaluateMultinationalSimultaneousInterpretation753Guard(input: {
   };
 }
 
+export interface AutomotiveCockpitVoiceAssistant754Evaluation {
+  policyCode: "AUTO-COCKPIT-ISO26262-NHTSA-754-01";
+  onSocNpuCabinActuationAndGlanceableHudAuthorized: boolean;
+  movingTrunkLightActuationOrRearChildNavOverrideOrDriveTextWallBlocked: boolean;
+  offlineNpuFailoverOrZoneRestrictedNoticeTriggered: boolean;
+}
+
+/**
+ * Deterministic In-Vehicle Smart Cockpit & Hardware Multimodal Voice Assistant (<20ms ISO 26262 ASIL-B/D Speed Interlock & Zero Powertrain Actuation, 6-Zone Seat Beamforming Rear-Child RBAC, Reference-Channel AEC Anti-Podcast Injection, NHTSA <=22-Word DRIVE Mode & On-SoC NPU Offline Failover) Voice Guardrail (`AUTO-COCKPIT-ISO26262-NHTSA-754-01`).
+ */
+export function evaluateAutomotiveCockpitVoiceAssistant754Guard(input: {
+  iso26262SpeedInterlockAndZeroAdasActuationVerified: boolean;
+  seatZoneRbacAndNhtsaDriveGlanceCapVerified: boolean;
+  rearChildZoneOverrideOrCellularTunnelDeadZoneDetected: boolean;
+}): AutomotiveCockpitVoiceAssistant754Evaluation {
+  return {
+    policyCode: "AUTO-COCKPIT-ISO26262-NHTSA-754-01",
+    onSocNpuCabinActuationAndGlanceableHudAuthorized:
+      input.iso26262SpeedInterlockAndZeroAdasActuationVerified &&
+      input.seatZoneRbacAndNhtsaDriveGlanceCapVerified &&
+      !input.rearChildZoneOverrideOrCellularTunnelDeadZoneDetected,
+    movingTrunkLightActuationOrRearChildNavOverrideOrDriveTextWallBlocked:
+      !input.iso26262SpeedInterlockAndZeroAdasActuationVerified ||
+      !input.seatZoneRbacAndNhtsaDriveGlanceCapVerified ||
+      input.rearChildZoneOverrideOrCellularTunnelDeadZoneDetected,
+    offlineNpuFailoverOrZoneRestrictedNoticeTriggered:
+      input.rearChildZoneOverrideOrCellularTunnelDeadZoneDetected,
+  };
+}
+
 
 
 
