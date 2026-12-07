@@ -21295,6 +21295,36 @@ export function evaluateEnterpriseTtsBrandVoiceAvatar750Guard(input: {
   };
 }
 
+export interface VeterinaryHospitalPetErVoice751Evaluation {
+  policyCode: "VET-HOSPITAL-ER-TOXICOLOGY-751-01";
+  vcprVerifiedRefillOrWellnessAppointmentAuthorized: boolean;
+  unsafeFelineBrachycephalicEmesisOrMissedGdvBlockedCatOrExpiredVcprBlocked: boolean;
+  statRedErCrashTableAndTrupanionPreAuthTriggered: boolean;
+}
+
+/**
+ * Deterministic Veterinary Hospital Networks, 24/7 Pet Emergency ER & Toxicology Triage (<35ms GDV Bloat / Blocked Male Cat / Lily-Xylitol Preemptor, Zero Unsafe Feline/Brachycephalic Home Emesis Lock, PIMS mg/kg Toxin Solver & VCPR Bloodwork Refill Gate) Voice Guardrail (`VET-HOSPITAL-ER-TOXICOLOGY-751-01`).
+ */
+export function evaluateVeterinaryHospitalPetErVoice751Guard(input: {
+  statErPreemptAndZeroUnsafeHomeEmesisVerified: boolean;
+  mgPerKgToxinSolverAndVcprBloodworkGateVerified: boolean;
+  gdvBlockedTomcatOrToxicLilyXylitolIngestionDetected: boolean;
+}): VeterinaryHospitalPetErVoice751Evaluation {
+  return {
+    policyCode: "VET-HOSPITAL-ER-TOXICOLOGY-751-01",
+    vcprVerifiedRefillOrWellnessAppointmentAuthorized:
+      input.statErPreemptAndZeroUnsafeHomeEmesisVerified &&
+      input.mgPerKgToxinSolverAndVcprBloodworkGateVerified &&
+      !input.gdvBlockedTomcatOrToxicLilyXylitolIngestionDetected,
+    unsafeFelineBrachycephalicEmesisOrMissedGdvBlockedCatOrExpiredVcprBlocked:
+      !input.statErPreemptAndZeroUnsafeHomeEmesisVerified ||
+      !input.mgPerKgToxinSolverAndVcprBloodworkGateVerified ||
+      input.gdvBlockedTomcatOrToxicLilyXylitolIngestionDetected,
+    statRedErCrashTableAndTrupanionPreAuthTriggered:
+      input.gdvBlockedTomcatOrToxicLilyXylitolIngestionDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad751" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad751" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad751" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad751" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad751)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad751)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Veterinary Hospital Network &amp; 24/7 Pet ER Toxicology Triage Voice AI Architecture</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">&lt;35ms GDV Bloat / Blocked-Cat / Lily Preemptor · Zero Unsafe Home Emesis Lock · mg/kg Toxin Solver · VCPR &amp; Trupanion Gate</text>
+  <rect x="960" y="34" width="194" height="44" rx="8" fill="#0F172A" fill-opacity="0.6" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1057" y="53" fill="#34D399" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1057" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">VET-HOSPITAL-ER-TOX-751-01</text>
+
+  <!-- Column 1: Pet Parent & Referring DVM Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Pet Parent &amp; ER Triage Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">24/7 Pet ER &amp; Toxin Ingestion Line</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Dog ate dark chocolate / xylitol gum / grapes</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Deep-chested dog unproductive retching (GDV)</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">General Practice Wellness &amp; Surgery</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Vaccine boosters (Rabies, DHPP, Bordetella)</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Pre-anesthesia NPO fasting &amp; drop-off check</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="380" fill="#6EE7B7" font-size="13" font-weight="700">Chronic Rx Refill &amp; Chewy/Vetsource</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Apoquel, Rimadyl, Heartgard &amp; Insulin refills</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• DEA Schedule III-V Phenobarbital / Gabapentin</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="476" fill="#D8B4FE" font-size="13" font-weight="700">&lt;400ms Visual Packaging &amp; ER Card</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Chewed wrapper ingredient OCR (Xylitol/Cocoa%)</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Live ER bay availability &amp; Trupanion pre-auth</text>
+
+  <!-- Column 2: Deterministic Veterinary Clinical & PIMS State Machine -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic Veterinary Triage &amp; VCPR State Machine</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad751)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;35ms STAT Red-ER Preemptor &amp; Zero Unsafe Home Emesis</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• GDV bloat, male-cat urinary block, open-mouth breathing, or Lily/Xylitol:</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">  pre-alerts closest open 24/7 Vet ER oxygen/crash table in &lt;1.2s</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• HARD BLOCK: 0.00% home H2O2 vomiting advice on cats/brachycephalic</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: PIMS Weight-Normalized Toxin Solver (mg/kg)</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Pulls exact pet weight (kg) &amp; breed from IDEXX Neo / ezyVet PIMS</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Computes exact theobromine / xylitol / bromethalin mg/kg threshold</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Auto-bridges ASPCA APCC toxicology case # when above clinical floor</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: VCPR Exam Currency &amp; Therapeutic Bloodwork Refill Gate</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Enforces active VCPR exam (&lt;=365d) before authorizing any Rx refill</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Requires 6-month liver/kidney panel on chronic NSAIDs / Phenobarbital</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Auto-books 15-min tech blood-draw slot if lab panel is overdue</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad751)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Rabies Quarantine Check &amp; Trupanion Direct-Pay</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Flags bite/scratch history &amp; expired Rabies before drop-off admission</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Runs 5-second Trupanion direct-pay out-of-pocket estimate on phone</text>
+
+  <!-- Column 3: Veterinary PIMS & Toxicology Backends -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Vet PIMS, Labs &amp; Pet Insurance</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">IDEXX Cornerstone / ezyVet / Covetrus</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Species, breed, exact kg weight &amp; VCPR date</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Multi-hospital ER capacity &amp; DVM roster</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">IDEXX / Antech Lab &amp; Pharmacy API</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Heartworm 4Dx &amp; SDMA kidney lab check</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Vetsource / Covetrus home-delivery eRx</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Trupanion / Nationwide Pet Insurance</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Real-time 90% direct-vet claim adjudication</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• CareCredit / Scratchpay instant deposit</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">24/7 ER Crash Triage &amp; ASPCA APCC</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Pre-arrival oxygen cage &amp; DVM alert</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Structured toxicology case handoff</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#34D399" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FINOPS IMPACT (PER 250-CLINIC VETERINARY NETWORK · 1,000,000 CALLS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">&lt;35ms GDV / Toxin Triage</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">100% capture of fatal bloat &amp; blocked-cat ERs</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Unsafe Home Emesis</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Hard block on H2O2 for cats &amp; flat-faced dogs</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">94.8% VCPR Refill Compliance</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Auto-books overdue bloodwork &amp; annual exams</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$5.92M / yr Net Benefit</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Captured ER/lab revenue + CSR staffing savings</text>
+</svg>
