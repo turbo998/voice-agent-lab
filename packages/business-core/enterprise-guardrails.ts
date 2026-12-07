@@ -21535,6 +21535,36 @@ export function evaluateMultiAgentVoiceHandoffRouting758Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceBargeInTruncation759Evaluation {
+  policyCode: "VOICE-BARGE-IN-TRUNCATION-759-01";
+  uninterruptedBackchannelPassThroughOrCleanTruncatedTurnAuthorized: boolean;
+  falseBackchannelCutoffOrGhostContextOrZombieToolCommitBlocked: boolean;
+  playedAudioWordSliceAndUnreadDisclosureRequeueTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Full-Duplex Voice Barge-In, Two-Phase Soft-Ducking (-12dB) Cooperative Backchannel Filter ("Uh-huh/Yeah/嗯"), Played-Word Context Truncation (audio_end_ms) & Monotonic Turn-Epoch Tool Fencing Guardrail (`VOICE-BARGE-IN-TRUNCATION-759-01`).
+ */
+export function evaluateEnterpriseVoiceBargeInTruncation759Guard(input: {
+  softDuckBackchannelFilterAndAecVerified: boolean;
+  playedAudioWordTruncationAndTurnEpochFenceVerified: boolean;
+  trueDirectiveBargeInMidDisclosureDetected: boolean;
+}): EnterpriseVoiceBargeInTruncation759Evaluation {
+  return {
+    policyCode: "VOICE-BARGE-IN-TRUNCATION-759-01",
+    uninterruptedBackchannelPassThroughOrCleanTruncatedTurnAuthorized:
+      input.softDuckBackchannelFilterAndAecVerified &&
+      input.playedAudioWordTruncationAndTurnEpochFenceVerified &&
+      !input.trueDirectiveBargeInMidDisclosureDetected,
+    falseBackchannelCutoffOrGhostContextOrZombieToolCommitBlocked:
+      !input.softDuckBackchannelFilterAndAecVerified ||
+      !input.playedAudioWordTruncationAndTurnEpochFenceVerified ||
+      input.trueDirectiveBargeInMidDisclosureDetected,
+    playedAudioWordSliceAndUnreadDisclosureRequeueTriggered:
+      input.trueDirectiveBargeInMidDisclosureDetected,
+  };
+}
+
 
 
 
