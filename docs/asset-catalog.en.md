@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **737 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **738 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (737 Bilingual Guides)
+## 3. Solution Architect Selection Guides (738 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (714 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (715 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -781,3 +781,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 735. **Enterprise Contact Center Compliance Recording (`Dual-Channel SIPREC / WebRTC`), Real-Time `PCI-DSS v4.0` & Acoustic `PII` `WAV` Redaction, Two-Party Consent (`CIPA / BIPA / GDPR`) & `SEC 17a-4 WORM` Audit Selection Guide (Milestone `#735`: Post-Consent Zero-Buffer Gate + Edge-SBC `PCI` Media Clamp + In-RAM `±40ms` Stereo `WAV` Scrub + `KMS` Crypto-Shredding): Descopes `100%` of the Voice AI Cluster from `PCI-DSS` (`-$480k/yr`), Scrubs `99.94%` of Spoken `SSN/PII` in RAM Before Disk Flush, Eliminates `CIPA/BIPA` Pre-Consent Risk (`0.00%`) & Cuts 7-Year `WORM` Storage Cost by `-88.4%` (`-$1.42M/yr` Total Value)**: [EN](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md) | [中文](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md)
 736. **Property & Casualty (`P&C`) Auto & Home Insurance First Notice of Loss (`FNOL`: `Guidewire ClaimCenter / Duck Creek / CCC Intelligent Solutions`), Predatory Tow-Yard Bypass, `50x` Catastrophe (`CAT`) Surge Triage & Rental Sublimit Selection Guide (In-Call `<400ms` Crash-Photo `CCC` Total-Loss Scorer + Direct `Copart/IAA` Salvage Tow Bypass + `50x CAT` 4h Roof-Tarp & `$1,500 ALE` Virtual Card + `Non-Estoppel` Firewall): Saves `-$1,140/Claim` in Predatory Tow Storage, Lifts `DRP` Shop Steerage by `+34.6 pts`, Cuts Secondary `CAT` Water/Mold Damage by `-62.4%` & Saves `$8.24M/yr` per 500k Claims**: [EN](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.en.md) | [中文](./auto-home-insurance-fnol-guidewire-catastrophe-surge-tow-storage-voice-concierge-selection-faq.md)
 737. **Global Cruise Line Shipboard Satellite-Edge (`Starlink Maritime + Onboard NVIDIA L4 Containers`), Shore-Excursion "All-Aboard" Guarantee (`Oracle Fidelio SPMS`), Pre-Cruise `CBP APIS` Document Gate & Folio Reconciliation Selection Guide (Onboard `<180ms` Disconnected Edge Containers + `Ship-Time` `>=90m` Gangway Solver + `<75ms` `CDC VSP` GI Quarantine Lock & `T-14d` `SOLAS <24w` Audit): Delivers `100.0%` Offline At-Sea Continuity (`-86.4%` Satellite WAN Saved), Lifts Official Shorex Attachment from `38.4% → 64.2%` (`+$192/Cabin`), Cuts Pier Denied-Boardings by `-91.4%` & Generates `+$4.68M/Ship/Yr`**: [EN](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.en.md) | [中文](./cruise-line-onboard-satellite-edge-shore-excursion-embarkation-voice-concierge-selection-faq.md)
+738. **Commercial Real Estate (`CRE`) & Smart Building Facilities Management (`CBRE / JLL / IBM Maximo / Corrigo` Style: `BACnet` `VAV` Comfort Clamp, Overtime `HVAC` Lease Billing, `ASME A17.1` Elevator Entrapment & Loading-Dock `ACORD 25 COI` Gate) Selection Guide (`<50ms` `ASME A17.1` Fail-Safe Stalled-Cab Bridge + Suite-Scoped `BACnet [20.0°C–24.5°C]` Clamp + Locked-`SSML` `$85/hr` Overtime `HVAC` Billing & `Jones/BCS COI` Gate): Resolves `76.4%` of Hot/Cold Calls Remotely in `30s`, Captures `100%` of Overtime `HVAC` Revenue & Saves `$2.68M/yr` Across 50 Office Towers**: [EN](./commercial-building-facilities-hvac-elevator-asme-visitor-access-voice-concierge-selection-faq.en.md) | [中文](./commercial-building-facilities-hvac-elevator-asme-visitor-access-voice-concierge-selection-faq.md)

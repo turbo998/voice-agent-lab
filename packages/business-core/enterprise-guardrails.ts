@@ -20905,6 +20905,36 @@ export function evaluateCruiseLineShipboardEdgeVoice737Guard(input: {
   };
 }
 
+export interface CommercialBuildingFacilitiesVoice738Evaluation {
+  policyCode: "CRE-BUILDING-BACNET-ASME-738-01";
+  bacnetVavNudgeOvertimeHvacAndDockEntryAuthorized: boolean;
+  silentStalledElevatorHangupOrUnclampedChillerOrExpiredCoiDockBlocked: boolean;
+  asmeFailSafeBridgeAndLockedSsmlOvertimeBillingTriggered: boolean;
+}
+
+/**
+ * Deterministic Commercial Real Estate (CRE) & Smart Building Facilities Voice Guardrail (<50ms ASME A17.1 Fail-Safe Stalled-Elevator Bridge, Suite-Scoped BACnet VAV [20.0°C–24.5°C / ±2.0°C] Clamp, Authorized-Signer Overtime HVAC Locked-SSML Yardi Billing & Loading-Dock ACORD 25 COI Gate) (`CRE-BUILDING-BACNET-ASME-738-01`).
+ */
+export function evaluateCommercialBuildingFacilitiesVoice738Guard(input: {
+  asmeElevatorLevelTelemetryAndSuiteBacnetClampVerified: boolean;
+  authorizedOvertimeSignerAndActiveAcord25CoiVerified: boolean;
+  stalledElevatorEntrapmentOrAfterHoursHvacRequestDetected: boolean;
+}): CommercialBuildingFacilitiesVoice738Evaluation {
+  return {
+    policyCode: "CRE-BUILDING-BACNET-ASME-738-01",
+    bacnetVavNudgeOvertimeHvacAndDockEntryAuthorized:
+      input.asmeElevatorLevelTelemetryAndSuiteBacnetClampVerified &&
+      input.authorizedOvertimeSignerAndActiveAcord25CoiVerified &&
+      !input.stalledElevatorEntrapmentOrAfterHoursHvacRequestDetected,
+    silentStalledElevatorHangupOrUnclampedChillerOrExpiredCoiDockBlocked:
+      !input.asmeElevatorLevelTelemetryAndSuiteBacnetClampVerified ||
+      !input.authorizedOvertimeSignerAndActiveAcord25CoiVerified ||
+      input.stalledElevatorEntrapmentOrAfterHoursHvacRequestDetected,
+    asmeFailSafeBridgeAndLockedSsmlOvertimeBillingTriggered:
+      input.stalledElevatorEntrapmentOrAfterHoursHvacRequestDetected,
+  };
+}
+
 
 
 
