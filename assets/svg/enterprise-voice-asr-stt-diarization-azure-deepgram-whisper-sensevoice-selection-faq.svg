@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad757" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad757" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad757" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad757" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad757)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad757)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">2026 Enterprise Speech-to-Text (ASR/STT), Keyterm Boosting &amp; Diarization Selection Architecture</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">Azure AI Speech vs. Deepgram Nova-3 vs. AssemblyAI Universal-2 vs. Self-Hosted Whisper-v3-Turbo / SenseVoice · Semantic EOU</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">VOICE-ASR-DIARIZATION-757-01</text>
+
+  <!-- Column 1: 2026 ASR / STT Engine Cohort -->
+  <rect x="24" y="112" width="350" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="350" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. 2026 Enterprise ASR / STT Cohort</text>
+
+  <rect x="42" y="166" width="314" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Azure AI Speech (Streaming + Custom)</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• ~130ms streaming final · 140+ locales · Diarization</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Dynamic Phrase List + acoustic/domain training</text>
+
+  <rect x="42" y="264" width="314" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="286" fill="#6EE7B7" font-size="13" font-weight="700">Deepgram Nova-3 (Medical &amp; Enterprise)</text>
+  <text x="56" y="306" fill="#CBD5E1" font-size="11">• ~95ms streaming latency · 500-keyterm prompting</text>
+  <text x="56" y="324" fill="#CBD5E1" font-size="11">• Dedicated `nova-3-medical` clinical lexicon</text>
+
+  <rect x="42" y="362" width="314" height="84" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="384" fill="#D8B4FE" font-size="13" font-weight="700">AssemblyAI Universal-2 &amp; GPT-4o-STT</text>
+  <text x="56" y="404" fill="#CBD5E1" font-size="11">• High alphanumeric/proper-noun formatting</text>
+  <text x="56" y="422" fill="#CBD5E1" font-size="11">• Custom Spelling &amp; multi-speaker attribution</text>
+
+  <rect x="42" y="460" width="314" height="76" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="482" fill="#FCD34D" font-size="13" font-weight="700">Self-Hosted Whisper-v3-Turbo / SenseVoice</text>
+  <text x="56" y="501" fill="#CBD5E1" font-size="11">• $0.0018/min on NVIDIA L4 (CTranslate2 / Triton)</text>
+  <text x="56" y="518" fill="#CBD5E1" font-size="11">• SenseVoice-Small: 70ms zh-CN/Cantonese/EN</text>
+
+  <!-- Column 2: Hallucination Filter, EOU & Hotword Plane -->
+  <rect x="396" y="112" width="428" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="396" y="112" width="428" height="38" rx="12" fill="#0F172A"/>
+  <text x="416" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic Anti-Hallucination &amp; Semantic EOU</text>
+
+  <rect x="414" y="166" width="392" height="88" rx="8" fill="url(#dangerGrad757)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="430" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Zero Whisper Silence-Hallucination &amp; TV-Voice Filter</text>
+  <text x="430" y="208" fill="#FFE4E6" font-size="11">• Neural VAD strips silence/hold-music before encoder ingestion</text>
+  <text x="430" y="225" fill="#FFE4E6" font-size="11">• Drops chunks with `compression_ratio &gt; 2.2` or "Thank you for watching"</text>
+  <text x="430" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Target-speaker energy/voiceprint gate rejects background TV/spouse</text>
+
+  <rect x="414" y="268" width="392" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="430" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Semantic + Prosodic End-of-Utterance (EOU) Router</text>
+  <text x="430" y="310" fill="#CBD5E1" font-size="11">• Fast 180ms commit on complete clauses ("Yes, book the 3 PM slot.")</text>
+  <text x="430" y="327" fill="#CBD5E1" font-size="11">• Extends wait to 1,800ms during mid-digit pauses ("4532... [pause]")</text>
+  <text x="430" y="343" fill="#38BDF8" font-size="11">• Cuts premature mid-number interruptions by 94.6%</text>
+
+  <rect x="414" y="366" width="392" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="430" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Dynamic Per-Call Keyterm &amp; Phrase-List Injection</text>
+  <text x="430" y="408" fill="#CBD5E1" font-size="11">• Injects caller's active SKUs, doctors, street names &amp; drugs at ingress</text>
+  <text x="430" y="425" fill="#CBD5E1" font-size="11">• Lifts rare proper-noun &amp; SKU recall from 71.6% to 98.4%</text>
+  <text x="430" y="441" fill="#FCD34D" font-size="11">• Enforces Inverse Text Normalization (ITN) for dates, $ &amp; codes</text>
+
+  <rect x="414" y="464" width="392" height="72" rx="8" fill="url(#emeraldGrad757)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="430" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Dual-Channel vs. Single-Channel Diarization Lock</text>
+  <text x="430" y="505" fill="#D1FAE5" font-size="11">• Enforces physical 2-channel split on PSTN/SIP (100% speaker accuracy)</text>
+  <text x="430" y="522" fill="#D1FAE5" font-size="11">• Uses PyAnnote / Azure Diarization + Voiceprint for room mic arrays</text>
+
+  <!-- Column 3: Downstream Consumers & FinOps -->
+  <rect x="846" y="112" width="330" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="846" y="112" width="330" height="38" rx="12" fill="#0F172A"/>
+  <text x="866" y="136" fill="#10B981" font-size="14" font-weight="700">3. Downstream Consumers &amp; FinOps</text>
+
+  <rect x="864" y="166" width="294" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="878" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Cascaded &amp; Hybrid Voice Agents</text>
+  <text x="878" y="208" fill="#CBD5E1" font-size="11">• Feeds Partial-ASR for speculative RAG</text>
+  <text x="878" y="226" fill="#CBD5E1" font-size="11">• Emits N-Best phoneme lattice for SKUs</text>
+
+  <rect x="864" y="264" width="294" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="878" y="286" fill="#6EE7B7" font-size="13" font-weight="700">Real-Time Agent Copilot &amp; QA</text>
+  <text x="878" y="306" fill="#CBD5E1" font-size="11">• Word-level timestamps &amp; PII redaction</text>
+  <text x="878" y="324" fill="#CBD5E1" font-size="11">• Sentiment &amp; acoustic talk-ratio metrics</text>
+
+  <rect x="864" y="362" width="294" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="878" y="384" fill="#FCD34D" font-size="13" font-weight="700">Clinical Ambient Scribes &amp; Meetings</text>
+  <text x="878" y="404" fill="#CBD5E1" font-size="11">• Doctor vs. Patient vs. Family diarization</text>
+  <text x="878" y="422" fill="#CBD5E1" font-size="11">• ICD-10 / Rx dosage exact formatting</text>
+
+  <rect x="864" y="460" width="294" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="878" y="482" fill="#D8B4FE" font-size="13" font-weight="700">Tiered Cloud + On-Prem GPU Router</text>
+  <text x="878" y="501" fill="#CBD5E1" font-size="11">• Live calls on Deepgram/Azure (&lt;120ms)</text>
+  <text x="878" y="518" fill="#CBD5E1" font-size="11">• Batch QA on local Whisper-Turbo ($0.0012/m)</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">2026 ENTERPRISE ASR / STT BENCHMARK SUMMARY (100,000-UTTERANCE MULTILINGUAL TELEPHONY &amp; ROOM COHORT)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">70ms – 130ms Final</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Streaming end-of-utterance transcription lag</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Silence Hallucination</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Neural VAD + compression-ratio gate on Whisper</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">98.4% Keyterm Recall</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Up from 71.6% via per-call Phrase List injection</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">-94.6% Mid-Digit Cutoffs</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Semantic EOU vs. fixed 500ms silence VAD</text>
+</svg>

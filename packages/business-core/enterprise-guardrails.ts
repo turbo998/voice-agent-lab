@@ -21475,6 +21475,36 @@ export function evaluateEcommerceLivestreamShowroomAvatar756Guard(input: {
   };
 }
 
+export interface EnterpriseAsrSttDiarization757Evaluation {
+  policyCode: "VOICE-ASR-STT-DIARIZATION-757-01";
+  cleanPrimarySpeakerTranscriptAndNBestLatticeAuthorized: boolean;
+  whisperSilenceHallucinationOrMidDigitCutoffOrBackgroundTvLeakBlocked: boolean;
+  elastic1800msDigitHoldWindowOrBackgroundVoiceDropTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Speech-to-Text (ASR/STT), Dynamic Per-Call Keyterm Boosting, Silero Neural VAD + Compression-Ratio Anti-Hallucination Gate, Slot-Aware Semantic End-of-Utterance (EOU) & Primary-Caller Voiceprint Diarization Guardrail (`VOICE-ASR-STT-DIARIZATION-757-01`).
+ */
+export function evaluateEnterpriseAsrSttDiarization757Guard(input: {
+  neuralVadSilenceGateAndCompressionRatioVerified: boolean;
+  dynamicKeytermBoostAndSemanticEouDigitHoldVerified: boolean;
+  incompleteMultiDigitSlotOrFarFieldBackgroundTvDetected: boolean;
+}): EnterpriseAsrSttDiarization757Evaluation {
+  return {
+    policyCode: "VOICE-ASR-STT-DIARIZATION-757-01",
+    cleanPrimarySpeakerTranscriptAndNBestLatticeAuthorized:
+      input.neuralVadSilenceGateAndCompressionRatioVerified &&
+      input.dynamicKeytermBoostAndSemanticEouDigitHoldVerified &&
+      !input.incompleteMultiDigitSlotOrFarFieldBackgroundTvDetected,
+    whisperSilenceHallucinationOrMidDigitCutoffOrBackgroundTvLeakBlocked:
+      !input.neuralVadSilenceGateAndCompressionRatioVerified ||
+      !input.dynamicKeytermBoostAndSemanticEouDigitHoldVerified ||
+      input.incompleteMultiDigitSlotOrFarFieldBackgroundTvDetected,
+    elastic1800msDigitHoldWindowOrBackgroundVoiceDropTriggered:
+      input.incompleteMultiDigitSlotOrFarFieldBackgroundTvDetected,
+  };
+}
+
 
 
 
