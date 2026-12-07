@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **755 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **756 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（755 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（756 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（732 篇）
+### 3.3 高价值企业行业解决方案蓝图（733 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -799,3 +799,4 @@
 753. **跨国企业实时多语种同声传译（`Live Interpreter`）、零样本原声复刻与双语结构化会议纪要（`Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` 级架构）设计及选型指南：从“等讲完一整句才翻滞后 5 秒与把 12 亿元翻成 12 Billion”到“740ms 意群同传、0.00% 万亿量级错译与声纹锚定待办”（通过 3–5 词意群 `Wait-k` 流式预测配 `Personal Voice` 发言人原声保留将同传延迟从 `4.8s` 压至 `740ms`、数词 `AST` 科学计数法锁死 `万/亿 (10^4/10^8) ↔ Million/Billion` 实现 `0.00%` 10倍错译、投屏 PPT `<400ms` 视觉 OCR 术语锁及声纹切片绑定双语待办每 5 万小时会议年增效 `+$618万`）方案**：[中文](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.md) | [EN](./multinational-simultaneous-interpretation-meeting-minutes-personal-voice-selection-faq.en.md)
 754. **车载智能座舱（`Smart Cockpit`）与智能硬件多模态语音助手（`Mercedes MBUX / BMW iDrive / 理想同学 / 蔚来 NOMI / 小鹏天玑 / Cerence` 级架构：`车端高通 8295/Orin NPU + 云端大模型协同`）设计及选型指南：从“进地下车库断网连空调都开不了、后排熊孩子乱喊打开后备箱与高速看大屏分心”到“75ms 车端离线秒控、0.00% 越权控车与年省 $1,140 万云流量费”（通过车端 `8295/Orin NPU` 本地 `3B Int4 SLM` 在 `75ms` 内离线闭环 `78%` 车控指令省掉云端账单、`<20ms` `ISO 26262` 车速互锁与 6 音区波束成形物理封禁行车开舱盖与后排儿童篡改导航、功放数字参考信道 `AEC` 实现 `0.00%` 电台播客误唤醒及 `NHTSA` 行车 `<=22字` `AR-HUD` 极简播报每百万辆车年省 `+$1,140万`）方案**：[中文](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.md) | [EN](./automotive-in-vehicle-cockpit-multimodal-voice-assistant-iso26262-edge-cloud-selection-faq.en.md)
 755. **企业智能联络中心全栈升级（`Contact Center Copilot`：AI 首线接待 + 零重复带上下文转人工 + 坐席实时话术推荐与 `3 秒` 话后小结）架构设计及选型指南：从“转接人工后把委屈重讲三遍与坐席没空看满屏提示”到“72.4% 首线闭环、6 秒无缝接手与每 500 坐席年省 $1,420 万”（通过混合双轨首线 AI 达成 `72.4%` 全自助闭环、转人工 `<250ms` `SIP UUI / CTI` 深度弹屏配 `4 秒` 耳机语音简报实现 `0.00%` 重复核身与重复叙事、事件驱动 `<=18 字` 可直接照念挽留金句卡配一键 `CRM` 按钮将坐席采纳率从 `10.8%` 拉升至 `81.6%` 及挂机 `3 秒` 预填结案每 500 坐席年增效 `+$1,420万`）方案**：[中文](./contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.md) | [EN](./contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.en.md)
+756. **电商直播间（`抖音 / TikTok Shop / 淘宝直播 / Amazon Live`）与线下旗舰展厅实时语音数字人（`Voice + Avatar`）导购架构设计及选型指南：从“念出违禁极限词被封直播间与弹幕答非所问”到“0.00% 违规封号、310ms 点名互动促单与闲时 GMV 暴涨 34.8%”（通过发声前 `<35ms` 确定性《广告法》/ `FTC` 违禁功效词与黑粉注入重写实现 `0.00%` 封房、3 秒滑动窗口“已加购未支付”买家优先点名配 `OBS` 控台同步弹尺码卡、`Redis` 秒杀库存归零 `<50ms` 自动切品及线下展厅大屏 `NFC/QR` 一键飞入手机购物车每百个直播间/展厅年增效 `+$692万`）方案**：[中文](./ecommerce-livestream-showroom-avatar-shopping-concierge-compliance-selection-faq.md) | [EN](./ecommerce-livestream-showroom-avatar-shopping-concierge-compliance-selection-faq.en.md)

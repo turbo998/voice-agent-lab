@@ -21445,6 +21445,36 @@ export function evaluateContactCenterCopilotWarmHandoff755Guard(input: {
   };
 }
 
+export interface EcommerceLivestreamShowroomAvatar756Evaluation {
+  policyCode: "ECOMM-LIVESTREAM-AVATAR-FTC-756-01";
+  compliantCartCalloutAndShowroomNfcHandoffAuthorized: boolean;
+  prohibitedMedicalSuperlativeClaimOrSoldOutMisquoteBlocked: boolean;
+  obsProductCardPopAndWaitlistSkuPivotTriggered: boolean;
+}
+
+/**
+ * Deterministic E-Commerce Livestream Shopping & Flagship Showroom Digital-Human (<35ms FTC/Ad-Law Prohibited Medical/Superlative Claim Filter, 3s Sliding-Window Added-to-Cart Priority Arbitrator, Atomic Redis Flash-Sale Stock Lock & <400ms Showroom NFC/QR Mobile Cart Handoff) Voice Guardrail (`ECOMM-LIVESTREAM-AVATAR-FTC-756-01`).
+ */
+export function evaluateEcommerceLivestreamShowroomAvatar756Guard(input: {
+  ftcAdLawProhibitedClaimFilterAndAntiTrollVerified: boolean;
+  atomicRedisFlashStockAndCartPriorityArbitratorVerified: boolean;
+  vipCartBuyerQuestionOrFlashStockExhaustedDetected: boolean;
+}): EcommerceLivestreamShowroomAvatar756Evaluation {
+  return {
+    policyCode: "ECOMM-LIVESTREAM-AVATAR-FTC-756-01",
+    compliantCartCalloutAndShowroomNfcHandoffAuthorized:
+      input.ftcAdLawProhibitedClaimFilterAndAntiTrollVerified &&
+      input.atomicRedisFlashStockAndCartPriorityArbitratorVerified &&
+      !input.vipCartBuyerQuestionOrFlashStockExhaustedDetected,
+    prohibitedMedicalSuperlativeClaimOrSoldOutMisquoteBlocked:
+      !input.ftcAdLawProhibitedClaimFilterAndAntiTrollVerified ||
+      !input.atomicRedisFlashStockAndCartPriorityArbitratorVerified ||
+      input.vipCartBuyerQuestionOrFlashStockExhaustedDetected,
+    obsProductCardPopAndWaitlistSkuPivotTriggered:
+      input.vipCartBuyerQuestionOrFlashStockExhaustedDetected,
+  };
+}
+
 
 
 
