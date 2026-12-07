@@ -21565,6 +21565,36 @@ export function evaluateEnterpriseVoiceBargeInTruncation759Guard(input: {
   };
 }
 
+export interface VoiceFoundationModel2026Selection760Evaluation {
+  policyCode: "VOICE-FOUNDATION-MODELS-2026-760-01";
+  compactedS2sSessionAndSharedCnvAuthorized: boolean;
+  quadraticAudioTokenExplosionOrUnwrapped7bToolCallOrSingleRegionDropBlocked: boolean;
+  sub180msHotFailoverAndAudioHistoryCompactionTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Real-Time Voice & Multimodal Foundation Models (Azure OpenAI GPT-Realtime vs. Google Gemini Flash Live vs. Amazon Nova Sonic vs. Self-Hosted Qwen2.5-Omni / Ultravox, K=3 Sliding-Window Audio-to-Text Context Compaction, Shared-CNV SSML Takeover & <180ms 3-Tier Hot Failover) Guardrail (`VOICE-FOUNDATION-MODELS-2026-760-01`).
+ */
+export function evaluateVoiceFoundationModel2026Selection760Guard(input: {
+  slidingWindowAudioTokenCompactionAndSsmlWrapVerified: boolean;
+  multiRegionHotFailoverAndBlackboardPreservedVerified: boolean;
+  primaryRegion429OrTurnCountOver3Detected: boolean;
+}): VoiceFoundationModel2026Selection760Evaluation {
+  return {
+    policyCode: "VOICE-FOUNDATION-MODELS-2026-760-01",
+    compactedS2sSessionAndSharedCnvAuthorized:
+      input.slidingWindowAudioTokenCompactionAndSsmlWrapVerified &&
+      input.multiRegionHotFailoverAndBlackboardPreservedVerified &&
+      !input.primaryRegion429OrTurnCountOver3Detected,
+    quadraticAudioTokenExplosionOrUnwrapped7bToolCallOrSingleRegionDropBlocked:
+      !input.slidingWindowAudioTokenCompactionAndSsmlWrapVerified ||
+      !input.multiRegionHotFailoverAndBlackboardPreservedVerified ||
+      input.primaryRegion429OrTurnCountOver3Detected,
+    sub180msHotFailoverAndAudioHistoryCompactionTriggered:
+      input.primaryRegion429OrTurnCountOver3Detected,
+  };
+}
+
 
 
 

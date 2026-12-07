@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad760" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad760" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad760" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad760" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad760)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad760)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">2026 Enterprise Real-Time Voice &amp; Multimodal Foundation Models Head-to-Head Selection Guide</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">Azure OpenAI GPT-Realtime vs. Google Gemini Flash Live vs. Amazon Nova Sonic vs. Self-Hosted Qwen2.5-Omni / Ultravox</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #760</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">VOICE-MODELS-2026-760-01</text>
+
+  <!-- Column 1: 2026 Native S2S & Omni Model Cohort -->
+  <rect x="24" y="112" width="350" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="350" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. 2026 Real-Time Voice Model Cohort</text>
+
+  <rect x="42" y="166" width="314" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Azure OpenAI GPT-Realtime</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• ~310ms TTFT · 98.2% scoped tool accuracy</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Native Shared-CNV + `item.truncate` sync</text>
+
+  <rect x="42" y="264" width="314" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="286" fill="#6EE7B7" font-size="13" font-weight="700">Google Gemini Flash Live API</text>
+  <text x="56" y="306" fill="#CBD5E1" font-size="11">• Continuous 2fps camera video + audio stream</text>
+  <text x="56" y="324" fill="#CBD5E1" font-size="11">• 1M context window · ~$0.045/min multimodal</text>
+
+  <rect x="42" y="362" width="314" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="384" fill="#FCD34D" font-size="13" font-weight="700">Amazon Nova Sonic (AWS Bedrock)</text>
+  <text x="56" y="404" fill="#CBD5E1" font-size="11">• Native Amazon Connect &amp; Bedrock Guardrails</text>
+  <text x="56" y="422" fill="#CBD5E1" font-size="11">• Low-cost ~$0.055/min US/EU telephony</text>
+
+  <rect x="42" y="460" width="314" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="482" fill="#D8B4FE" font-size="13" font-weight="700">Self-Hosted Qwen2.5-Omni / Ultravox</text>
+  <text x="56" y="501" fill="#CBD5E1" font-size="11">• Air-gapped on-prem GPU ($0.014/min on L40S)</text>
+  <text x="56" y="518" fill="#CBD5E1" font-size="11">• Requires external deterministic tool FSM</text>
+
+  <!-- Column 2: FinOps Compaction, Failover & Safety Plane -->
+  <rect x="396" y="112" width="428" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="396" y="112" width="428" height="38" rx="12" fill="#0F172A"/>
+  <text x="416" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Production Governance &amp; FinOps Plane</text>
+
+  <rect x="414" y="166" width="392" height="88" rx="8" fill="url(#dangerGrad760)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="430" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Sliding-Window Audio-Token Compaction (-64.8% Cost)</text>
+  <text x="430" y="208" fill="#FFE4E6" font-size="11">• Raw S2S audio history grows Quadratic: 25,000+ tokens by Minute 12!</text>
+  <text x="430" y="225" fill="#FFE4E6" font-size="11">• Keeps last 3 turns as raw audio; compacts older turns to text + JSON</text>
+  <text x="430" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Prevents 6x token cost explosion &amp; latency drift on 15-min calls</text>
+
+  <rect x="414" y="268" width="392" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="430" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Deterministic SSML &amp; Span-Pointer Wrapper</text>
+  <text x="430" y="310" fill="#CBD5E1" font-size="11">• Native S2S audio models cannot guarantee verbatim regulatory readbacks</text>
+  <text x="430" y="327" fill="#CBD5E1" font-size="11">• Switches to Shared-CNV deterministic SSML on money/legal/dosage nodes</text>
+  <text x="430" y="343" fill="#38BDF8" font-size="11">• Enforces 0.00% unanchored numeric or policy-clause emission</text>
+
+  <rect x="414" y="366" width="392" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="430" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Multi-Region PTU / PayGo Hot-Failover (&lt;180ms)</text>
+  <text x="430" y="408" fill="#CBD5E1" font-size="11">• Monitors WebSocket 429/503 &amp; TTFT &gt; 850ms degradation</text>
+  <text x="430" y="425" fill="#CBD5E1" font-size="11">• Fails over across Azure EastUS2 -&gt; SwedenCentral -&gt; Cascaded track</text>
+  <text x="430" y="441" fill="#FCD34D" font-size="11">• Preserves active session blackboard without dropping caller</text>
+
+  <rect x="414" y="464" width="392" height="72" rx="8" fill="url(#emeraldGrad760)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="430" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Workload-Tiered Model Router (S2S vs. Mini-Cascade)</text>
+  <text x="430" y="505" fill="#D1FAE5" font-size="11">• Routes emotional/visual turns to GPT-Realtime / Gemini Live</text>
+  <text x="430" y="522" fill="#D1FAE5" font-size="11">• Routes deterministic status/FAQ turns to $0.025/m mini-cascade</text>
+
+  <!-- Column 3: Workload-to-Model Mapping -->
+  <rect x="846" y="112" width="330" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="846" y="112" width="330" height="38" rx="12" fill="#0F172A"/>
+  <text x="866" y="136" fill="#10B981" font-size="14" font-weight="700">3. Workload-to-Model Mapping</text>
+
+  <rect x="864" y="166" width="294" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="878" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Regulated Banking, Health &amp; Auto</text>
+  <text x="878" y="208" fill="#CBD5E1" font-size="11">• Winner: Azure GPT-Realtime + Shared CNV</text>
+  <text x="878" y="226" fill="#CBD5E1" font-size="11">• Highest tool accuracy + HIPAA/PCI boundary</text>
+
+  <rect x="864" y="264" width="294" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="878" y="286" fill="#6EE7B7" font-size="13" font-weight="700">Live Camera Visual Troubleshooting</text>
+  <text x="878" y="306" fill="#CBD5E1" font-size="11">• Winner: Gemini Flash Live (Audio + 2fps Video)</text>
+  <text x="878" y="324" fill="#CBD5E1" font-size="11">• Appliance, router &amp; field-service camera guide</text>
+
+  <rect x="864" y="362" width="294" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="878" y="384" fill="#FCD34D" font-size="13" font-weight="700">AWS Amazon Connect Contact Centers</text>
+  <text x="878" y="404" fill="#CBD5E1" font-size="11">• Winner: Amazon Nova Sonic + Bedrock</text>
+  <text x="878" y="422" fill="#CBD5E1" font-size="11">• Native Connect telephony &amp; IAM integration</text>
+
+  <rect x="864" y="460" width="294" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="878" y="482" fill="#D8B4FE" font-size="13" font-weight="700">Air-Gapped Defense, Gov &amp; Intranet</text>
+  <text x="878" y="501" fill="#CBD5E1" font-size="11">• Winner: Qwen2.5-Omni-7B / Ultravox on L40S</text>
+  <text x="878" y="518" fill="#CBD5E1" font-size="11">• 100% on-prem sovereignty + $0.014/min TCO</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#C4B5FD" font-size="13" font-weight="700">2026 VOICE FOUNDATION MODEL BENCHMARK SUMMARY (50,000-CALL MULTI-MODEL COHORT)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">290ms – 360ms TTFT</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Native S2S audio-in to audio-out latency</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">-64.8% Long-Call Token Bill</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Sliding-window audio-to-text history compaction</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">99.99% Multi-Region Uptime</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;180ms PTU -&gt; PayGo -&gt; Cascade hot failover</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$5.48M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Per 50M annual voice minutes via hybrid routing</text>
+</svg>

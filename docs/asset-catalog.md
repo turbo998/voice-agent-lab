@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **759 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **760 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（759 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（760 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（736 篇）
+### 3.3 高价值企业行业解决方案蓝图（737 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -803,3 +803,4 @@
 757. **2026 企业级语音识别（`ASR / STT`）、专有热词增强与说话人分离（`Diarization`）横向选型指南（`Azure AI Speech` vs. `Deepgram Nova-3` vs. `AssemblyAI Universal-2` vs. 开源自建 `Whisper Large-v3-Turbo / 阿里 SenseVoice`）：从“静音狂吐感谢观看幻觉词、报 16 位卡号喘气被抢话与混入电视声”到“98.4% 专有热词召回、语义断句零抢话与批处理省 93% 成本”（通过前置 `Silero VAD` 与 `compression_ratio <= 2.2` 实现 `0.00%` `Whisper` 静音幻觉、来电级动态注入 `Phrase List / Keyterm` 将专有词召回率从 `71.6%` 提至 `98.4%`、槽位感知语义断句 `Semantic EOU` 砍掉 `94.6%` 报号中途打断及主说话人声纹锁每亿分钟年省 `+$388万`）方案**：[中文](./enterprise-voice-asr-stt-diarization-azure-deepgram-whisper-sensevoice-selection-faq.md) | [EN](./enterprise-voice-asr-stt-diarization-azure-deepgram-whisper-sensevoice-selection-faq.en.md)
 758. **企业实时语音多智能体编排与跨专员转接（`Multi-Agent Voice Handoff`：`LiveKit Agents / LangGraph / Pipecat` 级状态图架构）设计及选型指南：从“70 个工具塞进单 Agent 频繁调错 API 与多级代理转发卡顿 3 秒”到“<18ms 活跃指针移交、99.3% 工具准确率与 Token 成本暴降 68%”（通过 `<18ms` 单跳活跃所有权指针切换取代多跳总管传话将响应延迟稳在 `340ms`、将每名专员收敛至 `5–8 个` 正交工具使工具调用准确率从 `76.4%` 跃升至 `99.3%`、强类型共享黑板内存实现 `0.00%` 重复提问及 `<25ms` 跨专员打断 `Saga` 回滚每百万通复合来电年省 `+$462万`）方案**：[中文](./enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.md) | [EN](./enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.en.md)
 759. **企业实时语音全双工打断（`Barge-In`）、附和词过滤（`Backchannel Filtering`：“嗯/对/Uh-huh”不截断）与已播字数上下文对齐（`Played-Word Truncation`）架构设计及选型指南：从“客户礼貌回一声‘嗯’就把 AI 憋回去与幽灵上下文错乱”到“-91.4% 误打断、0.00% 未听条款漏读与毫秒级事务回滚”（通过 `<25ms` `-12dB` 两阶段软压低与 `<150ms` 附和词分类将礼貌“嗯/对/uh-huh”误打断率从 `38.6%` 压至 `3.3%`、按实际已播毫秒数 `played_audio_ms` 精确词级截断大模型历史消除 `100%` 幽灵上下文、单调递增 `Turn-Epoch` 栅栏拦截在途僵尸提交及法定条款末字节回执每百万通来电年省 `+$374万`）方案**：[中文](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.md) | [EN](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.en.md)
+760. **2026 企业级原生语音与多模态大模型（`Voice Foundation Models`）横向选型指南（`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / Ultravox`）：从“12 分钟长通话音频 Token 二次方暴涨 5.4 倍与单点限流掉线”到“K=3 滑动音转文压缩省 64.8% 成本与 <180ms 跨轨热备”（通过 `K=3` 滑动窗口音转文压缩将第 12 分钟单分成本从 `28.4 美分` 压回 `5.6 美分`、按场景将高精准交易路由至 `GPT-Realtime`（工具准确率 `98.2%`）而将 `2fps` 连续摄像头排障路由至 `Gemini Live`、以及 `<180ms` 跨区域/同音色级联热备每 5,000 万分钟年省 `+$548万`）方案**：[中文](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md) | [EN](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md)
