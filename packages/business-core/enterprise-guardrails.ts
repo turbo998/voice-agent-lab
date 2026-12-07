@@ -21175,6 +21175,36 @@ export function evaluateSolarBatteryVppHomeownerVoice746Guard(input: {
   };
 }
 
+export interface ThemeParkSkiResortGuestVoice747Evaluation {
+  policyCode: "THEME-PARK-RESORT-CODE-ADAM-747-01";
+  stormMultiExperiencePassOrVirtualDasQueueAuthorized: boolean;
+  adaMedicalDiagnosisInterrogationOrUnverifiedAllergenOrCrowdStampedeBlocked: boolean;
+  codeAdamRfidSecurityBridgeOrAnaphylaxisPurpleTrayTriggered: boolean;
+}
+
+/**
+ * Deterministic Theme Park, Ski Resort & Mega-Attraction Guest Concierge (<30ms Code Adam Lost-Child RFID Wristband Preemptor, SCADA Weather Downtime Multi-Experience Pass Recovery, ADA Title III Zero-Diagnosis Privacy Firewall & Anaphylaxis Purple-Tray POS Lock) Voice Guardrail (`THEME-PARK-RESORT-CODE-ADAM-747-01`).
+ */
+export function evaluateThemeParkSkiResortGuestVoice747Guard(input: {
+  codeAdamRfidPreemptAndZeroAdaMedicalInterrogationVerified: boolean;
+  scadaWeatherMultiPassAndAllergenPurpleTrayVerified: boolean;
+  missingChildCodeAdamOrSevereAnaphylaxisAllergyDetected: boolean;
+}): ThemeParkSkiResortGuestVoice747Evaluation {
+  return {
+    policyCode: "THEME-PARK-RESORT-CODE-ADAM-747-01",
+    stormMultiExperiencePassOrVirtualDasQueueAuthorized:
+      input.codeAdamRfidPreemptAndZeroAdaMedicalInterrogationVerified &&
+      input.scadaWeatherMultiPassAndAllergenPurpleTrayVerified &&
+      !input.missingChildCodeAdamOrSevereAnaphylaxisAllergyDetected,
+    adaMedicalDiagnosisInterrogationOrUnverifiedAllergenOrCrowdStampedeBlocked:
+      !input.codeAdamRfidPreemptAndZeroAdaMedicalInterrogationVerified ||
+      !input.scadaWeatherMultiPassAndAllergenPurpleTrayVerified ||
+      input.missingChildCodeAdamOrSevereAnaphylaxisAllergyDetected,
+    codeAdamRfidSecurityBridgeOrAnaphylaxisPurpleTrayTriggered:
+      input.missingChildCodeAdamOrSevereAnaphylaxisAllergyDetected,
+  };
+}
+
 
 
 

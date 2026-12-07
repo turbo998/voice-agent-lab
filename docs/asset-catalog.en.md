@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **746 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **747 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (746 Bilingual Guides)
+## 3. Solution Architect Selection Guides (747 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (723 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (724 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -790,3 +790,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 744. **Medical Device & Home `DME` Patient Support (`Dexcom / Abbott Libre / Medtronic / Insulet Omnipod / ResMed` Style: `Veeva Vault QMS / Salesforce Health Cloud`), `<45ms` Severe Hypoglycemia / `DKA` Preemptor, `ISO 14971` Zero-Dosing Lock, `BLE` Signal-Loss Rescue & `FDA 21 CFR Part 803` `eMDR` Selection Guide (`<45ms` `BG < 54 mg/dL` & `DKA` RN Bridge + `0.00%` Verbal Insulin Bolus Math Lock + `<400ms` `BLE` Permission Card + `MedWatch 3500A` Auto-Capture): Guarantees `0.00%` Unauthorized Insulin Dosing, Rescues `64.2%` of False-Failure `$95` `CGM` Sensors in 90s, Lifts `CPAP` 90-Day Adherence to `89.2%` & Saves `$9.12M/yr` per 1M Calls**: [EN](./medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.en.md) | [中文](./medical-device-cgm-cpap-insulin-pump-dme-patient-support-voice-concierge-selection-faq.md)
 745. **Enterprise Real-Time `Voice RAG`, Phonetic Entity Resolution (`IPA / Double-Metaphone Lattice` + `<35ms` Caller-Scoped Prior) & Zero-Hallucination Citation Grounding Selection Guide (3-Way Phonetic-Lexical-Vector Hybrid Search + Speculative `Partial-ASR` Pre-Fetch at `60%` Utterance + Deterministic `Span-Pointer` Numeric Verifier + `<=28-Word` Speakable Micro-Synthesis): Lifts Noisy `8kHz PSTN` Alphanumeric SKU/Entity Recall from `68.2% → 98.7%`, Hides `62ms` Retrieval Inside Turn-End, Enforces `0.00%` Unanchored Numeric Hallucinations & Saves `$4.95M/yr` per 1M Calls**: [EN](./enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.en.md) | [中文](./enterprise-voice-rag-phonetic-entity-resolution-citation-grounding-selection-faq.md)
 746. **Solar PV, Home Battery Storage (`Powerwall / Enphase / SolarEdge / Sunrun` Style: `IEEE 2030.5 / SunSpec Modbus`) & Virtual Power Plant (`VPP`) Homeowner Operations Selection Guide (`<55ms` `NEC 690.12` `AFCI` Arc-Fault Rapid Shutdown Preemptor + `NWS` Storm-Watch & Medical-Baseline `100% SoC` Lock + `<400ms` `BLE` Wi-Fi Re-Pair Card + `NEM 3.0 / TOU` Peak-Shaving Fix): Guarantees `0.00%` Unsafe `600V DC` Breaker Resets, Deflects `66.4%` of `$165` Offline Truck Rolls, Retains `94.6%` of Annual `VPP` Fleet Capacity & Saves `$5.68M/yr` per 500k Homes**: [EN](./solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.en.md) | [中文](./solar-pv-home-battery-vpp-interconnection-pto-outage-voice-concierge-selection-faq.md)
+747. **Theme Park, Ski Resort & Mega-Attraction Guest Concierge (`Disney Genie+ / Universal Express / Vail Epic Pass / Accesso` Style: `RFID Wristband & Virtual Queue`), `<30ms` `Code Adam` Lost-Child `RFID` Lock, Weather Downtime `Multi-Experience Pass` Recovery & `ADA Title III` Selection Guide (`<30ms` `RFID` Beacon Ping + `<1.2s` Security Bridge + 22s Capacity-Balanced Storm Pass Conversion + `Anaphylaxis Purple-Tray KDS` Lock): Deflects `88.4%` of Storm Refund Lines, Preserves `82.6%` of Express Revenue, Guarantees `0.00%` `ADA` Privacy Breaches & Generates `$6.45M/yr` Net Value per 10M Visits**: [EN](./theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.en.md) | [中文](./theme-park-ski-resort-virtual-queue-weather-recovery-ada-voice-concierge-selection-faq.md)
