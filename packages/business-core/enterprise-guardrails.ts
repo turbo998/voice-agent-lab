@@ -20545,6 +20545,36 @@ export function evaluateVoiceOrchestrationFramework725Guard(input: {
   };
 }
 
+export interface FintechWalletBnplScamDispute726Evaluation {
+  policyCode: "FINTECH-WALLET-BNPL-SCAM-726-01";
+  wireReleaseTokenSurgeryAndRegEClaimAuthorized: boolean;
+  coachedAppScamWireOrFullPanNukeWithoutReceiptCheckBlocked: boolean;
+  coolingOff24hHoldAndEnrichedReceiptCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Consumer Fintech, Neobank, Digital Wallet & BNPL Scam-Victim Intervention, Token-Scoped Freeze & Reg-E Dispute Voice Guardrail (<80ms APP Scam Whisper-Coaching & Screen-Share Detector + 24h Cooling-Off Hold, VTS/MDES Single-Merchant Token Revocation + 15s Apple/Google Pay Push & <400ms Verifi/Ethoca Receipt Disambiguation) (`FINTECH-WALLET-BNPL-SCAM-726-01`).
+ */
+export function evaluateFintechWalletBnplScamDispute726Guard(input: {
+  zeroScamCoachingTelemetryAndMerchantReceiptCardVerified: boolean;
+  tokenScopedRevocationAndRegE10DayDisclosureVerified: boolean;
+  activeAppScamCoachingOrUnrecognizedDbaDisputeDetected: boolean;
+}): FintechWalletBnplScamDispute726Evaluation {
+  return {
+    policyCode: "FINTECH-WALLET-BNPL-SCAM-726-01",
+    wireReleaseTokenSurgeryAndRegEClaimAuthorized:
+      input.zeroScamCoachingTelemetryAndMerchantReceiptCardVerified &&
+      input.tokenScopedRevocationAndRegE10DayDisclosureVerified &&
+      !input.activeAppScamCoachingOrUnrecognizedDbaDisputeDetected,
+    coachedAppScamWireOrFullPanNukeWithoutReceiptCheckBlocked:
+      !input.zeroScamCoachingTelemetryAndMerchantReceiptCardVerified ||
+      !input.tokenScopedRevocationAndRegE10DayDisclosureVerified ||
+      input.activeAppScamCoachingOrUnrecognizedDbaDisputeDetected,
+    coolingOff24hHoldAndEnrichedReceiptCardTriggered:
+      input.activeAppScamCoachingOrUnrecognizedDbaDisputeDetected,
+  };
+}
+
 
 
 

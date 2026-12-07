@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 725 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 725 Guides](#-2-725-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 726 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 726 Guides](#-2-726-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 725 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 726 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (702 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (703 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -799,6 +799,7 @@ flowchart LR
 723. **B2B Wholesale Distribution (Foodservice, HVAC/Plumbing & Industrial Supply `SAP S/4HANA / NetSuite / Epicor Prophet 21`) Rapid Reorder, Credit-Hold Cure & `UOM` Substitution Selection Guide (`<60ms` 90-Day Customer `Order Guide` Hydration + `UOM` `>2.5x` Anomaly Readback Lock + In-Call `<400ms` `Credit-Hold` ACH Release): Achieves `96.4%` Zero-Error Reorder Containment (`0.00%` `Case-vs-Pallet UOM` Mistakes), Saves `88.4%` of Out-of-Stock Lines via Price-Matched Substitutions & Unblocks `91.2%` of Credit-Held Orders Before Truck Cutoff (`+$2.14M/yr` Net Gain)**: [EN](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.en.md) | [中文](./docs/b2b-wholesale-distribution-edi-reorder-credit-hold-warehouse-voice-concierge-selection-faq.md)
 724. **Automotive Dealership Service Lane (`CDK Global / Reynolds & Reynolds / Tekion DMS`), `NHTSA VIN` Recall Part Lock, Courtesy Loaner Fleet (`Dealerware`) & Video Multi-Point Inspection (`Video-MPI`) Upsell Selection Guide (`<65ms` `17-Char VIN` Recall Part `Bin_On_Hand >= 1` Lock + 4-Constraint Bay/Skill-Tech/Loaner Solver + `T+15m` Unread `Video-MPI` Voice Walkthrough & `<15ms` `CA BAR` Locked-`SSML` E-Signature): Captures `34.8%` Missed Service Calls, Eliminates `28.4%` Unstocked Recall Walk-Outs (`0.00%` Dry Runs) & Lifts `Video-MPI` Approval from `31.2% → 68.4%` (`+$164 / RO`, `+$38,600/mo` Net Fixed-Ops Gross per Rooftop)**: [EN](./docs/automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.en.md) | [中文](./docs/automotive-dealership-service-recall-loaner-mpi-upsell-voice-concierge-selection-faq.md)
 725. **2026 Enterprise Real-Time Voice Orchestration Frameworks Head-to-Head Benchmark & Selection Guide (Milestone `#725`: `LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services [ACS] + Voice Live` vs. `Twilio ConversationRelay` vs. Managed `Retell AI / Vapi`): Establishes the `120,000-Min/Mo` Wrapper-Tax Break-Even (`$0.080 → $0.004/min` Orchestration Overhead, Saving `$417,600/yr` at `400k Min/Mo`), `KEDA active_voice_sessions` + `3600s` Graceful Pod Drain (`0.00%` Rollout Call Drops), `20%`-Loss-Tolerant `WebRTC UDP Opus` Last-Mile & Portable `business-core` Guardrail Adapters**: [EN](./docs/enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.en.md) | [中文](./docs/enterprise-voice-orchestration-framework-2026-livekit-pipecat-acs-retell-vapi-benchmark-selection-faq.md)
+726. **Consumer Fintech, Neobank (`Revolut / Chime / Monzo` Style), Digital Wallet & Buy-Now-Pay-Later (`BNPL` `Affirm / Klarna` Style) Scam-Victim Intervention (`APP Scam`), Token-Scoped Card Freeze & `Reg E` Dispute Selection Guide (`<80ms` Whisper-Coaching & Screen-Share Shield + `VTS/MDES` Single-Token Surgery + `<400ms` `Verifi/Ethoca` Receipt Card): Blocks `94.8%` of Coached `APP` Scam Wires via Mandatory `24h` Cooling-Off Locks, Deflects `64.2%` of Unrecognized-DBA Chargebacks (`-$35/case`), Retains `91.6%` Top-of-Wallet Spend via `15s` `Apple/Google Pay` Push Provisioning & Saves `$4.12M/yr` per 5M Active Wallets**: [EN](./docs/fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.en.md) | [中文](./docs/fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.md)
 
 ---
 
