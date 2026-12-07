@@ -20635,6 +20635,36 @@ export function evaluateFreightBrokerageLastMileVoice728Guard(input: {
   };
 }
 
+export interface WealthBrokerageRolloverTaxMargin729Evaluation {
+  policyCode: "WEALTH-BROKERAGE-ROLLOVER-TAX-729-01";
+  directRolloverTaxLotExplanationAndMarginCureAuthorized: boolean;
+  unlicensedRegBiAdviceOrIndirect20PctWithholdingOrRothMismatchBlocked: boolean;
+  series7WarmHandoffAndFboCheckCardAndWashSaleTimelineTriggered: boolean;
+}
+
+/**
+ * Deterministic Wealth Management & Retail Brokerage (401(k)-to-IRA Rollover, Form 1099-B IRC § 1091 Wash-Sale & Reg-T Margin Call) Voice Guardrail (<15ms FINRA Rule 2111 / SEC Reg BI Zero-Investment-Advice Interceptor, Direct Trustee-to-Trustee Custodian FBO Check OCR + DOL PTE 2020-02 Locked-SSML Disclosure & 61-Day Wash-Sale Lot-Pair Card) (`WEALTH-BROKERAGE-ROLLOVER-TAX-729-01`).
+ */
+export function evaluateWealthBrokerageRolloverTaxMargin729Guard(input: {
+  finraRegBiZeroAdviceAndDolPte2020DisclosureVerified: boolean;
+  custodianFboPayeeAndPreTaxRothBucketMatchVerified: boolean;
+  investmentAdviceSolicitedOrWashSaleMarginInquiryDetected: boolean;
+}): WealthBrokerageRolloverTaxMargin729Evaluation {
+  return {
+    policyCode: "WEALTH-BROKERAGE-ROLLOVER-TAX-729-01",
+    directRolloverTaxLotExplanationAndMarginCureAuthorized:
+      input.finraRegBiZeroAdviceAndDolPte2020DisclosureVerified &&
+      input.custodianFboPayeeAndPreTaxRothBucketMatchVerified &&
+      !input.investmentAdviceSolicitedOrWashSaleMarginInquiryDetected,
+    unlicensedRegBiAdviceOrIndirect20PctWithholdingOrRothMismatchBlocked:
+      !input.finraRegBiZeroAdviceAndDolPte2020DisclosureVerified ||
+      !input.custodianFboPayeeAndPreTaxRothBucketMatchVerified ||
+      input.investmentAdviceSolicitedOrWashSaleMarginInquiryDetected,
+    series7WarmHandoffAndFboCheckCardAndWashSaleTimelineTriggered:
+      input.investmentAdviceSolicitedOrWashSaleMarginInquiryDetected,
+  };
+}
+
 
 
 

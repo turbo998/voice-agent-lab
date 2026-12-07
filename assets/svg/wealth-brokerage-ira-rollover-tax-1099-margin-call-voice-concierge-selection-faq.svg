@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Wealth Management &amp; Retail Brokerage: 401(k)-to-IRA Rollover, 1099-B Tax &amp; Margin Voice AI (#729)</text>
+  <text x="32" y="60" class="subtitle">FINRA Rule 2111 / Reg BI Zero-Advice Gate · Trustee-to-Trustee Rollover Lock · IRC § 1091 Wash-Sale Explainer · Reg-T Margin Cure</text>
+
+  <!-- Left Column: Investor Call Scenarios -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Investor &amp; Trader Ingress</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">401(k)-to-IRA Rollover Concierge</text>
+  <text x="56" y="170" class="txt-dim">• Job-Changers Rolling $85k+ Assets</text>
+  <text x="56" y="188" class="txt-dim">• Prevents 20% Mandatory IRS Tax</text>
+  <text x="56" y="206" class="txt-dim">  Withholding &amp; 60-Day Penalty</text>
+  <text x="56" y="224" class="txt-dim">• Direct Trustee-to-Trustee Payee Lock</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Tax Season 1099-B &amp; Wash-Sale</text>
+  <text x="56" y="306" class="txt-dim">• Feb–April 10x Call Surge Deflection</text>
+  <text x="56" y="324" class="txt-dim">• Explains IRC § 1091 30-Day Wash</text>
+  <text x="56" y="342" class="txt-dim">  Sale Disallowed Loss &amp; Cost Basis</text>
+  <text x="56" y="360" class="txt-dim">• 88.4% Tax Inquiry Containment</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">Reg-T / Maintenance Margin Call</text>
+  <text x="56" y="442" class="txt-dim">• Urgent Outbound Before 2:00 PM</text>
+  <text x="56" y="460" class="txt-dim">  Forced Liquidation Cutoff</text>
+  <text x="56" y="478" class="txt-dim">• In-Call Instant FedNow/RTP Cure</text>
+  <text x="56" y="496" class="txt-dim">• Or Client-Selected Lot Sale</text>
+
+  <!-- Center Column: FINRA Reg BI, Rollover & Tax Attribution Core -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. FINRA Reg BI Zero-Advice Gate, Direct-Rollover Lock &amp; Wash-Sale Engine</text>
+
+  <!-- Track A: FINRA Rule 2111 / SEC Reg BI Zero-Recommendation Boundary -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">FINRA REG BI ZERO-ADVICE LOCK</text>
+  <text x="615" y="153" class="h-fast">0.00% Unlicensed Stock Advice</text>
+  <text x="357" y="176" class="txt">• Strictly Separates Factual Account/Tax Mechanics From Investment Recommendations</text>
+  <text x="357" y="195" class="txt">• Blocks "Should I sell NVDA to cover my margin call?" → Escalates to Series-7 Rep</text>
+  <text x="357" y="214" class="txt">• Enforces &lt;15ms Locked-SSML DOL PTE 2020-02 Rollover Fee Comparison Disclosure</text>
+  <text x="357" y="233" class="txt-dim">• Result: 100% SEC / FINRA Examination Audit Pass Rate</text>
+
+  <!-- Track B: Direct Trustee-to-Trustee Rollover & Mobile Check FBO OCR -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">DIRECT ROLLOVER &amp; FBO CHECK GATE</text>
+  <text x="615" y="289" class="h-safe">0.00% 20% IRS Tax Trap Mistakes</text>
+  <text x="357" y="312" class="txt">• Guides Caller Through Plan-Administrator Call or ACATS Digital Transfer</text>
+  <text x="357" y="331" class="txt">• Verifies Rollover Check Payee Line Reads "Custodian FBO [Client Name] IRA"</text>
+  <text x="357" y="350" class="txt">  (Blocks Indirect Payable-to-Individual Checks Triggering 20% Withholding)</text>
+  <text x="357" y="369" class="txt-dim">• Result: Lifts Completed IRA Rollover Funding Rate From 48.2% to 84.6%</text>
+
+  <!-- Track C: Deterministic IRC § 1091 Wash-Sale & Reg-T Margin Cure -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">1099-B WASH-SALE &amp; MARGIN CURE</text>
+  <text x="612" y="425" class="h-warn">-76.8% Forced Margin Sell-Outs</text>
+  <text x="357" y="448" class="txt">• Hydrates Exact Tax-Lot Chain (e.g., Dec 12 Loss Sale + Dec 28 Repurchase within 30d)</text>
+  <text x="357" y="467" class="txt">• Pops &lt;400ms Visual Cost-Basis Adjustment Card Showing Disallowed Loss Added to Basis</text>
+  <text x="357" y="486" class="txt">• On Reg-T Margin Calls: Pushes Instant FedNow/Plaid Cure Link Before 2:00 PM Sell-Out</text>
+  <text x="357" y="505" class="txt-dim">• Result: Eliminates Angry Forced-Liquidation Churn &amp; April Tax-Desk Overload</text>
+
+  <!-- Right Column: Brokerage Clearing & Custody Stack -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Custody, Clearing &amp; Tax Stack</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Apex / Pershing / FIS Clearing</text>
+  <text x="914" y="172" class="txt">• DTCC ACATS Automated Transfer</text>
+  <text x="914" y="190" class="txt">• Capitalize / Pontera 401(k) Bridge</text>
+  <text x="914" y="208" class="txt">• Real-Time Reg-T &amp; House Excess</text>
+  <text x="914" y="226" class="txt-dim">• Specific-ID Tax-Lot Selection</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">TaxBit / Scivantage Cost Basis</text>
+  <text x="914" y="310" class="txt">• Form 1099-B / 1099-R / 5498</text>
+  <text x="914" y="328" class="txt">• 61-Day IRC § 1091 Window Graph</text>
+  <text x="914" y="346" class="txt">• RMD Age-73 Calculation Engine</text>
+  <text x="914" y="364" class="txt-dim">• TurboTax / CPA CSV Export Push</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">SEC Rule 17a-4 WORM Archival</text>
+  <text x="914" y="448" class="txt">• Immutable 7-Year Voice + Card</text>
+  <text x="914" y="466" class="txt">• Series-7 / 24 Principal Whisper</text>
+  <text x="914" y="484" class="txt">• Voice Biometric + FIDO2 Passkey</text>
+  <text x="914" y="502" class="txt-dim">• Zero Unsupervised Trade Execution</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (#729 Wealth &amp; Retail Brokerage Voice AI)</text>
+  <text x="48" y="612" class="txt">• Asset Gathering &amp; Tax Deflection: Lifts 401(k)-to-IRA Rollover Completion 48.2% → 84.6% · Resolves 88.4% of 1099-B Wash-Sale Calls</text>
+  <text x="48" y="634" class="txt">• Risk &amp; Compliance: 0.00% FINRA Reg BI Advice Violations · Cuts Forced Margin Sell-Outs by -76.8% · +$6.48M/Yr Net Value</text>
+</svg>

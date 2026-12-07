@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 728 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 728 篇选型指南](#-二728-篇企业级语音架构选型指南中英双语) |
+| **🧭 729 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 729 篇选型指南](#-二729-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、728 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、729 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（705 篇）
+### 3.3 高价值企业行业解决方案蓝图（706 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -802,6 +802,7 @@ flowchart LR
 726. **数字银行（`Neobank：Revolut / Chime / WeBank` 级架构）、移动支付钱包与先买后付（`BNPL：Affirm / Klarna`）反电诈诱导劝阻（`APP Scam`）、令牌级锁卡换卡与争议拒付（`Reg E Dispute`）实时语音 AI 架构设计及选型指南：从“被骗子洗脑要求提额汇款与乱报盗刷亏 $35”到“<80ms 电诈同伙声学侦测与 64% 乌龙拒付当场化解”（通过 `<80ms` 通话背景耳语提词与 `AnyDesk/三方通话` 遥测融合强制 `24h` 冷静期锁拦截 `94.8%` 被洗脑大额转账、前置 `<400ms` 弹出 `Ethoca/Verifi` 门店街景地图与 `FaceID` 消费小票当场化解 `64.2%` 乌龙拒付立省 `$35/单` 争议罚金、`Visa VTS / MDES` 单商户令牌精准熔断配 `15s` 新卡直推 `Apple/Google Pay` 保住 `91.6%` 主力卡留存、以及 `BNPL` 核验退货快递揽收秒停下期扣款每 500 万钱包年止损 `+$412万`）方案**：[中文](./docs/fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.md) | [EN](./docs/fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.en.md)
 727. **企业实时语音慢速外部 API（`SAP ERP / 银行核心 CICS / 医保 EDI 270 / 航司 GDS`）与多跳 `RAG` 异步安抚话术（“请稍等我帮您查一下”）、投机预取与零冷场节拍器（`Zero-Dead-Air Pacing`）架构设计及选型指南：从“干等 5 秒喂喂喂挂机”到“<310ms 体感响应与 -94.8% 等待掉线率”（通过只读半句实体投机预取在客户话音落定前偷跑 `-1,450ms`、`800ms / 3,500ms / 8,000ms` 三阶动态节拍器实现快接口零废话秒回与慢接口顺手采集下一槽位、等待期“喂？还在吗？”在途工具保护锁将误杀请求从 `48.2%` 清零、以及 `Clause-Boundary` 垫音整句边界平滑拼接与两级渐进式 `Voice RAG` 将慢接口挂机率从 `34.6%` 压至 `1.8%`）方案**：[中文](./docs/enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.md) | [EN](./docs/enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.en.md)
 728. **干线物流货运经纪（`McLeod / MercuryGate / DAT` 运力询价与防转包欺诈）与同城/快递末端派送异常（`FedEx / DHL / 顺丰 / 京东物流` 级架构：门禁卡死、改址与代收锁）实时语音 AI 架构设计及选型指南：从“整车货被幽灵车队骗走与二次派送亏 $14”到“<65ms FMCSA 验真与 60 秒门口即时救件”（通过振铃 `<65ms` `FMCSA + Highway` 资质/货损险/备案电话匹配与 `ELD` 车头 `VIN` 硬门禁实现 `0.00%` 恶意二次转包、物理隔离最高封顶价的回合制阶梯议价求解器每车多保 `+$118` 毛利、比对 `Samsara ELD` 围栏时间戳自动批复压车费与卸货码、以及快递员门口受阻 `10s` 品牌亮标闪呼配门禁码/智能柜改派当场救活 `79.4%` 退回件年创效 `+$364万`）方案**：[中文](./docs/freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.md) | [EN](./docs/freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.en.md)
+729. **财富管理与零售互联网券商（`Charles Schwab / Fidelity / Robinhood / 富途 / 老虎` 级架构）：养老金账户转托管（`401(k)-to-IRA Rollover`）、报税季 `1099-B` 洗售规则（`Wash Sale`）拆解与保证金追缴（`Reg T Margin Call`）实时语音 AI 架构设计及选型指南：从“支票抬头写错被扣 20% 冤枉税与下午 2 点强平客诉”到“84.6% 养老金入金转化与 0.00% 越界荐股”（通过 `<15ms` `FINRA Rule 2111 / SEC Reg BI` 零个股推荐熔断锁配 `DOL PTE 2020-02` 锁定 `SSML` 披露实现 `0.00%` 违规荐股、通话中 `<400ms` 推送 `Custodian FBO` 支票抬头模板与拍照 OCR 预审将 `401(k)` 转托管入金率从 `48.2%` 拉升至 `84.6%` 且零误扣 `20%` 预扣税、振铃 `<70ms` 调出 `IRC § 1091` 61天洗售交割批次链可视化解释成本递延卸载 `88.4%` 报税季话务、以及强平前 `90m` 闪呼配 `FedNow` 秒级入金砍掉 `-76.8%` 被动强平每百万户年创效 `+$648万`）方案**：[中文](./docs/wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.md) | [EN](./docs/wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.en.md)
 
 ---
 

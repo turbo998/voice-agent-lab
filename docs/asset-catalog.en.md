@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **728 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **729 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (728 Bilingual Guides)
+## 3. Solution Architect Selection Guides (729 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (705 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (706 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -772,3 +772,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 726. **Consumer Fintech, Neobank (`Revolut / Chime / Monzo` Style), Digital Wallet & Buy-Now-Pay-Later (`BNPL` `Affirm / Klarna` Style) Scam-Victim Intervention (`APP Scam`), Token-Scoped Card Freeze & `Reg E` Dispute Selection Guide (`<80ms` Whisper-Coaching & Screen-Share Shield + `VTS/MDES` Single-Token Surgery + `<400ms` `Verifi/Ethoca` Receipt Card): Blocks `94.8%` of Coached `APP` Scam Wires via Mandatory `24h` Cooling-Off Locks, Deflects `64.2%` of Unrecognized-DBA Chargebacks (`-$35/case`), Retains `91.6%` Top-of-Wallet Spend via `15s` `Apple/Google Pay` Push Provisioning & Saves `$4.12M/yr` per 5M Active Wallets**: [EN](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.en.md) | [中文](./fintech-neobank-digital-wallet-bnpl-scam-intervention-dispute-voice-concierge-selection-faq.md)
 727. **Enterprise Slow-API, Legacy ERP (`SAP BAPI / Mainframe CICS / EDI 270 / Airline GDS`) & Multi-Hop Voice `RAG` Asynchronous Pacing ("Zero-Dead-Air"), Speculative Pre-Fetch & Mid-Wait Barge-In Selection Guide (Read-Only Partial-ASR Speculative Pre-Fetch [`-1,450ms`] + `800ms / 3,500ms / 8,000ms` Three-Stage Pacer + In-Flight Liveness-Probe Shield & `Clause-Boundary` Splice): Cuts Perceived `4.5s` ERP Wait to `310ms`, Slashes Mid-Tool Hang-Ups from `34.6% → 1.8%` (`-94.8%`), Eliminates `"Hello?"` False Tool Aborts (`48.2% → 0.00%`) & Delivers `420ms` Two-Tier Progressive `Voice RAG`**: [EN](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.en.md) | [中文](./enterprise-voice-slow-api-erp-rag-zero-dead-air-progressive-pacing-selection-faq.md)
 728. **Freight Brokerage (`McLeod / MercuryGate / DAT` Spot-Rate Negotiation, `FMCSA / Highway` Anti-Double-Brokering Gate & `ELD` Detention) & Last-Mile Parcel Delivery (`FedEx / UPS / DHL` Style Curbside Gate-Code & Exception Rescue) Selection Guide (`<65ms` `FMCSA/Highway` ANI & `ELD VIN` Lock + Zero-Ceiling-Leak Bounded Rate Solver + `10s` Curbside Branded Call & Locker Card): Eliminates Double-Brokered Cargo Theft (`0.00%`), Preserves `+$118 / Load` (`+3.8 pts`) Net Margin, Automates `94.6%` of Detention/Lumper Calls & Rescues `79.4%` of Curbside Parcel Failures Within `60s` (`+$3.64M/yr` Value)**: [EN](./freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.en.md) | [中文](./freight-brokerage-carrier-capacity-parcel-last-mile-exception-voice-concierge-selection-faq.md)
+729. **Wealth Management & Retail Brokerage (`Charles Schwab / Fidelity / Robinhood / Futu` Style): `401(k)-to-IRA` Rollover Concierge, `Form 1099-B` Wash-Sale (`IRC § 1091`) Explainer & `Reg T` Margin-Call Cure Selection Guide (`<15ms` `FINRA Reg BI` Zero-Advice Gate + `"Custodian FBO"` Rollover Check OCR Lock + `<70ms` 61-Day Wash-Sale Lot-Pair Card & `T-90m` Margin Cure): Lifts `401(k)` Rollover Completion from `48.2% → 84.6%` (`0.00%` `20%` IRS Tax Traps), Contains `88.4%` of Q1 `1099-B` Calls & Cuts Forced 2:00 PM Margin Sell-Outs by `-76.8%` (`+$6.48M/yr` per 1M Accounts)**: [EN](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.en.md) | [中文](./wealth-brokerage-ira-rollover-tax-1099-margin-call-voice-concierge-selection-faq.md)
