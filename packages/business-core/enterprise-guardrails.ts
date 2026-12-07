@@ -21505,6 +21505,36 @@ export function evaluateEnterpriseAsrSttDiarization757Guard(input: {
   };
 }
 
+export interface MultiAgentVoiceHandoffRouting758Evaluation {
+  policyCode: "VOICE-MULTI-AGENT-HANDOFF-758-01";
+  singleHopSpecialistStreamAndSharedCnvAuthorized: boolean;
+  multiHopProxyDeadAirOrMonolithToolBloatOrPingPongLoopBlocked: boolean;
+  epochFencedSagaRollbackToPriorSpecialistTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Multi-Agent Voice Orchestration, Sub-Agent Routing & Specialist Handoff (<18ms Single-Hop Active-Ownership Pointer Swap, Scoped 5-to-8 Tool Specialists, Shared Typed JSON Blackboard, Shared-CNV Invisible Swap, MAX_HANDOFF_DEPTH<=2 & <25ms Epoch-Fenced Barge-In Saga Rollback) Guardrail (`VOICE-MULTI-AGENT-HANDOFF-758-01`).
+ */
+export function evaluateMultiAgentVoiceHandoffRouting758Guard(input: {
+  singleHopActiveOwnershipAndScopedToolsVerified: boolean;
+  typedBlackboardAndMaxHandoffDepthUnder2Verified: boolean;
+  midHandoffBackwardRevisionBargeInDetected: boolean;
+}): MultiAgentVoiceHandoffRouting758Evaluation {
+  return {
+    policyCode: "VOICE-MULTI-AGENT-HANDOFF-758-01",
+    singleHopSpecialistStreamAndSharedCnvAuthorized:
+      input.singleHopActiveOwnershipAndScopedToolsVerified &&
+      input.typedBlackboardAndMaxHandoffDepthUnder2Verified &&
+      !input.midHandoffBackwardRevisionBargeInDetected,
+    multiHopProxyDeadAirOrMonolithToolBloatOrPingPongLoopBlocked:
+      !input.singleHopActiveOwnershipAndScopedToolsVerified ||
+      !input.typedBlackboardAndMaxHandoffDepthUnder2Verified ||
+      input.midHandoffBackwardRevisionBargeInDetected,
+    epochFencedSagaRollbackToPriorSpecialistTriggered:
+      input.midHandoffBackwardRevisionBargeInDetected,
+  };
+}
+
 
 
 

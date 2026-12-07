@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 757 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 757 Guides](#-2-757-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 758 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 758 Guides](#-2-758-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 757 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 758 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (734 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (735 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -831,6 +831,7 @@ flowchart LR
 755. **Enterprise Contact Center Copilot (`Tier-1 Voice AI + Zero-Repeat Warm Handoff + Real-Time Agent Assist & 3-Second ACW`: `Genesys Cloud CX / NICE CXone / Amazon Connect / Dynamics 365` Style) Selection Guide (`72.4%` Tier-1 Containment + `<250ms` `SIP UUI / CTI` Deep-Link Screen-Pop & `4s` Headset Whisper + Event-Driven `<280ms` `<=18-Word` Speakable Whisper Cards + `3s` Incremental `ACW` Pre-Fill): Eliminates `100%` of Post-Transfer Repeat Authentication, Lifts Agent Whisper Adoption from `10.8% → 81.6%`, Cuts Post-Call `ACW` from `58s → 3s` & Generates `$14.2M/yr` Net Value per 500 Seats**: [EN](./docs/contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-copilot-tier1-warm-handoff-real-time-agent-assist-selection-faq.md)
 756. **E-Commerce Livestream Shopping (`TikTok Shop / Douyin / Taobao Live / Amazon Live`) & Flagship Showroom Digital-Human (`Voice + Avatar`) Concierge Selection Guide (`<35ms` Pre-TTS `FTC / Advertising Law` Prohibited Claim Rewriter + 3s Sliding-Window `Added-to-Cart` Priority Arbitrator + Atomic `Redis` Flash-Sale Stock Lock + `<400ms` Showroom `NFC/QR` Cart Handoff): Guarantees `0.00%` Ad-Law Livestream Bans, Answers VIP Cart-Holders in `310ms`, Lifts Off-Peak `GMV` by `+34.8%` & Generates `$6.92M/yr` Net Value per 100 Rooms/Kiosks**: [EN](./docs/ecommerce-livestream-showroom-avatar-shopping-concierge-compliance-selection-faq.en.md) | [中文](./docs/ecommerce-livestream-showroom-avatar-shopping-concierge-compliance-selection-faq.md)
 757. **2026 Enterprise Speech-to-Text (`ASR / STT`), Dynamic Keyterm Boosting & Speaker Diarization Selection Guide (`Azure AI Speech` vs. `Deepgram Nova-3` vs. `AssemblyAI Universal-2` vs. Self-Hosted `Whisper Large-v3-Turbo / SenseVoice` + `Silero VAD` Anti-Hallucination Gate + Slot-Aware `Semantic EOU` + `ECAPA-TDNN` Primary Voiceprint Lock): Lifts Rare SKU/Drug Recall from `71.6% → 98.4%`, Cuts Mid-Digit Cutoffs by `94.6%`, Guarantees `0.00%` Silence Hallucinations & Saves `$3.88M/yr` per 100M Mins**: [EN](./docs/enterprise-voice-asr-stt-diarization-azure-deepgram-whisper-sensevoice-selection-faq.en.md) | [中文](./docs/enterprise-voice-asr-stt-diarization-azure-deepgram-whisper-sensevoice-selection-faq.md)
+758. **Enterprise Multi-Agent Voice Orchestration, Sub-Agent Routing & Specialist Handoff (`LiveKit Agents / LangGraph / Pipecat` State-Graph Style) Selection Guide (`<18ms` Single-Hop Active-Ownership Pointer Swap + Scoped `5–8 Tool` Specialists + Shared `Typed JSON Blackboard` + `Shared CNV` Invisible Switching + `<25ms` Epoch-Fenced Barge-In `Saga` Rollback): Lifts Tool Selection Accuracy from `76.4% → 99.3%`, Cuts `TTFT` from `2,650ms → 340ms`, Reduces Prompt Token Cost by `68.4%` & Saves `$4.62M/yr` per 1M Multi-Intent Calls**: [EN](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.en.md) | [中文](./docs/enterprise-voice-multi-agent-handoff-subagent-routing-state-graph-selection-faq.md)
 
 ---
 

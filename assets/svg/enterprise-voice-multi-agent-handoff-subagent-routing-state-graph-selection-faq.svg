@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad758" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad758" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad758" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad758" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad758)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad758)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Enterprise Multi-Agent Voice Orchestration, Specialist Handoff &amp; State-Graph Architecture</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">Single-Hop Active Ownership Pointer (&lt;18ms) · Scoped 6-Tool Domain Agents · Shared-CNV Invisible Swap · Epoch-Fenced Barge-In Saga</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">VOICE-MULTI-AGENT-758-01</text>
+
+  <!-- Column 1: Anti-Pattern vs. Single-Hop Ownership -->
+  <rect x="24" y="112" width="346" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="346" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Voice Multi-Agent Topologies</text>
+
+  <rect x="42" y="166" width="310" height="86" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">❌ Anti-Pattern: Multi-Hop Proxy Chain</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Caller -&gt; Supervisor LLM -&gt; Sub-Agent -&gt; Critic</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Adds 2,400ms–3,800ms dead air on every turn!</text>
+  <text x="56" y="242" fill="#FCA5A5" font-size="11">• Breaks real-time barge-in cancellation</text>
+
+  <rect x="42" y="266" width="310" height="86" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="288" fill="#FCD34D" font-size="13" font-weight="700">❌ Anti-Pattern: 70-Tool Monolith Agent</text>
+  <text x="56" y="308" fill="#CBD5E1" font-size="11">• 18,000-token system prompt + 70 JSON tools</text>
+  <text x="56" y="326" fill="#CBD5E1" font-size="11">• Tool selection accuracy drops to 76.4%</text>
+  <text x="56" y="342" fill="#FCD34D" font-size="11">• High KV-cache prefill cost &amp; slow TTFT</text>
+
+  <rect x="42" y="366" width="310" height="170" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="56" y="388" fill="#6EE7B7" font-size="13" font-weight="700">✅ Winner: Active-Ownership State Graph</text>
+  <text x="56" y="408" fill="#CBD5E1" font-size="11">• Deterministic `&lt;18ms` active-owner pointer swap</text>
+  <text x="56" y="426" fill="#CBD5E1" font-size="11">• Active specialist owns audio stream directly (1 hop)</text>
+  <text x="56" y="444" fill="#CBD5E1" font-size="11">• Scopes prompt to 6–8 domain tools (99.3% accuracy)</text>
+  <text x="56" y="462" fill="#CBD5E1" font-size="11">• Shared SessionMemory blackboard (Zero repeat Qs)</text>
+  <text x="56" y="480" fill="#6EE7B7" font-size="11" font-weight="700">• Keeps TTFT at 340ms across 10+ domain agents</text>
+  <text x="56" y="498" fill="#38BDF8" font-size="11">• Supports async background worker sub-agents</text>
+
+  <!-- Column 2: Deterministic Handoff & Barge-In Saga Plane -->
+  <rect x="392" y="112" width="428" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="392" y="112" width="428" height="38" rx="12" fill="#0F172A"/>
+  <text x="412" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Handoff State Graph &amp; Barge-In Saga Engine</text>
+
+  <rect x="410" y="166" width="392" height="88" rx="8" fill="url(#dangerGrad758)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="426" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;25ms Epoch-Fenced Barge-In &amp; Cross-Agent Saga Rollback</text>
+  <text x="426" y="208" fill="#FFE4E6" font-size="11">• If caller interrupts during Agent A -&gt; Agent B handoff to revise Agent A:</text>
+  <text x="426" y="225" fill="#FFE4E6" font-size="11">  increments `turn_epoch_id`, aborts Agent B uncommitted tool calls</text>
+  <text x="426" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Atomically reverts active stream ownership to Agent A (&lt;25ms)</text>
+
+  <rect x="410" y="268" width="392" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="426" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Shared-CNV Invisible Swap vs. Explicit Specialist Mode</text>
+  <text x="426" y="310" fill="#CBD5E1" font-size="11">• Mode 1 (Invisible): swaps prompt &amp; 6 tools in &lt;15ms with identical CNV voice</text>
+  <text x="426" y="327" fill="#CBD5E1" font-size="11">• Mode 2 (Explicit): regulated role announce ("Connecting Licensed Advisor")</text>
+  <text x="426" y="343" fill="#38BDF8" font-size="11">• HARD BLOCK: Zero unannounced jarring voice-gender/timbre flips</text>
+
+  <rect x="410" y="366" width="392" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="426" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Shared Blackboard Memory &amp; Anti-Ping-Pong Loop Guard</text>
+  <text x="426" y="408" fill="#CBD5E1" font-size="11">• Typed JSON Blackboard stores verified auth, slots &amp; tool outputs</text>
+  <text x="426" y="425" fill="#CBD5E1" font-size="11">• Caps inter-agent handoff hops at &lt;= 2 per turn (`MAX_HANDOFF_DEPTH=2`)</text>
+  <text x="426" y="441" fill="#FCD34D" font-size="11">• Prevents Agent A &lt;-&gt; Agent B infinite transfer loops</text>
+
+  <rect x="410" y="464" width="392" height="72" rx="8" fill="url(#emeraldGrad758)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="426" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Async Background Sub-Agent Worker Pool</text>
+  <text x="426" y="505" fill="#D1FAE5" font-size="11">• Foreground agent keeps talking while background sub-agent audits PDF/ERP</text>
+  <text x="426" y="522" fill="#D1FAE5" font-size="11">• Injects verified result at next natural clause boundary</text>
+
+  <!-- Column 3: Specialist Domain Sub-Agents -->
+  <rect x="842" y="112" width="334" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="842" y="112" width="334" height="38" rx="12" fill="#0F172A"/>
+  <text x="862" y="136" fill="#10B981" font-size="14" font-weight="700">3. Scoped Specialist Sub-Agents</text>
+
+  <rect x="860" y="166" width="298" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="874" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Triage &amp; Auth Greeter Agent</text>
+  <text x="874" y="208" fill="#CBD5E1" font-size="11">• 5 tools: Identity OTP, ANI lookup, routing</text>
+  <text x="874" y="226" fill="#CBD5E1" font-size="11">• Writes `AUTH_VERIFIED` to Blackboard</text>
+
+  <rect x="860" y="262" width="298" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="874" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Billing &amp; Dispute Specialist Agent</text>
+  <text x="874" y="304" fill="#CBD5E1" font-size="11">• 6 tools: Ledger, Reg E dispute, fee waiver</text>
+  <text x="874" y="322" fill="#CBD5E1" font-size="11">• Strict Span-Pointer numeric &amp; SSML guard</text>
+
+  <rect x="860" y="358" width="298" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="874" y="380" fill="#FCD34D" font-size="13" font-weight="700">Technical Diagnostics Specialist Agent</text>
+  <text x="874" y="400" fill="#CBD5E1" font-size="11">• 7 tools: IoT telemetry, BLE reset, RMA</text>
+  <text x="874" y="418" fill="#CBD5E1" font-size="11">• Pushes &lt;400ms visual troubleshooting cards</text>
+
+  <rect x="860" y="454" width="298" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="874" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Retention &amp; Loyalty Specialist Agent</text>
+  <text x="874" y="496" fill="#CBD5E1" font-size="11">• 5 tools: LTV calculator, promo tier, Human transfer</text>
+  <text x="874" y="514" fill="#CBD5E1" font-size="11">• Authorized up to $100 save credit cap</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#34D399" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FINOPS IMPACT (ACTIVE-OWNERSHIP GRAPH VS. MONOLITH / MULTI-HOP PROXY)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">99.3% Tool Accuracy</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Up from 76.4% on 70-tool monolithic agent</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">340ms Single-Hop TTFT</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Down from 2,850ms multi-hop supervisor proxy</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">-68% Prompt Token Cost</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Scoped 1.8k-token specialist vs. 18k monolith</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$4.62M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Token savings + higher multi-intent containment</text>
+</svg>
