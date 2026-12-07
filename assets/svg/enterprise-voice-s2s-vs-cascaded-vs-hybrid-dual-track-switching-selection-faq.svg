@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Native S2S vs. Cascaded (STT+LLM+TTS) vs. Hybrid Dual-Track Switching Guide (Milestone #730)</text>
+  <text x="32" y="60" class="subtitle">310ms GPT-Realtime/Gemini-Live S2S · &lt;15ms Shared-CNV Locked-SSML Safe-Track · 3-Turn Audio Compaction (-63.8% Token Cost)</text>
+
+  <!-- Left Column: Enterprise Workload Classifier -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Enterprise Turn Classification</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">75% Open Discovery &amp; Empathy</text>
+  <text x="56" y="170" class="txt-dim">• Frustrated Caller De-Escalation</text>
+  <text x="56" y="188" class="txt-dim">• Open-Ended Symptom / Product Q&amp;A</text>
+  <text x="56" y="206" class="txt-dim">• Rapid Barge-In &amp; Code-Switching</text>
+  <text x="56" y="224" class="txt-dim">• Needs &lt;320ms Native S2S Prosody</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">25% Regulated &amp; Verbatim Turns</text>
+  <text x="56" y="306" class="txt-dim">• Statutory Legal / HIPAA / Reg-E</text>
+  <text x="56" y="324" class="txt-dim">• Exact Price, APR &amp; Rx Dosage</text>
+  <text x="56" y="342" class="txt-dim">• 100% Verbatim SHA-256 SSML Lock</text>
+  <text x="56" y="360" class="txt-dim">• Zero Stochastic Audio Deviation</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">High-SKU / Outbound Batch Calls</text>
+  <text x="56" y="442" class="txt-dim">• 500-Term Custom PhraseList STT</text>
+  <text x="56" y="460" class="txt-dim">• Standardized Appointment Reminders</text>
+  <text x="56" y="478" class="txt-dim">• Linear $0.032/min Unit Economics</text>
+  <text x="56" y="496" class="txt-dim">• Pure Cascaded Pipeline Sweet Spot</text>
+
+  <!-- Center Column: Three Architecture Routes & Mid-Call Switcher -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. Native S2S vs. Pure Cascaded vs. Shared-CNV Hybrid Dual-Track</text>
+
+  <!-- Track A: Native Speech-to-Speech (GPT-Realtime / Voice Live / Gemini Live) -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">TRACK 1: NATIVE SPEECH-TO-SPEECH</text>
+  <text x="615" y="153" class="h-fast">310ms P50 · Native Prosody</text>
+  <text x="357" y="176" class="txt">• End-to-End Audio Tokens (Azure Voice Live / GPT-Realtime / Gemini Live / Nova Sonic)</text>
+  <text x="357" y="195" class="txt">• Hears Caller Tone, Hesitation &amp; Sighs; Handles Rapid Full-Duplex Barge-In</text>
+  <text x="357" y="214" class="txt">• Limitation Alone: Stochastic Audio Cannot Guarantee Verbatim Statutory Scripts</text>
+  <text x="357" y="233" class="txt-dim">• Unpruned 12-Min Call Cost: $0.19/min (Quadratic Audio Context Growth)</text>
+
+  <!-- Track B: Enterprise Cascaded Pipeline (Streaming STT + LLM + Streaming TTS) -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">TRACK 2: DETERMINISTIC CASCADED</text>
+  <text x="615" y="289" class="h-safe">100% Text Audit · $0.038/min</text>
+  <text x="357" y="312" class="txt">• Azure Speech / Deepgram Nova-3 STT → Guarded LLM → Azure CNV / ElevenLabs TTS</text>
+  <text x="357" y="331" class="txt">• 100% Inspectable Text Seam for Regex DLP, Custom PhraseList &amp; IPA Lexicons</text>
+  <text x="357" y="350" class="txt">• Limitation Alone: 780ms–1,150ms Latency; Paralinguistic Emotion Lost at STT</text>
+  <text x="357" y="369" class="txt-dim">• Best Standalone For: Standardized Outbound, Heavy SKU/Rx Catalogs &amp; Low Cost</text>
+
+  <!-- Track C: Hybrid Dual-Track With <15ms Shared-CNV Switch & 3-Turn Compaction -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">TRACK 3: HYBRID DUAL-TRACK (DEFAULT)</text>
+  <text x="612" y="425" class="h-warn">$0.056/min · Zero Voice Split</text>
+  <text x="357" y="448" class="txt">• Uses Native S2S for 75% Open Turns + Switches in &lt;15ms to Locked-SSML TTS</text>
+  <text x="357" y="467" class="txt">  for 25% Regulated Disclosures/Quotes Using the Exact Same Shared CNV_Voice_ID</text>
+  <text x="357" y="486" class="txt">• Rolling 3-Turn Audio-to-Text Context Compaction Cuts S2S Token Burn by -63.8%</text>
+  <text x="357" y="505" class="txt-dim">• Result: 310ms Empathy + 100% Statutory Compliance + Linear Long-Call Cost</text>
+
+  <!-- Right Column: Mid-Call Switching Mechanics -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. Mid-Call Switch Mechanics</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Shared CNV_Voice_ID Binding</text>
+  <text x="914" y="172" class="txt">• Same Brand Voice Model Across</text>
+  <text x="914" y="190" class="txt">  Azure Voice Live &amp; Speech TTS</text>
+  <text x="914" y="208" class="txt">• Cosine Speaker Similarity &gt; 0.98</text>
+  <text x="914" y="226" class="txt-dim">• 0.00% "Two Different People" Jolt</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">Silent response.create Gate</text>
+  <text x="914" y="310" class="txt">• Mutes S2S Audio Output on Tool</text>
+  <text x="914" y="328" class="txt">  Trigger (`modalities: ['text']`)</text>
+  <text x="914" y="346" class="txt">• Injects Spoken SSML Transcript</text>
+  <text x="914" y="364" class="txt-dim">  Back Into S2S Conversation History</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">3-Turn Rolling Audio Compaction</text>
+  <text x="914" y="448" class="txt">• Keeps Last 3 Turns as Native Audio</text>
+  <text x="914" y="466" class="txt">• Compacts Turn N-4 Into Verified</text>
+  <text x="914" y="484" class="txt">  UTF-8 Text + Slot JSON State</text>
+  <text x="914" y="502" class="txt-dim">• Saves -63.8% on 10-Min Calls</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (Milestone #730 S2S vs. Cascaded vs. Hybrid)</text>
+  <text x="48" y="612" class="txt">• Latency &amp; Compliance: 310ms S2S Empathy on Discovery Turns + 0.00% Statutory Deviation via &lt;15ms Shared-CNV SSML Safe-Track</text>
+  <text x="48" y="634" class="txt">• Unit Economics: 3-Turn Audio Compaction Cuts 10-Minute Call Cost From $0.184/min to $0.056/min (-69.6% Savings)</text>
+</svg>

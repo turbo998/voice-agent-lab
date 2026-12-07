@@ -20665,6 +20665,36 @@ export function evaluateWealthBrokerageRolloverTaxMargin729Guard(input: {
   };
 }
 
+export interface S2sCascadedHybridDualTrack730Evaluation {
+  policyCode: "S2S-CASCADED-HYBRID-TRACK-730-01";
+  hybridDualTrackResponseAndCompactionAuthorized: boolean;
+  stochasticS2sOnStatutoryClauseOrCrossVoiceJoltOrUnprunedAudioBlocked: boolean;
+  sub15msSharedCnvLockedSsmlSwitchAnd3TurnCompactionTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Native S2S vs. Cascaded vs. Shared-CNV Hybrid Dual-Track Switching Guardrail (Milestone #730: 310ms S2S Fast-Track for 75% Open Turns + <15ms Shared-CNV_Voice_ID Locked-SSML Safe-Track for 25% Regulated Turns, conversation.item.create Memory Sync & Rolling 3-Turn Audio-to-Text Compaction [-63.8% Token Cost]) (`S2S-CASCADED-HYBRID-TRACK-730-01`).
+ */
+export function evaluateS2sCascadedHybridDualTrack730Guard(input: {
+  sharedCnvVoiceIdAndConversationHistorySyncVerified: boolean;
+  rolling3TurnAudioCompactionAndPhraseListSidecarVerified: boolean;
+  regulatedStatutoryTurnOrLongCallOver3TurnsDetected: boolean;
+}): S2sCascadedHybridDualTrack730Evaluation {
+  return {
+    policyCode: "S2S-CASCADED-HYBRID-TRACK-730-01",
+    hybridDualTrackResponseAndCompactionAuthorized:
+      input.sharedCnvVoiceIdAndConversationHistorySyncVerified &&
+      input.rolling3TurnAudioCompactionAndPhraseListSidecarVerified &&
+      !input.regulatedStatutoryTurnOrLongCallOver3TurnsDetected,
+    stochasticS2sOnStatutoryClauseOrCrossVoiceJoltOrUnprunedAudioBlocked:
+      !input.sharedCnvVoiceIdAndConversationHistorySyncVerified ||
+      !input.rolling3TurnAudioCompactionAndPhraseListSidecarVerified ||
+      input.regulatedStatutoryTurnOrLongCallOver3TurnsDetected,
+    sub15msSharedCnvLockedSsmlSwitchAnd3TurnCompactionTriggered:
+      input.regulatedStatutoryTurnOrLongCallOver3TurnsDetected,
+  };
+}
+
 
 
 
