@@ -21235,6 +21235,36 @@ export function evaluateB2bIndustrialMroWholesaleVoice748Guard(input: {
   };
 }
 
+export interface ChildcareK12CustodyAttendanceVoice749Evaluation {
+  policyCode: "CHILDCARE-K12-CUSTODY-FERPA-749-01";
+  verifiedExcusedAbsenceOrBiometricSignedPickupAuthorized: boolean;
+  courtOrderCustodyBreachOrVerbalPickupOverrideOrEarlyFeverReturnBlocked: boolean;
+  silentSroVestibuleAlertOr6mLicensingRatioFloaterDispatchTriggered: boolean;
+}
+
+/**
+ * Deterministic Childcare, Early Learning & K-12 School District Attendance (<25ms Court Restraining-Order Custody Firewall & Zero FERPA Leak, Zero Verbal Pickup List Override, 24-Hour Med-Free Fever Exclusion Lock & 6-Minute State Licensing Ratio Substitute Backfill) Voice Guardrail (`CHILDCARE-K12-CUSTODY-FERPA-749-01`).
+ */
+export function evaluateChildcareK12CustodyAttendanceVoice749Guard(input: {
+  custodyCourtOrderFirewallAndZeroVerbalPickupOverrideVerified: boolean;
+  fever24hExclusionAndLicensingRatioBackfillVerified: boolean;
+  restrictedCustodyCallerOrMorningTeacherRatioDeficitDetected: boolean;
+}): ChildcareK12CustodyAttendanceVoice749Evaluation {
+  return {
+    policyCode: "CHILDCARE-K12-CUSTODY-FERPA-749-01",
+    verifiedExcusedAbsenceOrBiometricSignedPickupAuthorized:
+      input.custodyCourtOrderFirewallAndZeroVerbalPickupOverrideVerified &&
+      input.fever24hExclusionAndLicensingRatioBackfillVerified &&
+      !input.restrictedCustodyCallerOrMorningTeacherRatioDeficitDetected,
+    courtOrderCustodyBreachOrVerbalPickupOverrideOrEarlyFeverReturnBlocked:
+      !input.custodyCourtOrderFirewallAndZeroVerbalPickupOverrideVerified ||
+      !input.fever24hExclusionAndLicensingRatioBackfillVerified ||
+      input.restrictedCustodyCallerOrMorningTeacherRatioDeficitDetected,
+    silentSroVestibuleAlertOr6mLicensingRatioFloaterDispatchTriggered:
+      input.restrictedCustodyCallerOrMorningTeacherRatioDeficitDetected,
+  };
+}
+
 
 
 
