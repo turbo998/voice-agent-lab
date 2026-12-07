@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **734 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **735 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（734 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（735 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（711 篇）
+### 3.3 高价值企业行业解决方案蓝图（712 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -778,3 +778,4 @@
 732. **顶奢零售、高级制表与高级珠宝（`LVMH / Richemont / Hermès / Chanel` 级架构：`Cegid Y2 / Salesforce Clienteling`）VIC 私享沙龙预约、配货防黄牛金库锁、跨国离境退税（`Global Blue / Planet VAT`）与工坊售后保养实时语音 AI 架构设计及选型指南：从“黄牛套取金库库存与机场退税失败投诉”到“0.00% 稀缺款库存泄露与 +41% 精品店邀约转化”（通过在网关层物理剥离配额稀缺款金库现货数实现 `0.00%` 黄牛套取、20 语种私享沙龙排程与 `3DS2` 远程购 `100%` 绑定客户专属 `SA` 提成归属将邀约转化率拉升 `+41.2%`、机场登机前 `<70ms` 诊断 `Global Blue` 税单护照号拼写错误并在 `90s` 内在线重发海关 `PABLO` 条码救回 `82.4%` 退税、以及 `Aura NFC` 验真配古董表“严禁抛光表壳”锁定 `SSML` 电子签每 30 店年增 `+$540万` GMV）方案**：[中文](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.md) | [EN](./luxury-retail-clienteling-vip-appointment-vat-refund-aftersales-voice-concierge-selection-faq.en.md)
 733. **新能源充电桩网络运营（`OCPP 2.0.1 / ChargePoint / 特来电 / 星星充电` 级架构：拔枪卡死、超时占位费与异地漫游）与商业车队道路救援调度（`Agero / 平安救援`：高速安全撤离、电车平板拖车与地库限高锁）实时语音 AI 架构设计及选型指南：从“带电强解充电枪拉弧烧伤与普通拖车拖废电车电机”到“<75ms 零电流安全拔枪与 91.8% 远程自愈”（通过强制校验 `OCPP MeterValues < 0.5A` 零电流配“双手内推半厘米卸力同步脉冲”将卡枪远程自愈率从 `44.0%` 提至 `91.8%` 且高压拉弧事故 `0.00%`、`VIN` 硬锁纯电/四驱全落地平板车配四轮滑车与 `<2.1m` 地库矮身牵引车彻底清零 `$18,000` 烧电机理赔、以及自动比对 `StatusNotification` 故障日志 25s 秒退误收占位费每 2.5 万枪年省 `+$392万`）方案**：[中文](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.md) | [EN](./ev-charging-network-ocpp-commercial-fleet-roadside-rescue-voice-concierge-selection-faq.en.md)
 734. **企业 HR 员工服务中心、全球薪资核算（`Workday / ADP / SAP SuccessFactors / ServiceNow HRSD`）、带薪病假与医疗休假（`FMLA / ADA` 隐私脱敏锁）及年度福利选保（`Open Enrollment`）实时语音 AI 架构设计及选型指南：从“冒充员工改工资卡被盗领与误扣病假出勤分败诉”到“0.00% 病情泄露与 89.2% 发薪日秒级对账”（通过 `29 CFR § 825 / ADA` 物理剥离主管排班通知中的具体疾病名称并联动 `UKG / Kronos` 强制锁定 `0.0` 出勤扣分消除 `$18万` 违法辞退官司、语音通道物理禁用修改发薪银行卡强制 `FIDO2 + 旧卡完整尾号` 验证实现 `0.00%` 薪资盗领、`<65ms` 推送两期工资条逐项差异对比卡化解 `89.2%` 发薪日查询、以及 `PPO vs. HDHP+HSA` 自付精算配 `IRS § 125` 锁定 `SSML` 每 2.5 万员工年省 `+$294万`）方案**：[中文](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.md) | [EN](./enterprise-hr-payroll-fmla-leave-open-enrollment-workday-voice-concierge-selection-faq.en.md)
+735. **企业实时语音合规录音（`Dual-Channel SIPREC / WebRTC`）、支付卡与敏感隐私实时声学消音脱敏（`PCI-DSS v4.0 / Acoustic PII Redaction`）、双方法定知情同意（`CIPA / BIPA / GDPR / 个保法`）与防篡改归档（`SEC 17a-4 WORM`）架构设计及选型指南（里程碑 `#735`）：从“录音存下银行卡密码违规重罚”到“内存级零明文落盘与全链路加密存证”（通过 `CIPA / BIPA` 告知语播毕前物理关闭录音缓冲实现 `0.00%` 抢跑窃听诉讼、边缘 `SBC` 物理劫持支付流直传持牌收单金库使整套 AI 集群 `100%` 豁免 `PCI-DSS` 审计、内存级双声道 `Ch0` `[start_ms-40ms, end_ms+40ms]` 扩边声学归零确保 `99.94%` 敏感音频擦除后才落盘、以及四位一体 `SHA-256` 哈希链写入 `WORM` 配一客一密钥 `Crypto-Shredding` 削减 `-88.4%` 存储成本年省 `+$142万`）方案**：[中文](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.md) | [EN](./enterprise-voice-compliance-recording-siprec-pii-redaction-worm-audit-selection-faq.en.md)

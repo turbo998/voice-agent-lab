@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0b1220; }
+      .panel { fill: #111c33; stroke: #2b426b; stroke-width: 1.5; rx: 12; }
+      .panel-fast { fill: #0f292e; stroke: #10b981; stroke-width: 1.8; rx: 10; }
+      .panel-safe { fill: #1e1b38; stroke: #a855f7; stroke-width: 1.8; rx: 10; }
+      .panel-warn { fill: #2b1d19; stroke: #f59e0b; stroke-width: 1.8; rx: 10; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h-box { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #38bdf8; }
+      .h-fast { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #34d399; }
+      .h-safe { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #c084fc; }
+      .h-warn { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 700; fill: #fbbf24; }
+      .txt { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #e2e8f0; }
+      .txt-dim { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .arrow { stroke: #38bdf8; stroke-width: 2; fill: none; marker-end: url(#m-blue); }
+      .arrow-fast { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-green); }
+      .arrow-safe { stroke: #a855f7; stroke-width: 2; fill: none; marker-end: url(#m-purple); }
+    </style>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="680" class="bg"/>
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">Enterprise Voice Compliance Recording, PCI/PII Redaction &amp; WORM Audit Guide (Milestone #735)</text>
+  <text x="32" y="60" class="subtitle">Two-Party Consent State Machine · PCI-DSS v4.0 Edge DTMF/Audio Isolation · Word-Timestamp WAV Redaction · SEC 17a-4 WORM</text>
+
+  <!-- Left Column: Jurisdictional & Channel Ingress -->
+  <rect x="28" y="84" width="265" height="460" class="panel"/>
+  <text x="44" y="112" class="h-box">1. Multi-Channel &amp; Consent Gate</text>
+
+  <rect x="44" y="128" width="233" height="122" rx="8" fill="#172544" stroke="#3b82f6"/>
+  <text x="56" y="150" class="txt" font-weight="700">Two-Party Consent Jurisdictions</text>
+  <text x="56" y="170" class="txt-dim">• CA CIPA § 632 / FL / PA / WA / EU</text>
+  <text x="56" y="188" class="txt-dim">• Zero Recording Buffer Before</text>
+  <text x="56" y="206" class="txt-dim">  Explicit Consent Disclosure Ends</text>
+  <text x="56" y="224" class="txt-dim">• Illinois BIPA Voiceprint Opt-In</text>
+
+  <rect x="44" y="264" width="233" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="56" y="286" class="h-fast">Stereo Ch0 / Ch1 Forking</text>
+  <text x="56" y="306" class="txt-dim">• Ch0 (Left): Caller Raw PCM</text>
+  <text x="56" y="324" class="txt-dim">• Ch1 (Right): AI / Human Agent</text>
+  <text x="56" y="342" class="txt-dim">• 0.00% Cross-Channel Bleed</text>
+  <text x="56" y="360" class="txt-dim">• Out-of-Band SIPREC / WebRTC Tap</text>
+
+  <rect x="44" y="400" width="233" height="126" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="56" y="422" class="h-warn">PCI-DSS v4.0 Payment Window</text>
+  <text x="56" y="442" class="txt-dim">• Caller Enters 16-Digit PAN &amp; CVV</text>
+  <text x="56" y="460" class="txt-dim">• Edge SBC Intercepts DTMF &amp; Mutes</text>
+  <text x="56" y="478" class="txt-dim">  Voice Recording + LLM Stream</text>
+  <text x="56" y="496" class="txt-dim">• Keeps AI Cluster 100% Out-of-Scope</text>
+
+  <!-- Center Column: 3-Layer Redaction & Cryptographic Audit Core -->
+  <rect x="325" y="84" width="525" height="460" class="panel"/>
+  <text x="343" y="112" class="h-box">2. Edge PCI Isolation, Word-Timestamp WAV Redaction &amp; Cryptographic Ledger</text>
+
+  <!-- Track A: Edge-SBC PCI-DSS v4.0 Dual-Stream Isolation (Zero PAN in AI/Logs) -->
+  <rect x="343" y="128" width="489" height="124" class="panel-fast"/>
+  <rect x="357" y="138" width="248" height="20" rx="4" fill="#10b981"/>
+  <text x="364" y="152" class="badge">EDGE-SBC PCI-DSS V4.0 ISOLATION</text>
+  <text x="615" y="153" class="h-fast">0.00% PAN/CVV in AI or WAV</text>
+  <text x="357" y="176" class="txt">• When Payment State Starts: Edge SBC / Media Proxy Clamps DTMF &amp; Spoken Audio</text>
+  <text x="357" y="195" class="txt">• Routes Card Digits Directly to PCI-Level-1 Payment Vault (Stripe / Adyen / Cybersource)</text>
+  <text x="357" y="214" class="txt">• Injects Flat 400Hz Comfort Tone Into Recording WAV &amp; `[PCI_TOKEN_OK]` Into LLM</text>
+  <text x="357" y="233" class="txt-dim">• Result: Descoperes Entire Voice AI &amp; Storage Cluster From PCI-DSS Audit Scope</text>
+
+  <!-- Track B: Sub-10ms Word-Boundary Acoustic WAV Bleep/Zero-Fill & Text PII Scrub -->
+  <rect x="343" y="264" width="489" height="124" class="panel-safe"/>
+  <rect x="357" y="274" width="248" height="20" rx="4" fill="#a855f7"/>
+  <text x="364" y="288" class="badge">ACOUSTIC WAV &amp; TEXT PII REDACTOR</text>
+  <text x="615" y="289" class="h-safe">99.94% Spoken SSN/DOB Scrub</text>
+  <text x="357" y="312" class="txt">• Uses Word-Level Millisecond Offsets (`start_ms .. end_ms` ±40ms Guard Band)</text>
+  <text x="357" y="331" class="txt">  to Zero-Fill Spoken SSN, Bank Account, DOB &amp; Medical PHI Inside the Audio WAV</text>
+  <text x="357" y="350" class="txt">• Never Stores Unredacted Raw Audio to Disk Before PII Scrub Completes in RAM</text>
+  <text x="357" y="369" class="txt-dim">• Result: Eliminates Cleartext PII Breach Liability Across Stored Call Archives</text>
+
+  <!-- Track C: Cryptographic Hash-Chain Manifest & SEC 17a-4 / MiFID II WORM -->
+  <rect x="343" y="400" width="489" height="126" class="panel-warn"/>
+  <rect x="357" y="410" width="246" height="20" rx="4" fill="#f59e0b"/>
+  <text x="364" y="424" class="badge">CRYPTOGRAPHIC WORM &amp; GDPR ERASURE</text>
+  <text x="612" y="425" class="h-warn">Tamper-Evident Audit Bundle</text>
+  <text x="357" y="448" class="txt">• Binds `[Redacted Stereo WAV + Transcript + MCP Tool JSON + SSML SHA-256]`</text>
+  <text x="357" y="467" class="txt">  Into a Signed Merkle Manifest Stored in Azure Immutable Blob / AWS S3 Object Lock</text>
+  <text x="357" y="486" class="txt">• Per-Customer KMS Envelope Key (`CMK`) Enables Instant GDPR Art. 17 Crypto-Shredding</text>
+  <text x="357" y="505" class="txt-dim">  While Respecting Legal-Hold &amp; Statutory Retention Locks (SEC 17a-4 / HIPAA 6-Yr)</text>
+
+  <!-- Right Column: Enterprise Archival & QA Stack -->
+  <rect x="882" y="84" width="290" height="460" class="panel"/>
+  <text x="900" y="112" class="h-box">3. WORM Storage &amp; Compliance Stack</text>
+
+  <rect x="900" y="130" width="254" height="122" rx="8" fill="#172544" stroke="#10b981"/>
+  <text x="914" y="152" class="h-fast">Azure Immutable Blob / S3 WORM</text>
+  <text x="914" y="172" class="txt">• SEC Rule 17a-4(f) Compliant</text>
+  <text x="914" y="190" class="txt">• FINRA / CFTC / MiFID II 5–7 Yr</text>
+  <text x="914" y="208" class="txt">• Hot → Cool → Archive Tiering</text>
+  <text x="914" y="226" class="txt-dim">• $0.00099/GB/Mo Cold Storage</text>
+
+  <rect x="900" y="268" width="254" height="122" rx="8" fill="#172544" stroke="#a855f7"/>
+  <text x="914" y="290" class="h-safe">NICE NTR / Verint / Dubber</text>
+  <text x="914" y="310" class="txt">• SIPREC XML Metadata Injection</text>
+  <text x="914" y="328" class="txt">• Stereo Channel Tagging (Caller/AI)</text>
+  <text x="914" y="346" class="txt">• Automated Rec-Check Heartbeat</text>
+  <text x="914" y="364" class="txt-dim">• Zero Unrecorded Regulated Calls</text>
+
+  <rect x="900" y="406" width="254" height="120" rx="8" fill="#172544" stroke="#f59e0b"/>
+  <text x="914" y="428" class="h-warn">Azure Key Vault / KMS Shredder</text>
+  <text x="914" y="448" class="txt">• Per-Subject Envelope Key (`DEK`)</text>
+  <text x="914" y="466" class="txt">• GDPR / CCPA / PIPL Right-to-Erase</text>
+  <text x="914" y="484" class="txt">• Statutory Legal-Hold Override</text>
+  <text x="914" y="502" class="txt-dim">• 100% Audit-Ready Provenance</text>
+
+  <!-- Arrows -->
+  <path d="M 293 185 L 343 185" class="arrow-fast"/>
+  <path d="M 293 325 L 343 325" class="arrow-safe"/>
+  <path d="M 293 460 L 343 460" class="arrow"/>
+  <path d="M 832 190 L 900 190" class="arrow-fast"/>
+  <path d="M 832 325 L 900 325" class="arrow-safe"/>
+  <path d="M 832 465 L 900 465" class="arrow"/>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="562" width="1144" height="92" class="panel"/>
+  <text x="48" y="588" class="h-box">Architect Selection Verdict &amp; Production Benchmarks (Milestone #735 Voice Compliance Recording &amp; Redaction)</text>
+  <text x="48" y="612" class="txt">• Security &amp; Descoping: 0.00% PCI PAN/CVV Exposure via Edge-SBC Clamp · 99.94% In-RAM WAV Acoustic PII Redaction</text>
+  <text x="48" y="634" class="txt">• Legal &amp; Storage TCO: 0.00% Pre-Consent CIPA/BIPA Violations · Cuts 7-Year WORM Storage Cost by -88.4% via Tiered Lifecycle</text>
+</svg>

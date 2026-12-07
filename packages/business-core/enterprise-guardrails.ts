@@ -20815,6 +20815,36 @@ export function evaluateEnterpriseHrPayrollFmlaVoice734Guard(input: {
   };
 }
 
+export interface VoiceComplianceRecordingRedaction735Evaluation {
+  policyCode: "VOICE-COMPLIANCE-RECORDING-WORM-735-01";
+  wormAuditBundleAndCryptoShreddingAuthorized: boolean;
+  preConsentWiretapOrCleartextPciPanOrUnredactedWavDiskWriteBlocked: boolean;
+  edgeSbcPciClampAndInRam40msGuardBandZeroingTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice Compliance Recording, PCI-DSS v4.0 Edge Clamping, In-RAM ±40ms Acoustic PII WAV Redaction & SEC 17a-4 WORM Crypto-Shredding Guardrail (Milestone #735: Zero-Buffer Pre-Consent CIPA/BIPA Gate, Edge-SBC Payment Media Clamping [100% Out-of-Scope], Stereo Ch0/Ch1 In-RAM ±40ms Guard-Band Zeroing & Per-Customer KMS DEK WORM Bundle) (`VOICE-COMPLIANCE-RECORDING-WORM-735-01`).
+ */
+export function evaluateVoiceComplianceRecordingRedaction735Guard(input: {
+  postConsentRecordingGateAndEdgeSbcPciClampVerified: boolean;
+  inRam40msStereoWavScrubAndWormMerkleKeyVerified: boolean;
+  paymentCardEntryOrSpokenPiiInCallDetected: boolean;
+}): VoiceComplianceRecordingRedaction735Evaluation {
+  return {
+    policyCode: "VOICE-COMPLIANCE-RECORDING-WORM-735-01",
+    wormAuditBundleAndCryptoShreddingAuthorized:
+      input.postConsentRecordingGateAndEdgeSbcPciClampVerified &&
+      input.inRam40msStereoWavScrubAndWormMerkleKeyVerified &&
+      !input.paymentCardEntryOrSpokenPiiInCallDetected,
+    preConsentWiretapOrCleartextPciPanOrUnredactedWavDiskWriteBlocked:
+      !input.postConsentRecordingGateAndEdgeSbcPciClampVerified ||
+      !input.inRam40msStereoWavScrubAndWormMerkleKeyVerified ||
+      input.paymentCardEntryOrSpokenPiiInCallDetected,
+    edgeSbcPciClampAndInRam40msGuardBandZeroingTriggered:
+      input.paymentCardEntryOrSpokenPiiInCallDetected,
+  };
+}
+
 
 
 
