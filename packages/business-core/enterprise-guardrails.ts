@@ -20965,6 +20965,36 @@ export function evaluateSpecialtyPharmacyPbmVoice739Guard(input: {
   };
 }
 
+export interface OmnichannelVoiceIngress740Evaluation {
+  policyCode: "OMNICHANNEL-INGRESS-WEBRTC-SIP-740-01";
+  omnichannelVoiceAndVisualCardSessionAuthorized: boolean;
+  rawClientTcpWebSocketOrSpeakerphoneEchoLoopOrSessionDropBlocked: boolean;
+  pstn3sCircuitFallbackAndSub400msVisualSidecarCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Omnichannel Voice Ingress & Edge Media Gateway Guardrail (Milestone #740: Client Last-Mile WebRTC UDP Opus + OS Hardware AEC, PSTN SIP BYOC 8kHz PhraseList Bias + <400ms Synchronized Visual Companion Card, Unified Redis Session_ID Graph & 3s RTCP >35% Loss PSTN Circuit Fallback) (`OMNICHANNEL-INGRESS-WEBRTC-SIP-740-01`).
+ */
+export function evaluateOmnichannelVoiceIngress740Guard(input: {
+  clientWebRtcUdpHardwareAecAndCloudInternalWsVerified: boolean;
+  unifiedRedisSessionIdAnd8kHzPhraseListVerified: boolean;
+  rtcpPacketLossOver35PctOrVisualSlotTaskDetected: boolean;
+}): OmnichannelVoiceIngress740Evaluation {
+  return {
+    policyCode: "OMNICHANNEL-INGRESS-WEBRTC-SIP-740-01",
+    omnichannelVoiceAndVisualCardSessionAuthorized:
+      input.clientWebRtcUdpHardwareAecAndCloudInternalWsVerified &&
+      input.unifiedRedisSessionIdAnd8kHzPhraseListVerified &&
+      !input.rtcpPacketLossOver35PctOrVisualSlotTaskDetected,
+    rawClientTcpWebSocketOrSpeakerphoneEchoLoopOrSessionDropBlocked:
+      !input.clientWebRtcUdpHardwareAecAndCloudInternalWsVerified ||
+      !input.unifiedRedisSessionIdAnd8kHzPhraseListVerified ||
+      input.rtcpPacketLossOver35PctOrVisualSlotTaskDetected,
+    pstn3sCircuitFallbackAndSub400msVisualSidecarCardTriggered:
+      input.rtcpPacketLossOver35PctOrVisualSlotTaskDetected,
+  };
+}
+
 
 
 
