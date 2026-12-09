@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad770" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad770" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="50%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad770" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad770" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad770)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad770)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Native S2S vs. Cascaded vs. Shared-CNV Hybrid Dual-Track &amp; P65 PTU FinOps Architecture</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">&lt;15ms Shared-CNV Track Switch (0.984 Similarity) · 100% Verbatim SSML Lock · P65 PTU Base + 35% PayGo · $0 Night Auto-QA</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#34D399" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#34D399" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #770</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">HYBRID-DUAL-TRACK-PTU-770-01</text>
+
+  <!-- Column 1: Three Architectural Paradigms -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#34D399" font-size="14" font-weight="700">1. Three Core Voice Paradigms</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Track A: Native S2S (`GPT-Realtime`)</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• 310ms P50 latency; native emotion &amp; sighs</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Handles 75% open discovery &amp; empathy turns</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Track B: Locked-SSML Cascaded Track</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• 100.0% verbatim statutory &amp; numeric accuracy</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Handles 25% APR, HIPAA, pricing &amp; disclosures</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">Shared Custom Neural Voice (`CNV_ID`)</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Both tracks bind the exact same brand voice</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• 0.984 cosine similarity (Zero voice jump!)</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Cross-Track Memory Synchronization</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Injects SSML transcript via `item.create`</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• S2S model retains 100% awareness of read terms</text>
+
+  <!-- Column 2: Dynamic Turn Router & PTU FinOps Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Turn-Level Compliance Router &amp; FinOps Engine</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad770)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;15ms Deterministic Statutory Turn Switch</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Intercepts `quote_price`, `read_apr`, `hipaa_consent` tool</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">  outputs &amp; routes to SHA-256 Locked SSML + W3C IPA Lexicon</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• HARD BLOCK: 0.00% stochastic S2S reading of legal clauses</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: P65 PTU Base-Load + Top-35% PayGo Spillover</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Sizes monthly Azure PTU at 65th percentile of busy-hour load</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Overflows 10 AM–2 PM burst spikes to PayGo with &lt;10ms router</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Cuts PTU over-provisioning waste by -42.8% vs. P100 sizing</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: $0 Nighttime Idle-PTU 100% Post-Call Auto-QA</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Daytime voice PTUs sit 85% idle between 00:00 and 06:00</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Schedules 100% Post-Call QA &amp; Promise-vs-CRM reconciliation</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">  overnight on pre-paid PTUs for $0.00 marginal token cost!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad770)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: K=3 Sliding Audio Compaction ($0.18 -&gt; $0.068/m)</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Keeps last 3 turns as native audio; compacts older turns to text</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Stabilizes blended hybrid dual-track rate at $0.068 / minute</text>
+
+  <!-- Column 3: Enterprise Workload Mapping -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Workload-to-Paradigm Fit</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">When to Use Pure Native S2S (15%)</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• AI sales roleplay, language tutoring, companion</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Zero statutory verbatim disclosure requirements</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">When to Use Pure Cascaded (20%)</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• High-volume outbound reminders &amp; status checks</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Ultra-low budget ($0.038/min) &amp; rigid scripts</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="872" y="380" fill="#38BDF8" font-size="13" font-weight="700">When to Use Hybrid Dual-Track (65% ⭐)</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Banking, Insurance, Healthcare, Airlines, Auto</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Needs 310ms empathy AND 100% legal script lock</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Overnight PTU Batch Harvester</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Audits 100% of daytime calls (vs. 2% human QA)</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Catches unlogged verbal promises automatically</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#34D399" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FINOPS IMPACT (PER 40,000,000 ENTERPRISE VOICE MINUTES / YEAR)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">310ms + 100% Verbatim</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Best of both worlds with 0.984 Shared-CNV voice</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">$0.184 -&gt; $0.068 / min</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">-63.0% blended rate via hybrid routing + P65 PTU</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$0 Marginal QA Cost</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">100% overnight Post-Call QA on idle daytime PTUs</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$5.84M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Saved token/PTU spend + free 100% QA across 40M mins</text>
+</svg>

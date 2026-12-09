@@ -21865,6 +21865,36 @@ export function evaluateEnterpriseItServiceDesk769Guard(input: {
   };
 }
 
+export interface HybridDualTrackPtuFinops770Evaluation {
+  policyCode: "HYBRID-DUAL-TRACK-PTU-770-01";
+  sharedCnvHybridStreamAndZeroCostNightQaAuthorized: boolean;
+  mismatchedVoiceStitchOrUncompactedP100PtuWasteBlocked: boolean;
+  sub15msLockedSsmlSwitchAndPayGoSpilloverTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Real-Time Voice Core Paradigm & FinOps Guardrail (Milestone #770: Native S2S vs. Cascaded vs. Shared-CNV Hybrid Dual-Track [0.984 Voice Similarity + <5ms item.create Memory Sync], P65 PTU Base-Load + Top-35% PayGo Spillover & $0-Cost Overnight Idle-PTU 100% Post-Call Auto-QA) (`HYBRID-DUAL-TRACK-PTU-770-01`).
+ */
+export function evaluateHybridDualTrackPtuFinops770Guard(input: {
+  sharedCnvDualTrackAndItemCreateSyncVerified: boolean;
+  p65PtuSpilloverAndNightZeroCostQaVerified: boolean;
+  statutoryDisclosureTurnOrP65BurstExceededDetected: boolean;
+}): HybridDualTrackPtuFinops770Evaluation {
+  return {
+    policyCode: "HYBRID-DUAL-TRACK-PTU-770-01",
+    sharedCnvHybridStreamAndZeroCostNightQaAuthorized:
+      input.sharedCnvDualTrackAndItemCreateSyncVerified &&
+      input.p65PtuSpilloverAndNightZeroCostQaVerified &&
+      !input.statutoryDisclosureTurnOrP65BurstExceededDetected,
+    mismatchedVoiceStitchOrUncompactedP100PtuWasteBlocked:
+      !input.sharedCnvDualTrackAndItemCreateSyncVerified ||
+      !input.p65PtuSpilloverAndNightZeroCostQaVerified ||
+      input.statutoryDisclosureTurnOrP65BurstExceededDetected,
+    sub15msLockedSsmlSwitchAndPayGoSpilloverTriggered:
+      input.statutoryDisclosureTurnOrP65BurstExceededDetected,
+  };
+}
+
 
 
 

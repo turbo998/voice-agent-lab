@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 769 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 769 Guides](#-2-769-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 770 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 770 Guides](#-2-770-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 769 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 770 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (746 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (747 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -843,6 +843,7 @@ flowchart LR
 767. **Telecom Carriers & Fiber Broadband ISPs (`Verizon / T-Mobile / AT&T / Vodafone` Style: `Amdocs / Netcracker BSS + TR-069 / USP Router Telemetry`) 8s Outage Storm Deflection, `2fps` Smartphone Camera Router-LED Vision (`PON / LOS`) & Anti-`SIM-Swap` Selection Guide (`<45ms` `OLT` Storm Deflector + `<70ms` `TR-069` Optical `dBm` / `Dying-Gasp` & `2fps` Camera Patch-Cord Triage + `FCC CPNI` Zero-Voice `SIM-Swap` Firewall + `<35s` Retroactive Roaming Re-Rater): Deflects `89.4%` of Outage Surges, Cuts False `$145` Truck Rolls by `61.8%`, Guarantees `0.00%` Voice `SIM-Swaps` & Saves `$24.6M/yr` per 10M Subscribers**: [EN](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.en.md) | [中文](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.md)
 768. **Global Airlines & Commercial Aviation (`Delta / United / Emirates / Lufthansa` Style: `Amadeus Altéa / Sabre Sonic / SITA WorldTracer`) Mass `IRROPS` Rebooking, `90s` "Hold-Before-Speak" `GDS` Lock, `EU261 / DOT` Hotel Voucher & Apple `AirTag` Baggage Selection Guide (`90s` Pre-Speech `GDS` Soft-Hold + `SK INVOL $0.00` Waiver & `<13yo` Child-Adjacent Seat Lock + `OCC OPSLOG` Delay-Code `EU261` Gate + `55s` Voice `WorldTracer PIR` & `AirTag` Sync): Rebooks Storm Calls in `42s` With `0.00%` Vanished Seats, Cuts Airport `BSO` Lines by `84.2%` & Saves `$14.6M/yr` per 50M Passengers**: [EN](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.en.md) | [中文](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.md)
 769. **Enterprise IT Service Desk (`ITSM`: `ServiceNow / Jira Service Management + Microsoft Entra ID / Okta + Intune / Jamf`) Anti-`Scattered Spider` Vishing `MFA` Firewall, `BitLocker` Recovery Push & Endpoint Self-Healing Selection Guide (`Zero-KBA` `Entra Verified ID` 3D Face Check + `Workday` Manager `Teams` Co-Sign + `15s` Enrolled-Mobile `8×6` `BitLocker` Card Push + `<60ms` `Intune/Nexthink` Remote Self-Heal & `4h JIT LAPS`): Deflects `76.8%` of `$28` L1 Tickets, Guarantees `0.00%` Vishing `MFA` Breaches & Saves `$6.84M/yr` per 50,000 Employees**: [EN](./docs/enterprise-it-service-desk-servicenow-intune-anti-vishing-fido2-mfa-voice-copilot-selection-faq.en.md) | [中文](./docs/enterprise-it-service-desk-servicenow-intune-anti-vishing-fido2-mfa-voice-copilot-selection-faq.md)
+770. **Enterprise Real-Time Voice Core Paradigm & FinOps Selection Guide (Milestone `#770`: Native `S2S` [`GPT-Realtime / Gemini Live / Nova Sonic`] vs. Cascaded [`STT + LLM + TTS`] vs. `Shared-CNV` Hybrid Dual-Track + `P65 PTU` Base-Load & `$0` Night Auto-QA): Pairs `310ms` S2S Empathy With `<15ms` `Shared-CNV` (`0.984` Similarity) Locked-`SSML` Compliance, Cuts Blended Rate from `$0.184 → $0.068/min` & Saves `$5.84M/yr` (`-68.2%` TCO) Across 40M Mins**: [EN](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.md)
 
 ---
 
