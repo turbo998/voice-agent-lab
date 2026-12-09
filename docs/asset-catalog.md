@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **772 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **773 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（772 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（773 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（749 篇）
+### 3.3 高价值企业行业解决方案蓝图（750 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -816,3 +816,4 @@
 770. **企业实时语音核心路线与容量精算终极选型指南（里程碑 `#770`）：原生端到端语音大模型（`Azure OpenAI GPT-Realtime / Gemini Live / Nova Sonic`）vs. 级联架构（`STT + LLM + TTS`）vs. 混合双轨架构（`Shared-CNV Hybrid Dual-Track`）——何时用端到端追求极致拟人，何时用级联保障金融/医疗话术 100% 受控与低成本（通过 `75%` 开放共情轮次走 `310ms` `GPT-Realtime` + `25%` 报价/免责轮次 `<15ms` 切入绑定同一 `Shared CNV` 音色的 `SHA-256` 锁定 `SSML` 实现 `0.984` 声纹零割裂与 `100.0%` 逐字合规、切轨后 `<5ms` `item.create` 自动回写记忆、按忙时 `P65` 水位采购 `PTU` 配 `35% PayGo` 溢流、以及凌晨闲置 `PTU` `$0` 成本跑 100% 话后全量质检每 4,000 万分钟年省 `+$584万` `-68.2%`）方案**：[中文](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.md) | [EN](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.en.md)
 771. **住房按揭贷款发放与贷后托管服务（`Rocket Mortgage / United Wholesale / Wells Fargo / 银行房贷中心` 级架构：`ICE Encompass LOS / Black Knight MSP / Fannie Mae DU`）`SAFE Act` 持牌合规围栏、房产税/保险托管缺口（`Escrow Shortage`）涨月供 45 秒消歧与防电诈结清汇款实时语音 AI 架构设计及选型指南：从“明明是固定利率房贷为什么月供突然暴涨 $320 骂街与错失降息重贷窗口”到“88.4% 托管账单秒级消歧、+38.6% 降息锁单率与百万笔房贷年创效 $1,180 万”（通过 `<65ms` `MSP` 托管审计配 `<400ms` 同屏对比卡在 45 秒内证明固定本息 `$0` 变动并一键办妥 12 个月 0 息分摊、`SAFE Act` `5-of-6 TRID` 预审围栏配 `<250ms` 房产所在州持牌 `NMLS MLO` 热转接、以及精确到后付日息 `Per-Diem` 的结清精算与 `CertifID` 防电汇诈骗每百万笔房贷年创效 `+$1,180万`）方案**：[中文](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.md) | [EN](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.en.md)
 772. **企业实时语音智能体安全（`Voice AI Security`）、3秒克隆音防伪活体检测（`Anti-Deepfake PAD`）、工具沙箱 `Zero-IDOR` 权限隔离与声学红队测试（`OWASP Agentic Top 10 / PyRIT`）架构设计及选型指南：从“3秒抖音声音克隆盗刷与一句话套出隔壁客户订单”到“99.6% 深伪拦截、0.00% 越权泄露与仅 +14ms 零感知安全底座”（通过边缘 `<75ms` `AASIST3` 子带相位活体探针拦截 `99.6%` 3秒零样本克隆音与重放、在给大模型的工具 Schema 中物理删除 `customer_id` 改由网关从会话 `JWT` 强注入实现数学级 `0.00%` 跨客户 `IDOR` 泄露、`Prompt Shields` 间接注入隔离配 `$50` 两阶段草稿锁、以及下行 `40ms` 环形缓冲 `<15ms` 出口 DLP 熔断每两千万通电话年止损 `+$492万`）方案**：[中文](./enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.md) | [EN](./enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.en.md)
+773. **连锁零售药房与特药福利管理（`CVS Pharmacy / Walgreens / OptumRx / 老百姓 / 一心堂 / 国大药房` 级架构：`EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA`）`ISMP` 相似药名防混淆（`LASA` 适应症三重复核）、二类管制药（`DEA Schedule II`）早配日历锁、医保事前授权（`Reject 75`）自动发起与执业药师（`OBRA '90`）热转接实时语音 AI 架构设计及选型指南：从“门店电话响个不停药师没空审方与听错相似药名”到“83.6% 话务免人工闭环、0.00% 错配药与千店年增效 $2,140 万”（通过 `<50ms` 患者个人 `Surescripts` 在用药单窄化配 `ISMP LASA`『药名+剂量+适应症』三重锁定 `SSML` 复诵实现 `0.00%` 相似药错配、`<75ms` 解析 `NCPDP Reject 75` 在 2 秒内自动向医生发起 `CoverMyMeds ePA` 并挂载厂家共付卡削减 `-64.8%` 处方弃购、以及 `OBRA '90` `<200ms` 药师热转接与冷链感染门禁每千家药房年增效 `+$2,140万`）方案**：[中文](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.md) | [EN](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.en.md)

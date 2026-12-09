@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **772 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **773 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (772 Bilingual Guides)
+## 3. Solution Architect Selection Guides (773 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (749 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (750 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -816,3 +816,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 770. **Enterprise Real-Time Voice Core Paradigm & FinOps Selection Guide (Milestone `#770`: Native `S2S` [`GPT-Realtime / Gemini Live / Nova Sonic`] vs. Cascaded [`STT + LLM + TTS`] vs. `Shared-CNV` Hybrid Dual-Track + `P65 PTU` Base-Load & `$0` Night Auto-QA): Pairs `310ms` S2S Empathy With `<15ms` `Shared-CNV` (`0.984` Similarity) Locked-`SSML` Compliance, Cuts Blended Rate from `$0.184 → $0.068/min` & Saves `$5.84M/yr` (`-68.2%` TCO) Across 40M Mins**: [EN](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.en.md) | [中文](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.md)
 771. **Mortgage Origination & Loan Servicing (`Rocket Mortgage / United Wholesale / Wells Fargo` Style: `ICE Encompass LOS / Black Knight MSP / Fannie Mae DU`) `SAFE Act` Licensing Firewall, `RESPA` Escrow-Shortage Visual Explainer & Anti-Wire-Fraud Payoff Selection Guide (`SAFE Act` Property-State `NMLS` Match & `TRID 5-of-6` Cap + `<65ms` `MSP` Escrow Visual Diff & 12m `0%` Spread + `Per-Diem` Payoff Solver + `CertifID` Wire Lock): Resolves `88.4%` of Escrow Calls in `45s`, Lifts Refi Locks by `+38.6%` & Generates `$11.8M/yr` Net Value per 1M Loans**: [EN](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.en.md) | [中文](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.md)
 772. **Enterprise Real-Time Voice Agent Security, 3s Voice Deepfake Liveness (`PAD`), `Zero-IDOR` Tool Sandboxing & Acoustic Red-Teaming (`OWASP Agentic Top 10 / Microsoft PyRIT`) Selection Guide (`<75ms` `AASIST3` Sub-Band Phase `PAD` + Physical `customer_id` Schema Stripping With Session-Bound `JWT` Injection + `Azure Prompt Shields` & `$50` `Draft-Commit` Lock + `40ms` Egress Ring-Buffer `<15ms` DLP Cut): Blocks `99.6%` of 3s Voice Clones, Guarantees `0.00%` Cross-Customer `IDOR` at `+14ms` Latency & Avoids `$4.92M/yr` in Fraud/Breach Losses**: [EN](./enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.md)
+773. **Retail & Specialty Pharmacy Chains (`CVS Pharmacy / Walgreens / OptumRx` Style: `EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA`) `ISMP` Sound-Alike (`LASA`) Safety, `DEA Schedule II` Vault Lock, Automated `Prior Auth (Reject 75)` & `OBRA '90` Pharmacist Selection Guide (`<50ms` `Surescripts` Profile Lattice + `ISMP LASA` `[Drug + Dose + Indication]` Triple Readback + `<2s` Auto-`ePA` & Copay Card + `<200ms` `OBRA '90` `RPh` Bridge): Deflects `83.6%` of Store Calls, Cuts Rx Abandonment by `64.8%`, Hits `0.00%` `LASA` Errors & Generates `$21.4M/yr` Net Value per 1,000 Stores**: [EN](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.en.md) | [中文](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.md)

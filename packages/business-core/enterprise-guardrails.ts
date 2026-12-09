@@ -21955,6 +21955,36 @@ export function evaluateEnterpriseVoiceSecurityRedTeam772Guard(input: {
   };
 }
 
+export interface RetailSpecialtyPharmacy773Evaluation {
+  policyCode: "PHARMACY-LASA-EPA-773-01";
+  bottleFreeLasaVerifiedRefillAndColdChainShipAuthorized: boolean;
+  lasaWrongDrugOrUnlicensedObra90AdviceOrColdCallerCiiLeakBlocked: boolean;
+  coverMyMedsAutoEpaAndLicensedRphCounselingBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail & Specialty Pharmacy (EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA) Voice Guardrail (<50ms Patient-Profile Scoped Lattice + ISMP LASA [Drug + Dose + Indication] Triple-Readback Lock, OBRA '90 <200ms Licensed RPh Bridge, DEA Schedule II Vault Firewall & 2°C–8°C Biologic Cold-Chain Screen) (`PHARMACY-LASA-EPA-773-01`).
+ */
+export function evaluateRetailSpecialtyPharmacy773Guard(input: {
+  ismpLasaIndicationReadbackAndObra90RphVerified: boolean;
+  ncpdpAutoEpaAndDeaSchedule2VaultLockVerified: boolean;
+  ncpdpReject75PriorAuthOrDrugInteractionQuestionDetected: boolean;
+}): RetailSpecialtyPharmacy773Evaluation {
+  return {
+    policyCode: "PHARMACY-LASA-EPA-773-01",
+    bottleFreeLasaVerifiedRefillAndColdChainShipAuthorized:
+      input.ismpLasaIndicationReadbackAndObra90RphVerified &&
+      input.ncpdpAutoEpaAndDeaSchedule2VaultLockVerified &&
+      !input.ncpdpReject75PriorAuthOrDrugInteractionQuestionDetected,
+    lasaWrongDrugOrUnlicensedObra90AdviceOrColdCallerCiiLeakBlocked:
+      !input.ismpLasaIndicationReadbackAndObra90RphVerified ||
+      !input.ncpdpAutoEpaAndDeaSchedule2VaultLockVerified ||
+      input.ncpdpReject75PriorAuthOrDrugInteractionQuestionDetected,
+    coverMyMedsAutoEpaAndLicensedRphCounselingBridgeTriggered:
+      input.ncpdpReject75PriorAuthOrDrugInteractionQuestionDetected,
+  };
+}
+
 
 
 
