@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 765 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 765 Guides](#-2-765-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 766 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 766 Guides](#-2-766-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 765 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 766 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (742 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (743 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -839,6 +839,7 @@ flowchart LR
 763. **Enterprise Real-Time Voice Slow-API (`SAP ERP / Mainframe CICS / Healthcare EDI 270 / Airline GDS`) Asynchronous Filler Pacing, Partial-ASR Speculative Pre-Fetch & Mid-Wait `AbortController` Fence Selection Guide (`-1,450ms` Read-Only `Partial-ASR` Speculative Pre-Fetch + `750ms / 3,200ms / 7,500ms` 3-Stage Pacer & Clause-Boundary Splicing + `"Hello?"` In-Flight Liveness Shield + `<5ms` `Tool_Epoch_ID` `AbortController` Fence): Compresses `4.5s` ERP Waits into `310ms` Perceived Latency, Cuts Mid-Tool Drops from `34.6% → 1.6%` (`-95.4%`) & Saves `$6.28M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.en.md) | [中文](./docs/enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.md)
 764. **Hospital Systems & Academic Medical Centers (`Mayo Clinic / Kaiser / Cleveland Clinic` Style: `Epic Cadence & OpTime / Oracle Health Cerner`) Outpatient Voice Triage (`Schmitt-Thompson`), Colonoscopy/Surgical `GLP-1` Prep Verification & `Ambient Clinical Scribe` Selection Guide (`<35ms` `Schmitt-Thompson` Red-Flag Preemptor + `T-7d` `ASA GLP-1` Hold Gate & `Epic Fast-Pass` Slot Backfill + 30-Day `FHIR eGFR` Lock + Span-Grounded `[start_ms, end_ms]` Zero-Fabrication Scribe): Cuts Day-of-Surgery Cancels from `18.4% → 1.6%`, Guarantees `0.00%` Exam Fabrication, Cuts Physician "Pajama Time" by `76%` & Generates `$16.8M/yr` Net Value per 10 Hospitals**: [EN](./docs/healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.en.md) | [中文](./docs/healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.md)
 765. **2026 Enterprise Real-Time Voice Orchestration Frameworks & Managed Platforms Selection Guide (Milestone `#765`: `LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services [ACS] Call Automation` vs. `Twilio ConversationRelay` vs. Managed `Retell AI / Vapi` + `120k-Min/Mo` Wrapper-Tax Break-Even + `KEDA active_voice_sessions` & `3600s` Zero-Drop Drain): Cuts Orchestration Overhead from `$0.075 → $0.004/min` (`-94.7%`), Guarantees `0.00%` Rolling-Deploy Call Drops, Enables 1-Day Portable `business-core` Graduation & Saves `$1.63M/yr` at `2M Mins/Mo`**: [EN](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.md)
+766. **Retail Banking, Credit Card Centers & Wealth Management (`JPMorgan Chase / Citi / HSBC / Capital One` Style: `FIS / Fiserv VisionPLUS / TSYS / Temenos`) 12s POS Fraud-Decline Unlock, `Reg Z APR` Installment & Wealth Dual-Recording Selection Guide (`<15ms` Shared-`CNV` Locked-`SSML` `APR` & `R1–R5` Suitability Gate + Word-1 Interruption Restart + In-Call `FIDO2 FaceID` 12s Unblock + `Visa VTS / MDES` Single-Token Surgery): Saves `94.2%` of Declined Swipes, Hits `99.8%` Dual-Record Audit Yield, Cuts Plastic Reissues by `78.4%` & Generates `$18.4M/yr` Net Value per 10M Cardholders**: [EN](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.en.md) | [中文](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.md)
 
 ---
 

@@ -21745,6 +21745,36 @@ export function evaluateVoiceOrchestrationFramework765Guard(input: {
   };
 }
 
+export interface RetailBankingCardWealth766Evaluation {
+  policyCode: "BANK-CARD-WEALTH-766-01";
+  posUnblockAndDualRecordedSubscriptionAuthorized: boolean;
+  generativeAprParaphraseOrSmsOtpOnlyUnblockOrFullPanCancelBlocked: boolean;
+  word1ClauseRestartAndVtsSingleTokenRevocationTriggered: boolean;
+}
+
+/**
+ * Deterministic Retail Banking, Credit Card Centers & Wealth Management (Fiserv VisionPLUS / TSYS / Temenos) Voice Guardrail (<15ms Shared-CNV Locked-SSML Reg Z APR & R1-R5 Wealth Dual-Recording Engine with Word-1 Interruption Restart, In-Call <400ms FIDO2 FaceID 12s POS Fraud-Decline Unblock & Visa VTS/MDES Single-Merchant Token Surgery) (`BANK-CARD-WEALTH-766-01`).
+ */
+export function evaluateRetailBankingCardWealth766Guard(input: {
+  sharedCnvLockedSsmlAprAndSuitabilityVerified: boolean;
+  fido2BiometricUnblockAndVtsTokenSurgeryVerified: boolean;
+  midDisclosureInterruptionOrSingleMerchantFraudDetected: boolean;
+}): RetailBankingCardWealth766Evaluation {
+  return {
+    policyCode: "BANK-CARD-WEALTH-766-01",
+    posUnblockAndDualRecordedSubscriptionAuthorized:
+      input.sharedCnvLockedSsmlAprAndSuitabilityVerified &&
+      input.fido2BiometricUnblockAndVtsTokenSurgeryVerified &&
+      !input.midDisclosureInterruptionOrSingleMerchantFraudDetected,
+    generativeAprParaphraseOrSmsOtpOnlyUnblockOrFullPanCancelBlocked:
+      !input.sharedCnvLockedSsmlAprAndSuitabilityVerified ||
+      !input.fido2BiometricUnblockAndVtsTokenSurgeryVerified ||
+      input.midDisclosureInterruptionOrSingleMerchantFraudDetected,
+    word1ClauseRestartAndVtsSingleTokenRevocationTriggered:
+      input.midDisclosureInterruptionOrSingleMerchantFraudDetected,
+  };
+}
+
 
 
 

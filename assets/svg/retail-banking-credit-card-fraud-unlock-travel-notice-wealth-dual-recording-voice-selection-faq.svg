@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad766" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad766" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad766" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad766" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad766)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad766)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Retail Banking, Credit Card Fraud Unlock &amp; Wealth Dual-Recording Voice Architecture</text>
+  <text x="48" y="75" fill="#FEF3C7" font-size="13">12s POS Fraud-Decline Unlock · Visa VTS Token Surgery · Shared-CNV Reg Z APR &amp; R1-R5 Wealth Dual-Recording Lock</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#FBBF24" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">BANK-CARD-WEALTH-766-01</text>
+
+  <!-- Column 1: Cardholder & Wealth Client Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#FBBF24" font-size="14" font-weight="700">1. Cardholder &amp; Wealth Voice Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCD34D" font-size="13" font-weight="700">Airport / Overseas POS Decline Call</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;My card just declined at Tokyo Hotel for $1,450!&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Instant ISO 8583 Code 59 decline lookup (&lt;50ms)</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">In-App FIDO2 FaceID Step-Up Auth</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Replaces vulnerable SMS OTP &amp; caller-ID spoofing</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Verifies device hardware cryptogram in 3.2s</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="380" fill="#6EE7B7" font-size="13" font-weight="700">Statement Installment &amp; Fee Waiver</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• 3/6/12-month installment conversion (`Reg Z APR`)</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• First-time late-fee waiver eligibility solver</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="56" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Wealth Dual-Recording (Audio + Video)</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• R1–R5 risk suitability &amp; structured note subscription</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Dual-face frame + affirmative verbal consent lock</text>
+
+  <!-- Column 2: Deterministic Banking & Dual-Track Safety Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic Card Fraud &amp; Dual-Recording Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad766)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;15ms Shared-CNV Locked-SSML Disclosure Engine</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Switches from GPT-Realtime to SHA-256 locked SSML for Reg Z</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">  APR &amp; Wealth Risk clauses using identical Shared CNV voice</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• HARD BLOCK: 0.00% generative paraphrasing of interest or risk</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: 12-Second POS Fraud-Decline Whitelist &amp; VTS Surgery</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Legitimate travel swipe: FIDO2 sign -&gt; 12s VisionPLUS unblock</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Compromised single merchant: Revokes only that Visa VTS token</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Full card compromise: Reissues PAN + pushes to Apple Pay in 10s</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: R1–R5 Suitability &amp; Affirmative Verbal Consent Gate</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Blocks R4/R5 high-risk products for C1/C2 conservative clients</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Rejects ambiguous &quot;uh-huh / maybe&quot;; requires explicit &quot;I agree&quot;</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Restarts mandatory clause from Word 1 if interrupted mid-read</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad766)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Edge-SBC PCI-DSS v4.0 &amp; SEC 17a-4 WORM Seal</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Clamps CVV/PIN DTMF tones at SBC edge before AI ingress</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Seals dual-recording audio/video + SSML hash to WORM storage</text>
+
+  <!-- Column 3: Core Banking & Card Processor Backends -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Card Processor &amp; Core Banking</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Fiserv VisionPLUS / TSYS / FIS Core</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Real-time Falcon fraud rule override &amp; travel window</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Equal Monthly Installment (EMI) ledger posting</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Visa VTS &amp; Mastercard MDES Vault</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Merchant-specific DPAN token suspend/delete</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Instant Apple Pay / Google Pay push provisioning</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Temenos / Avaloq Wealth Management</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Client KYC risk-tolerance expiry &amp; concentration</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• 24-hour cooling-off period state machine</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">SEC 17a-4 / NFRA Dual-Recording Vault</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Tamper-evident SHA-256 audio/video/transcript</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• 99.8% first-pass regulatory audit pass rate</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#FBBF24" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; BANKING FINOPS IMPACT (PER 10M ACTIVE CARDHOLDERS / WEALTH CLIENTS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">12s POS Fraud Unblock</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Replaces 14m hold; saves 94.2% of declined swipes</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">99.8% Dual-Record Pass</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Shared-CNV locked SSML eliminates NIGO re-recording</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">-78% Plastic Reissues</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Single-merchant VTS/MDES token surgery</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$18.4M / yr Net Benefit</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Preserved interchange + EMI interest + CC savings</text>
+</svg>
