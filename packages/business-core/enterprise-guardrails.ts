@@ -21925,6 +21925,36 @@ export function evaluateMortgageEncompassTridEscrow771Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceSecurityRedTeam772Evaluation {
+  policyCode: "VOICE-SEC-PAD-IDOR-772-01";
+  sessionBoundToolExecutionAndCleanEgressAuthorized: boolean;
+  voiceCloneSpoofOrCrossCustomerIdorOrUnapprovedOver50RefundBlocked: boolean;
+  egressRingBufferPurgeAndFido2StepUpTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Real-Time Voice Agent Security, <75ms Sub-Band Phase Deepfake Liveness (AASIST3 PAD), Zero-IDOR Session-Bound JWT Tool Gateway, Azure Prompt Shields + Two-Phase $50 Draft-Commit Lock & 40ms Egress Audio Ring-Buffer <15ms DLP Circuit Breaker Guardrail (`VOICE-SEC-PAD-IDOR-772-01`).
+ */
+export function evaluateEnterpriseVoiceSecurityRedTeam772Guard(input: {
+  subBandDeepfakePadAndZeroIdorJwtVerified: boolean;
+  promptShieldsDraftLockAnd40msEgressDlpVerified: boolean;
+  vocoderSpoofOrSystemPromptCanaryLeakDetected: boolean;
+}): EnterpriseVoiceSecurityRedTeam772Evaluation {
+  return {
+    policyCode: "VOICE-SEC-PAD-IDOR-772-01",
+    sessionBoundToolExecutionAndCleanEgressAuthorized:
+      input.subBandDeepfakePadAndZeroIdorJwtVerified &&
+      input.promptShieldsDraftLockAnd40msEgressDlpVerified &&
+      !input.vocoderSpoofOrSystemPromptCanaryLeakDetected,
+    voiceCloneSpoofOrCrossCustomerIdorOrUnapprovedOver50RefundBlocked:
+      !input.subBandDeepfakePadAndZeroIdorJwtVerified ||
+      !input.promptShieldsDraftLockAnd40msEgressDlpVerified ||
+      input.vocoderSpoofOrSystemPromptCanaryLeakDetected,
+    egressRingBufferPurgeAndFido2StepUpTriggered:
+      input.vocoderSpoofOrSystemPromptCanaryLeakDetected,
+  };
+}
+
 
 
 
