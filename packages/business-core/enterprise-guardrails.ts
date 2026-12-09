@@ -21715,6 +21715,36 @@ export function evaluateHospitalEpicTriageGlp1Scribe764Guard(input: {
   };
 }
 
+export interface VoiceOrchestrationFramework765Evaluation {
+  policyCode: "VOICE-ORCHESTRATION-765-01";
+  zeroDropRollingDeployAndLowTcoOrchestrationAuthorized: boolean;
+  sigkill30sMidCallDropOrSaaSWrapperLockInOrRawTcpStallBlocked: boolean;
+  preStopWorkerDrainAndAdapterGraduationTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice Orchestration Frameworks (Milestone #765: LiveKit Agents 1.0 vs. Pipecat vs. Azure ACS Call Automation vs. Twilio ConversationRelay vs. Retell/Vapi, 120k-Min/Mo Wrapper-Tax Break-Even, KEDA active_voice_sessions + 3600s Graceful Pod Drain & Portable business-core Adapter) Guardrail (`VOICE-ORCHESTRATION-765-01`).
+ */
+export function evaluateVoiceOrchestrationFramework765Guard(input: {
+  kedaActiveSessionsAnd3600sGracefulDrainVerified: boolean;
+  webrtcOpusLastMileAndPortableCoreVerified: boolean;
+  podSigtermReceivedOrVolumeOver120kMinsPerMoDetected: boolean;
+}): VoiceOrchestrationFramework765Evaluation {
+  return {
+    policyCode: "VOICE-ORCHESTRATION-765-01",
+    zeroDropRollingDeployAndLowTcoOrchestrationAuthorized:
+      input.kedaActiveSessionsAnd3600sGracefulDrainVerified &&
+      input.webrtcOpusLastMileAndPortableCoreVerified &&
+      !input.podSigtermReceivedOrVolumeOver120kMinsPerMoDetected,
+    sigkill30sMidCallDropOrSaaSWrapperLockInOrRawTcpStallBlocked:
+      !input.kedaActiveSessionsAnd3600sGracefulDrainVerified ||
+      !input.webrtcOpusLastMileAndPortableCoreVerified ||
+      input.podSigtermReceivedOrVolumeOver120kMinsPerMoDetected,
+    preStopWorkerDrainAndAdapterGraduationTriggered:
+      input.podSigtermReceivedOrVolumeOver120kMinsPerMoDetected,
+  };
+}
+
 
 
 

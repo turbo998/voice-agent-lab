@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad765" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad765" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad765" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad765" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad765)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad765)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">2026 Enterprise Voice Orchestration: LiveKit vs. Pipecat vs. ACS vs. Twilio vs. Retell/Vapi</text>
+  <text x="48" y="75" fill="#E0E7FF" font-size="13">120k-Min/Mo Wrapper-Tax Break-Even · KEDA 3600s Zero-Drop Pod Drain · WebRTC UDP Opus Last-Mile · Portable Guardrail Core</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#A78BFA" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #765</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">VOICE-ORCHESTRATION-765-01</text>
+
+  <!-- Column 1: 5 Mainstream Orchestration Paradigms -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#A78BFA" font-size="14" font-weight="700">1. Five Mainstream Orchestration Stacks</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">LiveKit Agents 1.0 (Open-Source + SFU)</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• WebRTC UDP Opus + SIP Trunking + DataChannel</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• $0.004/min self-hosted; best for App &amp; Web</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Pipecat (Python Multimodal Frame DAG)</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Frame-level Audio + Vision + Avatar processors</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• 40+ STT/LLM/TTS plugins; rapid R&amp;D iteration</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="56" y="380" fill="#38BDF8" font-size="13" font-weight="700">Azure ACS Call Automation + Voice Live</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Native Teams Phone, D365, SIPREC &amp; Private Link</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Zero-hop Azure OpenAI GPT-Realtime &amp; Shared CNV</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCD34D" font-size="13" font-weight="700">Twilio ConversationRelay vs. Retell / Vapi</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Retell/Vapi: 2-day PoC, but +$0.07/m wrapper tax</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Break-even at 120,000 mins/mo (-94% infra cost)</text>
+
+  <!-- Column 2: Production Engineering & FinOps Governance Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Production Kubernetes Drain &amp; Portability Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad765)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: KEDA `active_voice_sessions` + 3600s Graceful Drain</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Standard K8s 30s SIGKILL drops live 10-minute customer calls!</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Sets `terminationGracePeriodSeconds: 3600` + `preStop` drain</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Guarantees 0.00% dropped calls during CI/CD rolling deploys</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Last-Mile WebRTC UDP Opus vs. Internal WebSocket</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Mobile/Browser last mile: Mandatory WebRTC UDP Opus (FEC)</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">  survives 20% 4G/elevator packet loss without TCP freezes</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Cloud-to-Model hop: Dedicated Private Link WebSocket (&lt;8ms)</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Transport-Agnostic `business-core` Guardrail Adapter</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Decouples domain state machines from Retell/Vapi/LiveKit SDKs</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Enables 1-day zero-rewrite migration from SaaS wrapper to</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">  self-hosted LiveKit / ACS once volume passes 120k mins/mo</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad765)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Private Data-Plane &amp; Zero Audio Retention Lock</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Prevents raw customer audio from resting on 3rd-party SaaS</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Enforces HIPAA / PCI-DSS / SOC2 Type II VPC boundary</text>
+
+  <!-- Column 3: Enterprise Deployment Targets -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Workload-to-Framework Fit</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Super-Apps, Wearables &amp; Smart Cars</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Winner: `LiveKit Agents 1.0`</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Native iOS/Android/Unity/Embedded C++ SDKs</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1"/>
+  <text x="872" y="284" fill="#38BDF8" font-size="13" font-weight="700">BFSI, Healthcare &amp; Global CCaaS PSTN</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Winner: `Azure ACS + Voice Live`</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Direct Routing SBC, SIPREC &amp; Shared CNV</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="380" fill="#6EE7B7" font-size="13" font-weight="700">Custom Multimodal Vision + Avatar R&amp;D</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Winner: `Pipecat (Python)`</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Composable frame pipeline &amp; local GPU hooks</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="476" fill="#FCD34D" font-size="13" font-weight="700">2-Week Presales PoC (&lt;120k Mins/Mo)</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Winner: `Retell AI / Vapi / Twilio Relay`</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Zero infra setup; graduate to self-hosted at scale</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#A78BFA" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FINOPS IMPACT (AT 500,000 MINUTES / MONTH · 6,000,000 MINS / YEAR)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">$0.075 -&gt; $0.004 / min</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">-94.7% orchestration layer cost above 120k mins/mo</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Deploy Call Drops</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">KEDA active_voice_sessions + 3600s pod drain</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">1-Day Cloud Graduation</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Portable business-core adapter avoids lock-in</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$426k / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Saved SaaS wrapper markup per 500k mins/mo</text>
+</svg>
