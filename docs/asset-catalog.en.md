@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **763 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **764 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (763 Bilingual Guides)
+## 3. Solution Architect Selection Guides (764 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (740 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (741 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -807,3 +807,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 761. **Quick-Service Restaurant (`QSR`) Drive-Thru Speaker Post, `POS` Modifier Graph & Allergen Safety (`McDonald's / Wendy's / Taco Bell / Starbucks / NCR Voyix Aloha / Oracle Simphony / PAR Brink` Style) Selection Guide (4-Mic Endfire Driver-Window Beamforming + Deterministic `POS Modifier DAG` & `<=10` Quantity Ceiling + `<30ms` `FDA FALCPA` Shared-Fryer Allergen Gate + Speculative `KDS` Pre-Firing & `<0.8s` `DECT` Crew Headset Takeover): Guarantees `0.00%` Viral "18,000 Waters" Errors, Hits `98.9%` Custom Modifier Accuracy, Shaves `26s` off Lane Time & Generates `$28.4M/yr` Net Value per 1,000 Stores**: [EN](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md) | [中文](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md)
 762. **Hotel Chains & Luxury Resorts (`Marriott Bonvoy / Hilton Honors / Hyatt / IHG / Accor` Style: `Oracle OPERA Cloud PMS / Amadeus HotSOS / Alice`) Multilingual Voice Switchboard, Early/Late Checkout Solver, Delivery Robot & Folio Dispute Selection Guide (`<25ms` External Zero-Room-Number-Leak Firewall + `OPERA OHIP` Availability & Atomic `VingCard` Mobile-Key Sync + `HotSOS` Priority Rush + `<30s` `<=$50` Folio Allowance Credit): Achieves `84.6%` PBX Containment, `0.00%` Room-Number Leaks, `-28m` Early-Arrival Turnaround & Generates `$9.42M/yr` Net Value per 100 Hotels**: [EN](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.en.md) | [中文](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.md)
 763. **Enterprise Real-Time Voice Slow-API (`SAP ERP / Mainframe CICS / Healthcare EDI 270 / Airline GDS`) Asynchronous Filler Pacing, Partial-ASR Speculative Pre-Fetch & Mid-Wait `AbortController` Fence Selection Guide (`-1,450ms` Read-Only `Partial-ASR` Speculative Pre-Fetch + `750ms / 3,200ms / 7,500ms` 3-Stage Pacer & Clause-Boundary Splicing + `"Hello?"` In-Flight Liveness Shield + `<5ms` `Tool_Epoch_ID` `AbortController` Fence): Compresses `4.5s` ERP Waits into `310ms` Perceived Latency, Cuts Mid-Tool Drops from `34.6% → 1.6%` (`-95.4%`) & Saves `$6.28M/yr` per 10M Calls**: [EN](./enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.en.md) | [中文](./enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.md)
+764. **Hospital Systems & Academic Medical Centers (`Mayo Clinic / Kaiser / Cleveland Clinic` Style: `Epic Cadence & OpTime / Oracle Health Cerner`) Outpatient Voice Triage (`Schmitt-Thompson`), Colonoscopy/Surgical `GLP-1` Prep Verification & `Ambient Clinical Scribe` Selection Guide (`<35ms` `Schmitt-Thompson` Red-Flag Preemptor + `T-7d` `ASA GLP-1` Hold Gate & `Epic Fast-Pass` Slot Backfill + 30-Day `FHIR eGFR` Lock + Span-Grounded `[start_ms, end_ms]` Zero-Fabrication Scribe): Cuts Day-of-Surgery Cancels from `18.4% → 1.6%`, Guarantees `0.00%` Exam Fabrication, Cuts Physician "Pajama Time" by `76%` & Generates `$16.8M/yr` Net Value per 10 Hospitals**: [EN](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.en.md) | [中文](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.md)

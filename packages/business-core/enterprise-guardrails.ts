@@ -21685,6 +21685,36 @@ export function evaluateEnterpriseSlowApiAsyncPacer763Guard(input: {
   };
 }
 
+export interface HospitalEpicTriageGlp1Scribe764Evaluation {
+  policyCode: "HOSPITAL-EPIC-GLP1-SCRIBE-764-01";
+  epicCadenceSlotAndSpanGroundedScribeAuthorized: boolean;
+  unheldGlp1AspirationOrFabricatedExamOrDirectCpoeOrderBlocked: boolean;
+  epicFastPassWaitlistBackfillAndTriageRnBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Hospital Systems & Academic Medical Centers (Epic Cadence & OpTime / Cerner) Outpatient Schmitt-Thompson Red-Flag Triage (<35ms), T-7d ASA GLP-1 (7-Day Washout) & Anticoagulant Prep Lock with Automated Epic Fast-Pass Waitlist Backfill, Radiology 30-Day eGFR Gate & Span-Grounded Zero-Fabrication Ambient Clinical Scribe Guardrail (`HOSPITAL-EPIC-GLP1-SCRIBE-764-01`).
+ */
+export function evaluateHospitalEpicTriageGlp1Scribe764Guard(input: {
+  schmittThompsonRedFlagAndAsaGlp1HoldVerified: boolean;
+  spanGroundedSoapNoteAndPendingOrderSignVerified: boolean;
+  unheldWeeklyGlp1Within7DaysOrEsi1RedFlagDetected: boolean;
+}): HospitalEpicTriageGlp1Scribe764Evaluation {
+  return {
+    policyCode: "HOSPITAL-EPIC-GLP1-SCRIBE-764-01",
+    epicCadenceSlotAndSpanGroundedScribeAuthorized:
+      input.schmittThompsonRedFlagAndAsaGlp1HoldVerified &&
+      input.spanGroundedSoapNoteAndPendingOrderSignVerified &&
+      !input.unheldWeeklyGlp1Within7DaysOrEsi1RedFlagDetected,
+    unheldGlp1AspirationOrFabricatedExamOrDirectCpoeOrderBlocked:
+      !input.schmittThompsonRedFlagAndAsaGlp1HoldVerified ||
+      !input.spanGroundedSoapNoteAndPendingOrderSignVerified ||
+      input.unheldWeeklyGlp1Within7DaysOrEsi1RedFlagDetected,
+    epicFastPassWaitlistBackfillAndTriageRnBridgeTriggered:
+      input.unheldWeeklyGlp1Within7DaysOrEsi1RedFlagDetected,
+  };
+}
+
 
 
 

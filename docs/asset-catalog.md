@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **763 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **764 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（763 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（764 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（740 篇）
+### 3.3 高价值企业行业解决方案蓝图（741 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -807,3 +807,4 @@
 761. **连锁快餐得来速车道点餐桩（`QSR Drive-Thru`：`McDonald's / Wendy's / Taco Bell / 肯德基 / 麦当劳` 级架构：`NCR Voyix Aloha / Oracle Simphony / PAR Brink POS`）实时语音 AI 架构设计及选型指南：从“往甜筒上加培根、错录 18,000 杯水与柴油皮卡轰鸣听不清”到“98.9% 复杂客制化准确率、车道提速 26 秒与千店年增效 $2,840 万”（通过点餐桩 4 麦端射波束成形滤除 `+80dB` 柴油皮卡怠速与邻道串音、确定性 `POS` 菜单配料有向无环图 `Modifier DAG` 与单品 `<=10份` 上限锁实现 `0.00%` 荒谬错单、主食边点边进后厨 `KDS` 预烤缩短通行时间 `26秒`、以及 `<30ms` 共用油锅过敏原披露配 `0.8s` 店员耳机无感接管每千家门店年增效 `+$2,840万`）方案**：[中文](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md) | [EN](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md)
 762. **连锁酒店集团与高端度假村（`Marriott Bonvoy / Hilton Honors / Hyatt / 华住会 / 锦江` 级架构：`Oracle OPERA Cloud PMS / Amadeus HotSOS / Alice`）多语种 AI 语音总机、早到/延迟退房房态求解、客房机器人送物与迷你吧账单争议秒退架构设计及选型指南：从“退房早高峰总机排队 12 分钟与外线套取女住客房间号”到“84.6% 话务全自动闭环、0.00% 隐私泄露与百店年增收 $942 万”（通过外线通道物理剥离房号字段实现 `0.00%` 跟踪泄密、联动 `OPERA OHIP` 房态与 `VingCard` 门锁原子顺延退房房卡、早到客 `HotSOS` 脏房优先提权缩短等房 `28分钟` 配 `+$35` 净房付费升级、以及 `<30s` `<=50美元` 迷你吧争议免审冲正与送物机器人派单每百家酒店年增效 `+$942万`）方案**：[中文](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.md) | [EN](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.en.md)
 763. **企业实时语音慢速外部 API（`SAP ERP / 银行核心 CICS / 医保 EDI 270 / 航司 GDS`）异步安抚话术（“请稍等我帮您查一下”）、半句投机预取（`Speculative Pre-Fetch`）与话中改口 `AbortController` 事务回滚架构设计及选型指南：从“干等 5 秒喂喂喂挂机与重复扣款”到“310ms 体感秒回、-95.4% 等待挂机率与千万通年省 $628 万”（通过只读接口 `60% Partial-ASR` 提前 `-1,450ms` 投机预取、`750ms / 3,200ms / 7,500ms` 三阶弹性节拍器配子句边界平滑拼接与并行槽位采集、等待期“喂？还在吗”存活探针保护盾实现 `0.00%` 误杀在途请求、以及话中改口 `<5ms` `AbortController + Tool_Epoch_ID` 事务栅栏每千万通电话年省 `+$628万`）方案**：[中文](./enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.md) | [EN](./enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.en.md)
+764. **三甲医院与大型医疗集团（`Mayo Clinic / Kaiser / Cleveland Clinic / 华西 / 协和 / 瑞金` 级架构：`Epic Cadence & OpTime / Oracle Health Cerner / 卫宁健康`）门诊智能语音分诊（`Schmitt-Thompson`）、胃肠镜/手术 `GLP-1` 停药术前核验与诊室环境病历（`Ambient Clinical Scribe`）架构设计及选型指南：从“18.4% 手术当日爽约空台与病历幻觉拒付”到“1.6% 极低爽约率、0.00% 未查体捏造与十院区年增效 $1,680 万”（通过 `<35ms` `Schmitt-Thompson` 急症红旗抢占实现 `0.00%` 自由误诊、术前 7 天穿透核验院外自购司美格鲁肽 `GLP-1` 周针并在违例时提前 6 天自动触发 `Epic Fast-Pass` 候补填仓挽回 `91.3%` `$2,400/台` 手术空台、以及绑定原声 `[start_ms, end_ms]` 切片的零捏造 `FHIR SOAP` 诊室环境病历每十院区年增效 `+$1,680万`）方案**：[中文](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.md) | [EN](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.en.md)
