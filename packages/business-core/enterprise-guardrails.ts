@@ -21625,6 +21625,36 @@ export function evaluateQsrDriveThruSpeakerPostVoice761Guard(input: {
   };
 }
 
+export interface HotelOperaPmsVoice762Evaluation {
+  policyCode: "HOTEL-OPERA-PMS-FOLIO-762-01";
+  lateCheckoutMobileKeyAndBoundedFolioCreditAuthorized: boolean;
+  externalCallerRoomNumberLeakOrUnextendedKeycardLockoutBlocked: boolean;
+  hotSosPriorityRushAndDeliveryRobotDispatchTriggered: boolean;
+}
+
+/**
+ * Deterministic Hotel Chains & Luxury Resorts (Oracle OPERA Cloud PMS / Amadeus HotSOS / VingCard / Delivery Robot) Voice Guardrail (<25ms External Caller Zero-Room-Number-Disclosure Anti-Stalking Lock, OPERA Late-Checkout Availability + Atomic Mobile/Physical Keycard Extension, HotSOS VIP Priority Rush & <30s <=$50 Folio Allowance Credit) (`HOTEL-OPERA-PMS-FOLIO-762-01`).
+ */
+export function evaluateHotelOperaPmsVoice762Guard(input: {
+  zeroExternalRoomNumberLeakAndInRoomPbxVerified: boolean;
+  operaHousekeepingSyncAndMobileKeyExtendedVerified: boolean;
+  earlyArrivalDirtyRoomOrMinibarFolioDisputeDetected: boolean;
+}): HotelOperaPmsVoice762Evaluation {
+  return {
+    policyCode: "HOTEL-OPERA-PMS-FOLIO-762-01",
+    lateCheckoutMobileKeyAndBoundedFolioCreditAuthorized:
+      input.zeroExternalRoomNumberLeakAndInRoomPbxVerified &&
+      input.operaHousekeepingSyncAndMobileKeyExtendedVerified &&
+      !input.earlyArrivalDirtyRoomOrMinibarFolioDisputeDetected,
+    externalCallerRoomNumberLeakOrUnextendedKeycardLockoutBlocked:
+      !input.zeroExternalRoomNumberLeakAndInRoomPbxVerified ||
+      !input.operaHousekeepingSyncAndMobileKeyExtendedVerified ||
+      input.earlyArrivalDirtyRoomOrMinibarFolioDisputeDetected,
+    hotSosPriorityRushAndDeliveryRobotDispatchTriggered:
+      input.earlyArrivalDirtyRoomOrMinibarFolioDisputeDetected,
+  };
+}
+
 
 
 

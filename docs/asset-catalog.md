@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **761 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **762 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（761 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（762 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（738 篇）
+### 3.3 高价值企业行业解决方案蓝图（739 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -805,3 +805,4 @@
 759. **企业实时语音全双工打断（`Barge-In`）、附和词过滤（`Backchannel Filtering`：“嗯/对/Uh-huh”不截断）与已播字数上下文对齐（`Played-Word Truncation`）架构设计及选型指南：从“客户礼貌回一声‘嗯’就把 AI 憋回去与幽灵上下文错乱”到“-91.4% 误打断、0.00% 未听条款漏读与毫秒级事务回滚”（通过 `<25ms` `-12dB` 两阶段软压低与 `<150ms` 附和词分类将礼貌“嗯/对/uh-huh”误打断率从 `38.6%` 压至 `3.3%`、按实际已播毫秒数 `played_audio_ms` 精确词级截断大模型历史消除 `100%` 幽灵上下文、单调递增 `Turn-Epoch` 栅栏拦截在途僵尸提交及法定条款末字节回执每百万通来电年省 `+$374万`）方案**：[中文](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.md) | [EN](./enterprise-voice-barge-in-backchannel-filter-played-word-truncation-selection-faq.en.md)
 760. **2026 企业级原生语音与多模态大模型（`Voice Foundation Models`）横向选型指南（`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. 开源 `Qwen2.5-Omni / Ultravox`）：从“12 分钟长通话音频 Token 二次方暴涨 5.4 倍与单点限流掉线”到“K=3 滑动音转文压缩省 64.8% 成本与 <180ms 跨轨热备”（通过 `K=3` 滑动窗口音转文压缩将第 12 分钟单分成本从 `28.4 美分` 压回 `5.6 美分`、按场景将高精准交易路由至 `GPT-Realtime`（工具准确率 `98.2%`）而将 `2fps` 连续摄像头排障路由至 `Gemini Live`、以及 `<180ms` 跨区域/同音色级联热备每 5,000 万分钟年省 `+$548万`）方案**：[中文](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md) | [EN](./enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md)
 761. **连锁快餐得来速车道点餐桩（`QSR Drive-Thru`：`McDonald's / Wendy's / Taco Bell / 肯德基 / 麦当劳` 级架构：`NCR Voyix Aloha / Oracle Simphony / PAR Brink POS`）实时语音 AI 架构设计及选型指南：从“往甜筒上加培根、错录 18,000 杯水与柴油皮卡轰鸣听不清”到“98.9% 复杂客制化准确率、车道提速 26 秒与千店年增效 $2,840 万”（通过点餐桩 4 麦端射波束成形滤除 `+80dB` 柴油皮卡怠速与邻道串音、确定性 `POS` 菜单配料有向无环图 `Modifier DAG` 与单品 `<=10份` 上限锁实现 `0.00%` 荒谬错单、主食边点边进后厨 `KDS` 预烤缩短通行时间 `26秒`、以及 `<30ms` 共用油锅过敏原披露配 `0.8s` 店员耳机无感接管每千家门店年增效 `+$2,840万`）方案**：[中文](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md) | [EN](./qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md)
+762. **连锁酒店集团与高端度假村（`Marriott Bonvoy / Hilton Honors / Hyatt / 华住会 / 锦江` 级架构：`Oracle OPERA Cloud PMS / Amadeus HotSOS / Alice`）多语种 AI 语音总机、早到/延迟退房房态求解、客房机器人送物与迷你吧账单争议秒退架构设计及选型指南：从“退房早高峰总机排队 12 分钟与外线套取女住客房间号”到“84.6% 话务全自动闭环、0.00% 隐私泄露与百店年增收 $942 万”（通过外线通道物理剥离房号字段实现 `0.00%` 跟踪泄密、联动 `OPERA OHIP` 房态与 `VingCard` 门锁原子顺延退房房卡、早到客 `HotSOS` 脏房优先提权缩短等房 `28分钟` 配 `+$35` 净房付费升级、以及 `<30s` `<=50美元` 迷你吧争议免审冲正与送物机器人派单每百家酒店年增效 `+$942万`）方案**：[中文](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.md) | [EN](./hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.en.md)
