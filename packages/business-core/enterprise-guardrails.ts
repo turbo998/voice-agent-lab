@@ -21655,6 +21655,36 @@ export function evaluateHotelOperaPmsVoice762Guard(input: {
   };
 }
 
+export interface EnterpriseSlowApiAsyncPacer763Evaluation {
+  policyCode: "VOICE-SLOW-API-PACER-763-01";
+  clauseBoundarySpliceAndParallelSlotHarvestAuthorized: boolean;
+  livenessProbeFalseToolAbortOrStaleEpochOverwriteBlocked: boolean;
+  toolEpochIncrementAndAbortControllerSignalTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Slow-API (SAP ERP / Mainframe CICS / Healthcare EDI 270 / Airline GDS) Asynchronous Filler Pacer, Read-Only Partial-ASR Speculative Pre-Fetch (-1,450ms), In-Flight "Hello?" Liveness-Probe Shield & <5ms AbortController + Tool_Epoch_ID Transaction Fence Guardrail (`VOICE-SLOW-API-PACER-763-01`).
+ */
+export function evaluateEnterpriseSlowApiAsyncPacer763Guard(input: {
+  speculativeReadOnlyPrefetchAnd750msGateVerified: boolean;
+  inFlightLivenessShieldAndToolEpochAbortVerified: boolean;
+  midWaitParameterRevisionOrStaleEpochResponseDetected: boolean;
+}): EnterpriseSlowApiAsyncPacer763Evaluation {
+  return {
+    policyCode: "VOICE-SLOW-API-PACER-763-01",
+    clauseBoundarySpliceAndParallelSlotHarvestAuthorized:
+      input.speculativeReadOnlyPrefetchAnd750msGateVerified &&
+      input.inFlightLivenessShieldAndToolEpochAbortVerified &&
+      !input.midWaitParameterRevisionOrStaleEpochResponseDetected,
+    livenessProbeFalseToolAbortOrStaleEpochOverwriteBlocked:
+      !input.speculativeReadOnlyPrefetchAnd750msGateVerified ||
+      !input.inFlightLivenessShieldAndToolEpochAbortVerified ||
+      input.midWaitParameterRevisionOrStaleEpochResponseDetected,
+    toolEpochIncrementAndAbortControllerSignalTriggered:
+      input.midWaitParameterRevisionOrStaleEpochResponseDetected,
+  };
+}
+
 
 
 

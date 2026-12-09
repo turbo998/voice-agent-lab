@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 762 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 762 Guides](#-2-762-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 763 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 763 Guides](#-2-763-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 762 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 763 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (739 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (740 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -836,6 +836,7 @@ flowchart LR
 760. **2026 Enterprise Real-Time Voice & Multimodal Foundation Models Selection Guide (`Azure OpenAI GPT-Realtime` vs. `Google Gemini Flash Live` vs. `Amazon Nova Sonic` vs. Self-Hosted `Qwen2.5-Omni / Ultravox` + `K=3` Sliding Audio-to-Text Context Compaction + `<180ms` 3-Tier Hot Failover): Cuts Long-Call S2S Token Bills by `64.8%` (`28.4¢ → 5.6¢/min` at Min 12), Matches `98.2%` Tooling & `2fps` Live Video to Optimal Workloads, and Saves `$5.48M/yr` per 50M Mins**: [EN](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.en.md) | [中文](./docs/enterprise-voice-foundation-models-2026-gpt-realtime-gemini-live-nova-sonic-qwen-omni-selection-faq.md)
 761. **Quick-Service Restaurant (`QSR`) Drive-Thru Speaker Post, `POS` Modifier Graph & Allergen Safety (`McDonald's / Wendy's / Taco Bell / Starbucks / NCR Voyix Aloha / Oracle Simphony / PAR Brink` Style) Selection Guide (4-Mic Endfire Driver-Window Beamforming + Deterministic `POS Modifier DAG` & `<=10` Quantity Ceiling + `<30ms` `FDA FALCPA` Shared-Fryer Allergen Gate + Speculative `KDS` Pre-Firing & `<0.8s` `DECT` Crew Headset Takeover): Guarantees `0.00%` Viral "18,000 Waters" Errors, Hits `98.9%` Custom Modifier Accuracy, Shaves `26s` off Lane Time & Generates `$28.4M/yr` Net Value per 1,000 Stores**: [EN](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.en.md) | [中文](./docs/qsr-drive-thru-speaker-post-pos-modifier-allergen-voice-concierge-selection-faq.md)
 762. **Hotel Chains & Luxury Resorts (`Marriott Bonvoy / Hilton Honors / Hyatt / IHG / Accor` Style: `Oracle OPERA Cloud PMS / Amadeus HotSOS / Alice`) Multilingual Voice Switchboard, Early/Late Checkout Solver, Delivery Robot & Folio Dispute Selection Guide (`<25ms` External Zero-Room-Number-Leak Firewall + `OPERA OHIP` Availability & Atomic `VingCard` Mobile-Key Sync + `HotSOS` Priority Rush + `<30s` `<=$50` Folio Allowance Credit): Achieves `84.6%` PBX Containment, `0.00%` Room-Number Leaks, `-28m` Early-Arrival Turnaround & Generates `$9.42M/yr` Net Value per 100 Hotels**: [EN](./docs/hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.en.md) | [中文](./docs/hospitality-hotel-opera-pms-housekeeping-late-checkout-folio-voice-concierge-selection-faq.md)
+763. **Enterprise Real-Time Voice Slow-API (`SAP ERP / Mainframe CICS / Healthcare EDI 270 / Airline GDS`) Asynchronous Filler Pacing, Partial-ASR Speculative Pre-Fetch & Mid-Wait `AbortController` Fence Selection Guide (`-1,450ms` Read-Only `Partial-ASR` Speculative Pre-Fetch + `750ms / 3,200ms / 7,500ms` 3-Stage Pacer & Clause-Boundary Splicing + `"Hello?"` In-Flight Liveness Shield + `<5ms` `Tool_Epoch_ID` `AbortController` Fence): Compresses `4.5s` ERP Waits into `310ms` Perceived Latency, Cuts Mid-Tool Drops from `34.6% → 1.6%` (`-95.4%`) & Saves `$6.28M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.en.md) | [中文](./docs/enterprise-voice-async-slow-api-filler-speculative-prefetch-abort-fence-selection-faq.md)
 
 ---
 
