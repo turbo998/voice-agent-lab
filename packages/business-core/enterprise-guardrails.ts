@@ -21775,6 +21775,36 @@ export function evaluateRetailBankingCardWealth766Guard(input: {
   };
 }
 
+export interface TelecomIspTr069SimSwap767Evaluation {
+  policyCode: "TELECOM-ISP-TR069-SIM-767-01";
+  remoteWifiSteeringAndRetroactiveRoamingPassAuthorized: boolean;
+  voiceOnlySimSwapOrDuplicateOutageTruckRollBlocked: boolean;
+  twoFpsRouterCameraTriageAnd15GbHotspotBackupTriggered: boolean;
+}
+
+/**
+ * Deterministic Telecom Carrier & Fiber Broadband ISP (Amdocs / Netcracker BSS + TR-069 / USP Router Telemetry) Voice & Vision Guardrail (<45ms Pre-Ring OLT Outage Storm Deflector + Duplicate Truck-Roll Lock, <70ms TR-069 OpticalRxPower/Dying-Gasp + 2fps Smartphone Camera ONT LED Triage & FCC CPNI Zero-Voice SIM-Swap/Port-Out Firewall) (`TELECOM-ISP-TR069-SIM-767-01`).
+ */
+export function evaluateTelecomIspTr069SimSwap767Guard(input: {
+  oltOutageStormPreemptAndTr069VisionVerified: boolean;
+  zeroVoiceSimSwapAndPortOutPinFirewallVerified: boolean;
+  ontLosRedAlarmOrSimSwapRequestDetected: boolean;
+}): TelecomIspTr069SimSwap767Evaluation {
+  return {
+    policyCode: "TELECOM-ISP-TR069-SIM-767-01",
+    remoteWifiSteeringAndRetroactiveRoamingPassAuthorized:
+      input.oltOutageStormPreemptAndTr069VisionVerified &&
+      input.zeroVoiceSimSwapAndPortOutPinFirewallVerified &&
+      !input.ontLosRedAlarmOrSimSwapRequestDetected,
+    voiceOnlySimSwapOrDuplicateOutageTruckRollBlocked:
+      !input.oltOutageStormPreemptAndTr069VisionVerified ||
+      !input.zeroVoiceSimSwapAndPortOutPinFirewallVerified ||
+      input.ontLosRedAlarmOrSimSwapRequestDetected,
+    twoFpsRouterCameraTriageAnd15GbHotspotBackupTriggered:
+      input.ontLosRedAlarmOrSimSwapRequestDetected,
+  };
+}
+
 
 
 

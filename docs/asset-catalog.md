@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **766 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **767 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（766 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（767 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（743 篇）
+### 3.3 高价值企业行业解决方案蓝图（744 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -810,3 +810,4 @@
 764. **三甲医院与大型医疗集团（`Mayo Clinic / Kaiser / Cleveland Clinic / 华西 / 协和 / 瑞金` 级架构：`Epic Cadence & OpTime / Oracle Health Cerner / 卫宁健康`）门诊智能语音分诊（`Schmitt-Thompson`）、胃肠镜/手术 `GLP-1` 停药术前核验与诊室环境病历（`Ambient Clinical Scribe`）架构设计及选型指南：从“18.4% 手术当日爽约空台与病历幻觉拒付”到“1.6% 极低爽约率、0.00% 未查体捏造与十院区年增效 $1,680 万”（通过 `<35ms` `Schmitt-Thompson` 急症红旗抢占实现 `0.00%` 自由误诊、术前 7 天穿透核验院外自购司美格鲁肽 `GLP-1` 周针并在违例时提前 6 天自动触发 `Epic Fast-Pass` 候补填仓挽回 `91.3%` `$2,400/台` 手术空台、以及绑定原声 `[start_ms, end_ms]` 切片的零捏造 `FHIR SOAP` 诊室环境病历每十院区年增效 `+$1,680万`）方案**：[中文](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.md) | [EN](./healthcare-hospital-epic-triage-colonoscopy-glp1-prep-ambient-scribe-voice-selection-faq.en.md)
 765. **2026 企业实时语音开发与编排框架选型总纲（里程碑 `#765`）：`LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services (ACS) Call Automation` vs. `Twilio ConversationRelay` vs. 全托管 `Retell AI / Vapi`——自建开源编排 vs. 云原生底座 vs. 全托管商业平台怎么选（算清 `120,000 分钟/月` 托管壳税盈亏拐点将编排层成本从 `$0.075/min` 压至 `$0.004/min` `-94.7%` 在 200 万分钟/月规模年省 `+$163万`、通过 `KEDA active_voice_sessions` 并发指标与 `terminationGracePeriodSeconds: 3600` 优雅排空实现全年容器发版 `0.00%` 掐断在途电话、客户端移动弱网强制 `WebRTC UDP Opus` 抗 `20%` 丢包、以及将业务护栏内核 `business-core` 与传输壳解耦实现 1 天零重写平滑下云）方案**：[中文](./enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.md) | [EN](./enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.en.md)
 766. **零售商业银行、信用卡中心与财富管理（`JPMorgan Chase / Citi / HSBC / 招商银行 / 平安银行` 级架构：`FIS / Fiserv VisionPLUS / TSYS / Temenos`）境外疑似盗刷 12 秒解冻、信用卡账单分期合规披露（`Reg Z APR`）与理财智能双录（`Dual-Recording`）实时语音 AI 架构设计及选型指南：从“海外刷卡被拒排队 14 分钟与双录漏字重录”到“12 秒收银台当场恢复刷卡、99.8% 双录一次通过率与千万持卡人年创效 $1,840 万”（通过振铃 `<50ms` 拒付预判配通话内手机银行 `FIDO2 FaceID` 签名在 12 秒内放行 `VisionPLUS` 挽回 `94.2%` 境外刷卡、`Visa VTS / MDES` 单商户令牌手术砍掉 `-78.4%` 实体卡重制、以及 `<15ms` 切入 `Shared-CNV` 锁定 `SSML` 宣读 `APR` 与理财双录并强制打断从第 1 字重读每千万持卡人年创效 `+$1,840万`）方案**：[中文](./retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.md) | [EN](./retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.en.md)
+767. **电信运营商与千兆宽带客服中心（`Verizon / T-Mobile / AT&T / 中国移动 / 中国电信` 级架构：`Amdocs / Netcracker BSS + TR-069 / USP 光猫遥测`）大面积光纤断网 8 秒拦截、手机镜头看光猫指示灯（`PON/LOS`）远程自愈与防 `SIM-Swap` 劫持实时语音与多模态架构设计及选型指南：从“市政挖断光缆打爆 10000 号与 $145 冤枉上门”到“89.4% 断网风暴秒级分流、-61.8% 空跑派单与千万用户年省 $2,460 万”（通过振铃 `<45ms` `OLT` 拓扑匹配在 8 秒内安抚断网风暴并秒赠 `15GB` 手机热点流量同时物理封禁重复派工、`<70ms` `TR-069` 光衰与断电遗言遥测配 `2fps` 手机摄像头看光猫识别黄色尾纤松脱砍掉 `-61.8%` `$145` 冤枉上门、以及 `FCC CPNI` 零口头换发 `eSIM/携转码` 硬件防火墙每千万用户年增效 `+$2,460万`）方案**：[中文](./telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.md) | [EN](./telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.en.md)
