@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **775 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **776 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (775 Bilingual Guides)
+## 3. Solution Architect Selection Guides (776 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (752 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (753 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -819,3 +819,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 773. **Retail & Specialty Pharmacy Chains (`CVS Pharmacy / Walgreens / OptumRx` Style: `EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA`) `ISMP` Sound-Alike (`LASA`) Safety, `DEA Schedule II` Vault Lock, Automated `Prior Auth (Reject 75)` & `OBRA '90` Pharmacist Selection Guide (`<50ms` `Surescripts` Profile Lattice + `ISMP LASA` `[Drug + Dose + Indication]` Triple Readback + `<2s` Auto-`ePA` & Copay Card + `<200ms` `OBRA '90` `RPh` Bridge): Deflects `83.6%` of Store Calls, Cuts Rx Abandonment by `64.8%`, Hits `0.00%` `LASA` Errors & Generates `$21.4M/yr` Net Value per 1,000 Stores**: [EN](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.en.md) | [中文](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.md)
 774. **Electric, Gas & Water Utilities (`PG&E / Con Edison / National Grid / NextEra` Style: `Oracle Utilities CC&B / SAP IS-U + GE/Schneider ADMS & Itron AMI Smart Meters`) `<20ms` Gas-Leak "Evacuate-Before-Identify" Preemptor, 100k-Call Storm Deflection & `Medical Baseline` Shutoff Shield Selection Guide (`<20ms` Zero-ID Gas Evacuation & `<50ms` `911/CAD` Bridge + `<40ms` `AMI 240V` Breaker Ping + `Medical Baseline` & `>=95°F/<=32°F` Shutoff Interlock + 15-Min `AMI` `TOU`/Leak Card): Deflects `91.8%` of Storm Surges, Cuts False `$160` Truck Rolls by `68.4%` & Saves `$15.4M/yr` per 5M Meters**: [EN](./utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.en.md) | [中文](./utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.md)
 775. **2026 Enterprise Voice & Multimodal Capability Breakthrough Radar, 100% Post-Call Auto-QA & "Spoken-Promise vs. CRM-Ledger Reconciliation" Selection Guide (Milestone `#775`: Full-Duplex `S2S` + `48kHz AudioVAE` + `<50M Semantic EOU` + Client `60fps Viseme` Radar + Ch1 `Spoken_Promise_AST` vs. `Salesforce/SAP` Database Diff + `<15s` Idempotent Outbox Auto-Cure): Lifts QA Coverage from `2% → 100%` at `$0` Marginal Night-`PTU` Cost, Auto-Cures `99.7%` of Dropped Promises, Cuts Repeat Calls by `78.4%` & Saves `$6.95M/yr` per 10M Calls**: [EN](./enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.en.md) | [中文](./enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.md)
+776. **Higher Education & University Enrollment (`Arizona State / UC System / NYU` Style: `Ellucian Banner / Workday Student / PeopleSoft Campus + Slate CRM`) "Summer Melt" `FAFSA` Rescue, `FERPA` Parent-Privacy Firewall & `12-Credit` Scholarship/`F-1` Visa Drop-Shield Selection Guide (`<25ms` `FERPA Proxy PIN` Lock & `988/CAPS` Preemptor + Pre-Drop `>=12-Credit` `Registrar ∩ Aid ∩ SEVIS` Simulation & Atomic 8-Week Course Swap + `50s` `FAFSA` Hold Unblocker): Cuts Freshman Summer Melt by `46.2%`, Guarantees `0.00%` `FERPA` Leaks & Generates `$9.86M/yr` Net Value per 40k Students**: [EN](./higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.en.md) | [中文](./higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.md)

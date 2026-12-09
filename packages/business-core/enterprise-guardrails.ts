@@ -22045,6 +22045,36 @@ export function evaluateVoiceRadarPostCallPromiseQa775Guard(input: {
   };
 }
 
+export interface HigherEdAdmissionsFerpaFafsa776Evaluation {
+  policyCode: "HIGHER-ED-FERPA-FAFSA-776-01";
+  bannerHoldReleaseAndFullTimeCourseSwapAuthorized: boolean;
+  unverifiedParentFerpaGradeLeakOrUnder12CreditAidDropBlocked: boolean;
+  atomic8WeekCourseSwapOrStudentFerpaConsentPushTriggered: boolean;
+}
+
+/**
+ * Deterministic Higher Education & University One-Stop (Ellucian Banner / Workday Student / PowerFAIDS / SEVIS) Voice Guardrail (<25ms Federal FERPA 20 U.S.C. § 1232g Parent-Proxy PIN Firewall & 988/CAPS Crisis Preemptor, Pre-Drop >=12-Credit Scholarship/F-1 SEVIS Simulation with Atomic 8-Week Course Swap & August Summer-Melt FAFSA Unblocker) (`HIGHER-ED-FERPA-FAFSA-776-01`).
+ */
+export function evaluateHigherEdAdmissionsFerpaFafsa776Guard(input: {
+  ferpaProxyPinAndCrisis988PreemptVerified: boolean;
+  fullTime12CreditDropShieldAndFafsaHoldVerified: boolean;
+  dropBelow12CreditsWithActiveAidOrUnverifiedParentDetected: boolean;
+}): HigherEdAdmissionsFerpaFafsa776Evaluation {
+  return {
+    policyCode: "HIGHER-ED-FERPA-FAFSA-776-01",
+    bannerHoldReleaseAndFullTimeCourseSwapAuthorized:
+      input.ferpaProxyPinAndCrisis988PreemptVerified &&
+      input.fullTime12CreditDropShieldAndFafsaHoldVerified &&
+      !input.dropBelow12CreditsWithActiveAidOrUnverifiedParentDetected,
+    unverifiedParentFerpaGradeLeakOrUnder12CreditAidDropBlocked:
+      !input.ferpaProxyPinAndCrisis988PreemptVerified ||
+      !input.fullTime12CreditDropShieldAndFafsaHoldVerified ||
+      input.dropBelow12CreditsWithActiveAidOrUnverifiedParentDetected,
+    atomic8WeekCourseSwapOrStudentFerpaConsentPushTriggered:
+      input.dropBelow12CreditsWithActiveAidOrUnverifiedParentDetected,
+  };
+}
+
 
 
 

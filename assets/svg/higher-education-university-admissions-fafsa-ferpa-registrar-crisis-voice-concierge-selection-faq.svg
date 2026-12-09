@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad776" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad776" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad776" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad776" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad776)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad776)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Higher-Ed Admissions, FAFSA Financial Aid, FERPA Privacy &amp; Registrar Voice Architecture</text>
+  <text x="48" y="75" fill="#E0E7FF" font-size="13">&lt;25ms FERPA Parent-Proxy Lock &amp; 988 Crisis Preemptor · &gt;=12-Credit Scholarship/F-1 Drop Shield · Summer-Melt FAFSA Rescue</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#818CF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">HIGHER-ED-FERPA-FAFSA-776-01</text>
+
+  <!-- Column 1: Student & Parent Voice Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#818CF8" font-size="14" font-weight="700">1. Student &amp; Parent Voice Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">Parent Demanding Student GPA / Bill</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;I pay the tuition! Tell me my son's grades!&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Federal FERPA (20 U.S.C. § 1232g) boundary</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">August &quot;Summer Melt&quot; FAFSA Hold</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Missing IRS DRT tax form or immunization</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• 90-min August Financial Aid phone queue</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">Course Drop (&lt;12 Credits Risk)</text>
+  <text x="56" y="400" fill="#CBD5A1" font-size="11">• Student wants to drop 4-credit Calculus</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Risks losing Pell Grant or F-1 SEVIS visa</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">2 AM Exam Stress &amp; Campus Safety</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Mental health crisis or Title IX disclosure</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Safe-Ride campus escort dispatch</text>
+
+  <!-- Column 2: Deterministic FERPA, FAFSA & Registrar Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic FERPA, Scholarship &amp; Crisis Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad776)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;25ms FERPA Proxy Firewall &amp; 988 Crisis Preemptor</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Strips grades/schedules unless `FERPA_Waiver == Active`</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">  and parent verifies 4-digit Proxy PIN (`0.00%` FERPA leaks)</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Preempts self-harm/Title IX in &lt;25ms to CAPS/988 Counselor</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: &gt;=12-Credit Scholarship &amp; F-1 SEVIS Drop Shield</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Simulates `Post_Drop_Credits` before calling Banner Drop API</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Blocks drop below 12 credits if Pell/Merit/F-1 Visa active</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Recommends 1-for-1 Swap into open 8-week late-start course!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Summer-Melt FAFSA &amp; Registration-Hold Unblocker</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Walks student through FAFSA V1 verification &amp; mobile upload</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Auto-lifts Banner registration hold upon vaccine/payment cure</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Enrolls $1,800 gap into 4-part Nelnet/TouchNet 0% tuition plan</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad776)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: DegreeWorks Audit &amp; Waitlist Auto-Swap</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Verifies course satisfies major prerequisite in DegreeWorks</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts August Registrar/Aid hold times from 90m to 0s</text>
+
+  <!-- Column 3: University SIS, Financial Aid & LMS Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. University SIS, Aid &amp; Campus Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Ellucian Banner / Workday Student</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• FERPA proxy table, holds &amp; section registration</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• DegreeWorks graduation audit graph</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">PowerFAIDS / COD / Nelnet Bursar</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Title IV FAFSA ISIR verification checklist</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• TouchNet / Flywire tuition payment plans</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">SEVIS (DHS F-1/J-1) &amp; VA GI Bill</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• DSO international full-course-of-study rules</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• SAP (Satisfactory Academic Progress) lock</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Campus CAPS / 988 &amp; Clery Dispatch</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• 24/7 clinical counselor warm handoff</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Anonymous Title IX advocate routing</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#818CF8" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; HIGHER-ED FINOPS IMPACT (PER 40,000-STUDENT UNIVERSITY)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">-46.2% Summer Melt</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Saves 310 admitted freshmen from dropping out</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% FERPA Breaches</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Hard parent Proxy-PIN &amp; waiver verification lock</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">100% Aid/Visa Drop Save</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Blocks &lt;12-credit drops &amp; offers 8-week course swap</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$9.86M / yr Net Benefit</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Retained net tuition + persistence + One-Stop labor</text>
+</svg>

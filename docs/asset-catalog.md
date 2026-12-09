@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **775 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **776 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（775 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（776 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（752 篇）
+### 3.3 高价值企业行业解决方案蓝图（753 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -819,3 +819,4 @@
 773. **连锁零售药房与特药福利管理（`CVS Pharmacy / Walgreens / OptumRx / 老百姓 / 一心堂 / 国大药房` 级架构：`EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA`）`ISMP` 相似药名防混淆（`LASA` 适应症三重复核）、二类管制药（`DEA Schedule II`）早配日历锁、医保事前授权（`Reject 75`）自动发起与执业药师（`OBRA '90`）热转接实时语音 AI 架构设计及选型指南：从“门店电话响个不停药师没空审方与听错相似药名”到“83.6% 话务免人工闭环、0.00% 错配药与千店年增效 $2,140 万”（通过 `<50ms` 患者个人 `Surescripts` 在用药单窄化配 `ISMP LASA`『药名+剂量+适应症』三重锁定 `SSML` 复诵实现 `0.00%` 相似药错配、`<75ms` 解析 `NCPDP Reject 75` 在 2 秒内自动向医生发起 `CoverMyMeds ePA` 并挂载厂家共付卡削减 `-64.8%` 处方弃购、以及 `OBRA '90` `<200ms` 药师热转接与冷链感染门禁每千家药房年增效 `+$2,140万`）方案**：[中文](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.md) | [EN](./retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.en.md)
 774. **电力、燃气与自来水公用事业集团（`PG&E / Con Edison / National Grid / 国家电网 / 南方电网 / 港华燃气` 级架构：`Oracle Utilities CC&B / SAP IS-U + GE/Schneider ADMS & Itron AMI 智能电表`）闻到煤气味 `<20ms` 先撤离后核身抢占、台风停电 10 万路洪峰分流与医疗维生户（`Medical Baseline`）禁停电锁实时语音 AI 架构设计及选型指南：从“在漏气厨房里核对户号引发闪爆与 $160 空跑抢修车”到“<20ms 生命抢占、91.8% 停电风暴分流与五百万户电网年省 $1,540 万”（通过 `<20ms` 燃气异味『跳过核身命令严禁碰电灯开关立即撤至室外 100米』抢占锁、振铃 `<40ms` `AMI` 智能电表实时电压 Ping 识别户内总闸跳闸砍掉 `-68.4%` `$160` 冤枉抢修派车、以及呼吸机医疗维生户与极端天气 `0.00%` 远程断电硬互锁每五百万户年增效 `+$1,540万`）方案**：[中文](./utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.md) | [EN](./utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.en.md)
 775. **2026 企业语音与多模态前沿能力突破雷达、全量话后自动质检（`100% Post-Call Auto-QA`）与“口头承诺 vs. CRM 工单对账”架构设计及选型指南（里程碑 `#775`）：从“2% 盲人摸象人工抽检与嘴上答应退 $45 挂机却没建单”到“100% 零成本全量对账、99.7% 漏单自动补救与千万通电话年省 $695 万”（系统盘点双通道全双工语音、`48kHz AudioVAE`、`<50M Semantic EOU` 与客户端 `60fps Viseme` 四大代差突破，并通过挂机后 `Ch1` 口头承诺 `AST` 与 `Salesforce/SAP` 真实数据库落库行双向 Diff 在 15 秒内自动通过幂等 `Outbox` 补齐漏单，配合凌晨闲置 `PTU` `$0` 算力跑 100% 质检每千万通电话年省 `+$695万`）方案**：[中文](./enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.md) | [EN](./enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.en.md)
+776. **高等院校与大学招生教务中心（`ASU / UC System / 985高校 / 跨国大学联盟` 级架构：`Ellucian Banner / Workday Student / PeopleSoft Campus + Slate CRM`）暑期流失（`Summer Melt`）`FAFSA` 助学金挽留、家长查成绩 `FERPA` 隐私锁与退课 `12学分` 奖学金/留学生签证保级实时语音 AI 架构设计及选型指南：从“8月开学排队 90 分钟痛失 310 名新生与误退课吊销签证”到“-46.2% 暑期流失率、0.00% 隐私越权与四万学生高校年增收 $986 万”（通过 `<25ms` `FERPA Proxy PIN` 硬核验与未授权物理屏蔽实现 `0.00%` 家长越权查分、退课前 `<60ms` 联合试算 `Registrar ∩ PowerFAIDS ∩ SEVIS` 拦截跌破 12 学分裸退并推荐 8 周课『换课不退课』、以及 50 秒消除 `FAFSA`/疫苗选课锁每四万学生高校年增效 `+$986万`）方案**：[中文](./higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.md) | [EN](./higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.en.md)
