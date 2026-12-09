@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 767 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 767 Guides](#-2-767-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 768 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 768 Guides](#-2-768-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 767 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 768 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (744 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (745 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -841,6 +841,7 @@ flowchart LR
 765. **2026 Enterprise Real-Time Voice Orchestration Frameworks & Managed Platforms Selection Guide (Milestone `#765`: `LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services [ACS] Call Automation` vs. `Twilio ConversationRelay` vs. Managed `Retell AI / Vapi` + `120k-Min/Mo` Wrapper-Tax Break-Even + `KEDA active_voice_sessions` & `3600s` Zero-Drop Drain): Cuts Orchestration Overhead from `$0.075 → $0.004/min` (`-94.7%`), Guarantees `0.00%` Rolling-Deploy Call Drops, Enables 1-Day Portable `business-core` Graduation & Saves `$1.63M/yr` at `2M Mins/Mo`**: [EN](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.md)
 766. **Retail Banking, Credit Card Centers & Wealth Management (`JPMorgan Chase / Citi / HSBC / Capital One` Style: `FIS / Fiserv VisionPLUS / TSYS / Temenos`) 12s POS Fraud-Decline Unlock, `Reg Z APR` Installment & Wealth Dual-Recording Selection Guide (`<15ms` Shared-`CNV` Locked-`SSML` `APR` & `R1–R5` Suitability Gate + Word-1 Interruption Restart + In-Call `FIDO2 FaceID` 12s Unblock + `Visa VTS / MDES` Single-Token Surgery): Saves `94.2%` of Declined Swipes, Hits `99.8%` Dual-Record Audit Yield, Cuts Plastic Reissues by `78.4%` & Generates `$18.4M/yr` Net Value per 10M Cardholders**: [EN](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.en.md) | [中文](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.md)
 767. **Telecom Carriers & Fiber Broadband ISPs (`Verizon / T-Mobile / AT&T / Vodafone` Style: `Amdocs / Netcracker BSS + TR-069 / USP Router Telemetry`) 8s Outage Storm Deflection, `2fps` Smartphone Camera Router-LED Vision (`PON / LOS`) & Anti-`SIM-Swap` Selection Guide (`<45ms` `OLT` Storm Deflector + `<70ms` `TR-069` Optical `dBm` / `Dying-Gasp` & `2fps` Camera Patch-Cord Triage + `FCC CPNI` Zero-Voice `SIM-Swap` Firewall + `<35s` Retroactive Roaming Re-Rater): Deflects `89.4%` of Outage Surges, Cuts False `$145` Truck Rolls by `61.8%`, Guarantees `0.00%` Voice `SIM-Swaps` & Saves `$24.6M/yr` per 10M Subscribers**: [EN](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.en.md) | [中文](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.md)
+768. **Global Airlines & Commercial Aviation (`Delta / United / Emirates / Lufthansa` Style: `Amadeus Altéa / Sabre Sonic / SITA WorldTracer`) Mass `IRROPS` Rebooking, `90s` "Hold-Before-Speak" `GDS` Lock, `EU261 / DOT` Hotel Voucher & Apple `AirTag` Baggage Selection Guide (`90s` Pre-Speech `GDS` Soft-Hold + `SK INVOL $0.00` Waiver & `<13yo` Child-Adjacent Seat Lock + `OCC OPSLOG` Delay-Code `EU261` Gate + `55s` Voice `WorldTracer PIR` & `AirTag` Sync): Rebooks Storm Calls in `42s` With `0.00%` Vanished Seats, Cuts Airport `BSO` Lines by `84.2%` & Saves `$14.6M/yr` per 50M Passengers**: [EN](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.en.md) | [中文](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.md)
 
 ---
 

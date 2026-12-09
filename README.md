@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 767 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 767 篇选型指南](#-二767-篇企业级语音架构选型指南中英双语) |
+| **🧭 768 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 768 篇选型指南](#-二768-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、767 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、768 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（744 篇）
+### 3.3 高价值企业行业解决方案蓝图（745 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -841,6 +841,7 @@ flowchart LR
 765. **2026 企业实时语音开发与编排框架选型总纲（里程碑 `#765`）：`LiveKit Agents 1.0` vs. `Pipecat` vs. `Azure Communication Services (ACS) Call Automation` vs. `Twilio ConversationRelay` vs. 全托管 `Retell AI / Vapi`——自建开源编排 vs. 云原生底座 vs. 全托管商业平台怎么选（算清 `120,000 分钟/月` 托管壳税盈亏拐点将编排层成本从 `$0.075/min` 压至 `$0.004/min` `-94.7%` 在 200 万分钟/月规模年省 `+$163万`、通过 `KEDA active_voice_sessions` 并发指标与 `terminationGracePeriodSeconds: 3600` 优雅排空实现全年容器发版 `0.00%` 掐断在途电话、客户端移动弱网强制 `WebRTC UDP Opus` 抗 `20%` 丢包、以及将业务护栏内核 `business-core` 与传输壳解耦实现 1 天零重写平滑下云）方案**：[中文](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.md) | [EN](./docs/enterprise-voice-orchestration-livekit-pipecat-acs-twilio-vapi-retell-2026-selection-faq.en.md)
 766. **零售商业银行、信用卡中心与财富管理（`JPMorgan Chase / Citi / HSBC / 招商银行 / 平安银行` 级架构：`FIS / Fiserv VisionPLUS / TSYS / Temenos`）境外疑似盗刷 12 秒解冻、信用卡账单分期合规披露（`Reg Z APR`）与理财智能双录（`Dual-Recording`）实时语音 AI 架构设计及选型指南：从“海外刷卡被拒排队 14 分钟与双录漏字重录”到“12 秒收银台当场恢复刷卡、99.8% 双录一次通过率与千万持卡人年创效 $1,840 万”（通过振铃 `<50ms` 拒付预判配通话内手机银行 `FIDO2 FaceID` 签名在 12 秒内放行 `VisionPLUS` 挽回 `94.2%` 境外刷卡、`Visa VTS / MDES` 单商户令牌手术砍掉 `-78.4%` 实体卡重制、以及 `<15ms` 切入 `Shared-CNV` 锁定 `SSML` 宣读 `APR` 与理财双录并强制打断从第 1 字重读每千万持卡人年创效 `+$1,840万`）方案**：[中文](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.md) | [EN](./docs/retail-banking-credit-card-fraud-unlock-travel-notice-wealth-dual-recording-voice-selection-faq.en.md)
 767. **电信运营商与千兆宽带客服中心（`Verizon / T-Mobile / AT&T / 中国移动 / 中国电信` 级架构：`Amdocs / Netcracker BSS + TR-069 / USP 光猫遥测`）大面积光纤断网 8 秒拦截、手机镜头看光猫指示灯（`PON/LOS`）远程自愈与防 `SIM-Swap` 劫持实时语音与多模态架构设计及选型指南：从“市政挖断光缆打爆 10000 号与 $145 冤枉上门”到“89.4% 断网风暴秒级分流、-61.8% 空跑派单与千万用户年省 $2,460 万”（通过振铃 `<45ms` `OLT` 拓扑匹配在 8 秒内安抚断网风暴并秒赠 `15GB` 手机热点流量同时物理封禁重复派工、`<70ms` `TR-069` 光衰与断电遗言遥测配 `2fps` 手机摄像头看光猫识别黄色尾纤松脱砍掉 `-61.8%` `$145` 冤枉上门、以及 `FCC CPNI` 零口头换发 `eSIM/携转码` 硬件防火墙每千万用户年增效 `+$2,460万`）方案**：[中文](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.md) | [EN](./docs/telecom-mobile-carrier-isp-fiber-outage-tr069-router-vision-simswap-voice-concierge-selection-faq.en.md)
+768. **国际航司与民航客运（`Delta / United / Emirates / 国航 / 东航 / 南航` 级架构：`Amadeus Altéa / Sabre Sonic / 中航信 PSS + SITA WorldTracer`）雷暴大面积航延改签（`IRROPS`）、`90秒` 先锁座后报价（`Hold-Before-Speak`）、`EU261 / DOT` 电子食宿券秒发与错运行李 `AirTag` 协同找回实时语音 AI 架构设计及选型指南：从“雷雨夜排队 3.5 小时、话没说完余票被抢光与乱赔 €600”到“42 秒零差价保护改签、0.00% 座位蒸发与五千万旅客航司年省 $1,460 万”（通过开口播报前对 `GDS` 施加 `90秒` 临时软锁座 `Hold-Before-Speak` 彻底消除 `38.4%` 播报期座位被抢、强制绑定 `SK INVOL $0` 差价豁免与 `<13岁` 儿童同排连座锁、依据运控 `OCC` 官方延误代码在 15 秒内自动核发协议酒店与餐饮二维码、以及 `55秒` 语音建档 `WorldTracer PIR` 配苹果 `AirTag` 定位直通每五千万旅客年增效 `+$1,460万`）方案**：[中文](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.md) | [EN](./docs/airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.en.md)
 
 ---
 

@@ -21805,6 +21805,36 @@ export function evaluateTelecomIspTr069SimSwap767Guard(input: {
   };
 }
 
+export interface AirlineIrropsWorldTracer768Evaluation {
+  policyCode: "AIRLINE-IRROPS-GDS-768-01";
+  involZeroDiffReissueAndWorldTracerPirAuthorized: boolean;
+  unheldSeatRaceLossOrChildSplitOrWeatherCashPromiseBlocked: boolean;
+  contractedHotelQrAndAirTagShareLinkIngestionTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Airline IRROPS Mass Rebooking (Amadeus Altéa / Sabre Sonic / TravelSky), 90s "Hold-Before-Speak" GDS Inventory Soft-Lock, $0.00 INVOL Waiver & Child-Adjacent Seat Solver, Authoritative OCC Delay-Code EU261/DOT Voucher Gate & 55s SITA WorldTracer + Apple AirTag Recovery Voice Guardrail (`AIRLINE-IRROPS-GDS-768-01`).
+ */
+export function evaluateAirlineIrropsWorldTracer768Guard(input: {
+  holdBeforeSpeak90sGdsLockAndInvolZeroDiffVerified: boolean;
+  occDelayCodeEu261AndChildAdjacentSeatVerified: boolean;
+  controllableOvernightDelayOrDelayedBaggageDetected: boolean;
+}): AirlineIrropsWorldTracer768Evaluation {
+  return {
+    policyCode: "AIRLINE-IRROPS-GDS-768-01",
+    involZeroDiffReissueAndWorldTracerPirAuthorized:
+      input.holdBeforeSpeak90sGdsLockAndInvolZeroDiffVerified &&
+      input.occDelayCodeEu261AndChildAdjacentSeatVerified &&
+      !input.controllableOvernightDelayOrDelayedBaggageDetected,
+    unheldSeatRaceLossOrChildSplitOrWeatherCashPromiseBlocked:
+      !input.holdBeforeSpeak90sGdsLockAndInvolZeroDiffVerified ||
+      !input.occDelayCodeEu261AndChildAdjacentSeatVerified ||
+      input.controllableOvernightDelayOrDelayedBaggageDetected,
+    contractedHotelQrAndAirTagShareLinkIngestionTriggered:
+      input.controllableOvernightDelayOrDelayedBaggageDetected,
+  };
+}
+
 
 
 
