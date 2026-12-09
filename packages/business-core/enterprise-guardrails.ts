@@ -22015,6 +22015,36 @@ export function evaluateUtilityOutageGasAmi774Guard(input: {
   };
 }
 
+export interface VoiceRadarPostCallPromiseQa775Evaluation {
+  policyCode: "VOICE-RADAR-AUTOQA-775-01";
+  verifiedCleanCallArchiveAndZeroCostNightQaAuthorized: boolean;
+  unloggedSpokenPromiseDriftOrTranscriptOnlyBlindnessBlocked: boolean;
+  idempotentOutboxReplayOrP1SupervisorRescueTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice Capability Radar & 100% Post-Call Spoken-Promise vs. CRM-Ledger Reconciliation Guardrail (Milestone #775: Ch1 Final Spoken-Promise AST Extractor vs. Salesforce/SAP/ServiceNow Committed Database Mutation Diff, <15s Idempotent Outbox Auto-Cure [<= $50] & $0-Cost Overnight Idle-PTU 100% QA + Failure-to-Eval CI Flywheel) (`VOICE-RADAR-AUTOQA-775-01`).
+ */
+export function evaluateVoiceRadarPostCallPromiseQa775Guard(input: {
+  spokenPromiseAstAndCrmLedgerMatchedVerified: boolean;
+  overnightIdlePtuQaAndEvalHarvestVerified: boolean;
+  spokenPromiseMissingFromDatabaseLedgerDetected: boolean;
+}): VoiceRadarPostCallPromiseQa775Evaluation {
+  return {
+    policyCode: "VOICE-RADAR-AUTOQA-775-01",
+    verifiedCleanCallArchiveAndZeroCostNightQaAuthorized:
+      input.spokenPromiseAstAndCrmLedgerMatchedVerified &&
+      input.overnightIdlePtuQaAndEvalHarvestVerified &&
+      !input.spokenPromiseMissingFromDatabaseLedgerDetected,
+    unloggedSpokenPromiseDriftOrTranscriptOnlyBlindnessBlocked:
+      !input.spokenPromiseAstAndCrmLedgerMatchedVerified ||
+      !input.overnightIdlePtuQaAndEvalHarvestVerified ||
+      input.spokenPromiseMissingFromDatabaseLedgerDetected,
+    idempotentOutboxReplayOrP1SupervisorRescueTriggered:
+      input.spokenPromiseMissingFromDatabaseLedgerDetected,
+  };
+}
+
 
 
 
