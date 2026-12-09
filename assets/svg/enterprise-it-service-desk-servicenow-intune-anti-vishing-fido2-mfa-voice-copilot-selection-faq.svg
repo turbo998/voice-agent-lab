@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad769" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad769" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad769" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad769" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad769)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad769)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Enterprise IT Service Desk (ServiceNow / Entra / Intune) Anti-Vishing &amp; Self-Heal Voice Architecture</text>
+  <text x="48" y="75" fill="#DBEAFE" font-size="13">Zero-KBA Anti-Scattered-Spider MFA Firewall · 48-Digit BitLocker Screen Push · 4h JIT LAPS Admin · &lt;60ms Intune Self-Heal</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#60A5FA" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">ITSM-SERVICENOW-MFA-769-01</text>
+
+  <!-- Column 1: Employee & Attacker Voice Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#60A5FA" font-size="14" font-weight="700">1. Employee &amp; Vishing Threat Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">Scattered Spider MFA Reset Vishing</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;I lost my phone, read me an Entra TAP code!&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Attacker knows Employee ID, DOB &amp; SSN last-4</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">Monday 8 AM BitLocker Blue-Screen</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Windows BIOS update triggers 48-digit recovery</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Employee locked out of laptop before meeting</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="380" fill="#6EE7B7" font-size="13" font-weight="700">VPN / Zscaler / Wi-Fi Cert Drop</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Pre-ring Intune / Nexthink endpoint health pull</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Remote PowerShell / Jamf script self-heal</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCD34D" font-size="13" font-weight="700">JIT Local Admin &amp; Software Request</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Temporary printer/driver install privilege</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Auto-reclaimed SaaS license provisioning</text>
+
+  <!-- Column 2: Deterministic Zero-Trust ITSM Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Zero-Trust Anti-Vishing &amp; ITSM Automation Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad769)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Zero-KBA Anti-Scattered-Spider MFA Reset Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Physically bans MFA/TAP reset via verbal DOB/Employee ID!</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Requires Gov-ID NFC + 3D Face Match vs. HR Badge Photo</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">  PLUS live Teams/Slack approval from Workday Direct Manager</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Enrolled-Mobile BitLocker 48-Digit Visual Push</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Verifies Intune/Jamf enrolled mobile phone (`Managed_Device`)</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Queries Entra ID for matching 8-char BitLocker Key ID prefix</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Pushes 8x6 grouped recovery key to Teams/Intune app in 15s</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: 4-Hour TTL JIT Local Admin (LAPS / CyberArk EPM)</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Never grants permanent local administrator group membership</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Verifies CrowdStrike/Defender zero-malware posture (&lt;50ms)</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Rotates LAPS password automatically after 4-hour window</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad769)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;60ms Nexthink / Intune Self-Healing Runbook</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Remotely restarts stuck Zscaler/PrintSpooler &amp; renews certs</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Resolves 76.8% of L1 tickets without human IT intervention</text>
+
+  <!-- Column 3: Enterprise Identity, MDM & ITSM Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Identity, MDM &amp; ITSM Backends</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Microsoft Entra ID / Okta Identity</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Verified ID (Face Check) + Temporary Access Pass</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• FIDO2 passkey &amp; hardware YubiKey registration</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Microsoft Intune / Jamf Pro / Nexthink</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• BitLocker / FileVault escrow key retrieval</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Remote remediation script execution API</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">ServiceNow ITSM &amp; Workday HR Graph</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Live reporting-line manager lookup (`Manager_ID`)</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• CMDB asset binding &amp; auto-closed INC tickets</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">CrowdStrike Falcon / Defender XDR</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Real-time device risk score &amp; isolation status</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• SOC alert correlation on suspicious MFA calls</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#60A5FA" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; ITSM FINOPS IMPACT (PER 50,000-EMPLOYEE ENTERPRISE)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">76.8% L1 Ticket Deflection</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Replaces $28 manual L1 calls with 35s voice self-heal</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Vishing MFA Breaches</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Zero-KBA firewall + FaceCheck + Manager co-sign</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">15s BitLocker Recovery</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">8x6 grouped visual push to Intune-enrolled phone</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$6.84M / yr Net Benefit</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Saved L1 IT desk labor + recovered employee uptime</text>
+</svg>

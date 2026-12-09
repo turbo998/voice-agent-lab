@@ -21835,6 +21835,36 @@ export function evaluateAirlineIrropsWorldTracer768Guard(input: {
   };
 }
 
+export interface EnterpriseItServiceDesk769Evaluation {
+  policyCode: "ITSM-SERVICENOW-MFA-769-01";
+  remoteIntuneSelfHealAndBitlockerCardPushAuthorized: boolean;
+  verbalKbaMfaResetOrPermanentAdminOrSpoken48DigitKeyBlocked: boolean;
+  verifiedIdFaceCheckAndManagerTeamsCoSignTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise IT Service Desk (ServiceNow ITSM + Microsoft Entra ID / Okta + Intune / Jamf) Voice Guardrail (Zero-KBA Anti-Scattered-Spider MFA/TAP Reset Firewall [Entra Verified ID 3D Face Check + Workday Manager Teams Co-Sign], 15s Enrolled-Mobile 8x6 Visual BitLocker Key Push, <60ms Nexthink/Intune Remote Self-Healing & 4-Hour TTL JIT LAPS Elevation) (`ITSM-SERVICENOW-MFA-769-01`).
+ */
+export function evaluateEnterpriseItServiceDesk769Guard(input: {
+  zeroKbaMfaResetAndManagerFaceCheckVerified: boolean;
+  intuneManagedBitlockerPushAnd4hJitLapsVerified: boolean;
+  lostPhoneMfaResetOrStolenLaptopEmergencyDetected: boolean;
+}): EnterpriseItServiceDesk769Evaluation {
+  return {
+    policyCode: "ITSM-SERVICENOW-MFA-769-01",
+    remoteIntuneSelfHealAndBitlockerCardPushAuthorized:
+      input.zeroKbaMfaResetAndManagerFaceCheckVerified &&
+      input.intuneManagedBitlockerPushAnd4hJitLapsVerified &&
+      !input.lostPhoneMfaResetOrStolenLaptopEmergencyDetected,
+    verbalKbaMfaResetOrPermanentAdminOrSpoken48DigitKeyBlocked:
+      !input.zeroKbaMfaResetAndManagerFaceCheckVerified ||
+      !input.intuneManagedBitlockerPushAnd4hJitLapsVerified ||
+      input.lostPhoneMfaResetOrStolenLaptopEmergencyDetected,
+    verifiedIdFaceCheckAndManagerTeamsCoSignTriggered:
+      input.lostPhoneMfaResetOrStolenLaptopEmergencyDetected,
+  };
+}
+
 
 
 
