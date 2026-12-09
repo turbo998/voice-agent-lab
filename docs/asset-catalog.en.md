@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **770 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **771 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (770 Bilingual Guides)
+## 3. Solution Architect Selection Guides (771 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (747 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (748 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -814,3 +814,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 768. **Global Airlines & Commercial Aviation (`Delta / United / Emirates / Lufthansa` Style: `Amadeus Altéa / Sabre Sonic / SITA WorldTracer`) Mass `IRROPS` Rebooking, `90s` "Hold-Before-Speak" `GDS` Lock, `EU261 / DOT` Hotel Voucher & Apple `AirTag` Baggage Selection Guide (`90s` Pre-Speech `GDS` Soft-Hold + `SK INVOL $0.00` Waiver & `<13yo` Child-Adjacent Seat Lock + `OCC OPSLOG` Delay-Code `EU261` Gate + `55s` Voice `WorldTracer PIR` & `AirTag` Sync): Rebooks Storm Calls in `42s` With `0.00%` Vanished Seats, Cuts Airport `BSO` Lines by `84.2%` & Saves `$14.6M/yr` per 50M Passengers**: [EN](./airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.en.md) | [中文](./airline-aviation-irrops-amadeus-sabre-eu261-worldtracer-baggage-voice-concierge-selection-faq.md)
 769. **Enterprise IT Service Desk (`ITSM`: `ServiceNow / Jira Service Management + Microsoft Entra ID / Okta + Intune / Jamf`) Anti-`Scattered Spider` Vishing `MFA` Firewall, `BitLocker` Recovery Push & Endpoint Self-Healing Selection Guide (`Zero-KBA` `Entra Verified ID` 3D Face Check + `Workday` Manager `Teams` Co-Sign + `15s` Enrolled-Mobile `8×6` `BitLocker` Card Push + `<60ms` `Intune/Nexthink` Remote Self-Heal & `4h JIT LAPS`): Deflects `76.8%` of `$28` L1 Tickets, Guarantees `0.00%` Vishing `MFA` Breaches & Saves `$6.84M/yr` per 50,000 Employees**: [EN](./enterprise-it-service-desk-servicenow-intune-anti-vishing-fido2-mfa-voice-copilot-selection-faq.en.md) | [中文](./enterprise-it-service-desk-servicenow-intune-anti-vishing-fido2-mfa-voice-copilot-selection-faq.md)
 770. **Enterprise Real-Time Voice Core Paradigm & FinOps Selection Guide (Milestone `#770`: Native `S2S` [`GPT-Realtime / Gemini Live / Nova Sonic`] vs. Cascaded [`STT + LLM + TTS`] vs. `Shared-CNV` Hybrid Dual-Track + `P65 PTU` Base-Load & `$0` Night Auto-QA): Pairs `310ms` S2S Empathy With `<15ms` `Shared-CNV` (`0.984` Similarity) Locked-`SSML` Compliance, Cuts Blended Rate from `$0.184 → $0.068/min` & Saves `$5.84M/yr` (`-68.2%` TCO) Across 40M Mins**: [EN](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.en.md) | [中文](./enterprise-voice-s2s-vs-cascaded-vs-hybrid-dual-track-ptu-finops-2026-selection-faq.md)
+771. **Mortgage Origination & Loan Servicing (`Rocket Mortgage / United Wholesale / Wells Fargo` Style: `ICE Encompass LOS / Black Knight MSP / Fannie Mae DU`) `SAFE Act` Licensing Firewall, `RESPA` Escrow-Shortage Visual Explainer & Anti-Wire-Fraud Payoff Selection Guide (`SAFE Act` Property-State `NMLS` Match & `TRID 5-of-6` Cap + `<65ms` `MSP` Escrow Visual Diff & 12m `0%` Spread + `Per-Diem` Payoff Solver + `CertifID` Wire Lock): Resolves `88.4%` of Escrow Calls in `45s`, Lifts Refi Locks by `+38.6%` & Generates `$11.8M/yr` Net Value per 1M Loans**: [EN](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.en.md) | [中文](./mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.md)

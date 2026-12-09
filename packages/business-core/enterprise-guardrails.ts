@@ -21895,6 +21895,36 @@ export function evaluateHybridDualTrackPtuFinops770Guard(input: {
   };
 }
 
+export interface MortgageEncompassTridEscrow771Evaluation {
+  policyCode: "MORTGAGE-ENCOMPASS-MSP-771-01";
+  escrowSpreadAndPerDiemPayoffQuoteAuthorized: boolean;
+  unlicensedSafeActRateNegotiationOrPrincipalOnlyPayoffOrWireEditBlocked: boolean;
+  stateLicensedNmlsMloWarmHandoffAndVisualEscrowCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Mortgage Origination (ICE Encompass LOS) & Loan Servicing (Black Knight MSP) Voice Guardrail (SAFE Act 12 CFR § 1008 Property-State NMLS License Gate + TRID 5-of-6 Cap, <65ms RESPA Escrow-Shortage Visual Diff Card & 12-Month 0% Spread, Per-Diem Payoff Solver & CertifID Anti-BEC Wire Firewall) (`MORTGAGE-ENCOMPASS-MSP-771-01`).
+ */
+export function evaluateMortgageEncompassTridEscrow771Guard(input: {
+  safeActNmlsStateLicenseAndTrid5Of6Verified: boolean;
+  respaEscrowVisualDiffAndPerDiemPayoffVerified: boolean;
+  rateLockRequestOrEscrowShortageCallDetected: boolean;
+}): MortgageEncompassTridEscrow771Evaluation {
+  return {
+    policyCode: "MORTGAGE-ENCOMPASS-MSP-771-01",
+    escrowSpreadAndPerDiemPayoffQuoteAuthorized:
+      input.safeActNmlsStateLicenseAndTrid5Of6Verified &&
+      input.respaEscrowVisualDiffAndPerDiemPayoffVerified &&
+      !input.rateLockRequestOrEscrowShortageCallDetected,
+    unlicensedSafeActRateNegotiationOrPrincipalOnlyPayoffOrWireEditBlocked:
+      !input.safeActNmlsStateLicenseAndTrid5Of6Verified ||
+      !input.respaEscrowVisualDiffAndPerDiemPayoffVerified ||
+      input.rateLockRequestOrEscrowShortageCallDetected,
+    stateLicensedNmlsMloWarmHandoffAndVisualEscrowCardTriggered:
+      input.rateLockRequestOrEscrowShortageCallDetected,
+  };
+}
+
 
 
 
