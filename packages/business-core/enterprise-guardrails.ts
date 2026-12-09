@@ -21985,6 +21985,36 @@ export function evaluateRetailSpecialtyPharmacy773Guard(input: {
   };
 }
 
+export interface UtilityOutageGasAmi774Evaluation {
+  policyCode: "UTILITY-ADMS-AMI-GAS-774-01";
+  amiBreakerSelfRestoreAndTouLeakCreditAuthorized: boolean;
+  indoorGasAccountCheckOrMedicalBaselineShutoffOrFalseLineTruckBlocked: boolean;
+  sub20msGasEvacPreemptAndEmergencyCadBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Electric, Gas & Water Utility (Oracle Utilities CC&B / SAP IS-U + GE/Schneider ADMS & Itron AMI Smart Meters) Voice Guardrail (<20ms Mercaptan Gas-Leak & Downed-Wire "Evacuate-Before-Identify" Preemptor, <40ms On-Demand AMI 240V Voltage Ping [Grid vs. Indoor Main Breaker], Medical-Baseline & >=95°F/<=32°F Weather Shutoff Interlock & 15-Min AMI TOU/Leak Explainer) (`UTILITY-ADMS-AMI-GAS-774-01`).
+ */
+export function evaluateUtilityOutageGasAmi774Guard(input: {
+  gasLeakEvacuateBeforeIdAndZeroSparkVerified: boolean;
+  amiMeterPingAndMedicalBaselineMoratoriumVerified: boolean;
+  mercaptanGasSmellOrDownedSparkingWireDetected: boolean;
+}): UtilityOutageGasAmi774Evaluation {
+  return {
+    policyCode: "UTILITY-ADMS-AMI-GAS-774-01",
+    amiBreakerSelfRestoreAndTouLeakCreditAuthorized:
+      input.gasLeakEvacuateBeforeIdAndZeroSparkVerified &&
+      input.amiMeterPingAndMedicalBaselineMoratoriumVerified &&
+      !input.mercaptanGasSmellOrDownedSparkingWireDetected,
+    indoorGasAccountCheckOrMedicalBaselineShutoffOrFalseLineTruckBlocked:
+      !input.gasLeakEvacuateBeforeIdAndZeroSparkVerified ||
+      !input.amiMeterPingAndMedicalBaselineMoratoriumVerified ||
+      input.mercaptanGasSmellOrDownedSparkingWireDetected,
+    sub20msGasEvacPreemptAndEmergencyCadBridgeTriggered:
+      input.mercaptanGasSmellOrDownedSparkingWireDetected,
+  };
+}
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 773 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 773 Guides](#-2-773-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 774 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 774 Guides](#-2-774-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 773 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 774 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (750 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (751 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -847,6 +847,7 @@ flowchart LR
 771. **Mortgage Origination & Loan Servicing (`Rocket Mortgage / United Wholesale / Wells Fargo` Style: `ICE Encompass LOS / Black Knight MSP / Fannie Mae DU`) `SAFE Act` Licensing Firewall, `RESPA` Escrow-Shortage Visual Explainer & Anti-Wire-Fraud Payoff Selection Guide (`SAFE Act` Property-State `NMLS` Match & `TRID 5-of-6` Cap + `<65ms` `MSP` Escrow Visual Diff & 12m `0%` Spread + `Per-Diem` Payoff Solver + `CertifID` Wire Lock): Resolves `88.4%` of Escrow Calls in `45s`, Lifts Refi Locks by `+38.6%` & Generates `$11.8M/yr` Net Value per 1M Loans**: [EN](./docs/mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.en.md) | [中文](./docs/mortgage-lending-encompass-trid-rate-lock-escrow-forbearance-voice-concierge-selection-faq.md)
 772. **Enterprise Real-Time Voice Agent Security, 3s Voice Deepfake Liveness (`PAD`), `Zero-IDOR` Tool Sandboxing & Acoustic Red-Teaming (`OWASP Agentic Top 10 / Microsoft PyRIT`) Selection Guide (`<75ms` `AASIST3` Sub-Band Phase `PAD` + Physical `customer_id` Schema Stripping With Session-Bound `JWT` Injection + `Azure Prompt Shields` & `$50` `Draft-Commit` Lock + `40ms` Egress Ring-Buffer `<15ms` DLP Cut): Blocks `99.6%` of 3s Voice Clones, Guarantees `0.00%` Cross-Customer `IDOR` at `+14ms` Latency & Avoids `$4.92M/yr` in Fraud/Breach Losses**: [EN](./docs/enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-security-anti-deepfake-liveness-prompt-shields-redteaming-selection-faq.md)
 773. **Retail & Specialty Pharmacy Chains (`CVS Pharmacy / Walgreens / OptumRx` Style: `EnterpriseRx / PioneerRx + Surescripts / NCPDP Telecom D.0 / CoverMyMeds ePA`) `ISMP` Sound-Alike (`LASA`) Safety, `DEA Schedule II` Vault Lock, Automated `Prior Auth (Reject 75)` & `OBRA '90` Pharmacist Selection Guide (`<50ms` `Surescripts` Profile Lattice + `ISMP LASA` `[Drug + Dose + Indication]` Triple Readback + `<2s` Auto-`ePA` & Copay Card + `<200ms` `OBRA '90` `RPh` Bridge): Deflects `83.6%` of Store Calls, Cuts Rx Abandonment by `64.8%`, Hits `0.00%` `LASA` Errors & Generates `$21.4M/yr` Net Value per 1,000 Stores**: [EN](./docs/retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.en.md) | [中文](./docs/retail-specialty-pharmacy-rx-refill-ismp-lasa-ncpdp-prior-auth-voice-concierge-selection-faq.md)
+774. **Electric, Gas & Water Utilities (`PG&E / Con Edison / National Grid / NextEra` Style: `Oracle Utilities CC&B / SAP IS-U + GE/Schneider ADMS & Itron AMI Smart Meters`) `<20ms` Gas-Leak "Evacuate-Before-Identify" Preemptor, 100k-Call Storm Deflection & `Medical Baseline` Shutoff Shield Selection Guide (`<20ms` Zero-ID Gas Evacuation & `<50ms` `911/CAD` Bridge + `<40ms` `AMI 240V` Breaker Ping + `Medical Baseline` & `>=95°F/<=32°F` Shutoff Interlock + 15-Min `AMI` `TOU`/Leak Card): Deflects `91.8%` of Storm Surges, Cuts False `$160` Truck Rolls by `68.4%` & Saves `$15.4M/yr` per 5M Meters**: [EN](./docs/utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.en.md) | [中文](./docs/utility-electric-gas-water-outage-scada-ami-gas-leak-medical-baseline-voice-concierge-selection-faq.md)
 
 ---
 
