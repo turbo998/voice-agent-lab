@@ -15,6 +15,6 @@
     "check:release": "node scripts/check-release.mjs"
   },
   "dependencies": {
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   }
 }
