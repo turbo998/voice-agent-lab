@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 798 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 798 篇选型指南](#-二798-篇企业级语音架构选型指南中英双语) |
+| **🧭 799 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 799 篇选型指南](#-二799-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、798 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、799 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（775 篇）
+### 3.3 高价值企业行业解决方案蓝图（776 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -872,6 +872,7 @@ flowchart LR
 796. **住宅与商业物业管理（`PropTech / Multifamily & HOA：Yardi Voyager / RealPage / Entrata / AppFolio / 万科物业 / 碧桂园服务 / 绿城服务` 级架构）凌晨爆管 `<20ms` 总水阀导航抢占、家电报修 `<400ms` 铭牌视觉带件上门与门禁零口头放行（`Zero-Voice-Gate-Unlock`）实时语音 AI 架构设计及选型指南：从“半夜爆管泡烂三层楼赔 $28,000 与师傅空跑抄型号白烧 $165”到“-95% 水损止血、93.6% 一次修好率与十万套公寓年省 $1,480 万”（通过 `<20ms` 爆管抢占配 `<100ms` 户型图总水阀位置语音导航在 90秒内止水砍掉 `-95.0%` 水损、60秒自排障免掉 `34.8%` 空跑配 `<400ms` 家电铭牌 `Vision OCR` 预锁备件将一次修好率提至 `93.6%`、以及门禁物理零直开权每十万套房源年增效 `+$1,480万`）方案**：[中文](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.md) | [EN](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.en.md)
 797. **大型商业综合体、连锁购物中心与奥特莱斯（`Smart Mall / Outlets：万象城 / 万达广场 / 太古里 / 大悦城 / Simon Premium Outlets / Westfield` 级架构）小票 `<400ms` 视觉拍立积与地库零排队消磁停车费、中庭 `78dB` 背景音乐回路消除（`BGM Loopback AEC`）、`B2/B3` 反向寻车及走失儿童 `<20ms` `Code Adam` 联动实时语音与数字人导购架构设计及选型指南：从“周末地库出口堵车 40 分钟、中庭吵得大屏听不见与客服台排长队录小票”到“2.1秒抬杆通行、78dB 噪音下 2.3% 极低词错率与百座商场年创效 $1,620 万”（通过 `Dante BGM` 广播参考流物理消除中庭背景歌 `>28dB` 配 `1.2m` 唇动锁将 `WER` 压至 `2.3%`、`1.2s` 闪拍小票 `POS` 流水防重秒抵停车费将出口抬杆压至 `2.1s/车`、直达 `B3` 电梯防呆寻车、以及 `<20ms` `Code Adam` 强插 18 门安保耳麦每百座商场年创效 `+$1,620万`）方案**：[中文](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.md) | [EN](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.en.md)
 798. **快消品与餐饮供应链 B2B 门店高频补货（`FMCG & Foodservice B2B：Sysco / US Foods / 百威 AB InBev BEES / 可口可乐 / 农夫山泉 / 美菜 / 快驴` 级架构）凌晨 4 点后厨方言黑话语音抄单（`200-SKU` 历史常购网格）、冷链起送线（`MOQ`）智能凑单与 `SAP` 账期授信超限秒级定金拆单实时语音 AI 架构设计及选型指南：从“业务员睡醒漏单错发听装/瓶装亏 $145 与授信冻结断菜”到“0.08% 极低错发率、+19.4% 客单价提升与万店网络年创效 $1,940 万”（通过振铃 `<40ms` 加载门店常购 `200-SKU` 黑话网格配 `<15ms` 包装规格强制消歧锁将错发退车率从 `7.8%` 压至 `0.08%`、`<10ms` 耗尽周期智能凑免运费将客单价拉升 `+19.4%`、以及 `<50ms` `SAP` 授信差额扫码即刻解封每万家门店年创效 `+$1,940万`）方案**：[中文](./docs/fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.md) | [EN](./docs/fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.en.md)
+799. **新能源家用光储充与虚拟电厂（`Solar, Home Battery, EV Charger & VPP：Tesla Powerwall / Enphase / SolarEdge / Sunrun / 阳光电源 / 华为数字能源 / 星星充电` 级架构）逆变器换 Wi-Fi 断网免 `$220` 派车自愈、`VPP` 尖峰卖电语音签约、台风 `Storm Watch` 备电底线锁与 `<20ms` 直流拉弧（`AFCI`）安全抢占实时语音 AI 架构设计及选型指南：从“换路由器以为光伏坏了白跑 $220 与台风夜电池被卖空断电”到“-78.4% 冤枉派车、+48.6% 调峰签约率与五十万套光储年创效 $1,820 万”（通过 `<400ms` 拍逆变器 `LED` 灯识别绿灯正常发电配 60秒蓝牙重连 Wi-Fi 砍掉 `-78.4%` `$220` 空跑、尖峰前语音算清 `$38` 收益将 `VPP` 参与率从 `8.4%` 拉升至 `48.6%`、以及 `<20ms` 气象预警 `>=30% SOC` 保底锁与 `AFCI` `<50ms` 远程 `<30V` 快速关断每五十万套年创效 `+$1,820万`）方案**：[中文](./docs/renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.md) | [EN](./docs/renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.en.md)
 
 ---
 
