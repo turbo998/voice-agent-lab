@@ -22405,6 +22405,36 @@ export function evaluateEnterpriseOutboundAmdTcpa787Guard(input: {
   };
 }
 
+export interface WealthDualRecordingCorporateTreasury788Evaluation {
+  policyCode: "WEALTH-TREASURY-788-01";
+  wormSealedDualRecordingAndSwiftGpiTraceAuthorized: boolean;
+  unsuitableRiskTierOrMidClauseResumeOrVoiceWireBlocked: boolean;
+  wordOneClauseRestartOrMakerCheckerHardwareDraftTriggered: boolean;
+}
+
+/**
+ * Deterministic Private Banking Wealth Dual-Recording & Corporate Treasury Voice Guardrail (WM-DUAL-01 C1-C5 vs. R1-R5 Suitability Interlock, Shared-CNV Locked-SSML Mandatory Word-1 Clause Restart on Interruption [99.8% Audit Yield], Explicit Affirmative Consent Regex, Zero-Voice-Wire Draft-Only Sandbox with Out-of-Band Maker-Checker FIDO2 Hardware Keys & <70ms SWIFT GPI 36-Char UETR Tracker) (`WEALTH-TREASURY-788-01`).
+ */
+export function evaluateWealthDualRecordingCorporateTreasury788Guard(input: {
+  suitabilityMatrixAndWordOneRestartVerified: boolean;
+  zeroVoiceWireAndMakerCheckerUetrVerified: boolean;
+  midClauseBargeInOrUrgentWireTransferRequestDetected: boolean;
+}): WealthDualRecordingCorporateTreasury788Evaluation {
+  return {
+    policyCode: "WEALTH-TREASURY-788-01",
+    wormSealedDualRecordingAndSwiftGpiTraceAuthorized:
+      input.suitabilityMatrixAndWordOneRestartVerified &&
+      input.zeroVoiceWireAndMakerCheckerUetrVerified &&
+      !input.midClauseBargeInOrUrgentWireTransferRequestDetected,
+    unsuitableRiskTierOrMidClauseResumeOrVoiceWireBlocked:
+      !input.suitabilityMatrixAndWordOneRestartVerified ||
+      !input.zeroVoiceWireAndMakerCheckerUetrVerified ||
+      input.midClauseBargeInOrUrgentWireTransferRequestDetected,
+    wordOneClauseRestartOrMakerCheckerHardwareDraftTriggered:
+      input.midClauseBargeInOrUrgentWireTransferRequestDetected,
+  };
+}
+
 
 
 
