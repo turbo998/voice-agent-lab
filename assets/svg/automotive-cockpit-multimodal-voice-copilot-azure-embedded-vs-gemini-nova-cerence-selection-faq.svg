@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad811" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad811" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad811" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad811" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad811)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad811)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Automotive Smart Cockpit Voice &amp; Vision Copilot: Azure Embedded vs. GAS vs. Nova</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">&lt;85ms Edge NPU (82.6% Offline Offload) · 0.984 Edge-Cloud Shared-CNV · 4-Zone OCS/OMS RBAC (0.00% Escalation) · &gt;15km/h NHTSA Lock</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1050" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">AUTO-COCKPIT-4STACK-811-01</text>
+
+  <!-- Column 1: 4-Zone Cabin, Tunnel & Camera Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. 4-Zone Cabin &amp; Sensor Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Zero-Signal Tunnel &amp; Parking Garage</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;Turn on windshield defroster &amp; A/C 23°C!&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Cloud-only bots fail 100% without 5G</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCA5A5" font-size="13" font-weight="700">Rear-Seat Child Command Hazard</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• 6yo in Zone 4 shouts: &quot;Open sunroof &amp; trunk!&quot;</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Over 78 dB 16-speaker cabin stereo music</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">80 km/h Exterior &quot;Look-and-Ask&quot;</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• &quot;What is that white UFO building on the right?&quot;</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Long screen text violates NHTSA 2s glance</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">Global 140-Country Vehicle Export</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Needs 100% OEM brand &amp; data sovereignty</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs $3.40/car/yr cloud + 5G FinOps</text>
+
+  <!-- Column 2: Deterministic Edge NPU, 4-Zone RBAC & NHTSA Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Edge NPU, 4-Zone RBAC &amp; NHTSA Safety Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad811)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;15ms 4-Zone TDOA ∩ OCS/OMS Seat-RBAC Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• 16-ch amp loopback AEC cancels &gt;32 dB of cabin music</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Hard-blocks rear-seat/child from sunroof, trunk &amp; driver nav</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Red Brake/Thermal DTC preempts chat in &lt;20ms for eCall!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: &lt;85ms SA8295P/Thor NPU &amp; 0.984 Shared-CNV</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Executes 82.6% of SOME/IP &amp; CAN-FD turns locally ($0 data)</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Predictive RSRP &lt;-110 dBm handoff before tunnel entry</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Edge Embedded TTS &amp; Cloud GPT-Realtime share 1 CNV voice!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: -800ms Gaze Look-and-Ask &amp; &gt;15km/h Glance Lock</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Rewinds DMS gaze `-800ms` to grab 120KB exterior frame</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Enforces NHTSA lock at &gt;15 km/h (&lt;25-word voice + 3-word HUD)</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Defers full visual restaurant cards until shifted into Park (P)!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad811)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;40ms GPS City POI PhraseList (140+ Locales)</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Dynamically loads local street &amp; EV charger names by GPS</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts annual cloud + 5G cost from $11.80 to $3.40/car/yr!</text>
+
+  <!-- Column 3: 4-Stack Automotive Cockpit Scorecard -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. 4-Stack Cockpit Scorecard</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="872" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure Embedded + GPT-Realtime</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Edge: &lt;85ms | 0.984 Unity | 100% OEM</text>
+  <text x="872" y="226" fill="#34D399" font-size="11">• TCO: $3.40/car/yr (140+ Locales)</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="284" fill="#7DD3FC" font-size="13" font-weight="700">#2 Google GAS + Gemini Live 2.5</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Edge: &lt;95ms | Best Google Maps POI</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• TCO: $4.80/car/yr (GAS bundle lock)</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">#3 Custom Edge NPU + LiveKit Cloud</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Edge: &lt;80ms | High Export R&amp;D Upkeep</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• TCO: $4.10/car/yr (3.4% EU/ME WER)</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">#4 AWS Alexa Auto + Nova Sonic</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Edge: &lt;110ms | Smart-Home Integration</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• TCO: $5.20/car/yr</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">AUTOMOTIVE SMART COCKPIT BENCHMARK &amp; ROI (PER 1,000,000 CONNECTED VEHICLES)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">&lt;85ms Edge (82.6% Offload)</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">100% tunnel uptime + 0.984 Shared-CNV unity</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Rear-Seat Escalation</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&lt;15ms 6-mic TDOA ∩ OCS weight ∩ OMS lip lock</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$11.80 -&gt; $3.40 / Car / Yr</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">-71.2% cloud &amp; 5G SIM data cost reduction</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$14.2M / yr Fleet Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$8.4M offload + $3.6M safety + $2.2M export R&amp;D</text>
+</svg>

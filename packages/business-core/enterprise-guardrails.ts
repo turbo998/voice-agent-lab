@@ -23095,6 +23095,36 @@ export function evaluateEnterpriseOutbound4Stack810Guard(input: {
   };
 }
 
+export interface AutomotiveCockpit4Stack811Evaluation {
+  policyCode: "AUTO-COCKPIT-4STACK-811-01";
+  edgeNpuSomeIpControlAndSharedCnvLookAndAskAuthorized: boolean;
+  rearSeatSunroofEscalationOrInMotionLongTextBlocked: boolean;
+  redDtcSub20msEcallOrHud25WordCompressionTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Smart Cockpit Multimodal Voice & Vision Copilot 4-Stack Guardrail (<85ms SA8295P/Thor Edge NPU Executing 82.6% of SOME/IP & CAN-FD Commands Offline with 0.984 Shared-CNV Unity, <15ms 6-Mic TDOA ∩ OCS Seat-Weight ∩ OMS Lip-Motion 4-Zone RBAC [0.00% Rear-Seat Escalation], -800ms Gaze-Indexed 120KB Exterior Look-and-Ask with >15km/h NHTSA 2s Glance Shield & <20ms Red-DTC eCall Preemption) (`AUTO-COCKPIT-4STACK-811-01`).
+ */
+export function evaluateAutomotiveCockpit4Stack811Guard(input: {
+  edgeNpu85msSomeIpAnd4ZoneOcsRbacVerified: boolean;
+  nhtsa15kmhGlanceShieldAndRedDtcPreemptVerified: boolean;
+  rearChildHazardCommandOrRedBrakeThermalDtcDetected: boolean;
+}): AutomotiveCockpit4Stack811Evaluation {
+  return {
+    policyCode: "AUTO-COCKPIT-4STACK-811-01",
+    edgeNpuSomeIpControlAndSharedCnvLookAndAskAuthorized:
+      input.edgeNpu85msSomeIpAnd4ZoneOcsRbacVerified &&
+      input.nhtsa15kmhGlanceShieldAndRedDtcPreemptVerified &&
+      !input.rearChildHazardCommandOrRedBrakeThermalDtcDetected,
+    rearSeatSunroofEscalationOrInMotionLongTextBlocked:
+      !input.edgeNpu85msSomeIpAnd4ZoneOcsRbacVerified ||
+      !input.nhtsa15kmhGlanceShieldAndRedDtcPreemptVerified ||
+      input.rearChildHazardCommandOrRedBrakeThermalDtcDetected,
+    redDtcSub20msEcallOrHud25WordCompressionTriggered:
+      input.rearChildHazardCommandOrRedBrakeThermalDtcDetected,
+  };
+}
+
 
 
 

@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 810 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 810 Guides](#-2-810-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 811 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 811 Guides](#-2-811-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 810 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 811 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (787 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (788 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -884,6 +884,7 @@ flowchart LR
 808. **Enterprise Contact Center Copilot (`Genesys Cloud CX / Amazon Connect / Dynamics 365 / NICE CXone`) Tier-1 `75%` AI Deflection, `<150ms` Zero-Repeat Warm Handoff & `<600ms` Real-Time Agent Assist Architecture & 4-Stack Selection Guide (`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Eliminates Repeat Questioning (`0.00%`) via `36B SIP UUI` + `<150ms Redis` Screen-Pop, Cuts Human `AHT` by `39.4%` (`8s Auto-ACW`) & Saves `$13.8M/yr` per 1,000 Seats**: [EN](./docs/contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md) | [中文](./docs/contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.md)
 809. **Enterprise Internal IT Helpdesk (`ServiceNow / Microsoft Intune`) & HR Employee Shared Services (`Workday / SAP SuccessFactors`) Voice Copilot Architecture & 4-Stack Selection Guide (`Azure Voice Live + Entra ID` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Auto-Cures `86.4%` of L1 IT Tickets (`$22.00 → $0.18`), Blocks `100%` of `Scattered Spider` Voice-Only `MFA` Attacks via `Verified ID` / Manager Co-Sign & Saves `$9.4M/yr` per 50,000 Employees**: [EN](./docs/enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.en.md) | [中文](./docs/enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.md)
 810. **2026 Enterprise Outbound Voice AI (`Insurance Renewal / Banking M1 Collections / B2B SDR / Clinical Follow-Up`), `<120ms` Speculative `AMD` & Branded Calling 4-Stack Selection Guide (Milestone `#810`: `Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Lifts Answer Rate from `14.2% → 46.8%`, Cuts First-5s Hang-Ups from `38.4% → 3.1%` (`240ms` Greeting), Locks `0.00%` Third-Party Leaks via `Pre-RPC` Blind Sandbox & Generates `$12.4M/yr` at `5M Calls/Mo`**: [EN](./docs/enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md) | [中文](./docs/enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.md)
+811. **Automotive Smart Cockpit Multimodal Voice & Vision Copilot (`SA8295P / DRIVE Thor & CAN-FD / SOME/IP`) Architecture & 4-Stack Selection Guide (`Azure Speech Embedded + GPT-Realtime` vs. `Google GAS + Gemini Live` vs. `AWS Alexa Auto + Nova Sonic` vs. `On-Device NPU + LiveKit`): Offloads `82.6%` of Turns Offline in `<85ms` With `0.984` `Shared-CNV` Unity, Locks `0.00%` Rear-Seat Escalations via `6-Mic TDOA ∩ OCS/OMS RBAC`, Enforces `>15 km/h` `NHTSA` Glance Shield & Saves `$14.2M/yr` per 1M Vehicles**: [EN](./docs/automotive-cockpit-multimodal-voice-copilot-azure-embedded-vs-gemini-nova-cerence-selection-faq.en.md) | [中文](./docs/automotive-cockpit-multimodal-voice-copilot-azure-embedded-vs-gemini-nova-cerence-selection-faq.md)
 
 ---
 
