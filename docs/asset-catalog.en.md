@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **808 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **809 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (808 Bilingual Guides)
+## 3. Solution Architect Selection Guides (809 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (785 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (786 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -852,3 +852,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 806. **Global Omnichannel Retail & E-Commerce Voice + Digital Human Concierge (`Shopify Plus / Salesforce Commerce Cloud / SAP Commerce`) Architecture & 4-Stack Selection Guide (`Azure AI Speech + GPT-Realtime + Avatar` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`): Cuts Size Returns by `46.8%` via `<40ms` Kept-Order `Fit-Matrix`, Locks `0.00%` Promo Math Errors, Slashes Avatar Cost from `$0.18 → $0.062/Min` via `<4kbps 60fps` Client `Visemes` & Generates `$17.6M/yr` per `$1B` GMV Brand**: [EN](./global-omnichannel-retail-voice-avatar-concierge-azure-vs-gemini-nova-livekit-selection-faq.en.md) | [中文](./global-omnichannel-retail-voice-avatar-concierge-azure-vs-gemini-nova-livekit-selection-faq.md)
 807. **Global Enterprise Meeting Simultaneous Interpreter & Executive Voice Copilot (`Microsoft Teams / Zoom / Cisco Webex`) Architecture & 4-Stack Selection Guide (`Azure Live Interpreter + GPT-Realtime` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`): Delivers `740ms` Clause `Wait-k` Personal-Voice Dubbing, Locks `0.00%` `10x` Numeral Errors via `<8ms IEEE Decimal AST`, Cuts 4-Language TCO by `60.6%` (`$0.056/min`) & Saves `$6.18M/yr` per 50,000 Meeting Hours**: [EN](./global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.en.md) | [中文](./global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.md)
 808. **Enterprise Contact Center Copilot (`Genesys Cloud CX / Amazon Connect / Dynamics 365 / NICE CXone`) Tier-1 `75%` AI Deflection, `<150ms` Zero-Repeat Warm Handoff & `<600ms` Real-Time Agent Assist Architecture & 4-Stack Selection Guide (`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Eliminates Repeat Questioning (`0.00%`) via `36B SIP UUI` + `<150ms Redis` Screen-Pop, Cuts Human `AHT` by `39.4%` (`8s Auto-ACW`) & Saves `$13.8M/yr` per 1,000 Seats**: [EN](./contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md) | [中文](./contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.md)
+809. **Enterprise Internal IT Helpdesk (`ServiceNow / Microsoft Intune`) & HR Employee Shared Services (`Workday / SAP SuccessFactors`) Voice Copilot Architecture & 4-Stack Selection Guide (`Azure Voice Live + Entra ID` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Auto-Cures `86.4%` of L1 IT Tickets (`$22.00 → $0.18`), Blocks `100%` of `Scattered Spider` Voice-Only `MFA` Attacks via `Verified ID` / Manager Co-Sign & Saves `$9.4M/yr` per 50,000 Employees**: [EN](./enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.en.md) | [中文](./enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.md)

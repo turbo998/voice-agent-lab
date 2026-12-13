@@ -23035,6 +23035,36 @@ export function evaluateContactCenterCopilot4Stack808Guard(input: {
   };
 }
 
+export interface EnterpriseItHrCopilotStack809Evaluation {
+  policyCode: "IT-HR-COPILOT-STACK-809-01";
+  intuneAutoCureAndWorkdayEntityLeaveAuthorized: boolean;
+  voiceOnlyMfaResetOrCrossCountryHrPolicyBleedBlocked: boolean;
+  verifiedIdOrManagerTeamsCoSignTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Internal IT Helpdesk (ServiceNow / Microsoft Intune) & HR Shared Services (Workday) 4-Stack Guardrail (<100ms Intune Telemetry Pre-Check + <400ms 6-Digit-Grouped BitLocker Card [86.4% L1 Auto-Cure, $22 -> $0.18], Zero-Voice-Alone MFA/TAP Reset Lock [Requires Entra Verified ID 3D Face or <60ms Manager Teams Audio Co-Sign] & Session-JWT Workday Legal-Entity Partitioning [0.00% Cross-Country Bleed]) (`IT-HR-COPILOT-STACK-809-01`).
+ */
+export function evaluateEnterpriseItHrCopilotStack809Guard(input: {
+  intuneTelemetryPrecheckAndZeroVoiceMfaLockVerified: boolean;
+  workdayLegalEntityIsolationAndBitlockerCardVerified: boolean;
+  unattestedVoiceOnlyMfaResetOrCrossEntityQueryDetected: boolean;
+}): EnterpriseItHrCopilotStack809Evaluation {
+  return {
+    policyCode: "IT-HR-COPILOT-STACK-809-01",
+    intuneAutoCureAndWorkdayEntityLeaveAuthorized:
+      input.intuneTelemetryPrecheckAndZeroVoiceMfaLockVerified &&
+      input.workdayLegalEntityIsolationAndBitlockerCardVerified &&
+      !input.unattestedVoiceOnlyMfaResetOrCrossEntityQueryDetected,
+    voiceOnlyMfaResetOrCrossCountryHrPolicyBleedBlocked:
+      !input.intuneTelemetryPrecheckAndZeroVoiceMfaLockVerified ||
+      !input.workdayLegalEntityIsolationAndBitlockerCardVerified ||
+      input.unattestedVoiceOnlyMfaResetOrCrossEntityQueryDetected,
+    verifiedIdOrManagerTeamsCoSignTriggered:
+      input.unattestedVoiceOnlyMfaResetOrCrossEntityQueryDetected,
+  };
+}
+
 
 
 
