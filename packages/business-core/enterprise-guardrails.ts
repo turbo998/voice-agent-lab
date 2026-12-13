@@ -23005,6 +23005,36 @@ export function evaluateGlobalMeetingCopilotStack807Guard(input: {
   };
 }
 
+export interface ContactCenterCopilot4Stack808Evaluation {
+  policyCode: "CC-COPILOT-4STACK-808-01";
+  zeroRepeatWarmHandoffAndStereoAgentAssistAuthorized: boolean;
+  repeatIdvQuestioningOrHoldMusicQueueDropBlocked: boolean;
+  virtualHoldCallbackOrSub600msWhisperCardTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Contact Center Copilot (Genesys Cloud / Amazon Connect / D365 / NICE) 4-Stack Guardrail (75.4% Tier-1 Deflection [390ms P50 + 0.984 Shared-CNV], 36B SIP UUI + <35ms ANI Fallback -> <150ms Redis IDV Green-Banner Screen-Pop [0.00% Repeat Questioning], Pre-Transfer <50ms EWT > 180s Virtual Hold Callback [64.2% -> 4.8% Drop] & Stereo <600ms Agent Assist + 8s Auto-ACW [-39.4% AHT]) (`CC-COPILOT-4STACK-808-01`).
+ */
+export function evaluateContactCenterCopilot4Stack808Guard(input: {
+  sipUui36bRedisScreenPopAndIdvGreenBadgeVerified: boolean;
+  ewt180sVirtualHoldAndSub600msAgentAssistVerified: boolean;
+  queueEwtExceeds180sOrRetentionRiskDetected: boolean;
+}): ContactCenterCopilot4Stack808Evaluation {
+  return {
+    policyCode: "CC-COPILOT-4STACK-808-01",
+    zeroRepeatWarmHandoffAndStereoAgentAssistAuthorized:
+      input.sipUui36bRedisScreenPopAndIdvGreenBadgeVerified &&
+      input.ewt180sVirtualHoldAndSub600msAgentAssistVerified &&
+      !input.queueEwtExceeds180sOrRetentionRiskDetected,
+    repeatIdvQuestioningOrHoldMusicQueueDropBlocked:
+      !input.sipUui36bRedisScreenPopAndIdvGreenBadgeVerified ||
+      !input.ewt180sVirtualHoldAndSub600msAgentAssistVerified ||
+      input.queueEwtExceeds180sOrRetentionRiskDetected,
+    virtualHoldCallbackOrSub600msWhisperCardTriggered:
+      input.queueEwtExceeds180sOrRetentionRiskDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad808" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad808" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad808" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad808" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad808)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad808)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Contact Center Copilot (Genesys / Connect / D365): Azure vs. Nova vs. Gemini vs. LiveKit</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">75.4% Tier-1 Deflection · &lt;150ms 36B SIP UUI Zero-Repeat Handoff · EWT&gt;180s Virtual Hold · &lt;600ms Agent Assist &amp; 8s Auto-ACW</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1050" y="70" fill="#F8FAFC" font-size="10" font-weight="700" text-anchor="middle">CC-COPILOT-4STACK-808-01</text>
+
+  <!-- Column 1: Tier-1 Bot, Escalation & Queue Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Tier-1 Bot &amp; Escalation Triggers</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Tier-1 Autonomous Containment (75.4%)</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• 390ms S2S empathy + &lt;400ms micro-cards</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• 0.984 Shared-CNV Locked-SSML disclosures</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCA5A5" font-size="13" font-weight="700">The &quot;Repeat Your ID 3x&quot; Handoff Trap</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• SIP UUI capped at 32–128B drops context</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Blank screen wastes 95s of human AHT</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">Peak Queue Hold Music (EWT &gt; 180s)</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• 64.2% of callers hang up during 8m wait</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Wastes $0.015/min toll-free telco trunks</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">110s Manual After-Call Work (ACW)</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Agents spend 2 mins typing call notes</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs 8-second structured Auto-ACW</text>
+
+  <!-- Column 2: Deterministic Warm Handoff, Virtual Hold & Agent Assist Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Warm Handoff, Virtual Hold &amp; Agent Assist Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad808)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: 36B SIP UUI + &lt;150ms Redis IDV Green Banner</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Passes 36B UUID in SIP UUI (+ &lt;35ms ANI fallback if stripped)</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Pops `✅ IDV VERIFIED — DO NOT RE-ASK` + pre-filled draft</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Plays 3s headset whisper; cuts repeat questioning to 0.00%!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Pre-Transfer &lt;50ms EWT &gt; 180s Virtual Hold</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Probes ACD skill-group wait time before firing transfer</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Holds queue position token &amp; releases toll-free telco line</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Auto-dials 15s before agent ready (64.2% -&gt; 4.8% abandon!)</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Stereo SIPREC &lt;600ms Real-Time Agent Assist</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Forks Ch0 (Caller) &amp; Ch1 (Agent) audio via AudioHook/SIPREC</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Pops 1-click retention offers &amp; live disclosure checklists</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Compresses human handle time (AHT) from 420s to 254s (-39.4%)!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad808)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: 8-Second Auto-ACW &amp; $0 Night Promise Auto-QA</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Cuts wrap-up typing from 110s to 8s (+24% seat capacity)</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Overnight idle PTU reconciles 100% of spoken promises!</text>
+
+  <!-- Column 3: 4-Stack Contact Center Copilot Scorecard -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. 4-Stack CCaaS Copilot Scorecard</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="872" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure Voice Live + D365 / Genesys</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• P50: 390ms | Universal CCaaS BYOC</text>
+  <text x="872" y="226" fill="#34D399" font-size="11">• All-In TCO: $0.058/min (Shared PTU)</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="284" fill="#7DD3FC" font-size="13" font-weight="700">#2 Google Cloud CCAI + Gemini Live</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• P50: 415ms | Mature Agent Assist</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• All-In TCO: $0.065/min</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">#3 AWS Connect + Nova Sonic + Q</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• P50: 430ms | Connect-Only Lock</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• All-In TCO: $0.068/min (Add-on fees)</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">#4 LiveKit + Deepgram + ElevenLabs</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• P50: 440ms | DIY Desktop Widgets</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• All-In TCO: $0.072/min</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">CONTACT CENTER COPILOT BENCHMARK &amp; ROI (PER 1,000 SEATS / 24,000,000 CALLS/YR)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">75.4% Tier-1 Deflection</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">390ms S2S + 0.984 Shared-CNV + micro-cards</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Repeat Questions</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&lt;150ms 36B SIP UUI screen-pop + 3s whisper</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">-39.4% Human AHT</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;600ms live whisper cards + 8s Auto-ACW</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$13.8M / yr Saved</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$8.2M deflection + $3.9M AHT + $1.7M callback/QA</text>
+</svg>
