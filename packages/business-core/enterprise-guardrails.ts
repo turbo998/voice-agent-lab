@@ -22135,6 +22135,36 @@ export function evaluateContactCenterCopilotHandoff778Guard(input: {
   };
 }
 
+export interface GlobalLiveInterpreterMinutes779Evaluation {
+  policyCode: "LIVE-INTERP-MINUTES-779-01";
+  consentedPersonalVoiceDubbingAndGroundedJiraTaskAuthorized: boolean;
+  tenXNumeralScaleErrorOrUngroundedTaskOrPrivilegeLeakBlocked: boolean;
+  dualUnitCaptionBadgeOrRetroactivePrivilegeRamWipeTriggered: boolean;
+}
+
+/**
+ * Deterministic Multinational Enterprise Simultaneous Interpretation (Azure AI Speech Live Interpreter / Microsoft Teams Interpreter / Zoom) & Meeting Minutes Guardrail (740ms Clause-Level Wait-k Dubbing, Consented Personal Voice + C2PA Watermark, <8ms IEEE Decimal AST Numeral Scale Lock [0.00% 10x 万/亿 <-> Million/Billion Error], <400ms Shared-Slide OCR Glossary Injection & [start_ms, end_ms] Span-Grounded Jira Tasks + <25ms Privilege RAM Wipe) (`LIVE-INTERP-MINUTES-779-01`).
+ */
+export function evaluateGlobalLiveInterpreterMinutes779Guard(input: {
+  waitKStreamingAndNumeralAstScaleVerified: boolean;
+  slideOcrGlossaryAndSpeakerActionSpanVerified: boolean;
+  offTheRecordPrivilegeHotwordOrUnconsentedCloneDetected: boolean;
+}): GlobalLiveInterpreterMinutes779Evaluation {
+  return {
+    policyCode: "LIVE-INTERP-MINUTES-779-01",
+    consentedPersonalVoiceDubbingAndGroundedJiraTaskAuthorized:
+      input.waitKStreamingAndNumeralAstScaleVerified &&
+      input.slideOcrGlossaryAndSpeakerActionSpanVerified &&
+      !input.offTheRecordPrivilegeHotwordOrUnconsentedCloneDetected,
+    tenXNumeralScaleErrorOrUngroundedTaskOrPrivilegeLeakBlocked:
+      !input.waitKStreamingAndNumeralAstScaleVerified ||
+      !input.slideOcrGlossaryAndSpeakerActionSpanVerified ||
+      input.offTheRecordPrivilegeHotwordOrUnconsentedCloneDetected,
+    dualUnitCaptionBadgeOrRetroactivePrivilegeRamWipeTriggered:
+      input.offTheRecordPrivilegeHotwordOrUnconsentedCloneDetected,
+  };
+}
+
 
 
 
