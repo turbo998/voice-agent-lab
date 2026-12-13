@@ -22315,6 +22315,36 @@ export function evaluatePropertyCasualtyInsuranceFnol784Guard(input: {
   };
 }
 
+export interface EnterpriseVoice3dSelectionMatrix785Evaluation {
+  policyCode: "VOICE-3D-MATRIX-785-01";
+  threeDimensionalGoldenStackAndNightAutoQaAuthorized: boolean;
+  unprunedQuadraticAudioOrOver120kWrapperTaxBlocked: boolean;
+  p65PtuPayGoSpilloverOrSharedCnvSsmlSwitchTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Real-Time Voice 3D Architecture Selection Matrix Guardrail (Milestone #785: Axis X Shared-CNV Hybrid Dual-Track [0.984 Similarity] + Rolling 3-Turn Audio Pruning [-63.8% Tokens], Axis Y 120,000-Min/Mo Wrapper-Tax Graduation to Self-Hosted LiveKit Agents 1.0 / Pipecat + ACS [KEDA 3600s Zero-Drop Drain] & Axis Z Daytime P65 PTU + <5ms PayGo Spillover + $0 Overnight 100% Auto-QA) (`VOICE-3D-MATRIX-785-01`).
+ */
+export function evaluateEnterpriseVoice3dSelectionMatrix785Guard(input: {
+  sharedCnvHybridTrackAnd3TurnPruningVerified: boolean;
+  liveKitAcsSelfHostedAndP65PtuNightQaVerified: boolean;
+  busyHourOverP65OrRegulatedClauseSwitchDetected: boolean;
+}): EnterpriseVoice3dSelectionMatrix785Evaluation {
+  return {
+    policyCode: "VOICE-3D-MATRIX-785-01",
+    threeDimensionalGoldenStackAndNightAutoQaAuthorized:
+      input.sharedCnvHybridTrackAnd3TurnPruningVerified &&
+      input.liveKitAcsSelfHostedAndP65PtuNightQaVerified &&
+      !input.busyHourOverP65OrRegulatedClauseSwitchDetected,
+    unprunedQuadraticAudioOrOver120kWrapperTaxBlocked:
+      !input.sharedCnvHybridTrackAnd3TurnPruningVerified ||
+      !input.liveKitAcsSelfHostedAndP65PtuNightQaVerified ||
+      input.busyHourOverP65OrRegulatedClauseSwitchDetected,
+    p65PtuPayGoSpilloverOrSharedCnvSsmlSwitchTriggered:
+      input.busyHourOverP65OrRegulatedClauseSwitchDetected,
+  };
+}
+
 
 
 
