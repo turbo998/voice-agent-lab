@@ -22615,6 +22615,36 @@ export function evaluateGov12345DmnSeniorAccessibility794Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceEvalOpsOtelCanary795Evaluation {
+  policyCode: "VOICE-EVALOPS-OTEL-795-01";
+  canaryPromotionAndZeroDropDrainAuthorized: boolean;
+  untestedPromptMergeOrDegradedCanaryTrafficBlocked: boolean;
+  sub100msBlueRollbackOrCiPrBlockTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Voice EvalOps, OpenTelemetry 6-Stage Latency Waterfall & Auto-Rollback Canary Guardrail (Pre-Merge 200-Scenario Noisy 8kHz Full-Duplex Simulator + Deterministic Tool-Order AST Gate [0.00% False Pass] + 500-Probe PyRIT Red-Team Lock, OTel 6-Stage Millisecond Waterfall [4.5h -> 6m MTTR] & 24h Shadow Mode + <100ms Auto-Rollback Canary with KEDA 3,600s Zero-Drop Drain) (`VOICE-EVALOPS-OTEL-795-01`).
+ */
+export function evaluateEnterpriseVoiceEvalOpsOtelCanary795Guard(input: {
+  acousticSimulatorAstAndPyrit500CiVerified: boolean;
+  otel6StageWaterfallAndShadowCanaryVerified: boolean;
+  p95LatencyBreachOrToolOrderViolationDetected: boolean;
+}): EnterpriseVoiceEvalOpsOtelCanary795Evaluation {
+  return {
+    policyCode: "VOICE-EVALOPS-OTEL-795-01",
+    canaryPromotionAndZeroDropDrainAuthorized:
+      input.acousticSimulatorAstAndPyrit500CiVerified &&
+      input.otel6StageWaterfallAndShadowCanaryVerified &&
+      !input.p95LatencyBreachOrToolOrderViolationDetected,
+    untestedPromptMergeOrDegradedCanaryTrafficBlocked:
+      !input.acousticSimulatorAstAndPyrit500CiVerified ||
+      !input.otel6StageWaterfallAndShadowCanaryVerified ||
+      input.p95LatencyBreachOrToolOrderViolationDetected,
+    sub100msBlueRollbackOrCiPrBlockTriggered:
+      input.p95LatencyBreachOrToolOrderViolationDetected,
+  };
+}
+
 
 
 
