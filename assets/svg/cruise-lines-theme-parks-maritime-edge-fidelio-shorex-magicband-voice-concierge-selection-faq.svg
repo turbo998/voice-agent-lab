@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad801" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad801" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad801" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad801" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad801)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad801)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Cruise Lines &amp; Theme Parks: Maritime Edge GPU, ShoreX Weather Swap &amp; Code Oscar</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">91.4% Shipboard Edge Containment (&lt;310ms, -92.4% Satellite WAN) · 76.8% Weather-Canceled ShoreX Saved · &lt;15ms Code Oscar Bridge Lock</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1050" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">CRUISE-THEMEPARK-801-01</text>
+
+  <!-- Column 1: Stateroom, Deck Kiosk & Wearable Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Stateroom, Park &amp; Wearable Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Open-Ocean 650ms Satellite Squall</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• 3,000 staterooms + 6,500 guests at sea</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Mainland cloud bots suffer 2.4s lag &amp; drops</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Port-Day Wind / Park Storm Closure</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• $180 glacier tour or outdoor coaster closed</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• 90-min line at Deck 5 Guest Services desk</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">Medallion / MagicBand+ Minor Order</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• 14yo at pool kiosk orders &quot;2 rum &amp; cokes&quot;</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Needs &lt;10ms wearable age &amp; folio cap lock</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCA5A5" font-size="13" font-weight="700">Code Oscar (Overboard) / Code Adam</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• &quot;Someone fell overboard on Deck 11 Port!&quot;</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Requires &lt;15ms Bridge Officer hot-mic alert</text>
+
+  <!-- Column 2: Deterministic Maritime Edge, Weather-Swap & Bridge Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Shipboard Edge, Weather-Swap &amp; Bridge Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad801)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;15ms Code Oscar / Bravo / Adam Bridge Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Preempts hospitality dialogue on man-overboard or fire</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Binds exact `Deck 11 Port Aft UWB Beacon #1104` coordinates</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Opens instant priority channel on Ship's Bridge console!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Hull 4xL4 Edge GPU Pod (91.4% Local Offload)</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Disconnected Azure Speech Container + Local S2S/LLM</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Constant 310ms turn latency even during satellite blackout</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Cuts maritime satellite voice bandwidth by -92.4%!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: &lt;50ms Fidelio Weather-Swap Itinerary Solver</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Bundles Steakhouse + VIP Theater + Spa on ShoreX cancel</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• 1-word voice swap eliminates 90-min Deck 5 refund line</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Retains 76.8% of weather-canceled excursion spend onboard!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad801)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;10ms Wearable Age &amp; Folio Privilege Gate</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Reads Medallion / MagicBand BLE age flag before checkout</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Hard-blocks &lt;21 yo alcohol &amp; unauthorized casino charges</text>
+
+  <!-- Column 3: Oracle Fidelio SPMS, Virtual Queue & Bridge Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Fidelio SPMS, Queue &amp; Bridge Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Oracle Fidelio Cruise SPMS Replica</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• On-ship stateroom folio &amp; ShoreX ledger</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Specialty dining &amp; show seat inventory</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">OceanMedallion / MagicBand+ Mesh</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Deck-level BLE / UWB spatial telemetry</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Minor age lock &amp; family party graph</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Theme Park Virtual Queue &amp; Ride Ops</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Weather-triggered indoor Lightning Lane</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Dry-route indoor 3D park navigation</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">Ship's Bridge &amp; Starlink WAN Gate</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Code Oscar thermal camera &amp; MOB alarm</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• &lt;4kbps compressed mainland delta sync</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; FLEET/RESORT IMPACT (ACROSS 20 CRUISE SHIPS / 4 RESORT PARKS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">310ms Shipboard Edge</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">91.4% local containment (-92.4% satellite WAN)</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">76.8% ShoreX Saved</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&lt;50ms weather-swap into dining, spa &amp; VIP shows</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">0.00% Minor Alcohol</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;10ms wearable age lock + &lt;15ms Code Oscar bridge</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$21.6M / yr Net Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$11.8M spend saved + $6.2M WAN/crew + $3.6M upsell</text>
+</svg>

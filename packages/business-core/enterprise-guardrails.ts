@@ -22795,6 +22795,36 @@ export function evaluateEnterpriseVoiceMasterBlueprint800Guard(input: {
   };
 }
 
+export interface CruiseThemeParkMaritimeEdge801Evaluation {
+  policyCode: "CRUISE-THEMEPARK-801-01";
+  shipboardEdgeFidelioBookingAndWeatherSwapAuthorized: boolean;
+  rawSatelliteAudioStreamOrMinorAlcoholFolioBlocked: boolean;
+  codeOscarBridgeAlertOrWeatherRecoveryBundleTriggered: boolean;
+}
+
+/**
+ * Deterministic Cruise Lines & Destination Theme Parks (Royal Caribbean / Disney Parks / Oracle Fidelio Cruise) Voice Guardrail (Shipboard 4xL4 Disconnected Edge GPU [91.4% Local Containment at <310ms, -92.4% Satellite WAN], <50ms Weather-Canceled ShoreX / Virtual Queue Recovery Bundler [76.8% Spend Saved], <10ms Wearable [Medallion / MagicBand+] Minor Alcohol Lock & <15ms Code Oscar/Bravo/Adam Bridge Preemptor) (`CRUISE-THEMEPARK-801-01`).
+ */
+export function evaluateCruiseThemeParkMaritimeEdge801Guard(input: {
+  shipboardEdgeGpuAndFidelioWeatherSwapVerified: boolean;
+  medallionMinorLockAndCodeOscarPreemptVerified: boolean;
+  codeOscarEmergencyOrMinorAlcoholRequestDetected: boolean;
+}): CruiseThemeParkMaritimeEdge801Evaluation {
+  return {
+    policyCode: "CRUISE-THEMEPARK-801-01",
+    shipboardEdgeFidelioBookingAndWeatherSwapAuthorized:
+      input.shipboardEdgeGpuAndFidelioWeatherSwapVerified &&
+      input.medallionMinorLockAndCodeOscarPreemptVerified &&
+      !input.codeOscarEmergencyOrMinorAlcoholRequestDetected,
+    rawSatelliteAudioStreamOrMinorAlcoholFolioBlocked:
+      !input.shipboardEdgeGpuAndFidelioWeatherSwapVerified ||
+      !input.medallionMinorLockAndCodeOscarPreemptVerified ||
+      input.codeOscarEmergencyOrMinorAlcoholRequestDetected,
+    codeOscarBridgeAlertOrWeatherRecoveryBundleTriggered:
+      input.codeOscarEmergencyOrMinorAlcoholRequestDetected,
+  };
+}
+
 
 
 

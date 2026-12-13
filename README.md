@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 800 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 800 篇选型指南](#-二800-篇企业级语音架构选型指南中英双语) |
+| **🧭 801 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 801 篇选型指南](#-二801-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、800 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、801 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（777 篇）
+### 3.3 高价值企业行业解决方案蓝图（778 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -874,6 +874,7 @@ flowchart LR
 798. **快消品与餐饮供应链 B2B 门店高频补货（`FMCG & Foodservice B2B：Sysco / US Foods / 百威 AB InBev BEES / 可口可乐 / 农夫山泉 / 美菜 / 快驴` 级架构）凌晨 4 点后厨方言黑话语音抄单（`200-SKU` 历史常购网格）、冷链起送线（`MOQ`）智能凑单与 `SAP` 账期授信超限秒级定金拆单实时语音 AI 架构设计及选型指南：从“业务员睡醒漏单错发听装/瓶装亏 $145 与授信冻结断菜”到“0.08% 极低错发率、+19.4% 客单价提升与万店网络年创效 $1,940 万”（通过振铃 `<40ms` 加载门店常购 `200-SKU` 黑话网格配 `<15ms` 包装规格强制消歧锁将错发退车率从 `7.8%` 压至 `0.08%`、`<10ms` 耗尽周期智能凑免运费将客单价拉升 `+19.4%`、以及 `<50ms` `SAP` 授信差额扫码即刻解封每万家门店年创效 `+$1,940万`）方案**：[中文](./docs/fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.md) | [EN](./docs/fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.en.md)
 799. **新能源家用光储充与虚拟电厂（`Solar, Home Battery, EV Charger & VPP：Tesla Powerwall / Enphase / SolarEdge / Sunrun / 阳光电源 / 华为数字能源 / 星星充电` 级架构）逆变器换 Wi-Fi 断网免 `$220` 派车自愈、`VPP` 尖峰卖电语音签约、台风 `Storm Watch` 备电底线锁与 `<20ms` 直流拉弧（`AFCI`）安全抢占实时语音 AI 架构设计及选型指南：从“换路由器以为光伏坏了白跑 $220 与台风夜电池被卖空断电”到“-78.4% 冤枉派车、+48.6% 调峰签约率与五十万套光储年创效 $1,820 万”（通过 `<400ms` 拍逆变器 `LED` 灯识别绿灯正常发电配 60秒蓝牙重连 Wi-Fi 砍掉 `-78.4%` `$220` 空跑、尖峰前语音算清 `$38` 收益将 `VPP` 参与率从 `8.4%` 拉升至 `48.6%`、以及 `<20ms` 气象预警 `>=30% SOC` 保底锁与 `AFCI` `<50ms` 远程 `<30V` 快速关断每五十万套年创效 `+$1,820万`）方案**：[中文](./docs/renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.md) | [EN](./docs/renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.en.md)
 800. **2026–2027 企业级实时语音与多模态 AI 架构师总蓝图（第 `#800` 篇里程碑大典）：16 大行业场景选型沙盘、端到端四层黄金参考架构（`Ingress / Duplex State / Neuro-Symbolic Guardrail / EvalOps FinOps`）与五大平台生态终极拍板宝典——从“单点玩具 Demo 上线即翻车与算力账单失控”到“<480ms 全双工拟人、0.00% 合规越权与集团级年创效 $2,450 万”（系统汇总 `L1` `WebRTC AEC + <75ms AASIST3 + 5s RAM PCI`、`L2` `<5ms Turn-Epoch` 写栅栏与双阶垫音、`L3` `0.984 Shared-CNV` 双轨与 `<10ms DMN/OPA` 法规锁及 `<400ms` 视觉微卡片、以及 `L4` 带噪 `CI + OTel` 6段瀑布与 `P65 PTU` 昼夜复用将全栈成本从 `$0.216` 压至 `$0.058/min` 集团年创效 `+$2,450万`）方案**：[中文](./docs/enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.md) | [EN](./docs/enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.en.md)
+801. **豪华邮轮与大型主题乐园度假区（`Cruise Lines & Theme Parks：Royal Caribbean / Carnival / MSC / Disney Parks / Universal Studios / 上海迪士尼 / 长隆` 级架构）公海船载边缘 GPU `<310ms` 零卫星流量语音（`Maritime Edge-First`）、岸上游与过山车暴雨动态改签（`Fidelio Cruise / Virtual Queue`）及落水/走失（`Code Oscar / Adam`）`<15ms` 舰桥抢占实时语音与数字人架构设计及选型指南：从“公海断网变哑巴、总服务台排队 90 分钟退岸上游与暴雨集体退票”到“91.4% 船上本地闭环、76.8% 退单挽回与船队/乐园年创效 $2,160 万”（通过船底机房 `4× L4` 边缘容器本地卸载 `91.4%` 语音请求砍掉 `-92.4%` 卫星带宽、`<50ms` `Fidelio` 晴雨动态重排将岸上游退单转化为船内牛排馆/大秀挽回 `76.8%` 消费、手环 `<10ms` 未成年禁酒锁、以及 `<15ms` `Code Oscar` 舰桥抢占每 20艘船/4座乐园年创效 `+$2,160万`）方案**：[中文](./docs/cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.md) | [EN](./docs/cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.en.md)
 
 ---
 
