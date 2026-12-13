@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad810" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad810" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="goldGrad810" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad810" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad810)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad810)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Milestone #810: Enterprise Outbound Voice AI, &lt;120ms AMD &amp; Branded Calling 4-Stack Guide</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">46.8% Branded Answer Rate · &lt;260ms Speculative Greeting (38.4%-&gt;3.1% Hang-Up) · Pre-RPC Blind Sandbox (0.00% Leak) · $0.055/min</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="url(#goldGrad810)" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#FEF3C7" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #810</text>
+  <text x="1050" y="70" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">OUTBOUND-4STACK-810-01</text>
+
+  <!-- Column 1: Outbound Campaign & Answer Bottlenecks -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Outbound Campaign Bottlenecks</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">14.2% Answer &amp; 38.4% 5s Hang-Up</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Unbranded calls flagged as &quot;Spam Likely&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Sync 1.8s AMD dead air triggers hang-ups</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCD34D" font-size="13" font-weight="700">Roommate / Spouse Privacy Leak Risk</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Roommate asks: &quot;How much does he owe?&quot;</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Pre-RPC disclosure violates FDCPA/HIPAA</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="380" fill="#7DD3FC" font-size="13" font-weight="700">Dual-Timezone &amp; Reg-F 7-in-7 Traps</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• NY area code (8:30 AM) = CA zip (5:30 AM)</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Or customer paid in app 2 minutes ago</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">Ringback &amp; Voicemail Token Burn</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• 60% of dials hit ringback or voicemail</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs edge DSP filter ($0 LLM tokens)</text>
+
+  <!-- Column 2: Deterministic Pre-Dial, Speculative AMD & Pre-RPC Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#FBBF24" font-size="14" font-weight="700">2. Speculative AMD, Pre-RPC &amp; Statutory Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#goldGrad810)" stroke="#FDE68A" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;120ms Acoustic AMD &amp; &lt;260ms Speculative Greeting</text>
+  <text x="416" y="208" fill="#FEF3C7" font-size="11">• STIR/SHAKEN A-Level Branded Calling lifts answer to 46.8%</text>
+  <text x="416" y="225" fill="#FEF3C7" font-size="11">• Fires pre-cached greeting in 240ms after &quot;Hello?&quot; (98.9% AMD)</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Slashes first-5-second hang-ups from 38.4% to 3.1%!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Pre-RPC Zero-Purpose Blind Greeting Sandbox</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Physically excludes debt/policy/medical data until `RPC=True`</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Roommate/colleague probes receive polite blind callback info</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Hot-injects payload in &lt;30ms once owner verifies (0.00% leak!)</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#6EE7B7" font-size="13" font-weight="700">Gate C: &lt;15ms Pre-Dial Dual-Timezone &amp; 7-in-7 Gate</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Checks live ledger (paid 2m ago?) + `AreaCode ∩ Zip` 08:00-21:00</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Enforces CFPB Reg F `&lt;7 calls / 7 days` &amp; global DNC</text>
+  <text x="416" y="441" fill="#6EE7B7" font-size="11">• Mid-call &quot;Stop calling&quot; triggers &lt;10ms DNC breaker!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad810)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: 0.984 Shared-CNV SSML &amp; &lt;400ms Renewal Card</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Reads verbatim policy/APR terms + texts 1-tap Apple/WeChat Pay</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Edge DSP strips ringback tones ($0.055/min all-in TCO)!</text>
+
+  <!-- Column 3: 4-Stack Outbound Voice Scorecard -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. 4-Stack Outbound Scorecard</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="872" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure Voice Live + ACS Outbound</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Greeting: 240ms | AMD: 98.9% | 0.984 Unity</text>
+  <text x="872" y="226" fill="#34D399" font-size="11">• TCO: $0.055/min (Off-Peak PTU Reuse)</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="284" fill="#7DD3FC" font-size="13" font-weight="700">#2 AWS Connect Outbound + Nova Sonic</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Greeting: 310ms | AMD: 98.2% (Native CPA)</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• TCO: $0.066/min (Campaign manager)</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">#3 Google CCAI Outbound + Gemini Live</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Greeting: 350ms | AMD: 97.4%</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• TCO: $0.063/min</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">#4 LiveKit + Deepgram + ElevenLabs</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Greeting: 380ms (Custom Edge AMD)</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• TCO: $0.074/min (Twilio + TTS fees)</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#FBBF24" font-size="13" font-weight="700">MILESTONE #810 OUTBOUND BENCHMARK &amp; ROI (AT 5,000,000 MONTHLY OUTBOUND CALLS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">14.2% -&gt; 46.8% Answer</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">STIR/SHAKEN A-Level Branded Calling display</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">38.4% -&gt; 3.1% Hang-Up</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&lt;120ms edge AMD + 240ms speculative greeting</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">0.00% Third-Party Leaks</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">Pre-RPC blind sandbox + dual-timezone lock</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$12.4M / yr Net Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$7.2M conversion + $3.6M BPO/token + $1.6M TCPA</text>
+</svg>

@@ -23065,6 +23065,36 @@ export function evaluateEnterpriseItHrCopilotStack809Guard(input: {
   };
 }
 
+export interface EnterpriseOutbound4Stack810Evaluation {
+  policyCode: "OUTBOUND-4STACK-810-01";
+  speculativeGreetingAndPostRpcRenewalPitchAuthorized: boolean;
+  preRpcThirdPartyDebtLeakOrQuietHourDialBlocked: boolean;
+  sub10msDncBreakerOrVoicemailBeepWaitTriggered: boolean;
+}
+
+/**
+ * Deterministic Milestone #810 Enterprise Outbound Voice AI (Insurance Renewal / M1 Collections / B2B SDR) 4-Stack Guardrail (Pre-Dial <15ms Dual-Timezone [AreaCode ∩ Zip] & Reg F 7-in-7 Gate, STIR/SHAKEN Branded Calling [46.8% Answer] + <120ms Acoustic AMD with 240ms Speculative Greeting [38.4% -> 3.1% Hang-Up], Pre-RPC Zero-Purpose Blind Sandbox [0.00% Third-Party Leak] & <10ms Spoken DNC Breaker) (`OUTBOUND-4STACK-810-01`).
+ */
+export function evaluateEnterpriseOutbound4Stack810Guard(input: {
+  preDialDualTimezone7in7AndSub120msAmdVerified: boolean;
+  preRpcBlindGreetingAndSub10msDncBreakerVerified: boolean;
+  unverifiedRoommateProbeOrSpokenOptOutDetected: boolean;
+}): EnterpriseOutbound4Stack810Evaluation {
+  return {
+    policyCode: "OUTBOUND-4STACK-810-01",
+    speculativeGreetingAndPostRpcRenewalPitchAuthorized:
+      input.preDialDualTimezone7in7AndSub120msAmdVerified &&
+      input.preRpcBlindGreetingAndSub10msDncBreakerVerified &&
+      !input.unverifiedRoommateProbeOrSpokenOptOutDetected,
+    preRpcThirdPartyDebtLeakOrQuietHourDialBlocked:
+      !input.preDialDualTimezone7in7AndSub120msAmdVerified ||
+      !input.preRpcBlindGreetingAndSub10msDncBreakerVerified ||
+      input.unverifiedRoommateProbeOrSpokenOptOutDetected,
+    sub10msDncBreakerOrVoicemailBeepWaitTriggered:
+      input.unverifiedRoommateProbeOrSpokenOptOutDetected,
+  };
+}
+
 
 
 

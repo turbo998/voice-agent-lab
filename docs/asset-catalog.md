@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **809 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **810 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（809 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（810 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（786 篇）
+### 3.3 高价值企业行业解决方案蓝图（787 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -853,3 +853,4 @@
 807. **跨国企业全球多语种同传会议与高管语音 Copilot（`Global Enterprise Meeting Interpreter & Voice Copilot：Microsoft Teams / Zoom / Cisco Webex`）架构设计及四大技术栈选型对比：`Azure Live Interpreter + GPT-Realtime` vs. `Google Gemini Live 2.5` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`——从“同传滞后 5 秒、把 12 亿翻成 12 Billion 与董事会机密外泄”到“740ms 原音色同传、0.00% 量级错译与每年 5 万会议小时省 $618 万”（对比四大技术栈 1对4 多语种同传延迟与 TCO，通过 `740ms` 意群 `Wait-k` 配授权 `Personal Voice`、`<8ms IEEE Decimal AST` 量级锁实现 `0.00%` 十倍错译、`<400ms` 投屏翻页 `OCR` 热词同步、以及 `<25ms` 律师保密特权内存擦除每五万会议小时年省 `+$618万`）方案**：[中文](./global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.en.md)
 808. **企业智能联络中心（`Contact Center Copilot：Genesys Cloud CX / Amazon Connect / Dynamics 365 Contact Center / NICE CXone`）AI 首线 `75%` 自治分流、`<150ms` 零重复盘问人机热交接（`Warm Handoff`）与 `<600ms` 坐席实时辅助（`Agent Assist`）架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“转人工重背三遍身份证与话后小结写 3 分钟”到“0.00% 重复追问、-39.4% 处理时长与千席中心年省 $1,380 万”（对比四大技术栈跨 CCaaS 兼容性与全栈 TCO，通过 `36B SIP UUI` 指针配 `<150ms Redis` 核身绿标弹屏实现 `0.00%` 重复盘问、`<50ms EWT > 180s` 虚拟回呼锁、双声道 `<600ms` 挽留话术卡与 `8s Auto-ACW` 每千席年省 `+$1,380万`）方案**：[中文](./contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.md) | [EN](./contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md)
 809. **企业内部 IT 服务台（`ServiceNow / Intune`）与 HR 员工共享服务中心（`Workday / SAP SuccessFactors`）语音 Copilot 架构设计及四大技术栈选型对比：`Azure Voice Live + Entra ID` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“周一早上重置密码排队 25 分钟、社工黑客打电话骗改 MFA 与跨国休假政策张冠李戴”到“86.4% L1 工单秒解、0.00% 越权改绑 MFA 与五万员工企业年省 $940 万”（对比四大技术栈与企业身份/终端底座集成度，通过振铃 `<100ms` `Intune` 终端状态预判与分组 `BitLocker` 密钥微卡片实现 `86.4%` L1 自愈、强制 `Entra Verified ID` 或直线经理 `Teams` 原音联署的 `Zero-Voice-Alone MFA` 铁律、以及会话 `JWT` 法人属地物理隔离每五万名员工年省 `+$940万`）方案**：[中文](./enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.md) | [EN](./enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.en.md)
+810. **2026 企业级智能主动外呼（`Outbound Voice AI`：车险/寿险续期、银行 `M1` 早期账单提醒、B2B 商机培育 `SDR` 与医疗复诊随访）架构设计及四大技术栈选型总纲（里程碑 `#810`）：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit SIP + Deepgram + ElevenLabs`——从“14% 极低接通率、接通空等 2 秒被秒挂与向室友泄密挨罚”到“46.8% 亮标接通、3.1% 极低秒挂率与月呼五百万通年创效 $1,240 万”（对比四大外呼技术栈 `AMD` 延迟与彩铃过滤，通过 `STIR/SHAKEN` 品牌亮标、`<120ms` 声学 `AMD` 配 `240ms` 投机式问候、本人核身前物理不加载敏感数据的 `Pre-RPC` 盲沙箱、以及拨前双时区与 `7-in-7` 硬门禁每五百万通/月年创效 `+$1,240万`）方案**：[中文](./enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.md) | [EN](./enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md)

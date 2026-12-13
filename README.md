@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 809 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 809 篇选型指南](#-二809-篇企业级语音架构选型指南中英双语) |
+| **🧭 810 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 810 篇选型指南](#-二810-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、809 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、810 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（786 篇）
+### 3.3 高价值企业行业解决方案蓝图（787 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -883,6 +883,7 @@ flowchart LR
 807. **跨国企业全球多语种同传会议与高管语音 Copilot（`Global Enterprise Meeting Interpreter & Voice Copilot：Microsoft Teams / Zoom / Cisco Webex`）架构设计及四大技术栈选型对比：`Azure Live Interpreter + GPT-Realtime` vs. `Google Gemini Live 2.5` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`——从“同传滞后 5 秒、把 12 亿翻成 12 Billion 与董事会机密外泄”到“740ms 原音色同传、0.00% 量级错译与每年 5 万会议小时省 $618 万”（对比四大技术栈 1对4 多语种同传延迟与 TCO，通过 `740ms` 意群 `Wait-k` 配授权 `Personal Voice`、`<8ms IEEE Decimal AST` 量级锁实现 `0.00%` 十倍错译、`<400ms` 投屏翻页 `OCR` 热词同步、以及 `<25ms` 律师保密特权内存擦除每五万会议小时年省 `+$618万`）方案**：[中文](./docs/global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./docs/global-meeting-interpreter-executive-voice-copilot-azure-vs-gemini-nova-livekit-selection-faq.en.md)
 808. **企业智能联络中心（`Contact Center Copilot：Genesys Cloud CX / Amazon Connect / Dynamics 365 Contact Center / NICE CXone`）AI 首线 `75%` 自治分流、`<150ms` 零重复盘问人机热交接（`Warm Handoff`）与 `<600ms` 坐席实时辅助（`Agent Assist`）架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“转人工重背三遍身份证与话后小结写 3 分钟”到“0.00% 重复追问、-39.4% 处理时长与千席中心年省 $1,380 万”（对比四大技术栈跨 CCaaS 兼容性与全栈 TCO，通过 `36B SIP UUI` 指针配 `<150ms Redis` 核身绿标弹屏实现 `0.00%` 重复盘问、`<50ms EWT > 180s` 虚拟回呼锁、双声道 `<600ms` 挽留话术卡与 `8s Auto-ACW` 每千席年省 `+$1,380万`）方案**：[中文](./docs/contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.md) | [EN](./docs/contact-center-copilot-handoff-agent-assist-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md)
 809. **企业内部 IT 服务台（`ServiceNow / Intune`）与 HR 员工共享服务中心（`Workday / SAP SuccessFactors`）语音 Copilot 架构设计及四大技术栈选型对比：`Azure Voice Live + Entra ID` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“周一早上重置密码排队 25 分钟、社工黑客打电话骗改 MFA 与跨国休假政策张冠李戴”到“86.4% L1 工单秒解、0.00% 越权改绑 MFA 与五万员工企业年省 $940 万”（对比四大技术栈与企业身份/终端底座集成度，通过振铃 `<100ms` `Intune` 终端状态预判与分组 `BitLocker` 密钥微卡片实现 `86.4%` L1 自愈、强制 `Entra Verified ID` 或直线经理 `Teams` 原音联署的 `Zero-Voice-Alone MFA` 铁律、以及会话 `JWT` 法人属地物理隔离每五万名员工年省 `+$940万`）方案**：[中文](./docs/enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.md) | [EN](./docs/enterprise-it-helpdesk-servicenow-hr-workday-voice-copilot-azure-vs-nova-gemini-livekit-selection-faq.en.md)
+810. **2026 企业级智能主动外呼（`Outbound Voice AI`：车险/寿险续期、银行 `M1` 早期账单提醒、B2B 商机培育 `SDR` 与医疗复诊随访）架构设计及四大技术栈选型总纲（里程碑 `#810`）：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit SIP + Deepgram + ElevenLabs`——从“14% 极低接通率、接通空等 2 秒被秒挂与向室友泄密挨罚”到“46.8% 亮标接通、3.1% 极低秒挂率与月呼五百万通年创效 $1,240 万”（对比四大外呼技术栈 `AMD` 延迟与彩铃过滤，通过 `STIR/SHAKEN` 品牌亮标、`<120ms` 声学 `AMD` 配 `240ms` 投机式问候、本人核身前物理不加载敏感数据的 `Pre-RPC` 盲沙箱、以及拨前双时区与 `7-in-7` 硬门禁每五百万通/月年创效 `+$1,240万`）方案**：[中文](./docs/enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.md) | [EN](./docs/enterprise-outbound-voice-amd-branded-calling-azure-vs-connect-nova-gemini-livekit-selection-faq.en.md)
 
 ---
 
