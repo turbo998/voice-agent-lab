@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **783 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **784 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (783 Bilingual Guides)
+## 3. Solution Architect Selection Guides (784 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (760 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (761 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -827,3 +827,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 781. **E-Commerce 24×7 Livestream AI Anchor (`TikTok Shop / Douyin / Taobao Live / Amazon Live`) & Flagship Showroom 4K Digital Human (`Voice + Avatar`) Selection Guide (Read-Only `PIM` Margin-Floor Lock + `<15ms` `Aho-Corasick` `FTC/Ad-Law` Claim Rewriter + `P0` Cart-Intent Preemptor + `<10ms` `RGB-D 1.5m` Gaze & `AV-ASD` Lip-Motion Kiosk VAD): Blocks `$0.01` Danmaku Price Hacks & Stream Bans (`0.00%`), Cuts Kiosk Passerby False Barge-In from `42.8% → 0.3%`, Lifts Off-Peak GMV by `+38.6%` & Generates `$8.42M/yr` Net Value**: [EN](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.en.md) | [中文](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.md)
 782. **AI Gold Sales Roleplay (`MEDDPICC`), Pharma `HCP` Detailing (`Veeva CLM`), Structured Mock Interview (`STAR Rubric`) & Phoneme-Level (`GOP`) Language Coach Selection Guide (`Actor-Director` Dual-Brain Split + `Skepticism_Score < 30` Lock + `<310ms` `>75%` Slide-Reading Interrupt + Turn-4 `Off-Label` Bait Trap + `[start_ms, end_ms]` Binary Rubric & `2,400ms` L2 `GOP` Coach): Eliminates AI Sycophancy, Locks Score Variance to `<1.1 Pts`, Cuts Rep Ramp from `14w → 5.8w` (`-58.4%`) & Generates `$9.64M/yr` per 2,000 Reps**: [EN](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.en.md) | [中文](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.md)
 783. **Enterprise Real-Time Voice Orchestration & State Management Layer Selection Guide: Full-Duplex `Turn-Epoch` Barge-In, Slow-API / `RAG` Async Filler Pacing (`800ms / 3,500ms`) & Single-Voice Multi-Agent Handoff (`<5ms` Edge Flush & Stale-Write Fence + `played_ms` `item.truncate` Rollback + `"Hello?"` Liveness-Probe Shield + `<15ms` `session.update` Sub-Agent Swap [`<=8` `MCP` Tools]): Cuts Slow-API Hang-Ups from `34.6% → 1.8%` (`-94.8%`), Guarantees `0.00%` Zombie Mutations & Saves `$6.42M/yr` per 10M Calls**: [EN](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md) | [中文](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md)
+784. **Property & Casualty (`P&C`) Auto & Home Insurance `FNOL` (`Guidewire ClaimCenter / Duck Creek + CCC Intelligent Solutions`), `50x` `CAT` Surge Triage, Total-Loss Direct-to-Salvage Tow Routing & Zero-Estoppel Selection Guide (`<30ms` Highway Safety Preemptor + In-Call `<400ms` 3-Photo `1.8s` `CCC` Total-Loss Split [`P >= 75%` to `$0`-Fee `Copart/IAA`] + `4h` `CAT` Roof Tarping & `$1,500 ALE` Card + `<15ms` Locked-`SSML` `Reservation of Rights`): Saves `-$1,140 / Total-Loss Tow`, Cuts Mold Severity by `62.4%` & Saves `$16.4M/yr` per 1M Claims**: [EN](./property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.en.md) | [中文](./property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.md)

@@ -22285,6 +22285,36 @@ export function evaluateEnterpriseVoiceStateBargeIn783Guard(input: {
   };
 }
 
+export interface PropertyCasualtyInsuranceFnol784Evaluation {
+  policyCode: "PC-INSURANCE-FNOL-784-01";
+  salvageOrDrpTowDispatchAndCatMitigationAuthorized: boolean;
+  blindBodyShopTotalLossTowOrPromissoryEstoppelBlocked: boolean;
+  copartSalvageDirectTowOr911GuardrailPreemptTriggered: boolean;
+}
+
+/**
+ * Deterministic Property & Casualty (P&C) Auto & Home Insurance FNOL (Guidewire ClaimCenter / Duck Creek + CCC Intelligent Solutions) Voice Guardrail (<30ms Highway Injury/Smoke 911 Preemptor, In-Call <400ms 3-Photo 1.8s CCC Total-Loss Tow Split [P >= 75% Direct to $0-Storage Copart/IAA], <15ms Zero-Estoppel Locked-SSML Deductible/Rental-Cap/Reservation-of-Rights Gate & 50x CAT 4h Roof-Tarping + <80ms EXIF SIU Audit) (`PC-INSURANCE-FNOL-784-01`).
+ */
+export function evaluatePropertyCasualtyInsuranceFnol784Guard(input: {
+  injuryPreemptAndCccTotalLossTowVerified: boolean;
+  zeroEstoppelReservationOfRightsAndExifVerified: boolean;
+  totalLossOver75PctOrHighwayInjuryDetected: boolean;
+}): PropertyCasualtyInsuranceFnol784Evaluation {
+  return {
+    policyCode: "PC-INSURANCE-FNOL-784-01",
+    salvageOrDrpTowDispatchAndCatMitigationAuthorized:
+      input.injuryPreemptAndCccTotalLossTowVerified &&
+      input.zeroEstoppelReservationOfRightsAndExifVerified &&
+      !input.totalLossOver75PctOrHighwayInjuryDetected,
+    blindBodyShopTotalLossTowOrPromissoryEstoppelBlocked:
+      !input.injuryPreemptAndCccTotalLossTowVerified ||
+      !input.zeroEstoppelReservationOfRightsAndExifVerified ||
+      input.totalLossOver75PctOrHighwayInjuryDetected,
+    copartSalvageDirectTowOr911GuardrailPreemptTriggered:
+      input.totalLossOver75PctOrHighwayInjuryDetected,
+  };
+}
+
 
 
 

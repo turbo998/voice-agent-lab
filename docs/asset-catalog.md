@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **783 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **784 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（783 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（784 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（760 篇）
+### 3.3 高价值企业行业解决方案蓝图（761 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -827,3 +827,4 @@
 781. **电商直播间 24×7 AI 数字人主播（`TikTok Shop / 抖音 / 淘宝直播 / Amazon Live` 级架构）与品牌旗舰店 4K 展厅导购大屏（`Voice + Avatar`）实时语音架构设计及选型指南：从“弹幕『1分钱改价』越狱薅羊毛、广告法极限词封号与商场路人误打断”到“0.00% 破底价越权、<15ms 违禁词熔断与单店夜间 GMV 提升 +38.6%”（通过 `<untrusted_danmaku>` 沙箱配只读 `PIM` 毛利底价锁实现 `0.00%` 破底价越权、`<15ms` `Aho-Corasick` 广告法/医疗功效违禁词实时改写实现 `0.00%` 封号、`P0` 加购买家 `<800ms` 插队点名回应、以及 `<10ms` `RGB-D 1.5m` 正视眼动与唇动 `AV-ASD` 将路人误打断从 `42.8%` 压至 `0.3%` 每 50 直播间+200 门店年创效 `+$842万`）方案**：[中文](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.md) | [EN](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.en.md)
 782. **AI 金牌销售实战对练（`MEDDPICC Sales Roleplay`）、医药代表学术拜访（`Veeva CLM HCP Detailing`）、结构化模拟面试（`STAR Rubric`）与商务口语音素级（`GOP`）陪练系统架构设计及选型指南：从“AI 老好人顺着销售夸与照念 PPT 混通关”到“对抗式买家状态机、<1.1分证据锚定评分与新人开单提速 -58.4%”（通过 `Actor-Director` 快慢双脑分离配 `Skepticism_Score < 30` 怀疑度硬锁根治 AI 讨好放水、实时检测 `Veeva CLM` 胶片重合度 `>75%` 与独白 `>35s` 在 `<310ms` 内逼真打断、第 4 轮强制注入超适应症/保本合规钓鱼陷阱一票否决、以及绑定 `[start_ms, end_ms]` 原音切片的原子评分与 `Azure Speech GOP` 音素评估每两千名代表年创效 `+$964万`）方案**：[中文](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.md) | [EN](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.en.md)
 783. **企业实时语音编排与状态管理层架构设计及选型指南：全双工打断（`Turn-Epoch Barge-In`）、慢速外部 API / `RAG` 异步安抚话术（“请稍等我帮您查一下”）与多智能体无感转接（`Multi-Agent Handoff`）——从“抢话残音、干等 5 秒喂喂喂挂机与换 Agent 卡顿 4 秒”到“0.00ms 僵尸音频、-94.8% 等待挂机率与 <15ms 单音色热插拔”（通过单调递增 `Turn_Epoch_ID` `<5ms` 清空残音与拦截旧纪元写回调、按 `played_ms` 精确回滚大模型记忆、`800ms / 3.5s` 异步安抚节拍器配『喂？在吗？』探活护盾将等待挂机率从 `34.6%` 压至 `1.8%`、以及单宿主 `<15ms` `session.update` 热插拔 `<=8` 个工具每千万通年省 `+$642万`）方案**：[中文](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md) | [EN](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md)
+784. **财产险与车险第一现场报案（`P&C Claims FNOL：Guidewire ClaimCenter / Duck Creek + CCC Intelligent Solutions`）、台风冰雹巨灾 `50x` 洪峰秒级分流、全损车直拖免 `$1,800` 修理厂敲诈停放费与责任保留零误承诺（`Zero-Estoppel`）实时语音与多模态架构设计及选型指南：从“事故车被拖去野鸡修理厂勒索 $1,800 停放费与台风夜排队 3 小时”到“90 秒立卷分流、每案立省 -$1,140 理赔渗漏与百万保单年省 $1,640 万”（通过 `<30ms` 高速人伤护栏外撤离抢占、通话中 `<400ms` 拍 3 张照 `1.8s` 识别 `>=75%` 全损车直拖免停放费 `Copart/IAA` 立省 `-$1,140/车`、巨灾 4h 防雨油布与 `$1,500 ALE` 应急卡砍掉 `-62.4%` 二次霉变、以及 `<15ms` 锁定 `SSML` 宣读《权利保留》每百万报案年省 `+$1,640万`）方案**：[中文](./property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.md) | [EN](./property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.en.md)
