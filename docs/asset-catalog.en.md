@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **782 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **783 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (782 Bilingual Guides)
+## 3. Solution Architect Selection Guides (783 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (759 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (760 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -826,3 +826,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 780. **2026 Enterprise Streaming `STT`, Ultra-Low-Latency `TTS`, Brand Voice Cloning (`Custom Neural Voice`) & Real-Time Digital Human (`WebRTC Avatar`) Benchmark & Selection Guide (Milestone `#780`: `Azure AI Speech [Shared CNV / Live Interpreter / Avatar]` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Nova-3 / Aura-2` vs. Open-Source `Whisper-v3-Turbo / CosyVoice 2 / VoxCPM2`): Proves `0.984` Dual-Track Voice Match via `Shared CNV`, Cuts `8kHz` Jargon `WER` to `1.7%` via `<50ms` `PhraseList`, Slashes Avatar GPU Cost by `88.4%` via `<4kbps 60fps` Client `Visemes` & Saves `$4.86M/yr` at `30M Mins/Mo`**: [EN](./enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.en.md) | [中文](./enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.md)
 781. **E-Commerce 24×7 Livestream AI Anchor (`TikTok Shop / Douyin / Taobao Live / Amazon Live`) & Flagship Showroom 4K Digital Human (`Voice + Avatar`) Selection Guide (Read-Only `PIM` Margin-Floor Lock + `<15ms` `Aho-Corasick` `FTC/Ad-Law` Claim Rewriter + `P0` Cart-Intent Preemptor + `<10ms` `RGB-D 1.5m` Gaze & `AV-ASD` Lip-Motion Kiosk VAD): Blocks `$0.01` Danmaku Price Hacks & Stream Bans (`0.00%`), Cuts Kiosk Passerby False Barge-In from `42.8% → 0.3%`, Lifts Off-Peak GMV by `+38.6%` & Generates `$8.42M/yr` Net Value**: [EN](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.en.md) | [中文](./ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.md)
 782. **AI Gold Sales Roleplay (`MEDDPICC`), Pharma `HCP` Detailing (`Veeva CLM`), Structured Mock Interview (`STAR Rubric`) & Phoneme-Level (`GOP`) Language Coach Selection Guide (`Actor-Director` Dual-Brain Split + `Skepticism_Score < 30` Lock + `<310ms` `>75%` Slide-Reading Interrupt + Turn-4 `Off-Label` Bait Trap + `[start_ms, end_ms]` Binary Rubric & `2,400ms` L2 `GOP` Coach): Eliminates AI Sycophancy, Locks Score Variance to `<1.1 Pts`, Cuts Rep Ramp from `14w → 5.8w` (`-58.4%`) & Generates `$9.64M/yr` per 2,000 Reps**: [EN](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.en.md) | [中文](./ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.md)
+783. **Enterprise Real-Time Voice Orchestration & State Management Layer Selection Guide: Full-Duplex `Turn-Epoch` Barge-In, Slow-API / `RAG` Async Filler Pacing (`800ms / 3,500ms`) & Single-Voice Multi-Agent Handoff (`<5ms` Edge Flush & Stale-Write Fence + `played_ms` `item.truncate` Rollback + `"Hello?"` Liveness-Probe Shield + `<15ms` `session.update` Sub-Agent Swap [`<=8` `MCP` Tools]): Cuts Slow-API Hang-Ups from `34.6% → 1.8%` (`-94.8%`), Guarantees `0.00%` Zombie Mutations & Saves `$6.42M/yr` per 10M Calls**: [EN](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md) | [中文](./enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md)

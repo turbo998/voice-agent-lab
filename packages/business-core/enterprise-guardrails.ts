@@ -22255,6 +22255,36 @@ export function evaluateAiGoldSalesRoleplayCoach782Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceStateBargeIn783Evaluation {
+  policyCode: "VOICE-STATE-BARGEIN-783-01";
+  singleVoiceAgentHotSwapAndClauseSpliceAuthorized: boolean;
+  zombieToolCallbackOrFalseLivenessAbortOrAudioBleedBlocked: boolean;
+  turnEpochFlushAndPlayedMsTruncateOr800msFillerTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Real-Time Voice State Management, Turn-Epoch Barge-In, Slow-API Async Pacer & Multi-Agent Handoff Guardrail (<5ms Monotonic Turn_Epoch_ID Edge Flush & Stale-Write Fence, played_ms conversation.item.truncate Rollback, Two-Stage <280ms Backchannel Immunity, 800ms/3,500ms Async Filler Pacer with Liveness-Probe ["Hello?"] Shield & <15ms Single-Voice session.update Sub-Agent Hot-Swap [<=8 MCP Tools]) (`VOICE-STATE-BARGEIN-783-01`).
+ */
+export function evaluateEnterpriseVoiceStateBargeIn783Guard(input: {
+  turnEpochTruncateAndBackchannelFilterVerified: boolean;
+  slowApiPacerAndSingleVoiceAgentSwapVerified: boolean;
+  staleTurnEpochCallbackOrSlowApiOver800msDetected: boolean;
+}): EnterpriseVoiceStateBargeIn783Evaluation {
+  return {
+    policyCode: "VOICE-STATE-BARGEIN-783-01",
+    singleVoiceAgentHotSwapAndClauseSpliceAuthorized:
+      input.turnEpochTruncateAndBackchannelFilterVerified &&
+      input.slowApiPacerAndSingleVoiceAgentSwapVerified &&
+      !input.staleTurnEpochCallbackOrSlowApiOver800msDetected,
+    zombieToolCallbackOrFalseLivenessAbortOrAudioBleedBlocked:
+      !input.turnEpochTruncateAndBackchannelFilterVerified ||
+      !input.slowApiPacerAndSingleVoiceAgentSwapVerified ||
+      input.staleTurnEpochCallbackOrSlowApiOver800msDetected,
+    turnEpochFlushAndPlayedMsTruncateOr800msFillerTriggered:
+      input.staleTurnEpochCallbackOrSlowApiOver800msDetected,
+  };
+}
+
 
 
 
