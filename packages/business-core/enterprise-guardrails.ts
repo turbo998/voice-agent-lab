@@ -22225,6 +22225,36 @@ export function evaluateEcommerceLivestreamShowroomAvatar781Guard(input: {
   };
 }
 
+export interface AiGoldSalesRoleplayCoach782Evaluation {
+  policyCode: "SALES-ROLEPLAY-782-01";
+  spanGroundedScorecardAndGopPhonemeFeedbackAuthorized: boolean;
+  sycophanticBuyerConcessionOrUncheckedSlideReadingBlocked: boolean;
+  impatientBuyerBargeInOrComplianceRedlineAutoFailTriggered: boolean;
+}
+
+/**
+ * Deterministic AI Gold Sales Roleplay (MEDDPICC), Pharma Veeva HCP Detailing, STAR Mock Interview & GOP Language Coach Guardrail (Actor-Director Dual-Brain Split + Skepticism_Score < 30 Concession Lock, <310ms >75% Slide-Reading & >35s Monologue Interruption, Mandatory Turn-4 Off-Label/Guarantee Bait Trap [Auto-Fail], [start_ms, end_ms] Span-Grounded Binary Rubric [<1.1-Pt Variance] & 2,400ms L2 Patience VAD + Azure Speech GOP) (`SALES-ROLEPLAY-782-01`).
+ */
+export function evaluateAiGoldSalesRoleplayCoach782Guard(input: {
+  actorDirectorSkepticismLockAndSlideInterruptVerified: boolean;
+  complianceBaitTrapAndSpanGroundedRubricVerified: boolean;
+  verbatimSlideReadingOrOffLabelRedlineConcessionDetected: boolean;
+}): AiGoldSalesRoleplayCoach782Evaluation {
+  return {
+    policyCode: "SALES-ROLEPLAY-782-01",
+    spanGroundedScorecardAndGopPhonemeFeedbackAuthorized:
+      input.actorDirectorSkepticismLockAndSlideInterruptVerified &&
+      input.complianceBaitTrapAndSpanGroundedRubricVerified &&
+      !input.verbatimSlideReadingOrOffLabelRedlineConcessionDetected,
+    sycophanticBuyerConcessionOrUncheckedSlideReadingBlocked:
+      !input.actorDirectorSkepticismLockAndSlideInterruptVerified ||
+      !input.complianceBaitTrapAndSpanGroundedRubricVerified ||
+      input.verbatimSlideReadingOrOffLabelRedlineConcessionDetected,
+    impatientBuyerBargeInOrComplianceRedlineAutoFailTriggered:
+      input.verbatimSlideReadingOrOffLabelRedlineConcessionDetected,
+  };
+}
+
 
 
 

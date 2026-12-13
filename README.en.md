@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 781 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 781 Guides](#-2-781-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 782 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 782 Guides](#-2-782-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 781 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 782 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (758 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (759 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -855,6 +855,7 @@ flowchart LR
 779. **Multinational Enterprise Simultaneous Interpretation (`Live Interpreter`: `Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy`), Consented `Personal Voice`, Deterministic `10^4/10^8 ↔ Million/Billion` Numeral `AST` Lock & Voice-Anchored Meeting Minutes Selection Guide (`740ms` Clause-Level `Wait-k` Dubbing + `<8ms` `IEEE Decimal AST` Numeral Lock + `<400ms` Shared-Slide OCR Glossary + `[start_ms, end_ms]` Span-Grounded `Jira` Tasks & `<25ms` Privilege RAM Wipe): Cuts Ear-to-Ear Lag from `4.8s → 740ms`, Guarantees `0.00%` `10x` Scale Errors & Saves `$6.18M/yr` per 50,000 Meeting Hours**: [EN](./docs/global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.en.md) | [中文](./docs/global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.md)
 780. **2026 Enterprise Streaming `STT`, Ultra-Low-Latency `TTS`, Brand Voice Cloning (`Custom Neural Voice`) & Real-Time Digital Human (`WebRTC Avatar`) Benchmark & Selection Guide (Milestone `#780`: `Azure AI Speech [Shared CNV / Live Interpreter / Avatar]` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Nova-3 / Aura-2` vs. Open-Source `Whisper-v3-Turbo / CosyVoice 2 / VoxCPM2`): Proves `0.984` Dual-Track Voice Match via `Shared CNV`, Cuts `8kHz` Jargon `WER` to `1.7%` via `<50ms` `PhraseList`, Slashes Avatar GPU Cost by `88.4%` via `<4kbps 60fps` Client `Visemes` & Saves `$4.86M/yr` at `30M Mins/Mo`**: [EN](./docs/enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.en.md) | [中文](./docs/enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.md)
 781. **E-Commerce 24×7 Livestream AI Anchor (`TikTok Shop / Douyin / Taobao Live / Amazon Live`) & Flagship Showroom 4K Digital Human (`Voice + Avatar`) Selection Guide (Read-Only `PIM` Margin-Floor Lock + `<15ms` `Aho-Corasick` `FTC/Ad-Law` Claim Rewriter + `P0` Cart-Intent Preemptor + `<10ms` `RGB-D 1.5m` Gaze & `AV-ASD` Lip-Motion Kiosk VAD): Blocks `$0.01` Danmaku Price Hacks & Stream Bans (`0.00%`), Cuts Kiosk Passerby False Barge-In from `42.8% → 0.3%`, Lifts Off-Peak GMV by `+38.6%` & Generates `$8.42M/yr` Net Value**: [EN](./docs/ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.en.md) | [中文](./docs/ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.md)
+782. **AI Gold Sales Roleplay (`MEDDPICC`), Pharma `HCP` Detailing (`Veeva CLM`), Structured Mock Interview (`STAR Rubric`) & Phoneme-Level (`GOP`) Language Coach Selection Guide (`Actor-Director` Dual-Brain Split + `Skepticism_Score < 30` Lock + `<310ms` `>75%` Slide-Reading Interrupt + Turn-4 `Off-Label` Bait Trap + `[start_ms, end_ms]` Binary Rubric & `2,400ms` L2 `GOP` Coach): Eliminates AI Sycophancy, Locks Score Variance to `<1.1 Pts`, Cuts Rep Ramp from `14w → 5.8w` (`-58.4%`) & Generates `$9.64M/yr` per 2,000 Reps**: [EN](./docs/ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.en.md) | [中文](./docs/ai-gold-sales-roleplay-meddpicc-veeva-hcp-star-interview-language-coach-selection-faq.md)
 
 ---
 
