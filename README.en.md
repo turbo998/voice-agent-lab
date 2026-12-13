@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 790 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 790 Guides](#-2-790-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 791 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 791 Guides](#-2-791-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 790 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 791 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (767 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (768 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -864,6 +864,7 @@ flowchart LR
 788. **Private Banking & Wealth Management Dual-Recording (`R1–R5` Suitability Lock & Word-1 Interruption Restart) + Corporate Treasury (`SWIFT GPI UETR` Tracking & Anti-Deepfake `Maker-Checker` Wire Firewall) Selection Guide (`WM-DUAL-01` `C1–C5` Suitability Gate + `Shared-CNV` Word-1 Clause Restart [`99.8%` Audit Yield] + `Zero-Voice-Wire` Draft Sandbox With Dual `FIDO2` Keys + `<70ms` `SWIFT GPI 36-Char UETR` Trace): Eliminates Voice Wire Fraud (`0.00%`), Cuts Wire Tracing from `3d → 65s` & Generates `$17.8M/yr` per Bank**: [EN](./docs/wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.en.md) | [中文](./docs/wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.md)
 789. **Quick-Service Restaurant (`QSR`) Drive-Thru (`McDonald's / Starbucks / Chick-fil-A` Style: `NCR Aloha / Oracle Simphony / Toast POS + HME Wireless Headsets`) `35°` Driver-Window Beamforming (`82 dB` Diesel Rejection), `<5ms` Edge `POS Menu-DAG & 86-List` Solver, `FDA Top-9` Allergen `KDS` Gate & `<200ms` Crew `PTT` Override Selection Guide: Hits `94.8%` True Zero-Human Containment, Cuts Noise False-Adds from `21.8% → 1.1%`, Shaves `28s / Car`, Lifts Check by `+$1.42` & Generates `$112.8M/yr` (`+$9,400/Store/Mo`) Across 1,000 Stores**: [EN](./docs/qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.en.md) | [中文](./docs/qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.md)
 790. **Enterprise Omnichannel Voice Ingress (`WebRTC UDP Opus` vs. `PSTN SIP` vs. In-Call Visual Micro-Cards) & Compliance Recording (`PCI-DSS v4.0` In-Memory Redaction, `CIPA/BIPA` Pre-Consent Zero-Record Lock & `SEC 17a-4` Crypto-Shredded `WORM`) Selection Guide (Milestone `#790`): Eliminates Speakerphone Self-Cutoffs (`0.00%`), Lifts Complex Task Completion from `51.4% → 92.8%`, Exempts AI Clusters from `PCI CDE` via `5s` RAM `Ch0 ±40ms` Zeroing & Saves `$6.84M/yr` per 20M Calls**: [EN](./docs/enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.md)
+791. **AI Smart Glasses (`Ray-Ban Meta / Rokid / RayNeo / Xiaomi` Style), TWS Earbuds & Smart Home (`CSA Matter 1.4 / Thread`) Edge-Cloud Multimodal Voice Selection Guide (`1.5mW` Bone-Conduction `VPU` Skull Lock + `<110ms` Edge `Matter 1.4` `76.4%` Offload + `<80ms` `120KB` Keyframe With Series-Wired Privacy LED + `Zero-Voice-Alone` `UWB <= 1.5m` DoorLock Fence): Cuts Subway False Wakes from `38.2% → 0.2%`, Extends Battery Life by `3.8x`, Drops Cloud COGS from `$42.00 → $6.80/Device/Yr` & Saves `$35.2M/yr` per 1M Devices**: [EN](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.en.md) | [中文](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.md)
 
 ---
 

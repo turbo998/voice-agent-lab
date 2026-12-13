@@ -22495,6 +22495,36 @@ export function evaluateEnterpriseOmnichannelPciWorm790Guard(input: {
   };
 }
 
+export interface SmartGlassesEarbudsMatter791Evaluation {
+  policyCode: "GLASSES-MATTER-791-01";
+  edgeMatter14OfflineAnd120kbKeyframeAuthorized: boolean;
+  bystanderFalseWakeOrVoiceOnlyDoorUnlockBlocked: boolean;
+  uwbProximityPinGateOrSeriesLedCutoffTriggered: boolean;
+}
+
+/**
+ * Deterministic AI Smart Glasses, TWS Earbuds & CSA Matter 1.4 Smart Home Edge-Cloud Voice Guardrail (1.5mW Nose-Pad/In-Ear Bone-Conduction VPU Skull-Vibration Lock [0.2% Bystander False Wake + 38dB Whisper], <110ms On-Device NPU Matter 1.4 Offline Fast-Track [76.4% Offload], <80ms On-Demand 120KB Foveated Keyframe with Series-Interlocked Privacy LED & Zero-Voice-Alone UWB <= 1.5m DoorLock Fence) (`GLASSES-MATTER-791-01`).
+ */
+export function evaluateSmartGlassesEarbudsMatter791Guard(input: {
+  boneConductionVpuAndMatterOfflineVerified: boolean;
+  privacyLedCurrentLockAndUwbDoorLockVerified: boolean;
+  outsideWindowDoorUnlockOrLedTamperDetected: boolean;
+}): SmartGlassesEarbudsMatter791Evaluation {
+  return {
+    policyCode: "GLASSES-MATTER-791-01",
+    edgeMatter14OfflineAnd120kbKeyframeAuthorized:
+      input.boneConductionVpuAndMatterOfflineVerified &&
+      input.privacyLedCurrentLockAndUwbDoorLockVerified &&
+      !input.outsideWindowDoorUnlockOrLedTamperDetected,
+    bystanderFalseWakeOrVoiceOnlyDoorUnlockBlocked:
+      !input.boneConductionVpuAndMatterOfflineVerified ||
+      !input.privacyLedCurrentLockAndUwbDoorLockVerified ||
+      input.outsideWindowDoorUnlockOrLedTamperDetected,
+    uwbProximityPinGateOrSeriesLedCutoffTriggered:
+      input.outsideWindowDoorUnlockOrLedTamperDetected,
+  };
+}
+
 
 
 
