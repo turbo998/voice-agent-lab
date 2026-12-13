@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 793 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 793 篇选型指南](#-二793-篇企业级语音架构选型指南中英双语) |
+| **🧭 794 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 794 篇选型指南](#-二794-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、793 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、794 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（770 篇）
+### 3.3 高价值企业行业解决方案蓝图（771 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -867,6 +867,7 @@ flowchart LR
 791. **AI 智能眼镜（`Smart Glasses：Ray-Ban Meta / 雷鸟 / 小米 / Rokid` 级架构）、TWS 耳机与全屋智能（`Matter 1.4 / Apple Home / 米家 / 鸿蒙智家`）多模态语音硬件端云协同架构设计及选型指南：从“地铁旁人说话误唤醒、开灯上云等 2 秒与录像 40 分钟电量尿崩”到“1.5mW 骨传导防误触、<110ms 离线控家、续航翻 3.8 倍与百万台设备年省 $3,520 万”（通过 `1.5mW` 鼻托骨传导 `VPU` 锁定机主颅骨震动将 `78dB` 旁人误触发从 `38.2%` 压至 `0.2%` 且支持 `38dB` 耳语、端侧 NPU `<110ms` `Matter 1.4` 快轨卸载 `76.4%` 控制指令将单台年云成本从 `$42.00` 压至 `$6.80`、按需单帧 `120KB` 抓拍配硬件串联隐私灯将续航延长 `3.8 倍`、以及 `UWB <=1.5m` 门锁防线每百万台年省 `+$3,520万`）方案**：[中文](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.md) | [EN](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.en.md)
 792. **跨境电商 20 语种退换货挽留（`Shopify Plus / Loop Returns` 逆向运费净残值 `Keep-It` 精算）、海关滞留 10 分钟税号补件（`CPF / PCCC / EORI`）与快递末端 10 秒门口救件（`Curbside Rescue`）实时语音 AI 架构设计及选型指南：从“拒付关税退运亏 $65、退货寄回倒贴运费与二次派送亏 $14”到“+44.2% 退转换保单、-74.2% 海关弃件与千万包裹年创效 $1,580 万”（通过 SKU 偏码矩阵配 `+15%` 换购赠金将退转换保单率提至 `44.2%`、`<5ms` 算清 `Net_Recovery <= $0` 自动执行免寄回 `Keep-It` 每单止损 `$18.40`、海关滞留 10m 内母语外呼补齐税号配 `50%` 关税共担砍掉 `-74.2%` 弃件、以及快递员门口 `10s` 闪呼拿门禁码救活 `79.4%` 二派件每千万单年创效 `+$1,580万`）方案**：[中文](./docs/cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.md) | [EN](./docs/cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.en.md)
 793. **跨国药企医学信息热线（`MedInfo：Veeva Vault MedComms / PromoMats`）、零超适应症说明书硬锁（`Zero Off-Label Lock`）、不良事件 `<90ms` 药物警戒捕获（`FDA FAERS / ICH E2B(R3) Pharmacovigilance`）与患者援助共付卡（`PSP Copay & Anti-Kickback Medicare Lock`）实时语音 AI 架构设计及选型指南：从“$38/通医学坐席与漏报副作用被 FDA 警告”到“0.00% 超适应症违规、100% E2B 自动建档与大型药企年省 $1,440 万”（通过全程常驻 `<90ms` `MedDRA` 探针 `100%` 截获顺口提及的 `AE/PQC` 并在 `15s` 生成 `ICH E2B(R3)` 写入 `Veeva Safety`、闭卷锁死 `MLR` 获批说明书将 `Off-Label` 提问秒转 `MSL`、以及 `<60ms` `EDI 270` 拦截 `Medicare` 共付卡将单通成本从 `$38` 压至 `$0.32` 每 40万通年省 `+$1,440万`）方案**：[中文](./docs/pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.md) | [EN](./docs/pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.en.md)
+794. **政务便民服务热线（`12345 / 311 Citizen Services`）、社保税务资格红头文件确定性裁决（`DMN / OPA` 零幻觉政策锁）、市政抢修 `<60ms` `ArcGIS` 50米空间并单与适老化无障碍（`WCAG 2.2 / Section 508`：`0.82x` 慢速方言与 `2,200ms` 耐心等待窗）实时语音 AI 架构设计及选型指南：从“占线 40 分钟、AI 瞎编补贴标准被市民录音投诉与老人讲方言被抢话挂断”到“0.00% 政策幻觉、-79.4% 重复派单与千万市民城市年省 $1,860 万”（通过大模型仅采槽位配 `<10ms` `DMN/OPA` 确定性法规引擎与锁定 `SSML` 宣读红头文件文号实现 `0.00%` 政策幻觉、首 3 秒声学探针自动切 `0.82x` 慢速方言与 `2,200ms` 耐心等待窗将高龄放弃率从 `52.4%` 压至 `4.1%`、以及 `<60ms` `Esri ArcGIS` 50米半径空间并单砍掉 `-79.4%` 重复派单每千万人口城市年省 `+$1,860万`）方案**：[中文](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.md) | [EN](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.en.md)
 
 ---
 

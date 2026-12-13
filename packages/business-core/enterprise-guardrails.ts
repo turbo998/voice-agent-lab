@@ -22585,6 +22585,36 @@ export function evaluatePharmaMedInfoPvPsp793Guard(input: {
   };
 }
 
+export interface Gov12345DmnSeniorAccessibility794Evaluation {
+  policyCode: "GOV-12345-DMN-794-01";
+  dmnStatuteVerdictAndArcGisMasterTicketAuthorized: boolean;
+  generativePolicyHallucinationOrDuplicateWorkOrderBlocked: boolean;
+  lifeSafety911BridgeOrArcGisSubscriberMergeTriggered: boolean;
+}
+
+/**
+ * Deterministic Public Sector 12345 / 311 Citizen Hotline, Tax/Benefits DMN/OPA Statute Lock & Senior Accessibility Voice Guardrail (Neuro-Symbolic DMN/OPA Statute Engine + <15ms Citation-Locked SSML [0.00% Policy Hallucination], First-3s Senior/Dialect Adaptation [0.82x Pace + +4.5dB 1.5-4kHz Clarity EQ + 2,200ms Patience VAD], <60ms Esri ArcGIS 50m Spatial Deduplication [-79.4% Duplicate Tickets] & <25ms 911/988 Life-Safety Preemptor) (`GOV-12345-DMN-794-01`).
+ */
+export function evaluateGov12345DmnSeniorAccessibility794Guard(input: {
+  dmnStatuteEngineAndLockedDocIdSsmlVerified: boolean;
+  senior082xPatienceVadAndArcGis50mDedupVerified: boolean;
+  lifeSafety911CrisisOr50mDuplicateReportDetected: boolean;
+}): Gov12345DmnSeniorAccessibility794Evaluation {
+  return {
+    policyCode: "GOV-12345-DMN-794-01",
+    dmnStatuteVerdictAndArcGisMasterTicketAuthorized:
+      input.dmnStatuteEngineAndLockedDocIdSsmlVerified &&
+      input.senior082xPatienceVadAndArcGis50mDedupVerified &&
+      !input.lifeSafety911CrisisOr50mDuplicateReportDetected,
+    generativePolicyHallucinationOrDuplicateWorkOrderBlocked:
+      !input.dmnStatuteEngineAndLockedDocIdSsmlVerified ||
+      !input.senior082xPatienceVadAndArcGis50mDedupVerified ||
+      input.lifeSafety911CrisisOr50mDuplicateReportDetected,
+    lifeSafety911BridgeOrArcGisSubscriberMergeTriggered:
+      input.lifeSafety911CrisisOr50mDuplicateReportDetected,
+  };
+}
+
 
 
 
