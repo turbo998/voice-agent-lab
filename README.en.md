@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 814 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 814 Guides](#-2-814-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 815 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 815 Guides](#-2-815-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 814 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 815 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (791 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (792 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -888,6 +888,7 @@ flowchart LR
 812. **Enterprise AI Sales Roleplay (`MEDDPICC / SPIN`), Bulk AI Mock Interviewer (`STAR`) & Language Pronunciation Coach (`GOP`) Architecture & 4-Stack Selection Guide (`Azure Speech GOP + GPT-Realtime` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `Pipecat + Deepgram + ElevenLabs`): Locks `0.00%` Sycophantic Buyer Cave-Ins via `<40ms` Out-of-Band `MEDDPICC FSM`, Halts `Off-Label` Redlines in `<50ms`, Grades Phoneme `GOP` at `99.2%`, Exposes `98.6%` of Teleprompter Cheaters & Generates `$16.8M/yr` per 10,000 Reps**: [EN](./docs/ai-sales-roleplay-interview-coach-azure-gop-vs-gemini-nova-pipecat-selection-faq.en.md) | [中文](./docs/ai-sales-roleplay-interview-coach-azure-gop-vs-gemini-nova-pipecat-selection-faq.md)
 813. **Wealth Management Dual-Recording (`R1–R5` Suitability), P&C Auto Insurance `FNOL` (`Guidewire / CCC`) & Corporate Treasury (`SWIFT GPI Maker-Checker`) Architecture & 4-Stack Selection Guide (`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Lifts Dual-Recording First-Pass Yield from `61.4% → 99.8%` (`0.984 Shared-CNV` + Word-1 Clause Resume), Saves `$1,140/Total-Loss Car` via `1.8s` 3-Photo `CCC` Flatbed Split, Locks `Zero-Voice-Wire` `FIDO2` Co-Sign & Generates `$18.4M/yr`**: [EN](./docs/wealth-dual-recording-insurance-fnol-treasury-azure-vs-nova-sonic-gemini-livekit-selection-faq.en.md) | [中文](./docs/wealth-dual-recording-insurance-fnol-treasury-azure-vs-nova-sonic-gemini-livekit-selection-faq.md)
 814. **Enterprise Voice-Native RAG (`Phonetic + Vector`), Async Slow-API Pacing (`Turn-Epoch Fence`) & Zero-Trust `MCP` Tool Security Architecture & 4-Stack Selection Guide (`Azure Voice Live + AI Search` vs. `AWS Nova Sonic + Bedrock KB` vs. `Google Gemini Live + Vertex` vs. `LiveKit / Pipecat`): Lifts Homophone Recall from `62.4% → 99.1%`, Cuts RAG Tokens by `78.4%` (`<30w` `spoken_digest`), Locks `0.00%` Ghost Writes via `<5ms Turn_Epoch_ID` & Saves `$8.6M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-rag-async-tool-mcp-security-azure-vs-nova-gemini-livekit-selection-faq.en.md) | [中文](./docs/enterprise-voice-rag-async-tool-mcp-security-azure-vs-nova-gemini-livekit-selection-faq.md)
+815. **2026 Enterprise Real-Time `PCI-DSS v4.0` In-RAM Audio Redaction, `Crypto-Shred WORM` Archival & Automated Post-Call Promise-vs-CRM QA 4-Stack Selection Guide (Milestone `#815`: `Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`): Locks `0.00%` Raw `PAN` on Disk (`5s` RAM `±40ms` Scrub), Auto-Backfills Missing Spoken Promises in `<30s` (`-94.6%` Escalations), Audits `100%` of Calls at `$0.00/Min` via Night `P65 PTU` Reuse & Saves `$11.6M/yr` at `20M Calls/Yr`**: [EN](./docs/enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.en.md) | [中文](./docs/enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.md)
 
 ---
 
