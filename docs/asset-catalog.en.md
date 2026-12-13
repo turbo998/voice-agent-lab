@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **802 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **803 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (802 Bilingual Guides)
+## 3. Solution Architect Selection Guides (803 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (779 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (780 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -846,3 +846,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 800. **2026–2027 Enterprise Real-Time Voice & Multimodal AI Architect Master Blueprint (`#800` Guide Milestone): 16-Industry Scenario Playbook, 4-Layer Reference Architecture (`Ingress / Duplex State / Neuro-Symbolic Guardrail / EvalOps FinOps`) & 5-Ecosystem Head-to-Head Selection Matrix (`L1` `WebRTC AEC + <75ms AASIST3 + 5s RAM PCI` + `L2` `<5ms Turn-Epoch` Fence & Pacer + `L3` `0.984 Shared-CNV` & `<10ms DMN/OPA` Lock + `L4` `OTel` 6-Stage Waterfall & `P65 PTU` Reuse [`$0.216 → $0.058/min`]): Delivers `<480ms` P95 Latency, `0.00%` Policy Breaches & `$24.5M/yr` Enterprise Value**: [EN](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.en.md) | [中文](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.md)
 801. **Cruise Lines & Destination Theme Parks (`Royal Caribbean / Carnival / MSC / Disney Parks / Universal Studios` Style) Maritime Edge-GPU `<310ms` Offline Voice (`91.4%` Satellite Offload), Weather-Canceled `ShoreX` & `Virtual Queue` Re-Solver (`Oracle Fidelio Cruise`) & `<15ms` `Code Oscar / Adam` Bridge Preemption Selection Guide (Hull `4× L4` Disconnected Edge Pod [`-92.4%` Satellite WAN] + `<50ms` Weather-Swap Bundler [`76.8%` Spend Retained] + `<10ms` Wearable Minor Alcohol Lock & `<15ms` `Code Oscar` Bridge Alert): Generates `$21.6M/yr` Across 20 Ships / 4 Resort Parks**: [EN](./cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.en.md) | [中文](./cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.md)
 802. **Retail Banking & Credit Card Fraud Concierge, Anti-Deepfake Biometric IDV & `Regulation E` Dispute Architecture & 4-Stack Selection Guide (`Azure AI Speech + GPT-Realtime` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`): Delivers `390ms` P50 Latency, Blocks `99.6%` of 3s Voice Clones via `<75ms AASIST3`, Lifts Merchant Recall to `99.3%` via `<50ms` Statement `PhraseList`, Locks `0.984` `Shared-CNV` `Reg E` `SSML` & Saves `$15.6M/yr` per 20M Cards**: [EN](./retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.en.md) | [中文](./retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.md)
+803. **Healthcare Outpatient Pre-Triage, `Ambient Clinical Scribe` & Post-Discharge Chronic Care Follow-Up (`Epic / Oracle Cerner FHIR R4`) Architecture & 4-Stack Selection Guide (`Azure AI Speech + GPT-Realtime` vs. `Google Gemini Live` vs. `AWS HealthScribe + Nova Sonic` vs. `Pipecat + Deepgram Medical + ElevenLabs`): Hits `1.4%` Clinical `WER` & `1.9%` 3-Party `DER`, Cuts `SOAP` Charting from `4.2m → 25s`, Drops 30-Day `CHF` Readmissions by `62.8%` & Generates `$18.9M/yr` per Health System**: [EN](./healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.en.md) | [中文](./healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.md)

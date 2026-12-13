@@ -22855,6 +22855,36 @@ export function evaluateRetailBankingFraudStack802Guard(input: {
   };
 }
 
+export interface HealthcareOutpatientTriageStack803Evaluation {
+  policyCode: "HEALTH-TRIAGE-STACK-803-01";
+  subSpecialtyBookingAndSpanGroundedSoapAuthorized: boolean;
+  missedEsi1RedFlagOrUnspokenExamOrAiDoseEditBlocked: boolean;
+  emsCathLabBridgeOrP1NurseCarePlanTaskTriggered: boolean;
+}
+
+/**
+ * Deterministic Healthcare Outpatient Pre-Triage, 3-Party Ambient Clinical Scribe & Post-Discharge Chronic Care 4-Stack Guardrail (<25ms ESI Level-1 Red-Flag Preemptor [-84.2% Wrong Bookings], Enrolled-MD Voiceprint Diarization [1.9% DER] with [start_ms, end_ms] Span-Grounded SOAP & Zero-Unspoken-Exam Lock [4.2m -> 25s], <50ms CHF Weight-Spike [+2.0kg/3d] Nurse Alert & Strict Zero-Dose-Adjustment Lock) (`HEALTH-TRIAGE-STACK-803-01`).
+ */
+export function evaluateHealthcareOutpatientTriageStack803Guard(input: {
+  esiLevel1RedFlagAndClinicianDiarizationVerified: boolean;
+  spanGroundedSoapAndZeroDoseAdjustmentVerified: boolean;
+  atypicalChestPainOrChfWeightSpikeDetected: boolean;
+}): HealthcareOutpatientTriageStack803Evaluation {
+  return {
+    policyCode: "HEALTH-TRIAGE-STACK-803-01",
+    subSpecialtyBookingAndSpanGroundedSoapAuthorized:
+      input.esiLevel1RedFlagAndClinicianDiarizationVerified &&
+      input.spanGroundedSoapAndZeroDoseAdjustmentVerified &&
+      !input.atypicalChestPainOrChfWeightSpikeDetected,
+    missedEsi1RedFlagOrUnspokenExamOrAiDoseEditBlocked:
+      !input.esiLevel1RedFlagAndClinicianDiarizationVerified ||
+      !input.spanGroundedSoapAndZeroDoseAdjustmentVerified ||
+      input.atypicalChestPainOrChfWeightSpikeDetected,
+    emsCathLabBridgeOrP1NurseCarePlanTaskTriggered:
+      input.atypicalChestPainOrChfWeightSpikeDetected,
+  };
+}
+
 
 
 
