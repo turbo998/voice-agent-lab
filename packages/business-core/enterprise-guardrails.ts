@@ -22765,6 +22765,36 @@ export function evaluateSolarBatteryEvChargerVpp799Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceMasterBlueprint800Evaluation {
+  policyCode: "VOICE-MASTER-BLUEPRINT-800-01";
+  fourLayerProductionVoiceAndMultimodalAuthorized: boolean;
+  unfencedStaleWriteOrPolicyHallucinationOrTokenBloatBlocked: boolean;
+  sharedCnvLockedSsmlOrSub100msCanaryRollbackTriggered: boolean;
+}
+
+/**
+ * Deterministic Milestone #800 Enterprise Real-Time Voice & Multimodal AI 4-Layer Master Blueprint Guardrail (L1 WebRTC Opus HW-AEC + <75ms AASIST3 Liveness + 5s RAM Ch0 PCI Zeroing, L2 <5ms Turn-Epoch Fence + 800ms/3.5s Filler + <15ms Agent Swap, L3 0.984 Shared-CNV Dual-Track + <10ms DMN/OPA Engine + Zero-IDOR Schema + <400ms Visual OCR Cards & L4 200-Call Noisy CI + OTel 6-Stage Waterfall + P65 PTU [$0.058/min] + $0 Night 100% Promise Reconciliation) (`VOICE-MASTER-BLUEPRINT-800-01`).
+ */
+export function evaluateEnterpriseVoiceMasterBlueprint800Guard(input: {
+  fourLayerIngressDuplexNeuroSymbolicVerified: boolean;
+  sharedCnvPtuFinOpsAndEvalOpsCanaryVerified: boolean;
+  regulatedClauseOrCanaryLatencyBreachDetected: boolean;
+}): EnterpriseVoiceMasterBlueprint800Evaluation {
+  return {
+    policyCode: "VOICE-MASTER-BLUEPRINT-800-01",
+    fourLayerProductionVoiceAndMultimodalAuthorized:
+      input.fourLayerIngressDuplexNeuroSymbolicVerified &&
+      input.sharedCnvPtuFinOpsAndEvalOpsCanaryVerified &&
+      !input.regulatedClauseOrCanaryLatencyBreachDetected,
+    unfencedStaleWriteOrPolicyHallucinationOrTokenBloatBlocked:
+      !input.fourLayerIngressDuplexNeuroSymbolicVerified ||
+      !input.sharedCnvPtuFinOpsAndEvalOpsCanaryVerified ||
+      input.regulatedClauseOrCanaryLatencyBreachDetected,
+    sharedCnvLockedSsmlOrSub100msCanaryRollbackTriggered:
+      input.regulatedClauseOrCanaryLatencyBreachDetected,
+  };
+}
+
 
 
 

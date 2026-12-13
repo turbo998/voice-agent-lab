@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **799 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **800 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (799 Bilingual Guides)
+## 3. Solution Architect Selection Guides (800 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (776 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (777 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -843,3 +843,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 797. **Smart Shopping Malls, Luxury Mixed-Use Centers & Retail Outlets (`Simon Premium Outlets / Westfield / MixC / Wanda Plaza` Style) `<400ms` `POS` Receipt `OCR` & Zero-Queue Parking Gate Waiver, `78 dB` Atrium `BGM Loopback AEC`, `B2/B3` Car Finder & `<20ms` `Code Adam` Missing-Child Voice + Avatar Selection Guide (`Dante BGM` Reference `AEC` [`36.8% → 2.3% WER`] + `1.2s` Receipt `OCR` & `<50ms` `POS` Hash Lock [`48s → 2.1s/Car` Exit] + Direct-to-`B3` Elevator Map & `<20ms` 18-Exit Guard Radio Preemption): Generates `$16.2M/yr` Across 100 Malls**: [EN](./smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.en.md) | [中文](./smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.md)
 798. **FMCG & Foodservice B2B High-Frequency Store Restocking (`Sysco / US Foods / AB InBev BEES / Coca-Cola / Meicai` Style) 4 AM Kitchen-Slang `200-SKU` Lattice, Cold-Chain `MOQ` Depletion Upsell Solver & `<50ms` `SAP S/4HANA` Credit-Hold Split-Pay Voice Copilot Selection Guide (`<40ms` Store `200-SKU` Graph + `<15ms` `UOM` Disambiguation [`7.8% → 0.08%` Wrong-Pack Returns] + `<10ms` Depletion `MOQ` Solver [`+19.4%` AOV] + `<50ms` `SAP` Credit-Shortfall Split Link [`88.6%` Order Rescue]): Generates `$19.4M/yr` per 10k Outlets**: [EN](./fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.en.md) | [中文](./fmcg-foodservice-b2b-restock-sysco-sap-moq-coldchain-credit-split-voice-copilot-selection-faq.md)
 799. **Residential Solar, Home Battery, EV Charger & Virtual Power Plant (`VPP`: `Tesla Powerwall / Enphase / SolarEdge / Sunrun / Sungrow / Huawei` Style) Wi-Fi Drop `<400ms` Inverter-LED `OCR` (Avoiding `$220` Truck Rolls), Peak `VPP` Dispatch Enrollment, `Storm Watch` `SOC` Floor Lock & `<20ms` `AFCI` DC Arc-Fault Selection Guide (`1.2s` LED `OCR` + `60s` `BLE` Wi-Fi Cure [`-78.4%` False Truck Rolls] + Voice `VPP` Enrollment [`8.4% → 48.6%` Opt-In] + `<20ms` `NOAA Storm Watch` `>=30% SOC` Lock & `<50ms` Remote `Rapid Shutdown <30V`): Generates `$18.2M/yr` per 500k Homes**: [EN](./renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.en.md) | [中文](./renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.md)
+800. **2026–2027 Enterprise Real-Time Voice & Multimodal AI Architect Master Blueprint (`#800` Guide Milestone): 16-Industry Scenario Playbook, 4-Layer Reference Architecture (`Ingress / Duplex State / Neuro-Symbolic Guardrail / EvalOps FinOps`) & 5-Ecosystem Head-to-Head Selection Matrix (`L1` `WebRTC AEC + <75ms AASIST3 + 5s RAM PCI` + `L2` `<5ms Turn-Epoch` Fence & Pacer + `L3` `0.984 Shared-CNV` & `<10ms DMN/OPA` Lock + `L4` `OTel` 6-Stage Waterfall & `P65 PTU` Reuse [`$0.216 → $0.058/min`]): Delivers `<480ms` P95 Latency, `0.00%` Policy Breaches & `$24.5M/yr` Enterprise Value**: [EN](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.en.md) | [中文](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.md)

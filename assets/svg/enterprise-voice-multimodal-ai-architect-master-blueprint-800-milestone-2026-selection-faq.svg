@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad800" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad800" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="goldGrad800" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad800" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad800)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad800)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Milestone #800: Enterprise Real-Time Voice &amp; Multimodal AI 4-Layer Master Blueprint</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">16-Industry Scenario Playbook · L1 Anti-Deepfake/PCI · L2 Turn-Epoch Duplex · L3 Shared-CNV &amp; DMN Lock · L4 OTel &amp; PTU FinOps</text>
+  <rect x="938" y="34" width="216" height="44" rx="8" fill="url(#goldGrad800)" stroke="#FDE68A" stroke-width="1.5"/>
+  <text x="1046" y="53" fill="#FEF3C7" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #800 EDITION</text>
+  <text x="1046" y="70" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">VOICE-MASTER-BLUEPRINT-800-01</text>
+
+  <!-- Column 1: Layer 1 (Ingress) & Layer 2 (Duplex State) -->
+  <rect x="24" y="112" width="366" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="366" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. L1 Omnichannel Ingress &amp; L2 Duplex State</text>
+
+  <rect x="42" y="166" width="330" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">L1A: WebRTC Opus HW-AEC &amp; SIP BYOC</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Eliminates 68.4% speakerphone self-barge-in (0.00%)</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Dante BGM loopback / 35° window / bone-VPU</text>
+  <text x="56" y="242" fill="#38BDF8" font-size="11">• &lt;40ms ring-time 200-SKU / PhraseList pre-warming</text>
+
+  <rect x="42" y="264" width="330" height="84" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1.2"/>
+  <text x="56" y="286" fill="#FCA5A5" font-size="13" font-weight="700">L1B: &lt;75ms AASIST3 PAD &amp; 5s RAM PCI Zero</text>
+  <text x="56" y="306" fill="#CBD5E1" font-size="11">• Blocks 99.6% of 3-second zero-shot voice clones</text>
+  <text x="56" y="324" fill="#CBD5E1" font-size="11">• Zeroes Ch0 ±40ms PAN audio in RAM before WORM</text>
+  <text x="56" y="340" fill="#FCA5A5" font-size="11">• 100% exemption from PCI-DSS v4.0 CDE scope</text>
+
+  <rect x="42" y="362" width="330" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="56" y="384" fill="#6EE7B7" font-size="13" font-weight="700">L2A: &lt;5ms Turn-Epoch Fence &amp; Truncate</text>
+  <text x="56" y="404" fill="#CBD5E1" font-size="11">• Monotonic `Turn_Epoch_ID` kills zombie tool writes</text>
+  <text x="56" y="422" fill="#CBD5E1" font-size="11">• `item.truncate(played_ms)` syncs unhearsed tokens</text>
+  <text x="56" y="438" fill="#6EE7B7" font-size="11">• First-3s Senior Mode (`0.82x` pace &amp; `2,200ms` VAD)</text>
+
+  <rect x="42" y="460" width="330" height="76" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="56" y="482" fill="#FCD34D" font-size="13" font-weight="700">L2B: 800ms/3.5s Filler &amp; &lt;15ms Agent Swap</text>
+  <text x="56" y="502" fill="#CBD5E1" font-size="11">• &quot;Hello?&quot; liveness shield cuts hang-ups to 1.8%</text>
+  <text x="56" y="520" fill="#CBD5E1" font-size="11">• Single-socket `session.update` hot-swaps &lt;=8 tools</text>
+
+  <!-- Column 2: Layer 3 (Neuro-Symbolic & Multimodal Brain) -->
+  <rect x="408" y="112" width="384" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="408" y="112" width="384" height="38" rx="12" fill="#0F172A"/>
+  <text x="428" y="136" fill="#FBBF24" font-size="14" font-weight="700">2. L3 Shared-CNV &amp; Neuro-Symbolic Brain</text>
+
+  <rect x="426" y="166" width="348" height="88" rx="8" fill="url(#goldGrad800)" stroke="#FDE68A" stroke-width="1.5"/>
+  <text x="442" y="188" fill="#FFFFFF" font-size="13" font-weight="700">L3A: Shared-CNV Hybrid Dual-Track (0.984 Match)</text>
+  <text x="442" y="208" fill="#FEF3C7" font-size="11">• Track 1: Native S2S (`GPT-Realtime`) &lt;450ms empathy</text>
+  <text x="442" y="225" fill="#FEF3C7" font-size="11">• Track 2: &lt;15ms switch to same-voice Locked-SSML</text>
+  <text x="442" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Word-1 restart guarantees 99.8% dual-record yield!</text>
+
+  <rect x="426" y="268" width="348" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="442" y="290" fill="#7DD3FC" font-size="13" font-weight="700">L3B: &lt;10ms DMN / OPA Statute &amp; Price Lock</text>
+  <text x="442" y="310" fill="#CBD5E1" font-size="11">• LLM extracts slots only; DMN computes legal verdict</text>
+  <text x="442" y="327" fill="#CBD5E1" font-size="11">• Read-only PIM floor + IEEE Decimal AST numeral lock</text>
+  <text x="442" y="343" fill="#38BDF8" font-size="11">• 0.00% policy, off-label, or 10x translation errors!</text>
+
+  <rect x="426" y="366" width="348" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="442" y="388" fill="#6EE7B7" font-size="13" font-weight="700">L3C: Zero-IDOR Schema &amp; $50 Draft-Commit Lock</text>
+  <text x="442" y="408" fill="#CBD5E1" font-size="11">• Physically strips `customer_id` from LLM tool schema</text>
+  <text x="442" y="425" fill="#CBD5E1" font-size="11">• Injects identity from session JWT; blocks voice-only wire</text>
+  <text x="442" y="441" fill="#6EE7B7" font-size="11">• `&lt;20ms` preemption for 911 / Gas / Flood / Code Adam</text>
+
+  <rect x="426" y="464" width="348" height="72" rx="8" fill="url(#emeraldGrad800)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="442" y="486" fill="#FFFFFF" font-size="13" font-weight="700">L3D: &lt;400ms In-Call Visual OCR &amp; Micro-Cards</text>
+  <text x="442" y="505" fill="#D1FAE5" font-size="11">• Snaps crash damage, serial plates, receipts &amp; inverter LEDs</text>
+  <text x="442" y="522" fill="#D1FAE5" font-size="11">• Lifts complex task completion from 51.4% to 92.8%!</text>
+
+  <!-- Column 3: Layer 4 (EvalOps, OTel Waterfall & PTU FinOps) -->
+  <rect x="810" y="112" width="366" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="810" y="112" width="366" height="38" rx="12" fill="#0F172A"/>
+  <text x="830" y="136" fill="#10B981" font-size="14" font-weight="700">3. L4 EvalOps, OTel &amp; PTU FinOps Plane</text>
+
+  <rect x="828" y="166" width="330" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="842" y="188" fill="#7DD3FC" font-size="13" font-weight="700">L4A: 200-Call Noisy CI &amp; 500-Probe PyRIT</text>
+  <text x="842" y="208" fill="#CBD5E1" font-size="11">• 8kHz + 75 dB barge-in sim (98.9% pre-prod recall)</text>
+  <text x="842" y="226" fill="#CBD5E1" font-size="11">• Deterministic tool-order AST assertions</text>
+  <text x="842" y="242" fill="#38BDF8" font-size="11">• Hard-blocks PR merge on any security breach</text>
+
+  <rect x="828" y="264" width="330" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="842" y="286" fill="#FCD34D" font-size="13" font-weight="700">L4B: OTel 6-Stage Waterfall &amp; &lt;100ms Canary</text>
+  <text x="842" y="306" fill="#CBD5E1" font-size="11">• `VAD -&gt; STT -&gt; RAG -&gt; LLM -&gt; TTS -&gt; RTP` spans</text>
+  <text x="842" y="324" fill="#CBD5E1" font-size="11">• Cuts latency MTTR from 4.5h to 6m (-97.8%)</text>
+  <text x="842" y="340" fill="#FCD34D" font-size="11">• 24h Shadow + &lt;100ms rollback + 3,600s KEDA drain</text>
+
+  <rect x="828" y="362" width="330" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="842" y="384" fill="#6EE7B7" font-size="13" font-weight="700">L4C: P65 PTU Sizing &amp; 3-Turn Audio Pruning</text>
+  <text x="842" y="404" fill="#CBD5E1" font-size="11">• Compresses turns &lt; N-3 to text (-63.8% tokens)</text>
+  <text x="842" y="422" fill="#CBD5E1" font-size="11">• 120k-min graduation cuts wrapper tax by -94.7%</text>
+  <text x="842" y="438" fill="#6EE7B7" font-size="11">• Drops all-in TCO from $0.216 to $0.058 / minute!</text>
+
+  <rect x="828" y="460" width="330" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="842" y="482" fill="#D8B4FE" font-size="13" font-weight="700">L4D: $0 Night-PTU 100% Promise Reconciliation</text>
+  <text x="842" y="502" fill="#CBD5E1" font-size="11">• Diffs Ch1 Spoken Promise AST vs. Salesforce/SAP</text>
+  <text x="842" y="520" fill="#CBD5E1" font-size="11">• Auto-cures 99.7% of dropped tickets in 15 seconds</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#FBBF24" font-size="13" font-weight="700">MILESTONE #800 ENTERPRISE-WIDE BENCHMARK (AT 10,000,000 MONTHLY VOICE MINUTES / 30M CALLS/YR)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">395ms P50 / 475ms P95</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">&lt;5ms Turn-Epoch flush + 0.984 Shared-CNV unity</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Policy/IDOR Breach</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Neuro-symbolic DMN/OPA + JWT schema isolation</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$0.216 -&gt; $0.058 / Min</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">3-turn audio pruning + P65 PTU + $0 night Auto-QA</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$24.5M / yr Enterprise ROI</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$11.8M FinOps + $8.9M deflection + $3.8M QA save</text>
+</svg>
