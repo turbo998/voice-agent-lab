@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **795 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **796 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (795 Bilingual Guides)
+## 3. Solution Architect Selection Guides (796 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (772 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (773 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -839,3 +839,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 793. **Pharmaceutical Medical Information (`MedInfo`: `Veeva Vault MedComms / PromoMats`), Zero Off-Label Promotion Lock, `<90ms` Pharmacovigilance Adverse-Event Capture (`FDA FAERS / ICH E2B(R3)`) & Patient Support (`PSP` Copay & `Anti-Kickback Medicare` Gate) Selection Guide: Captures `100%` of Casual `AEs/PQCs` (`15s` `Veeva Safety E2B` Filing), Guarantees `0.00%` Off-Label/AKS Violations, Cuts Cost from `$38.00 → $0.32/Call` & Saves `$14.4M/yr` per 400k Calls**: [EN](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.en.md) | [中文](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.md)
 794. **Public Sector Citizen Hotline (`311 / 12345`), Statute-Locked `DMN / OPA` Benefits Engine, `<60ms` `Esri ArcGIS` 50m Work-Order Deduplication & Senior Accessibility (`WCAG 2.2 / Section 508`: `0.82x` Pace & `2,200ms` Patience VAD) Selection Guide (`<10ms` Neuro-Symbolic `DMN` Statute Engine + Locked-`SSML` Ordinance Citation [`0.00%` Policy Hallucination] + First-3s Senior Mode [`52.4% → 4.1%` Abandonment] + `<60ms` `ArcGIS` 50m Dedup [`-79.4%` Duplicate Tickets] + `<25ms` `911/988` Bridge): Cuts Cost from `$11.80 → $0.24/Call` & Saves `$18.6M/yr` per 10M-Resident City**: [EN](./government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.en.md) | [中文](./government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.md)
 795. **2026 Enterprise Real-Time Voice Agent Evaluation (`Voice EvalOps`), `OpenTelemetry` 6-Stage Latency Waterfall, `500-Probe PyRIT` Acoustic CI Gate & Auto-Rollback Canary Selection Guide (Milestone `#795`: `200-Call` Noisy `8kHz` Barge-In Simulator + Deterministic Tool-Order `AST` Gate [`98.9%` Recall, `3.17x` vs. Text Eval] + `500-Probe PyRIT` Lock + `OTel` 6-Stage Waterfall [`4.5h → 6m` `MTTR`] + 24h `Shadow Mode` & `<100ms` Auto-Rollback Canary With `KEDA 3,600s` Zero-Drop Drain): Eliminates P1 Release Outages & Saves `$6.25M/yr` per 10M Calls**: [EN](./enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.en.md) | [中文](./enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.md)
+796. **PropTech, Multifamily & HOA Property Management (`Yardi Voyager / RealPage / Entrata / AppFolio` Style) 2 AM Pipe-Burst `<20ms` Water-Shutoff Preemptor, `<400ms` Appliance Nameplate Vision OCR & `Zero-Voice-Gate-Unlock` Intercom Selection Guide (`<100ms` Floorplan Valve Coaching [`84.6%` Shutoff in `90s`, `-95.0%` Flood Loss] + `60s` `GFCI` Self-Cure [`34.8%` Deflection] & `1.5s` Serial-Plate `OCR` [`93.6%` First-Time Fix] + Physical `Zero-Voice-Gate-Unlock` Firewall): Generates `$14.8M/yr` Net Value per 100k Units**: [EN](./proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.en.md) | [中文](./proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.md)

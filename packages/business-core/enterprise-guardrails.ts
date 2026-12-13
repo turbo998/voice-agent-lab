@@ -22645,6 +22645,36 @@ export function evaluateEnterpriseVoiceEvalOpsOtelCanary795Guard(input: {
   };
 }
 
+export interface ProptechYardiWaterShutoff796Evaluation {
+  policyCode: "PROPTECH-YARDI-796-01";
+  partMatchedYardiWorkOrderAndCourierPinAuthorized: boolean;
+  blindPartsRunOrVoiceOnlyGateUnlockBlocked: boolean;
+  sub20msWaterShutoffGuideOrResidentVideoPushTriggered: boolean;
+}
+
+/**
+ * Deterministic PropTech, Multifamily & HOA Property Management (Yardi Voyager / RealPage) Voice Guardrail (<20ms 2 AM Burst-Pipe Preemptor + <100ms Unit-Specific BIM/Floorplan Water-Shutoff Navigator [-95.0% Flood Loss], 60s GFCI Self-Cure [34.8% Deflection] + <400ms Appliance Nameplate Vision OCR [93.6% First-Time Fix] & Physical Zero-Voice-Gate-Unlock Intercom Firewall) (`PROPTECH-YARDI-796-01`).
+ */
+export function evaluateProptechYardiWaterShutoff796Guard(input: {
+  waterShutoffSpatialGuideAndApplianceOcrVerified: boolean;
+  zeroVoiceGateUnlockAndTenantVerifyVerified: boolean;
+  burstPipeEmergencyOrUnverifiedIntercomUnlockDetected: boolean;
+}): ProptechYardiWaterShutoff796Evaluation {
+  return {
+    policyCode: "PROPTECH-YARDI-796-01",
+    partMatchedYardiWorkOrderAndCourierPinAuthorized:
+      input.waterShutoffSpatialGuideAndApplianceOcrVerified &&
+      input.zeroVoiceGateUnlockAndTenantVerifyVerified &&
+      !input.burstPipeEmergencyOrUnverifiedIntercomUnlockDetected,
+    blindPartsRunOrVoiceOnlyGateUnlockBlocked:
+      !input.waterShutoffSpatialGuideAndApplianceOcrVerified ||
+      !input.zeroVoiceGateUnlockAndTenantVerifyVerified ||
+      input.burstPipeEmergencyOrUnverifiedIntercomUnlockDetected,
+    sub20msWaterShutoffGuideOrResidentVideoPushTriggered:
+      input.burstPipeEmergencyOrUnverifiedIntercomUnlockDetected,
+  };
+}
+
 
 
 

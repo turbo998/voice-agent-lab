@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **795 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **796 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（795 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（796 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（772 篇）
+### 3.3 高价值企业行业解决方案蓝图（773 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -839,3 +839,4 @@
 793. **跨国药企医学信息热线（`MedInfo：Veeva Vault MedComms / PromoMats`）、零超适应症说明书硬锁（`Zero Off-Label Lock`）、不良事件 `<90ms` 药物警戒捕获（`FDA FAERS / ICH E2B(R3) Pharmacovigilance`）与患者援助共付卡（`PSP Copay & Anti-Kickback Medicare Lock`）实时语音 AI 架构设计及选型指南：从“$38/通医学坐席与漏报副作用被 FDA 警告”到“0.00% 超适应症违规、100% E2B 自动建档与大型药企年省 $1,440 万”（通过全程常驻 `<90ms` `MedDRA` 探针 `100%` 截获顺口提及的 `AE/PQC` 并在 `15s` 生成 `ICH E2B(R3)` 写入 `Veeva Safety`、闭卷锁死 `MLR` 获批说明书将 `Off-Label` 提问秒转 `MSL`、以及 `<60ms` `EDI 270` 拦截 `Medicare` 共付卡将单通成本从 `$38` 压至 `$0.32` 每 40万通年省 `+$1,440万`）方案**：[中文](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.md) | [EN](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.en.md)
 794. **政务便民服务热线（`12345 / 311 Citizen Services`）、社保税务资格红头文件确定性裁决（`DMN / OPA` 零幻觉政策锁）、市政抢修 `<60ms` `ArcGIS` 50米空间并单与适老化无障碍（`WCAG 2.2 / Section 508`：`0.82x` 慢速方言与 `2,200ms` 耐心等待窗）实时语音 AI 架构设计及选型指南：从“占线 40 分钟、AI 瞎编补贴标准被市民录音投诉与老人讲方言被抢话挂断”到“0.00% 政策幻觉、-79.4% 重复派单与千万市民城市年省 $1,860 万”（通过大模型仅采槽位配 `<10ms` `DMN/OPA` 确定性法规引擎与锁定 `SSML` 宣读红头文件文号实现 `0.00%` 政策幻觉、首 3 秒声学探针自动切 `0.82x` 慢速方言与 `2,200ms` 耐心等待窗将高龄放弃率从 `52.4%` 压至 `4.1%`、以及 `<60ms` `Esri ArcGIS` 50米半径空间并单砍掉 `-79.4%` 重复派单每千万人口城市年省 `+$1,860万`）方案**：[中文](./government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.md) | [EN](./government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.en.md)
 795. **2026 企业级实时语音智能体评测体系（`Voice EvalOps`）、`OpenTelemetry` 端到端毫秒级延迟瀑布（`6-Stage Latency Waterfall`）、`500-Probe PyRIT` 声学红队 CI 门禁与金丝雀自动回滚发布（`Shadow & Auto-Rollback Canary`）架构设计及选型总纲（里程碑 `#795`）：从“改一行 Prompt 上线变人工智障、慢 3 秒各部门甩锅与全量发版炸穿客服中心”到“100% 带病版本拦截、6 分钟定位慢瓶颈与千万通电话年避损 $625 万”（通过 `200` 路 `8kHz` 带噪打断仿真配确定性工具顺序 `AST` 断言与 `500` 条 `PyRIT` 声学红队门禁实现 `98.9%` 发版前缺陷召回、`OpenTelemetry` 6段毫秒级延迟瀑布将慢排障 `MTTR` 从 `4.5h` 压至 `6m`、以及 24h 影子跟读配 `<100ms` 金丝雀自动回滚与 `KEDA 3600s` 零掉线排空每千万通年避损 `+$625万`）方案**：[中文](./enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.md) | [EN](./enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.en.md)
+796. **住宅与商业物业管理（`PropTech / Multifamily & HOA：Yardi Voyager / RealPage / Entrata / AppFolio / 万科物业 / 碧桂园服务 / 绿城服务` 级架构）凌晨爆管 `<20ms` 总水阀导航抢占、家电报修 `<400ms` 铭牌视觉带件上门与门禁零口头放行（`Zero-Voice-Gate-Unlock`）实时语音 AI 架构设计及选型指南：从“半夜爆管泡烂三层楼赔 $28,000 与师傅空跑抄型号白烧 $165”到“-95% 水损止血、93.6% 一次修好率与十万套公寓年省 $1,480 万”（通过 `<20ms` 爆管抢占配 `<100ms` 户型图总水阀位置语音导航在 90秒内止水砍掉 `-95.0%` 水损、60秒自排障免掉 `34.8%` 空跑配 `<400ms` 家电铭牌 `Vision OCR` 预锁备件将一次修好率提至 `93.6%`、以及门禁物理零直开权每十万套房源年增效 `+$1,480万`）方案**：[中文](./proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.md) | [EN](./proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.en.md)
