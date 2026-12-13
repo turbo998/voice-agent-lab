@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **801 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **802 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（801 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（802 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（778 篇）
+### 3.3 高价值企业行业解决方案蓝图（779 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -845,3 +845,4 @@
 799. **新能源家用光储充与虚拟电厂（`Solar, Home Battery, EV Charger & VPP：Tesla Powerwall / Enphase / SolarEdge / Sunrun / 阳光电源 / 华为数字能源 / 星星充电` 级架构）逆变器换 Wi-Fi 断网免 `$220` 派车自愈、`VPP` 尖峰卖电语音签约、台风 `Storm Watch` 备电底线锁与 `<20ms` 直流拉弧（`AFCI`）安全抢占实时语音 AI 架构设计及选型指南：从“换路由器以为光伏坏了白跑 $220 与台风夜电池被卖空断电”到“-78.4% 冤枉派车、+48.6% 调峰签约率与五十万套光储年创效 $1,820 万”（通过 `<400ms` 拍逆变器 `LED` 灯识别绿灯正常发电配 60秒蓝牙重连 Wi-Fi 砍掉 `-78.4%` `$220` 空跑、尖峰前语音算清 `$38` 收益将 `VPP` 参与率从 `8.4%` 拉升至 `48.6%`、以及 `<20ms` 气象预警 `>=30% SOC` 保底锁与 `AFCI` `<50ms` 远程 `<30V` 快速关断每五十万套年创效 `+$1,820万`）方案**：[中文](./renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.md) | [EN](./renewable-energy-solar-battery-ev-charger-vpp-afci-stormwatch-voice-concierge-selection-faq.en.md)
 800. **2026–2027 企业级实时语音与多模态 AI 架构师总蓝图（第 `#800` 篇里程碑大典）：16 大行业场景选型沙盘、端到端四层黄金参考架构（`Ingress / Duplex State / Neuro-Symbolic Guardrail / EvalOps FinOps`）与五大平台生态终极拍板宝典——从“单点玩具 Demo 上线即翻车与算力账单失控”到“<480ms 全双工拟人、0.00% 合规越权与集团级年创效 $2,450 万”（系统汇总 `L1` `WebRTC AEC + <75ms AASIST3 + 5s RAM PCI`、`L2` `<5ms Turn-Epoch` 写栅栏与双阶垫音、`L3` `0.984 Shared-CNV` 双轨与 `<10ms DMN/OPA` 法规锁及 `<400ms` 视觉微卡片、以及 `L4` 带噪 `CI + OTel` 6段瀑布与 `P65 PTU` 昼夜复用将全栈成本从 `$0.216` 压至 `$0.058/min` 集团年创效 `+$2,450万`）方案**：[中文](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.md) | [EN](./enterprise-voice-multimodal-ai-architect-master-blueprint-800-milestone-2026-selection-faq.en.md)
 801. **豪华邮轮与大型主题乐园度假区（`Cruise Lines & Theme Parks：Royal Caribbean / Carnival / MSC / Disney Parks / Universal Studios / 上海迪士尼 / 长隆` 级架构）公海船载边缘 GPU `<310ms` 零卫星流量语音（`Maritime Edge-First`）、岸上游与过山车暴雨动态改签（`Fidelio Cruise / Virtual Queue`）及落水/走失（`Code Oscar / Adam`）`<15ms` 舰桥抢占实时语音与数字人架构设计及选型指南：从“公海断网变哑巴、总服务台排队 90 分钟退岸上游与暴雨集体退票”到“91.4% 船上本地闭环、76.8% 退单挽回与船队/乐园年创效 $2,160 万”（通过船底机房 `4× L4` 边缘容器本地卸载 `91.4%` 语音请求砍掉 `-92.4%` 卫星带宽、`<50ms` `Fidelio` 晴雨动态重排将岸上游退单转化为船内牛排馆/大秀挽回 `76.8%` 消费、手环 `<10ms` 未成年禁酒锁、以及 `<15ms` `Code Oscar` 舰桥抢占每 20艘船/4座乐园年创效 `+$2,160万`）方案**：[中文](./cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.md) | [EN](./cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.en.md)
+802. **零售银行与信用卡智能客服中心、实时反欺诈声纹核身与盗刷争议处理（`Retail Banking & Card Fraud Concierge`）架构设计及四大技术栈选型对比：`Azure AI Speech + GPT-Realtime` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“盗刷锁卡排队 25 分钟、AI 克隆音骗过核身与跨平台音色割裂”到“<390ms 全双工响应、99.6% 深伪拦截与千万通电话年省 $1,560 万”（对比四大技术栈 6段时延与百万分钟 TCO，通过 `<75ms AASIST3` 防克隆活体、`<200ms` 秒级锁卡、振铃 `<50ms` 注入持卡人近期 25 笔账单商户热词、`<15ms` `0.984 Shared-CNV` 零变声切锁定 `SSML` 宣读 `Reg E` 争议条款、以及改地址 `FIDO2` 硬件锁每两千万张卡年创效 `+$1,560万`）方案**：[中文](./retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.md) | [EN](./retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.en.md)
