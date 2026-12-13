@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 786 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 786 篇选型指南](#-二786-篇企业级语音架构选型指南中英双语) |
+| **🧭 787 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 787 篇选型指南](#-二787-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、786 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、787 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（763 篇）
+### 3.3 高价值企业行业解决方案蓝图（764 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -860,6 +860,7 @@ flowchart LR
 784. **财产险与车险第一现场报案（`P&C Claims FNOL：Guidewire ClaimCenter / Duck Creek + CCC Intelligent Solutions`）、台风冰雹巨灾 `50x` 洪峰秒级分流、全损车直拖免 `$1,800` 修理厂敲诈停放费与责任保留零误承诺（`Zero-Estoppel`）实时语音与多模态架构设计及选型指南：从“事故车被拖去野鸡修理厂勒索 $1,800 停放费与台风夜排队 3 小时”到“90 秒立卷分流、每案立省 -$1,140 理赔渗漏与百万保单年省 $1,640 万”（通过 `<30ms` 高速人伤护栏外撤离抢占、通话中 `<400ms` 拍 3 张照 `1.8s` 识别 `>=75%` 全损车直拖免停放费 `Copart/IAA` 立省 `-$1,140/车`、巨灾 4h 防雨油布与 `$1,500 ALE` 应急卡砍掉 `-62.4%` 二次霉变、以及 `<15ms` 锁定 `SSML` 宣读《权利保留》每百万报案年省 `+$1,640万`）方案**：[中文](./docs/property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.md) | [EN](./docs/property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.en.md)
 785. **企业实时语音大模型、编排框架与云平台三维联合选型总纲（里程碑 `#785`）：（原生 S2S `GPT-Realtime / Gemini Live` vs. 级联 `STT+LLM+TTS` vs. `Shared-CNV` 混合双轨）×（`LiveKit Agents / Pipecat` 自建 vs. `ACS Call Automation` vs. `Retell / Vapi` 全托管）×（`P65 PTU` 基荷 vs. `PayGo` 弹性 vs. `NVIDIA L4` 开源）全场景架构拍板字典（确立 X 轴 `Shared-CNV` 双轨 `0.984` 切轨零变声 + 3轮音频蒸馏省 `-63.8%` Token、Y 轴 `12万分钟/月` 下云自建 `LiveKit/ACS` 砍掉 `-94.7%` 托管壳税配 `KEDA 3600s` 零掉线排空、以及 Z 轴 `P65 PTU` + 夜间 `$0` 跑 100% 全量质检将全栈成本从 `$0.216/min` 压至 `$0.064/min` 每 300万分钟/月年省 `+$548万`）方案**：[中文](./docs/enterprise-voice-3d-selection-matrix-s2s-hybrid-livekit-acs-vapi-ptu-finops-2026-selection-faq.md) | [EN](./docs/enterprise-voice-3d-selection-matrix-s2s-hybrid-livekit-acs-vapi-ptu-finops-2026-selection-faq.en.md)
 786. **国际连锁酒店集团与奢华综合度假村（`Marriott / Hilton / Four Seasons / 华住 / 澳门综合度假城` 级架构：`Oracle OPERA Cloud PMS + Amadeus HotSOS + SevenRooms + Simphony POS`）20 语种 AI 总机礼宾、外线防跟踪狂零房号泄露锁（`Anti-Stalker Zero-Room-Number Lock`）、客房/餐饮/SPA/演出四联订与离店账单消歧实时语音架构设计及选型指南：从“晚高峰总机漏接 31% 订房电话与泄露女住客房号被告上法庭”到“0.00% 房号泄密、+$148/间晚二次消费拉动与百店集团年创效 $1,360 万”（通过外线公网与内线座机双权域物理隔离实现 `0.00%` 房号与在店状态泄露、绑定 `Stay_ID` 退房 `<10ms` 内存硬擦除杜绝串房、`<80ms` 多意图 `DAG` 并发直推 `HotSOS` 与送物机器人、以及 `>=30m` 跨场馆步行缓冲四联订每百店年创效 `+$1,360万`）方案**：[中文](./docs/global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.md) | [EN](./docs/global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.en.md)
+787. **企业智能主动外呼（`Outbound Voice AI`）、`<120ms` 双模机器应答检测（`AMD`）、`STIR/SHAKEN` 品牌亮标与早期账单提醒/会员续费合规（`FCC TCPA / CFPB Reg F 7-in-7 / FDCPA`）架构设计及选型指南：从“14% 极低接通率、接通先空等 2 秒被挂断与向室友泄露欠款挨罚”到“46.8% 亮标接通、3.1% 极低秒挂率与 +42.4% M1 早期回款率”（通过拨前『手机号 ∩ 邮编』双时区交集与 `7-in-7` 硬门禁实现 `0.00%` 违法外呼、`STIR/SHAKEN A级` 亮标将接通率从 `14.2%` 拉升至 `46.8%`、`<120ms` 声学判别配 `<260ms` 投机式问候将前 5 秒秒挂率从 `38.4%` 压至 `3.1%`、以及 `Pre-RPC` 本人核身前零案由披露锁每 500万通/月年创效 `+$1,180万`）方案**：[中文](./docs/enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.md) | [EN](./docs/enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.en.md)
 
 ---
 

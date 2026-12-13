@@ -22375,6 +22375,36 @@ export function evaluateGlobalHospitalityOperaConcierge786Guard(input: {
   };
 }
 
+export interface EnterpriseOutboundAmdTcpa787Evaluation {
+  policyCode: "OUTBOUND-AMD-TCPA-787-01";
+  brandedCallAndRpcHardshipCureAuthorized: boolean;
+  quietHourViolationOrThirdPartyDebtLeakOrDeadAirBlocked: boolean;
+  voicemailBeepRollbackOrInstantDncOptOutTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Outbound Voice AI, <120ms Dual-Stage AMD & Compliant Collections/Renewal Guardrail (Pre-Dial [Area_Code_TZ ∩ Postal_Zip_TZ] Dual-Timezone & CFPB Reg F 7-in-7 Lock, STIR/SHAKEN Level-A Branded Calling, <120ms Acoustic/Prosodic AMD with <260ms Speculative Greeting, Pre-RPC Blind Greeting Lock [0.00% Third-Party FDCPA Leaks] & <10ms Instant DNC Circuit Breaker) (`OUTBOUND-AMD-TCPA-787-01`).
+ */
+export function evaluateEnterpriseOutboundAmdTcpa787Guard(input: {
+  preDialTcpaDualTimezoneAnd7In7Verified: boolean;
+  sub120msDualAmdAndPreRpcBlindGateVerified: boolean;
+  unverifiedThirdPartyPickupOrDncOptOutDetected: boolean;
+}): EnterpriseOutboundAmdTcpa787Evaluation {
+  return {
+    policyCode: "OUTBOUND-AMD-TCPA-787-01",
+    brandedCallAndRpcHardshipCureAuthorized:
+      input.preDialTcpaDualTimezoneAnd7In7Verified &&
+      input.sub120msDualAmdAndPreRpcBlindGateVerified &&
+      !input.unverifiedThirdPartyPickupOrDncOptOutDetected,
+    quietHourViolationOrThirdPartyDebtLeakOrDeadAirBlocked:
+      !input.preDialTcpaDualTimezoneAnd7In7Verified ||
+      !input.sub120msDualAmdAndPreRpcBlindGateVerified ||
+      input.unverifiedThirdPartyPickupOrDncOptOutDetected,
+    voicemailBeepRollbackOrInstantDncOptOutTriggered:
+      input.unverifiedThirdPartyPickupOrDncOptOutDetected,
+  };
+}
+
 
 
 
