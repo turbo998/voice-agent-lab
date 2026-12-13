@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 777 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 777 Guides](#-2-777-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 778 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 778 Guides](#-2-778-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 777 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 778 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (754 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (755 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -851,6 +851,7 @@ flowchart LR
 775. **2026 Enterprise Voice & Multimodal Capability Breakthrough Radar, 100% Post-Call Auto-QA & "Spoken-Promise vs. CRM-Ledger Reconciliation" Selection Guide (Milestone `#775`: Full-Duplex `S2S` + `48kHz AudioVAE` + `<50M Semantic EOU` + Client `60fps Viseme` Radar + Ch1 `Spoken_Promise_AST` vs. `Salesforce/SAP` Database Diff + `<15s` Idempotent Outbox Auto-Cure): Lifts QA Coverage from `2% → 100%` at `$0` Marginal Night-`PTU` Cost, Auto-Cures `99.7%` of Dropped Promises, Cuts Repeat Calls by `78.4%` & Saves `$6.95M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-daily-breakthrough-radar-post-call-qa-promise-reconciliation-2026-selection-faq.md)
 776. **Higher Education & University Enrollment (`Arizona State / UC System / NYU` Style: `Ellucian Banner / Workday Student / PeopleSoft Campus + Slate CRM`) "Summer Melt" `FAFSA` Rescue, `FERPA` Parent-Privacy Firewall & `12-Credit` Scholarship/`F-1` Visa Drop-Shield Selection Guide (`<25ms` `FERPA Proxy PIN` Lock & `988/CAPS` Preemptor + Pre-Drop `>=12-Credit` `Registrar ∩ Aid ∩ SEVIS` Simulation & Atomic 8-Week Course Swap + `50s` `FAFSA` Hold Unblocker): Cuts Freshman Summer Melt by `46.2%`, Guarantees `0.00%` `FERPA` Leaks & Generates `$9.86M/yr` Net Value per 40k Students**: [EN](./docs/higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.en.md) | [中文](./docs/higher-education-university-admissions-fafsa-ferpa-registrar-crisis-voice-concierge-selection-faq.md)
 777. **Automotive Smart Cockpit (`BMW / Mercedes-Benz MBUX / Li Auto / NIO NOMI` Style: `Qualcomm SA8295P / NVIDIA DRIVE Thor + QNX Hypervisor & CAN-FD / SOME/IP`) 4-Zone Seat-`RBAC` Isolation, `<85ms` On-Device NPU Tunnel-Offline Control & `ISO 26262 / NHTSA` Driver-Distraction Multimodal Voice Selection Guide (`<15ms` 6-Mic `TDOA` + `OCS` Seat-`RBAC` Lock + `<85ms` Edge-NPU `82.6%` Command Offload + `>15 km/h` `NHTSA` Zero-Long-Text Shield + `<20ms` Red-`DTC` `eCall` Preemptor): Guarantees `100%` Tunnel Availability, `0.00%` Rear-Seat Escalation & Saves `$14.2M/yr` per 1M Vehicles**: [EN](./docs/automotive-smart-cockpit-4zone-npu-canfd-iso26262-multimodal-voice-copilot-selection-faq.en.md) | [中文](./docs/automotive-smart-cockpit-4zone-npu-canfd-iso26262-multimodal-voice-copilot-selection-faq.md)
+778. **Enterprise Contact Center Upgrade (`Contact Center Copilot`: `Genesys Cloud CX / Amazon Connect / NICE CXone / Dynamics 365 Contact Center`) Tier-1 `74%` AI Deflection, `<150ms` Zero-Repeat Warm Handoff & Real-Time Agent Assist Whisper Selection Guide (`36B SIP UUI` + `<150ms Redis` `IDV_Verified` & Staged-Draft Screen-Pop + `<50ms` `EWT > 180s` Virtual Hold Callback + `<600ms` Dual-Channel Agent Assist Cards & `8s` Auto-`ACW`): Eliminates Repeat Questioning (`0.00%`), Cuts Human `AHT` by `39.4%` & Saves `$12.8M/yr` per 1,000 Seats**: [EN](./docs/contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.en.md) | [中文](./docs/contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.md)
 
 ---
 

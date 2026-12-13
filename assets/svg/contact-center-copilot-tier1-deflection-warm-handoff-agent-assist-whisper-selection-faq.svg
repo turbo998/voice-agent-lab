@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad778" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad778" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad778" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad778" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad778)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad778)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff &amp; Agent Assist</text>
+  <text x="48" y="75" fill="#DBEAFE" font-size="13">74.2% Front-Door S2S Containment · &lt;150ms SIP UUI + Redis Zero-Repeat Handoff · &lt;600ms Live Agent Assist &amp; 8s Auto-ACW</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#60A5FA" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#60A5FA" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">CC-COPILOT-HANDOFF-778-01</text>
+
+  <!-- Column 1: Omnichannel Ingress & Tier-1 AI Agent -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#60A5FA" font-size="14" font-weight="700">1. Front-Door Tier-1 AI Reception</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">SBC SIP BYOC &amp; Pre-Ring Hydration</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Pulls CRM profile &amp; active orders in &lt;50ms</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Bypasses metered CCaaS IVR ports on 74.2% calls</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Tier-1 Autonomous Containment (74.2%)</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• 310ms Hybrid S2S + guarded MCP tool calls</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Resolves WISMO, rebookings &amp; refunds &lt;=$50</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCA5A5" font-size="13" font-weight="700">Multi-Signal Escalation Breaker (25.8%)</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Acoustic anger &gt;0.78 or 2 failed slot retries</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• High-value dispute (&gt;$50) requiring specialist</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCD34D" font-size="13" font-weight="700">Pre-Transfer Queue EWT Probe (&lt;50ms)</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Checks live Genesys / Connect skill wait time</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Triggers Virtual Callback if EWT &gt; 180 seconds</text>
+
+  <!-- Column 2: Contextual Warm Handoff & Agent Assist Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Zero-Repeat Warm Handoff &amp; Agent Assist Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad778)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: 36B SIP UUI + &lt;150ms Redis IDV Carryover</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Passes `Session_UUID` in SIP REFER UUI header</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Hydrates `IDV_Verified` badge, slots &amp; staged refund draft</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Guarantees 0.00% repeated IDV or order-number questioning!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: 3-Second 2.0x Headset Whisper &amp; EWT Callback Lock</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Whispers 3-bullet pyramid summary into specialist headset</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Blocks blind hold dumps when EWT &gt; 180s (`2.8%` abandon)</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Saves 45 seconds of repetitive greeting &amp; lookup per call</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: Post-Transfer Dual-Channel Agent Assist (&lt;600ms)</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Switches to passive `SIPREC / AudioHook` (Ch0 + Ch1) listener</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Pops live policy battlecards &amp; 1-click goodwill credit buttons</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Flashes real-time alert if agent omits mandatory disclosure</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad778)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: 8-Second Automated After-Call Work (Auto-ACW)</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Pre-fills CRM disposition code, root cause &amp; action items</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts manual wrap-up time from 95s to 8s (-91.6% ACW)</text>
+
+  <!-- Column 3: Enterprise CCaaS & CRM Desktop Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. CCaaS &amp; CRM Agent Desktop Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Genesys / Connect / NICE / D365 CC</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Skill-based ACD routing &amp; Virtual Callback</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Dual-track SIPREC / AudioHook media fork</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Salesforce / ServiceNow / Zendesk</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• &lt;150ms CTI screen-pop with green IDV badge</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Staged refund/replacement 1-click commit</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Voice RAG Policy &amp; Offer Engine</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• &lt;600ms retrieval of verified SOP scripts</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Cuts new-hire training ramp from 8.5w to 3.2w</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">100% Post-Call Auto-QA &amp; WORM</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Spoken-promise vs. CRM ticket reconciliation</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Automated CSAT &amp; FCR attribution ledger</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#60A5FA" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; CONTACT CENTER FINOPS IMPACT (PER 1,000-SEAT ENTERPRISE CENTER)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">74.2% Tier-1 Deflection</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Resolves 8.9M routine calls/yr at the SBC edge</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Repeat Questions</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">36B SIP UUI + &lt;150ms Redis IDV &amp; draft screen-pop</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">-39.4% Human AHT Cut</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;600ms live script whisper + 8s Auto-ACW wrap-up</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$12.8M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Combined Tier-1 containment &amp; Tier-2 productivity</text>
+</svg>

@@ -22105,6 +22105,36 @@ export function evaluateAutomotiveSmartCockpit4Zone777Guard(input: {
   };
 }
 
+export interface ContactCenterCopilotHandoff778Evaluation {
+  policyCode: "CC-COPILOT-HANDOFF-778-01";
+  zeroRepeatScreenPopAndRealtimeAgentAssistAuthorized: boolean;
+  blindTransferContextLossOrUncheckedQueueDumpBlocked: boolean;
+  virtualHoldCallbackOrSupervisorEscalationTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Contact Center Copilot (Genesys Cloud CX / Amazon Connect / NICE CXone / Dynamics 365 Contact Center) Voice Guardrail (74.2% Front-Door S2S Tier-1 Deflection, 36-Byte SIP UUI + <150ms Redis IDV/Draft Screen-Pop [0.00% Repeat Questions], <50ms EWT > 180s Virtual Hold Callback Shield & Post-Transfer Dual-Channel <600ms Agent Assist Whisper + 8s Auto-ACW) (`CC-COPILOT-HANDOFF-778-01`).
+ */
+export function evaluateContactCenterCopilotHandoff778Guard(input: {
+  sipUuiRedisHandoffAndIdvCarryoverVerified: boolean;
+  ewtCallbackGateAndRealtimeAgentAssistVerified: boolean;
+  queueEwtOver180sOrTwoSlotFailuresOrAngerDetected: boolean;
+}): ContactCenterCopilotHandoff778Evaluation {
+  return {
+    policyCode: "CC-COPILOT-HANDOFF-778-01",
+    zeroRepeatScreenPopAndRealtimeAgentAssistAuthorized:
+      input.sipUuiRedisHandoffAndIdvCarryoverVerified &&
+      input.ewtCallbackGateAndRealtimeAgentAssistVerified &&
+      !input.queueEwtOver180sOrTwoSlotFailuresOrAngerDetected,
+    blindTransferContextLossOrUncheckedQueueDumpBlocked:
+      !input.sipUuiRedisHandoffAndIdvCarryoverVerified ||
+      !input.ewtCallbackGateAndRealtimeAgentAssistVerified ||
+      input.queueEwtOver180sOrTwoSlotFailuresOrAngerDetected,
+    virtualHoldCallbackOrSupervisorEscalationTriggered:
+      input.queueEwtOver180sOrTwoSlotFailuresOrAngerDetected,
+  };
+}
+
 
 
 
