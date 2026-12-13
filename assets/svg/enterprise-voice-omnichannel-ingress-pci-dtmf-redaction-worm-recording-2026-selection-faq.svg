@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad790" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad790" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad790" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad790" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad790)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad790)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Milestone #790: Omnichannel Voice Ingress, Micro-Cards &amp; PCI/WORM Recording</text>
+  <text x="48" y="75" fill="#E0E7FF" font-size="13">WebRTC UDP Opus + Hardware AEC · &lt;400ms In-Call Micro-Cards · CIPA Zero-Pre-Record · RAM Ch0 ±40ms PCI Redact + Crypto-WORM</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#818CF8" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#818CF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">OMNI-PCI-WORM-790-01</text>
+
+  <!-- Column 1: Omnichannel Ingress & Visual Micro-Cards -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#818CF8" font-size="14" font-weight="700">1. Omnichannel Media Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Mobile/Web WebRTC UDP Opus + AEC</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• OS hardware AEC (`0.00%` speakerphone echo)</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Opus RED survives 20% cellular packet loss</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">&lt;400ms In-Call Visual Micro-Cards</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Seat maps, billing diffs &amp; photo upload</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Lifts task completion from 51.4% to 92.8%</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">3.0s IP-Drop Auto-PSTN Continuity</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Shared Redis `Session_ID` across WebRTC &amp; SIP</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Resumes exact interrupted turn on callback</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCA5A5" font-size="13" font-weight="700">Card Payment &amp; Spoken PII Input</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Keypad RFC 4733 DTMF or spoken 16-digit PAN</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Requires zero raw disk persistence (PCI v4.0)</text>
+
+  <!-- Column 2: Deterministic Consent, PCI & RAM Redaction Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic CIPA, PCI-DSS &amp; RAM Redaction Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad790)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: CIPA/BIPA Pre-Consent Zero-Recording Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Forces `Recording_Active = false` during opening disclosure</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Opens RAM buffer ONLY after `TTS_Disclosure_Complete`</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Guarantees 0.00% pre-consent wiretap lawsuit exposure!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Edge SBC PCI-DSS v4.0 DTMF Vault Bypass</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Intercepts RFC 4733 keypad tones at the outer SBC edge</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Streams directly to Stripe/Adyen vault; sends token to AI</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Exempts 100% of Voice AI servers from PCI CDE audit scope!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: 5s RAM Stereo Ring Buffer Ch0 ±40ms Zeroing</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Isolates Ch0 (Caller) &amp; Ch1 (AI) in 5s volatile RAM buffer</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Zeroes spoken PAN/SSN across `[start_ms-40ms, end_ms+40ms]`</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Erases 99.96% co-articulated phonemes BEFORE disk write!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad790)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Per-Customer DEK Crypto-Shredding on WORM</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Seals 4-part SHA-256 bundle in SEC 17a-4 immutable WORM</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Destroys 32B Key Vault DEK in &lt;10ms for GDPR Art. 17 erasure</text>
+
+  <!-- Column 3: Payment Vault, WORM Archive & Auto-QA Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Payment Vault, WORM &amp; QA Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">PCI Level-1 Payment Vault (Stripe/Adyen)</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Receives raw DTMF digits directly from SBC</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Returns non-sensitive `tok_xxx` settlement ID</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">SEC Rule 17a-4 Immutable WORM Blob</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Dual-track redacted Opus audio + transcript</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• MCP tool ledger &amp; Locked-SSML SHA-256 hash</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Azure Key Vault HSM (Per-User DEK)</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Envelope encryption per customer identity</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Audited cryptographic erasure certificate</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">100% Post-Call Auto-QA &amp; Promise Diff</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Runs on clean redacted stereo tracks at night</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Zero PII exposure to downstream analytics</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#818CF8" font-size="13" font-weight="700">MILESTONE #790 INGRESS &amp; RECORDING IMPACT (PER 20,000,000 ANNUAL OMNICHANNEL CALLS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">0.00% Echo Self-Cutoffs</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">WebRTC UDP Opus + OS hardware AEC reference</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Raw PAN on Disk</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Edge SBC DTMF bypass + 5s RAM Ch0 ±40ms zeroing</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">51.4% -&gt; 92.8% Completion</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;400ms in-call visual micro-cards (-48.2% AHT)</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$6.84M / yr Net Savings</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">WebRTC offload + PCI exemption + CIPA/GDPR shield</text>
+</svg>

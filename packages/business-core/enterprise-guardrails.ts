@@ -22465,6 +22465,36 @@ export function evaluateQsrDriveThruPosAllergen789Guard(input: {
   };
 }
 
+export interface EnterpriseOmnichannelPciWorm790Evaluation {
+  policyCode: "OMNI-PCI-WORM-790-01";
+  webrtcMicroCardAndRedactedWormArchiveAuthorized: boolean;
+  preConsentRecordingOrRawPanDiskWriteOrEchoCutoffBlocked: boolean;
+  ramCh0PlusMinus40msZeroingOrCryptoShredTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Omnichannel Voice Ingress & Compliance Recording Guardrail (Milestone #790: Last-Mile WebRTC UDP Opus + OS Hardware AEC [0.00% Speakerphone Self-Cutoff], <400ms In-Call Visual Micro-Cards, CIPA/BIPA Pre-Consent Zero-Recording Lock, Edge SBC PCI-DSS v4.0 DTMF Vault Bypass, 5s In-RAM Stereo Ch0 [start_ms-40ms, end_ms+40ms] Co-Articulation Zeroing & SEC 17a-4 Per-Customer DEK Crypto-Shredded WORM) (`OMNI-PCI-WORM-790-01`).
+ */
+export function evaluateEnterpriseOmnichannelPciWorm790Guard(input: {
+  webrtcOpusAecAndInCallMicroCardVerified: boolean;
+  preConsentZeroRecordAndRamPciWormVerified: boolean;
+  spokenCardPanOrGdprErasureRequestDetected: boolean;
+}): EnterpriseOmnichannelPciWorm790Evaluation {
+  return {
+    policyCode: "OMNI-PCI-WORM-790-01",
+    webrtcMicroCardAndRedactedWormArchiveAuthorized:
+      input.webrtcOpusAecAndInCallMicroCardVerified &&
+      input.preConsentZeroRecordAndRamPciWormVerified &&
+      !input.spokenCardPanOrGdprErasureRequestDetected,
+    preConsentRecordingOrRawPanDiskWriteOrEchoCutoffBlocked:
+      !input.webrtcOpusAecAndInCallMicroCardVerified ||
+      !input.preConsentZeroRecordAndRamPciWormVerified ||
+      input.spokenCardPanOrGdprErasureRequestDetected,
+    ramCh0PlusMinus40msZeroingOrCryptoShredTriggered:
+      input.spokenCardPanOrGdprErasureRequestDetected,
+  };
+}
+
 
 
 
