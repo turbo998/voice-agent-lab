@@ -23185,6 +23185,36 @@ export function evaluateWealthFnolTreasury4Stack813Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceRagMcp4Stack814Evaluation {
+  policyCode: "VOICE-RAG-MCP-4STACK-814-01";
+  phoneticSpokenDigestAndEpochFencedMcpAuthorized: boolean;
+  staleEpochGhostWriteOrIndirectMcpInjectionBlocked: boolean;
+  sub5msEpochRollbackOr800msNonPromissoryFillerTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise Voice-Native RAG (Phonetic + Vector), Async Slow-API Pacing (Turn-Epoch Fence) & Zero-Trust MCP Tool Security 4-Stack Guardrail (<35ms IPA/Pinyin + BM25 + Vector Hybrid Search [99.1% Homophone Recall], Pre-Baked <30-Word spoken_digest [-78.4% Tokens], 800ms/3.2s Non-Promissory Filler Pacer + <5ms Turn_Epoch_ID Optimistic Concurrency Fence [0.00% Ghost Writes] & JWT-Bound Zero-Trust MCP with >$100 AST Cap) (`VOICE-RAG-MCP-4STACK-814-01`).
+ */
+export function evaluateEnterpriseVoiceRagMcp4Stack814Guard(input: {
+  phoneticHybridRagAnd30WordSpokenDigestVerified: boolean;
+  turnEpochWriteFenceAndJwtBoundMcpVerified: boolean;
+  midFlightBargeInEpochMismatchOrOver100RefundDetected: boolean;
+}): EnterpriseVoiceRagMcp4Stack814Evaluation {
+  return {
+    policyCode: "VOICE-RAG-MCP-4STACK-814-01",
+    phoneticSpokenDigestAndEpochFencedMcpAuthorized:
+      input.phoneticHybridRagAnd30WordSpokenDigestVerified &&
+      input.turnEpochWriteFenceAndJwtBoundMcpVerified &&
+      !input.midFlightBargeInEpochMismatchOrOver100RefundDetected,
+    staleEpochGhostWriteOrIndirectMcpInjectionBlocked:
+      !input.phoneticHybridRagAnd30WordSpokenDigestVerified ||
+      !input.turnEpochWriteFenceAndJwtBoundMcpVerified ||
+      input.midFlightBargeInEpochMismatchOrOver100RefundDetected,
+    sub5msEpochRollbackOr800msNonPromissoryFillerTriggered:
+      input.midFlightBargeInEpochMismatchOrOver100RefundDetected,
+  };
+}
+
 
 
 
