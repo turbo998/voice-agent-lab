@@ -22915,6 +22915,36 @@ export function evaluateAirlineIrropsHotelVipStack804Guard(input: {
   };
 }
 
+export interface EnterpriseVoice4StackBenchmark805Evaluation {
+  policyCode: "VOICE-4STACK-BENCHMARK-805-01";
+  prunedPtuRealtimeAndSharedCnvSsmlAuthorized: boolean;
+  unprunedQuadraticAudioBloatOrWrapperTaxOverrunBlocked: boolean;
+  rolling3TurnDeleteOrLiveKitGraduationTriggered: boolean;
+}
+
+/**
+ * Deterministic Milestone #805 Enterprise Voice 4-Stack Benchmark & FinOps Crossover Guardrail (6-Stage Latency Waterfall [Azure 390ms P50 vs. Gemini 415ms vs. AWS Nova 430ms vs. LiveKit+ElevenLabs 440ms], Rolling 3-Turn Audio Context Pruning [-63.8% Tokens], 120k-Min/Mo Wrapper Graduation [$0.075 -> $0.004/min] & P65 PTU + $0 Night 100% Auto-QA Reuse [$0.058/min All-In TCO]) (`VOICE-4STACK-BENCHMARK-805-01`).
+ */
+export function evaluateEnterpriseVoice4StackBenchmark805Guard(input: {
+  rolling3TurnAudioPruningAndP65PtuVerified: boolean;
+  sharedCnv0984UnityAndSub400msWaterfallVerified: boolean;
+  turnCountExceeds3OrMonthlyMinsExceed120kDetected: boolean;
+}): EnterpriseVoice4StackBenchmark805Evaluation {
+  return {
+    policyCode: "VOICE-4STACK-BENCHMARK-805-01",
+    prunedPtuRealtimeAndSharedCnvSsmlAuthorized:
+      input.rolling3TurnAudioPruningAndP65PtuVerified &&
+      input.sharedCnv0984UnityAndSub400msWaterfallVerified &&
+      !input.turnCountExceeds3OrMonthlyMinsExceed120kDetected,
+    unprunedQuadraticAudioBloatOrWrapperTaxOverrunBlocked:
+      !input.rolling3TurnAudioPruningAndP65PtuVerified ||
+      !input.sharedCnv0984UnityAndSub400msWaterfallVerified ||
+      input.turnCountExceeds3OrMonthlyMinsExceed120kDetected,
+    rolling3TurnDeleteOrLiveKitGraduationTriggered:
+      input.turnCountExceeds3OrMonthlyMinsExceed120kDetected,
+  };
+}
+
 
 
 

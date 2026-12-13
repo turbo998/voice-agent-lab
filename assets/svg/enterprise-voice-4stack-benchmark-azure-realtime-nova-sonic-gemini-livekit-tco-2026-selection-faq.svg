@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad805" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad805" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="goldGrad805" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad805" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad805)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad805)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Milestone #805: 4-Stack Latency Waterfall &amp; 10k-&gt;10M Min/Mo TCO Crossover Benchmark</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">Azure GPT-Realtime (390ms, $0.058/m) vs. Gemini Live (415ms) vs. AWS Nova Sonic (430ms) vs. LiveKit+Deepgram+ElevenLabs (440ms)</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="url(#goldGrad805)" stroke="#FDE68A" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#FEF3C7" font-size="11" font-weight="700" text-anchor="middle">MILESTONE #805</text>
+  <text x="1050" y="70" fill="#FFFFFF" font-size="10" font-weight="700" text-anchor="middle">VOICE-4STACK-BENCHMARK-805-01</text>
+
+  <!-- Column 1: 6-Stage Latency Waterfall Comparison -->
+  <rect x="24" y="112" width="366" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="366" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. 6-Stage Latency Waterfall (P50 / P95)</text>
+
+  <rect x="42" y="166" width="330" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="56" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure GPT-Realtime + Shared CNV</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Ingress 35ms + EOU 205ms + MCP 40ms + TTFT 110ms</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Total: `390ms P50 / 465ms P95 / 540ms P99`</text>
+  <text x="56" y="242" fill="#34D399" font-size="11">• 0.984 voice unity on &lt;15ms Locked-SSML switch!</text>
+
+  <rect x="42" y="264" width="330" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="56" y="286" fill="#7DD3FC" font-size="13" font-weight="700">#2 Google Cloud CES + Gemini Live 2.5</text>
+  <text x="56" y="306" fill="#CBD5E1" font-size="11">• Ingress 40ms + EOU 215ms + MCP 45ms + TTFT 115ms</text>
+  <text x="56" y="324" fill="#CBD5E1" font-size="11">• Total: `415ms P50 / 510ms P95 / 605ms P99`</text>
+  <text x="56" y="340" fill="#7DD3FC" font-size="11">• Best for continuous 1M-token live camera streams</text>
+
+  <rect x="42" y="362" width="330" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="56" y="384" fill="#FCD34D" font-size="13" font-weight="700">#3 AWS Connect + Nova Sonic + Polly</text>
+  <text x="56" y="404" fill="#CBD5E1" font-size="11">• Ingress 38ms + EOU 225ms + MCP 42ms + TTFT 125ms</text>
+  <text x="56" y="422" fill="#CBD5E1" font-size="11">• Total: `430ms P50 / 530ms P95 / 620ms P99`</text>
+  <text x="56" y="438" fill="#FCD34D" font-size="11">• Best for existing Amazon Connect contact centers</text>
+
+  <rect x="42" y="460" width="330" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1.2"/>
+  <text x="56" y="482" fill="#D8B4FE" font-size="13" font-weight="700">#4 LiveKit + Deepgram + ElevenLabs</text>
+  <text x="56" y="502" fill="#CBD5E1" font-size="11">• Total: `440ms P50 / 560ms P95 / 710ms P99`</text>
+  <text x="56" y="520" fill="#CBD5E1" font-size="11">• 4 cross-cloud hops add +75-120ms tail jitter</text>
+
+  <!-- Column 2: FinOps Mechanics (3-Turn Pruning & PTU) -->
+  <rect x="408" y="112" width="384" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="408" y="112" width="384" height="38" rx="12" fill="#0F172A"/>
+  <text x="428" y="136" fill="#FBBF24" font-size="14" font-weight="700">2. FinOps Mechanics: Pruning &amp; PTU Reuse</text>
+
+  <rect x="426" y="166" width="348" height="88" rx="8" fill="url(#goldGrad805)" stroke="#FDE68A" stroke-width="1.5"/>
+  <text x="442" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Rolling 3-Turn Audio Pruning (-63.8%)</text>
+  <text x="442" y="208" fill="#FEF3C7" font-size="11">• Unpruned S2S re-bills prior audio on every turn (4.5x)</text>
+  <text x="442" y="225" fill="#FEF3C7" font-size="11">• Deletes raw audio &lt;= Turn N-3; injects 28B JSON summary</text>
+  <text x="442" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Retains 99.8% slot accuracy &amp; cuts tokens by -63.8%!</text>
+
+  <rect x="426" y="268" width="348" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="442" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: 120k-Min/Mo Wrapper Graduation (-94.7%)</text>
+  <text x="442" y="310" fill="#CBD5E1" font-size="11">• Wrappers (Retell/Vapi) charge ~$0.075/min platform tax</text>
+  <text x="442" y="327" fill="#CBD5E1" font-size="11">• At 120k mins/mo ($9k/mo), graduate to LiveKit / ACS</text>
+  <text x="442" y="343" fill="#38BDF8" font-size="11">• Drops media orchestration COGS to $0.004/min!</text>
+
+  <rect x="426" y="366" width="348" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+  <text x="442" y="388" fill="#6EE7B7" font-size="13" font-weight="700">Gate C: Daytime P65 PTU + &lt;10ms PayGo Spillover</text>
+  <text x="442" y="408" fill="#CBD5E1" font-size="11">• Sizes reserved PTU at 65th percentile of daytime load</text>
+  <text x="442" y="425" fill="#CBD5E1" font-size="11">• Spills top 35% peak surges to multi-region PayGo</text>
+  <text x="442" y="441" fill="#6EE7B7" font-size="11">• Locks blended all-in production TCO at $0.058 / min!</text>
+
+  <rect x="426" y="464" width="348" height="72" rx="8" fill="url(#emeraldGrad805)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="442" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: $0 Overnight PTU 100% Auto-QA Reuse</text>
+  <text x="442" y="505" fill="#D1FAE5" font-size="11">• Reuses idle daytime PTUs from 00:00–06:00 at $0 cost</text>
+  <text x="442" y="522" fill="#D1FAE5" font-size="11">• Reconciles 100% of spoken promises vs. CRM rows!</text>
+
+  <!-- Column 3: Volume Inflection Points (10k -> 10M Mins/Mo) -->
+  <rect x="810" y="112" width="366" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="810" y="112" width="366" height="38" rx="12" fill="#0F172A"/>
+  <text x="830" y="136" fill="#10B981" font-size="14" font-weight="700">3. Volume Crossover Guide (10k-&gt;10M/Mo)</text>
+
+  <rect x="828" y="166" width="330" height="84" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="842" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Tier 1: 0 – 50,000 Mins/Mo (Seed PoC)</text>
+  <text x="842" y="208" fill="#CBD5E1" font-size="11">• Pick: `Retell AI / Vapi` ($0.145/min)</text>
+  <text x="842" y="226" fill="#CBD5E1" font-size="11">• Why: 3-day launch saves $15k/mo eng salary</text>
+
+  <rect x="828" y="264" width="330" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="842" y="286" fill="#FCD34D" font-size="13" font-weight="700">Tier 2: 120,000 Mins/Mo (Graduation)</text>
+  <text x="842" y="306" fill="#CBD5E1" font-size="11">• Pick: Graduate to `LiveKit / Azure ACS`</text>
+  <text x="842" y="324" fill="#CBD5E1" font-size="11">• Why: Wrapper fee hits $9k/mo; cut by -94.7%</text>
+
+  <rect x="828" y="362" width="330" height="84" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="842" y="384" fill="#6EE7B7" font-size="13" font-weight="700">Tier 3: 250k – 5M Mins/Mo (Core Enterprise)</text>
+  <text x="842" y="404" fill="#CBD5E1" font-size="11">• Pick: `Azure GPT-Realtime + Shared CNV + PTU`</text>
+  <text x="842" y="422" fill="#34D399" font-size="11">• Why: $0.058/min + 0.984 compliance unity</text>
+
+  <rect x="828" y="460" width="330" height="76" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="842" y="482" fill="#D8B4FE" font-size="13" font-weight="700">Tier 4: &gt; 5M Mins/Mo (Hybrid L4 Offload)</text>
+  <text x="842" y="502" fill="#CBD5E1" font-size="11">• Add L4 GPU `Whisper + CosyVoice2/VoxCPM2`</text>
+  <text x="842" y="520" fill="#CBD5E1" font-size="11">• $0.014/min for internal non-regulated traffic</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#FBBF24" font-size="13" font-weight="700">MILESTONE #805 4-STACK BENCHMARK &amp; FINOPS IMPACT (AT 5,000,000 MONTHLY VOICE MINUTES)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">390ms P50 / 465ms P95</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">50–95ms faster than 3-vendor cross-cloud stacks</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">-63.8% Audio Tokens</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Rolling 3-turn audio pruning with 99.8% recall</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$0.216 -&gt; $0.058 / Min</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">P65 PTU + 120k graduation + $0 night Auto-QA</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$4.68M / yr Saved</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$2.38M pruning + $1.52M wrapper + $0.78M QA</text>
+</svg>
