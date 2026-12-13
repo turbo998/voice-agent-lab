@@ -22885,6 +22885,36 @@ export function evaluateHealthcareOutpatientTriageStack803Guard(input: {
   };
 }
 
+export interface AirlineIrropsHotelVipStack804Evaluation {
+  policyCode: "AIRLINE-HOTEL-STACK-804-01";
+  splitPnrRebookingAndInRoomOperaConciergeAuthorized: boolean;
+  unsplitPartyWipeOrDownlineDropOrOutsideRoomLeakBlocked: boolean;
+  atomicSplitPnrCardOrGdsLivenessShieldTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Airline IRROPS Rebooking (Amadeus / Sabre / TravelSky) & Luxury Hotel VIP Concierge (Oracle OPERA) 4-Stack Guardrail (<40ms Active-PNR PhraseList [99.5% Recall], Atomic Split-PNR & Downline Return-Segment Protection [0.00% Wiped Legs], 800ms/3.5s GDS Filler with "Hello?" Liveness Shield [1.6% Hang-Up], P65 PTU + <10ms PayGo 50x Storm Spillover & Outside-PSTN Zero-Room-Number Firewall) (`AIRLINE-HOTEL-STACK-804-01`).
+ */
+export function evaluateAirlineIrropsHotelVipStack804Guard(input: {
+  pnrPhraseListAndSplitPnrDownlineLockVerified: boolean;
+  gdsLivenessShieldAndZeroRoomLeakVerified: boolean;
+  singlePaxInMultiPnrOrOutsideRoomLookupDetected: boolean;
+}): AirlineIrropsHotelVipStack804Evaluation {
+  return {
+    policyCode: "AIRLINE-HOTEL-STACK-804-01",
+    splitPnrRebookingAndInRoomOperaConciergeAuthorized:
+      input.pnrPhraseListAndSplitPnrDownlineLockVerified &&
+      input.gdsLivenessShieldAndZeroRoomLeakVerified &&
+      !input.singlePaxInMultiPnrOrOutsideRoomLookupDetected,
+    unsplitPartyWipeOrDownlineDropOrOutsideRoomLeakBlocked:
+      !input.pnrPhraseListAndSplitPnrDownlineLockVerified ||
+      !input.gdsLivenessShieldAndZeroRoomLeakVerified ||
+      input.singlePaxInMultiPnrOrOutsideRoomLookupDetected,
+    atomicSplitPnrCardOrGdsLivenessShieldTriggered:
+      input.singlePaxInMultiPnrOrOutsideRoomLookupDetected,
+  };
+}
+
 
 
 

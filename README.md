@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 803 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 803 篇选型指南](#-二803-篇企业级语音架构选型指南中英双语) |
+| **🧭 804 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 804 篇选型指南](#-二804-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、803 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、804 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（780 篇）
+### 3.3 高价值企业行业解决方案蓝图（781 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -877,6 +877,7 @@ flowchart LR
 801. **豪华邮轮与大型主题乐园度假区（`Cruise Lines & Theme Parks：Royal Caribbean / Carnival / MSC / Disney Parks / Universal Studios / 上海迪士尼 / 长隆` 级架构）公海船载边缘 GPU `<310ms` 零卫星流量语音（`Maritime Edge-First`）、岸上游与过山车暴雨动态改签（`Fidelio Cruise / Virtual Queue`）及落水/走失（`Code Oscar / Adam`）`<15ms` 舰桥抢占实时语音与数字人架构设计及选型指南：从“公海断网变哑巴、总服务台排队 90 分钟退岸上游与暴雨集体退票”到“91.4% 船上本地闭环、76.8% 退单挽回与船队/乐园年创效 $2,160 万”（通过船底机房 `4× L4` 边缘容器本地卸载 `91.4%` 语音请求砍掉 `-92.4%` 卫星带宽、`<50ms` `Fidelio` 晴雨动态重排将岸上游退单转化为船内牛排馆/大秀挽回 `76.8%` 消费、手环 `<10ms` 未成年禁酒锁、以及 `<15ms` `Code Oscar` 舰桥抢占每 20艘船/4座乐园年创效 `+$2,160万`）方案**：[中文](./docs/cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.md) | [EN](./docs/cruise-lines-theme-parks-maritime-edge-fidelio-shorex-magicband-voice-concierge-selection-faq.en.md)
 802. **零售银行与信用卡智能客服中心、实时反欺诈声纹核身与盗刷争议处理（`Retail Banking & Card Fraud Concierge`）架构设计及四大技术栈选型对比：`Azure AI Speech + GPT-Realtime` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“盗刷锁卡排队 25 分钟、AI 克隆音骗过核身与跨平台音色割裂”到“<390ms 全双工响应、99.6% 深伪拦截与千万通电话年省 $1,560 万”（对比四大技术栈 6段时延与百万分钟 TCO，通过 `<75ms AASIST3` 防克隆活体、`<200ms` 秒级锁卡、振铃 `<50ms` 注入持卡人近期 25 笔账单商户热词、`<15ms` `0.984 Shared-CNV` 零变声切锁定 `SSML` 宣读 `Reg E` 争议条款、以及改地址 `FIDO2` 硬件锁每两千万张卡年创效 `+$1,560万`）方案**：[中文](./docs/retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.md) | [EN](./docs/retail-banking-card-fraud-idv-azure-gpt-realtime-vs-nova-sonic-gemini-livekit-selection-faq.en.md)
 803. **三甲医院与大型医疗集团门诊智能预问诊、诊室环境病历（`Ambient Clinical Scribe`）与出院慢病随访（`Epic / Cerner FHIR R4`）架构设计及四大技术栈选型对比：`Azure AI Speech + GPT-Realtime` vs. `Google Gemini Live` vs. `AWS HealthScribe + Nova Sonic` vs. `Pipecat + Deepgram Medical + ElevenLabs`——从“挂错科室耽误心梗、医生低头敲字 4 分钟与心衰出院复发”到“-84.2% 误挂号、25秒签发 SOAP 病历与医疗集团年创效 $1,890 万”（对比四大医疗语音栈临床 `WER` 与 `DER`，通过诊前 `<25ms` 非典型心梗/卒中红旗抢占、医生声纹预注册三方分离 `1.9% DER` 配 `[start_ms, end_ms]` 原音锚定零脑补病历、以及出院随访心衰 `3天体重涨 >=2kg` 护士预警与零剂量篡改锁年创效 `+$1,890万`）方案**：[中文](./docs/healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.md) | [EN](./docs/healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.en.md)
+804. **国际航司大面积航延改签（`Airline IRROPS：Amadeus Altéa / Sabre / 中航信 TravelSky`）与奢华酒店 VIP 多语种礼宾（`Oracle OPERA Cloud PMS`）架构设计及四大技术栈选型对比：`Azure Voice Live (GPT-Realtime + Shared CNV)` vs. `Google Gemini Live 2.5` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`——从“台风航延排队 2 小时、听错 6位 PNR 误删全家回程票与跨国漫游变哑巴”到“90秒零排队改签、99.5% PNR 准确率与航旅集团年创效 $2,120 万”（对比四大技术栈 20语种混说与 `50x` 洪峰弹性，通过振铃 `<40ms` 注入活跃 `PNR`、多人订单原子级 `Split-PNR` 与回程航段绿标保护锁、`2.5s Amadeus` 算价 `"喂？"` 探活防误断护盾、以及酒店外线零房号泄露每五千万旅客航旅集团年创效 `+$2,120万`）方案**：[中文](./docs/airline-irrops-hotel-vip-concierge-azure-voice-live-vs-gemini-nova-livekit-selection-faq.md) | [EN](./docs/airline-irrops-hotel-vip-concierge-azure-voice-live-vs-gemini-nova-livekit-selection-faq.en.md)
 
 ---
 
