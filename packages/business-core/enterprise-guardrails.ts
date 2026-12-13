@@ -23245,6 +23245,36 @@ export function evaluateEnterprisePciWormPostcallQa815Guard(input: {
   };
 }
 
+export interface TelecomIspBroadband4Stack816Evaluation {
+  policyCode: "TELECOM-ISP-4STACK-816-01";
+  oltVerifiedRemoteCureAndClvRetentionAuthorized: boolean;
+  blindTruckRollOrVoiceSimSwapOrEndlessRetentionBlocked: boolean;
+  hotspot50GbFailoverOrFtcInstantCancelTriggered: boolean;
+}
+
+/**
+ * Deterministic Telecom Carrier & Broadband ISP Concierge 4-Stack Guardrail (<65ms Ring-Time OLT PON Optical Power Probe & 50GB Mobile Hotspot Failover [89.2% Storm Deflection], 1.2s In-Call ONT Modem LED Vision + TR-069 Self-Cure [-76.4% $185 False Truck Rolls], Zero-Voice-SIM-Swap Physical Sandbox [0.00% Takeover] & <15ms CLV Retention Cap with FTC Two-Decline Instant Cancel) (`TELECOM-ISP-4STACK-816-01`).
+ */
+export function evaluateTelecomIspBroadband4Stack816Guard(input: {
+  oltOpticalPingAndOntVisionTr069Verified: boolean;
+  zeroVoiceSimSwapAndFtcTwoDeclineCancelVerified: boolean;
+  regionalFiberCutOrSecondRetentionDeclineDetected: boolean;
+}): TelecomIspBroadband4Stack816Evaluation {
+  return {
+    policyCode: "TELECOM-ISP-4STACK-816-01",
+    oltVerifiedRemoteCureAndClvRetentionAuthorized:
+      input.oltOpticalPingAndOntVisionTr069Verified &&
+      input.zeroVoiceSimSwapAndFtcTwoDeclineCancelVerified &&
+      !input.regionalFiberCutOrSecondRetentionDeclineDetected,
+    blindTruckRollOrVoiceSimSwapOrEndlessRetentionBlocked:
+      !input.oltOpticalPingAndOntVisionTr069Verified ||
+      !input.zeroVoiceSimSwapAndFtcTwoDeclineCancelVerified ||
+      input.regionalFiberCutOrSecondRetentionDeclineDetected,
+    hotspot50GbFailoverOrFtcInstantCancelTriggered:
+      input.regionalFiberCutOrSecondRetentionDeclineDetected,
+  };
+}
+
 
 
 

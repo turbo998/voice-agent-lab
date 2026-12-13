@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **815 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **816 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（815 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（816 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（792 篇）
+### 3.3 高价值企业行业解决方案蓝图（793 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -859,3 +859,4 @@
 813. **银行财富管理智能双录（`R1–R5` 适当性）、车险一键报案定损（`Insurance FNOL：Guidewire / CCC`）与对公财资防深伪复核（`Maker-Checker`）架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `LiveKit + Deepgram + ElevenLabs`——从“双录漏读一字重录 20 分钟、全损车错拖 4S 店亏 $1,140 与深伪总裁骗汇”到“99.8% 双录一次通过率、1.8 秒全损分流与金融机构年创效 $1,840 万”（对比四大技术栈双录逐字率与多模态定损能力，通过 `<10ms` `C1–C5` 适当性前置锁、`0.984 Shared-CNV` 同音色打断答疑配句首首字断点续录实现 `99.8%` 一次通过、`<15ms` 反弃权零承诺锁配 `1.8s` 3图全损平板拖车直拖拍卖场、以及对公财资 `Zero-Voice-Wire` 双人 `FIDO2` 联署年创效 `+$1,840万`）方案**：[中文](./wealth-dual-recording-insurance-fnol-treasury-azure-vs-nova-sonic-gemini-livekit-selection-faq.md) | [EN](./wealth-dual-recording-insurance-fnol-treasury-azure-vs-nova-sonic-gemini-livekit-selection-faq.en.md)
 814. **企业实时语音知识库检索（`Voice-Native RAG`：同音字纠偏）、慢速 API 零冷场编排（`Turn-Epoch Fence`）与 `MCP` 工具零信任安全边界架构设计及四大技术栈选型对比：`Azure Voice Live + AI Search` vs. `AWS Nova Sonic + Bedrock KB` vs. `Google Gemini Live + Vertex` vs. `LiveKit / Pipecat`——从“同音错字搜不出文档、查慢接口沉默 4 秒被挂断与语音注入骗退 $5,000”到“99.1% 语音召回、0.00% 幽灵写库与千万通对话年省 $860 万”（对比四大语音中台技术栈同音检索与异步工具控制，通过 `<35ms` 音素+向量混合检索配预烘焙 `<30词` 口语微胶囊、`800ms/3.2s` 双阶垫音配 `<5ms Turn_Epoch_ID` 乐观并发写栅栏消除打断后幽灵写库、以及网关 `JWT` 强注入与 `>$100 AST` 熔断每千万通年省 `+$860万`）方案**：[中文](./enterprise-voice-rag-async-tool-mcp-security-azure-vs-nova-gemini-livekit-selection-faq.md) | [EN](./enterprise-voice-rag-async-tool-mcp-security-azure-vs-nova-gemini-livekit-selection-faq.en.md)
 815. **2026 企业级实时双轨合规录音脱敏（`PCI-DSS v4.0 / WORM`）与话后全量承诺对账质检（`Post-Call Promise vs. CRM Reconciler`）架构设计及四大技术栈选型总纲（里程碑 `#815`）：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`——从“报卡号落盘被罚百万、答应退费却忘建单与 1% 人工抽检漏网”到“0.00% 明文卡号落盘、30 秒自动补单与两千万通年省 $1,160 万”（对比四大合规录音与话后质检栈，通过落盘前 `5秒` 锁定内存环形缓冲配 `±40ms` 协同发音归零实现 `0.00%` 明文卡号落盘、单客户 `DEK` 密钥销毁调和 `7年 WORM` 与 `GDPR` 删除权、`<30s` 口头承诺与 `CRM` 落库差集自动补单、以及白天 `P65 PTU` 夜间 `$0` 全量质检每两千万通年省 `+$1,160万`）方案**：[中文](./enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.md) | [EN](./enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.en.md)
+816. **电信运营商与宽带 ISP 智能客服（`OLT` 光功率预判、光猫视觉自愈 `TR-069` 与防 `SIM-Swap` 盗号）架构设计及四大技术栈选型对比：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`——从“挖断光缆打爆万户热线、冤枉派单上门亏 $185 与社工骗补 eSIM 盗号”到“89.2% 断网风暴秒级分流、-76.4% 空跑率与千万用户年省 $1,920 万”（对比四大电信语音技术栈万级脉冲并发与多模态排障，通过振铃 `<65ms` 局端 `OLT` 光功率预判配 `50GB` 应急热点秒级拦截 `89.2%` 断网洪峰、`1.2s` 拍光猫指示灯联调 `TR-069` 砍掉 `-76.4%` `$185` 冤枉上门、以及 `Zero-Voice-SIM-Swap` 物理硬锁与 `FTC` 2次拒绝即退订每千万用户年省 `+$1,920万`）方案**：[中文](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.md) | [EN](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.en.md)
