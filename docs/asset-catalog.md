@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **805 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **806 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（805 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（806 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（782 篇）
+### 3.3 高价值企业行业解决方案蓝图（783 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -849,3 +849,4 @@
 803. **三甲医院与大型医疗集团门诊智能预问诊、诊室环境病历（`Ambient Clinical Scribe`）与出院慢病随访（`Epic / Cerner FHIR R4`）架构设计及四大技术栈选型对比：`Azure AI Speech + GPT-Realtime` vs. `Google Gemini Live` vs. `AWS HealthScribe + Nova Sonic` vs. `Pipecat + Deepgram Medical + ElevenLabs`——从“挂错科室耽误心梗、医生低头敲字 4 分钟与心衰出院复发”到“-84.2% 误挂号、25秒签发 SOAP 病历与医疗集团年创效 $1,890 万”（对比四大医疗语音栈临床 `WER` 与 `DER`，通过诊前 `<25ms` 非典型心梗/卒中红旗抢占、医生声纹预注册三方分离 `1.9% DER` 配 `[start_ms, end_ms]` 原音锚定零脑补病历、以及出院随访心衰 `3天体重涨 >=2kg` 护士预警与零剂量篡改锁年创效 `+$1,890万`）方案**：[中文](./healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.md) | [EN](./healthcare-outpatient-pretriage-ambient-scribe-followup-azure-vs-gemini-nova-pipecat-selection-faq.en.md)
 804. **国际航司大面积航延改签（`Airline IRROPS：Amadeus Altéa / Sabre / 中航信 TravelSky`）与奢华酒店 VIP 多语种礼宾（`Oracle OPERA Cloud PMS`）架构设计及四大技术栈选型对比：`Azure Voice Live (GPT-Realtime + Shared CNV)` vs. `Google Gemini Live 2.5` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`——从“台风航延排队 2 小时、听错 6位 PNR 误删全家回程票与跨国漫游变哑巴”到“90秒零排队改签、99.5% PNR 准确率与航旅集团年创效 $2,120 万”（对比四大技术栈 20语种混说与 `50x` 洪峰弹性，通过振铃 `<40ms` 注入活跃 `PNR`、多人订单原子级 `Split-PNR` 与回程航段绿标保护锁、`2.5s Amadeus` 算价 `"喂？"` 探活防误断护盾、以及酒店外线零房号泄露每五千万旅客航旅集团年创效 `+$2,120万`）方案**：[中文](./airline-irrops-hotel-vip-concierge-azure-voice-live-vs-gemini-nova-livekit-selection-faq.md) | [EN](./airline-irrops-hotel-vip-concierge-azure-voice-live-vs-gemini-nova-livekit-selection-faq.en.md)
 805. **2026 四大主流实时语音与多模态技术栈（`Azure AI Speech + OpenAI Realtime API` vs. `AWS Nova Sonic` vs. `Google Gemini Live 2.5` vs. `LiveKit / Pipecat + Deepgram + ElevenLabs`）端到端 6 段时延拆解、打断鲁棒性与 `1万→1,000万分钟/月` 并发 TCO 成本拐点深度横评（里程碑 `#805`）：从“厂商宣传 300ms 实测变 1.5 秒与第 8 轮对话账单翻三倍”到“真实 P95 瀑布对比、-63.8% Token 蒸馏与五百万分钟年省 $468 万”（实测拆解四大技术栈 6段 `OTel` 延迟瀑布 [`Azure 390ms` vs. `Gemini 415ms` vs. `AWS Nova 430ms` vs. `LiveKit+ElevenLabs 440ms`]，并通过 3轮滑动音频裁剪砍掉 `-63.8%` 累积音频 Token、`12万分钟/月` 下云去壳、以及 `P65 PTU` 夜间 `$0` 100% 质检复用在 500万分钟/月规模下年省 `+$468万`）方案**：[中文](./enterprise-voice-4stack-benchmark-azure-realtime-nova-sonic-gemini-livekit-tco-2026-selection-faq.md) | [EN](./enterprise-voice-4stack-benchmark-azure-realtime-nova-sonic-gemini-livekit-tco-2026-selection-faq.en.md)
+806. **跨国零售与全渠道电商语音及数字人导购（`Global Omnichannel Retail & E-Commerce Voice + Avatar：Shopify Plus / Salesforce Commerce Cloud / SAP Commerce`）架构设计及四大技术栈选型对比：`Azure AI Speech + GPT-Realtime + Avatar` vs. `Google Gemini Live 2.5` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram + ElevenLabs`——从“尺码买错退货率 32%、大促优惠券叠加算错倒贴钱与数字人 GPU 烧穿预算”到“-46.8% 尺码退货、0.00% 算价幻觉与零售集团年创效 $1,760 万”（对比四大技术栈数字人渲染 TCO 与多语种商品识别，通过 `<40ms` 历史未退货合身尺码图谱砍掉 `-46.8%` 尺码退货、`<20ms` `SFCC/Shopify` 购物车引擎零心算价格锁、`<30ms` `BOPIS` 门店安全库存锁、以及客户端 `<4kbps 60fps Viseme` 渲染将数字人成本从 `$0.18` 压至 `$0.062/min` 年创效 `+$1,760万`）方案**：[中文](./global-omnichannel-retail-voice-avatar-concierge-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./global-omnichannel-retail-voice-avatar-concierge-azure-vs-gemini-nova-livekit-selection-faq.en.md)

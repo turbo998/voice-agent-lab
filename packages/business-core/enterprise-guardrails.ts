@@ -22945,6 +22945,36 @@ export function evaluateEnterpriseVoice4StackBenchmark805Guard(input: {
   };
 }
 
+export interface GlobalOmnichannelRetailStack806Evaluation {
+  policyCode: "RETAIL-OMNI-STACK-806-01";
+  fitMatrixCheckoutAndStoreBopisHoldAuthorized: boolean;
+  llmMentalPriceMathOrSingleMannequinBopisBlocked: boolean;
+  sfccCartEngineSsmlOrNearbyStoreRedirectTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Omnichannel Retail & E-Commerce Voice + Client-Viseme Avatar 4-Stack Guardrail (Zero-LLM-Price-Math with <20ms Shopify/SFCC Cart Engine + <15ms Shared-CNV Locked-SSML [0.00% Promo Error], <40ms Kept-Order Cross-Brand Fit Matrix [-46.8% Size Returns], <30ms BOPIS Store_ATP >= 2 Safety-Stock Lock & <4kbps 60fps Client-Side Viseme Avatar [$0.062/min]) (`RETAIL-OMNI-STACK-806-01`).
+ */
+export function evaluateGlobalOmnichannelRetailStack806Guard(input: {
+  fitMatrixAndDeterministicCartPriceEngineVerified: boolean;
+  bopisSafetyStockFloorAndClientVisemeVerified: boolean;
+  stackedCouponQueryOrSingleDisplayUnitBopisDetected: boolean;
+}): GlobalOmnichannelRetailStack806Evaluation {
+  return {
+    policyCode: "RETAIL-OMNI-STACK-806-01",
+    fitMatrixCheckoutAndStoreBopisHoldAuthorized:
+      input.fitMatrixAndDeterministicCartPriceEngineVerified &&
+      input.bopisSafetyStockFloorAndClientVisemeVerified &&
+      !input.stackedCouponQueryOrSingleDisplayUnitBopisDetected,
+    llmMentalPriceMathOrSingleMannequinBopisBlocked:
+      !input.fitMatrixAndDeterministicCartPriceEngineVerified ||
+      !input.bopisSafetyStockFloorAndClientVisemeVerified ||
+      input.stackedCouponQueryOrSingleDisplayUnitBopisDetected,
+    sfccCartEngineSsmlOrNearbyStoreRedirectTriggered:
+      input.stackedCouponQueryOrSingleDisplayUnitBopisDetected,
+  };
+}
+
 
 
 

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad806" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad806" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad806" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad806" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad806)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad806)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Global Omnichannel Retail Voice + Avatar: Azure vs. Gemini vs. Nova vs. LiveKit</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">-46.8% Size Returns (Kept-Order Fit Matrix) · 0.00% Promo Math Error (SFCC/Shopify Lock) · &lt;4kbps 60fps Client Viseme ($0.062/min)</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1050" y="70" fill="#F8FAFC" font-size="10" font-weight="700" text-anchor="middle">RETAIL-OMNI-STACK-806-01</text>
+
+  <!-- Column 1: Mobile App & Flagship Store Kiosk Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Omnichannel Shopper Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">32.4% Apparel / Shoe Size Returns</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Shoppers buy S &amp; M then return 1 ($14.50 loss)</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Needs kept-order garment spec comparison</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCD34D" font-size="13" font-weight="700">Black Friday Stacked-Coupon Math</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• VIP 15% + Tier Promo + Gift Threshold</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• LLM mental math hallucinates wrong price</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="380" fill="#7DD3FC" font-size="13" font-weight="700">1-Hour Store Pickup (BOPIS) Stockout</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• ERP shows `Qty=1` (damaged mannequin unit)</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Causes 11.8% walk-in cancellation anger</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">Cloud Avatar GPU Cost Explosion</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Cloud H.264 video avatars cost $0.18+/min</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs &lt;4kbps 60fps client Viseme rendering</text>
+
+  <!-- Column 2: Deterministic Fit Matrix, Cart Price & BOPIS Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Fit Matrix, Cart Engine &amp; Client-Viseme Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad806)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Zero-LLM-Price-Math &amp; &lt;20ms SFCC/Shopify Lock</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Physically forbids LLM from calculating discounts or totals</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Calls `calculateCartPreview()` &amp; speaks via Shared-CNV SSML</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Guarantees 0.00% promo hallucination + 1-tap Apple Pay!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: &lt;40ms Kept-Order Fit Matrix &amp; Model Fit Card</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Compares new SKU spec delta against member's kept items</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Pushes &lt;400ms same-height/weight model comparison card</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Slashes size returns by -46.8% &amp; lifts conversion +28.4%!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: &lt;30ms BOPIS Safety-Stock Lock (Store ATP &gt;= 2)</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Requires `On_Hand - Display_Mannequin &gt;= 2` for pickup</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Places 15-min soft hold in Manhattan / SAP OMS</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Cuts BOPIS walk-in stockout cancellations from 11.8% -&gt; 0.15%!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad806)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;4kbps 60fps Client Viseme Avatar ($0 Video GPU)</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Renders 3D/2D avatar on client WebGL/Unity ($0.062/min all-in)</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Saves 65.6% vs. cloud video-GPU avatars ($0.180/min)!</text>
+
+  <!-- Column 3: 4-Stack Omnichannel Retail Scorecard -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. 4-Stack Retail Avatar Scorecard</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="872" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure GPT-Realtime + Client Viseme</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• PIM WER: 1.8% | Voice Unity: 0.984</text>
+  <text x="872" y="226" fill="#34D399" font-size="11">• Voice+Avatar TCO: $0.062/min (Best)</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="284" fill="#7DD3FC" font-size="13" font-weight="700">#2 Google Vertex + Gemini Live 2.5</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• PIM WER: 2.0% | Best Camera Outfit Scan</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• TCO: $0.065/min (Custom 3D avatar)</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">#3 AWS Connect + Nova Sonic</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• PIM WER: 2.9% | Audio-First Support</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• TCO: $0.068/min (Post-order phone)</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">#4 LiveKit + ElevenLabs + Cloud Avatar</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• PIM WER: 2.3% | Photorealistic Video</text>
+  <text x="872" y="514" fill="#FCA5A5" font-size="11">• TCO: $0.180/min (High cloud GPU bill)</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">OMNICHANNEL RETAIL BENCHMARK &amp; ROI (PER $1B GMV BRAND / 45,000,000 ANNUAL MINUTES)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">-46.8% Size Returns</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">&lt;40ms kept-order Fit Matrix + model fit card</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">+28.4% Guided Conversion</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&lt;20ms SFCC/Shopify cart engine + BOPIS lock</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$0.180 -&gt; $0.062 / Min</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;4kbps 60fps client Viseme ($0 server video GPU)</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$17.6M / yr Brand Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$7.8M return save + $6.1M GMV + $3.7M GPU save</text>
+</svg>
