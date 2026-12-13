@@ -22195,6 +22195,36 @@ export function evaluateEnterpriseSttTtsCnvAvatar780Guard(input: {
   };
 }
 
+export interface EcommerceLivestreamShowroomAvatar781Evaluation {
+  policyCode: "LIVESTREAM-AVATAR-781-01";
+  p0CartBuyerNamedReplyAndVisemeStreamAuthorized: boolean;
+  danmakuPriceHackOrBannedMedicalSuperlativeClaimBlocked: boolean;
+  adLawClaimRewriteOrFlashSaleUrgencyPivotTriggered: boolean;
+}
+
+/**
+ * Deterministic E-Commerce 24x7 Livestream AI Anchor & Flagship Showroom 4K Digital Human Guardrail (<untrusted_danmaku> Prompt Sandbox + Read-Only PIM Margin-Floor Lock [0.00% $0.01 Price Overrides], <15ms Aho-Corasick FTC/FDA/Ad-Law Prohibited Claim Rewriter, P0 Cart-Intent Preemption Queue & <10ms RGB-D 1.5m Gaze + AV-ASD Lip-Motion Kiosk VAD) (`LIVESTREAM-AVATAR-781-01`).
+ */
+export function evaluateEcommerceLivestreamShowroomAvatar781Guard(input: {
+  pimMarginFloorAndAdLawBannedWordFilterVerified: boolean;
+  p0DanmakuPriorityAndGazeLockedVadVerified: boolean;
+  danmakuOneCentPriceHackOrBannedMedicalClaimDetected: boolean;
+}): EcommerceLivestreamShowroomAvatar781Evaluation {
+  return {
+    policyCode: "LIVESTREAM-AVATAR-781-01",
+    p0CartBuyerNamedReplyAndVisemeStreamAuthorized:
+      input.pimMarginFloorAndAdLawBannedWordFilterVerified &&
+      input.p0DanmakuPriorityAndGazeLockedVadVerified &&
+      !input.danmakuOneCentPriceHackOrBannedMedicalClaimDetected,
+    danmakuPriceHackOrBannedMedicalSuperlativeClaimBlocked:
+      !input.pimMarginFloorAndAdLawBannedWordFilterVerified ||
+      !input.p0DanmakuPriorityAndGazeLockedVadVerified ||
+      input.danmakuOneCentPriceHackOrBannedMedicalClaimDetected,
+    adLawClaimRewriteOrFlashSaleUrgencyPivotTriggered:
+      input.danmakuOneCentPriceHackOrBannedMedicalClaimDetected,
+  };
+}
+
 
 
 

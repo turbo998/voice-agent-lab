@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 780 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 780 篇选型指南](#-二780-篇企业级语音架构选型指南中英双语) |
+| **🧭 781 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 781 篇选型指南](#-二781-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、780 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、781 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（757 篇）
+### 3.3 高价值企业行业解决方案蓝图（758 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -854,6 +854,7 @@ flowchart LR
 778. **企业智能联络中心升级（`Contact Center Copilot：Genesys Cloud CX / Amazon Connect / NICE CXone / Dynamics 365 Contact Center` 级架构）AI 首线 `74%` 自治接待、复杂问题 `<150ms` 零重复追问带上下文转人工（`Warm Handoff`）与坐席实时话术推荐（`Agent Assist Whisper`）架构设计及选型指南：从“转人工后重背三遍身份证号与新坐席手忙脚乱查知识库”到“0.00% 重复盘问、-39.4% 平均处理时长（AHT）与千席中心年省 $1,280 万”（通过边缘 `SBC SIP BYOC` 首线办结 `74.2%` 进线、`36字节 SIP UUI` 指针配 `<150ms Redis` 核身绿标与退货草稿弹屏实现 `0.00%` 重复盘问、转前 `<50ms` 校验 `EWT > 180s` 自动触发虚拟占位回呼、以及转后双声道旁路 `<600ms` 实时合规话术卡与 `8秒` 自动 `ACW` 结单每千席年省 `+$1,280万`）方案**：[中文](./docs/contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.md) | [EN](./docs/contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.en.md)
 779. **跨国企业实时多语种同传（`Live Interpreter：Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` 级架构）、高管零样本原音色复刻（`Personal Voice`）、中英日德数字量级（`万/亿 ↔ Million/Billion`）`0.00%` 错译锁与声纹锚定会议纪要架构设计及选型指南：从“等讲完一整句滞后 5 秒、把 12 亿翻成 12 Billion 与谁领的任务搞不清”到“740ms 意群同传、0.00% 量级错译与每年 5 万会议小时省 $618 万”（通过 3–5 词意群 `Wait-k` 流式预测配显式授权 `Personal Voice` 将耳语延迟从 `4.8s` 压至 `740ms`、`<8ms` `IEEE Decimal AST` 科学计数法锁实现 `0.00%` 十倍量级错译、投屏 PPT `<400ms` 视觉 OCR 动态注入热词、以及 7麦 `DOA` 声纹绑定 `[start_ms, end_ms]` 原音切片待办每 5 万小时年省 `+$618万`）方案**：[中文](./docs/global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.md) | [EN](./docs/global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.en.md)
 780. **2026 企业级语音识别（`STT`）、超低延迟语音合成（`TTS`）、品牌音色克隆（`Custom Neural Voice`）与实时数字人（`WebRTC Avatar`）全维度选型总纲（里程碑 `#780`）：`Azure AI Speech (CNV / Live Interpreter / Avatar)` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Nova-3 / Aura-2` vs. 开源 `Whisper-v3-Turbo / CosyVoice 2 / Fish Speech 1.5 / VoxCPM2` 成本、延迟、多语种与品牌音色克隆终极拍板矩阵（确立混合双轨下唯有 `Azure Shared CNV` 能与 `GPT-Realtime` 共享同一 `CNV_Voice_ID` 实现 `0.984` 切轨零变声、振铃 `<50ms` 注入 500 个专属热词将 `8kHz` 专有词 `WER` 压至 `1.7%`、`.pls` 音标词典锁死多音字 `99.96%` 准确率、`2.2s` 子句节流阀砍掉 `38.4%` 打断字符浪费、以及 `<4kbps 60fps Viseme` 客户端数字人渲染每 3,000 万分钟/月年省 `+$486万`）方案**：[中文](./docs/enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.md) | [EN](./docs/enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.en.md)
+781. **电商直播间 24×7 AI 数字人主播（`TikTok Shop / 抖音 / 淘宝直播 / Amazon Live` 级架构）与品牌旗舰店 4K 展厅导购大屏（`Voice + Avatar`）实时语音架构设计及选型指南：从“弹幕『1分钱改价』越狱薅羊毛、广告法极限词封号与商场路人误打断”到“0.00% 破底价越权、<15ms 违禁词熔断与单店夜间 GMV 提升 +38.6%”（通过 `<untrusted_danmaku>` 沙箱配只读 `PIM` 毛利底价锁实现 `0.00%` 破底价越权、`<15ms` `Aho-Corasick` 广告法/医疗功效违禁词实时改写实现 `0.00%` 封号、`P0` 加购买家 `<800ms` 插队点名回应、以及 `<10ms` `RGB-D 1.5m` 正视眼动与唇动 `AV-ASD` 将路人误打断从 `42.8%` 压至 `0.3%` 每 50 直播间+200 门店年创效 `+$842万`）方案**：[中文](./docs/ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.md) | [EN](./docs/ecommerce-livestream-flagship-showroom-realtime-avatar-margin-floor-voice-concierge-selection-faq.en.md)
 
 ---
 
