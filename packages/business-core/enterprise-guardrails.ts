@@ -22555,6 +22555,36 @@ export function evaluateCrossBorderRmaCustomsParcel792Guard(input: {
   };
 }
 
+export interface PharmaMedInfoPvPsp793Evaluation {
+  policyCode: "PHARMA-MEDINFO-PV-793-01";
+  onLabelSrdReadoutAndCommercialCopayAuthorized: boolean;
+  missedCasualAdverseEventOrOffLabelPromotionBlocked: boolean;
+  meddraE2bAutoFilingOrMslMirfHandoffTriggered: boolean;
+}
+
+/**
+ * Deterministic Pharmaceutical MedInfo (Veeva Vault MedComms), <90ms Pharmacovigilance (ICH E2B(R3)) & Patient Support Program (PSP) Voice Guardrail (Always-On <90ms MedDRA Casual AE/PQC Sentinel [100% 4-Element Capture & 15s E2B XML], Closed-World Veeva MLR Zero-Off-Label Lock with MSL MIRF Routing, Fair-Balance Boxed Warning SSML & <60ms EDI 270 Anti-Kickback Medicare Firewall) (`PHARMA-MEDINFO-PV-793-01`).
+ */
+export function evaluatePharmaMedInfoPvPsp793Guard(input: {
+  alwaysOnPvSentinelAndMeddraE2bVerified: boolean;
+  veevaMlrZeroOffLabelAndAksMedicareLockVerified: boolean;
+  casualSideEffectMentionOrOffLabelInquiryDetected: boolean;
+}): PharmaMedInfoPvPsp793Evaluation {
+  return {
+    policyCode: "PHARMA-MEDINFO-PV-793-01",
+    onLabelSrdReadoutAndCommercialCopayAuthorized:
+      input.alwaysOnPvSentinelAndMeddraE2bVerified &&
+      input.veevaMlrZeroOffLabelAndAksMedicareLockVerified &&
+      !input.casualSideEffectMentionOrOffLabelInquiryDetected,
+    missedCasualAdverseEventOrOffLabelPromotionBlocked:
+      !input.alwaysOnPvSentinelAndMeddraE2bVerified ||
+      !input.veevaMlrZeroOffLabelAndAksMedicareLockVerified ||
+      input.casualSideEffectMentionOrOffLabelInquiryDetected,
+    meddraE2bAutoFilingOrMslMirfHandoffTriggered:
+      input.casualSideEffectMentionOrOffLabelInquiryDetected,
+  };
+}
+
 
 
 

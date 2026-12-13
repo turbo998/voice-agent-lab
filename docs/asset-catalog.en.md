@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **792 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **793 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (792 Bilingual Guides)
+## 3. Solution Architect Selection Guides (793 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (769 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (770 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -836,3 +836,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 790. **Enterprise Omnichannel Voice Ingress (`WebRTC UDP Opus` vs. `PSTN SIP` vs. In-Call Visual Micro-Cards) & Compliance Recording (`PCI-DSS v4.0` In-Memory Redaction, `CIPA/BIPA` Pre-Consent Zero-Record Lock & `SEC 17a-4` Crypto-Shredded `WORM`) Selection Guide (Milestone `#790`): Eliminates Speakerphone Self-Cutoffs (`0.00%`), Lifts Complex Task Completion from `51.4% → 92.8%`, Exempts AI Clusters from `PCI CDE` via `5s` RAM `Ch0 ±40ms` Zeroing & Saves `$6.84M/yr` per 20M Calls**: [EN](./enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.en.md) | [中文](./enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.md)
 791. **AI Smart Glasses (`Ray-Ban Meta / Rokid / RayNeo / Xiaomi` Style), TWS Earbuds & Smart Home (`CSA Matter 1.4 / Thread`) Edge-Cloud Multimodal Voice Selection Guide (`1.5mW` Bone-Conduction `VPU` Skull Lock + `<110ms` Edge `Matter 1.4` `76.4%` Offload + `<80ms` `120KB` Keyframe With Series-Wired Privacy LED + `Zero-Voice-Alone` `UWB <= 1.5m` DoorLock Fence): Cuts Subway False Wakes from `38.2% → 0.2%`, Extends Battery Life by `3.8x`, Drops Cloud COGS from `$42.00 → $6.80/Device/Yr` & Saves `$35.2M/yr` per 1M Devices**: [EN](./smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.en.md) | [中文](./smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.md)
 792. **Cross-Border E-Commerce 20-Language `RMA` Save (`Shopify Plus / Loop Returns` `Net_Recovery` Returnless `Keep-It` Solver), 10-Minute Customs Tax-ID Rescue (`CPF / RFC / PCCC`) & 10-Second Curbside Parcel Delivery Selection Guide (`+15%` Fit-Exchange Save [`44.2%`] + `<5ms` `Net_Recovery <= $0` Returnless Stop-Loss + `<10ms` Modulo-11 Tax-ID & `50%` Duty Split + `10s` Branded Curbside Gate-Code Push): Cuts Customs Abandonment by `74.2%`, Rescues `79.4%` of Curbside Stops & Generates `$15.8M/yr` per 10M Parcels**: [EN](./cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.en.md) | [中文](./cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.md)
+793. **Pharmaceutical Medical Information (`MedInfo`: `Veeva Vault MedComms / PromoMats`), Zero Off-Label Promotion Lock, `<90ms` Pharmacovigilance Adverse-Event Capture (`FDA FAERS / ICH E2B(R3)`) & Patient Support (`PSP` Copay & `Anti-Kickback Medicare` Gate) Selection Guide: Captures `100%` of Casual `AEs/PQCs` (`15s` `Veeva Safety E2B` Filing), Guarantees `0.00%` Off-Label/AKS Violations, Cuts Cost from `$38.00 → $0.32/Call` & Saves `$14.4M/yr` per 400k Calls**: [EN](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.en.md) | [中文](./pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.md)

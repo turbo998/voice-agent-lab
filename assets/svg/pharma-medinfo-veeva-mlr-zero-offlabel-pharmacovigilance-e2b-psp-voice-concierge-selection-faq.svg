@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad793" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad793" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad793" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad793" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad793)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad793)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Pharma MedInfo (Veeva MLR Lock), &lt;90ms E2B(R3) Pharmacovigilance &amp; PSP Voice AI</text>
+  <text x="48" y="75" fill="#EDE9FE" font-size="13">Always-On &lt;90ms MedDRA AE/PQC Sentinel (100% Capture) · Zero Off-Label MLR Lock · AKS Medicare Firewall · $38 -&gt; $0.32/Call</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#A78BFA" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#A78BFA" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">PHARMA-MEDINFO-PV-793-01</text>
+
+  <!-- Column 1: Patient, HCP & Pharmacist Voice Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#A78BFA" font-size="14" font-weight="700">1. Patient &amp; HCP MedInfo Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">Casual Side-Effect / PQC Mention</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;Activate my copay card—also I threw up twice&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• FDA 21 CFR § 314.80 mandatory AE reporting</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCD34D" font-size="13" font-weight="700">Unsolicited Off-Label HCP Inquiry</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• Physician asks about unapproved pediatric dose</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Strictly forbidden from promotional synthesis</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="380" fill="#7DD3FC" font-size="13" font-weight="700">Storage Temperature Excursion</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• &quot;My $900 pen sat at 75°F for 12 hours&quot;</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Deterministic Veeva stability table lookup</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">PSP $0 Copay &amp; 2-8°C Cold-Chain</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Commercial vs. Medicare Part D (AKS boundary)</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Pre-ship home &amp; fever/infection screening</text>
+
+  <!-- Column 2: Deterministic PV, MLR & AKS Governance Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic PV Sentinel, MLR &amp; AKS Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad793)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: Always-On &lt;90ms MedDRA PV Sentinel (100% AE)</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Intercepts casual AEs, pregnancy exposure &amp; pen defects</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Enforces 4-element `[Patient, Reporter, Lot#, Event]` capture</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Emits validated ICH E2B(R3) XML to Veeva Safety in 15s!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Closed-World Veeva MLR &amp; Zero Off-Label Lock</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Restricts RAG strictly to MLR-approved USPI &amp; SRD clauses</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Blocks Off-Label synthesis; creates MIRF &amp; bridges to MSL</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Enforces verbatim Locked-SSML Boxed Warning Fair Balance</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: &lt;60ms EDI 270 Anti-Kickback (AKS) Copay Firewall</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Blocks Medicare / Medicaid / TRICARE from commercial copay</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Routes federal patients to independent 501(c)(3) foundations</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Activates commercial $0 copay card to Apple Wallet in 30s</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad793)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: 2-8°C Cold-Chain Ship Lock (-93.4% Spoilage)</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Verifies recipient home tomorrow &amp; zero active infection</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts per-call MedInfo cost from $38.00 down to $0.32</text>
+
+  <!-- Column 3: Veeva Vault, Argus & Specialty Hub Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Veeva Vault, Argus &amp; Hub Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Veeva Vault Safety / Oracle Argus</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Automated ICH E2B(R3) XML case ingestion</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• MedDRA v27.0 LLT/PT + `[start_ms, end_ms]` clip</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Veeva MedComms / PromoMats &amp; CRM</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• MLR-approved USPI, SmPC &amp; stability tables</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Unsolicited MIRF routing to territory MSL</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">Specialty Hub &amp; CoverMyMeds ePA</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• EDI 270 eligibility &amp; copay card activation</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• 2-8°C cold-chain courier release interlock</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">21 CFR Part 11 ALCOA+ Audit Trail</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Immutable timestamped voice &amp; XML ledger</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Ready for FDA &amp; EMA pharmacovigilance inspection</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#A78BFA" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; PHARMA FINOPS IMPACT (PER 400,000 ANNUAL MEDINFO &amp; PSP CALLS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">100% Casual AE Capture</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">&lt;90ms MedDRA sentinel + 15s ICH E2B(R3) filing</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">0.00% Off-Label / AKS</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">Closed-world Veeva MLR + EDI 270 Medicare lock</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">$38.00 -&gt; $0.32 / Call</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">78.6% routine MedInfo &amp; stability excursion offload</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$14.4M / yr Net Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">BPO savings + PV automation + cold-chain save</text>
+</svg>

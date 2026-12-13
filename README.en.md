@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 792 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 792 Guides](#-2-792-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 793 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 793 Guides](#-2-793-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 792 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 793 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (769 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (770 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -866,6 +866,7 @@ flowchart LR
 790. **Enterprise Omnichannel Voice Ingress (`WebRTC UDP Opus` vs. `PSTN SIP` vs. In-Call Visual Micro-Cards) & Compliance Recording (`PCI-DSS v4.0` In-Memory Redaction, `CIPA/BIPA` Pre-Consent Zero-Record Lock & `SEC 17a-4` Crypto-Shredded `WORM`) Selection Guide (Milestone `#790`): Eliminates Speakerphone Self-Cutoffs (`0.00%`), Lifts Complex Task Completion from `51.4% → 92.8%`, Exempts AI Clusters from `PCI CDE` via `5s` RAM `Ch0 ±40ms` Zeroing & Saves `$6.84M/yr` per 20M Calls**: [EN](./docs/enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-omnichannel-ingress-pci-dtmf-redaction-worm-recording-2026-selection-faq.md)
 791. **AI Smart Glasses (`Ray-Ban Meta / Rokid / RayNeo / Xiaomi` Style), TWS Earbuds & Smart Home (`CSA Matter 1.4 / Thread`) Edge-Cloud Multimodal Voice Selection Guide (`1.5mW` Bone-Conduction `VPU` Skull Lock + `<110ms` Edge `Matter 1.4` `76.4%` Offload + `<80ms` `120KB` Keyframe With Series-Wired Privacy LED + `Zero-Voice-Alone` `UWB <= 1.5m` DoorLock Fence): Cuts Subway False Wakes from `38.2% → 0.2%`, Extends Battery Life by `3.8x`, Drops Cloud COGS from `$42.00 → $6.80/Device/Yr` & Saves `$35.2M/yr` per 1M Devices**: [EN](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.en.md) | [中文](./docs/smart-glasses-earbuds-matter14-iot-bone-conduction-edge-cloud-voice-copilot-selection-faq.md)
 792. **Cross-Border E-Commerce 20-Language `RMA` Save (`Shopify Plus / Loop Returns` `Net_Recovery` Returnless `Keep-It` Solver), 10-Minute Customs Tax-ID Rescue (`CPF / RFC / PCCC`) & 10-Second Curbside Parcel Delivery Selection Guide (`+15%` Fit-Exchange Save [`44.2%`] + `<5ms` `Net_Recovery <= $0` Returnless Stop-Loss + `<10ms` Modulo-11 Tax-ID & `50%` Duty Split + `10s` Branded Curbside Gate-Code Push): Cuts Customs Abandonment by `74.2%`, Rescues `79.4%` of Curbside Stops & Generates `$15.8M/yr` per 10M Parcels**: [EN](./docs/cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-rma-customs-duty-curbside-parcel-rescue-voice-concierge-selection-faq.md)
+793. **Pharmaceutical Medical Information (`MedInfo`: `Veeva Vault MedComms / PromoMats`), Zero Off-Label Promotion Lock, `<90ms` Pharmacovigilance Adverse-Event Capture (`FDA FAERS / ICH E2B(R3)`) & Patient Support (`PSP` Copay & `Anti-Kickback Medicare` Gate) Selection Guide: Captures `100%` of Casual `AEs/PQCs` (`15s` `Veeva Safety E2B` Filing), Guarantees `0.00%` Off-Label/AKS Violations, Cuts Cost from `$38.00 → $0.32/Call` & Saves `$14.4M/yr` per 400k Calls**: [EN](./docs/pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.en.md) | [中文](./docs/pharma-medinfo-veeva-mlr-zero-offlabel-pharmacovigilance-e2b-psp-voice-concierge-selection-faq.md)
 
 ---
 
