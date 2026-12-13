@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 819 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 819 篇选型指南](#-二819-篇企业级语音架构选型指南中英双语) |
+| **🧭 820 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 820 篇选型指南](#-二820-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、819 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、820 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（796 篇）
+### 3.3 高价值企业行业解决方案蓝图（797 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -893,6 +893,7 @@ flowchart LR
 817. **跨境电商全球 20 语种智能售后（`RMA` 换货挽留与 `<5ms` 免退货 `Keep-It` 算子）、海关税号秒级补交（`CPF / RFC / PCCC`）与末端派送架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram`——从“跨国退货倒贴 $8.50 运费、海关缺税号弃件率 38% 与派送贴条空跑”到“44.2% 退改换挽回、-74.2% 清关弃件与千万包裹年创效 $1,640 万”（对比四大技术栈 20+ 出海语种地道度与跨时区算力复用，通过 `+15%` 换码奖励挽回 `44.2%` 退单配 `<5ms` `Net_Recovery <= $0` 自动免退货、`<10ms Modulo-11` 当场验真拉美/韩国海关税号、以及 `10s` 派送员同传门禁救援每千万包裹年创效 `+$1,640万`）方案**：[中文](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.en.md)
 818. **医药企业医学信息咨询（`Pharma MedInfo：Veeva MLR` 零超适应症锁）、药物警戒不良反应秒级捕获（`PV Sentinel：ICH E2B(R3)`）与患者援助（`PSP AKS` 合规）架构设计及四大技术栈选型对比：`Azure Voice Live + Dragon` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `Pipecat + Deepgram Medical`——从“药学博士坐席 $38/通、闲聊漏报不良反应被 FDA 警告与错发补贴卡触犯反回扣法”到“0.00% 超适应症幻觉、100% 隐性 AE 捕获与药企年创效 $1,520 万”（对比四大医药语音技术栈药典识别率与合规控制，通过 `Veeva MLR` 哈希签名配 `0.984 Shared-CNV` 逐字宣读与 `Off-Label MIRF` 自动转 `MSL`、常驻旁路 `<90ms MedDRA` 哨兵 `15s` 自动生成 `ICH E2B(R3)`、以及 `<60ms EDI 270` 反回扣法隔离墙每 50万通年创效 `+$1,520万`）方案**：[中文](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.md) | [EN](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.en.md)
 819. **政务便民服务热线（`12345 / 311`）、社保政策零幻觉裁决（`DMN / OPA`）、市政抢修 `<60ms ArcGIS` 50米并单与适老化方言（`0.82x` 慢速）架构设计及四大技术栈选型对比：`Azure Voice Live / 政务边缘容器` vs. `AWS GovCloud + Nova Sonic` vs. `Google Public Sector` vs. `政务云开源自建`——从“暴雨占线 45 分钟、AI 瞎编补贴被录音曝光与老人讲方言被抢话”到“0.00% 政策幻觉、-79.4% 重复派单与千万市民城市年省 $1,860 万”（对比四大政务语音技术栈专网离线容器与适老化能力，通过 `<10ms DMN/OPA` 法规决策表配锁定 `SSML` 宣读红头文件文号实现 `0.00%` 政策幻觉、首 3s 适老化探针切 `0.82x` 慢速方言与 `2,200ms` 耐心窗将高龄放弃率从 `52.4%` 压至 `4.1%`、以及 `<60ms ArcGIS` `50m` 并单每千万人口城市年省 `+$1,860万`）方案**：[中文](./docs/government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.md) | [EN](./docs/government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.en.md)
+820. **2026 企业级实时语音与多模态架构选型总纲（第 `#820` 篇里程碑）：（端到端 S2S vs. 级联 `STT+LLM+TTS` vs. `Shared-CNV` 混合双轨）×（`LiveKit / Pipecat` 自建 vs. `ACS` vs. `Retell / Vapi` 全托管）×（`Azure CNV / Avatar` vs. `ElevenLabs` vs. `Deepgram` vs. 开源）全场景拍板宝典——从“首字慢 1.5 秒、长通话算力爆表与合规话术失控”到“390ms 全双工拟人、0.00% 法定偏离与每百万分钟年省 $182 万”（系统确立 `0.984 Shared-CNV` 双轨零变声切锁定 `SSML` + 3轮音频裁剪省 `-63.8%` Token、`<5ms Turn-Epoch` 写栅栏与 `800ms/3.2s` 双阶垫音、`12万分钟/月` 下云去壳配 `KEDA 3600s` 零掉线排空、客户端 `<4kbps 60fps Viseme` 数字人省 `-65.6%`、以及 `P65 PTU` 昼夜复用将全栈单价从 `$0.216` 压至 `$0.064/min` 每百万分钟/月年省 `+$182.4万`）方案**：[中文](./docs/enterprise-voice-ai-2026-architecture-model-framework-tco-master-selection-faq.md) | [EN](./docs/enterprise-voice-ai-2026-architecture-model-framework-tco-master-selection-faq.en.md)
 
 ---
 
@@ -908,7 +909,7 @@ voice-agent-lab/
 │   ├── voxcpm2-benchmark-cards*.html     # VoxCPM2 vs. Azure Speech 48kHz 声学基准 7-Card 报告（中/英）
 │   ├── voxcpm2-workbench.html            # VoxCPM2 vs. Azure Speech 混合路由、TCO 与频谱交互工作台
 │   └── case-study.html                   # 智能硬件出海 6 语种 AI 语音客服深度案例
-├── docs/                                 # 中英双语核心架构白皮书、资产目录与 819 篇企业级选型指南
+├── docs/                                 # 中英双语核心架构白皮书、资产目录与 820 篇企业级选型指南
 ├── assets/svg/                           # 配套架构全景与专题可视化信息图 (SVG)
 ├── experiments/                          # 可复现工程原型（Azure Speech 说话人分离、VoxCPM2 声学基准 & GPT-Live）
 ├── packages/                             # 零外部依赖确定性生产护栏 TypeScript 模块

@@ -23365,6 +23365,36 @@ export function evaluateGov12345Citizen4Stack819Guard(input: {
   };
 }
 
+export interface EnterpriseVoiceMaster820Evaluation {
+  policyCode: "VOICE-MASTER-820-01";
+  hybridDualTrackAndSelfHostedScaleAuthorized: boolean;
+  unprunedS2sOrStaleEpochCommitBlocked: boolean;
+  sub15msLockedSsmlOr150msWarmHandoffTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise Real-Time Voice & Multimodal 3-Axis Architecture Master Guardrail (`0.984 Shared-CNV` Hybrid Dual-Track + Rolling 3-Turn Audio Pruning [`-63.8%` Tokens], `<5ms Turn-Epoch` Optimistic Write Fence + `800ms/3.2s` Async Filler, `120k-Min/Mo` Managed Wrapper Graduation [`-94.7%` Tax] & Daytime `P65 PTU` + `$0` Night 100% Auto-QA Reuse [`$0.216 -> $0.064/min`]) (`VOICE-MASTER-820-01`).
+ */
+export function evaluateEnterpriseVoiceMaster820Guard(input: {
+  sharedCnvHybridAnd3TurnPruneVerified: boolean;
+  turnEpochFenceAndP65PtuNightQaVerified: boolean;
+  statutoryClauseOrMidFlightBargeInDetected: boolean;
+}): EnterpriseVoiceMaster820Evaluation {
+  return {
+    policyCode: "VOICE-MASTER-820-01",
+    hybridDualTrackAndSelfHostedScaleAuthorized:
+      input.sharedCnvHybridAnd3TurnPruneVerified &&
+      input.turnEpochFenceAndP65PtuNightQaVerified &&
+      !input.statutoryClauseOrMidFlightBargeInDetected,
+    unprunedS2sOrStaleEpochCommitBlocked:
+      !input.sharedCnvHybridAnd3TurnPruneVerified ||
+      !input.turnEpochFenceAndP65PtuNightQaVerified ||
+      input.statutoryClauseOrMidFlightBargeInDetected,
+    sub15msLockedSsmlOr150msWarmHandoffTriggered:
+      input.statutoryClauseOrMidFlightBargeInDetected,
+  };
+}
+
 
 
 
