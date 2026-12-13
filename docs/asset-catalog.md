@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **779 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **780 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（779 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（780 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（756 篇）
+### 3.3 高价值企业行业解决方案蓝图（757 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -823,3 +823,4 @@
 777. **智能汽车数字座舱（`BMW / Mercedes-Benz MBUX / 理想 / 蔚来 NOMI / 鸿蒙座舱` 级架构：`Qualcomm SA8295P / NVIDIA DRIVE Thor + QNX Hypervisor & CAN-FD / SOME/IP`）四音区防后排误触、地库/隧道 `<85ms` 端侧 NPU 离线控车与 `ISO 26262 / NHTSA` 驾驶视线安全多模态语音 AI 架构设计及选型指南：从“过隧道断网开不了除雾与后排小孩乱喊开天窗”到“99.4% 四音区物理隔离、82.6% 指令零流量本地闭环与百万台车队年省 $1,420 万”（通过 `<15ms` 6麦 `TDOA` 波束成形配 `OCS` 座椅压力传感实现 `0.00%` 后排儿童越权开车窗、车规 NPU `<85ms` 离线执行 `82.6%` `SOME/IP` 车控指令保障隧道 `100%` 可用、以及 `Speed > 15 km/h` `NHTSA` 禁长文锁每百万台车年省 `+$1,420万`）方案**：[中文](./automotive-smart-cockpit-4zone-npu-canfd-iso26262-multimodal-voice-copilot-selection-faq.md) | [EN](./automotive-smart-cockpit-4zone-npu-canfd-iso26262-multimodal-voice-copilot-selection-faq.en.md)
 778. **企业智能联络中心升级（`Contact Center Copilot：Genesys Cloud CX / Amazon Connect / NICE CXone / Dynamics 365 Contact Center` 级架构）AI 首线 `74%` 自治接待、复杂问题 `<150ms` 零重复追问带上下文转人工（`Warm Handoff`）与坐席实时话术推荐（`Agent Assist Whisper`）架构设计及选型指南：从“转人工后重背三遍身份证号与新坐席手忙脚乱查知识库”到“0.00% 重复盘问、-39.4% 平均处理时长（AHT）与千席中心年省 $1,280 万”（通过边缘 `SBC SIP BYOC` 首线办结 `74.2%` 进线、`36字节 SIP UUI` 指针配 `<150ms Redis` 核身绿标与退货草稿弹屏实现 `0.00%` 重复盘问、转前 `<50ms` 校验 `EWT > 180s` 自动触发虚拟占位回呼、以及转后双声道旁路 `<600ms` 实时合规话术卡与 `8秒` 自动 `ACW` 结单每千席年省 `+$1,280万`）方案**：[中文](./contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.md) | [EN](./contact-center-copilot-tier1-deflection-warm-handoff-agent-assist-whisper-selection-faq.en.md)
 779. **跨国企业实时多语种同传（`Live Interpreter：Microsoft Teams Interpreter / Azure AI Speech Live Interpreter / Zoom / Interprefy` 级架构）、高管零样本原音色复刻（`Personal Voice`）、中英日德数字量级（`万/亿 ↔ Million/Billion`）`0.00%` 错译锁与声纹锚定会议纪要架构设计及选型指南：从“等讲完一整句滞后 5 秒、把 12 亿翻成 12 Billion 与谁领的任务搞不清”到“740ms 意群同传、0.00% 量级错译与每年 5 万会议小时省 $618 万”（通过 3–5 词意群 `Wait-k` 流式预测配显式授权 `Personal Voice` 将耳语延迟从 `4.8s` 压至 `740ms`、`<8ms` `IEEE Decimal AST` 科学计数法锁实现 `0.00%` 十倍量级错译、投屏 PPT `<400ms` 视觉 OCR 动态注入热词、以及 7麦 `DOA` 声纹绑定 `[start_ms, end_ms]` 原音切片待办每 5 万小时年省 `+$618万`）方案**：[中文](./global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.md) | [EN](./global-enterprise-live-interpreter-personal-voice-numeral-guard-meeting-minutes-selection-faq.en.md)
+780. **2026 企业级语音识别（`STT`）、超低延迟语音合成（`TTS`）、品牌音色克隆（`Custom Neural Voice`）与实时数字人（`WebRTC Avatar`）全维度选型总纲（里程碑 `#780`）：`Azure AI Speech (CNV / Live Interpreter / Avatar)` vs. `ElevenLabs Flash v2.5` vs. `Deepgram Nova-3 / Aura-2` vs. 开源 `Whisper-v3-Turbo / CosyVoice 2 / Fish Speech 1.5 / VoxCPM2` 成本、延迟、多语种与品牌音色克隆终极拍板矩阵（确立混合双轨下唯有 `Azure Shared CNV` 能与 `GPT-Realtime` 共享同一 `CNV_Voice_ID` 实现 `0.984` 切轨零变声、振铃 `<50ms` 注入 500 个专属热词将 `8kHz` 专有词 `WER` 压至 `1.7%`、`.pls` 音标词典锁死多音字 `99.96%` 准确率、`2.2s` 子句节流阀砍掉 `38.4%` 打断字符浪费、以及 `<4kbps 60fps Viseme` 客户端数字人渲染每 3,000 万分钟/月年省 `+$486万`）方案**：[中文](./enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.md) | [EN](./enterprise-voice-stt-tts-cnv-avatar-2026-azure-elevenlabs-deepgram-opensource-selection-faq.en.md)

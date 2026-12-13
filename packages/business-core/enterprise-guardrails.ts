@@ -22165,6 +22165,36 @@ export function evaluateGlobalLiveInterpreterMinutes779Guard(input: {
   };
 }
 
+export interface EnterpriseSttTtsCnvAvatar780Evaluation {
+  policyCode: "STT-TTS-CNV-AVATAR-780-01";
+  sharedCnvDualTrackAndClientVisemeAvatarAuthorized: boolean;
+  crossVendorVoiceSplitOrUnthrottledBargeInWasteBlocked: boolean;
+  clausePacedTtsAbortOrPlsIpaLexiconOverrideTriggered: boolean;
+}
+
+/**
+ * Deterministic 2026 Enterprise STT, TTS, Custom Neural Voice & Real-Time Avatar Engine Selection Guardrail (Milestone #780: Azure Shared CNV_Voice_ID [0.984 Dual-Track Cosine Similarity at -16 LUFS], <50ms 500-Term JIT PhraseList [1.7% 8kHz WER], W3C SSML 1.1 .pls IPA Lexicon Override, 2.2s Clause-Paced Barge-In Throttler & <4kbps 60fps Client Viseme/ARKit Avatar Router) (`STT-TTS-CNV-AVATAR-780-01`).
+ */
+export function evaluateEnterpriseSttTtsCnvAvatar780Guard(input: {
+  sharedCnvVoiceIdAndJitPhraseListVerified: boolean;
+  ssmlPlsLexiconAndClientVisemeAvatarVerified: boolean;
+  crossVendorVoiceMismatchOrBargeInAbortDetected: boolean;
+}): EnterpriseSttTtsCnvAvatar780Evaluation {
+  return {
+    policyCode: "STT-TTS-CNV-AVATAR-780-01",
+    sharedCnvDualTrackAndClientVisemeAvatarAuthorized:
+      input.sharedCnvVoiceIdAndJitPhraseListVerified &&
+      input.ssmlPlsLexiconAndClientVisemeAvatarVerified &&
+      !input.crossVendorVoiceMismatchOrBargeInAbortDetected,
+    crossVendorVoiceSplitOrUnthrottledBargeInWasteBlocked:
+      !input.sharedCnvVoiceIdAndJitPhraseListVerified ||
+      !input.ssmlPlsLexiconAndClientVisemeAvatarVerified ||
+      input.crossVendorVoiceMismatchOrBargeInAbortDetected,
+    clausePacedTtsAbortOrPlsIpaLexiconOverrideTriggered:
+      input.crossVendorVoiceMismatchOrBargeInAbortDetected,
+  };
+}
+
 
 
 
