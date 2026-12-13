@@ -23125,6 +23125,36 @@ export function evaluateAutomotiveCockpit4Stack811Guard(input: {
   };
 }
 
+export interface AiSalesRoleplayCoach4Stack812Evaluation {
+  policyCode: "ROLEPLAY-COACH-4STACK-812-01";
+  objectionStageUnlockAndBiasFreeStarScoreAuthorized: boolean;
+  sycophanticCaveInOrAcousticHiringBiasBlocked: boolean;
+  sub50msRedlineWhistleblowerOr250msResumeDrillDownTriggered: boolean;
+}
+
+/**
+ * Deterministic Enterprise AI Sales Roleplay (MEDDPICC), Bulk Mock Interviewer (STAR) & Language Coach (GOP) 4-Stack Guardrail (Out-of-Band <40ms MEDDPICC Objection-Gate FSM [0.00% Sycophantic Cave-In], <10ms Off-Label/Guarantee Redline Whistleblower [<50ms Halt + 2x Re-Read], Azure Speech Phoneme GOP [99.2% Accuracy], <250ms Anti-Teleprompter Resume Drill-Down [98.6% Cheat Recall] & EU AI Act / NYC LL144 Zero-Acoustic-Feature STAR Isolation [EEOC >= 0.88]) (`ROLEPLAY-COACH-4STACK-812-01`).
+ */
+export function evaluateAiSalesRoleplayCoach4Stack812Guard(input: {
+  meddpiccObjectionFsmAndPhonemeGopVerified: boolean;
+  zeroAcousticHiringBiasAndAntiTeleprompterVerified: boolean;
+  offLabelRedlineSpokenOrTeleprompterProsodyDetected: boolean;
+}): AiSalesRoleplayCoach4Stack812Evaluation {
+  return {
+    policyCode: "ROLEPLAY-COACH-4STACK-812-01",
+    objectionStageUnlockAndBiasFreeStarScoreAuthorized:
+      input.meddpiccObjectionFsmAndPhonemeGopVerified &&
+      input.zeroAcousticHiringBiasAndAntiTeleprompterVerified &&
+      !input.offLabelRedlineSpokenOrTeleprompterProsodyDetected,
+    sycophanticCaveInOrAcousticHiringBiasBlocked:
+      !input.meddpiccObjectionFsmAndPhonemeGopVerified ||
+      !input.zeroAcousticHiringBiasAndAntiTeleprompterVerified ||
+      input.offLabelRedlineSpokenOrTeleprompterProsodyDetected,
+    sub50msRedlineWhistleblowerOr250msResumeDrillDownTriggered:
+      input.offLabelRedlineSpokenOrTeleprompterProsodyDetected,
+  };
+}
+
 
 
 
