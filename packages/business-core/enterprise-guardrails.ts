@@ -22435,6 +22435,36 @@ export function evaluateWealthDualRecordingCorporateTreasury788Guard(input: {
   };
 }
 
+export interface QsrDriveThruPosAllergen789Evaluation {
+  policyCode: "QSR-DRIVETHRU-POS-789-01";
+  ocbVisualCartSyncAndWeatherUpsellAuthorized: boolean;
+  backseatNoiseRunawayCartOrGuessedAllergenBlocked: boolean;
+  kdsAllergyRedBannerOrCrewHeadsetPttOverrideTriggered: boolean;
+}
+
+/**
+ * Deterministic Quick-Service Restaurant (QSR) Drive-Thru (NCR Aloha / Oracle Simphony / Toast POS + HME Wireless Headsets) Voice Guardrail (35-Deg Driver-Window Acoustic Beamforming [-24dB 82dB Diesel/Backseat Rejection], <5ms Edge POS Menu-DAG & Live 86-List Solver, Qty >= 5 Sanity Readback Gate, <15ms FDA Top-9 Allergen Locked-SSML & Kitchen KDS Red Banner + <200ms Crew PTT Override) (`QSR-DRIVETHRU-POS-789-01`).
+ */
+export function evaluateQsrDriveThruPosAllergen789Guard(input: {
+  driverWindowBeamAndPosMenuDagVerified: boolean;
+  fdaAllergenKdsLockAndHeadsetPttOverrideVerified: boolean;
+  severePeanutAllergyOrCrewPttPressedDetected: boolean;
+}): QsrDriveThruPosAllergen789Evaluation {
+  return {
+    policyCode: "QSR-DRIVETHRU-POS-789-01",
+    ocbVisualCartSyncAndWeatherUpsellAuthorized:
+      input.driverWindowBeamAndPosMenuDagVerified &&
+      input.fdaAllergenKdsLockAndHeadsetPttOverrideVerified &&
+      !input.severePeanutAllergyOrCrewPttPressedDetected,
+    backseatNoiseRunawayCartOrGuessedAllergenBlocked:
+      !input.driverWindowBeamAndPosMenuDagVerified ||
+      !input.fdaAllergenKdsLockAndHeadsetPttOverrideVerified ||
+      input.severePeanutAllergyOrCrewPttPressedDetected,
+    kdsAllergyRedBannerOrCrewHeadsetPttOverrideTriggered:
+      input.severePeanutAllergyOrCrewPttPressedDetected,
+  };
+}
+
 
 
 

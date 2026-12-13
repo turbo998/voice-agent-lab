@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **788 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **789 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（788 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（789 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（765 篇）
+### 3.3 高价值企业行业解决方案蓝图（766 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -832,3 +832,4 @@
 786. **国际连锁酒店集团与奢华综合度假村（`Marriott / Hilton / Four Seasons / 华住 / 澳门综合度假城` 级架构：`Oracle OPERA Cloud PMS + Amadeus HotSOS + SevenRooms + Simphony POS`）20 语种 AI 总机礼宾、外线防跟踪狂零房号泄露锁（`Anti-Stalker Zero-Room-Number Lock`）、客房/餐饮/SPA/演出四联订与离店账单消歧实时语音架构设计及选型指南：从“晚高峰总机漏接 31% 订房电话与泄露女住客房号被告上法庭”到“0.00% 房号泄密、+$148/间晚二次消费拉动与百店集团年创效 $1,360 万”（通过外线公网与内线座机双权域物理隔离实现 `0.00%` 房号与在店状态泄露、绑定 `Stay_ID` 退房 `<10ms` 内存硬擦除杜绝串房、`<80ms` 多意图 `DAG` 并发直推 `HotSOS` 与送物机器人、以及 `>=30m` 跨场馆步行缓冲四联订每百店年创效 `+$1,360万`）方案**：[中文](./global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.md) | [EN](./global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.en.md)
 787. **企业智能主动外呼（`Outbound Voice AI`）、`<120ms` 双模机器应答检测（`AMD`）、`STIR/SHAKEN` 品牌亮标与早期账单提醒/会员续费合规（`FCC TCPA / CFPB Reg F 7-in-7 / FDCPA`）架构设计及选型指南：从“14% 极低接通率、接通先空等 2 秒被挂断与向室友泄露欠款挨罚”到“46.8% 亮标接通、3.1% 极低秒挂率与 +42.4% M1 早期回款率”（通过拨前『手机号 ∩ 邮编』双时区交集与 `7-in-7` 硬门禁实现 `0.00%` 违法外呼、`STIR/SHAKEN A级` 亮标将接通率从 `14.2%` 拉升至 `46.8%`、`<120ms` 声学判别配 `<260ms` 投机式问候将前 5 秒秒挂率从 `38.4%` 压至 `3.1%`、以及 `Pre-RPC` 本人核身前零案由披露锁每 500万通/月年创效 `+$1,180万`）方案**：[中文](./enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.md) | [EN](./enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.en.md)
 788. **私人银行与财富管理智能双录（`Wealth Dual-Recording：R1–R5 适当性硬锁 + 打断从第 1 字重读`）及对公银行财资中心（`Corporate Treasury：SWIFT GPI 跨境追踪 + 防 CEO 深伪电诈 Maker-Checker 双人签名锁`）实时语音 AI 架构设计及选型指南：从“双录漏字作废重录 3 次与 AI 克隆总裁声音骗走 2,000 万电汇”到“99.8% 双录一次合格、65 秒 SWIFT 查账与 0.00% 语音越权汇款”（通过 `WM-DUAL-01` `C1–C5 vs. R1–R5` 适当性矩阵硬锁、双录条款被插话打断强制重置游标从该条『第 1 个字』完整重读将一次合格率提至 `99.8%`、对公语音物理零划款权配 `Maker+Checker` 双人硬件 U-Key 签名实现 `0.00%` 深伪电诈、以及 `<70ms` `SWIFT GPI 36位 UETR` 查账每行年创效 `+$1,780万`）方案**：[中文](./wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.md) | [EN](./wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.en.md)
+789. **连锁快餐得来速（`QSR Drive-Thru：McDonald's / Starbucks / 肯德基 / 麦当劳 / 瑞幸` 级架构：`NCR Aloha / Oracle Simphony / Toast POS + HME 无线耳麦`）主驾车窗 `35°` 抗 `82dB` 引擎轰鸣波束、`<5ms` `POS Menu-DAG` 加料沽清求解、`FDA Top-9` 过敏原后厨 `KDS` 红牌锁与 `<200ms` 店员耳麦接管实时语音 AI 架构设计及选型指南：从“15% 假自动化人类后台代听与 100 杯培根水乌龙”到“94.8% 真免人工点餐、每车提速 -28 秒与千店年增效 $1.12 亿”（通过主驾车窗 `35°` 声锥与数量 `>=5` 复述锁将后排噪音误加购从 `21.8%` 压至 `1.1%`、门店边缘 `<5ms` `POS Menu-DAG` 与 `86-List` 实时沽清互锁、`<15ms` `FDA Top-9` 过敏原锁定播报与后厨 `KDS` 红牌、以及 `<200ms` 店员 `PTT` 耳麦接管每千店年创效 `+$1.128亿`）方案**：[中文](./qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.md) | [EN](./qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.en.md)

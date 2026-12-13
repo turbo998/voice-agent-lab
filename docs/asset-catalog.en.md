@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **788 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **789 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (788 Bilingual Guides)
+## 3. Solution Architect Selection Guides (789 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (765 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (766 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -832,3 +832,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 786. **Global Hospitality, Luxury Hotel Chains & Integrated Resorts (`Marriott / Hilton / Four Seasons / Wynn` Style: `Oracle OPERA Cloud PMS + Amadeus HotSOS + SevenRooms + Simphony POS`) 20-Language AI Operator, Anti-Stalker Zero-Room-Number Firewall & 4-Venue Itinerary Selection Guide (Dual-Zone Outside-PSTN vs. In-Room-SIP Split + `<10ms` `Stay_ID` Check-Out RAM Wipe + `<80ms` Multi-Intent `HotSOS`/Robot Splitter + `>=30m` Walk-Buffer Solver): Guarantees `0.00%` Room Leaks, Lifts Ancillary Spend by `+$148/Night` & Generates `$13.6M/yr` per 100 Hotels**: [EN](./global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.en.md) | [中文](./global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.md)
 787. **Enterprise Outbound Voice AI, `<120ms` Dual-Stage Answering Machine Detection (`AMD`), `STIR/SHAKEN` Branded Calling & Compliant Early-Stage Collections / Renewal (`FCC TCPA / CFPB Reg F 7-in-7 / FDCPA`) Selection Guide (Pre-Dial Dual-Timezone & `7-in-7` Gate + `<120ms` Acoustic `AMD` With `<260ms` Speculative Greeting + `Pre-RPC` Blind Greeting Lock + `<10ms` `DNC` Breaker): Lifts Answer Rate from `14.2% → 46.8%`, Slashes First-5s Hang-Ups from `38.4% → 3.1%`, Boosts `M1` Cures by `+42.4%` & Generates `$11.8M/yr` at `5M Calls/Mo`**: [EN](./enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.en.md) | [中文](./enterprise-outbound-amd-stir-shaken-tcpa-regf-collections-renewal-voice-selection-faq.md)
 788. **Private Banking & Wealth Management Dual-Recording (`R1–R5` Suitability Lock & Word-1 Interruption Restart) + Corporate Treasury (`SWIFT GPI UETR` Tracking & Anti-Deepfake `Maker-Checker` Wire Firewall) Selection Guide (`WM-DUAL-01` `C1–C5` Suitability Gate + `Shared-CNV` Word-1 Clause Restart [`99.8%` Audit Yield] + `Zero-Voice-Wire` Draft Sandbox With Dual `FIDO2` Keys + `<70ms` `SWIFT GPI 36-Char UETR` Trace): Eliminates Voice Wire Fraud (`0.00%`), Cuts Wire Tracing from `3d → 65s` & Generates `$17.8M/yr` per Bank**: [EN](./wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.en.md) | [中文](./wealth-dual-recording-suitability-corporate-treasury-swift-maker-checker-voice-selection-faq.md)
+789. **Quick-Service Restaurant (`QSR`) Drive-Thru (`McDonald's / Starbucks / Chick-fil-A` Style: `NCR Aloha / Oracle Simphony / Toast POS + HME Wireless Headsets`) `35°` Driver-Window Beamforming (`82 dB` Diesel Rejection), `<5ms` Edge `POS Menu-DAG & 86-List` Solver, `FDA Top-9` Allergen `KDS` Gate & `<200ms` Crew `PTT` Override Selection Guide: Hits `94.8%` True Zero-Human Containment, Cuts Noise False-Adds from `21.8% → 1.1%`, Shaves `28s / Car`, Lifts Check by `+$1.42` & Generates `$112.8M/yr` (`+$9,400/Store/Mo`) Across 1,000 Stores**: [EN](./qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.en.md) | [中文](./qsr-drive-thru-speaker-post-pos-menu-dag-allergen-kds-headset-voice-selection-faq.md)
