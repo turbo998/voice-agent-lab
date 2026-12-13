@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 785 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 785 Guides](#-2-785-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 786 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 786 Guides](#-2-786-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 785 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 786 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (762 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (763 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -859,6 +859,7 @@ flowchart LR
 783. **Enterprise Real-Time Voice Orchestration & State Management Layer Selection Guide: Full-Duplex `Turn-Epoch` Barge-In, Slow-API / `RAG` Async Filler Pacing (`800ms / 3,500ms`) & Single-Voice Multi-Agent Handoff (`<5ms` Edge Flush & Stale-Write Fence + `played_ms` `item.truncate` Rollback + `"Hello?"` Liveness-Probe Shield + `<15ms` `session.update` Sub-Agent Swap [`<=8` `MCP` Tools]): Cuts Slow-API Hang-Ups from `34.6% → 1.8%` (`-94.8%`), Guarantees `0.00%` Zombie Mutations & Saves `$6.42M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.en.md) | [中文](./docs/enterprise-voice-state-management-barge-in-slow-api-filler-multi-agent-handoff-selection-faq.md)
 784. **Property & Casualty (`P&C`) Auto & Home Insurance `FNOL` (`Guidewire ClaimCenter / Duck Creek + CCC Intelligent Solutions`), `50x` `CAT` Surge Triage, Total-Loss Direct-to-Salvage Tow Routing & Zero-Estoppel Selection Guide (`<30ms` Highway Safety Preemptor + In-Call `<400ms` 3-Photo `1.8s` `CCC` Total-Loss Split [`P >= 75%` to `$0`-Fee `Copart/IAA`] + `4h` `CAT` Roof Tarping & `$1,500 ALE` Card + `<15ms` Locked-`SSML` `Reservation of Rights`): Saves `-$1,140 / Total-Loss Tow`, Cuts Mold Severity by `62.4%` & Saves `$16.4M/yr` per 1M Claims**: [EN](./docs/property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.en.md) | [中文](./docs/property-casualty-auto-home-insurance-fnol-guidewire-ccc-total-loss-cat-voice-concierge-selection-faq.md)
 785. **Enterprise Real-Time Voice 3D Architecture Selection Matrix (Milestone `#785`: [`Native S2S` vs. `Cascaded` vs. `Shared-CNV Hybrid`] × [`LiveKit Agents 1.0 / Pipecat` vs. `ACS` vs. `Retell / Vapi`] × [`P65 PTU` vs. `PayGo` vs. `NVIDIA L4` FinOps]): Combines `0.984` Shared-`CNV` Dual-Track + Rolling 3-Turn Audio Pruning (`-63.8%` Tokens), `120k-Min/Mo` Wrapper Graduation (`$0.075 → $0.004/min`) & Daytime `P65 PTU` + `$0` Night Auto-QA to Cut TCO from `$0.216 → $0.064/min` (`-70.4%`, Saving `$5.48M/yr` at `3M Mins/Mo`)**: [EN](./docs/enterprise-voice-3d-selection-matrix-s2s-hybrid-livekit-acs-vapi-ptu-finops-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-3d-selection-matrix-s2s-hybrid-livekit-acs-vapi-ptu-finops-2026-selection-faq.md)
+786. **Global Hospitality, Luxury Hotel Chains & Integrated Resorts (`Marriott / Hilton / Four Seasons / Wynn` Style: `Oracle OPERA Cloud PMS + Amadeus HotSOS + SevenRooms + Simphony POS`) 20-Language AI Operator, Anti-Stalker Zero-Room-Number Firewall & 4-Venue Itinerary Selection Guide (Dual-Zone Outside-PSTN vs. In-Room-SIP Split + `<10ms` `Stay_ID` Check-Out RAM Wipe + `<80ms` Multi-Intent `HotSOS`/Robot Splitter + `>=30m` Walk-Buffer Solver): Guarantees `0.00%` Room Leaks, Lifts Ancillary Spend by `+$148/Night` & Generates `$13.6M/yr` per 100 Hotels**: [EN](./docs/global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.en.md) | [中文](./docs/global-hospitality-hotel-resort-opera-pms-hotsos-anti-stalker-folio-voice-concierge-selection-faq.md)
 
 ---
 

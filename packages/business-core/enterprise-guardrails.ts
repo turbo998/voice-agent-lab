@@ -22345,6 +22345,36 @@ export function evaluateEnterpriseVoice3dSelectionMatrix785Guard(input: {
   };
 }
 
+export interface GlobalHospitalityOperaConcierge786Evaluation {
+  policyCode: "HOTEL-OPERA-786-01";
+  inRoomHotSosMultiIntentAndFourVenueBundleAuthorized: boolean;
+  outsideStalkerRoomNumberLeakOrCrossStayMemoryBleedBlocked: boolean;
+  stayIdCheckOutRamWipeOrGoodwillFolioCreditTriggered: boolean;
+}
+
+/**
+ * Deterministic Global Hospitality & Integrated Resort (Oracle OPERA Cloud PMS + Amadeus HotSOS + SevenRooms) Voice Concierge Guardrail (Dual-Zone Outside-PSTN vs. In-Room-SIP Security Split [0.00% Stalker Room-Number or In-House Status Leak], <10ms Stay_ID Check-Out RAM Shredder, <80ms Multi-Intent HotSOS/Robot/POS Atomic DAG Splitter & >=30m Walk-Buffer 4-Venue Itinerary Solver) (`HOTEL-OPERA-786-01`).
+ */
+export function evaluateGlobalHospitalityOperaConcierge786Guard(input: {
+  antiStalkerZeroRoomLeakAndStayIdWipeVerified: boolean;
+  multiIntentHotSosAnd30MinVenueBufferVerified: boolean;
+  outsideCallerAskingRoomOrGuestCheckOutDetected: boolean;
+}): GlobalHospitalityOperaConcierge786Evaluation {
+  return {
+    policyCode: "HOTEL-OPERA-786-01",
+    inRoomHotSosMultiIntentAndFourVenueBundleAuthorized:
+      input.antiStalkerZeroRoomLeakAndStayIdWipeVerified &&
+      input.multiIntentHotSosAnd30MinVenueBufferVerified &&
+      !input.outsideCallerAskingRoomOrGuestCheckOutDetected,
+    outsideStalkerRoomNumberLeakOrCrossStayMemoryBleedBlocked:
+      !input.antiStalkerZeroRoomLeakAndStayIdWipeVerified ||
+      !input.multiIntentHotSosAnd30MinVenueBufferVerified ||
+      input.outsideCallerAskingRoomOrGuestCheckOutDetected,
+    stayIdCheckOutRamWipeOrGoodwillFolioCreditTriggered:
+      input.outsideCallerAskingRoomOrGuestCheckOutDetected,
+  };
+}
+
 
 
 

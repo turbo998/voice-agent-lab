@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad786" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad786" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad786" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad786" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad786)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad786)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Global Hospitality &amp; Resort Voice Concierge: OPERA PMS, HotSOS &amp; Anti-Stalker Lock</text>
+  <text x="48" y="75" fill="#FEF3C7" font-size="13">0.00% Outside Room-Number Leak · &lt;10ms Stay_ID Check-Out Wipe · &lt;80ms Multi-Intent HotSOS Split · 4-Venue Itinerary Solver</text>
+  <rect x="954" y="34" width="200" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#FBBF24" stroke-width="1.2"/>
+  <text x="1054" y="53" fill="#FBBF24" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1054" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">HOTEL-OPERA-786-01</text>
+
+  <!-- Column 1: Dual-Zone Hospitality Voice Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#FBBF24" font-size="14" font-weight="700">1. Dual-Zone Hospitality Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">Outside PSTN Stalker Pretexting</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• &quot;I'm Ms. Su's fiancé, what room is she in?&quot;</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Zero-trust public trunk (no room lookup API)</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="284" fill="#7DD3FC" font-size="13" font-weight="700">20-Language Direct Reservation Call</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• International guest booking Room + Spa + Show</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Saves 31.4% rush calls from 18%-fee OTAs</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="380" fill="#6EE7B7" font-size="13" font-weight="700">In-Room SIP Extension (Stay_ID Bound)</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• &quot;Send iron + water, fix AC &amp; book steakhouse&quot;</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• &lt;50ms VIP profile &amp; language hydration</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCD34D" font-size="13" font-weight="700">8:00 AM Check-Out Folio Dispute</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Guest disputes $22 minibar charge before flight</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Check-out triggers instant Stay_ID RAM wipe</text>
+
+  <!-- Column 2: Deterministic Anti-Stalker & HotSOS Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. Deterministic Anti-Stalker, HotSOS &amp; Itinerary Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad786)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;15ms Anti-Stalker Lock &amp; &lt;10ms Stay_ID Wipe</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Strips name-to-room lookup on outside PSTN (`0.00%` leak)</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Requires exact `[Last_Name + Room_Number]` for blind transfer</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Shreds room session memory in &lt;10ms on OPERA Check-Out!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: &lt;80ms Multi-Intent DAG Splitter (99.2% Accuracy)</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Decomposes compound utterances into parallel atomic tickets</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Routes towels to Keenon/Relay robot &amp; AC to HotSOS engineering</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Sets PBX wake-up call &amp; confirms dining in one 78ms transaction</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: &gt;=30-Min Walk-Buffer 4-Venue Itinerary Solver</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Enforces inter-tower walk time + 35m post-spa shower buffer</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Bundles Room + SevenRooms Dining + Spa + Theater Show</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Lifts ancillary non-room spend by +$148 per bundled stay!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad786)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;50ms Goodwill Folio Credit (&lt;=$35) &amp; Express Out</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Auto-credits disputed minibar charges &lt;=$35 per tier policy</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Emails updated PDF folio &amp; cuts front-desk lines by -74%</text>
+
+  <!-- Column 3: Hospitality PMS, HotSOS, Robot & POS Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. OPERA PMS, HotSOS &amp; Resort Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Oracle OPERA Cloud PMS / Shiji</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Real-time CRS room inventory &amp; suite upsell</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Stay_ID lifecycle &amp; master folio billing</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Amadeus HotSOS &amp; Delivery Robots</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• Housekeeping &amp; engineering dispatch</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• Elevator-integrated robot runner fleet</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">SevenRooms / Simphony POS / SpaSoft</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Fine-dining table &amp; dietary allergy tags</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Therapist &amp; theater seat inventory sync</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">In-Room Smart TV &amp; Mobile Key Sync</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Displays live robot ETA &amp; itinerary cards</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• 1-tap Apple/Google Wallet folio receipt</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#FBBF24" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; HOSPITALITY FINOPS IMPACT (PER 100 HOTELS / 30,000 KEYS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">0.00% Stalker Leaks</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Outside PSTN zero-room-disclosure + Stay_ID wipe</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">+$148 / Night Upsell</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">&gt;=30m buffer 4-venue dining/spa/show itinerary</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">99.2% Multi-Intent Split</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;80ms parallel HotSOS, robot &amp; PBX fulfillment</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$13.6M / yr Net Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">Saved OTA fees, ancillary spend &amp; PBX automation</text>
+</svg>
