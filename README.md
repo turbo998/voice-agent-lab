@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 817 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 817 篇选型指南](#-二817-篇企业级语音架构选型指南中英双语) |
+| **🧭 818 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 818 篇选型指南](#-二818-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、817 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、818 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（794 篇）
+### 3.3 高价值企业行业解决方案蓝图（795 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -891,6 +891,7 @@ flowchart LR
 815. **2026 企业级实时双轨合规录音脱敏（`PCI-DSS v4.0 / WORM`）与话后全量承诺对账质检（`Post-Call Promise vs. CRM Reconciler`）架构设计及四大技术栈选型总纲（里程碑 `#815`）：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`——从“报卡号落盘被罚百万、答应退费却忘建单与 1% 人工抽检漏网”到“0.00% 明文卡号落盘、30 秒自动补单与两千万通年省 $1,160 万”（对比四大合规录音与话后质检栈，通过落盘前 `5秒` 锁定内存环形缓冲配 `±40ms` 协同发音归零实现 `0.00%` 明文卡号落盘、单客户 `DEK` 密钥销毁调和 `7年 WORM` 与 `GDPR` 删除权、`<30s` 口头承诺与 `CRM` 落库差集自动补单、以及白天 `P65 PTU` 夜间 `$0` 全量质检每两千万通年省 `+$1,160万`）方案**：[中文](./docs/enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.md) | [EN](./docs/enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.en.md)
 816. **电信运营商与宽带 ISP 智能客服（`OLT` 光功率预判、光猫视觉自愈 `TR-069` 与防 `SIM-Swap` 盗号）架构设计及四大技术栈选型对比：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`——从“挖断光缆打爆万户热线、冤枉派单上门亏 $185 与社工骗补 eSIM 盗号”到“89.2% 断网风暴秒级分流、-76.4% 空跑率与千万用户年省 $1,920 万”（对比四大电信语音技术栈万级脉冲并发与多模态排障，通过振铃 `<65ms` 局端 `OLT` 光功率预判配 `50GB` 应急热点秒级拦截 `89.2%` 断网洪峰、`1.2s` 拍光猫指示灯联调 `TR-069` 砍掉 `-76.4%` `$185` 冤枉上门、以及 `Zero-Voice-SIM-Swap` 物理硬锁与 `FTC` 2次拒绝即退订每千万用户年省 `+$1,920万`）方案**：[中文](./docs/telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.md) | [EN](./docs/telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.en.md)
 817. **跨境电商全球 20 语种智能售后（`RMA` 换货挽留与 `<5ms` 免退货 `Keep-It` 算子）、海关税号秒级补交（`CPF / RFC / PCCC`）与末端派送架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram`——从“跨国退货倒贴 $8.50 运费、海关缺税号弃件率 38% 与派送贴条空跑”到“44.2% 退改换挽回、-74.2% 清关弃件与千万包裹年创效 $1,640 万”（对比四大技术栈 20+ 出海语种地道度与跨时区算力复用，通过 `+15%` 换码奖励挽回 `44.2%` 退单配 `<5ms` `Net_Recovery <= $0` 自动免退货、`<10ms Modulo-11` 当场验真拉美/韩国海关税号、以及 `10s` 派送员同传门禁救援每千万包裹年创效 `+$1,640万`）方案**：[中文](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.en.md)
+818. **医药企业医学信息咨询（`Pharma MedInfo：Veeva MLR` 零超适应症锁）、药物警戒不良反应秒级捕获（`PV Sentinel：ICH E2B(R3)`）与患者援助（`PSP AKS` 合规）架构设计及四大技术栈选型对比：`Azure Voice Live + Dragon` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `Pipecat + Deepgram Medical`——从“药学博士坐席 $38/通、闲聊漏报不良反应被 FDA 警告与错发补贴卡触犯反回扣法”到“0.00% 超适应症幻觉、100% 隐性 AE 捕获与药企年创效 $1,520 万”（对比四大医药语音技术栈药典识别率与合规控制，通过 `Veeva MLR` 哈希签名配 `0.984 Shared-CNV` 逐字宣读与 `Off-Label MIRF` 自动转 `MSL`、常驻旁路 `<90ms MedDRA` 哨兵 `15s` 自动生成 `ICH E2B(R3)`、以及 `<60ms EDI 270` 反回扣法隔离墙每 50万通年创效 `+$1,520万`）方案**：[中文](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.md) | [EN](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.en.md)
 
 ---
 

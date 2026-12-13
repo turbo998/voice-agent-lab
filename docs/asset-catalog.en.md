@@ -2,7 +2,7 @@
 
 > **Language / 语言**: [中文](./asset-catalog.md) | **English** · **Navigation**: [README](../README.en.md)
 
-This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **817 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
+This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Architect** deliverables in `voice-agent-lab`, including **interactive portals & benchmark reports**, **reference architecture whitepapers**, **runnable PoCs**, and **818 bilingual (`zh-CN` / `en`) architecture selection & industry playbooks**.
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ---
 
-## 3. Solution Architect Selection Guides (817 Bilingual Guides)
+## 3. Solution Architect Selection Guides (818 Bilingual Guides)
 
 ### 3.1 Foundation Architecture, Models & Telephony Ingress (11 Guides)
 1. **Cascaded (ASR→LLM→TTS) vs. Native Speech-to-Speech Architecture Selection**: [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md) | [中文](./cascaded-vs-s2s-semantic-turn-faq.md)
@@ -66,7 +66,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (794 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (795 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -861,3 +861,4 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 815. **2026 Enterprise Real-Time `PCI-DSS v4.0` In-RAM Audio Redaction, `Crypto-Shred WORM` Archival & Automated Post-Call Promise-vs-CRM QA 4-Stack Selection Guide (Milestone `#815`: `Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`): Locks `0.00%` Raw `PAN` on Disk (`5s` RAM `±40ms` Scrub), Auto-Backfills Missing Spoken Promises in `<30s` (`-94.6%` Escalations), Audits `100%` of Calls at `$0.00/Min` via Night `P65 PTU` Reuse & Saves `$11.6M/yr` at `20M Calls/Yr`**: [EN](./enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.en.md) | [中文](./enterprise-voice-pci-redaction-worm-postcall-qa-azure-vs-connect-gemini-livekit-selection-faq.md)
 816. **Telecom Carrier & Broadband ISP Concierge (`<65ms OLT` Optical Probe, `TR-069` `ONT` Vision Self-Cure & `Zero-Voice-SIM-Swap`) Architecture & 4-Stack Selection Guide (`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`): Cuts `$185` False Truck Rolls by `76.4%` (`1.2s` `ONT` LED Photo + `TR-069`), Deflects `89.2%` of Fiber-Cut Storms (`50GB` Hotspot), Locks `0.00%` `SIM-Swap` Fraud & Saves `$19.2M/yr` per 10M Subscribers**: [EN](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.en.md) | [中文](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.md)
 817. **Cross-Border E-Commerce 20-Language `RMA` (`<5ms` `Keep-It` Reverse-Freight Math), Customs Tax-ID Rescue (`CPF / RFC / PCCC Modulo-11`) & Last-Mile Delivery Architecture & 4-Stack Selection Guide (`Azure Voice Live` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram`): Converts `44.2%` of Returns to Exchanges, Saves `$8.50/Order` via `Net_Recovery <= $0` `Keep-It`, Cuts Customs Abandonment by `74.2%` & Generates `$16.4M/yr` per 10M Parcels**: [EN](./cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.en.md) | [中文](./cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.md)
+818. **Pharma Medical Information (`Veeva Vault MLR` Zero-Off-Label Lock), Pharmacovigilance Sentinel (`<90ms MedDRA & 15s ICH E2B(R3)`) & Patient Support (`PSP EDI 270 AKS` Firewall) Architecture & 4-Stack Selection Guide (`Azure Voice Live + Dragon` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `Pipecat + Deepgram Medical`): Cuts Per-Call Cost from `$38.00 → $0.31`, Locks `0.00%` Off-Label Claims, Captures `100.0%` of Casual `AEs` & Generates `$15.2M/yr` per 500k Calls**: [EN](./pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.en.md) | [中文](./pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.md)

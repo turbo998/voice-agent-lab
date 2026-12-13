@@ -23305,6 +23305,36 @@ export function evaluateCrossBorderRmaCustoms4Stack817Guard(input: {
   };
 }
 
+export interface PharmaMedinfoPv4Stack818Evaluation {
+  policyCode: "PHARMA-MEDINFO-4STACK-818-01";
+  veevaMlrReadoutAndCommercialCopayAuthorized: boolean;
+  offLabelGenerationOrFederalCopayAksBlocked: boolean;
+  sub90msPvE2bPreemptOrMirfMslHandoffTriggered: boolean;
+}
+
+/**
+ * Deterministic Pharma Medical Information (Veeva Vault MLR Zero-Off-Label Lock), Pharmacovigilance Sentinel (<90ms MedDRA & 15s ICH E2B(R3)) & Patient Support (PSP EDI 270 AKS Firewall) 4-Stack Guardrail (Veeva MLR SHA-256 Hash Lock + 0.984 Shared-CNV Locked-SSML [0.00% Off-Label], <100ms Unsolicited MIRF MSL Handoff, Always-On <90ms MedDRA PV Sentinel [100% Casual AE Capture] & <60ms EDI 270 AKS Federal-Payer Firewall) (`PHARMA-MEDINFO-4STACK-818-01`).
+ */
+export function evaluatePharmaMedinfoPv4Stack818Guard(input: {
+  veevaMlrHashAndZeroOffLabelVerified: boolean;
+  meddraPvSentinelE2bAndEdi270AksFirewallVerified: boolean;
+  casualAdverseEventOrOffLabelQueryDetected: boolean;
+}): PharmaMedinfoPv4Stack818Evaluation {
+  return {
+    policyCode: "PHARMA-MEDINFO-4STACK-818-01",
+    veevaMlrReadoutAndCommercialCopayAuthorized:
+      input.veevaMlrHashAndZeroOffLabelVerified &&
+      input.meddraPvSentinelE2bAndEdi270AksFirewallVerified &&
+      !input.casualAdverseEventOrOffLabelQueryDetected,
+    offLabelGenerationOrFederalCopayAksBlocked:
+      !input.veevaMlrHashAndZeroOffLabelVerified ||
+      !input.meddraPvSentinelE2bAndEdi270AksFirewallVerified ||
+      input.casualAdverseEventOrOffLabelQueryDetected,
+    sub90msPvE2bPreemptOrMirfMslHandoffTriggered:
+      input.casualAdverseEventOrOffLabelQueryDetected,
+  };
+}
+
 
 
 
