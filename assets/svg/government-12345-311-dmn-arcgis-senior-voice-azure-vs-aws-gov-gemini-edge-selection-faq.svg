@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad819" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad819" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad819" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad819" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad819)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad819)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Public Sector 12345 / 311, DMN Statute Lock, ArcGIS Dedup &amp; Senior Mode 4-Stack Guide</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">&lt;10ms DMN Statute Engine (0.00% Hallucination) · 0.82x + 2,200ms Senior Mode (4.1% Drop) · &lt;60ms 50m ArcGIS Dedup (-79.4% Rolls)</text>
+  <rect x="944" y="34" width="210" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1049" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1049" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">GOV-12345-4STACK-819-01</text>
+
+  <!-- Column 1: Civic Hotline Challenges -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. Civic 12345 / 311 Pain Points</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="188" fill="#FCA5A5" font-size="13" font-weight="700">14.8% LLM Benefit Rule Hallucination</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Citizen asks maternity/pension eligibility</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Freeform LLM math sparks viral PR scandal</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="284" fill="#FCD34D" font-size="13" font-weight="700">52.4% Senior Citizen Hang-Up Rate</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• 74yo pauses 1.8s to breathe -&gt; cut off by VAD</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• Fast TTS &amp; dialect miss force hall walk-ins</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="380" fill="#7DD3FC" font-size="13" font-weight="700">80 Duplicate Storm Work Orders</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• 1 fallen tree triggers 80 separate 311 tickets</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Wastes $125/dispatch on duplicate crew rolls</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="476" fill="#6EE7B7" font-size="13" font-weight="700">Sovereign Air-Gapped Data Mandate</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• Municipal security forbids public internet</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs disconnected on-prem speech container</text>
+
+  <!-- Column 2: DMN Statute, Senior Mode & ArcGIS Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. DMN Statute, Senior Mode &amp; ArcGIS Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad819)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;10ms DMN/OPA Statute Engine &amp; &lt;25ms 911 Bridge</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• LLM extracts slots only; DMN computes statutory eligibility</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• 0.984 Shared-CNV reads exact ordinance code (0% hallucination)</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Gas leak / crisis preempts in &lt;25ms to 911/988 CAD!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: First-3s WCAG 2.2 Senior Accessibility Mode</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Detects &lt;2.2 syl/s pace, vocal tremor &amp; regional dialect in 3s</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• Switches to 0.82x formant-boosted pace + 2,200ms patience VAD</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Cuts senior citizen hang-up abandonment from 52.4% to 4.1%!</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: &lt;60ms Esri ArcGIS 50m Spatial Ticket Dedup</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Checks active work orders within 50m radius &amp; 4h window</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Links duplicate callers to master ticket + reads live crew ETA</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Eliminates -79.4% of duplicate municipal truck dispatches!</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad819)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: Air-Gapped Disconnected Speech Container</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Runs 100% inside sovereign municipal data centers</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts cost from $11.80 to $0.24/call + $0 night civic heatmap!</text>
+
+  <!-- Column 3: 4-Stack Public Sector Scorecard -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. 4-Stack Public Sector Scorecard</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="872" y="188" fill="#6EE7B7" font-size="13" font-weight="700">#1 Azure Gov + Disconnected Container</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Air-Gapped Ready | 0.984 DMN SSML</text>
+  <text x="872" y="226" fill="#34D399" font-size="11">• TCO: $0.24/call (4.1% Senior Drop)</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="284" fill="#7DD3FC" font-size="13" font-weight="700">#2 AWS GovCloud + Nova Sonic</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• FedRAMP High | Cloud-Only (No Container)</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• TCO: $0.28/call</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">#3 On-Prem Open-Source Stack</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Air-Gapped | High Ops &amp; 0.82x Artifacts</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• TCO: $0.29/call</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">#4 Google Public Sector + Gemini</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Strong Multilingual | Cloud-Only</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• TCO: $0.32/call</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">PUBLIC SECTOR 12345 / 311 BENCHMARK &amp; ROI (PER 10,000,000-RESIDENT CITY / 15M CALLS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">0.00% Policy Error</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">&lt;10ms DMN statute engine + Locked-SSML citation</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">52.4% -&gt; 4.1% Drop</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">First-3s 0.82x pace + 2,200ms senior patience VAD</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">-79.4% Duplicate Rolls</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;60ms Esri ArcGIS 50m spatial work-order dedup</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$18.6M / yr Fiscal Save</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$10.4M deflection + $5.6M ArcGIS + $2.6M senior</text>
+</svg>

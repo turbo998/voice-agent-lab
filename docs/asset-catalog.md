@@ -2,7 +2,7 @@
 
 > **语言 / Language**: **中文** | [English](./asset-catalog.en.md) · **返回总览**: [README](../README.md)
 
-本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **818 篇中英双语企业级架构选型与行业落地方案指南**。
+本目录汇总 `voice-agent-lab` 面向 **AI Solution Architect（解决方案架构师）** 的核心交付资产，涵盖**交互式门户与评测报告**、**架构与售前白皮书**、**可运行原型（PoC）**以及 **819 篇中英双语企业级架构选型与行业落地方案指南**。
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 三、架构师核心选型指南（818 篇中英双语专题 FAQ）
+## 三、架构师核心选型指南（819 篇中英双语专题 FAQ）
 
 ### 3.1 基础架构、模型与语音通道接入（11 篇）
 1. **级联架构（ASR→LLM→TTS）vs 原生端到端语音（Native S2S）选型**：[中文](./cascaded-vs-s2s-semantic-turn-faq.md) | [EN](./cascaded-vs-s2s-semantic-turn-faq.en.md)
@@ -66,7 +66,7 @@
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（795 篇）
+### 3.3 高价值企业行业解决方案蓝图（796 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -862,3 +862,4 @@
 816. **电信运营商与宽带 ISP 智能客服（`OLT` 光功率预判、光猫视觉自愈 `TR-069` 与防 `SIM-Swap` 盗号）架构设计及四大技术栈选型对比：`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`——从“挖断光缆打爆万户热线、冤枉派单上门亏 $185 与社工骗补 eSIM 盗号”到“89.2% 断网风暴秒级分流、-76.4% 空跑率与千万用户年省 $1,920 万”（对比四大电信语音技术栈万级脉冲并发与多模态排障，通过振铃 `<65ms` 局端 `OLT` 光功率预判配 `50GB` 应急热点秒级拦截 `89.2%` 断网洪峰、`1.2s` 拍光猫指示灯联调 `TR-069` 砍掉 `-76.4%` `$185` 冤枉上门、以及 `Zero-Voice-SIM-Swap` 物理硬锁与 `FTC` 2次拒绝即退订每千万用户年省 `+$1,920万`）方案**：[中文](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.md) | [EN](./telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.en.md)
 817. **跨境电商全球 20 语种智能售后（`RMA` 换货挽留与 `<5ms` 免退货 `Keep-It` 算子）、海关税号秒级补交（`CPF / RFC / PCCC`）与末端派送架构设计及四大技术栈选型对比：`Azure Voice Live` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram`——从“跨国退货倒贴 $8.50 运费、海关缺税号弃件率 38% 与派送贴条空跑”到“44.2% 退改换挽回、-74.2% 清关弃件与千万包裹年创效 $1,640 万”（对比四大技术栈 20+ 出海语种地道度与跨时区算力复用，通过 `+15%` 换码奖励挽回 `44.2%` 退单配 `<5ms` `Net_Recovery <= $0` 自动免退货、`<10ms Modulo-11` 当场验真拉美/韩国海关税号、以及 `10s` 派送员同传门禁救援每千万包裹年创效 `+$1,640万`）方案**：[中文](./cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.md) | [EN](./cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.en.md)
 818. **医药企业医学信息咨询（`Pharma MedInfo：Veeva MLR` 零超适应症锁）、药物警戒不良反应秒级捕获（`PV Sentinel：ICH E2B(R3)`）与患者援助（`PSP AKS` 合规）架构设计及四大技术栈选型对比：`Azure Voice Live + Dragon` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `Pipecat + Deepgram Medical`——从“药学博士坐席 $38/通、闲聊漏报不良反应被 FDA 警告与错发补贴卡触犯反回扣法”到“0.00% 超适应症幻觉、100% 隐性 AE 捕获与药企年创效 $1,520 万”（对比四大医药语音技术栈药典识别率与合规控制，通过 `Veeva MLR` 哈希签名配 `0.984 Shared-CNV` 逐字宣读与 `Off-Label MIRF` 自动转 `MSL`、常驻旁路 `<90ms MedDRA` 哨兵 `15s` 自动生成 `ICH E2B(R3)`、以及 `<60ms EDI 270` 反回扣法隔离墙每 50万通年创效 `+$1,520万`）方案**：[中文](./pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.md) | [EN](./pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.en.md)
+819. **政务便民服务热线（`12345 / 311`）、社保政策零幻觉裁决（`DMN / OPA`）、市政抢修 `<60ms ArcGIS` 50米并单与适老化方言（`0.82x` 慢速）架构设计及四大技术栈选型对比：`Azure Voice Live / 政务边缘容器` vs. `AWS GovCloud + Nova Sonic` vs. `Google Public Sector` vs. `政务云开源自建`——从“暴雨占线 45 分钟、AI 瞎编补贴被录音曝光与老人讲方言被抢话”到“0.00% 政策幻觉、-79.4% 重复派单与千万市民城市年省 $1,860 万”（对比四大政务语音技术栈专网离线容器与适老化能力，通过 `<10ms DMN/OPA` 法规决策表配锁定 `SSML` 宣读红头文件文号实现 `0.00%` 政策幻觉、首 3s 适老化探针切 `0.82x` 慢速方言与 `2,200ms` 耐心窗将高龄放弃率从 `52.4%` 压至 `4.1%`、以及 `<60ms ArcGIS` `50m` 并单每千万人口城市年省 `+$1,860万`）方案**：[中文](./government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.md) | [EN](./government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.en.md)

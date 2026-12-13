@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 818 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 818 Guides](#-2-818-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 819 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 819 Guides](#-2-819-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 818 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 819 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (795 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (796 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -892,6 +892,7 @@ flowchart LR
 816. **Telecom Carrier & Broadband ISP Concierge (`<65ms OLT` Optical Probe, `TR-069` `ONT` Vision Self-Cure & `Zero-Voice-SIM-Swap`) Architecture & 4-Stack Selection Guide (`Azure Voice Live + ACS` vs. `AWS Connect + Nova Sonic` vs. `Google CCAI Gemini Live` vs. `LiveKit + Deepgram`): Cuts `$185` False Truck Rolls by `76.4%` (`1.2s` `ONT` LED Photo + `TR-069`), Deflects `89.2%` of Fiber-Cut Storms (`50GB` Hotspot), Locks `0.00%` `SIM-Swap` Fraud & Saves `$19.2M/yr` per 10M Subscribers**: [EN](./docs/telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.en.md) | [中文](./docs/telecom-isp-broadband-outage-ont-vision-simswap-azure-vs-connect-gemini-livekit-selection-faq.md)
 817. **Cross-Border E-Commerce 20-Language `RMA` (`<5ms` `Keep-It` Reverse-Freight Math), Customs Tax-ID Rescue (`CPF / RFC / PCCC Modulo-11`) & Last-Mile Delivery Architecture & 4-Stack Selection Guide (`Azure Voice Live` vs. `Google Gemini Live` vs. `AWS Nova Sonic` vs. `LiveKit + Deepgram`): Converts `44.2%` of Returns to Exchanges, Saves `$8.50/Order` via `Net_Recovery <= $0` `Keep-It`, Cuts Customs Abandonment by `74.2%` & Generates `$16.4M/yr` per 10M Parcels**: [EN](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.en.md) | [中文](./docs/cross-border-ecommerce-rma-customs-parcel-azure-vs-gemini-nova-livekit-selection-faq.md)
 818. **Pharma Medical Information (`Veeva Vault MLR` Zero-Off-Label Lock), Pharmacovigilance Sentinel (`<90ms MedDRA & 15s ICH E2B(R3)`) & Patient Support (`PSP EDI 270 AKS` Firewall) Architecture & 4-Stack Selection Guide (`Azure Voice Live + Dragon` vs. `AWS Nova Sonic` vs. `Google Gemini Live` vs. `Pipecat + Deepgram Medical`): Cuts Per-Call Cost from `$38.00 → $0.31`, Locks `0.00%` Off-Label Claims, Captures `100.0%` of Casual `AEs` & Generates `$15.2M/yr` per 500k Calls**: [EN](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.en.md) | [中文](./docs/pharma-medinfo-veeva-pv-e2b-psp-azure-vs-nova-gemini-pipecat-selection-faq.md)
+819. **Public Sector Citizen Hotline (`311 / 12345`), Statute-Locked `DMN / OPA` Benefits Engine, `<60ms Esri ArcGIS` 50m Deduplication & Senior Accessibility (`WCAG 2.2`: `0.82x` Pace & `2,200ms` Patience VAD) Architecture & 4-Stack Selection Guide (`Azure Voice Live / Disconnected Container` vs. `AWS GovCloud + Nova Sonic` vs. `Google Public Sector` vs. `On-Prem Open-Source`): Locks `0.00%` Policy Hallucination, Cuts Senior Hang-Ups from `52.4% → 4.1%`, Eliminates `79.4%` of Duplicate Dispatches & Saves `$18.6M/yr` per 10M-Resident City**: [EN](./docs/government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.en.md) | [中文](./docs/government-12345-311-dmn-arcgis-senior-voice-azure-vs-aws-gov-gemini-edge-selection-faq.md)
 
 ---
 
@@ -907,7 +908,7 @@ voice-agent-lab/
 │   ├── voxcpm2-benchmark-cards*.html     # VoxCPM2 vs. Azure Speech 48kHz Acoustic 7-Card Decks (EN & zh-CN)
 │   ├── voxcpm2-workbench.html            # VoxCPM2 vs. Azure Speech Hybrid Router, TCO & PSD Workbench
 │   └── case-study.html                   # Global 6-language smart-hardware voice CS case study
-├── docs/                                 # Bilingual architecture whitepapers, asset catalog & 365 SA selection guides
+├── docs/                                 # Bilingual architecture whitepapers, asset catalog & 819 SA selection guides
 ├── assets/svg/                           # Clean visual architecture summary infographics (SVG)
 ├── experiments/                          # Reproducible PoCs (Azure Speech Diarization, VoxCPM2 DSP & GPT-Live)
 ├── packages/                             # Zero-dependency TypeScript production guardrail modules
