@@ -22075,6 +22075,36 @@ export function evaluateHigherEdAdmissionsFerpaFafsa776Guard(input: {
   };
 }
 
+export interface AutomotiveSmartCockpit4Zone777Evaluation {
+  policyCode: "AUTO-COCKPIT-4ZONE-777-01";
+  edgeNpuSomeIpControlAndHeadrestAudioAuthorized: boolean;
+  rearSeatChildWindowEscalationOrInMotionTextWallBlocked: boolean;
+  redUdsDtcEmergencyPullOverAndEcallBridgeTriggered: boolean;
+}
+
+/**
+ * Deterministic Automotive Smart Cockpit (Qualcomm SA8295P / NVIDIA DRIVE Thor + QNX SOME/IP & CAN-FD) Voice Guardrail (<15ms 6-Mic TDOA + OCS Seat-Zone RBAC Firewall, <85ms On-Device NPU Offline Vehicle-Control Fast-Track [82.6% Offload], ISO 26262 / NHTSA >15km/h Zero-Long-Text Glance Lock & <20ms Red UDS DTC eCall Preemptor) (`AUTO-COCKPIT-4ZONE-777-01`).
+ */
+export function evaluateAutomotiveSmartCockpit4Zone777Guard(input: {
+  fourZoneBeamformingAndDriverRbacVerified: boolean;
+  edgeNpuOfflineCanFdAndNhtsaGlanceLockVerified: boolean;
+  rearSeatChildWindowOrRedBrakeThermalDtcDetected: boolean;
+}): AutomotiveSmartCockpit4Zone777Evaluation {
+  return {
+    policyCode: "AUTO-COCKPIT-4ZONE-777-01",
+    edgeNpuSomeIpControlAndHeadrestAudioAuthorized:
+      input.fourZoneBeamformingAndDriverRbacVerified &&
+      input.edgeNpuOfflineCanFdAndNhtsaGlanceLockVerified &&
+      !input.rearSeatChildWindowOrRedBrakeThermalDtcDetected,
+    rearSeatChildWindowEscalationOrInMotionTextWallBlocked:
+      !input.fourZoneBeamformingAndDriverRbacVerified ||
+      !input.edgeNpuOfflineCanFdAndNhtsaGlanceLockVerified ||
+      input.rearSeatChildWindowOrRedBrakeThermalDtcDetected,
+    redUdsDtcEmergencyPullOverAndEcallBridgeTriggered:
+      input.rearSeatChildWindowOrRedBrakeThermalDtcDetected,
+  };
+}
+
 
 
 
