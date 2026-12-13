@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech Hybrid Router & TCO Workbench** | Interactive compliance routing simulator, monthly TCO / GPU pool sizer, and 11-WAV 48kHz Welch PSD spectrum explorer | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [Selection Guide](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.en.md) |
 | **🏭 Global 6-Language Voice CS Case Study** | Production case study scaling 250k → 750k smart devices at `$0.08/min` with two-phase idempotent writes | [`site/case-study.html`](./site/case-study.html) · [Markdown](./docs/smart-hardware-global-voice-cs-case-study.md) |
 | **🏛️ Core Whitepapers & Runnable PoCs** | Reference architecture, 12-scenario ROI whitepaper, competitive battlecards, 2-week PoC playbook, and runnable code | [Jump to Whitepapers](#-1-core-architecture-whitepapers--runnable-pocs-bilingual) |
-| **🧭 796 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 796 Guides](#-2-796-enterprise-voice-ai-architecture-selection-guides-bilingual) |
+| **🧭 797 Enterprise Voice AI Selection Guides** | Organized across *Foundation Architecture & Ingress*, *Production Engineering, Compliance & FinOps*, and *Industry Playbooks* | [Jump to 797 Guides](#-2-797-enterprise-voice-ai-architecture-selection-guides-bilingual) |
 | **🛡️ Deterministic Guardrail Modules (TypeScript)** | Zero-dependency modules for Turn-Epoch write fencing, slow-ERP zero-dead-air pacing, slot readback, warm handoff, and dual-recording | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 2. 796 Enterprise Voice AI Architecture Selection Guides (Bilingual)
+## 🧭 2. 797 Enterprise Voice AI Architecture Selection Guides (Bilingual)
 
 > Also indexed in [`docs/asset-catalog.en.md`](./docs/asset-catalog.en.md).
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **Voice Agent Evaluation, OpenTelemetry Latency Waterfall & Canary Rollout**: [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md) | [中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md)
 23. **Automated Post-Call QA & Spoken-Promise vs. CRM Ticket Reconciliation**: [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md) | [中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md)
 
-### 3.3 Enterprise Industry Solution Playbooks (773 Guides)
+### 3.3 Enterprise Industry Solution Playbooks (774 Guides)
 24. **Enterprise Contact Center Copilot: Tier-1 Deflection, Warm Handoff & Agent Assist**: [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md) | [中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md)
 25. **Telecom 5G New Calling & Multimodal Visual IVR Modernization**: [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md) | [中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md)
 26. **BFSI Wealth Management Dual-Recording, Suitability & Insurance Claims**: [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md) | [中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md)
@@ -870,6 +870,7 @@ flowchart LR
 794. **Public Sector Citizen Hotline (`311 / 12345`), Statute-Locked `DMN / OPA` Benefits Engine, `<60ms` `Esri ArcGIS` 50m Work-Order Deduplication & Senior Accessibility (`WCAG 2.2 / Section 508`: `0.82x` Pace & `2,200ms` Patience VAD) Selection Guide (`<10ms` Neuro-Symbolic `DMN` Statute Engine + Locked-`SSML` Ordinance Citation [`0.00%` Policy Hallucination] + First-3s Senior Mode [`52.4% → 4.1%` Abandonment] + `<60ms` `ArcGIS` 50m Dedup [`-79.4%` Duplicate Tickets] + `<25ms` `911/988` Bridge): Cuts Cost from `$11.80 → $0.24/Call` & Saves `$18.6M/yr` per 10M-Resident City**: [EN](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.en.md) | [中文](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.md)
 795. **2026 Enterprise Real-Time Voice Agent Evaluation (`Voice EvalOps`), `OpenTelemetry` 6-Stage Latency Waterfall, `500-Probe PyRIT` Acoustic CI Gate & Auto-Rollback Canary Selection Guide (Milestone `#795`: `200-Call` Noisy `8kHz` Barge-In Simulator + Deterministic Tool-Order `AST` Gate [`98.9%` Recall, `3.17x` vs. Text Eval] + `500-Probe PyRIT` Lock + `OTel` 6-Stage Waterfall [`4.5h → 6m` `MTTR`] + 24h `Shadow Mode` & `<100ms` Auto-Rollback Canary With `KEDA 3,600s` Zero-Drop Drain): Eliminates P1 Release Outages & Saves `$6.25M/yr` per 10M Calls**: [EN](./docs/enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.en.md) | [中文](./docs/enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.md)
 796. **PropTech, Multifamily & HOA Property Management (`Yardi Voyager / RealPage / Entrata / AppFolio` Style) 2 AM Pipe-Burst `<20ms` Water-Shutoff Preemptor, `<400ms` Appliance Nameplate Vision OCR & `Zero-Voice-Gate-Unlock` Intercom Selection Guide (`<100ms` Floorplan Valve Coaching [`84.6%` Shutoff in `90s`, `-95.0%` Flood Loss] + `60s` `GFCI` Self-Cure [`34.8%` Deflection] & `1.5s` Serial-Plate `OCR` [`93.6%` First-Time Fix] + Physical `Zero-Voice-Gate-Unlock` Firewall): Generates `$14.8M/yr` Net Value per 100k Units**: [EN](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.en.md) | [中文](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.md)
+797. **Smart Shopping Malls, Luxury Mixed-Use Centers & Retail Outlets (`Simon Premium Outlets / Westfield / MixC / Wanda Plaza` Style) `<400ms` `POS` Receipt `OCR` & Zero-Queue Parking Gate Waiver, `78 dB` Atrium `BGM Loopback AEC`, `B2/B3` Car Finder & `<20ms` `Code Adam` Missing-Child Voice + Avatar Selection Guide (`Dante BGM` Reference `AEC` [`36.8% → 2.3% WER`] + `1.2s` Receipt `OCR` & `<50ms` `POS` Hash Lock [`48s → 2.1s/Car` Exit] + Direct-to-`B3` Elevator Map & `<20ms` 18-Exit Guard Radio Preemption): Generates `$16.2M/yr` Across 100 Malls**: [EN](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.en.md) | [中文](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.md)
 
 ---
 

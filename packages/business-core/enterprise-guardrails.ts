@@ -22675,6 +22675,36 @@ export function evaluateProptechYardiWaterShutoff796Guard(input: {
   };
 }
 
+export interface SmartMallReceiptParkingCodeAdam797Evaluation {
+  policyCode: "SMART-MALL-AVATAR-797-01";
+  posReceiptParkingWaiverAndB3ElevatorMapAuthorized: boolean;
+  duplicateReceiptFraudOrAtriumBgmFalseWakeBlocked: boolean;
+  codeAdam18ExitLockdownOrTierUpsellCouponTriggered: boolean;
+}
+
+/**
+ * Deterministic Smart Shopping Mall & Retail Outlets (MixC / Wanda / Simon Outlets) Voice + Avatar Guardrail (Dante BGM Reference Loopback AEC [>28dB Music Cut] + 1.2m RGB-D Lip-Sync VAD [2.3% WER in 78dB Atrium], <400ms Receipt Camera OCR + <50ms POS Serial Hash Lock [2.1s/Car LPR Exit], Direct-to-B3 Elevator Car Finder & <20ms Code Adam 18-Exit Security Radio Preemption) (`SMART-MALL-AVATAR-797-01`).
+ */
+export function evaluateSmartMallReceiptParkingCodeAdam797Guard(input: {
+  bgmLoopbackAecAndPosReceiptOcrVerified: boolean;
+  directB3ElevatorNavAndCodeAdamPreemptVerified: boolean;
+  missingChildCodeAdamOrDuplicateReceiptDetected: boolean;
+}): SmartMallReceiptParkingCodeAdam797Evaluation {
+  return {
+    policyCode: "SMART-MALL-AVATAR-797-01",
+    posReceiptParkingWaiverAndB3ElevatorMapAuthorized:
+      input.bgmLoopbackAecAndPosReceiptOcrVerified &&
+      input.directB3ElevatorNavAndCodeAdamPreemptVerified &&
+      !input.missingChildCodeAdamOrDuplicateReceiptDetected,
+    duplicateReceiptFraudOrAtriumBgmFalseWakeBlocked:
+      !input.bgmLoopbackAecAndPosReceiptOcrVerified ||
+      !input.directB3ElevatorNavAndCodeAdamPreemptVerified ||
+      input.missingChildCodeAdamOrDuplicateReceiptDetected,
+    codeAdam18ExitLockdownOrTierUpsellCouponTriggered:
+      input.missingChildCodeAdamOrDuplicateReceiptDetected,
+  };
+}
+
 
 
 

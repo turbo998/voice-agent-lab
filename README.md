@@ -19,7 +19,7 @@
 | **🧮 VoxCPM2 vs. Azure Speech 混合路由与 TCO 工作台** | 交互式企业语音合规路由模拟器、月度 TCO / GPU 池容量精算与 11 组 48kHz 样音 Welch 频谱分析器 | [`site/voxcpm2-workbench.html`](./site/voxcpm2-workbench.html) · [选型与实测指南](./docs/voxcpm2-vs-azure-speech-tts-benchmark-selection-faq.md) |
 | **🏭 出海智能硬件 6 语种语音客服案例** | 25 万 → 75 万台设备全球客服扩容复盘：`$0.08/分钟` 成本、两阶段幂等写入与路由评测 | [`site/case-study.html`](./site/case-study.html) · [中文复盘](./docs/smart-hardware-global-voice-cs-case-study.zh-CN.md) |
 | **🏛️ 核心架构白皮书与可运行 PoC** | 参考架构白皮书、12 大场景 ROI 白皮书、竞品 Battlecards、两周 PoC 手册与实测代码 | [查看白皮书与 PoC](#-一核心架构白皮书与可运行-poc中英双语) |
-| **🧭 796 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 796 篇选型指南](#-二796-篇企业级语音架构选型指南中英双语) |
+| **🧭 797 篇企业级语音架构选型指南** | 系统覆盖“模型与通道接入”、“生产工程/合规/FinOps”与“重点行业解决方案”三大支柱 | [浏览 797 篇选型指南](#-二797-篇企业级语音架构选型指南中英双语) |
 | **🛡️ 确定性生产护栏模块 (TypeScript)** | 零依赖实现打断纪元写栅栏、慢速 ERP 零冷场垫音、高危槽位二次复述与财富双录门控 | [`packages/`](./packages) |
 
 ---
@@ -65,7 +65,7 @@ flowchart LR
 
 ---
 
-## 🧭 二、796 篇企业级语音架构选型指南（中英双语）
+## 🧭 二、797 篇企业级语音架构选型指南（中英双语）
 
 > 完整分类说明亦可参阅 [`docs/asset-catalog.md`](./docs/asset-catalog.md)。
 
@@ -96,7 +96,7 @@ flowchart LR
 22. **企业语音智能体评测体系、OpenTelemetry 全链路延迟瀑布与灰度发布**：[中文](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.md) | [EN](./docs/enterprise-voice-agent-evaluation-observability-redteaming-selection-faq.en.md)
 23. **话后自动化全量质检（Post-Call QA）与口头承诺 vs CRM 工单对账**：[中文](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.md) | [EN](./docs/voice-postcall-promise-ticket-reconciliation-qa-faq.en.md)
 
-### 3.3 高价值企业行业解决方案蓝图（773 篇）
+### 3.3 高价值企业行业解决方案蓝图（774 篇）
 24. **企业联络中心 AI Copilot：一线智能分流、人机热交接与实时坐席辅助**：[中文](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.md) | [EN](./docs/contact-center-ai-copilot-tier1-deflection-agent-assist-selection-faq.en.md)
 25. **运营商 5G 新通话与多模态可视化 IVR（Visual IVR）现代化改造**：[中文](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.md) | [EN](./docs/telecom-5g-new-calling-visual-ivr-modernization-selection-faq.en.md)
 26. **银行财富管理智能双录（Dual-Recording）、适当性核验与保险理赔语音方案**：[中文](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.md) | [EN](./docs/bfsi-wealth-dual-recording-claims-compliant-outbound-voice-selection-faq.en.md)
@@ -870,6 +870,7 @@ flowchart LR
 794. **政务便民服务热线（`12345 / 311 Citizen Services`）、社保税务资格红头文件确定性裁决（`DMN / OPA` 零幻觉政策锁）、市政抢修 `<60ms` `ArcGIS` 50米空间并单与适老化无障碍（`WCAG 2.2 / Section 508`：`0.82x` 慢速方言与 `2,200ms` 耐心等待窗）实时语音 AI 架构设计及选型指南：从“占线 40 分钟、AI 瞎编补贴标准被市民录音投诉与老人讲方言被抢话挂断”到“0.00% 政策幻觉、-79.4% 重复派单与千万市民城市年省 $1,860 万”（通过大模型仅采槽位配 `<10ms` `DMN/OPA` 确定性法规引擎与锁定 `SSML` 宣读红头文件文号实现 `0.00%` 政策幻觉、首 3 秒声学探针自动切 `0.82x` 慢速方言与 `2,200ms` 耐心等待窗将高龄放弃率从 `52.4%` 压至 `4.1%`、以及 `<60ms` `Esri ArcGIS` 50米半径空间并单砍掉 `-79.4%` 重复派单每千万人口城市年省 `+$1,860万`）方案**：[中文](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.md) | [EN](./docs/government-12345-311-dmn-statute-lock-arcgis-dedup-senior-accessibility-voice-selection-faq.en.md)
 795. **2026 企业级实时语音智能体评测体系（`Voice EvalOps`）、`OpenTelemetry` 端到端毫秒级延迟瀑布（`6-Stage Latency Waterfall`）、`500-Probe PyRIT` 声学红队 CI 门禁与金丝雀自动回滚发布（`Shadow & Auto-Rollback Canary`）架构设计及选型总纲（里程碑 `#795`）：从“改一行 Prompt 上线变人工智障、慢 3 秒各部门甩锅与全量发版炸穿客服中心”到“100% 带病版本拦截、6 分钟定位慢瓶颈与千万通电话年避损 $625 万”（通过 `200` 路 `8kHz` 带噪打断仿真配确定性工具顺序 `AST` 断言与 `500` 条 `PyRIT` 声学红队门禁实现 `98.9%` 发版前缺陷召回、`OpenTelemetry` 6段毫秒级延迟瀑布将慢排障 `MTTR` 从 `4.5h` 压至 `6m`、以及 24h 影子跟读配 `<100ms` 金丝雀自动回滚与 `KEDA 3600s` 零掉线排空每千万通年避损 `+$625万`）方案**：[中文](./docs/enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.md) | [EN](./docs/enterprise-voice-evalops-otel-latency-waterfall-pyrit-ci-canary-2026-selection-faq.en.md)
 796. **住宅与商业物业管理（`PropTech / Multifamily & HOA：Yardi Voyager / RealPage / Entrata / AppFolio / 万科物业 / 碧桂园服务 / 绿城服务` 级架构）凌晨爆管 `<20ms` 总水阀导航抢占、家电报修 `<400ms` 铭牌视觉带件上门与门禁零口头放行（`Zero-Voice-Gate-Unlock`）实时语音 AI 架构设计及选型指南：从“半夜爆管泡烂三层楼赔 $28,000 与师傅空跑抄型号白烧 $165”到“-95% 水损止血、93.6% 一次修好率与十万套公寓年省 $1,480 万”（通过 `<20ms` 爆管抢占配 `<100ms` 户型图总水阀位置语音导航在 90秒内止水砍掉 `-95.0%` 水损、60秒自排障免掉 `34.8%` 空跑配 `<400ms` 家电铭牌 `Vision OCR` 预锁备件将一次修好率提至 `93.6%`、以及门禁物理零直开权每十万套房源年增效 `+$1,480万`）方案**：[中文](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.md) | [EN](./docs/proptech-multifamily-yardi-realpage-water-shutoff-appliance-ocr-gate-voice-concierge-selection-faq.en.md)
+797. **大型商业综合体、连锁购物中心与奥特莱斯（`Smart Mall / Outlets：万象城 / 万达广场 / 太古里 / 大悦城 / Simon Premium Outlets / Westfield` 级架构）小票 `<400ms` 视觉拍立积与地库零排队消磁停车费、中庭 `78dB` 背景音乐回路消除（`BGM Loopback AEC`）、`B2/B3` 反向寻车及走失儿童 `<20ms` `Code Adam` 联动实时语音与数字人导购架构设计及选型指南：从“周末地库出口堵车 40 分钟、中庭吵得大屏听不见与客服台排长队录小票”到“2.1秒抬杆通行、78dB 噪音下 2.3% 极低词错率与百座商场年创效 $1,620 万”（通过 `Dante BGM` 广播参考流物理消除中庭背景歌 `>28dB` 配 `1.2m` 唇动锁将 `WER` 压至 `2.3%`、`1.2s` 闪拍小票 `POS` 流水防重秒抵停车费将出口抬杆压至 `2.1s/车`、直达 `B3` 电梯防呆寻车、以及 `<20ms` `Code Adam` 强插 18 门安保耳麦每百座商场年创效 `+$1,620万`）方案**：[中文](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.md) | [EN](./docs/smart-shopping-mall-outlets-receipt-ocr-parking-waiver-bgm-aec-code-adam-voice-avatar-selection-faq.en.md)
 
 ---
 

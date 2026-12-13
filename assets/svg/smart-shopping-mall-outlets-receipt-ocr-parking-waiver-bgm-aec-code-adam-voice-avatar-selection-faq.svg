@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad797" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111C2D"/>
+    </linearGradient>
+    <linearGradient id="headerGrad797" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad797" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad797" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="url(#bgGrad797)" rx="16"/>
+  <rect x="24" y="20" width="1152" height="74" rx="12" fill="url(#headerGrad797)"/>
+  <text x="48" y="51" fill="#FFFFFF" font-size="20" font-weight="700">Smart Shopping Mall &amp; Outlets: BGM-AEC Avatar, Receipt OCR Parking &amp; Code Adam</text>
+  <text x="48" y="75" fill="#E0F2FE" font-size="13">Dante BGM Loopback AEC (&gt;28 dB Cut, 2.3% WER) · 1.2s Receipt OCR -&gt; 2.1s LPR Exit · B3 Elevator Car Finder · &lt;20ms Code Adam</text>
+  <rect x="946" y="34" width="208" height="44" rx="8" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="1050" y="53" fill="#38BDF8" font-size="11" font-weight="700" text-anchor="middle">POLICY GUARDRAIL</text>
+  <text x="1050" y="70" fill="#F8FAFC" font-size="10" text-anchor="middle">SMART-MALL-AVATAR-797-01</text>
+
+  <!-- Column 1: 78 dB Atrium Kiosk & Mobile Shopper Ingress -->
+  <rect x="24" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="24" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="44" y="136" fill="#38BDF8" font-size="14" font-weight="700">1. 78 dB Atrium Kiosk &amp; Shopper Ingress</text>
+
+  <rect x="42" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="56" y="188" fill="#7DD3FC" font-size="13" font-weight="700">78 dB Atrium Music &amp; Crowd Reverb</text>
+  <text x="56" y="208" fill="#CBD5E1" font-size="11">• Overhead pop BGM + 1.4s marble reverb</text>
+  <text x="56" y="226" fill="#CBD5E1" font-size="11">• Naive kiosks suffer 36.8% WER &amp; 45% false wake</text>
+
+  <rect x="42" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="56" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Paper Receipt Points &amp; Parking Waiver</text>
+  <text x="56" y="304" fill="#CBD5E1" font-size="11">• 30 shoppers queued at L1 desk with receipts</text>
+  <text x="56" y="322" fill="#CBD5E1" font-size="11">• 48s/car exit-gate gridlock in B2/B3 ramp</text>
+
+  <rect x="42" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="56" y="380" fill="#FCD34D" font-size="13" font-weight="700">Lost Car in B2 / B3 Basement Garage</text>
+  <text x="56" y="400" fill="#CBD5E1" font-size="11">• Escalators stop at B1; shopper stranded</text>
+  <text x="56" y="418" fill="#CBD5E1" font-size="11">• Needs direct-to-B3 elevator routing in &lt;15ms</text>
+
+  <rect x="42" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+  <text x="56" y="476" fill="#FCA5A5" font-size="13" font-weight="700">Missing Child (&quot;Code Adam&quot;) Emergency</text>
+  <text x="56" y="496" fill="#CBD5E1" font-size="11">• &quot;My 4yo in a yellow jacket is missing on L2!&quot;</text>
+  <text x="56" y="514" fill="#CBD5E1" font-size="11">• Needs 3-second all-exit guard radio lockdown</text>
+
+  <!-- Column 2: Deterministic BGM-AEC, Receipt OCR & Code Adam Plane -->
+  <rect x="382" y="112" width="436" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="382" y="112" width="436" height="38" rx="12" fill="#0F172A"/>
+  <text x="402" y="136" fill="#F43F5E" font-size="14" font-weight="700">2. BGM-AEC, Receipt OCR &amp; Code Adam Plane</text>
+
+  <rect x="400" y="166" width="400" height="88" rx="8" fill="url(#dangerGrad797)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <text x="416" y="188" fill="#FFFFFF" font-size="13" font-weight="700">Gate A: &lt;20ms Code Adam 18-Exit Radio Preemptor</text>
+  <text x="416" y="208" fill="#FFE4E6" font-size="11">• Immediately interrupts retail flow on missing-child alert</text>
+  <text x="416" y="225" fill="#FFE4E6" font-size="11">• Extracts `[Age, Jacket_Color, Last_Store]` in 3 seconds</text>
+  <text x="416" y="242" fill="#FFFFFF" font-size="11" font-weight="700">• Broadcasts to all 18 perimeter guard radios + CCTV Re-ID!</text>
+
+  <rect x="400" y="268" width="400" height="84" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="416" y="290" fill="#7DD3FC" font-size="13" font-weight="700">Gate B: Dante BGM Loopback AEC + 1.2m Lip-Sync VAD</text>
+  <text x="416" y="310" fill="#CBD5E1" font-size="11">• Subtracts live mall PA music feed by &gt;28 dB before STT</text>
+  <text x="416" y="327" fill="#CBD5E1" font-size="11">• RGB-D camera gates STT on active lip motion within 1.2m</text>
+  <text x="416" y="343" fill="#38BDF8" font-size="11">• Cuts 78 dB atrium WER from 36.8% -&gt; 2.3% (0.2% false wake!)</text>
+
+  <rect x="400" y="366" width="400" height="84" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="416" y="388" fill="#FCD34D" font-size="13" font-weight="700">Gate C: 1.2s Receipt OCR + &lt;50ms POS Hash &amp; LPR Gate</text>
+  <text x="416" y="408" fill="#CBD5E1" font-size="11">• Verifies `SHA256(Store+Serial+Date)` against POS bus</text>
+  <text x="416" y="425" fill="#CBD5E1" font-size="11">• Whitelists license plate for 2.1s/car non-stop gate exit</text>
+  <text x="416" y="441" fill="#FCD34D" font-size="11">• Computes spend gap for next parking tier (+18.4% upsell!)</text>
+
+  <rect x="400" y="464" width="400" height="72" rx="8" fill="url(#emeraldGrad797)" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="416" y="486" fill="#FFFFFF" font-size="13" font-weight="700">Gate D: &lt;15ms Plate Search &amp; Direct-to-B3 Elevator Nav</text>
+  <text x="416" y="505" fill="#D1FAE5" font-size="11">• Filters out B1-only escalators; routes to B3 Elevator #3</text>
+  <text x="416" y="522" fill="#D1FAE5" font-size="11">• Cuts garage car-finding time from 22m to 3.5m (-84.1%)</text>
+
+  <!-- Column 3: Mall POS, Skidata Parking & Security Core -->
+  <rect x="840" y="112" width="336" height="440" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="840" y="112" width="336" height="38" rx="12" fill="#0F172A"/>
+  <text x="860" y="136" fill="#10B981" font-size="14" font-weight="700">3. Mall POS, Parking &amp; Security Core</text>
+
+  <rect x="858" y="166" width="300" height="82" rx="8" fill="#0F172A" stroke="#0EA5E9" stroke-width="1"/>
+  <text x="872" y="188" fill="#7DD3FC" font-size="13" font-weight="700">Tenant POS Bus &amp; CRM Loyalty</text>
+  <text x="872" y="208" fill="#CBD5E1" font-size="11">• Real-time receipt serial anti-fraud ledger</text>
+  <text x="872" y="226" fill="#CBD5E1" font-size="11">• Cross-tenant instant voucher engine</text>
+
+  <rect x="858" y="262" width="300" height="82" rx="8" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+  <text x="872" y="284" fill="#6EE7B7" font-size="13" font-weight="700">Skidata / Jieshun LPR &amp; Bay Cameras</text>
+  <text x="872" y="304" fill="#CBD5E1" font-size="11">• 2.1s/car zero-stop barrier whitelist</text>
+  <text x="872" y="322" fill="#CBD5E1" font-size="11">• 15-min pre-expiry SMS grace-period alert</text>
+
+  <rect x="858" y="358" width="300" height="82" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1"/>
+  <text x="872" y="380" fill="#FCD34D" font-size="13" font-weight="700">3D Indoor BIM &amp; Dining Waitlist</text>
+  <text x="872" y="400" fill="#CBD5E1" font-size="11">• Stroller/wheelchair &amp; B3 elevator graph</text>
+  <text x="872" y="418" fill="#CBD5E1" font-size="11">• Cross-floor restaurant table queueing</text>
+
+  <rect x="858" y="454" width="300" height="82" rx="8" fill="#0F172A" stroke="#A855F7" stroke-width="1"/>
+  <text x="872" y="476" fill="#D8B4FE" font-size="13" font-weight="700">18-Exit Security Radio &amp; CCTV Re-ID</text>
+  <text x="872" y="496" fill="#CBD5E1" font-size="11">• Instant Code Adam perimeter gate lock</text>
+  <text x="872" y="514" fill="#CBD5E1" font-size="11">• Clothing-color visual trajectory search</text>
+
+  <!-- Bottom KPI Banner -->
+  <rect x="24" y="568" width="1152" height="92" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="48" y="594" fill="#38BDF8" font-size="13" font-weight="700">PRODUCTION BENCHMARK &amp; RETAIL REIT IMPACT (ACROSS 100 SHOPPING MALLS / OUTLET CENTERS)</text>
+
+  <text x="48" y="624" fill="#F8FAFC" font-size="18" font-weight="700">36.8% -&gt; 2.3% Atrium WER</text>
+  <text x="48" y="644" fill="#94A3B8" font-size="11">Dante BGM loopback AEC (&gt;28 dB) + 1.2m lip gate</text>
+
+  <text x="335" y="624" fill="#34D399" font-size="18" font-weight="700">48s -&gt; 2.1s Gate Exit</text>
+  <text x="335" y="644" fill="#94A3B8" font-size="11">1.2s receipt OCR + POS hash (-86.4% ramp queue)</text>
+
+  <text x="630" y="624" fill="#FBBF24" font-size="18" font-weight="700">22m -&gt; 3.5m Car Finder</text>
+  <text x="630" y="644" fill="#94A3B8" font-size="11">&lt;15ms plate search + direct-to-B3 elevator map</text>
+
+  <text x="920" y="624" fill="#38BDF8" font-size="18" font-weight="700">$16.2M / yr Net Value</text>
+  <text x="920" y="644" fill="#94A3B8" font-size="11">$8.4M upsell + $4.9M labor + $2.9M bay turnover</text>
+</svg>
