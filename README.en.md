@@ -1,5 +1,9 @@
 # 🎙️ Enterprise Voice & Multimodal AI Lab (`voice-agent-lab`)
 
+<!-- repository-portfolio-navigation -->
+> [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · Keep domain ownership clear while preserving independent products, upstream forks, and historical links.
+<!-- /repository-portfolio-navigation -->
+
 [简体中文](./README.md) | **English** | [🌐 Live Interactive Architecture Portal](https://turbo998.github.io/voice-agent-lab/) | [📑 Full Bilingual Asset Catalog](./docs/asset-catalog.en.md)
 
 > **An Enterprise Voice & Multimodal AI Architecture Knowledge Base, Decision Matrix, Benchmark Suite, and Production Guardrail Toolkit built for AI Solution Architects.**

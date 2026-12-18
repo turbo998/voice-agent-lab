@@ -1,5 +1,9 @@
 # 🎙️ Enterprise Voice & Multimodal AI Lab (`voice-agent-lab`)
 
+<!-- repository-portfolio-navigation -->
+> [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 按领域划清仓库维护边界，保留独立产品、上游 fork 与历史链接。
+<!-- /repository-portfolio-navigation -->
+
 **简体中文** | [English](./README.en.md) | [🌐 在线交互式架构门户](https://turbo998.github.io/voice-agent-lab/) | [📑 完整双语资产目录](./docs/asset-catalog.md)
 
 > **面向 AI 解决方案架构师（AI Solution Architect）的企业级实时语音与多模态智能体架构知识库、选型决策矩阵、实测基准与生产级护栏工具箱。**
