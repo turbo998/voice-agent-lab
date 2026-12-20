@@ -16,6 +16,7 @@
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
 | 联络中心：媒体接通与上下文回执分离 | [选型 FAQ](./docs/contact-center-context-receipt-selection-faq.md) | [Selection FAQ](./docs/contact-center-context-receipt-selection-faq.en.md) | [合成验证](./experiments/voice-handoff-receipt/report.json) · [中文 7-Card](./site/handoff-receipt-cards.zh-CN.html) · [EN 7-Card](./site/handoff-receipt-cards.html) |
+| 跨国会议：同传修订与经批准的纪要 | [选型 FAQ](./docs/meeting-interpretation-revision-selection-faq.md) | [Selection FAQ](./docs/meeting-interpretation-revision-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/interpretation.report.json) · [中文 7-Card](./site/interpretation-selection-cards.zh-CN.html) · [EN](./site/interpretation-selection-cards.html) |
 
 ---
 

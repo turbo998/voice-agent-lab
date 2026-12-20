@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Revision-aware interpretation · synthetic 7-card evidence</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>Streaming translation cannot authorize an action item</h1><p>Separate audible interpretation, stable source evidence and approved decisions.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Scenarios / gates</h3>
+<p>International meetings</p><p>Three target languages</p><p>Revise provisional captions</p><p>Review amounts and negations</p></section><section><h3>Structured input</h3>
+<pre>{
+  &quot;segment&quot;: &quot;demo-1&quot;,
+  &quot;revision&quot;: 2,
+  &quot;text&quot;: &quot;Do not renew&quot;,
+  &quot;final&quot;: true
+}</pre></section><section><h3>Outputs</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p><p>Confirmed action: pending</p></section></div><aside>SYNTHETIC DEMO · Local architecture budget, no inference/audio tests; independently_reproduced=false.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: NEGATION REVISION</small><h1>One correction must update captions and the draft decision</h1><p>Renew becomes do not renew; early audio cannot authorize renewal.</p></header>
+<div class="evidence"><blockquote>Synthetic input: We should renew—sorry, do not renew until legal review.</blockquote><section class="decision">
+<b>caption</b> <span class="pill">choice</span><p>Show provisional text, then identify the correction</p>
+<small>Application revision policy, not model scoring · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>spoken translation</b> <span class="pill">choice</span><p>Played audio cannot be recalled; issue an explicit correction</p>
+<small>Interaction constraint · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>action item</b> <span class="pill">choice</span><p>Keep draft pending chair approval of non-renewal</p>
+<small>Business authorization · Confidence: not measured · Send to a human</small></section><aside>Final transcript does not mean legally or operationally approved.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four synthetic cases cover high-impact meeting mistakes</h1><p>Planned PoC acceptance cases, not completed model tests.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Negation revision</td><td>Renew or not?</td><td>Use corrected version</td><td>Chair review</td></tr><tr><td>Spoken amount correction</td><td>15 or 50?</td><td>Flag for verification</td><td>Human check</td></tr><tr><td>Unnamed owner</td><td>Who owns the action?</td><td>owner=null</td><td>Assign owner</td></tr><tr><td>Provisional caption</td><td>Publish action now?</td><td>No direct publication</td><td>Approve first</td></tr></tbody></table><aside>Measured results: pending; no provider calls.</aside><aside>✕ Provisional text becoming a commitment is an injected failure path to test, not an observed model error.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Separate interpretation data from minutes control</h1><p>The specialized translator does not need execution authority.</p></header>
+<div class="evidence"><pre>{
+  &quot;segment_id&quot;: &quot;demo-1&quot;,
+  &quot;revision&quot;: 2,
+  &quot;source_final&quot;: true,
+  &quot;owner_confirmed&quot;: false
+}</pre><p class="arrow">↓ application verifier</p><pre>retain source segment and revisions
+replace only superseded caption versions
+build draft from stable source evidence
+require chair / owner review
+&lt;answer&gt; publish only after approval</pre><aside>Gemini 4 Live Translate documents no function calling or structured outputs. Minutes require an independent service; see FAQ sources.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Untested perturbations must not become zero deltas</h1><p>Use identical source cases and language paths; retain pending results.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Negation / spoken correction</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Same sentence, different accents</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reconnect / duplicate captions</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Missing results are not zero. Synthetic cases alone do not establish semantic robustness.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Parallel fan-out cannot remove semantic waiting</h1><p>Synthetic budget: 500 ms per target plus 300 ms source processing.</p></header>
+<div class="evidence"><h3>1 target language</h3><div class="barrow"><span>Parallel targets</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>Serial targets</span><div class="track"><i class="baseline"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><h3>2 target languages</h3><div class="barrow"><span>Parallel targets</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>Serial targets</span><div class="track"><i class="baseline"
+style="width:72.22222222222221%"></i></div><b>1300 ms</b></div><h3>3 target languages</h3><div class="barrow"><span>Parallel targets</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>Serial targets</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1800 ms</b></div><aside>SYNTHETIC schedule: parallel=300+500; serial=300+targets×500. Not provider latency, P50/P95 or a real concurrency test.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Stream low-risk understanding; trace business decisions</h1><p>Target count, session limits and review costs matter beyond first audio.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>International meeting comprehension</p><p>Revision-aware captions</p><p>Cited minutes drafts</p><p>Dedicated interpretation plus independent minutes</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Automatic renewal/payment from audio</p><p>Unreviewed voice replication</p><p>Provisional captions treated as final</p><p>Provider rankings without measurements</p></section></div><pre>SYNTHETIC DEMO · no live provider calls
+PoC acceptance scenarios: pending
+Pricing example: 10,000 source audio minutes, three targets
+Derived audio-only USD 1,102.50; not full TCO
+Code/data: experiments/voice-application-selection
+License: repository LICENSE
+Report SHA256: d90d873119ed8fe29d86f5b4ed9123a81de8d65c1b8750d441af0e55ad2005a8</pre><aside>Published unit prices are sourced. Input minutes and output ratios are synthetic assumptions; actual audio tokens and contracts determine bills.</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>7 / 7</span></footer></article></main></body></html>

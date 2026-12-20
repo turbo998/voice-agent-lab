@@ -11,6 +11,7 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 | Topic | 中文 | English | Evidence and visuals |
 | --- | --- | --- | --- |
 | Contact-center context receipts | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [Synthetic evidence](../experiments/voice-handoff-receipt/report.json) · [EN 7-card](../site/handoff-receipt-cards.html) · [中文](../site/handoff-receipt-cards.zh-CN.html) |
+| Interpretation revisions and minutes | [FAQ](meeting-interpretation-revision-selection-faq.md) | [FAQ](meeting-interpretation-revision-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/interpretation.report.json) · [EN 7-card](../site/interpretation-selection-cards.html) · [中文](../site/interpretation-selection-cards.zh-CN.html) |
 
 ---
 

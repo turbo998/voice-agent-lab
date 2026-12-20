@@ -1,0 +1,102 @@
+{
+  "topic": "revision-aware-interpretation",
+  "title": "同传修订与会议纪要 · 合成 7-Card",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+    "verified_on": "2026-12-20",
+    "published_input_usd_per_million_audio_tokens": 3.5,
+    "published_output_usd_per_million_audio_tokens": 21,
+    "published_audio_tokens_per_second": 25,
+    "synthetic_source_audio_minutes": 10000,
+    "synthetic_targets": 3,
+    "synthetic_output_audio_minutes_per_target": 10000,
+    "derived_audio_only_total_usd": 1102.5,
+    "excluded": ["media distribution", "captions", "minutes generation", "storage", "taxes", "review"]
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MEETING INTERPRETATION",
+      "headline": "实时译音不能直接成为已确认行动项",
+      "subtitle": "区分听到的译音、稳定转写与经主持人确认的会议结论。",
+      "columns": [
+        {"title": "场景与门控", "lines": ["跨国会议 / 三目标语种", "临时字幕可以修订", "金额与否定词需复核", "行动项必须有人确认"]},
+        {"title": "结构化输入", "code": "{\n  \"segment\": \"demo-1\",\n  \"revision\": 2,\n  \"text\": \"Do not renew\",\n  \"final\": true\n}"},
+        {"title": "输出与指标", "lines": ["Model calls: 0", "Tokens: not measured", "Audio latency: null", "Confirmed action: pending"]}
+      ],
+      "notes": ["SYNTHETIC DEMO · 本地架构预算，无推理硬件与音频实测；independently_reproduced=false。"]
+    },
+    {
+      "eyebrow": "SCENARIO: NEGATION REVISION",
+      "headline": "一句更正，需要同步撤回字幕和纪要草稿",
+      "subtitle": "“Renew”被更正为“Do not renew”；不能让早到的译音授权续约。",
+      "quote": "Synthetic input: We should renew—sorry, do not renew until legal review.",
+      "decisions": [
+        {"field": "caption", "answer": "显示临时字幕，再标明更正", "evidence": "应用修订策略，非模型评分", "action": "Confirm"},
+        {"field": "spoken translation", "answer": "已播声音不能撤回；必要时明确补充更正", "evidence": "交互设计约束", "action": "Confirm"},
+        {"field": "action item", "answer": "保留草稿；等待主持人确认不续约", "evidence": "权限与业务门控", "action": "Send to a human"}
+      ],
+      "notes": ["不能把“final transcript”解释为“法律或业务意义已最终确认”。"]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "四类合成用例，覆盖最易误写的会议结论",
+      "subtitle": "这是待执行的 PoC 验收案例，不是已完成模型测评。",
+      "headers": ["SCENARIO", "QUESTION / TASK", "EXPECTED ANSWER", "ACTION"],
+      "rows": [
+        ["否定词更正", "续约还是不续约？", "以更正版本为准", "主持人确认"],
+        ["金额口误", "15还是50？", "显示待核对，不猜数值", "人工核对"],
+        ["未指名负责人", "谁负责行动项？", "owner=null", "指定负责人"],
+        ["临时字幕入纪要", "能否正式写回？", "不能直接发布", "确认后提交"]
+      ],
+      "notes": ["实测结果：pending，未调用供应商。", "✕ 将临时字幕直接写成确定行动项，是需要注入验证的失败路径，而非已观察到的模型错误。"]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "译音数据面与纪要控制面解耦",
+      "subtitle": "专用翻译模型无需承担任务执行权限。",
+      "input": "{\n  \"segment_id\": \"demo-1\",\n  \"revision\": 2,\n  \"source_final\": true,\n  \"owner_confirmed\": false\n}",
+      "transition": "application verifier",
+      "verifier": "retain source segment and revisions\nreplace only superseded caption versions\nbuild draft from stable source evidence\nrequire chair / owner review\n<answer> publish only after approval",
+      "notes": ["Gemini 4 Live Translate 官方文档不支持 function calling 与 structured outputs；纪要服务必须独立。[来源见 FAQ]"]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "未测试的三种扰动，不伪装成零偏移",
+      "subtitle": "准备在同一语料、同一语种路径运行，结果保留 pending。",
+      "headers": ["QUESTION / ANSWER", "ORIGINAL", "PERTURBED", "CHANGE (PTS)"],
+      "rows": [
+        ["否定词 / 口误更正", "pending", "pending", "not measured"],
+        ["同句不同口音", "pending", "pending", "not measured"],
+        ["网络重连 / 字幕重复", "pending", "pending", "not measured"]
+      ],
+      "notes": ["不把缺失结果填零；合成用例本身不能证明语义鲁棒性。"]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "多语种扇出可以并行，但不能消除语义等待",
+      "subtitle": "合成处理预算：每目标译文/合成 500ms，独立源处理 300ms。",
+      "primaryLabel": "并行目标",
+      "baselineLabel": "串行目标",
+      "rows": [
+        {"label": "1 target language", "primaryMs": 800, "baselineMs": 800},
+        {"label": "2 target languages", "primaryMs": 800, "baselineMs": 1300},
+        {"label": "3 target languages", "primaryMs": 800, "baselineMs": 1800}
+      ],
+      "notes": ["SYNTHETIC 预算：并行=300+500；串行=300+目标数×500。不是供应商延迟、P50/P95或实测并发。"]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "低风险交流可流式，业务决议必须可追溯",
+      "subtitle": "语种数量、会话时限与审阅成本比单个首字数字更重要。",
+      "good": ["跨国会议实时理解", "可修订字幕", "有源片段引用的纪要草稿", "专用翻译与独立纪要服务"],
+      "bad": ["译音自动授权续约或转账", "未评测的声纹克隆", "把临时字幕当最终事实", "缺失数据的供应商排行榜"],
+      "readiness": "SYNTHETIC DEMO · no live provider calls\nPoC acceptance scenarios: pending\nPricing example: 10,000 source audio minutes, three targets\nDerived audio-only USD 1,102.50; not full TCO\nCode/data: experiments/voice-application-selection\nLicense: repository LICENSE",
+      "notes": ["公开单位价格有来源；输入分钟与输出比例为合成假设。实际音频 token 用量与企业合同决定账单。"]
+    }
+  ]
+}

@@ -5,6 +5,7 @@
 | Topic | 中文 | English | Reproducible evidence |
 | --- | --- | --- | --- |
 | Contact center: separate media connection from context receipt | [中文 FAQ](./docs/contact-center-context-receipt-selection-faq.md) | [Selection FAQ](./docs/contact-center-context-receipt-selection-faq.en.md) | [Synthetic verification](./experiments/voice-handoff-receipt/report.json) · [EN 7-card](./site/handoff-receipt-cards.html) · [中文 7-Card](./site/handoff-receipt-cards.zh-CN.html) |
+| Meetings: interpretation revisions and approved minutes | [中文 FAQ](./docs/meeting-interpretation-revision-selection-faq.md) | [Selection FAQ](./docs/meeting-interpretation-revision-selection-faq.en.md) | [Sealed budget](./experiments/voice-application-selection/interpretation.report.json) · [EN 7-card](./site/interpretation-selection-cards.html) · [中文](./site/interpretation-selection-cards.zh-CN.html) |
 
 <!-- repository-portfolio-navigation -->
 > [Repository catalog and maintenance boundaries](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.en.md) · Keep domain ownership clear while preserving independent products, upstream forks, and historical links.

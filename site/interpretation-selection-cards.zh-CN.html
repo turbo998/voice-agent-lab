@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>同传修订与会议纪要 · 合成 7-Card</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>实时译音不能直接成为已确认行动项</h1><p>区分听到的译音、稳定转写与经主持人确认的会议结论。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>场景与门控</h3>
+<p>跨国会议 / 三目标语种</p><p>临时字幕可以修订</p><p>金额与否定词需复核</p><p>行动项必须有人确认</p></section><section><h3>结构化输入</h3>
+<pre>{
+  &quot;segment&quot;: &quot;demo-1&quot;,
+  &quot;revision&quot;: 2,
+  &quot;text&quot;: &quot;Do not renew&quot;,
+  &quot;final&quot;: true
+}</pre></section><section><h3>输出与指标</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p><p>Confirmed action: pending</p></section></div><aside>SYNTHETIC DEMO · 本地架构预算，无推理硬件与音频实测；independently_reproduced=false。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: NEGATION REVISION</small><h1>一句更正，需要同步撤回字幕和纪要草稿</h1><p>“Renew”被更正为“Do not renew”；不能让早到的译音授权续约。</p></header>
+<div class="evidence"><blockquote>Synthetic input: We should renew—sorry, do not renew until legal review.</blockquote><section class="decision">
+<b>caption</b> <span class="pill">choice</span><p>显示临时字幕，再标明更正</p>
+<small>应用修订策略，非模型评分 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>spoken translation</b> <span class="pill">choice</span><p>已播声音不能撤回；必要时明确补充更正</p>
+<small>交互设计约束 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>action item</b> <span class="pill">choice</span><p>保留草稿；等待主持人确认不续约</p>
+<small>权限与业务门控 · Confidence: not measured · Send to a human</small></section><aside>不能把“final transcript”解释为“法律或业务意义已最终确认”。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四类合成用例，覆盖最易误写的会议结论</h1><p>这是待执行的 PoC 验收案例，不是已完成模型测评。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>否定词更正</td><td>续约还是不续约？</td><td>以更正版本为准</td><td>主持人确认</td></tr><tr><td>金额口误</td><td>15还是50？</td><td>显示待核对，不猜数值</td><td>人工核对</td></tr><tr><td>未指名负责人</td><td>谁负责行动项？</td><td>owner=null</td><td>指定负责人</td></tr><tr><td>临时字幕入纪要</td><td>能否正式写回？</td><td>不能直接发布</td><td>确认后提交</td></tr></tbody></table><aside>实测结果：pending，未调用供应商。</aside><aside>✕ 将临时字幕直接写成确定行动项，是需要注入验证的失败路径，而非已观察到的模型错误。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>译音数据面与纪要控制面解耦</h1><p>专用翻译模型无需承担任务执行权限。</p></header>
+<div class="evidence"><pre>{
+  &quot;segment_id&quot;: &quot;demo-1&quot;,
+  &quot;revision&quot;: 2,
+  &quot;source_final&quot;: true,
+  &quot;owner_confirmed&quot;: false
+}</pre><p class="arrow">↓ application verifier</p><pre>retain source segment and revisions
+replace only superseded caption versions
+build draft from stable source evidence
+require chair / owner review
+&lt;answer&gt; publish only after approval</pre><aside>Gemini 4 Live Translate 官方文档不支持 function calling 与 structured outputs；纪要服务必须独立。[来源见 FAQ]</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>未测试的三种扰动，不伪装成零偏移</h1><p>准备在同一语料、同一语种路径运行，结果保留 pending。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>否定词 / 口误更正</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>同句不同口音</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>网络重连 / 字幕重复</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>不把缺失结果填零；合成用例本身不能证明语义鲁棒性。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>多语种扇出可以并行，但不能消除语义等待</h1><p>合成处理预算：每目标译文/合成 500ms，独立源处理 300ms。</p></header>
+<div class="evidence"><h3>1 target language</h3><div class="barrow"><span>并行目标</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>串行目标</span><div class="track"><i class="baseline"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><h3>2 target languages</h3><div class="barrow"><span>并行目标</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>串行目标</span><div class="track"><i class="baseline"
+style="width:72.22222222222221%"></i></div><b>1300 ms</b></div><h3>3 target languages</h3><div class="barrow"><span>并行目标</span><div class="track"><i class="primary"
+style="width:44.44444444444444%"></i></div><b>800 ms</b></div><div class="barrow"><span>串行目标</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1800 ms</b></div><aside>SYNTHETIC 预算：并行=300+500；串行=300+目标数×500。不是供应商延迟、P50/P95或实测并发。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>低风险交流可流式，业务决议必须可追溯</h1><p>语种数量、会话时限与审阅成本比单个首字数字更重要。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>跨国会议实时理解</p><p>可修订字幕</p><p>有源片段引用的纪要草稿</p><p>专用翻译与独立纪要服务</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>译音自动授权续约或转账</p><p>未评测的声纹克隆</p><p>把临时字幕当最终事实</p><p>缺失数据的供应商排行榜</p></section></div><pre>SYNTHETIC DEMO · no live provider calls
+PoC acceptance scenarios: pending
+Pricing example: 10,000 source audio minutes, three targets
+Derived audio-only USD 1,102.50; not full TCO
+Code/data: experiments/voice-application-selection
+License: repository LICENSE
+Report SHA256: ba94cc96c3867a90c92124fd989f3bb4b61126ede34da1419d50fa6711f9c302</pre><aside>公开单位价格有来源；输入分钟与输出比例为合成假设。实际音频 token 用量与企业合同决定账单。</aside></div>
+<footer><span>SYNTHETIC DEMO · revision-aware-interpretation</span><span>7 / 7</span></footer></article></main></body></html>

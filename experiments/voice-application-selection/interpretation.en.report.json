@@ -1,0 +1,225 @@
+{
+  "topic": "revision-aware-interpretation",
+  "title": "Revision-aware interpretation · synthetic 7-card evidence",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "pricing": {
+    "source": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+    "verified_on": "2026-12-20",
+    "published_input_usd_per_million_audio_tokens": 3.5,
+    "published_output_usd_per_million_audio_tokens": 21,
+    "published_audio_tokens_per_second": 25,
+    "synthetic_source_audio_minutes": 10000,
+    "synthetic_targets": 3,
+    "synthetic_output_audio_minutes_per_target": 10000,
+    "derived_audio_only_total_usd": 1102.5,
+    "excluded": [
+      "media distribution",
+      "captions",
+      "minutes generation",
+      "storage",
+      "taxes",
+      "review"
+    ]
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MEETING INTERPRETATION",
+      "headline": "Streaming translation cannot authorize an action item",
+      "subtitle": "Separate audible interpretation, stable source evidence and approved decisions.",
+      "columns": [
+        {
+          "title": "Scenarios / gates",
+          "lines": [
+            "International meetings",
+            "Three target languages",
+            "Revise provisional captions",
+            "Review amounts and negations"
+          ]
+        },
+        {
+          "title": "Structured input",
+          "code": "{\n  \"segment\": \"demo-1\",\n  \"revision\": 2,\n  \"text\": \"Do not renew\",\n  \"final\": true\n}"
+        },
+        {
+          "title": "Outputs",
+          "lines": [
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Audio latency: null",
+            "Confirmed action: pending"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local architecture budget, no inference/audio tests; independently_reproduced=false."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: NEGATION REVISION",
+      "headline": "One correction must update captions and the draft decision",
+      "subtitle": "Renew becomes do not renew; early audio cannot authorize renewal.",
+      "quote": "Synthetic input: We should renew—sorry, do not renew until legal review.",
+      "decisions": [
+        {
+          "field": "caption",
+          "answer": "Show provisional text, then identify the correction",
+          "evidence": "Application revision policy, not model scoring",
+          "action": "Confirm"
+        },
+        {
+          "field": "spoken translation",
+          "answer": "Played audio cannot be recalled; issue an explicit correction",
+          "evidence": "Interaction constraint",
+          "action": "Confirm"
+        },
+        {
+          "field": "action item",
+          "answer": "Keep draft pending chair approval of non-renewal",
+          "evidence": "Business authorization",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Final transcript does not mean legally or operationally approved."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four synthetic cases cover high-impact meeting mistakes",
+      "subtitle": "Planned PoC acceptance cases, not completed model tests.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Negation revision",
+          "Renew or not?",
+          "Use corrected version",
+          "Chair review"
+        ],
+        [
+          "Spoken amount correction",
+          "15 or 50?",
+          "Flag for verification",
+          "Human check"
+        ],
+        [
+          "Unnamed owner",
+          "Who owns the action?",
+          "owner=null",
+          "Assign owner"
+        ],
+        [
+          "Provisional caption",
+          "Publish action now?",
+          "No direct publication",
+          "Approve first"
+        ]
+      ],
+      "notes": [
+        "Measured results: pending; no provider calls.",
+        "✕ Provisional text becoming a commitment is an injected failure path to test, not an observed model error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Separate interpretation data from minutes control",
+      "subtitle": "The specialized translator does not need execution authority.",
+      "input": "{\n  \"segment_id\": \"demo-1\",\n  \"revision\": 2,\n  \"source_final\": true,\n  \"owner_confirmed\": false\n}",
+      "transition": "application verifier",
+      "verifier": "retain source segment and revisions\nreplace only superseded caption versions\nbuild draft from stable source evidence\nrequire chair / owner review\n<answer> publish only after approval",
+      "notes": [
+        "Gemini 4 Live Translate documents no function calling or structured outputs. Minutes require an independent service; see FAQ sources."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Untested perturbations must not become zero deltas",
+      "subtitle": "Use identical source cases and language paths; retain pending results.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Negation / spoken correction",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Same sentence, different accents",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Reconnect / duplicate captions",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Missing results are not zero. Synthetic cases alone do not establish semantic robustness."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Parallel fan-out cannot remove semantic waiting",
+      "subtitle": "Synthetic budget: 500 ms per target plus 300 ms source processing.",
+      "primaryLabel": "Parallel targets",
+      "baselineLabel": "Serial targets",
+      "rows": [
+        {
+          "label": "1 target language",
+          "primaryMs": 800,
+          "baselineMs": 800
+        },
+        {
+          "label": "2 target languages",
+          "primaryMs": 800,
+          "baselineMs": 1300
+        },
+        {
+          "label": "3 target languages",
+          "primaryMs": 800,
+          "baselineMs": 1800
+        }
+      ],
+      "notes": [
+        "SYNTHETIC schedule: parallel=300+500; serial=300+targets×500. Not provider latency, P50/P95 or a real concurrency test."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Stream low-risk understanding; trace business decisions",
+      "subtitle": "Target count, session limits and review costs matter beyond first audio.",
+      "good": [
+        "International meeting comprehension",
+        "Revision-aware captions",
+        "Cited minutes drafts",
+        "Dedicated interpretation plus independent minutes"
+      ],
+      "bad": [
+        "Automatic renewal/payment from audio",
+        "Unreviewed voice replication",
+        "Provisional captions treated as final",
+        "Provider rankings without measurements"
+      ],
+      "readiness": "SYNTHETIC DEMO · no live provider calls\nPoC acceptance scenarios: pending\nPricing example: 10,000 source audio minutes, three targets\nDerived audio-only USD 1,102.50; not full TCO\nCode/data: experiments/voice-application-selection\nLicense: repository LICENSE",
+      "notes": [
+        "Published unit prices are sourced. Input minutes and output ratios are synthetic assumptions; actual audio tokens and contracts determine bills."
+      ]
+    }
+  ]
+}
