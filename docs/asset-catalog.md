@@ -18,6 +18,7 @@
 | 编排平台报价归一化 | [FAQ](voice-platform-quote-normalization-selection-faq.md) | [FAQ](voice-platform-quote-normalization-selection-faq.en.md) | [预算](../experiments/voice-application-selection/platform.report.json) · [中文 7-Card](../site/platform-selection-cards.zh-CN.html) · [EN](../site/platform-selection-cards.html) |
 | 对练证据评分与独立教练 | [FAQ](sales-roleplay-evidence-rubric-selection-faq.md) | [FAQ](sales-roleplay-evidence-rubric-selection-faq.en.md) | [评分](../experiments/voice-application-selection/coaching.report.json) · [中文7-Card](../site/coaching-selection-cards.zh-CN.html) · [EN](../site/coaching-selection-cards.html) |
 | 设备离线帮助与重连核对 | [FAQ](device-voice-offline-continuity-selection-faq.md) | [FAQ](device-voice-offline-continuity-selection-faq.en.md) | [预算](../experiments/voice-application-selection/device.report.json) · [中文7-Card](../site/device-selection-cards.zh-CN.html) · [EN](../site/device-selection-cards.html) |
+| 原生/托管/委派模型路线 | [FAQ](native-managed-speech-business-routing-selection-faq.md) | [FAQ](native-managed-speech-business-routing-selection-faq.en.md) | [预算](../experiments/voice-application-selection/native.report.json) · [中文7-Card](../site/native-selection-cards.zh-CN.html) · [EN](../site/native-selection-cards.html) |
 
 ---
 

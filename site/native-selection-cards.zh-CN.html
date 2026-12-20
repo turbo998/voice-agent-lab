@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>原生、托管与委派语音</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SPEECH ARCHITECTURES</small><h1>统一语音API不等于原生语音模型</h1><p>区分模型模态、托管组件和委派任务。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>架构门控</h3>
+<p>Native speech model</p><p>Managed STT/text/TTS</p><p>Duplex plus backend</p><p>Business authorization</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;model&quot;: &quot;explicit-id&quot;,
+  &quot;input_path&quot;: &quot;verified&quot;,
+  &quot;output_path&quot;: &quot;verified&quot;,
+  &quot;business_write&quot;: &quot;confirm&quot;
+}</pre></section><section><h3>证据</h3>
+<p>Public model docs</p><p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p></section></div><aside>SYNTHETIC DEMO · 本地架构与价格计算，没有推理硬件。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SLOW BUSINESS LOOKUP</small><h1>安抚首音不是最终事实答案</h1><p>语音持续交流，不代表慢工具已经加速。</p></header>
+<div class="evidence"><blockquote>查订单并改配送日期……等等，换个日期。</blockquote><section class="decision">
+<b>progress</b> <span class="pill">choice</span><p>说明正在查询</p>
+<small>application design · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>correction</b> <span class="pill">choice</span><p>旧回答失效，核对任务状态</p>
+<small>business state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>write</b> <span class="pill">choice</span><p>要求当前权限与确认</p>
+<small>deterministic business gate · Confidence: not measured · Confirm</small></section><aside>未实测模型置信度或供应商耗时。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四项待执行检查分离语音与业务权限</h1><p>文档核查与计划验收，不是模型测评。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Unified text-LLM API</td><td>Native speech model?</td><td>Not necessarily</td><td>Inspect path</td></tr><tr><td>Slow tool</td><td>Progress equals completion?</td><td>No</td><td>Wait for facts</td></tr><tr><td>Datazone model</td><td>All components regional?</td><td>Not necessarily</td><td>Review scopes</td></tr><tr><td>Duplex standby</td><td>Coming soon available?</td><td>No</td><td>Exclude from plan</td></tr></tbody></table><aside>✕ 将统一接口或安抚话术当证明，是方法错误，不是实测模型失误。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>三条语音路线都不能替代业务权限</h1><p>唯一活跃语音输出，共享状态与确认。</p></header>
+<div class="evidence"><pre>{
+  &quot;route&quot;: &quot;native|managed|delegated&quot;,
+  &quot;turn_version&quot;: 2,
+  &quot;authorization&quot;: &quot;server-verified&quot;,
+  &quot;confirmation&quot;: &quot;current&quot;
+}</pre><p class="arrow">↓ business verifier</p><pre>identify actual input/output/model route
+run required fact lookup
+invalidate old answer on correction
+check current identity and confirmation
+&lt;answer&gt; execute idempotently; report actual result</pre><aside>分别审阅LLM、STT、TTS、视频、日志与后端处理范围。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>模型路线鲁棒性仍未实测</h1><p>使用相同客户语种与工具故障。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Language switch</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Corrected tool request</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Long session / reconnect</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>不虚构厂商分布、评分或零偏移。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>独立查询调度降低合成最终答案预算</h1><p>安抚200ms；独立查询各1500ms；最终回复300ms。</p></header>
+<div class="evidence"><h3>1 independent read</h3><div class="barrow"><span>Parallel reads</span><div class="track"><i class="primary"
+style="width:36%"></i></div><b>1800 ms</b></div><div class="barrow"><span>Serial reads</span><div class="track"><i class="baseline"
+style="width:40%"></i></div><b>2000 ms</b></div><h3>2 independent reads</h3><div class="barrow"><span>Parallel reads</span><div class="track"><i class="primary"
+style="width:36%"></i></div><b>1800 ms</b></div><div class="barrow"><span>Serial reads</span><div class="track"><i class="baseline"
+style="width:70%"></i></div><b>3500 ms</b></div><h3>3 independent reads</h3><div class="barrow"><span>Parallel reads</span><div class="track"><i class="primary"
+style="width:36%"></i></div><b>1800 ms</b></div><div class="barrow"><span>Serial reads</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>5000 ms</b></div><aside>合成预算：并行=max(200,1500)+300；串行=200+n×1500+300。非供应商延迟或承诺。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>同一负载下会话费为USD 540与930</h1><p>公开价，合成10,000分钟与20%视频；不是完整TCO。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确模型与组件图</p><p>受控声明路径</p><p>安抚与最终答案分开计时</p><p>会话与后端分项计量</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>统一API等于原生模型</p><p>datazone保证所有数据区域内</p><p>用coming soon待机省钱</p><p>未测模型排名</p></section></div><pre>SYNTHETIC DEMO · provider tests pending
+GPT-Live-1.2 session only: USD 540
+Gemini Duplex 1 session only: USD 930
+Hypothetical shared allowances: USD 2,150
+Planning totals: USD 2,690 / 3,080
+Actual backend work differs; full quotes pending
+License: repository LICENSE
+Report SHA256: d6cf0d33ff8767371b4423b8599d58193b17d73c97b08fe891e1f8d93b9f1d2e</pre><aside>价差不证明同等质量、完整成本或生产就绪。</aside></div>
+<footer><span>SYNTHETIC DEMO · native-managed-speech-business-routing</span><span>7 / 7</span></footer></article></main></body></html>

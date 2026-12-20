@@ -1,0 +1,234 @@
+{
+  "topic": "native-managed-speech-business-routing",
+  "title": "Native, managed and delegated speech",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "prices": {
+    "verified": "2026-12-21",
+    "gptLiveAudio": 0.05,
+    "gptLiveVideo": 0.07,
+    "geminiDuplexAudio": 0.09,
+    "geminiDuplexVideo": 0.105,
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+    ]
+  },
+  "workload": {
+    "provenance": "synthetic",
+    "activeMinutes": 10000,
+    "videoShare": 0.2,
+    "standby": "excluded, not assumed available",
+    "gptSessionCost": 540,
+    "geminiSessionCost": 930
+  },
+  "budget": {
+    "provenance": "synthetic",
+    "backendRate": 0.015,
+    "runtimeRate": 0.02,
+    "fixed": 300,
+    "humanMinutes": 3000,
+    "humanRate": 0.5,
+    "gptTotal": 2690,
+    "geminiTotal": 3080
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SPEECH ARCHITECTURES",
+      "headline": "A unified speech API does not prove a native speech model",
+      "subtitle": "Separate model modality, managed components and delegated work.",
+      "columns": [
+        {
+          "title": "Architecture gates",
+          "lines": [
+            "Native speech model",
+            "Managed STT/text/TTS",
+            "Duplex plus backend",
+            "Business authorization"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"model\": \"explicit-id\",\n  \"input_path\": \"verified\",\n  \"output_path\": \"verified\",\n  \"business_write\": \"confirm\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Public model docs",
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Audio latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local architecture/price calculations, no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SLOW BUSINESS LOOKUP",
+      "headline": "Progress speech is not the final factual answer",
+      "subtitle": "A slow tool remains slow even when voice continues.",
+      "quote": "Check my order, then change the delivery date—wait, use a different date.",
+      "decisions": [
+        {
+          "field": "progress",
+          "answer": "Say that the lookup is in progress",
+          "evidence": "application design",
+          "action": "Confirm"
+        },
+        {
+          "field": "correction",
+          "answer": "Invalidate old answer plan; reconcile task state",
+          "evidence": "business state",
+          "action": "Confirm"
+        },
+        {
+          "field": "write",
+          "answer": "Require current authorization and confirmation",
+          "evidence": "deterministic business gate",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No confidence or provider timing was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned checks separate speech from business authority",
+      "subtitle": "Documentation review and planned acceptance, not model benchmarks.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Unified text-LLM API",
+          "Native speech model?",
+          "Not necessarily",
+          "Inspect path"
+        ],
+        [
+          "Slow tool",
+          "Progress equals completion?",
+          "No",
+          "Wait for facts"
+        ],
+        [
+          "Datazone model",
+          "All components regional?",
+          "Not necessarily",
+          "Review scopes"
+        ],
+        [
+          "Duplex standby",
+          "Coming soon available?",
+          "No",
+          "Exclude from plan"
+        ]
+      ],
+      "notes": [
+        "✕ Treating a wrapper or progress utterance as proof is a methodology error, not a measured model miss."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Business permissions remain outside all three speech routes",
+      "subtitle": "Only one active voice output; common state and confirmation.",
+      "input": "{\n  \"route\": \"native|managed|delegated\",\n  \"turn_version\": 2,\n  \"authorization\": \"server-verified\",\n  \"confirmation\": \"current\"\n}",
+      "transition": "business verifier",
+      "verifier": "identify actual input/output/model route\nrun required fact lookup\ninvalidate old answer on correction\ncheck current identity and confirmation\n<answer> execute idempotently; report actual result",
+      "notes": [
+        "Review LLM, STT, TTS, video, logs and backend processing separately."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Model-route robustness remains unmeasured",
+      "subtitle": "Use the same customer languages and tool failures.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Language switch",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Corrected tool request",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Long session / reconnect",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "No invented vendor distributions, scores or zero deltas."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Independent lookup scheduling reduces a synthetic final-answer budget",
+      "subtitle": "Progress 200ms; independent reads 1500ms each; final response 300ms.",
+      "primaryLabel": "Parallel reads",
+      "baselineLabel": "Serial reads",
+      "rows": [
+        {
+          "label": "1 independent read",
+          "primaryMs": 1800,
+          "baselineMs": 2000
+        },
+        {
+          "label": "2 independent reads",
+          "primaryMs": 1800,
+          "baselineMs": 3500
+        },
+        {
+          "label": "3 independent reads",
+          "primaryMs": 1800,
+          "baselineMs": 5000
+        }
+      ],
+      "notes": [
+        "Synthetic schedules: parallel=max(200,1500)+300; serial=200+n×1500+300. Not provider latency or a guarantee."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Session-only costs are USD 540 and 930 under one workload",
+      "subtitle": "Public rates, synthetic 10,000 minutes and 20% video; not full TCO.",
+      "good": [
+        "Explicit model and component map",
+        "Controlled disclosure path",
+        "Separate progress/final timing",
+        "Itemized session/backend meters"
+      ],
+      "bad": [
+        "Unified API equals native model",
+        "Datazone implies all data regional",
+        "Coming-soon standby savings",
+        "Unmeasured model rankings"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider tests pending\nGPT-Live-1.2 session only: USD 540\nGemini Duplex 1 session only: USD 930\nHypothetical shared allowances: USD 2,150\nPlanning totals: USD 2,690 / 3,080\nActual backend work differs; full quotes pending\nLicense: repository LICENSE",
+      "notes": [
+        "The price difference is not evidence of equivalent quality, total cost or production readiness."
+      ]
+    }
+  ]
+}
