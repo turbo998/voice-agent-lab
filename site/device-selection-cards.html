@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Restricted offline voice continuity</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · DEVICE VOICE</small><h1>Offline help cannot inherit current cloud authority</h1><p>Device support and read-only help; no safety-critical execution.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Connectivity</p><p>Local content version</p><p>Current authorization</p><p>Request status / consent</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;connected&quot;: false,
+  &quot;intent&quot;: &quot;warranty&quot;,
+  &quot;last_sync&quot;: &quot;synthetic&quot;,
+  &quot;write_confirmed&quot;: false
+}</pre></section><section><h3>Output</h3>
+<p>Approved local help</p><p>Current warranty: pending</p><p>Model calls: 0</p><p>Audio latency: null</p></section></div><aside>SYNTHETIC DEMO · Local architecture data, no hardware or inference tests.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: UNCERTAIN TICKET</small><h1>Reconnect must check whether the first write succeeded</h1><p>Do not replay audio as an execution request.</p></header>
+<div class="evidence"><blockquote>The user requested a support ticket; the connection failed before the result arrived.</blockquote><section class="decision">
+<b>offline</b> <span class="pill">choice</span><p>Offer approved, timestamped help</p>
+<small>application design · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>reconnect</b> <span class="pill">choice</span><p>Refresh identity and query request status</p>
+<small>business state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>write</b> <span class="pill">choice</span><p>Reconfirm and use an idempotency key</p>
+<small>current authorization · Confidence: not measured · Confirm</small></section><aside>No provider recovery success rate was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four planned cases cover stale offline authority</h1><p>Acceptance scenarios are pending, not model benchmark results.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Expired identity</td><td>Reuse old authority?</td><td>No</td><td>Refresh</td></tr><tr><td>Unknown write result</td><td>Retry immediately?</td><td>No</td><td>Query status</td></tr><tr><td>Changed account</td><td>Keep old pending request?</td><td>No</td><td>Invalidate</td></tr><tr><td>Stale warranty</td><td>Claim current eligibility?</td><td>No</td><td>Online check</td></tr></tbody></table><aside>✕ Replaying an uncertain write can duplicate work; inject this failure in the customer PoC.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Speech-session recovery and business recovery are separate</h1><p>A resumed model context does not prove transaction state.</p></header>
+<div class="evidence"><pre>{
+  &quot;request_id&quot;: &quot;demo&quot;,
+  &quot;execution_status&quot;: &quot;unknown&quot;,
+  &quot;authorization&quot;: &quot;refresh_required&quot;
+}</pre><p class="arrow">↓ application recovery verifier</p><pre>retain minimal intent and request ID
+refresh identity and current facts
+query prior execution status
+invalidate on changed intent or account
+&lt;answer&gt; explicit result, then current confirmation</pre><aside>Ordinary Speech containers require metering; disconnected use needs separate approval/licensing.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Hardware and semantic recovery remain unmeasured</h1><p>Do not derive device capacity from a desktop GPU demo.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Noisy microphone</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Low-power / cold start</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reconnect burst</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Unmeasured fields remain pending, not zero.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Local restricted help removes only the modeled network term</h1><p>Synthetic local processing 400ms; network 100/300/800ms.</p></header>
+<div class="evidence"><h3>Low network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:41.66666666666667%"></i></div><b>500 ms</b></div><h3>Medium network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:58.333333333333336%"></i></div><b>700 ms</b></div><h3>High network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1200 ms</b></div><aside>Not equivalent features or measured first-audio/P95. Local help is intentionally restricted.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>The synthetic USD 140 difference also changes functionality</h1><p>Cloud USD 1,350; restricted hybrid USD 1,210.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Versioned approved local help</p><p>Explicit offline limits</p><p>Current identity on reconnect</p><p>Request-status reconciliation</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Offline current warranty claims</p><p>Automatic irreversible replay</p><p>Open model actuator control</p><p>Metered container sold as disconnected</p></section></div><pre>SYNTHETIC DEMO · hardware tests pending
+10,000 interaction minutes; 60% cloud
+Cloud USD 1,350; restricted hybrid USD 1,210
+Device, power, OTA and licensing excluded, not zero
+No production readiness claim
+License: repository LICENSE
+Report SHA256: ed52d08d4151d11e75bdf890a95b93ba92c2893da7e4b835c0a5271e0b1d698c</pre><aside>Higher fixed cost or cloud share may remove the cost difference; actual licenses require quotes.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>7 / 7</span></footer></article></main></body></html>

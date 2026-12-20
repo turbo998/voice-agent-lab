@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
-const source = await readFile(new URL("./report.json", import.meta.url));
+const source = (await readFile(new URL("./report.json", import.meta.url), "utf8")).replaceAll("\r\n", "\n");
 const report = JSON.parse(source);
 assert.equal(report.provenance, "synthetic");
 assert.equal(report.independently_reproduced, false);

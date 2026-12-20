@@ -4,7 +4,7 @@ import { readFile, writeFile } from "node:fs/promises";
 
 const [input, output] = process.argv.slice(2);
 if (!input || !output) throw new Error("Usage: node render.mjs <report.json> <output.html>");
-const bytes = await readFile(input);
+const bytes = (await readFile(input, "utf8")).replaceAll("\r\n", "\n");
 const r = JSON.parse(bytes);
 assert.equal(r.provenance, "synthetic");
 assert.equal(r.independently_reproduced, false);

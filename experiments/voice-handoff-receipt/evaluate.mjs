@@ -53,7 +53,7 @@ for (let mask = 0; mask < combinations; mask++) {
 }
 const costInputs = { minutes: 10_000, nativeRate: 0.12, cascadeRate: 0.07, nativeShare: 0.6,
   channelRate: 0.015, operationsRate: 0.01, fixedCost: 200, humanMinutes: 3000, humanRate: 0.5 };
-const source = await readFile(new URL("./receipt.mjs", import.meta.url));
+const source = (await readFile(new URL("./receipt.mjs", import.meta.url), "utf8")).replaceAll("\r\n", "\n");
 const report = {
   report_id: "voice-handoff-receipt", provenance: "synthetic", independently_reproduced: false,
   model_calls: 0, provider_calls: 0, source_sha256: createHash("sha256").update(source).digest("hex"),

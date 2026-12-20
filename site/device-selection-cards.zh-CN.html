@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>受限离线语音连续性</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · DEVICE VOICE</small><h1>离线帮助不能继承当前云端权限</h1><p>设备服务与只读帮助，不执行安全关键控制。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Connectivity</p><p>Local content version</p><p>Current authorization</p><p>Request status / consent</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;connected&quot;: false,
+  &quot;intent&quot;: &quot;warranty&quot;,
+  &quot;last_sync&quot;: &quot;synthetic&quot;,
+  &quot;write_confirmed&quot;: false
+}</pre></section><section><h3>输出</h3>
+<p>Approved local help</p><p>Current warranty: pending</p><p>Model calls: 0</p><p>Audio latency: null</p></section></div><aside>SYNTHETIC DEMO · 本地架构数据，无硬件或推理实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: UNCERTAIN TICKET</small><h1>重连先核对前次写入是否已经成功</h1><p>不把重放音频当执行请求。</p></header>
+<div class="evidence"><blockquote>用户申请客服工单，结果返回前网络中断。</blockquote><section class="decision">
+<b>offline</b> <span class="pill">choice</span><p>提供已批准且带同步时间的帮助</p>
+<small>application design · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>reconnect</b> <span class="pill">choice</span><p>刷新身份并查询请求状态</p>
+<small>business state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>write</b> <span class="pill">choice</span><p>重新确认并使用幂等键</p>
+<small>current authorization · Confidence: not measured · Confirm</small></section><aside>未实测供应商恢复成功率。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四类待执行案例覆盖离线旧权限</h1><p>验收案例待执行，不是模型测评结果。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Expired identity</td><td>Reuse old authority?</td><td>No</td><td>Refresh</td></tr><tr><td>Unknown write result</td><td>Retry immediately?</td><td>No</td><td>Query status</td></tr><tr><td>Changed account</td><td>Keep old pending request?</td><td>No</td><td>Invalidate</td></tr><tr><td>Stale warranty</td><td>Claim current eligibility?</td><td>No</td><td>Online check</td></tr></tbody></table><aside>✕ 不确定写入重放可能重复执行，应在客户PoC注入验证。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>语音会话恢复与业务恢复分离</h1><p>恢复模型上下文不能证明事务状态。</p></header>
+<div class="evidence"><pre>{
+  &quot;request_id&quot;: &quot;demo&quot;,
+  &quot;execution_status&quot;: &quot;unknown&quot;,
+  &quot;authorization&quot;: &quot;refresh_required&quot;
+}</pre><p class="arrow">↓ application recovery verifier</p><pre>retain minimal intent and request ID
+refresh identity and current facts
+query prior execution status
+invalidate on changed intent or account
+&lt;answer&gt; explicit result, then current confirmation</pre><aside>普通Speech容器需要计量连接；断连使用另需批准和授权。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>硬件与语义恢复仍未实测</h1><p>不能用桌面GPU演示推导设备容量。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Noisy microphone</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Low-power / cold start</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reconnect burst</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>未测字段保持pending，不填零。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>受限本地帮助仅移除合成网络耗时</h1><p>合成预算：本地处理400ms，网络100/300/800ms。</p></header>
+<div class="evidence"><h3>Low network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:41.66666666666667%"></i></div><b>500 ms</b></div><h3>Medium network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:58.333333333333336%"></i></div><b>700 ms</b></div><h3>High network budget</h3><div class="barrow"><span>Local help</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>400 ms</b></div><div class="barrow"><span>Cloud path</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1200 ms</b></div><aside>功能并不等价，也不是实测首字/P95；本地帮助有意受限。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成差价USD 140也伴随功能变化</h1><p>纯云USD 1,350；受限混合USD 1,210。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>版本化的已批准帮助</p><p>明确离线限制</p><p>重连刷新身份</p><p>核对请求结果</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>离线声称最新保修</p><p>自动重放不可逆动作</p><p>开放模型控制执行器</p><p>计量容器冒充断连能力</p></section></div><pre>SYNTHETIC DEMO · hardware tests pending
+10,000 interaction minutes; 60% cloud
+Cloud USD 1,350; restricted hybrid USD 1,210
+Device, power, OTA and licensing excluded, not zero
+No production readiness claim
+License: repository LICENSE
+Report SHA256: 02ab23bda9ad4dece35e97e1fe6b462cf1657d96697e466a4b2bdd7319b4bfa6</pre><aside>固定成本或云占比上升可能消除差价；真实授权需要报价。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-offline-continuity</span><span>7 / 7</span></footer></article></main></body></html>

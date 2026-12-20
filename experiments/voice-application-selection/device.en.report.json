@@ -1,0 +1,216 @@
+{
+  "topic": "device-offline-continuity",
+  "title": "Restricted offline voice continuity",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "budget": {
+    "minutes": 10000,
+    "cloudRate": 0.09,
+    "runtimeRate": 0.015,
+    "cloudFixed": 300,
+    "cloudShare": 0.6,
+    "localRate": 0.005,
+    "hybridFixed": 500,
+    "cloudTotal": 1350,
+    "hybridTotal": 1210
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · DEVICE VOICE",
+      "headline": "Offline help cannot inherit current cloud authority",
+      "subtitle": "Device support and read-only help; no safety-critical execution.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Connectivity",
+            "Local content version",
+            "Current authorization",
+            "Request status / consent"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"connected\": false,\n  \"intent\": \"warranty\",\n  \"last_sync\": \"synthetic\",\n  \"write_confirmed\": false\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "Approved local help",
+            "Current warranty: pending",
+            "Model calls: 0",
+            "Audio latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local architecture data, no hardware or inference tests."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: UNCERTAIN TICKET",
+      "headline": "Reconnect must check whether the first write succeeded",
+      "subtitle": "Do not replay audio as an execution request.",
+      "quote": "The user requested a support ticket; the connection failed before the result arrived.",
+      "decisions": [
+        {
+          "field": "offline",
+          "answer": "Offer approved, timestamped help",
+          "evidence": "application design",
+          "action": "Confirm"
+        },
+        {
+          "field": "reconnect",
+          "answer": "Refresh identity and query request status",
+          "evidence": "business state",
+          "action": "Confirm"
+        },
+        {
+          "field": "write",
+          "answer": "Reconfirm and use an idempotency key",
+          "evidence": "current authorization",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No provider recovery success rate was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned cases cover stale offline authority",
+      "subtitle": "Acceptance scenarios are pending, not model benchmark results.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Expired identity",
+          "Reuse old authority?",
+          "No",
+          "Refresh"
+        ],
+        [
+          "Unknown write result",
+          "Retry immediately?",
+          "No",
+          "Query status"
+        ],
+        [
+          "Changed account",
+          "Keep old pending request?",
+          "No",
+          "Invalidate"
+        ],
+        [
+          "Stale warranty",
+          "Claim current eligibility?",
+          "No",
+          "Online check"
+        ]
+      ],
+      "notes": [
+        "✕ Replaying an uncertain write can duplicate work; inject this failure in the customer PoC."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Speech-session recovery and business recovery are separate",
+      "subtitle": "A resumed model context does not prove transaction state.",
+      "input": "{\n  \"request_id\": \"demo\",\n  \"execution_status\": \"unknown\",\n  \"authorization\": \"refresh_required\"\n}",
+      "transition": "application recovery verifier",
+      "verifier": "retain minimal intent and request ID\nrefresh identity and current facts\nquery prior execution status\ninvalidate on changed intent or account\n<answer> explicit result, then current confirmation",
+      "notes": [
+        "Ordinary Speech containers require metering; disconnected use needs separate approval/licensing."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Hardware and semantic recovery remain unmeasured",
+      "subtitle": "Do not derive device capacity from a desktop GPU demo.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Noisy microphone",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Low-power / cold start",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Reconnect burst",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Unmeasured fields remain pending, not zero."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Local restricted help removes only the modeled network term",
+      "subtitle": "Synthetic local processing 400ms; network 100/300/800ms.",
+      "primaryLabel": "Local help",
+      "baselineLabel": "Cloud path",
+      "rows": [
+        {
+          "label": "Low network budget",
+          "primaryMs": 400,
+          "baselineMs": 500
+        },
+        {
+          "label": "Medium network budget",
+          "primaryMs": 400,
+          "baselineMs": 700
+        },
+        {
+          "label": "High network budget",
+          "primaryMs": 400,
+          "baselineMs": 1200
+        }
+      ],
+      "notes": [
+        "Not equivalent features or measured first-audio/P95. Local help is intentionally restricted."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "The synthetic USD 140 difference also changes functionality",
+      "subtitle": "Cloud USD 1,350; restricted hybrid USD 1,210.",
+      "good": [
+        "Versioned approved local help",
+        "Explicit offline limits",
+        "Current identity on reconnect",
+        "Request-status reconciliation"
+      ],
+      "bad": [
+        "Offline current warranty claims",
+        "Automatic irreversible replay",
+        "Open model actuator control",
+        "Metered container sold as disconnected"
+      ],
+      "readiness": "SYNTHETIC DEMO · hardware tests pending\n10,000 interaction minutes; 60% cloud\nCloud USD 1,350; restricted hybrid USD 1,210\nDevice, power, OTA and licensing excluded, not zero\nNo production readiness claim\nLicense: repository LICENSE",
+      "notes": [
+        "Higher fixed cost or cloud share may remove the cost difference; actual licenses require quotes."
+      ]
+    }
+  ]
+}
