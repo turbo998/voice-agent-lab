@@ -1,0 +1,226 @@
+{
+  "topic": "voice-recording-processing-boundaries",
+  "title": "语音数据生命周期边界",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "redaction_accuracy": null,
+  "compliance_outcome": "not_assessed",
+  "budget": {
+    "minutes": 10000,
+    "voiceRate": 0.1,
+    "customProcessingRate": 0.02,
+    "fixedStorage": 100,
+    "reviewMinutes": 500,
+    "reviewRate": 0.5,
+    "total": 1550,
+    "assumedRecordingKbps": 64,
+    "audioDecimalGB": 4.8
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE DATA GOVERNANCE",
+      "headline": "脱敏开关不是数据生命周期",
+      "subtitle": "架构规划，不是法律意见或认证。",
+      "columns": [
+        {
+          "title": "数据副本",
+          "lines": [
+            "Live processing",
+            "Recordings",
+            "Text/index",
+            "Tools/traces/backups"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"purpose\": \"approved\",\n  \"recording\": \"scoped\",\n  \"raw_export\": \"minimized\",\n  \"retention\": \"reviewed\"\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "Latency: null",
+            "Redaction accuracy: null",
+            "Compliance: not assessed"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地生命周期/预算例子，无客户数据或推理硬件。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: RAW EXPORT",
+      "headline": "托管录音脱敏不净化自有trace",
+      "subtitle": "逐副本核对目的、责任方、地区与删除。",
+      "quote": "项目启用托管脱敏，同时向自有后端导出原始转写属性。",
+      "decisions": [
+        {
+          "field": "managed store",
+          "answer": "Verify enabled coverage and failure policy",
+          "evidence": "official product scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "custom export",
+          "answer": "Own minimization and content filtering",
+          "evidence": "outside managed coverage",
+          "action": "Confirm"
+        },
+        {
+          "field": "compliance",
+          "answer": "Qualified legal review required",
+          "evidence": "no certification performed",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "所引服务的模型脱敏为best effort，且在实时会话结束后运行。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "四类计划核查分离存储与处理声明",
+      "subtitle": "文档范围与计划验证，无真实数据测试。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Cloud redaction",
+          "Cover custom history/export?",
+          "Not automatically",
+          "Review own copies"
+        ],
+        [
+          "EU project",
+          "Constrain all inference/media?",
+          "Not automatically",
+          "Review every layer"
+        ],
+        [
+          "No training",
+          "No storage at all?",
+          "No ✕",
+          "Check stateful features"
+        ],
+        [
+          "Delete recording",
+          "Delete indexes/backups too?",
+          "Not automatically",
+          "Coordinate lifecycle"
+        ]
+      ],
+      "notes": [
+        "✕是禁止推断，不是模型实测错误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "目的与生命周期绑定每份衍生副本",
+      "subtitle": "敏感原文不进入一般运行日志。",
+      "input": "{\n  \"data_copy\": \"transcript-index\",\n  \"processor\": \"explicit\",\n  \"region\": \"verified\",\n  \"retention\": \"approved\"\n}",
+      "transition": "lifecycle verifier",
+      "verifier": "inventory collection/transfer/storage/use/sharing\nminimize each copy and restrict access\ncheck actual processor and region\ncoordinate retention/deletion/backups\n<answer> explicit evidence and residual limits",
+      "notes": [
+        "未评估真实DPA、监管结论或客户同意。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "脱敏准确率与删除覆盖仍未测",
+      "subtitle": "不把未知覆盖当零残余风险。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Noisy/corrected transcript",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "SDK upgrade / exported fields",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Backup/index deletion",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "计划测试使用获授权合成样本；真实敏感材料另需审批。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "没有耗时实测，就不画延迟条",
+      "subtitle": "存储/脱敏不等于可听首字响应。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "PROCESSING",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Managed recording",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Custom export",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Self-hosted",
+          "not measured",
+          "not measured",
+          "pending"
+        ]
+      ],
+      "notes": [
+        "未测意味着未知，不是零；隐私控制需独立性能测试。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "生命周期示例预算USD 1,550",
+      "subtitle": "假设64kbps录音，10,000分钟为4.8GB，尚未加副本。",
+      "good": [
+        "最小化副本清单",
+        "分开处理与存储范围",
+        "明确录音失败告警",
+        "协调删除与证据"
+      ],
+      "bad": [
+        "开关等于合规",
+        "不训练等于不存储",
+        "自托管继承托管脱敏",
+        "未知残余风险当零"
+      ],
+      "readiness": "SYNTHETIC DEMO · not a legal assessment\nUSD 1,000 voice + 200 custom processing\nUSD 100 storage/fixed + 250 human review\nTotal USD 1,550; prices hypothetical\nCustom processing is not a LiveKit redaction surcharge\nLicense: repository LICENSE",
+      "notes": [
+        "真实合同、保留、准确率与完整成本需合格人员复核和实测。"
+      ]
+    }
+  ]
+}

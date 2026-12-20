@@ -35,3 +35,16 @@ test("missing timing stays unmeasured rather than rendering a fabricated zero ba
       error => error.code === 1);
   });
 });
+test("an explicitly unmeasured latency card renders pending evidence without bars", async () => {
+  await withTemporaryFiles(async dir => {
+    const report = JSON.parse(await readFile(resolve("experiments", "voice-application-selection", "device.report.json")));
+    report.cards[5] = { ...report.cards[5], unmeasured: true,
+      headers: ["PATH", "LATENCY"], rows: [["customer path", "not measured"]] };
+    const input = resolve(dir, "pending.json"), output = resolve(dir, "pending.html");
+    await writeFile(input, JSON.stringify(report));
+    await run(process.execPath, [renderer, input, output]);
+    const html = await readFile(output, "utf8");
+    assert.ok(html.includes("customer path</td><td>not measured"));
+    assert.ok(!html.includes('<div class="barrow">'));
+  });
+});

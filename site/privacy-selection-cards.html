@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice data lifecycle boundaries</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE DATA GOVERNANCE</small><h1>A redaction switch is not a data lifecycle</h1><p>Architecture planning, not legal advice or certification.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Data copies</h3>
+<p>Live processing</p><p>Recordings</p><p>Text/index</p><p>Tools/traces/backups</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;purpose&quot;: &quot;approved&quot;,
+  &quot;recording&quot;: &quot;scoped&quot;,
+  &quot;raw_export&quot;: &quot;minimized&quot;,
+  &quot;retention&quot;: &quot;reviewed&quot;
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Latency: null</p><p>Redaction accuracy: null</p><p>Compliance: not assessed</p></section></div><aside>SYNTHETIC DEMO · Local lifecycle/budget examples; no customer data or inference hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: RAW EXPORT</small><h1>Managed recording redaction does not sanitize custom traces</h1><p>Check each copy's purpose, owner, region and deletion.</p></header>
+<div class="evidence"><blockquote>A project enables managed redaction but also exports raw transcript attributes to its own backend.</blockquote><section class="decision">
+<b>managed store</b> <span class="pill">choice</span><p>Verify enabled coverage and failure policy</p>
+<small>official product scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>custom export</b> <span class="pill">choice</span><p>Own minimization and content filtering</p>
+<small>outside managed coverage · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>compliance</b> <span class="pill">choice</span><p>Qualified legal review required</p>
+<small>no certification performed · Confidence: not measured · Send to a human</small></section><aside>Model-based redaction is best effort and runs after the live session in the cited service.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four planned checks separate storage and processing claims</h1><p>Documented scope and planned validation; no real data test.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Cloud redaction</td><td>Cover custom history/export?</td><td>Not automatically</td><td>Review own copies</td></tr><tr><td>EU project</td><td>Constrain all inference/media?</td><td>Not automatically</td><td>Review every layer</td></tr><tr><td>No training</td><td>No storage at all?</td><td>No ✕</td><td>Check stateful features</td></tr><tr><td>Delete recording</td><td>Delete indexes/backups too?</td><td>Not automatically</td><td>Coordinate lifecycle</td></tr></tbody></table><aside>✕ Marks a prohibited inference, not an observed model error.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Purpose and lifecycle attach to every derived copy</h1><p>Keep sensitive source out of general operational logs.</p></header>
+<div class="evidence"><pre>{
+  &quot;data_copy&quot;: &quot;transcript-index&quot;,
+  &quot;processor&quot;: &quot;explicit&quot;,
+  &quot;region&quot;: &quot;verified&quot;,
+  &quot;retention&quot;: &quot;approved&quot;
+}</pre><p class="arrow">↓ lifecycle verifier</p><pre>inventory collection/transfer/storage/use/sharing
+minimize each copy and restrict access
+check actual processor and region
+coordinate retention/deletion/backups
+&lt;answer&gt; explicit evidence and residual limits</pre><aside>No real DPA, regulatory assessment or customer consent was evaluated.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Redaction accuracy and deletion coverage remain unmeasured</h1><p>Do not convert unknown coverage to zero residual risk.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Noisy/corrected transcript</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>SDK upgrade / exported fields</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Backup/index deletion</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Use synthetic authorized samples for planned tests; real sensitive material requires approval.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>No timing measurement means no latency bars</h1><p>Storage/redaction is not first audible response.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>PROCESSING</th><th>STATUS</th></tr></thead><tbody><tr><td>Managed recording</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Custom export</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Self-hosted</td><td>not measured</td><td>not measured</td><td>pending</td></tr></tbody></table><aside>Unmeasured means unknown, not zero. Privacy controls require separate performance testing.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>The illustrative lifecycle budget is USD 1,550</h1><p>64kbps assumed recordings yield 4.8GB per 10,000 minutes before copies.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Minimized copy inventory</p><p>Separate processing/storage scopes</p><p>Explicit failed-recording alerts</p><p>Coordinated deletion and evidence</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Switch equals compliance</p><p>No training equals no storage</p><p>Self-hosting inherits managed redaction</p><p>Unknown residual risk equals zero</p></section></div><pre>SYNTHETIC DEMO · not a legal assessment
+USD 1,000 voice + 200 custom processing
+USD 100 storage/fixed + 250 human review
+Total USD 1,550; prices hypothetical
+Custom processing is not a LiveKit redaction surcharge
+License: repository LICENSE
+Report SHA256: 54fd6c4eb871b582376e15f8890f28900f7f433edf9e92b6d28381896da08650</pre><aside>Real contracts, retention, accuracy and full costs require qualified review and measurement.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-recording-processing-boundaries</span><span>7 / 7</span></footer></article></main></body></html>

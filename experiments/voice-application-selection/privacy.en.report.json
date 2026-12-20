@@ -1,0 +1,226 @@
+{
+  "topic": "voice-recording-processing-boundaries",
+  "title": "Voice data lifecycle boundaries",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "redaction_accuracy": null,
+  "compliance_outcome": "not_assessed",
+  "budget": {
+    "minutes": 10000,
+    "voiceRate": 0.1,
+    "customProcessingRate": 0.02,
+    "fixedStorage": 100,
+    "reviewMinutes": 500,
+    "reviewRate": 0.5,
+    "total": 1550,
+    "assumedRecordingKbps": 64,
+    "audioDecimalGB": 4.8
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE DATA GOVERNANCE",
+      "headline": "A redaction switch is not a data lifecycle",
+      "subtitle": "Architecture planning, not legal advice or certification.",
+      "columns": [
+        {
+          "title": "Data copies",
+          "lines": [
+            "Live processing",
+            "Recordings",
+            "Text/index",
+            "Tools/traces/backups"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"purpose\": \"approved\",\n  \"recording\": \"scoped\",\n  \"raw_export\": \"minimized\",\n  \"retention\": \"reviewed\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "Latency: null",
+            "Redaction accuracy: null",
+            "Compliance: not assessed"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local lifecycle/budget examples; no customer data or inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: RAW EXPORT",
+      "headline": "Managed recording redaction does not sanitize custom traces",
+      "subtitle": "Check each copy's purpose, owner, region and deletion.",
+      "quote": "A project enables managed redaction but also exports raw transcript attributes to its own backend.",
+      "decisions": [
+        {
+          "field": "managed store",
+          "answer": "Verify enabled coverage and failure policy",
+          "evidence": "official product scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "custom export",
+          "answer": "Own minimization and content filtering",
+          "evidence": "outside managed coverage",
+          "action": "Confirm"
+        },
+        {
+          "field": "compliance",
+          "answer": "Qualified legal review required",
+          "evidence": "no certification performed",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Model-based redaction is best effort and runs after the live session in the cited service."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned checks separate storage and processing claims",
+      "subtitle": "Documented scope and planned validation; no real data test.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Cloud redaction",
+          "Cover custom history/export?",
+          "Not automatically",
+          "Review own copies"
+        ],
+        [
+          "EU project",
+          "Constrain all inference/media?",
+          "Not automatically",
+          "Review every layer"
+        ],
+        [
+          "No training",
+          "No storage at all?",
+          "No ✕",
+          "Check stateful features"
+        ],
+        [
+          "Delete recording",
+          "Delete indexes/backups too?",
+          "Not automatically",
+          "Coordinate lifecycle"
+        ]
+      ],
+      "notes": [
+        "✕ Marks a prohibited inference, not an observed model error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Purpose and lifecycle attach to every derived copy",
+      "subtitle": "Keep sensitive source out of general operational logs.",
+      "input": "{\n  \"data_copy\": \"transcript-index\",\n  \"processor\": \"explicit\",\n  \"region\": \"verified\",\n  \"retention\": \"approved\"\n}",
+      "transition": "lifecycle verifier",
+      "verifier": "inventory collection/transfer/storage/use/sharing\nminimize each copy and restrict access\ncheck actual processor and region\ncoordinate retention/deletion/backups\n<answer> explicit evidence and residual limits",
+      "notes": [
+        "No real DPA, regulatory assessment or customer consent was evaluated."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Redaction accuracy and deletion coverage remain unmeasured",
+      "subtitle": "Do not convert unknown coverage to zero residual risk.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Noisy/corrected transcript",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "SDK upgrade / exported fields",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Backup/index deletion",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Use synthetic authorized samples for planned tests; real sensitive material requires approval."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "No timing measurement means no latency bars",
+      "subtitle": "Storage/redaction is not first audible response.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "PROCESSING",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Managed recording",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Custom export",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Self-hosted",
+          "not measured",
+          "not measured",
+          "pending"
+        ]
+      ],
+      "notes": [
+        "Unmeasured means unknown, not zero. Privacy controls require separate performance testing."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "The illustrative lifecycle budget is USD 1,550",
+      "subtitle": "64kbps assumed recordings yield 4.8GB per 10,000 minutes before copies.",
+      "good": [
+        "Minimized copy inventory",
+        "Separate processing/storage scopes",
+        "Explicit failed-recording alerts",
+        "Coordinated deletion and evidence"
+      ],
+      "bad": [
+        "Switch equals compliance",
+        "No training equals no storage",
+        "Self-hosting inherits managed redaction",
+        "Unknown residual risk equals zero"
+      ],
+      "readiness": "SYNTHETIC DEMO · not a legal assessment\nUSD 1,000 voice + 200 custom processing\nUSD 100 storage/fixed + 250 human review\nTotal USD 1,550; prices hypothetical\nCustom processing is not a LiveKit redaction surcharge\nLicense: repository LICENSE",
+      "notes": [
+        "Real contracts, retention, accuracy and full costs require qualified review and measurement."
+      ]
+    }
+  ]
+}

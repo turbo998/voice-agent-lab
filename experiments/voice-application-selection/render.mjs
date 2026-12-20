@@ -23,6 +23,7 @@ ${x.code ? `<pre>${esc(x.code)}</pre>` : x.lines.map(y => `<p>${esc(y)}</p>`).jo
   if (index === 2 || index === 4) return table(c.headers, c.rows);
   if (index === 3) return `<pre>${esc(c.input)}</pre><p class="arrow">↓ ${esc(c.transition)}</p><pre>${esc(c.verifier)}</pre>`;
   if (index === 5) {
+    if (c.unmeasured === true) return table(c.headers, c.rows);
     const max = Math.max(...c.rows.flatMap(x => [x.primaryMs, x.baselineMs]));
     assert.ok(Number.isFinite(max) && max > 0);
     return c.rows.map(x => {
