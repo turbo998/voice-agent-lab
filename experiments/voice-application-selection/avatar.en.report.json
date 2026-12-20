@@ -1,0 +1,218 @@
+{
+  "topic": "voice-avatar-quote-consistency",
+  "title": "Voice/avatar quote consistency",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "cost": {
+    "connectedMinutes": 10000,
+    "activeShare": 0.4,
+    "speechModelRate": 0.08,
+    "videoRate": 0.12,
+    "platformRate": 0.01,
+    "fixed": 300,
+    "activeVideoTotal": 1680,
+    "connectedVideoTotal": 2400,
+    "voiceOnlyTotal": 1200,
+    "currency": "USD",
+    "provenance": "synthetic"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE + AVATAR",
+      "headline": "One snapshot must drive speech, card and checkout",
+      "subtitle": "Architecture acceptance, not a model ranking.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "quote_id",
+            "region / currency",
+            "eligibility / expiry",
+            "turn version"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"quote_id\": \"demo\",\n  \"amount_minor\": 99900,\n  \"currency\": \"CNY\",\n  \"turn\": 2\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Audio latency: null",
+            "quote: pending confirmation"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local architecture data, no inference hardware or provider tests."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PRODUCT SWITCH",
+      "headline": "A product switch invalidates all old output",
+      "subtitle": "Prices are synthetic examples.",
+      "quote": "Stop. Show the other product and its member offer.",
+      "decisions": [
+        {
+          "field": "speech",
+          "answer": "Stop old price audio",
+          "evidence": "application contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "video / card",
+          "answer": "Cancel obsolete output",
+          "evidence": "application contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "checkout",
+          "answer": "Revalidate the new quote",
+          "evidence": "authorization boundary",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No confidence or voice-quality scores were measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned cases target quote inconsistency",
+      "subtitle": "Expected outcomes only; provider results are pending.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Expired quote",
+          "Can checkout proceed?",
+          "Requote",
+          "Confirm"
+        ],
+        [
+          "Changed region",
+          "Use old currency?",
+          "No",
+          "Confirm"
+        ],
+        [
+          "Product switch",
+          "Play old audio?",
+          "No",
+          "Stop old turn"
+        ],
+        [
+          "Unavailable stock",
+          "Promise delivery?",
+          "No",
+          "Human / alternative"
+        ]
+      ],
+      "notes": [
+        "✕ Conflicting speech/card prices are an injected failure to test, not an observed model miss."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "A quote is business evidence, not generated text",
+      "subtitle": "Keep the model outside price and payment authority.",
+      "input": "{\n  \"quote_id\": \"demo\",\n  \"amount_minor\": 99900,\n  \"currency\": \"CNY\",\n  \"turn\": 2\n}",
+      "transition": "application verifier",
+      "verifier": "validate quote / region / eligibility / expiry\nbind speech and card to the same snapshot\ncancel old turn on interruption\nrevalidate inventory at checkout\n<answer> require explicit user confirmation",
+      "notes": [
+        "Verify actual audio/video stop APIs; TTS does not imply avatar compatibility."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Missing robustness results stay pending",
+      "subtitle": "No fabricated zero deltas.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Store noise",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Price correction",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Reconnect",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Use identical terminology, accents and devices for provider comparisons."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Parallel outputs save only a modeled dependency",
+      "subtitle": "Synthetic quote read 200ms, audio 300ms, card 100ms; not first audio.",
+      "primaryLabel": "Parallel",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "One output batch",
+          "primaryMs": 500,
+          "baselineMs": 600
+        },
+        {
+          "label": "Two queued batches",
+          "primaryMs": 1000,
+          "baselineMs": 1200
+        },
+        {
+          "label": "Three queued batches",
+          "primaryMs": 1500,
+          "baselineMs": 1800
+        }
+      ],
+      "notes": [
+        "Budget sums, not measured median/P95. Video first-frame and synchronization remain unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Billing scope changes the illustrative cost by USD 720",
+      "subtitle": "Active-output versus connected-minute billing, not vendor comparison.",
+      "good": [
+        "Shared quote snapshot",
+        "Explicit turn cancellation",
+        "Authorized brand voice",
+        "Text/human fallback"
+      ],
+      "bad": [
+        "Generated discounts",
+        "Old price loops",
+        "Assumed avatar/TTS compatibility",
+        "Unconsented cloning"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider tests pending\n10,000 connected minutes, 40% active video\nActive-video total USD 1,680\nConnected-video total USD 2,400\nVoice-only total USD 1,200\nAll rates hypothetical; excluded costs not zero\nLicense: repository LICENSE",
+      "notes": [
+        "Use the actual contract billing units. No conversion/ROI improvement has been measured."
+      ]
+    }
+  ]
+}

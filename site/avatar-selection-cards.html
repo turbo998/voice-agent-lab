@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice/avatar quote consistency</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE + AVATAR</small><h1>One snapshot must drive speech, card and checkout</h1><p>Architecture acceptance, not a model ranking.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>quote_id</p><p>region / currency</p><p>eligibility / expiry</p><p>turn version</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;quote_id&quot;: &quot;demo&quot;,
+  &quot;amount_minor&quot;: 99900,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;turn&quot;: 2
+}</pre></section><section><h3>Output</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p><p>quote: pending confirmation</p></section></div><aside>SYNTHETIC DEMO · Local architecture data, no inference hardware or provider tests.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRODUCT SWITCH</small><h1>A product switch invalidates all old output</h1><p>Prices are synthetic examples.</p></header>
+<div class="evidence"><blockquote>Stop. Show the other product and its member offer.</blockquote><section class="decision">
+<b>speech</b> <span class="pill">choice</span><p>Stop old price audio</p>
+<small>application contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>video / card</b> <span class="pill">choice</span><p>Cancel obsolete output</p>
+<small>application contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>checkout</b> <span class="pill">choice</span><p>Revalidate the new quote</p>
+<small>authorization boundary · Confidence: not measured · Confirm</small></section><aside>No confidence or voice-quality scores were measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four planned cases target quote inconsistency</h1><p>Expected outcomes only; provider results are pending.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Expired quote</td><td>Can checkout proceed?</td><td>Requote</td><td>Confirm</td></tr><tr><td>Changed region</td><td>Use old currency?</td><td>No</td><td>Confirm</td></tr><tr><td>Product switch</td><td>Play old audio?</td><td>No</td><td>Stop old turn</td></tr><tr><td>Unavailable stock</td><td>Promise delivery?</td><td>No</td><td>Human / alternative</td></tr></tbody></table><aside>✕ Conflicting speech/card prices are an injected failure to test, not an observed model miss.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>A quote is business evidence, not generated text</h1><p>Keep the model outside price and payment authority.</p></header>
+<div class="evidence"><pre>{
+  &quot;quote_id&quot;: &quot;demo&quot;,
+  &quot;amount_minor&quot;: 99900,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;turn&quot;: 2
+}</pre><p class="arrow">↓ application verifier</p><pre>validate quote / region / eligibility / expiry
+bind speech and card to the same snapshot
+cancel old turn on interruption
+revalidate inventory at checkout
+&lt;answer&gt; require explicit user confirmation</pre><aside>Verify actual audio/video stop APIs; TTS does not imply avatar compatibility.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Missing robustness results stay pending</h1><p>No fabricated zero deltas.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Store noise</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Price correction</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reconnect</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Use identical terminology, accents and devices for provider comparisons.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Parallel outputs save only a modeled dependency</h1><p>Synthetic quote read 200ms, audio 300ms, card 100ms; not first audio.</p></header>
+<div class="evidence"><h3>One output batch</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:27.77777777777778%"></i></div><b>500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:33.33333333333333%"></i></div><b>600 ms</b></div><h3>Two queued batches</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.55555555555556%"></i></div><b>1000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:66.66666666666666%"></i></div><b>1200 ms</b></div><h3>Three queued batches</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:83.33333333333334%"></i></div><b>1500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1800 ms</b></div><aside>Budget sums, not measured median/P95. Video first-frame and synchronization remain unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Billing scope changes the illustrative cost by USD 720</h1><p>Active-output versus connected-minute billing, not vendor comparison.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Shared quote snapshot</p><p>Explicit turn cancellation</p><p>Authorized brand voice</p><p>Text/human fallback</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Generated discounts</p><p>Old price loops</p><p>Assumed avatar/TTS compatibility</p><p>Unconsented cloning</p></section></div><pre>SYNTHETIC DEMO · provider tests pending
+10,000 connected minutes, 40% active video
+Active-video total USD 1,680
+Connected-video total USD 2,400
+Voice-only total USD 1,200
+All rates hypothetical; excluded costs not zero
+License: repository LICENSE
+Report SHA256: 34a7d86392ca2c36ab369600e6aea6ce2b7de188be5601d14aed46c1e077c030</pre><aside>Use the actual contract billing units. No conversion/ROI improvement has been measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>7 / 7</span></footer></article></main></body></html>

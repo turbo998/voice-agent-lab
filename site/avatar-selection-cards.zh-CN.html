@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>语音数字人报价一致性</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE + AVATAR</small><h1>同一快照驱动口播、卡片和结算</h1><p>架构验收，不是模型排行榜。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>quote_id</p><p>region / currency</p><p>eligibility / expiry</p><p>turn version</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;quote_id&quot;: &quot;demo&quot;,
+  &quot;amount_minor&quot;: 99900,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;turn&quot;: 2
+}</pre></section><section><h3>输出</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p><p>quote: pending confirmation</p></section></div><aside>SYNTHETIC DEMO · 本地架构数据，没有推理硬件或供应商实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRODUCT SWITCH</small><h1>更换商品时，旧轮次所有输出失效</h1><p>价格均为合成示例。</p></header>
+<div class="evidence"><blockquote>等等，换另一款，看看会员优惠。</blockquote><section class="decision">
+<b>speech</b> <span class="pill">choice</span><p>停止旧报价音频</p>
+<small>application contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>video / card</b> <span class="pill">choice</span><p>撤销过期视频与卡片</p>
+<small>application contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>checkout</b> <span class="pill">choice</span><p>重新验证新报价</p>
+<small>authorization boundary · Confidence: not measured · Confirm</small></section><aside>未实测置信度或音色质量评分。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四类待执行案例针对报价不一致</h1><p>这里只列期望结果；供应商测试待执行。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Expired quote</td><td>Can checkout proceed?</td><td>Requote</td><td>Confirm</td></tr><tr><td>Changed region</td><td>Use old currency?</td><td>No</td><td>Confirm</td></tr><tr><td>Product switch</td><td>Play old audio?</td><td>No</td><td>Stop old turn</td></tr><tr><td>Unavailable stock</td><td>Promise delivery?</td><td>No</td><td>Human / alternative</td></tr></tbody></table><aside>✕ 口播与卡片价格冲突是待注入失败路径，不是已观察到的模型错误。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>报价是业务证据，不是生成文本</h1><p>模型不拥有定价与支付权限。</p></header>
+<div class="evidence"><pre>{
+  &quot;quote_id&quot;: &quot;demo&quot;,
+  &quot;amount_minor&quot;: 99900,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;turn&quot;: 2
+}</pre><p class="arrow">↓ application verifier</p><pre>validate quote / region / eligibility / expiry
+bind speech and card to the same snapshot
+cancel old turn on interruption
+revalidate inventory at checkout
+&lt;answer&gt; require explicit user confirmation</pre><aside>验证真实音视频停止接口；TTS 不等于任意 Avatar 兼容。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>未测鲁棒性结果保持 pending</h1><p>不把缺失值伪造成零偏移。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Store noise</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Price correction</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reconnect</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>供应商比较使用同一词表、口音与终端。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>并行输出仅节省合成预算中的串行依赖</h1><p>合成预算：读报价200ms、音频300ms、卡片100ms；非实测首字。</p></header>
+<div class="evidence"><h3>One output batch</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:27.77777777777778%"></i></div><b>500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:33.33333333333333%"></i></div><b>600 ms</b></div><h3>Two queued batches</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.55555555555556%"></i></div><b>1000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:66.66666666666666%"></i></div><b>1200 ms</b></div><h3>Three queued batches</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:83.33333333333334%"></i></div><b>1500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>1800 ms</b></div><aside>预算加总，不是实测中位数/P95；视频首帧与同步仍未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>计费口径令示例成本相差 USD 720</h1><p>活跃输出与连接分钟计费的差异，不是供应商横评。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>共享报价快照</p><p>显式轮次取消</p><p>获授权品牌音色</p><p>文本/人工降级</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>模型生成优惠</p><p>旧价格循环</p><p>假定任意TTS/Avatar兼容</p><p>未授权克隆</p></section></div><pre>SYNTHETIC DEMO · provider tests pending
+10,000 connected minutes, 40% active video
+Active-video total USD 1,680
+Connected-video total USD 2,400
+Voice-only total USD 1,200
+All rates hypothetical; excluded costs not zero
+License: repository LICENSE
+Report SHA256: 005f8dbf96cc0d05610e2b5e21e6c2358e45d6dc1d64cbc4352a37dea093fb08</pre><aside>使用真实合同计费单位；未测转化率或 ROI 提升。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-avatar-quote-consistency</span><span>7 / 7</span></footer></article></main></body></html>
