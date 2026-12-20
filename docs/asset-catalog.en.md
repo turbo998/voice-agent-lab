@@ -19,6 +19,7 @@ New topics are listed separately from the preserved 820-guide historical collect
 | Evidence-based coaching | [FAQ](sales-roleplay-evidence-rubric-selection-faq.md) | [FAQ](sales-roleplay-evidence-rubric-selection-faq.en.md) | [Scoring](../experiments/voice-application-selection/coaching.report.json) · [EN 7-card](../site/coaching-selection-cards.html) · [中文](../site/coaching-selection-cards.zh-CN.html) |
 | Device offline help and recovery | [FAQ](device-voice-offline-continuity-selection-faq.md) | [FAQ](device-voice-offline-continuity-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/device.report.json) · [EN 7-card](../site/device-selection-cards.html) · [中文](../site/device-selection-cards.zh-CN.html) |
 | Native/managed/delegated model routes | [FAQ](native-managed-speech-business-routing-selection-faq.md) | [FAQ](native-managed-speech-business-routing-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/native.report.json) · [EN 7-card](../site/native-selection-cards.html) · [中文](../site/native-selection-cards.zh-CN.html) |
+| Slow-tool completion reconciliation | [FAQ](slow-tool-voice-promise-reconciliation-selection-faq.md) | [FAQ](slow-tool-voice-promise-reconciliation-selection-faq.en.md) | [Verification](../experiments/voice-application-selection/promise.report.json) · [EN 7-card](../site/promise-selection-cards.html) · [中文](../site/promise-selection-cards.zh-CN.html) |
 
 ---
 

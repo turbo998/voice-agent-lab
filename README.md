@@ -26,6 +26,7 @@
 | 企业语音对练：独立教练与缺证据评分 | [选型 FAQ](./docs/sales-roleplay-evidence-rubric-selection-faq.md) | [Selection FAQ](./docs/sales-roleplay-evidence-rubric-selection-faq.en.md) | [封存评分](./experiments/voice-application-selection/coaching.report.json) · [中文7-Card](./site/coaching-selection-cards.zh-CN.html) · [EN](./site/coaching-selection-cards.html) |
 | 智能设备：受限离线帮助与重连业务核对 | [选型FAQ](./docs/device-voice-offline-continuity-selection-faq.md) | [Selection FAQ](./docs/device-voice-offline-continuity-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/device.report.json) · [中文7-Card](./site/device-selection-cards.zh-CN.html) · [EN](./site/device-selection-cards.html) |
 | 原生/托管/委派语音：模型模态与业务路由 | [选型FAQ](./docs/native-managed-speech-business-routing-selection-faq.md) | [Selection FAQ](./docs/native-managed-speech-business-routing-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/native.report.json) · [中文7-Card](./site/native-selection-cards.zh-CN.html) · [EN](./site/native-selection-cards.html) |
+| 慢工具：安抚、事实与完成承诺核对 | [选型FAQ](./docs/slow-tool-voice-promise-reconciliation-selection-faq.md) | [Selection FAQ](./docs/slow-tool-voice-promise-reconciliation-selection-faq.en.md) | [状态验证](./experiments/voice-application-selection/promise.report.json) · [中文7-Card](./site/promise-selection-cards.zh-CN.html) · [EN](./site/promise-selection-cards.html) |
 
 ---
 

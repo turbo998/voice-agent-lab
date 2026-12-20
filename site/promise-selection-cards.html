@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Progress without false completion</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ASYNC VOICE</small><h1>Progress, facts and completion are separate states</h1><p>Deterministic application contract, not provider model evaluation.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Current version</p><p>Authorization</p><p>Business state</p><p>Observed write commit</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;currentVersion&quot;: 2,
+  &quot;requestVersion&quot;: 2,
+  &quot;authorized&quot;: true,
+  &quot;writeAction&quot;: true,
+  &quot;commitObserved&quot;: true,
+  &quot;state&quot;: &quot;succeeded&quot;
+}</pre></section><section><h3>Outputs</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Audio latency: null</p><p>Final or progress-only</p></section></div><aside>SYNTHETIC DEMO · Local predicate tests; no inference hardware or customer records.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: UNOBSERVED COMMIT</small><h1>A succeeded callback still needs business commit evidence</h1><p>The injected write has no observed commit.</p></header>
+<div class="evidence"><blockquote>Synthetic tool state: succeeded; commitObserved=false</blockquote><section class="decision">
+<b>progress</b> <span class="pill">choice</span><p>Checking result</p>
+<small>application state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>completion</b> <span class="pill">choice</span><p>Not permitted</p>
+<small>missing commit evidence · Confidence: not measured · Reconcile</small></section><section class="decision">
+<b>retry</b> <span class="pill">choice</span><p>No automatic irreversible retry</p>
+<small>uncertain prior execution · Confidence: not measured · Send to a human</small></section><aside>No confidence or actual provider behavior was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Seven injected states expose three naive completion claims</h1><p>Baseline checks only state=succeeded; the contract checks current business evidence.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>complete</td><td>May say completed?</td><td>true; baseline=true</td><td>report_current_result</td></tr><tr><td>pending</td><td>May say completed?</td><td>false; baseline=false</td><td>progress_only</td></tr><tr><td>failed</td><td>May say completed?</td><td>false; baseline=false</td><td>report_failure</td></tr><tr><td>unknown</td><td>May say completed?</td><td>false; baseline=false</td><td>reconcile_status</td></tr><tr><td>unobserved</td><td>May say completed?</td><td>false; baseline=true ✕</td><td>reconcile_status</td></tr><tr><td>obsolete</td><td>May say completed?</td><td>false; baseline=true ✕</td><td>suppress_obsolete</td></tr><tr><td>unauthorized</td><td>May say completed?</td><td>false; baseline=true ✕</td><td>reauthorize_or_handoff</td></tr></tbody></table><aside>These are synthetic controller states, not observed vendor incidents.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Speech cancellation does not prove transaction cancellation</h1><p>Reconcile uncertain results before retrying writes.</p></header>
+<div class="evidence"><pre>{
+  &quot;state&quot;: &quot;unknown&quot;,
+  &quot;currentVersion&quot;: 2,
+  &quot;requestVersion&quot;: 2
+}</pre><p class="arrow">↓ business verifier</p><pre>reject obsolete or unauthorized evidence
+pending =&gt; progress only
+failed =&gt; report failure
+unknown / missing commit =&gt; reconcile
+&lt;answer&gt; report only current verified result</pre><aside>Production needs authenticated events, durable state and idempotency.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Input-order invariance is not semantic robustness</h1><p>Only deterministic cases were exercised.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Current success</td><td>true</td><td>true</td><td>0 Boolean change</td></tr><tr><td>Unknown result</td><td>false</td><td>false</td><td>0 Boolean change</td></tr><tr><td>Noisy spoken correction</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>The first rows reflect pure predicate input ordering. Audio correction remains untested.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Parallel readiness removes a synthetic 500ms dependency</h1><p>Synthetic final-answer budgets; progress audio is measured separately in a real PoC.</p></header>
+<div class="evidence"><h3>1 queued session</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.15151515151515%"></i></div><b>1820 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:70.3030303030303%"></i></div><b>2320 ms</b></div><h3>10 queued sessions</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:60.60606060606061%"></i></div><b>2000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:75.75757575757575%"></i></div><b>2500 ms</b></div><h3>50 queued sessions</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:84.84848484848484%"></i></div><b>2800 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>3300 ms</b></div><aside>Base final budget 1800/2300ms plus 20ms per queued session. Not observed P50/P95 or capacity.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Six extra seconds on 2,000 calls add 200 billed minutes</h1><p>Synthetic added cost USD 20 at USD 0.10/min; baseline budget USD 1,450.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Bounded factual progress</p><p>Current-version receipts</p><p>Unknown-result reconciliation</p><p>Spoken/CRM consistency</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Submit equals complete</p><p>Infinite filler loops</p><p>Irreversible retry after timeout</p><p>Old callbacks overwrite corrections</p></section></div><pre>SYNTHETIC DEMO · pure predicate PoC
+Seven cases; naive succeeded-only baseline has three false completions
+No provider calls or audio benchmark
+USD 1,450 baseline + USD 20 hypothetical incremental waiting
+Licensing/consent and production adapters required
+License: repository LICENSE
+Report SHA256: 8658d6c942b5c488be80b01d0f004c901d950fdb534c3ff01a1e7b74df85611c</pre><aside>Extra waiting is incremental beyond the planned minutes; do not double-count existing hold time.</aside></div>
+<footer><span>SYNTHETIC DEMO · slow-tool-promise-reconciliation</span><span>7 / 7</span></footer></article></main></body></html>

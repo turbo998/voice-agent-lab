@@ -1,0 +1,349 @@
+{
+  "topic": "slow-tool-promise-reconciliation",
+  "title": "进展不等于完成",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "cases": [
+    {
+      "id": "complete",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "succeeded"
+      },
+      "result": {
+        "action": "report_current_result",
+        "maySayCompleted": true
+      },
+      "baseline": true
+    },
+    {
+      "id": "pending",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "pending"
+      },
+      "result": {
+        "action": "progress_only",
+        "maySayCompleted": false
+      },
+      "baseline": false
+    },
+    {
+      "id": "failed",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "failed"
+      },
+      "result": {
+        "action": "report_failure",
+        "maySayCompleted": false
+      },
+      "baseline": false
+    },
+    {
+      "id": "unknown",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "unknown"
+      },
+      "result": {
+        "action": "reconcile_status",
+        "maySayCompleted": false
+      },
+      "baseline": false
+    },
+    {
+      "id": "unobserved",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": false,
+        "state": "succeeded"
+      },
+      "result": {
+        "action": "reconcile_status",
+        "maySayCompleted": false
+      },
+      "baseline": true
+    },
+    {
+      "id": "obsolete",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 1,
+        "authorized": true,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "succeeded"
+      },
+      "result": {
+        "action": "suppress_obsolete",
+        "maySayCompleted": false
+      },
+      "baseline": true
+    },
+    {
+      "id": "unauthorized",
+      "input": {
+        "currentVersion": 2,
+        "requestVersion": 2,
+        "authorized": false,
+        "writeAction": true,
+        "commitObserved": true,
+        "state": "succeeded"
+      },
+      "result": {
+        "action": "reauthorize_or_handoff",
+        "maySayCompleted": false
+      },
+      "baseline": true
+    }
+  ],
+  "budget": {
+    "minutes": 10000,
+    "rate": 0.1,
+    "operations": 200,
+    "humanMinutes": 500,
+    "humanRate": 0.5,
+    "total": 1450,
+    "additionalCalls": 2000,
+    "extraWaitSeconds": 6,
+    "extraMinutes": 200,
+    "extraCost": 20
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ASYNC VOICE",
+      "headline": "进展、事实与完成是不同状态",
+      "subtitle": "确定性应用契约，不是供应商模型测评。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Current version",
+            "Authorization",
+            "Business state",
+            "Observed write commit"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"currentVersion\": 2,\n  \"requestVersion\": 2,\n  \"authorized\": true,\n  \"writeAction\": true,\n  \"commitObserved\": true,\n  \"state\": \"succeeded\"\n}"
+        },
+        {
+          "title": "输出",
+          "lines": [
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Audio latency: null",
+            "Final or progress-only"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地谓词测试，无推理硬件或客户数据。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: UNOBSERVED COMMIT",
+      "headline": "成功回调仍需业务提交证据",
+      "subtitle": "注入写操作没有已观察提交。",
+      "quote": "Synthetic tool state: succeeded; commitObserved=false",
+      "decisions": [
+        {
+          "field": "progress",
+          "answer": "Checking result",
+          "evidence": "application state",
+          "action": "Confirm"
+        },
+        {
+          "field": "completion",
+          "answer": "Not permitted",
+          "evidence": "missing commit evidence",
+          "action": "Reconcile"
+        },
+        {
+          "field": "retry",
+          "answer": "No automatic irreversible retry",
+          "evidence": "uncertain prior execution",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未实测confidence或实际供应商行为。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "七种注入状态暴露三个朴素完成误报",
+      "subtitle": "基线只看state=succeeded；契约检查当前业务证据。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RULE ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "complete",
+          "May say completed?",
+          "true; baseline=true",
+          "report_current_result"
+        ],
+        [
+          "pending",
+          "May say completed?",
+          "false; baseline=false",
+          "progress_only"
+        ],
+        [
+          "failed",
+          "May say completed?",
+          "false; baseline=false",
+          "report_failure"
+        ],
+        [
+          "unknown",
+          "May say completed?",
+          "false; baseline=false",
+          "reconcile_status"
+        ],
+        [
+          "unobserved",
+          "May say completed?",
+          "false; baseline=true ✕",
+          "reconcile_status"
+        ],
+        [
+          "obsolete",
+          "May say completed?",
+          "false; baseline=true ✕",
+          "suppress_obsolete"
+        ],
+        [
+          "unauthorized",
+          "May say completed?",
+          "false; baseline=true ✕",
+          "reauthorize_or_handoff"
+        ]
+      ],
+      "notes": [
+        "这些是合成控制状态，不是供应商实际事故。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "停播不证明事务已取消",
+      "subtitle": "重试写入前先核对不确定结果。",
+      "input": "{\n  \"state\": \"unknown\",\n  \"currentVersion\": 2,\n  \"requestVersion\": 2\n}",
+      "transition": "business verifier",
+      "verifier": "reject obsolete or unauthorized evidence\npending => progress only\nfailed => report failure\nunknown / missing commit => reconcile\n<answer> report only current verified result",
+      "notes": [
+        "生产需事件认证、持久化和幂等。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "输入顺序一致不是语义鲁棒性",
+      "subtitle": "仅运行确定性案例。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Current success",
+          "true",
+          "true",
+          "0 Boolean change"
+        ],
+        [
+          "Unknown result",
+          "false",
+          "false",
+          "0 Boolean change"
+        ],
+        [
+          "Noisy spoken correction",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "前两行仅为纯谓词输入顺序；音频更正仍未测。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "并行就绪消除合成500ms串行依赖",
+      "subtitle": "合成最终答案预算；真实PoC另测安抚首音。",
+      "primaryLabel": "Parallel",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "1 queued session",
+          "primaryMs": 1820,
+          "baselineMs": 2320
+        },
+        {
+          "label": "10 queued sessions",
+          "primaryMs": 2000,
+          "baselineMs": 2500
+        },
+        {
+          "label": "50 queued sessions",
+          "primaryMs": 2800,
+          "baselineMs": 3300
+        }
+      ],
+      "notes": [
+        "基础最终预算1800/2300ms，加每排队会话20ms；非实测P50/P95或容量。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "2,000通各多等6秒，增加200计费分钟",
+      "subtitle": "合成费率USD 0.10/min，增量USD20；基准预算USD1,450。",
+      "good": [
+        "有上限的真实进展",
+        "当前版本证据",
+        "未知结果核对",
+        "口播与CRM一致"
+      ],
+      "bad": [
+        "提交等于完成",
+        "无限等待话术",
+        "超时后重试不可逆动作",
+        "旧回调覆盖更正"
+      ],
+      "readiness": "SYNTHETIC DEMO · pure predicate PoC\nSeven cases; naive succeeded-only baseline has three false completions\nNo provider calls or audio benchmark\nUSD 1,450 baseline + USD 20 hypothetical incremental waiting\nLicensing/consent and production adapters required\nLicense: repository LICENSE",
+      "notes": [
+        "额外等待指基准分钟之外的增量，不能重复计算已包含等待。"
+      ]
+    }
+  ]
+}
