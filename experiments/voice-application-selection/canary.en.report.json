@@ -1,0 +1,363 @@
+{
+  "topic": "voice-canary-evidence-capacity",
+  "title": "Voice rollout evidence",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "samples": [
+    {
+      "n": 50,
+      "bound": 0.05815507911697225
+    },
+    {
+      "n": 100,
+      "bound": 0.029513049607039925
+    },
+    {
+      "n": 300,
+      "bound": 0.009936081944457708
+    }
+  ],
+  "cases": [
+    {
+      "id": "few-trials",
+      "input": {
+        "validTrials": 100,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.029513049607039925,
+        "blockers": [
+          "more_statistical_evidence_required"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "ideal-fixture",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [],
+        "action": "manual_release_review",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "runner-error",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 1,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "runner_errors_require_diagnosis"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "critical-missing",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": false,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "critical_case_evidence_missing"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "fallback-missing",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": false,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "fallback_capacity_missing"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "no-trials",
+      "input": {
+        "validTrials": 0,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": null,
+        "blockers": [
+          "more_statistical_evidence_required"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    }
+  ],
+  "budget": {
+    "userMinutes": 10000,
+    "candidateShare": 0.05,
+    "stableRate": 0.095,
+    "candidateRate": 0.125,
+    "shadowMinutes": 1000,
+    "shadowRate": 0.08,
+    "reviewMinutes": 100,
+    "reviewRate": 0.5,
+    "fixed": 300,
+    "total": 1395
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE ROLLOUT",
+      "headline": "Zero failures are not zero risk",
+      "subtitle": "Synthetic evidence math, not a production model benchmark.",
+      "columns": [
+        {
+          "title": "Required evidence",
+          "lines": [
+            "Valid evaluation runs",
+            "Critical cases",
+            "Business state/speech",
+            "Reserved fallback"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"validTrials\": 100,\n  \"failures\": 0,\n  \"confidence\": 0.95\n}"
+        },
+        {
+          "title": "Outputs",
+          "lines": [
+            "Model calls: 0",
+            "Audio latency: null",
+            "100 trials: 2.95% upper bound",
+            "Human review, not auto-release"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local iid Bernoulli example; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ZERO OF ONE HUNDRED",
+      "headline": "100 zero-failure trials still permit a 2.95% upper bound",
+      "subtitle": "One-sided 95% under ideal iid assumptions.",
+      "quote": "Synthetic counts: validTrials=100, failures=0; real provider trials=0",
+      "decisions": [
+        {
+          "field": "statistical bound",
+          "answer": "2.95%",
+          "evidence": "synthetic sample math, not model confidence",
+          "action": "Collect evidence"
+        },
+        {
+          "field": "target",
+          "answer": "1% illustrative target",
+          "evidence": "policy assumption",
+          "action": "Confirm"
+        },
+        {
+          "field": "release",
+          "answer": "No automatic release",
+          "evidence": "human/critical/capacity checks",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No real failure probability or production readiness is established."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Six synthetic gates separate evidence from release authority",
+      "subtitle": "Deterministic calculator tests, not live deployment.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RULE ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "few-trials",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "ideal-fixture",
+          "Ready for automatic release?",
+          "Never",
+          "manual_release_review"
+        ],
+        [
+          "runner-error",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "critical-missing",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "fallback-missing",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "no-trials",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ]
+      ],
+      "notes": [
+        "✕ Runner errors, missing critical cases or fallback cannot be hidden by a good average."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Sample bounds cannot replace critical-case and capacity gates",
+      "subtitle": "No valid trials or nonzero failures keep this zero-failure bound null.",
+      "input": "{\n  \"validTrials\": 300,\n  \"failures\": 0,\n  \"runnerErrors\": 0,\n  \"criticalCasesPassed\": true,\n  \"fallbackReserved\": true,\n  \"targetFailureRate\": 0.01,\n  \"confidence\": 0.95\n}",
+      "transition": "evidence verifier",
+      "verifier": "(1-p)^N = 1-confidence\np_upper = 1-(1-confidence)^(1/N)\ncheck runner, critical cases and fallback\nnonzero failures => zero-failure bound not applicable\n<answer> collect/remediate or manual review",
+      "notes": [
+        "Real calls violate ideal independence through drift, correlation and selection bias."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Aggregate counts can hide a small language subgroup",
+      "subtitle": "Synthetic zero-failure subgroup math, not observed language quality.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "300 aggregate → 10 subgroup",
+          "0.99%",
+          "25.89%",
+          "24.89"
+        ],
+        [
+          "300 aggregate → 50 subgroup",
+          "0.99%",
+          "5.82%",
+          "4.82"
+        ],
+        [
+          "300 aggregate → 100 subgroup",
+          "0.99%",
+          "2.95%",
+          "1.96"
+        ]
+      ],
+      "notes": [
+        "Stratify actual customer languages and high-risk tasks instead of diluting them with easy examples."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Five QA workers change only a synthetic replay schedule",
+      "subtitle": "2,000ms per independent replay; not audible response latency.",
+      "primaryLabel": "Five workers",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "1 replay jobs",
+          "primaryMs": 2000,
+          "baselineMs": 2000
+        },
+        {
+          "label": "10 replay jobs",
+          "primaryMs": 4000,
+          "baselineMs": 20000
+        },
+        {
+          "label": "50 replay jobs",
+          "primaryMs": 20000,
+          "baselineMs": 100000
+        }
+      ],
+      "notes": [
+        "Synthetic wall-time budget, no measured median/P95. Parallelism must respect actual provider quotas."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Shadow and review add USD 130 to the illustrative budget",
+      "subtitle": "Full synthetic 10,000-user-minute total: USD 1,395.",
+      "good": [
+        "Independent holdouts",
+        "Task/state/speech evidence",
+        "Hard admission and fallback",
+        "Versioned human release review"
+      ],
+      "bad": [
+        "Zero samples mean zero risk",
+        "Hide runner failures",
+        "Traffic percent equals capacity",
+        "Abrupt active-call termination"
+      ],
+      "readiness": "SYNTHETIC DEMO · no real provider trials\n9,500 stable + 500 candidate user minutes\n1,000 extra shadow minutes; 100 review minutes\nHypothetical full budget USD 1,395\nStatistical math is not compliance or release approval\nLicense: repository LICENSE",
+      "notes": [
+        "Record invalid runs and critical failures separately; real prices and task evidence remain pending."
+      ]
+    }
+  ]
+}

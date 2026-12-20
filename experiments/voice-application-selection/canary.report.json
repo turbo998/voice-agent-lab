@@ -1,0 +1,363 @@
+{
+  "topic": "voice-canary-evidence-capacity",
+  "title": "语音灰度证据",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "samples": [
+    {
+      "n": 50,
+      "bound": 0.05815507911697225
+    },
+    {
+      "n": 100,
+      "bound": 0.029513049607039925
+    },
+    {
+      "n": 300,
+      "bound": 0.009936081944457708
+    }
+  ],
+  "cases": [
+    {
+      "id": "few-trials",
+      "input": {
+        "validTrials": 100,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.029513049607039925,
+        "blockers": [
+          "more_statistical_evidence_required"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "ideal-fixture",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [],
+        "action": "manual_release_review",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "runner-error",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 1,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "runner_errors_require_diagnosis"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "critical-missing",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": false,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "critical_case_evidence_missing"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "fallback-missing",
+      "input": {
+        "validTrials": 300,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": false,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": 0.009936081944457708,
+        "blockers": [
+          "fallback_capacity_missing"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    },
+    {
+      "id": "no-trials",
+      "input": {
+        "validTrials": 0,
+        "failures": 0,
+        "runnerErrors": 0,
+        "criticalCasesPassed": true,
+        "fallbackReserved": true,
+        "targetFailureRate": 0.01,
+        "confidence": 0.95
+      },
+      "result": {
+        "zeroFailureBound": null,
+        "blockers": [
+          "more_statistical_evidence_required"
+        ],
+        "action": "collect_or_remediate",
+        "note": "Only an illustrative iid zero-failure calculation; not production approval or model confidence."
+      }
+    }
+  ],
+  "budget": {
+    "userMinutes": 10000,
+    "candidateShare": 0.05,
+    "stableRate": 0.095,
+    "candidateRate": 0.125,
+    "shadowMinutes": 1000,
+    "shadowRate": 0.08,
+    "reviewMinutes": 100,
+    "reviewRate": 0.5,
+    "fixed": 300,
+    "total": 1395
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE ROLLOUT",
+      "headline": "零失败不是零风险",
+      "subtitle": "合成证据数学，不是生产模型测评。",
+      "columns": [
+        {
+          "title": "必要证据",
+          "lines": [
+            "Valid evaluation runs",
+            "Critical cases",
+            "Business state/speech",
+            "Reserved fallback"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"validTrials\": 100,\n  \"failures\": 0,\n  \"confidence\": 0.95\n}"
+        },
+        {
+          "title": "输出",
+          "lines": [
+            "Model calls: 0",
+            "Audio latency: null",
+            "100 trials: 2.95% upper bound",
+            "Human review, not auto-release"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地iid Bernoulli例子，无推理硬件。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ZERO OF ONE HUNDRED",
+      "headline": "100次零失败仍有2.95%概率上界",
+      "subtitle": "理想iid假设下单侧95%。",
+      "quote": "Synthetic counts: validTrials=100, failures=0; real provider trials=0",
+      "decisions": [
+        {
+          "field": "statistical bound",
+          "answer": "2.95%",
+          "evidence": "synthetic sample math, not model confidence",
+          "action": "Collect evidence"
+        },
+        {
+          "field": "target",
+          "answer": "1% illustrative target",
+          "evidence": "policy assumption",
+          "action": "Confirm"
+        },
+        {
+          "field": "release",
+          "answer": "No automatic release",
+          "evidence": "human/critical/capacity checks",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "不证明真实失败概率或生产就绪。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "六种合成门控分离证据与发布权限",
+      "subtitle": "确定性计算器测试，不是真实部署。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RULE ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "few-trials",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "ideal-fixture",
+          "Ready for automatic release?",
+          "Never",
+          "manual_release_review"
+        ],
+        [
+          "runner-error",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "critical-missing",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "fallback-missing",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ],
+        [
+          "no-trials",
+          "Ready for automatic release?",
+          "Never",
+          "collect_or_remediate"
+        ]
+      ],
+      "notes": [
+        "✕ 运行器错误、关键案例或回退缺失不能被高均分掩盖。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "样本上界不能替代关键案例与容量门控",
+      "subtitle": "无有效试验或有失败，该零失败上界保持null。",
+      "input": "{\n  \"validTrials\": 300,\n  \"failures\": 0,\n  \"runnerErrors\": 0,\n  \"criticalCasesPassed\": true,\n  \"fallbackReserved\": true,\n  \"targetFailureRate\": 0.01,\n  \"confidence\": 0.95\n}",
+      "transition": "evidence verifier",
+      "verifier": "(1-p)^N = 1-confidence\np_upper = 1-(1-confidence)^(1/N)\ncheck runner, critical cases and fallback\nnonzero failures => zero-failure bound not applicable\n<answer> collect/remediate or manual review",
+      "notes": [
+        "真实通话可能因漂移、相关性与选择偏差不满足理想独立性。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "总样本量可能掩盖小语种子组",
+      "subtitle": "合成零失败子组数学，不是实测语种质量。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "300 aggregate → 10 subgroup",
+          "0.99%",
+          "25.89%",
+          "24.89"
+        ],
+        [
+          "300 aggregate → 50 subgroup",
+          "0.99%",
+          "5.82%",
+          "4.82"
+        ],
+        [
+          "300 aggregate → 100 subgroup",
+          "0.99%",
+          "2.95%",
+          "1.96"
+        ]
+      ],
+      "notes": [
+        "按真实客户语种与高风险任务分层，不用简单案例稀释。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "五个QA worker只改变合成重放调度",
+      "subtitle": "每独立重放2,000ms；非可听响应延迟。",
+      "primaryLabel": "Five workers",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "1 replay jobs",
+          "primaryMs": 2000,
+          "baselineMs": 2000
+        },
+        {
+          "label": "10 replay jobs",
+          "primaryMs": 4000,
+          "baselineMs": 20000
+        },
+        {
+          "label": "50 replay jobs",
+          "primaryMs": 20000,
+          "baselineMs": 100000
+        }
+      ],
+      "notes": [
+        "合成wall-time预算，未测中位数/P95；并行需服从实际配额。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "影子与审阅给示例预算增加USD 130",
+      "subtitle": "10,000用户分钟的合成总额USD 1,395。",
+      "good": [
+        "独立保留集",
+        "任务/状态/口播证据",
+        "硬准入与回退",
+        "版本化人工发布评审"
+      ],
+      "bad": [
+        "零样本当零风险",
+        "隐藏运行失败",
+        "流量比例当容量",
+        "突然终止在途通话"
+      ],
+      "readiness": "SYNTHETIC DEMO · no real provider trials\n9,500 stable + 500 candidate user minutes\n1,000 extra shadow minutes; 100 review minutes\nHypothetical full budget USD 1,395\nStatistical math is not compliance or release approval\nLicense: repository LICENSE",
+      "notes": [
+        "运行失效与关键失败分别记录；真实价格与任务证据仍待验证。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice rollout evidence</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE ROLLOUT</small><h1>Zero failures are not zero risk</h1><p>Synthetic evidence math, not a production model benchmark.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Required evidence</h3>
+<p>Valid evaluation runs</p><p>Critical cases</p><p>Business state/speech</p><p>Reserved fallback</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;validTrials&quot;: 100,
+  &quot;failures&quot;: 0,
+  &quot;confidence&quot;: 0.95
+}</pre></section><section><h3>Outputs</h3>
+<p>Model calls: 0</p><p>Audio latency: null</p><p>100 trials: 2.95% upper bound</p><p>Human review, not auto-release</p></section></div><aside>SYNTHETIC DEMO · Local iid Bernoulli example; no inference hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ZERO OF ONE HUNDRED</small><h1>100 zero-failure trials still permit a 2.95% upper bound</h1><p>One-sided 95% under ideal iid assumptions.</p></header>
+<div class="evidence"><blockquote>Synthetic counts: validTrials=100, failures=0; real provider trials=0</blockquote><section class="decision">
+<b>statistical bound</b> <span class="pill">choice</span><p>2.95%</p>
+<small>synthetic sample math, not model confidence · Confidence: not measured · Collect evidence</small></section><section class="decision">
+<b>target</b> <span class="pill">choice</span><p>1% illustrative target</p>
+<small>policy assumption · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>release</b> <span class="pill">choice</span><p>No automatic release</p>
+<small>human/critical/capacity checks · Confidence: not measured · Send to a human</small></section><aside>No real failure probability or production readiness is established.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Six synthetic gates separate evidence from release authority</h1><p>Deterministic calculator tests, not live deployment.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>few-trials</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>ideal-fixture</td><td>Ready for automatic release?</td><td>Never</td><td>manual_release_review</td></tr><tr><td>runner-error</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>critical-missing</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>fallback-missing</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>no-trials</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr></tbody></table><aside>✕ Runner errors, missing critical cases or fallback cannot be hidden by a good average.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Sample bounds cannot replace critical-case and capacity gates</h1><p>No valid trials or nonzero failures keep this zero-failure bound null.</p></header>
+<div class="evidence"><pre>{
+  &quot;validTrials&quot;: 300,
+  &quot;failures&quot;: 0,
+  &quot;runnerErrors&quot;: 0,
+  &quot;criticalCasesPassed&quot;: true,
+  &quot;fallbackReserved&quot;: true,
+  &quot;targetFailureRate&quot;: 0.01,
+  &quot;confidence&quot;: 0.95
+}</pre><p class="arrow">↓ evidence verifier</p><pre>(1-p)^N = 1-confidence
+p_upper = 1-(1-confidence)^(1/N)
+check runner, critical cases and fallback
+nonzero failures =&gt; zero-failure bound not applicable
+&lt;answer&gt; collect/remediate or manual review</pre><aside>Real calls violate ideal independence through drift, correlation and selection bias.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Aggregate counts can hide a small language subgroup</h1><p>Synthetic zero-failure subgroup math, not observed language quality.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>300 aggregate → 10 subgroup</td><td>0.99%</td><td>25.89%</td><td>24.89</td></tr><tr><td>300 aggregate → 50 subgroup</td><td>0.99%</td><td>5.82%</td><td>4.82</td></tr><tr><td>300 aggregate → 100 subgroup</td><td>0.99%</td><td>2.95%</td><td>1.96</td></tr></tbody></table><aside>Stratify actual customer languages and high-risk tasks instead of diluting them with easy examples.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Five QA workers change only a synthetic replay schedule</h1><p>2,000ms per independent replay; not audible response latency.</p></header>
+<div class="evidence"><h3>1 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:2%"></i></div><b>2000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:2%"></i></div><b>2000 ms</b></div><h3>10 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:4%"></i></div><b>4000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:20%"></i></div><b>20000 ms</b></div><h3>50 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:20%"></i></div><b>20000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>100000 ms</b></div><aside>Synthetic wall-time budget, no measured median/P95. Parallelism must respect actual provider quotas.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Shadow and review add USD 130 to the illustrative budget</h1><p>Full synthetic 10,000-user-minute total: USD 1,395.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Independent holdouts</p><p>Task/state/speech evidence</p><p>Hard admission and fallback</p><p>Versioned human release review</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Zero samples mean zero risk</p><p>Hide runner failures</p><p>Traffic percent equals capacity</p><p>Abrupt active-call termination</p></section></div><pre>SYNTHETIC DEMO · no real provider trials
+9,500 stable + 500 candidate user minutes
+1,000 extra shadow minutes; 100 review minutes
+Hypothetical full budget USD 1,395
+Statistical math is not compliance or release approval
+License: repository LICENSE
+Report SHA256: 7272ab26259279e88a81a2e8cf68f3102364ca869b943e227c57c2c3e610bd51</pre><aside>Record invalid runs and critical failures separately; real prices and task evidence remain pending.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>7 / 7</span></footer></article></main></body></html>

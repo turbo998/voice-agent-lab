@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>语音灰度证据</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE ROLLOUT</small><h1>零失败不是零风险</h1><p>合成证据数学，不是生产模型测评。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>必要证据</h3>
+<p>Valid evaluation runs</p><p>Critical cases</p><p>Business state/speech</p><p>Reserved fallback</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;validTrials&quot;: 100,
+  &quot;failures&quot;: 0,
+  &quot;confidence&quot;: 0.95
+}</pre></section><section><h3>输出</h3>
+<p>Model calls: 0</p><p>Audio latency: null</p><p>100 trials: 2.95% upper bound</p><p>Human review, not auto-release</p></section></div><aside>SYNTHETIC DEMO · 本地iid Bernoulli例子，无推理硬件。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ZERO OF ONE HUNDRED</small><h1>100次零失败仍有2.95%概率上界</h1><p>理想iid假设下单侧95%。</p></header>
+<div class="evidence"><blockquote>Synthetic counts: validTrials=100, failures=0; real provider trials=0</blockquote><section class="decision">
+<b>statistical bound</b> <span class="pill">choice</span><p>2.95%</p>
+<small>synthetic sample math, not model confidence · Confidence: not measured · Collect evidence</small></section><section class="decision">
+<b>target</b> <span class="pill">choice</span><p>1% illustrative target</p>
+<small>policy assumption · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>release</b> <span class="pill">choice</span><p>No automatic release</p>
+<small>human/critical/capacity checks · Confidence: not measured · Send to a human</small></section><aside>不证明真实失败概率或生产就绪。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>六种合成门控分离证据与发布权限</h1><p>确定性计算器测试，不是真实部署。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>few-trials</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>ideal-fixture</td><td>Ready for automatic release?</td><td>Never</td><td>manual_release_review</td></tr><tr><td>runner-error</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>critical-missing</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>fallback-missing</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr><tr><td>no-trials</td><td>Ready for automatic release?</td><td>Never</td><td>collect_or_remediate</td></tr></tbody></table><aside>✕ 运行器错误、关键案例或回退缺失不能被高均分掩盖。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>样本上界不能替代关键案例与容量门控</h1><p>无有效试验或有失败，该零失败上界保持null。</p></header>
+<div class="evidence"><pre>{
+  &quot;validTrials&quot;: 300,
+  &quot;failures&quot;: 0,
+  &quot;runnerErrors&quot;: 0,
+  &quot;criticalCasesPassed&quot;: true,
+  &quot;fallbackReserved&quot;: true,
+  &quot;targetFailureRate&quot;: 0.01,
+  &quot;confidence&quot;: 0.95
+}</pre><p class="arrow">↓ evidence verifier</p><pre>(1-p)^N = 1-confidence
+p_upper = 1-(1-confidence)^(1/N)
+check runner, critical cases and fallback
+nonzero failures =&gt; zero-failure bound not applicable
+&lt;answer&gt; collect/remediate or manual review</pre><aside>真实通话可能因漂移、相关性与选择偏差不满足理想独立性。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>总样本量可能掩盖小语种子组</h1><p>合成零失败子组数学，不是实测语种质量。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>300 aggregate → 10 subgroup</td><td>0.99%</td><td>25.89%</td><td>24.89</td></tr><tr><td>300 aggregate → 50 subgroup</td><td>0.99%</td><td>5.82%</td><td>4.82</td></tr><tr><td>300 aggregate → 100 subgroup</td><td>0.99%</td><td>2.95%</td><td>1.96</td></tr></tbody></table><aside>按真实客户语种与高风险任务分层，不用简单案例稀释。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>五个QA worker只改变合成重放调度</h1><p>每独立重放2,000ms；非可听响应延迟。</p></header>
+<div class="evidence"><h3>1 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:2%"></i></div><b>2000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:2%"></i></div><b>2000 ms</b></div><h3>10 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:4%"></i></div><b>4000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:20%"></i></div><b>20000 ms</b></div><h3>50 replay jobs</h3><div class="barrow"><span>Five workers</span><div class="track"><i class="primary"
+style="width:20%"></i></div><b>20000 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>100000 ms</b></div><aside>合成wall-time预算，未测中位数/P95；并行需服从实际配额。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>影子与审阅给示例预算增加USD 130</h1><p>10,000用户分钟的合成总额USD 1,395。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>独立保留集</p><p>任务/状态/口播证据</p><p>硬准入与回退</p><p>版本化人工发布评审</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>零样本当零风险</p><p>隐藏运行失败</p><p>流量比例当容量</p><p>突然终止在途通话</p></section></div><pre>SYNTHETIC DEMO · no real provider trials
+9,500 stable + 500 candidate user minutes
+1,000 extra shadow minutes; 100 review minutes
+Hypothetical full budget USD 1,395
+Statistical math is not compliance or release approval
+License: repository LICENSE
+Report SHA256: db5f80ad966172e9345c09b806af0f0fc4c98357d1021d92c449c40b7dc893a2</pre><aside>运行失效与关键失败分别记录；真实价格与任务证据仍待验证。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-canary-evidence-capacity</span><span>7 / 7</span></footer></article></main></body></html>

@@ -28,6 +28,7 @@
 | 原生/托管/委派语音：模型模态与业务路由 | [选型FAQ](./docs/native-managed-speech-business-routing-selection-faq.md) | [Selection FAQ](./docs/native-managed-speech-business-routing-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/native.report.json) · [中文7-Card](./site/native-selection-cards.zh-CN.html) · [EN](./site/native-selection-cards.html) |
 | 慢工具：安抚、事实与完成承诺核对 | [选型FAQ](./docs/slow-tool-voice-promise-reconciliation-selection-faq.md) | [Selection FAQ](./docs/slow-tool-voice-promise-reconciliation-selection-faq.en.md) | [状态验证](./experiments/voice-application-selection/promise.report.json) · [中文7-Card](./site/promise-selection-cards.zh-CN.html) · [EN](./site/promise-selection-cards.html) |
 | 全球客服：共享政策与双向人工翻译桥 | [选型FAQ](./docs/multilingual-voice-policy-human-bridge-selection-faq.md) | [Selection FAQ](./docs/multilingual-voice-policy-human-bridge-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/multilingual.report.json) · [中文7-Card](./site/multilingual-selection-cards.zh-CN.html) · [EN](./site/multilingual-selection-cards.html) |
+| 灰度验收：样本上界、影子成本与回退容量 | [选型FAQ](./docs/voice-canary-evidence-capacity-selection-faq.md) | [Selection FAQ](./docs/voice-canary-evidence-capacity-selection-faq.en.md) | [封存计算](./experiments/voice-application-selection/canary.report.json) · [中文7-Card](./site/canary-selection-cards.zh-CN.html) · [EN](./site/canary-selection-cards.html) |
 
 ---
 
