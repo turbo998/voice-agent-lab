@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Multilingual business continuity</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MULTILINGUAL SUPPORT</small><h1>Language switches must preserve business identity and policy</h1><p>End-to-end language support, not a language-count leaderboard.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Checks</h3>
+<p>STT / turns / TTS</p><p>Policy version</p><p>Original currency/amount</p><p>Authority / human exit</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;language&quot;: &quot;zh-CN&quot;,
+  &quot;region&quot;: &quot;demo&quot;,
+  &quot;currency&quot;: &quot;CNY&quot;,
+  &quot;policy_version&quot;: &quot;v2&quot;
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Tokens: not measured</p><p>Latency: null</p><p>20 bridges / 40 directions</p></section></div><aside>SYNTHETIC DEMO · Local architecture budgets; no inference hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LANGUAGE SWITCH</small><h1>A language change must not create a new refund policy</h1><p>Same order, region, amount and approved policy.</p></header>
+<div class="evidence"><blockquote>The caller switches from English to Chinese while asking about a return.</blockquote><section class="decision">
+<b>policy</b> <span class="pill">choice</span><p>Preserve v2</p>
+<small>authoritative business version · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>amount</b> <span class="pill">choice</span><p>Preserve original currency and minor units</p>
+<small>structured business fact · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>human bridge</b> <span class="pill">choice</span><p>Agent review; no translation authority</p>
+<small>application design · Confidence: not measured · Confirm</small></section><aside>No confidence, translation accuracy or provider behavior was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four planned checks protect cross-language business facts</h1><p>Expected outcomes, not completed provider tests.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Language switch</td><td>Change refund deadline?</td><td>No</td><td>Use shared policy</td></tr><tr><td>Currency translation</td><td>Convert without quote?</td><td>No ✕</td><td>Preserve original</td></tr><tr><td>Ambiguous number</td><td>Guess corrected value?</td><td>No</td><td>Clarify</td></tr><tr><td>Long-tail language</td><td>Force unsupported path?</td><td>No</td><td>Human / text exit</td></tr></tbody></table><aside>✕ Marks a prohibited hypothetical output, not an observed model error.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Translation conveys evidence; it does not grant permission</h1><p>Keep source, translated speech and agent confirmation separate.</p></header>
+<div class="evidence"><pre>{
+  &quot;order&quot;: &quot;demo&quot;,
+  &quot;policy_version&quot;: &quot;v2&quot;,
+  &quot;original_amount&quot;: 99900,
+  &quot;authorization&quot;: &quot;server-verified&quot;
+}</pre><p class="arrow">↓ business verifier</p><pre>preserve original entities and policy
+verify full language path
+track source/translation corrections
+require agent review for business action
+&lt;answer&gt; current facts; no translated authorization</pre><aside>STT support does not imply TTS, Avatar or realtime-model support.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Cross-language quality remains pending</h1><p>Use equal cases, policy versions and critical entities.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>English → Chinese</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Amount / negation correction</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Accent / mixed language</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>No zero imputation or invented language scores.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>A two-way bridge adds two modeled translation steps</h1><p>Synthetic 400ms per translation leg; not a measured model comparison.</p></header>
+<div class="evidence"><h3>Simple round</h3><div class="barrow"><span>Direct language</span><div class="track"><i class="primary"
+style="width:25%"></i></div><b>600 ms</b></div><div class="barrow"><span>Human bridge</span><div class="track"><i class="baseline"
+style="width:58.333333333333336%"></i></div><b>1400 ms</b></div><h3>Medium round</h3><div class="barrow"><span>Direct language</span><div class="track"><i class="primary"
+style="width:41.66666666666667%"></i></div><b>1000 ms</b></div><div class="barrow"><span>Human bridge</span><div class="track"><i class="baseline"
+style="width:75%"></i></div><b>1800 ms</b></div><h3>Complex round</h3><div class="barrow"><span>Direct language</span><div class="track"><i class="primary"
+style="width:66.66666666666666%"></i></div><b>1600 ms</b></div><div class="barrow"><span>Human bridge</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>2400 ms</b></div><aside>Bridge=direct budget+2×400ms. Features and human involvement differ; no P50/P95 claim.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Four thousand directional audio minutes add USD 147</h1><p>Public translation token rates applied to a synthetic workload.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Shared policy/version</p><p>Original entity confirmation</p><p>Validated language paths</p><p>Traceable human bridge</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Language-count ranking</p><p>Translated identity as authority</p><p>Unquoted currency conversion</p><p>Unconsented voice replication</p></section></div><pre>SYNTHETIC DEMO · no provider tests
+10,000 AI minutes; base planning USD 3,000
+4,000 directional input/output audio minutes
+Translation token cost USD 147; total USD 3,147
+Extra media/transcription/review/taxes unquoted
+License: repository LICENSE
+Report SHA256: 58af4b13aee56f06cdfd9b616b7df47bfec3593697bfd567ad55aec0e4944745</pre><aside>Directional audio minutes are not elapsed-call minutes. Equal input/output duration is an assumption.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-policy-human-bridge</span><span>7 / 7</span></footer></article></main></body></html>

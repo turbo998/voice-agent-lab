@@ -20,6 +20,7 @@
 | 设备离线帮助与重连核对 | [FAQ](device-voice-offline-continuity-selection-faq.md) | [FAQ](device-voice-offline-continuity-selection-faq.en.md) | [预算](../experiments/voice-application-selection/device.report.json) · [中文7-Card](../site/device-selection-cards.zh-CN.html) · [EN](../site/device-selection-cards.html) |
 | 原生/托管/委派模型路线 | [FAQ](native-managed-speech-business-routing-selection-faq.md) | [FAQ](native-managed-speech-business-routing-selection-faq.en.md) | [预算](../experiments/voice-application-selection/native.report.json) · [中文7-Card](../site/native-selection-cards.zh-CN.html) · [EN](../site/native-selection-cards.html) |
 | 慢工具与完成承诺核对 | [FAQ](slow-tool-voice-promise-reconciliation-selection-faq.md) | [FAQ](slow-tool-voice-promise-reconciliation-selection-faq.en.md) | [验证](../experiments/voice-application-selection/promise.report.json) · [中文7-Card](../site/promise-selection-cards.zh-CN.html) · [EN](../site/promise-selection-cards.html) |
+| 多语种共享政策与人工桥 | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.md) | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.en.md) | [预算](../experiments/voice-application-selection/multilingual.report.json) · [中文7-Card](../site/multilingual-selection-cards.zh-CN.html) · [EN](../site/multilingual-selection-cards.html) |
 
 ---
 

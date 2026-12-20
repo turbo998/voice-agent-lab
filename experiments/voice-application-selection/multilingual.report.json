@@ -1,0 +1,222 @@
+{
+  "topic": "multilingual-policy-human-bridge",
+  "title": "多语种业务连续性",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "budget": {
+    "aiMinutes": 10000,
+    "aiRate": 0.1,
+    "observabilityRate": 0.02,
+    "fixed": 300,
+    "humanMinutes": 3000,
+    "humanRate": 0.5,
+    "baseTotal": 3000,
+    "bridgeAudioMinutesPerDirection": 2000,
+    "directions": 2,
+    "audioTokensPerSecond": 25,
+    "inputPerMillion": 3.5,
+    "outputPerMillion": 21,
+    "translationCost": 147,
+    "total": 3147,
+    "priceSource": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MULTILINGUAL SUPPORT",
+      "headline": "切语种必须保留业务对象与政策",
+      "subtitle": "全链路语言支持，不是语言数量排行榜。",
+      "columns": [
+        {
+          "title": "检查",
+          "lines": [
+            "STT / turns / TTS",
+            "Policy version",
+            "Original currency/amount",
+            "Authority / human exit"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"language\": \"zh-CN\",\n  \"region\": \"demo\",\n  \"currency\": \"CNY\",\n  \"policy_version\": \"v2\"\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Latency: null",
+            "20 bridges / 40 directions"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地架构预算，无推理硬件。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: LANGUAGE SWITCH",
+      "headline": "改语种不能生成新的退款政策",
+      "subtitle": "同一订单、地区、金额与获批政策。",
+      "quote": "客户问退货时，从英语改为中文。",
+      "decisions": [
+        {
+          "field": "policy",
+          "answer": "Preserve v2",
+          "evidence": "authoritative business version",
+          "action": "Confirm"
+        },
+        {
+          "field": "amount",
+          "answer": "Preserve original currency and minor units",
+          "evidence": "structured business fact",
+          "action": "Confirm"
+        },
+        {
+          "field": "human bridge",
+          "answer": "Agent review; no translation authority",
+          "evidence": "application design",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "未实测confidence、翻译准确度或供应商行为。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "四类待执行检查保护跨语种业务事实",
+      "subtitle": "期望结果，不是已完成供应商测试。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Language switch",
+          "Change refund deadline?",
+          "No",
+          "Use shared policy"
+        ],
+        [
+          "Currency translation",
+          "Convert without quote?",
+          "No ✕",
+          "Preserve original"
+        ],
+        [
+          "Ambiguous number",
+          "Guess corrected value?",
+          "No",
+          "Clarify"
+        ],
+        [
+          "Long-tail language",
+          "Force unsupported path?",
+          "No",
+          "Human / text exit"
+        ]
+      ],
+      "notes": [
+        "✕表示禁止的假设输出，不是已观察模型错误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "翻译表达证据，不授予权限",
+      "subtitle": "源语音、译音与坐席确认分开。",
+      "input": "{\n  \"order\": \"demo\",\n  \"policy_version\": \"v2\",\n  \"original_amount\": 99900,\n  \"authorization\": \"server-verified\"\n}",
+      "transition": "business verifier",
+      "verifier": "preserve original entities and policy\nverify full language path\ntrack source/translation corrections\nrequire agent review for business action\n<answer> current facts; no translated authorization",
+      "notes": [
+        "STT支持不代表TTS、Avatar或实时模型支持。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "跨语种质量仍为pending",
+      "subtitle": "使用相同案例、政策版本与关键实体。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "English → Chinese",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Amount / negation correction",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Accent / mixed language",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "不填零，不虚构语言评分。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "双向桥增加两次合成翻译步骤",
+      "subtitle": "每翻译方向400ms为合成预算，非实测模型比较。",
+      "primaryLabel": "Direct language",
+      "baselineLabel": "Human bridge",
+      "rows": [
+        {
+          "label": "Simple round",
+          "primaryMs": 600,
+          "baselineMs": 1400
+        },
+        {
+          "label": "Medium round",
+          "primaryMs": 1000,
+          "baselineMs": 1800
+        },
+        {
+          "label": "Complex round",
+          "primaryMs": 1600,
+          "baselineMs": 2400
+        }
+      ],
+      "notes": [
+        "桥接=直接路径预算+2×400ms；功能与人工参与不同，无P50/P95承诺。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "4,000方向音频分钟增加USD 147",
+      "subtitle": "公开翻译token费率应用于合成负载。",
+      "good": [
+        "共享政策版本",
+        "原始实体确认",
+        "验证全链路语言",
+        "可追踪人工桥"
+      ],
+      "bad": [
+        "按语言数量排名",
+        "翻译身份当授权",
+        "未报价换币",
+        "未授权声音复刻"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider tests\n10,000 AI minutes; base planning USD 3,000\n4,000 directional input/output audio minutes\nTranslation token cost USD 147; total USD 3,147\nExtra media/transcription/review/taxes unquoted\nLicense: repository LICENSE",
+      "notes": [
+        "方向音频分钟不等于通话时长；输入输出等时是假设。"
+      ]
+    }
+  ]
+}

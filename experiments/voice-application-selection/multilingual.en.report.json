@@ -1,0 +1,222 @@
+{
+  "topic": "multilingual-policy-human-bridge",
+  "title": "Multilingual business continuity",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "budget": {
+    "aiMinutes": 10000,
+    "aiRate": 0.1,
+    "observabilityRate": 0.02,
+    "fixed": 300,
+    "humanMinutes": 3000,
+    "humanRate": 0.5,
+    "baseTotal": 3000,
+    "bridgeAudioMinutesPerDirection": 2000,
+    "directions": 2,
+    "audioTokensPerSecond": 25,
+    "inputPerMillion": 3.5,
+    "outputPerMillion": 21,
+    "translationCost": 147,
+    "total": 3147,
+    "priceSource": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MULTILINGUAL SUPPORT",
+      "headline": "Language switches must preserve business identity and policy",
+      "subtitle": "End-to-end language support, not a language-count leaderboard.",
+      "columns": [
+        {
+          "title": "Checks",
+          "lines": [
+            "STT / turns / TTS",
+            "Policy version",
+            "Original currency/amount",
+            "Authority / human exit"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"language\": \"zh-CN\",\n  \"region\": \"demo\",\n  \"currency\": \"CNY\",\n  \"policy_version\": \"v2\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "Tokens: not measured",
+            "Latency: null",
+            "20 bridges / 40 directions"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local architecture budgets; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: LANGUAGE SWITCH",
+      "headline": "A language change must not create a new refund policy",
+      "subtitle": "Same order, region, amount and approved policy.",
+      "quote": "The caller switches from English to Chinese while asking about a return.",
+      "decisions": [
+        {
+          "field": "policy",
+          "answer": "Preserve v2",
+          "evidence": "authoritative business version",
+          "action": "Confirm"
+        },
+        {
+          "field": "amount",
+          "answer": "Preserve original currency and minor units",
+          "evidence": "structured business fact",
+          "action": "Confirm"
+        },
+        {
+          "field": "human bridge",
+          "answer": "Agent review; no translation authority",
+          "evidence": "application design",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No confidence, translation accuracy or provider behavior was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned checks protect cross-language business facts",
+      "subtitle": "Expected outcomes, not completed provider tests.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Language switch",
+          "Change refund deadline?",
+          "No",
+          "Use shared policy"
+        ],
+        [
+          "Currency translation",
+          "Convert without quote?",
+          "No ✕",
+          "Preserve original"
+        ],
+        [
+          "Ambiguous number",
+          "Guess corrected value?",
+          "No",
+          "Clarify"
+        ],
+        [
+          "Long-tail language",
+          "Force unsupported path?",
+          "No",
+          "Human / text exit"
+        ]
+      ],
+      "notes": [
+        "✕ Marks a prohibited hypothetical output, not an observed model error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Translation conveys evidence; it does not grant permission",
+      "subtitle": "Keep source, translated speech and agent confirmation separate.",
+      "input": "{\n  \"order\": \"demo\",\n  \"policy_version\": \"v2\",\n  \"original_amount\": 99900,\n  \"authorization\": \"server-verified\"\n}",
+      "transition": "business verifier",
+      "verifier": "preserve original entities and policy\nverify full language path\ntrack source/translation corrections\nrequire agent review for business action\n<answer> current facts; no translated authorization",
+      "notes": [
+        "STT support does not imply TTS, Avatar or realtime-model support."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Cross-language quality remains pending",
+      "subtitle": "Use equal cases, policy versions and critical entities.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "English → Chinese",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Amount / negation correction",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Accent / mixed language",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "No zero imputation or invented language scores."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "A two-way bridge adds two modeled translation steps",
+      "subtitle": "Synthetic 400ms per translation leg; not a measured model comparison.",
+      "primaryLabel": "Direct language",
+      "baselineLabel": "Human bridge",
+      "rows": [
+        {
+          "label": "Simple round",
+          "primaryMs": 600,
+          "baselineMs": 1400
+        },
+        {
+          "label": "Medium round",
+          "primaryMs": 1000,
+          "baselineMs": 1800
+        },
+        {
+          "label": "Complex round",
+          "primaryMs": 1600,
+          "baselineMs": 2400
+        }
+      ],
+      "notes": [
+        "Bridge=direct budget+2×400ms. Features and human involvement differ; no P50/P95 claim."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Four thousand directional audio minutes add USD 147",
+      "subtitle": "Public translation token rates applied to a synthetic workload.",
+      "good": [
+        "Shared policy/version",
+        "Original entity confirmation",
+        "Validated language paths",
+        "Traceable human bridge"
+      ],
+      "bad": [
+        "Language-count ranking",
+        "Translated identity as authority",
+        "Unquoted currency conversion",
+        "Unconsented voice replication"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider tests\n10,000 AI minutes; base planning USD 3,000\n4,000 directional input/output audio minutes\nTranslation token cost USD 147; total USD 3,147\nExtra media/transcription/review/taxes unquoted\nLicense: repository LICENSE",
+      "notes": [
+        "Directional audio minutes are not elapsed-call minutes. Equal input/output duration is an assumption."
+      ]
+    }
+  ]
+}
