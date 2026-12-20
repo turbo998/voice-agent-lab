@@ -22,4 +22,5 @@ test("invalid evidence is explicit", () => {
     assert.throws(() => evaluateCanary({ ...base, ...change }));
   }
   assert.throws(() => zeroFailureUpperBound(0, 0.95), TypeError);
+  assert.throws(() => zeroFailureUpperBound(300, Number.MIN_VALUE), RangeError);
 });

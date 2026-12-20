@@ -1,0 +1,233 @@
+{
+  "topic": "agent-assist-evidence-roi",
+  "title": "Reviewable agent assistance and ROI",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "suggestion_accuracy": null,
+  "adoption_rate": null,
+  "budget": {
+    "overallMinutes": 10000,
+    "assistedMinutes": 2000,
+    "assistedCalls": 1000,
+    "variableRate": 0.025,
+    "fixed": 250,
+    "savedSecondsPerCall": 20,
+    "humanRate": 0.5,
+    "cost": 300,
+    "capacityValue": 166.66666666666666,
+    "net": -133.33333333333334,
+    "breakEvenSeconds": 36
+  },
+  "public_source_evidence": {
+    "collection_complete": true,
+    "observations": 36,
+    "purpose": "document revision metadata only, not provider measurements"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT CENTER COPILOT",
+      "headline": "Reception, assistance and after-call work are three workflows",
+      "subtitle": "A compact suggestion does not authorize a business action.",
+      "columns": [
+        {
+          "title": "Workflows",
+          "lines": [
+            "Bounded AI reception",
+            "Current-context handoff",
+            "Human-reviewed suggestions",
+            "After-call draft reconciliation"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"conversation\": \"demo\",\n  \"policy_version\": \"v2\",\n  \"suggestion\": \"review\",\n  \"write\": \"confirm\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "Latency: null",
+            "Adoption: not measured",
+            "ROI: synthetic"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local workflow/economics examples, no agent/customer data."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SPECIAL DISCOUNT",
+      "headline": "A suggestion cannot invent a discount or completed refund",
+      "subtitle": "Human review and current policy evidence remain required.",
+      "quote": "The caller asks for an exception; the agent needs current policy and an optional next step.",
+      "decisions": [
+        {
+          "field": "policy",
+          "answer": "Current source reference",
+          "evidence": "business version",
+          "action": "Confirm"
+        },
+        {
+          "field": "suggestion",
+          "answer": "Short, editable and ignorable",
+          "evidence": "human workflow design",
+          "action": "Confirm"
+        },
+        {
+          "field": "business action",
+          "answer": "Authorized confirmation only",
+          "evidence": "actual tool/CRM state",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No confidence or suggestion-quality measurement is available."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four planned checks protect context and spoken commitments",
+      "subtitle": "Acceptance design, not completed provider tests.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Switch conversation",
+          "Keep unfinished old suggestion?",
+          "No",
+          "Invalidate"
+        ],
+        [
+          "Missing policy",
+          "Invent exception?",
+          "No ✕",
+          "Seek evidence"
+        ],
+        [
+          "Unknown refund",
+          "Summarize as completed?",
+          "No",
+          "Reconcile"
+        ],
+        [
+          "Long recommendation",
+          "Auto-send to caller?",
+          "No",
+          "Review/edit"
+        ]
+      ],
+      "notes": [
+        "✕ Marks a prohibited hypothetical output, not an observed model error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Suggestions and summaries cite the current business state",
+      "subtitle": "Keep human-agent review outside the model's self-approval.",
+      "input": "{\n  \"conversation\": \"demo\",\n  \"source\": \"current-policy\",\n  \"business_result\": \"pending\",\n  \"summary\": \"draft\"\n}",
+      "transition": "business evidence verifier",
+      "verifier": "bind customer/conversation/version/authority\nretrieve current policy and actual tool state\nsuggest one reviewable next step\nseparate completed actions from follow-ups\n<answer> human review before sending or saving",
+      "notes": [
+        "Recording, transcripts, indexes and exports retain independent privacy lifecycles."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Adoption and business outcome improvements remain unmeasured",
+      "subtitle": "Equal-difficulty controlled comparisons are required.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Same difficulty, with assist",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Policy/source change",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Reading burden/repeat calls",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Do not claim productivity, conversion or cash savings from synthetic timing."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "No timing measurement means no fabricated response chart",
+      "subtitle": "Suggestion readiness differs from voice first audio.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "SUGGESTION",
+        "FIRST AUDIO",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native workspace",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Custom RAG sidecar",
+          "not measured",
+          "not measured",
+          "pending"
+        ],
+        [
+          "Managed reception + assist",
+          "not measured",
+          "not measured",
+          "pending"
+        ]
+      ],
+      "notes": [
+        "Instrument source freshness, retrieval, generation and desktop display separately."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "This synthetic budget needs 36 saved seconds per call",
+      "subtitle": "Twenty seconds yields USD 166.67 capacity value against USD 300 cost.",
+      "good": [
+        "Compact sourced suggestions",
+        "Scoped conversation context",
+        "Human-reviewed drafts",
+        "Measured quality and net economics"
+      ],
+      "bad": [
+        "Auto-send unreviewed commitments",
+        "Unknown actions summarized complete",
+        "Capacity value as cash savings",
+        "Ignore reading/review cost"
+      ],
+      "readiness": "SYNTHETIC DEMO · no real agent/model trials\n2,000 assisted minutes and 1,000 assisted calls\nUSD 300 cost; 20 seconds saved per call assumed\nCapacity value USD 166.67; net USD -133.33\nBreak-even 36 seconds per call, not measured effect\nLicense: repository LICENSE",
+      "notes": [
+        "Public-source metadata is document provenance only. Actual cloud/speech results remain null."
+      ]
+    }
+  ]
+}

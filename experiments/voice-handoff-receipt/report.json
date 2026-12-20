@@ -4,7 +4,7 @@
   "independently_reproduced": false,
   "model_calls": 0,
   "provider_calls": 0,
-  "source_sha256": "88394e1e559b198573e4edccfb458e5a4f9f014f58cf515df2816791e750f983",
+  "source_sha256": "d50e65e83b33d16700a110957434040c857e887732370b0fa1836ae75b77e9f9",
   "protocol": "Deterministic receipt predicate; synthetic failure injection, not a model or provider benchmark.",
   "hardware": "Local Node.js; no inference hardware used; no measured audio latency.",
   "scenarios": [

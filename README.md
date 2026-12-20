@@ -30,6 +30,7 @@
 | 全球客服：共享政策与双向人工翻译桥 | [选型FAQ](./docs/multilingual-voice-policy-human-bridge-selection-faq.md) | [Selection FAQ](./docs/multilingual-voice-policy-human-bridge-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/multilingual.report.json) · [中文7-Card](./site/multilingual-selection-cards.zh-CN.html) · [EN](./site/multilingual-selection-cards.html) |
 | 灰度验收：样本上界、影子成本与回退容量 | [选型FAQ](./docs/voice-canary-evidence-capacity-selection-faq.md) | [Selection FAQ](./docs/voice-canary-evidence-capacity-selection-faq.en.md) | [封存计算](./experiments/voice-application-selection/canary.report.json) · [中文7-Card](./site/canary-selection-cards.zh-CN.html) · [EN](./site/canary-selection-cards.html) |
 | 录音治理：实时处理、存储与删除边界 | [选型FAQ](./docs/voice-recording-processing-boundaries-selection-faq.md) | [Selection FAQ](./docs/voice-recording-processing-boundaries-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/privacy.report.json) · [中文7-Card](./site/privacy-selection-cards.zh-CN.html) · [EN](./site/privacy-selection-cards.html) |
+| 坐席辅助：证据小建议与实际回本门槛 | [选型FAQ](./docs/contact-center-agent-assist-evidence-roi-selection-faq.md) | [Selection FAQ](./docs/contact-center-agent-assist-evidence-roi-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/assist.report.json) · [中文7-Card](./site/assist-selection-cards.zh-CN.html) · [EN](./site/assist-selection-cards.html) |
 
 ---
 

@@ -23,6 +23,7 @@ New topics are listed separately from the preserved 820-guide historical collect
 | Multilingual shared policy and human bridge | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.md) | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/multilingual.report.json) · [EN 7-card](../site/multilingual-selection-cards.html) · [中文](../site/multilingual-selection-cards.zh-CN.html) |
 | Rollout evidence and capacity | [FAQ](voice-canary-evidence-capacity-selection-faq.md) | [FAQ](voice-canary-evidence-capacity-selection-faq.en.md) | [Calculations](../experiments/voice-application-selection/canary.report.json) · [EN 7-card](../site/canary-selection-cards.html) · [中文](../site/canary-selection-cards.zh-CN.html) |
 | Recording/processing boundaries | [FAQ](voice-recording-processing-boundaries-selection-faq.md) | [FAQ](voice-recording-processing-boundaries-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/privacy.report.json) · [EN 7-card](../site/privacy-selection-cards.html) · [中文](../site/privacy-selection-cards.zh-CN.html) |
+| Agent-assist evidence and break-even | [FAQ](contact-center-agent-assist-evidence-roi-selection-faq.md) | [FAQ](contact-center-agent-assist-evidence-roi-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/assist.report.json) · [EN 7-card](../site/assist-selection-cards.html) · [中文](../site/assist-selection-cards.zh-CN.html) |
 
 ---
 

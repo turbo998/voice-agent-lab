@@ -43,5 +43,7 @@ export function estimateCost(input) {
   const voiceRate = nativeRate * nativeShare + cascadeRate * (1 - nativeShare);
   const aiAndPlatform = minutes * (voiceRate + channelRate + operationsRate) + fixedCost;
   const human = humanMinutes * humanRate;
-  return { voiceRate, aiAndPlatform, human, total: aiAndPlatform + human };
+  const result = { voiceRate, aiAndPlatform, human, total: aiAndPlatform + human };
+  if (!Object.values(result).every(Number.isFinite)) throw new RangeError("Cost exceeds numeric range");
+  return result;
 }

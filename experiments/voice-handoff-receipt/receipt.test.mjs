@@ -43,6 +43,7 @@ test("the 10,000-minute illustrative TCO includes transferred human minutes", ()
   assert.equal(estimateCost({ ...input, nativeShare: 0 }).total, 2650);
   assert.throws(() => estimateCost({ ...input, nativeShare: 1.1 }), RangeError);
   assert.throws(() => estimateCost({ ...input, minutes: NaN }), TypeError);
+  assert.throws(() => estimateCost({ ...input, minutes: 1e308, nativeRate: 1e308 }), RangeError);
   const { fixedCost, ...missing } = input;
   assert.throws(() => estimateCost(missing), TypeError);
 });

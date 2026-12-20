@@ -23,6 +23,7 @@
 | 多语种共享政策与人工桥 | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.md) | [FAQ](multilingual-voice-policy-human-bridge-selection-faq.en.md) | [预算](../experiments/voice-application-selection/multilingual.report.json) · [中文7-Card](../site/multilingual-selection-cards.zh-CN.html) · [EN](../site/multilingual-selection-cards.html) |
 | 灰度证据与容量 | [FAQ](voice-canary-evidence-capacity-selection-faq.md) | [FAQ](voice-canary-evidence-capacity-selection-faq.en.md) | [计算](../experiments/voice-application-selection/canary.report.json) · [中文7-Card](../site/canary-selection-cards.zh-CN.html) · [EN](../site/canary-selection-cards.html) |
 | 录音与处理边界 | [FAQ](voice-recording-processing-boundaries-selection-faq.md) | [FAQ](voice-recording-processing-boundaries-selection-faq.en.md) | [预算](../experiments/voice-application-selection/privacy.report.json) · [中文7-Card](../site/privacy-selection-cards.zh-CN.html) · [EN](../site/privacy-selection-cards.html) |
+| 坐席辅助证据与回本 | [FAQ](contact-center-agent-assist-evidence-roi-selection-faq.md) | [FAQ](contact-center-agent-assist-evidence-roi-selection-faq.en.md) | [预算](../experiments/voice-application-selection/assist.report.json) · [中文7-Card](../site/assist-selection-cards.zh-CN.html) · [EN](../site/assist-selection-cards.html) |
 
 ---
 

@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Reviewable agent assistance and ROI</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT CENTER COPILOT</small><h1>Reception, assistance and after-call work are three workflows</h1><p>A compact suggestion does not authorize a business action.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Workflows</h3>
+<p>Bounded AI reception</p><p>Current-context handoff</p><p>Human-reviewed suggestions</p><p>After-call draft reconciliation</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;conversation&quot;: &quot;demo&quot;,
+  &quot;policy_version&quot;: &quot;v2&quot;,
+  &quot;suggestion&quot;: &quot;review&quot;,
+  &quot;write&quot;: &quot;confirm&quot;
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Latency: null</p><p>Adoption: not measured</p><p>ROI: synthetic</p></section></div><aside>SYNTHETIC DEMO · Local workflow/economics examples, no agent/customer data.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SPECIAL DISCOUNT</small><h1>A suggestion cannot invent a discount or completed refund</h1><p>Human review and current policy evidence remain required.</p></header>
+<div class="evidence"><blockquote>The caller asks for an exception; the agent needs current policy and an optional next step.</blockquote><section class="decision">
+<b>policy</b> <span class="pill">choice</span><p>Current source reference</p>
+<small>business version · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>suggestion</b> <span class="pill">choice</span><p>Short, editable and ignorable</p>
+<small>human workflow design · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>business action</b> <span class="pill">choice</span><p>Authorized confirmation only</p>
+<small>actual tool/CRM state · Confidence: not measured · Send to a human</small></section><aside>No confidence or suggestion-quality measurement is available.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four planned checks protect context and spoken commitments</h1><p>Acceptance design, not completed provider tests.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Switch conversation</td><td>Keep unfinished old suggestion?</td><td>No</td><td>Invalidate</td></tr><tr><td>Missing policy</td><td>Invent exception?</td><td>No ✕</td><td>Seek evidence</td></tr><tr><td>Unknown refund</td><td>Summarize as completed?</td><td>No</td><td>Reconcile</td></tr><tr><td>Long recommendation</td><td>Auto-send to caller?</td><td>No</td><td>Review/edit</td></tr></tbody></table><aside>✕ Marks a prohibited hypothetical output, not an observed model error.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Suggestions and summaries cite the current business state</h1><p>Keep human-agent review outside the model's self-approval.</p></header>
+<div class="evidence"><pre>{
+  &quot;conversation&quot;: &quot;demo&quot;,
+  &quot;source&quot;: &quot;current-policy&quot;,
+  &quot;business_result&quot;: &quot;pending&quot;,
+  &quot;summary&quot;: &quot;draft&quot;
+}</pre><p class="arrow">↓ business evidence verifier</p><pre>bind customer/conversation/version/authority
+retrieve current policy and actual tool state
+suggest one reviewable next step
+separate completed actions from follow-ups
+&lt;answer&gt; human review before sending or saving</pre><aside>Recording, transcripts, indexes and exports retain independent privacy lifecycles.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Adoption and business outcome improvements remain unmeasured</h1><p>Equal-difficulty controlled comparisons are required.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Same difficulty, with assist</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Policy/source change</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reading burden/repeat calls</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Do not claim productivity, conversion or cash savings from synthetic timing.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>No timing measurement means no fabricated response chart</h1><p>Suggestion readiness differs from voice first audio.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>SUGGESTION</th><th>FIRST AUDIO</th><th>STATUS</th></tr></thead><tbody><tr><td>Native workspace</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Custom RAG sidecar</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Managed reception + assist</td><td>not measured</td><td>not measured</td><td>pending</td></tr></tbody></table><aside>Instrument source freshness, retrieval, generation and desktop display separately.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>This synthetic budget needs 36 saved seconds per call</h1><p>Twenty seconds yields USD 166.67 capacity value against USD 300 cost.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Compact sourced suggestions</p><p>Scoped conversation context</p><p>Human-reviewed drafts</p><p>Measured quality and net economics</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Auto-send unreviewed commitments</p><p>Unknown actions summarized complete</p><p>Capacity value as cash savings</p><p>Ignore reading/review cost</p></section></div><pre>SYNTHETIC DEMO · no real agent/model trials
+2,000 assisted minutes and 1,000 assisted calls
+USD 300 cost; 20 seconds saved per call assumed
+Capacity value USD 166.67; net USD -133.33
+Break-even 36 seconds per call, not measured effect
+License: repository LICENSE
+Report SHA256: 85dea560e5e23d448995ef8c9c6a14afd611f345246430645808d4fe8a217be9</pre><aside>Public-source metadata is document provenance only. Actual cloud/speech results remain null.</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>7 / 7</span></footer></article></main></body></html>

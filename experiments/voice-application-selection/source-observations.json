@@ -1,0 +1,331 @@
+{
+  "kind": "public_document_revision_metadata",
+  "description": "Decoded public HTML UTF-8 hashes only; no raw page content. Not cloud, speech or model measurements.",
+  "real_model_measurements": false,
+  "collection_complete": true,
+  "stop_after": "2026-12-21T05:15:00+08:00",
+  "observed_from": "2026-12-21T00:06:01.6200415+08:00",
+  "observed_to": "2026-12-21T05:15:05.3894062+08:00",
+  "sources": [
+    {
+      "url": "https://www.retellai.com/pricing",
+      "observations": 12,
+      "successful": 12,
+      "unconfirmed": 0,
+      "observed_hashes": [
+        "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0"
+      ],
+      "byte_change_observed": false
+    },
+    {
+      "url": "https://vapi.ai/pricing",
+      "observations": 12,
+      "successful": 12,
+      "unconfirmed": 0,
+      "observed_hashes": [
+        "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69"
+      ],
+      "byte_change_observed": false
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "observations": 12,
+      "successful": 12,
+      "unconfirmed": 0,
+      "observed_hashes": [
+        "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0"
+      ],
+      "byte_change_observed": false
+    }
+  ],
+  "observations": [
+    {
+      "observed_at": "2026-12-21T00:06:01.6200415+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T00:06:25.2623473+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T00:06:32.8108183+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T00:36:37.3021420+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T00:36:38.3502274+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T00:36:39.1058115+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T01:06:40.2461123+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T01:06:41.1753868+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T01:06:42.3192843+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T01:36:44.5840526+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T01:36:45.5161746+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T01:36:46.6328699+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T02:06:49.3292180+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T02:06:50.9165017+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T02:06:52.0652460+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T02:36:53.8860592+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T02:36:54.8233942+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T02:36:56.3356444+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T03:06:57.2691539+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T03:06:57.9896772+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T03:06:58.7035937+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T03:36:59.7471286+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T03:37:02.9751356+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T03:37:06.1557860+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T04:07:09.3197528+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T04:07:10.4777986+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T04:07:11.5799231+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T04:37:12.8935128+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T04:37:14.1175720+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T04:37:17.2336108+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T05:07:19.7469197+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T05:07:23.1429737+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T05:07:24.1682385+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T05:14:59.9604808+08:00",
+      "url": "https://www.retellai.com/pricing",
+      "status": 200,
+      "sha256": "caf2f9c6f5fe17a374b9258059e4913600b7bc22512cef01c433d53cd08b31b0",
+      "bytes": 209592,
+      "last_modified": "Sat, 19 Dec 2026 07:02:45 GMT"
+    },
+    {
+      "observed_at": "2026-12-21T05:15:01.0936828+08:00",
+      "url": "https://vapi.ai/pricing",
+      "status": 200,
+      "sha256": "ae0610a5f19c49ebcd0104f7b72dd12a252b00d6f3905395fed6a9a740c3de69",
+      "bytes": 217211,
+      "last_modified": ""
+    },
+    {
+      "observed_at": "2026-12-21T05:15:05.3894062+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "status": 200,
+      "sha256": "5586ad2d812612db30359173d559e3e585b4b2f1bcf28ed4b632d314048e91f0",
+      "bytes": 103656,
+      "last_modified": "Fri, 18 Dec 2026 18:12:25 GMT"
+    }
+  ]
+}

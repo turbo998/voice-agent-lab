@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>可复核坐席辅助与ROI</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT CENTER COPILOT</small><h1>接待、辅助与话后整理是三种工作流</h1><p>小建议不授权业务动作。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>工作流</h3>
+<p>Bounded AI reception</p><p>Current-context handoff</p><p>Human-reviewed suggestions</p><p>After-call draft reconciliation</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;conversation&quot;: &quot;demo&quot;,
+  &quot;policy_version&quot;: &quot;v2&quot;,
+  &quot;suggestion&quot;: &quot;review&quot;,
+  &quot;write&quot;: &quot;confirm&quot;
+}</pre></section><section><h3>证据</h3>
+<p>Model calls: 0</p><p>Latency: null</p><p>Adoption: not measured</p><p>ROI: synthetic</p></section></div><aside>SYNTHETIC DEMO · 本地流程/经济例子，无坐席或客户数据。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SPECIAL DISCOUNT</small><h1>建议不能虚构优惠或已退款</h1><p>仍需人工复核与当前政策证据。</p></header>
+<div class="evidence"><blockquote>客户要求例外，坐席需要当前政策与可选择下一步。</blockquote><section class="decision">
+<b>policy</b> <span class="pill">choice</span><p>Current source reference</p>
+<small>business version · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>suggestion</b> <span class="pill">choice</span><p>Short, editable and ignorable</p>
+<small>human workflow design · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>business action</b> <span class="pill">choice</span><p>Authorized confirmation only</p>
+<small>actual tool/CRM state · Confidence: not measured · Send to a human</small></section><aside>没有confidence或建议质量实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四类计划检查保护上下文与口头承诺</h1><p>验收设计，不是已完成供应商测试。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Switch conversation</td><td>Keep unfinished old suggestion?</td><td>No</td><td>Invalidate</td></tr><tr><td>Missing policy</td><td>Invent exception?</td><td>No ✕</td><td>Seek evidence</td></tr><tr><td>Unknown refund</td><td>Summarize as completed?</td><td>No</td><td>Reconcile</td></tr><tr><td>Long recommendation</td><td>Auto-send to caller?</td><td>No</td><td>Review/edit</td></tr></tbody></table><aside>✕为禁止的假设输出，不是实测模型错误。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>建议与摘要引用当前业务状态</h1><p>人工审阅不能由模型自批替代。</p></header>
+<div class="evidence"><pre>{
+  &quot;conversation&quot;: &quot;demo&quot;,
+  &quot;source&quot;: &quot;current-policy&quot;,
+  &quot;business_result&quot;: &quot;pending&quot;,
+  &quot;summary&quot;: &quot;draft&quot;
+}</pre><p class="arrow">↓ business evidence verifier</p><pre>bind customer/conversation/version/authority
+retrieve current policy and actual tool state
+suggest one reviewable next step
+separate completed actions from follow-ups
+&lt;answer&gt; human review before sending or saving</pre><aside>录音、转写、索引与出口保留各自隐私生命周期。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>采用率与业务改善仍未测</h1><p>需要同难度对照实验。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Same difficulty, with assist</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Policy/source change</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Reading burden/repeat calls</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>不以合成时间声称人效、转化或现金节省。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>未测耗时，不画虚构响应图</h1><p>建议就绪与语音首字不同。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>SUGGESTION</th><th>FIRST AUDIO</th><th>STATUS</th></tr></thead><tbody><tr><td>Native workspace</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Custom RAG sidecar</td><td>not measured</td><td>not measured</td><td>pending</td></tr><tr><td>Managed reception + assist</td><td>not measured</td><td>not measured</td><td>pending</td></tr></tbody></table><aside>分别量测来源新鲜度、检索、生成与桌面显示。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成预算需每通节省36秒才能回本</h1><p>20秒仅对应USD166.67容量价值，成本USD300。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>短小有来源建议</p><p>会话范围上下文</p><p>人工复核草稿</p><p>实测质量与净经济性</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>自动发送未复核承诺</p><p>未知动作写成完成</p><p>容量价值当现金节省</p><p>忽略阅读/复核成本</p></section></div><pre>SYNTHETIC DEMO · no real agent/model trials
+2,000 assisted minutes and 1,000 assisted calls
+USD 300 cost; 20 seconds saved per call assumed
+Capacity value USD 166.67; net USD -133.33
+Break-even 36 seconds per call, not measured effect
+License: repository LICENSE
+Report SHA256: dd6a79d25798795bb40ec51f7c15d639a2d8558b99ba78aeb1a7604cf81182d9</pre><aside>公共来源元数据仅为文档溯源；真实云/语音结果仍为null。</aside></div>
+<footer><span>SYNTHETIC DEMO · agent-assist-evidence-roi</span><span>7 / 7</span></footer></article></main></body></html>

@@ -1,7 +1,9 @@
 export function zeroFailureUpperBound(validTrials, confidence) {
   if (!Number.isSafeInteger(validTrials) || validTrials < 1) throw new TypeError("validTrials must be a positive safe integer");
   if (!Number.isFinite(confidence) || confidence <= 0 || confidence >= 1) throw new TypeError("confidence must lie between zero and one");
-  return -Math.expm1(Math.log1p(-confidence) / validTrials);
+  const bound = -Math.expm1(Math.log1p(-confidence) / validTrials);
+  if (bound <= 0 || !Number.isFinite(bound)) throw new RangeError("Bound is outside representable probability range");
+  return bound;
 }
 export function evaluateCanary(input) {
   for (const key of ["validTrials", "failures", "runnerErrors"]) {
