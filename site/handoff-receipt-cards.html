@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Context receipt · synthetic 7-card evidence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e2e8f0;color:#0f172a;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;gap:32px;padding:24px;justify-content:center;overflow:auto}.card{width:900px;height:1125px;background:#fff;border:1px solid #cbd5e1;position:relative;padding:44px;display:flex;flex-direction:column;overflow:hidden}
+.card:before{content:"";height:10px;background:linear-gradient(90deg,#3b82f6,#4f46e5);position:absolute;inset:0 0 auto}
+header small{color:#4f46e5;font-weight:700;letter-spacing:.1em}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:21px;margin:14px 0}p{margin:10px 0}.sub{color:#475569}
+.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;min-height:0}
+pre{background:#0f172a;color:#f8fafc;padding:22px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.5 Consolas,monospace;margin:0}
+aside,blockquote{background:#f1f5f9;border-radius:12px;padding:18px;margin:0;font-size:18px;overflow-wrap:anywhere}
+.workbench{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;font-size:16px}.workbench section,.decision{border:1px solid #e2e8f0;padding:16px;border-radius:12px}
+.workbench pre{font-size:16px;padding:12px}.pill{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+.track{height:18px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+table{width:100%;border-collapse:collapse;font-size:17px}td,th{padding:11px 8px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.barrow{display:flex;align-items:center;gap:12px;font-size:18px}.barrow span{width:90px}.barrow strong{width:100px}.arrow{text-align:center;color:#3b82f6;font-weight:bold}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fit section{padding:24px;min-height:270px;border-radius:12px}.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}
+footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE VOICE</small><h1>512 synthetic states expose media-only release</h1><p class="sub">A context-receipt contract, not a voice-model ranking.</p></header>
+<div class="evidence"><div class="workbench"><section><h3>Scenarios / gates</h3>
+<p>complete-receipt</p><p>desktop-not-read</p><p>stale-after-interruption</p><p>wrong-tenant</p><p>wrong-queue</p><p>expired</p><p>media-not-connected</p><p>owner-declined</p>
+<aside>All nine checks must pass; no probability thresholds.</aside></section>
+<section><h3>Structured input</h3><pre>{
+  &quot;version&quot;: 2,
+  &quot;receiptVersion&quot;: 2,
+  &quot;desktop&quot;: true,
+  &quot;media&quot;: true
+}</pre></section>
+<section><h3>Outputs</h3><p class="pill">API calls: 0</p>
+<p class="pill">Model tokens: not used</p><p class="pill">Audio latency: not measured</p>
+<p>handoff_ready</p></section></div>
+<aside>SYNTHETIC DEMO · Local Node.js; no inference hardware used; no measured audio latency. · independently_reproduced=false</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: COMPLETE RECEIPT</small><h1>Three visible checks still require the complete contract</h1><p class="sub">Timing: not measured. The decision is deterministic.</p></header>
+<div class="evidence"><blockquote>{&quot;tenant&quot;:&quot;tenant-demo&quot;,&quot;session&quot;:&quot;session-demo&quot;,&quot;destination&quot;:&quot;queue-demo&quot;,&quot;receiptTenant&quot;:&quot;tenant-demo&quot;,&quot;receiptSession&quot;:&quot;session-demo&quot;,&quot;receiptDestination&quot;:&quot;queue-demo&quot;,&quot;version&quot;:2,&quot;receiptVersion&quot;:2,&quot;nowMs&quot;:100,&quot;expiresMs&quot;:200,&quot;authenticatedReader&quot;:true,&quot;desktopAcknowledged&quot;:true,&quot;mediaConnected&quot;:true,&quot;ownerAccepted&quot;:true}</blockquote><div class="decision"><b>version</b> <span class="pill">score</span>
+<p>Rule indicator, not model confidence: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>Action: Confirm full receipt before release</p></div><div class="decision"><b>desktop</b> <span class="pill">score</span>
+<p>Rule indicator, not model confidence: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>Action: Confirm full receipt before release</p></div><div class="decision"><b>media</b> <span class="pill">score</span>
+<p>Rule indicator, not model confidence: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>Action: Confirm full receipt before release</p></div>
+<aside>A true media indicator cannot override a failed tenant, owner or desktop check.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>8 readable cases; 6 media-only misses</h1><p class="sub">Rule answers, not model-generated answers.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead>
+<tbody><tr><td>complete-receipt</td><td>Release AI leg?</td><td>true; baseline=true</td><td>handoff_ready</td></tr><tr><td>desktop-not-read</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>stale-after-interruption</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>wrong-tenant</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>wrong-queue</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>expired</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>media-not-connected</td><td>Release AI leg?</td><td>false; baseline=false</td><td>retain_or_recover</td></tr><tr><td>owner-declined</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr></tbody></table><aside>Gate: every current-context and ownership check must pass. No calibrated confidence is available.</aside><aside>Misses are baseline failures in selected synthetic cases, not observed customer incidents.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Media and context are independent evidence</h1></header>
+<div class="evidence"><pre>{
+  &quot;tenant&quot;: &quot;tenant-demo&quot;,
+  &quot;session&quot;: &quot;session-demo&quot;,
+  &quot;destination&quot;: &quot;queue-demo&quot;,
+  &quot;version&quot;: 2,
+  &quot;receiptVersion&quot;: 2
+}</pre>
+<p class="arrow">↓ deterministic verifier</p><pre>validate fields
+compare tenant / session / destination / version
+check expiry and authenticated reader
+require desktop + media + owner
+&lt;answer&gt; handoff_ready or retain_or_recover</pre><aside>Production must authenticate events and persist ownership; this PoC is only a predicate.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>512/512 property-order reversals agree</h1></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead>
+<tbody><tr><td>complete-receipt</td><td>100%</td><td>100%</td><td>0</td></tr><tr><td>desktop-not-read</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>stale-after-interruption</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>wrong-tenant</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>wrong-queue</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>expired</td><td>0%</td><td>0%</td><td>0</td></tr></tbody></table><aside>Percentages encode a Boolean 0/1 indicator, not model confidence. JSON property-order reversal only.</aside><aside>This is not semantic-prompt perturbation, audio robustness or a concurrency test.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Parallel preparation removes a modeled 80 ms dependency</h1><p class="sub">Synthetic handoff readiness; not first-audio latency.</p></header>
+<div class="evidence"><h3>1 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:85.36842105263159%"></i></div><strong>1622 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:89.57894736842105%"></i></div><strong>1702 ms</strong></div><h3>10 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:86.31578947368422%"></i></div><strong>1640 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:90.52631578947368%"></i></div><strong>1720 ms</strong></div><h3>100 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:95.78947368421052%"></i></div><strong>1820 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><strong>1900 ms</strong></div><aside>{&quot;contextRead&quot;:80,&quot;desktopPreparation&quot;:120,&quot;operatorAcceptance&quot;:1500,&quot;queuePerSession&quot;:2}</aside><aside>Deterministic schedule; no measured repeats, median, P95 or network load. Operator acceptance dominates.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Keep media continuity and business ownership separate</h1></header>
+<div class="evidence"><div class="fit"><section class="good"><h3>✅ Good fit</h3><p>Existing CCaaS modernization; versioned context packets; explicit desktop receipts; interruption invalidation.</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Provider performance claims; guaranteed zero-repeat experience; regulated actions without authorization; universal ACS PSTN selection.</p></section></div>
+<pre>SYNTHETIC DEMO · independently_reproduced=false
+Source: experiments/voice-handoff-receipt/report.json
+SHA256: 796fee33f94cf5452126d84651e284f37fc29633041b05d02f612097c5d8ab57
+License: repository LICENSE
+No live provider or model calls
+Production readiness: predicate PoC only</pre><aside>Illustrative hybrid total: USD 2950 per stated scope; prices are assumptions.</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>7 / 7</span></footer></article>
+</main></body></html>

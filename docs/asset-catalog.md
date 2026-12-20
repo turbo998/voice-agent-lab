@@ -6,6 +6,12 @@
 
 ![企业实时语音与多模态架构全景图](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
+## 企业语音应用证据驱动专题
+
+| 专题 | 中文 | English | 证据与图解 |
+| --- | --- | --- | --- |
+| 联络中心上下文交接回执 | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [合成证据](../experiments/voice-handoff-receipt/report.json) · [中文 7-Card](../site/handoff-receipt-cards.zh-CN.html) · [EN](../site/handoff-receipt-cards.html) |
+
 ---
 
 ## 一、交互式门户、演示胶片与 7-Card 基准评测报告

@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>上下文回执 · 合成 7-Card 证据</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e2e8f0;color:#0f172a;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;gap:32px;padding:24px;justify-content:center;overflow:auto}.card{width:900px;height:1125px;background:#fff;border:1px solid #cbd5e1;position:relative;padding:44px;display:flex;flex-direction:column;overflow:hidden}
+.card:before{content:"";height:10px;background:linear-gradient(90deg,#3b82f6,#4f46e5);position:absolute;inset:0 0 auto}
+header small{color:#4f46e5;font-weight:700;letter-spacing:.1em}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:21px;margin:14px 0}p{margin:10px 0}.sub{color:#475569}
+.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;min-height:0}
+pre{background:#0f172a;color:#f8fafc;padding:22px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.5 Consolas,monospace;margin:0}
+aside,blockquote{background:#f1f5f9;border-radius:12px;padding:18px;margin:0;font-size:18px;overflow-wrap:anywhere}
+.workbench{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;font-size:16px}.workbench section,.decision{border:1px solid #e2e8f0;padding:16px;border-radius:12px}
+.workbench pre{font-size:16px;padding:12px}.pill{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+.track{height:18px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+table{width:100%;border-collapse:collapse;font-size:17px}td,th{padding:11px 8px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.barrow{display:flex;align-items:center;gap:12px;font-size:18px}.barrow span{width:90px}.barrow strong{width:100px}.arrow{text-align:center;color:#3b82f6;font-weight:bold}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fit section{padding:24px;min-height:270px;border-radius:12px}.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}
+footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE VOICE</small><h1>512 种合成状态揭示仅看接通事件的缺口</h1><p class="sub">验证上下文回执契约，不是语音模型排行榜。</p></header>
+<div class="evidence"><div class="workbench"><section><h3>场景与门控</h3>
+<p>complete-receipt</p><p>desktop-not-read</p><p>stale-after-interruption</p><p>wrong-tenant</p><p>wrong-queue</p><p>expired</p><p>media-not-connected</p><p>owner-declined</p>
+<aside>九项规则全部满足；不使用概率阈值。</aside></section>
+<section><h3>结构化输入</h3><pre>{
+  &quot;version&quot;: 2,
+  &quot;receiptVersion&quot;: 2,
+  &quot;desktop&quot;: true,
+  &quot;media&quot;: true
+}</pre></section>
+<section><h3>输出</h3><p class="pill">API calls: 0</p>
+<p class="pill">Model tokens: not used</p><p class="pill">Audio latency: not measured</p>
+<p>handoff_ready</p></section></div>
+<aside>SYNTHETIC DEMO · Local Node.js; no inference hardware used; no measured audio latency. · independently_reproduced=false</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: COMPLETE RECEIPT</small><h1>三个可见检查项，仍须满足完整契约</h1><p class="sub">耗时未实测；判定为确定性规则。</p></header>
+<div class="evidence"><blockquote>{&quot;tenant&quot;:&quot;tenant-demo&quot;,&quot;session&quot;:&quot;session-demo&quot;,&quot;destination&quot;:&quot;queue-demo&quot;,&quot;receiptTenant&quot;:&quot;tenant-demo&quot;,&quot;receiptSession&quot;:&quot;session-demo&quot;,&quot;receiptDestination&quot;:&quot;queue-demo&quot;,&quot;version&quot;:2,&quot;receiptVersion&quot;:2,&quot;nowMs&quot;:100,&quot;expiresMs&quot;:200,&quot;authenticatedReader&quot;:true,&quot;desktopAcknowledged&quot;:true,&quot;mediaConnected&quot;:true,&quot;ownerAccepted&quot;:true}</blockquote><div class="decision"><b>version</b> <span class="pill">score</span>
+<p>规则指示值，非模型置信度: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>动作：确认完整回执后再释放</p></div><div class="decision"><b>desktop</b> <span class="pill">score</span>
+<p>规则指示值，非模型置信度: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>动作：确认完整回执后再释放</p></div><div class="decision"><b>media</b> <span class="pill">score</span>
+<p>规则指示值，非模型置信度: 1</p>
+<div class="track"><i style="width:100%"></i></div>
+<p>动作：确认完整回执后再释放</p></div>
+<aside>媒体连接为真，也不能覆盖租户、接管人或桌面回执失败。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>8 个易读案例；仅看媒体事件出现 6 个错误</h1><p class="sub">这里展示规则答案，不是模型输出。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead>
+<tbody><tr><td>complete-receipt</td><td>Release AI leg?</td><td>true; baseline=true</td><td>handoff_ready</td></tr><tr><td>desktop-not-read</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>stale-after-interruption</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>wrong-tenant</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>wrong-queue</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>expired</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr><tr><td>media-not-connected</td><td>Release AI leg?</td><td>false; baseline=false</td><td>retain_or_recover</td></tr><tr><td>owner-declined</td><td>Release AI leg?</td><td>false; baseline=true ✕</td><td>retain_or_recover</td></tr></tbody></table><aside>门控：当前上下文与归属全部通过。没有校准后的模型置信度。</aside><aside>错误是精选合成案例中的基线失败，不是已发生的客户事故。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>媒体接通与上下文回执是两份独立证据</h1></header>
+<div class="evidence"><pre>{
+  &quot;tenant&quot;: &quot;tenant-demo&quot;,
+  &quot;session&quot;: &quot;session-demo&quot;,
+  &quot;destination&quot;: &quot;queue-demo&quot;,
+  &quot;version&quot;: 2,
+  &quot;receiptVersion&quot;: 2
+}</pre>
+<p class="arrow">↓ deterministic verifier</p><pre>validate fields
+compare tenant / session / destination / version
+check expiry and authenticated reader
+require desktop + media + owner
+&lt;answer&gt; handoff_ready or retain_or_recover</pre><aside>生产仍需事件认证、持久化归属和故障恢复；PoC 只是判定谓词。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>512/512 个属性顺序反转结果一致</h1></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead>
+<tbody><tr><td>complete-receipt</td><td>100%</td><td>100%</td><td>0</td></tr><tr><td>desktop-not-read</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>stale-after-interruption</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>wrong-tenant</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>wrong-queue</td><td>0%</td><td>0%</td><td>0</td></tr><tr><td>expired</td><td>0%</td><td>0%</td><td>0</td></tr></tbody></table><aside>百分比只表示布尔 0/1，非模型置信度。这里只反转 JSON 属性顺序。</aside><aside>这不是提示词语义扰动、音频鲁棒性或实际并发测试。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>并行准备消除合成预算中的 80 ms 串行依赖</h1><p class="sub">合成接管就绪预算；不是首字音频延迟。</p></header>
+<div class="evidence"><h3>1 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:85.36842105263159%"></i></div><strong>1622 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:89.57894736842105%"></i></div><strong>1702 ms</strong></div><h3>10 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:86.31578947368422%"></i></div><strong>1640 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:90.52631578947368%"></i></div><strong>1720 ms</strong></div><h3>100 sessions</h3>
+<div class="barrow"><span>Parallel</span><div class="track"><i class=""
+style="width:95.78947368421052%"></i></div><strong>1820 ms</strong></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><strong>1900 ms</strong></div><aside>{&quot;contextRead&quot;:80,&quot;desktopPreparation&quot;:120,&quot;operatorAcceptance&quot;:1500,&quot;queuePerSession&quot;:2}</aside><aside>确定性预算；未实测重复、中位数、P95 或网络负载。坐席接受时间占主导。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>媒体连续性和业务归属必须分开管理</h1></header>
+<div class="evidence"><div class="fit"><section class="good"><h3>✅ Good fit</h3><p>存量 CCaaS 升级；版本化交接单；显式桌面回执；改口后旧结果失效。</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>供应商性能排名；保证零复述；未授权高风险动作；无条件选择 ACS 普通电话接入。</p></section></div>
+<pre>SYNTHETIC DEMO · independently_reproduced=false
+Source: experiments/voice-handoff-receipt/report.json
+SHA256: 796fee33f94cf5452126d84651e284f37fc29633041b05d02f612097c5d8ab57
+License: repository LICENSE
+No live provider or model calls
+Production readiness: predicate PoC only</pre><aside>示例混合总额：USD 2950；按文中范围，价格均为假设。</aside></div><footer><span>SYNTHETIC DEMO · voice-handoff-receipt</span><span>7 / 7</span></footer></article>
+</main></body></html>

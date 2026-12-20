@@ -6,6 +6,12 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ![Enterprise Real-Time Voice & Multimodal Architecture Panorama](../assets/svg/enterprise-voice-ai-2026-11-18-architecture-panorama.svg)
 
+## Evidence-first enterprise voice topics
+
+| Topic | 中文 | English | Evidence and visuals |
+| --- | --- | --- | --- |
+| Contact-center context receipts | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [Synthetic evidence](../experiments/voice-handoff-receipt/report.json) · [EN 7-card](../site/handoff-receipt-cards.html) · [中文](../site/handoff-receipt-cards.zh-CN.html) |
+
 ---
 
 ## 1. Interactive Portal, Executive Deck & 7-Card Benchmark Reports

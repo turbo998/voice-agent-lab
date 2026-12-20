@@ -1,0 +1,408 @@
+{
+  "report_id": "voice-handoff-receipt",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "model_calls": 0,
+  "provider_calls": 0,
+  "source_sha256": "88394e1e559b198573e4edccfb458e5a4f9f014f58cf515df2816791e750f983",
+  "protocol": "Deterministic receipt predicate; synthetic failure injection, not a model or provider benchmark.",
+  "hardware": "Local Node.js; no inference hardware used; no measured audio latency.",
+  "scenarios": [
+    {
+      "id": "complete-receipt",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": true,
+      "actual": {
+        "releaseAiLeg": true,
+        "failedChecks": [],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": true
+        },
+        "action": "handoff_ready"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": false
+    },
+    {
+      "id": "desktop-not-read",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": false,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "desktop"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": false,
+          "media": true,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    },
+    {
+      "id": "stale-after-interruption",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 1,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "version"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": false,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    },
+    {
+      "id": "wrong-tenant",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "wrong-tenant",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "tenant"
+        ],
+        "checks": {
+          "tenant": false,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    },
+    {
+      "id": "wrong-queue",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "wrong-queue",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "destination"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": false,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    },
+    {
+      "id": "expired",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 200,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "unexpired"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": false,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    },
+    {
+      "id": "media-not-connected",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": false,
+        "ownerAccepted": true
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "media"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": false,
+          "owner": true
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": false,
+      "providerEventOnlyMiss": false
+    },
+    {
+      "id": "owner-declined",
+      "input": {
+        "tenant": "tenant-demo",
+        "session": "session-demo",
+        "destination": "queue-demo",
+        "receiptTenant": "tenant-demo",
+        "receiptSession": "session-demo",
+        "receiptDestination": "queue-demo",
+        "version": 2,
+        "receiptVersion": 2,
+        "nowMs": 100,
+        "expiresMs": 200,
+        "authenticatedReader": true,
+        "desktopAcknowledged": true,
+        "mediaConnected": true,
+        "ownerAccepted": false
+      },
+      "expected": false,
+      "actual": {
+        "releaseAiLeg": false,
+        "failedChecks": [
+          "owner"
+        ],
+        "checks": {
+          "tenant": true,
+          "session": true,
+          "destination": true,
+          "version": true,
+          "unexpired": true,
+          "authenticated": true,
+          "desktop": true,
+          "media": true,
+          "owner": false
+        },
+        "action": "retain_or_recover"
+      },
+      "providerEventOnly": true,
+      "providerEventOnlyMiss": true
+    }
+  ],
+  "exhaustive": {
+    "combinations": 512,
+    "unsafeBaseline": 255,
+    "unsafeReceipt": 0,
+    "orderStable": 512
+  },
+  "latency": {
+    "provenance": "synthetic",
+    "unit": "ms",
+    "statistic": "deterministic schedule, no measured repeats",
+    "assumptions": {
+      "contextRead": 80,
+      "desktopPreparation": 120,
+      "operatorAcceptance": 1500,
+      "queuePerSession": 2
+    },
+    "rows": [
+      {
+        "sessions": 1,
+        "parallel": 1622,
+        "serial": 1702
+      },
+      {
+        "sessions": 10,
+        "parallel": 1640,
+        "serial": 1720
+      },
+      {
+        "sessions": 100,
+        "parallel": 1820,
+        "serial": 1900
+      }
+    ]
+  },
+  "first_audio_latency_ms": null,
+  "costs": {
+    "provenance": "synthetic",
+    "currency": "USD",
+    "scope": "10,000 AI-connected minutes plus 3,000 human minutes",
+    "assumptions": {
+      "minutes": 10000,
+      "nativeRate": 0.12,
+      "cascadeRate": 0.07,
+      "nativeShare": 0.6,
+      "channelRate": 0.015,
+      "operationsRate": 0.01,
+      "fixedCost": 200,
+      "humanMinutes": 3000,
+      "humanRate": 0.5
+    },
+    "native": {
+      "voiceRate": 0.12,
+      "aiAndPlatform": 1650.0000000000002,
+      "human": 1500,
+      "total": 3150
+    },
+    "cascade": {
+      "voiceRate": 0.07,
+      "aiAndPlatform": 1150,
+      "human": 1500,
+      "total": 2650
+    },
+    "hybrid": {
+      "voiceRate": 0.1,
+      "aiAndPlatform": 1450,
+      "human": 1500,
+      "total": 2950
+    }
+  },
+  "capacity": {
+    "provenance": "synthetic",
+    "arrivalCallsPerMinute": 30,
+    "averageCallMinutes": 4,
+    "meanConcurrent": 120,
+    "headroomFactor": 1.25,
+    "proposedSlots": 150,
+    "note": "Little's law mean plus illustrative headroom, not a peak-concurrency guarantee."
+  }
+}

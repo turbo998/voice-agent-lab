@@ -11,6 +11,12 @@
 
 ![Enterprise Voice AI Reference Architecture](./docs/assets/architecture.png)
 
+## 企业语音应用证据驱动专题
+
+| 专题 | 中文 | English | 可复现证据 |
+| --- | --- | --- | --- |
+| 联络中心：媒体接通与上下文回执分离 | [选型 FAQ](./docs/contact-center-context-receipt-selection-faq.md) | [Selection FAQ](./docs/contact-center-context-receipt-selection-faq.en.md) | [合成验证](./experiments/voice-handoff-receipt/report.json) · [中文 7-Card](./site/handoff-receipt-cards.zh-CN.html) · [EN 7-Card](./site/handoff-receipt-cards.html) |
+
 ---
 
 ## ⚡ 核心交付物速览
