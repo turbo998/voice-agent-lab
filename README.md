@@ -18,6 +18,7 @@
 | 联络中心：媒体接通与上下文回执分离 | [选型 FAQ](./docs/contact-center-context-receipt-selection-faq.md) | [Selection FAQ](./docs/contact-center-context-receipt-selection-faq.en.md) | [合成验证](./experiments/voice-handoff-receipt/report.json) · [中文 7-Card](./site/handoff-receipt-cards.zh-CN.html) · [EN 7-Card](./site/handoff-receipt-cards.html) |
 | 跨国会议：同传修订与经批准的纪要 | [选型 FAQ](./docs/meeting-interpretation-revision-selection-faq.md) | [Selection FAQ](./docs/meeting-interpretation-revision-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/interpretation.report.json) · [中文 7-Card](./site/interpretation-selection-cards.zh-CN.html) · [EN](./site/interpretation-selection-cards.html) |
 | 展厅导购：语音、视频与结算报价同源 | [选型 FAQ](./docs/showroom-voice-avatar-quote-consistency-selection-faq.md) | [Selection FAQ](./docs/showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/avatar.report.json) · [中文 7-Card](./site/avatar-selection-cards.zh-CN.html) · [EN](./site/avatar-selection-cards.html) |
+| 编排平台：责任边界与计费单位归一化 | [选型 FAQ](./docs/voice-platform-quote-normalization-selection-faq.md) | [Selection FAQ](./docs/voice-platform-quote-normalization-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/platform.report.json) · [中文 7-Card](./site/platform-selection-cards.zh-CN.html) · [EN](./site/platform-selection-cards.html) |
 
 ---
 

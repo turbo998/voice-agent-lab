@@ -1,0 +1,228 @@
+{
+  "topic": "platform-quote-normalization",
+  "title": "Voice platform quote normalization",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "publicComponents": {
+    "verified": "2026-12-21",
+    "retellInfraPerMinute": 0.055,
+    "vapiHostingPerMinute": 0.05,
+    "livekitShipMonthly": 50,
+    "livekitShipIncludedMinutes": 5000,
+    "livekitShipExcessPerMinute": 0.01,
+    "sources": [
+      "https://www.retellai.com/pricing",
+      "https://vapi.ai/pricing",
+      "https://livekit.com/pricing.md"
+    ]
+  },
+  "syntheticBudget": {
+    "minutes": 10000,
+    "speechModel": 0.06,
+    "channel": 0.015,
+    "runtime": 0.02,
+    "fixed": 300,
+    "humanMinutes": 3000,
+    "humanRate": 0.5,
+    "total": 2750
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE PLATFORMS",
+      "headline": "Compare ownership before minute prices",
+      "subtitle": "Different product layers cannot be ranked by one fee.",
+      "columns": [
+        {
+          "title": "Eligibility gates",
+          "lines": [
+            "Ingress / model",
+            "Human warm transfer",
+            "Business state",
+            "Contract / SLA"
+          ]
+        },
+        {
+          "title": "Workload",
+          "code": "{\n  \"ai_minutes\": 10000,\n  \"human_minutes\": 3000,\n  \"peak_calls\": 50\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Public component prices",
+            "Full quotes: pending",
+            "Model calls: 0",
+            "Audio latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local budgeting, no inference hardware. Public unit prices have cited sources."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: QUOTE COMPARISON",
+      "headline": "A hosting fee is not a complete voice quote",
+      "subtitle": "10,000 minutes are a synthetic comparison workload.",
+      "quote": "Which vendor is cheaper if the platform line says USD 0.05/min?",
+      "decisions": [
+        {
+          "field": "Scope",
+          "answer": "Separate included capabilities",
+          "evidence": "public pricing definitions",
+          "action": "Confirm"
+        },
+        {
+          "field": "Units",
+          "answer": "Count audio, token and phone units",
+          "evidence": "workload contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "Recommendation",
+          "answer": "Full quote and PoC required",
+          "evidence": "no provider benchmark",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured; these are architect decisions."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Three fee subtotals do not establish a cheapest vendor",
+      "subtitle": "Published price × synthetic workload; not comparable total TCO.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "SUBTOTAL",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Retell Infra",
+          "10,000 × 0.055",
+          "USD 550",
+          "Add remaining items"
+        ],
+        [
+          "Vapi hosting",
+          "10,000 × 0.05",
+          "USD 500",
+          "Add remaining items"
+        ],
+        [
+          "LiveKit Ship sessions",
+          "50 + (10,000-5,000) × 0.01",
+          "USD 100",
+          "Add remaining items"
+        ],
+        [
+          "Cheapest total?",
+          "Is the fee sufficient?",
+          "No",
+          "Full quote pending"
+        ]
+      ],
+      "notes": [
+        "✕ Ranking total cost from one component is a methodology error, not a measured model miss."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Meter real paths without double-counting native speech",
+      "subtitle": "Native and cascade have different units.",
+      "input": "{\n  \"path\": \"native-or-cascade\",\n  \"ai_connected_minutes\": 10000,\n  \"transferred_human_minutes\": 3000\n}",
+      "transition": "cost verifier",
+      "verifier": "identify included speech/model capability\ncount side channels only if actually active\napply allowance and minimum per line item\nadd phone, recording, assist and people\n<answer> unquoted items remain pending",
+      "notes": [
+        "Public plan limits are not approved capacity or an end-to-end SLA."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Provider robustness remains unmeasured",
+      "subtitle": "Use the same failure cases for all eligible paths.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Barge-in / stale tools",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Slow CRM / human queue",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Accent / noisy phone",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Do not convert missing evidence to zero or invent provider scores."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Independent tool preparation can remove serial waiting",
+      "subtitle": "Synthetic 200ms per independent read plus 300ms response preparation.",
+      "primaryLabel": "Parallel",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "1 read",
+          "primaryMs": 500,
+          "baselineMs": 500
+        },
+        {
+          "label": "2 reads",
+          "primaryMs": 500,
+          "baselineMs": 700
+        },
+        {
+          "label": "3 reads",
+          "primaryMs": 500,
+          "baselineMs": 900
+        }
+      ],
+      "notes": [
+        "A schedule illustration, not provider P50/P95. Never parallelize dependent writes."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "The full illustrative cascade budget is USD 2,750",
+      "subtitle": "Includes human minutes; no vendor is assigned this quote.",
+      "good": [
+        "Explicit responsibility matrix",
+        "Same-workload PoC",
+        "Itemized bills and allowances",
+        "Eligibility before price"
+      ],
+      "bad": [
+        "Platform fee as total cost",
+        "Support SLA as call SLA",
+        "Unapproved maximum concurrency",
+        "Unmeasured latency rankings"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider tests pending\n10,000 AI minutes + 3,000 human minutes\nTotal USD 2,750 with hypothetical rates\nActual full quotes and SLA: pending\nPublic pricing sources in report and FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Do not treat unquoted exclusions as zero."
+      ]
+    }
+  ]
+}

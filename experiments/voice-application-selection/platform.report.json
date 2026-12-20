@@ -1,0 +1,228 @@
+{
+  "topic": "platform-quote-normalization",
+  "title": "语音编排平台报价归一化",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "publicComponents": {
+    "verified": "2026-12-21",
+    "retellInfraPerMinute": 0.055,
+    "vapiHostingPerMinute": 0.05,
+    "livekitShipMonthly": 50,
+    "livekitShipIncludedMinutes": 5000,
+    "livekitShipExcessPerMinute": 0.01,
+    "sources": [
+      "https://www.retellai.com/pricing",
+      "https://vapi.ai/pricing",
+      "https://livekit.com/pricing.md"
+    ]
+  },
+  "syntheticBudget": {
+    "minutes": 10000,
+    "speechModel": 0.06,
+    "channel": 0.015,
+    "runtime": 0.02,
+    "fixed": 300,
+    "humanMinutes": 3000,
+    "humanRate": 0.5,
+    "total": 2750
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE PLATFORMS",
+      "headline": "先比较责任，再比较分钟价",
+      "subtitle": "不同产品层不能按一项费率排名。",
+      "columns": [
+        {
+          "title": "适用性门控",
+          "lines": [
+            "Ingress / model",
+            "Human warm transfer",
+            "Business state",
+            "Contract / SLA"
+          ]
+        },
+        {
+          "title": "工作负载",
+          "code": "{\n  \"ai_minutes\": 10000,\n  \"human_minutes\": 3000,\n  \"peak_calls\": 50\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Public component prices",
+            "Full quotes: pending",
+            "Model calls: 0",
+            "Audio latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地预算，无推理硬件；公开单位价另有来源。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: QUOTE COMPARISON",
+      "headline": "Hosting fee不是完整语音报价",
+      "subtitle": "10,000分钟为合成比较负载。",
+      "quote": "平台费写USD 0.05/min，就能说谁更便宜吗？",
+      "decisions": [
+        {
+          "field": "Scope",
+          "answer": "拆开已包含能力",
+          "evidence": "public pricing definitions",
+          "action": "Confirm"
+        },
+        {
+          "field": "Units",
+          "answer": "分别计量音频、token与电话",
+          "evidence": "workload contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "Recommendation",
+          "answer": "完整报价和PoC后推荐",
+          "evidence": "no provider benchmark",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测模型置信度；这里是架构决策。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "三个组件小计不能证明最便宜平台",
+      "subtitle": "公开价×合成负载；不是可比的完整TCO。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "SUBTOTAL",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Retell Infra",
+          "10,000 × 0.055",
+          "USD 550",
+          "Add remaining items"
+        ],
+        [
+          "Vapi hosting",
+          "10,000 × 0.05",
+          "USD 500",
+          "Add remaining items"
+        ],
+        [
+          "LiveKit Ship sessions",
+          "50 + (10,000-5,000) × 0.01",
+          "USD 100",
+          "Add remaining items"
+        ],
+        [
+          "Cheapest total?",
+          "Is the fee sufficient?",
+          "No",
+          "Full quote pending"
+        ]
+      ],
+      "notes": [
+        "✕ 按单个组件排名总成本，是方法错误，不是实测模型错误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "按真实路径计量，避免原生语音重复计费",
+      "subtitle": "原生和级联采用不同计费单位。",
+      "input": "{\n  \"path\": \"native-or-cascade\",\n  \"ai_connected_minutes\": 10000,\n  \"transferred_human_minutes\": 3000\n}",
+      "transition": "cost verifier",
+      "verifier": "identify included speech/model capability\ncount side channels only if actually active\napply allowance and minimum per line item\nadd phone, recording, assist and people\n<answer> unquoted items remain pending",
+      "notes": [
+        "公开套餐上限不等于已批准容量或端到端SLA。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "供应商鲁棒性仍未实测",
+      "subtitle": "对所有适用路径使用同一组故障案例。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Barge-in / stale tools",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Slow CRM / human queue",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Accent / noisy phone",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "不把缺失证据填零，不虚构供应商评分。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "独立工具准备可减少串行等待",
+      "subtitle": "合成预算：独立读取各200ms，回复准备300ms。",
+      "primaryLabel": "Parallel",
+      "baselineLabel": "Serial",
+      "rows": [
+        {
+          "label": "1 read",
+          "primaryMs": 500,
+          "baselineMs": 500
+        },
+        {
+          "label": "2 reads",
+          "primaryMs": 500,
+          "baselineMs": 700
+        },
+        {
+          "label": "3 reads",
+          "primaryMs": 500,
+          "baselineMs": 900
+        }
+      ],
+      "notes": [
+        "调度示例，不是供应商P50/P95；依赖写入不能盲目并行。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "完整合成级联预算为 USD 2,750",
+      "subtitle": "包含人工分钟；不归属于任何供应商报价。",
+      "good": [
+        "明确责任矩阵",
+        "同负载PoC",
+        "分项账单与额度",
+        "先适用性后价格"
+      ],
+      "bad": [
+        "平台费当总价",
+        "支持SLA当通话SLA",
+        "未批准最大并发",
+        "未测延迟排名"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider tests pending\n10,000 AI minutes + 3,000 human minutes\nTotal USD 2,750 with hypothetical rates\nActual full quotes and SLA: pending\nPublic pricing sources in report and FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "未报价的排除项不是零成本。"
+      ]
+    }
+  ]
+}

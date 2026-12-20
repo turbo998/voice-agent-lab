@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice platform quote normalization</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE PLATFORMS</small><h1>Compare ownership before minute prices</h1><p>Different product layers cannot be ranked by one fee.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Eligibility gates</h3>
+<p>Ingress / model</p><p>Human warm transfer</p><p>Business state</p><p>Contract / SLA</p></section><section><h3>Workload</h3>
+<pre>{
+  &quot;ai_minutes&quot;: 10000,
+  &quot;human_minutes&quot;: 3000,
+  &quot;peak_calls&quot;: 50
+}</pre></section><section><h3>Evidence</h3>
+<p>Public component prices</p><p>Full quotes: pending</p><p>Model calls: 0</p><p>Audio latency: null</p></section></div><aside>SYNTHETIC DEMO · Local budgeting, no inference hardware. Public unit prices have cited sources.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: QUOTE COMPARISON</small><h1>A hosting fee is not a complete voice quote</h1><p>10,000 minutes are a synthetic comparison workload.</p></header>
+<div class="evidence"><blockquote>Which vendor is cheaper if the platform line says USD 0.05/min?</blockquote><section class="decision">
+<b>Scope</b> <span class="pill">choice</span><p>Separate included capabilities</p>
+<small>public pricing definitions · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Units</b> <span class="pill">choice</span><p>Count audio, token and phone units</p>
+<small>workload contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Recommendation</b> <span class="pill">choice</span><p>Full quote and PoC required</p>
+<small>no provider benchmark · Confidence: not measured · Send to a human</small></section><aside>Confidence is not measured; these are architect decisions.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Three fee subtotals do not establish a cheapest vendor</h1><p>Published price × synthetic workload; not comparable total TCO.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>SUBTOTAL</th><th>ACTION</th></tr></thead><tbody><tr><td>Retell Infra</td><td>10,000 × 0.055</td><td>USD 550</td><td>Add remaining items</td></tr><tr><td>Vapi hosting</td><td>10,000 × 0.05</td><td>USD 500</td><td>Add remaining items</td></tr><tr><td>LiveKit Ship sessions</td><td>50 + (10,000-5,000) × 0.01</td><td>USD 100</td><td>Add remaining items</td></tr><tr><td>Cheapest total?</td><td>Is the fee sufficient?</td><td>No</td><td>Full quote pending</td></tr></tbody></table><aside>✕ Ranking total cost from one component is a methodology error, not a measured model miss.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Meter real paths without double-counting native speech</h1><p>Native and cascade have different units.</p></header>
+<div class="evidence"><pre>{
+  &quot;path&quot;: &quot;native-or-cascade&quot;,
+  &quot;ai_connected_minutes&quot;: 10000,
+  &quot;transferred_human_minutes&quot;: 3000
+}</pre><p class="arrow">↓ cost verifier</p><pre>identify included speech/model capability
+count side channels only if actually active
+apply allowance and minimum per line item
+add phone, recording, assist and people
+&lt;answer&gt; unquoted items remain pending</pre><aside>Public plan limits are not approved capacity or an end-to-end SLA.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Provider robustness remains unmeasured</h1><p>Use the same failure cases for all eligible paths.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Barge-in / stale tools</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Slow CRM / human queue</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Accent / noisy phone</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>Do not convert missing evidence to zero or invent provider scores.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Independent tool preparation can remove serial waiting</h1><p>Synthetic 200ms per independent read plus 300ms response preparation.</p></header>
+<div class="evidence"><h3>1 read</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.55555555555556%"></i></div><b>500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:55.55555555555556%"></i></div><b>500 ms</b></div><h3>2 reads</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.55555555555556%"></i></div><b>500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:77.77777777777779%"></i></div><b>700 ms</b></div><h3>3 reads</h3><div class="barrow"><span>Parallel</span><div class="track"><i class="primary"
+style="width:55.55555555555556%"></i></div><b>500 ms</b></div><div class="barrow"><span>Serial</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>900 ms</b></div><aside>A schedule illustration, not provider P50/P95. Never parallelize dependent writes.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>The full illustrative cascade budget is USD 2,750</h1><p>Includes human minutes; no vendor is assigned this quote.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Explicit responsibility matrix</p><p>Same-workload PoC</p><p>Itemized bills and allowances</p><p>Eligibility before price</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Platform fee as total cost</p><p>Support SLA as call SLA</p><p>Unapproved maximum concurrency</p><p>Unmeasured latency rankings</p></section></div><pre>SYNTHETIC DEMO · provider tests pending
+10,000 AI minutes + 3,000 human minutes
+Total USD 2,750 with hypothetical rates
+Actual full quotes and SLA: pending
+Public pricing sources in report and FAQ
+License: repository LICENSE
+Report SHA256: 0a0f2f653b4ecfbc2d0e844cdc4048dde891b766cf579933f809f313d3642552</pre><aside>Do not treat unquoted exclusions as zero.</aside></div>
+<footer><span>SYNTHETIC DEMO · platform-quote-normalization</span><span>7 / 7</span></footer></article></main></body></html>
