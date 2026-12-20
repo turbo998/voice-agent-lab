@@ -13,12 +13,17 @@
 
 ## 企业语音应用证据驱动专题
 
+[交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
+
+以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。
+
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
 | 联络中心：媒体接通与上下文回执分离 | [选型 FAQ](./docs/contact-center-context-receipt-selection-faq.md) | [Selection FAQ](./docs/contact-center-context-receipt-selection-faq.en.md) | [合成验证](./experiments/voice-handoff-receipt/report.json) · [中文 7-Card](./site/handoff-receipt-cards.zh-CN.html) · [EN 7-Card](./site/handoff-receipt-cards.html) |
 | 跨国会议：同传修订与经批准的纪要 | [选型 FAQ](./docs/meeting-interpretation-revision-selection-faq.md) | [Selection FAQ](./docs/meeting-interpretation-revision-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/interpretation.report.json) · [中文 7-Card](./site/interpretation-selection-cards.zh-CN.html) · [EN](./site/interpretation-selection-cards.html) |
 | 展厅导购：语音、视频与结算报价同源 | [选型 FAQ](./docs/showroom-voice-avatar-quote-consistency-selection-faq.md) | [Selection FAQ](./docs/showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/avatar.report.json) · [中文 7-Card](./site/avatar-selection-cards.zh-CN.html) · [EN](./site/avatar-selection-cards.html) |
 | 编排平台：责任边界与计费单位归一化 | [选型 FAQ](./docs/voice-platform-quote-normalization-selection-faq.md) | [Selection FAQ](./docs/voice-platform-quote-normalization-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/platform.report.json) · [中文 7-Card](./site/platform-selection-cards.zh-CN.html) · [EN](./site/platform-selection-cards.html) |
+| 企业语音对练：独立教练与缺证据评分 | [选型 FAQ](./docs/sales-roleplay-evidence-rubric-selection-faq.md) | [Selection FAQ](./docs/sales-roleplay-evidence-rubric-selection-faq.en.md) | [封存评分](./experiments/voice-application-selection/coaching.report.json) · [中文7-Card](./site/coaching-selection-cards.zh-CN.html) · [EN](./site/coaching-selection-cards.html) |
 
 ---
 

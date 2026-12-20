@@ -8,12 +8,15 @@
 
 ## 企业语音应用证据驱动专题
 
+新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
+
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
 | 联络中心上下文交接回执 | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [合成证据](../experiments/voice-handoff-receipt/report.json) · [中文 7-Card](../site/handoff-receipt-cards.zh-CN.html) · [EN](../site/handoff-receipt-cards.html) |
 | 跨国会议同传修订与纪要 | [FAQ](meeting-interpretation-revision-selection-faq.md) | [FAQ](meeting-interpretation-revision-selection-faq.en.md) | [预算](../experiments/voice-application-selection/interpretation.report.json) · [中文 7-Card](../site/interpretation-selection-cards.zh-CN.html) · [EN](../site/interpretation-selection-cards.html) |
 | 展厅数字人报价一致性 | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.md) | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [预算](../experiments/voice-application-selection/avatar.report.json) · [中文 7-Card](../site/avatar-selection-cards.zh-CN.html) · [EN](../site/avatar-selection-cards.html) |
 | 编排平台报价归一化 | [FAQ](voice-platform-quote-normalization-selection-faq.md) | [FAQ](voice-platform-quote-normalization-selection-faq.en.md) | [预算](../experiments/voice-application-selection/platform.report.json) · [中文 7-Card](../site/platform-selection-cards.zh-CN.html) · [EN](../site/platform-selection-cards.html) |
+| 对练证据评分与独立教练 | [FAQ](sales-roleplay-evidence-rubric-selection-faq.md) | [FAQ](sales-roleplay-evidence-rubric-selection-faq.en.md) | [评分](../experiments/voice-application-selection/coaching.report.json) · [中文7-Card](../site/coaching-selection-cards.zh-CN.html) · [EN](../site/coaching-selection-cards.html) |
 
 ---
 

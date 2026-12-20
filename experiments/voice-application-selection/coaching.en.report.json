@@ -1,0 +1,251 @@
+{
+  "topic": "sales-roleplay-evidence-rubric",
+  "title": "Reviewable voice coaching",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "inputs": [
+    {
+      "id": "accuracy",
+      "weight": 0.4,
+      "score": 1,
+      "evidence": "synthetic segment a"
+    },
+    {
+      "id": "discovery",
+      "weight": 0.35,
+      "score": 0.5,
+      "evidence": "synthetic segment b"
+    },
+    {
+      "id": "next_step",
+      "weight": 0.25,
+      "score": 0.75,
+      "evidence": "synthetic segment c"
+    }
+  ],
+  "complete": {
+    "complete": true,
+    "score": 0.7625,
+    "missing": [],
+    "action": "coach_review_required"
+  },
+  "missing": {
+    "complete": false,
+    "score": null,
+    "missing": [
+      "discovery"
+    ],
+    "action": "collect_evidence_and_review"
+  },
+  "budget": {
+    "minutes": 10000,
+    "sessions": 500,
+    "speechRate": 0.08,
+    "assessmentShare": 0.2,
+    "assessmentRate": 0.015,
+    "coachRatePerSession": 0.04,
+    "fixed": 300,
+    "reviewMinutesPerSession": 2,
+    "reviewRatePerMinute": 1,
+    "total": 2150
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE COACHING",
+      "headline": "Natural actors need independent evidence-based coaches",
+      "subtitle": "Training-only architecture, not automated employment decisions.",
+      "columns": [
+        {
+          "title": "Scenarios",
+          "lines": [
+            "Sales roleplay",
+            "Mock-interview practice",
+            "Language practice",
+            "Fixed evidence rubric"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"rubric\": \"demo-v1\",\n  \"score\": null,\n  \"evidence\": \"pending\"\n}"
+        },
+        {
+          "title": "Outputs",
+          "lines": [
+            "Model calls: 0",
+            "Audio latency: null",
+            "Missing evidence: null",
+            "Coach review required"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local fixture arithmetic, no learner data or inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: MISSING DISCOVERY",
+      "headline": "Missing evidence cannot become a zero or partial average",
+      "subtitle": "The fixed synthetic score is 76.25%; removing evidence makes it null.",
+      "quote": "The learner explained limits and a next step, but discovery evidence is missing.",
+      "decisions": [
+        {
+          "field": "accuracy",
+          "answer": "1.0, synthetic input",
+          "evidence": "synthetic segment a",
+          "action": "Confirm"
+        },
+        {
+          "field": "discovery",
+          "answer": "null",
+          "evidence": "missing",
+          "action": "Send to a human"
+        },
+        {
+          "field": "overall",
+          "answer": "null",
+          "evidence": "no fabricated imputation",
+          "action": "Collect evidence"
+        }
+      ],
+      "notes": [
+        "Values are supplied synthetic rubric inputs, not model confidence or measured ability."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Three predicate tests protect missing-evidence behavior",
+      "subtitle": "Deterministic code tests, not provider model evaluation.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RULE ANSWER",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Complete fixture",
+          "Score with all evidence?",
+          "76.25%",
+          "Coach review"
+        ],
+        [
+          "Missing discovery",
+          "Impute or renormalize?",
+          "score=null",
+          "Collect evidence"
+        ],
+        [
+          "Reversed item order",
+          "Same result?",
+          "Yes",
+          "Coach review"
+        ],
+        [
+          "Invalid/duplicate rubric",
+          "Accept malformed data?",
+          "Explicit error",
+          "Correct input"
+        ]
+      ],
+      "notes": [
+        "✕ Missing evidence interpreted as zero is the regression this PoC rejects."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "A rubric score is evidence arithmetic, not a hiring verdict",
+      "subtitle": "Keep acting, coaching and business authority separate.",
+      "input": "[\n  {\n    \"id\": \"accuracy\",\n    \"weight\": 0.4,\n    \"score\": 1,\n    \"evidence\": \"synthetic segment a\"\n  },\n  {\n    \"id\": \"discovery\",\n    \"weight\": 0.35,\n    \"score\": 0.5,\n    \"evidence\": \"synthetic segment b\"\n  },\n  {\n    \"id\": \"next_step\",\n    \"weight\": 0.25,\n    \"score\": 0.75,\n    \"evidence\": \"synthetic segment c\"\n  }\n]",
+      "transition": "deterministic verifier",
+      "verifier": "validate IDs, weights, score range\nrequire evidence for every required item\nmissing evidence => score=null\ncomplete => weighted arithmetic\n<answer> coach review required",
+      "notes": [
+        "Pronunciation feedback is a separate language-practice dimension, not personality or job suitability."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Code order is stable; semantic grading is still unmeasured",
+      "subtitle": "Do not confuse fixture determinism with model consistency.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Fixture item reversal",
+          "76.25%",
+          "76.25%",
+          "0"
+        ],
+        [
+          "Same speech, different accent",
+          "pending",
+          "pending",
+          "not measured"
+        ],
+        [
+          "Repeated LLM grading",
+          "pending",
+          "pending",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Zero refers only to reordered deterministic items. Human blind calibration remains required."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Async coaching leaves only the actor on the realtime path",
+      "subtitle": "Synthetic actor 500ms; full coach analysis 1000ms per turn.",
+      "primaryLabel": "Actor only",
+      "baselineLabel": "Actor + coach",
+      "rows": [
+        {
+          "label": "1 turn",
+          "primaryMs": 500,
+          "baselineMs": 1500
+        },
+        {
+          "label": "2 turns",
+          "primaryMs": 1000,
+          "baselineMs": 3000
+        },
+        {
+          "label": "3 turns",
+          "primaryMs": 1500,
+          "baselineMs": 4500
+        }
+      ],
+      "notes": [
+        "Deterministic latency budget, not provider first-audio, median or P95."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Human review contributes USD 1,000 to the synthetic budget",
+      "subtitle": "The full 10,000-minute illustrative total is USD 2,150.",
+      "good": [
+        "Sales practice with source citations",
+        "Separate actor and coach",
+        "Null for missing evidence",
+        "Human review and appeals"
+      ],
+      "bad": [
+        "Automated hiring or discipline",
+        "Accent/personality judgments",
+        "Random persona changes criteria",
+        "Claimed learning gains without trials"
+      ],
+      "readiness": "SYNTHETIC DEMO · local predicate PoC\nNo provider calls; semantic calibration pending\n500 sessions × 20 practice minutes\nUSD 800 speech + 30 assessment + 20 coach\nUSD 300 fixed + 1,000 human review\nTotal USD 2,150; hypothetical prices\nLicense: repository LICENSE",
+      "notes": [
+        "Human costs, reruns and consent cannot be hidden behind an automatic-coach label."
+      ]
+    }
+  ]
+}

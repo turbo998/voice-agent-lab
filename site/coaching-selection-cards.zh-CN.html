@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>可复核的语音对练教练</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE COACHING</small><h1>自然角色需要独立证据教练</h1><p>只用于训练，不自动做人事决策。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>场景</h3>
+<p>Sales roleplay</p><p>Mock-interview practice</p><p>Language practice</p><p>Fixed evidence rubric</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;rubric&quot;: &quot;demo-v1&quot;,
+  &quot;score&quot;: null,
+  &quot;evidence&quot;: &quot;pending&quot;
+}</pre></section><section><h3>输出</h3>
+<p>Model calls: 0</p><p>Audio latency: null</p><p>Missing evidence: null</p><p>Coach review required</p></section></div><aside>SYNTHETIC DEMO · 本地合成算术，无真实学员或推理硬件。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: MISSING DISCOVERY</small><h1>缺证据不能扣零分或算部分平均</h1><p>固定合成分数76.25%；缺证据后总分为null。</p></header>
+<div class="evidence"><blockquote>学员解释了限制与下一步，但需求澄清的证据缺失。</blockquote><section class="decision">
+<b>accuracy</b> <span class="pill">choice</span><p>1.0, synthetic input</p>
+<small>synthetic segment a · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>discovery</b> <span class="pill">choice</span><p>null</p>
+<small>missing · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>overall</b> <span class="pill">choice</span><p>null</p>
+<small>no fabricated imputation · Confidence: not measured · Collect evidence</small></section><aside>这些数值是合成rubric输入，不是模型置信度或实测能力。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>三项谓词测试保护缺证据行为</h1><p>确定性代码测试，不是供应商模型评测。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RULE ANSWER</th><th>ACTION</th></tr></thead><tbody><tr><td>Complete fixture</td><td>Score with all evidence?</td><td>76.25%</td><td>Coach review</td></tr><tr><td>Missing discovery</td><td>Impute or renormalize?</td><td>score=null</td><td>Collect evidence</td></tr><tr><td>Reversed item order</td><td>Same result?</td><td>Yes</td><td>Coach review</td></tr><tr><td>Invalid/duplicate rubric</td><td>Accept malformed data?</td><td>Explicit error</td><td>Correct input</td></tr></tbody></table><aside>✕ 将缺证据当零分是该PoC拒绝的回归。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Rubric是证据算术，不是招聘裁决</h1><p>角色、教练与业务权限分离。</p></header>
+<div class="evidence"><pre>[
+  {
+    &quot;id&quot;: &quot;accuracy&quot;,
+    &quot;weight&quot;: 0.4,
+    &quot;score&quot;: 1,
+    &quot;evidence&quot;: &quot;synthetic segment a&quot;
+  },
+  {
+    &quot;id&quot;: &quot;discovery&quot;,
+    &quot;weight&quot;: 0.35,
+    &quot;score&quot;: 0.5,
+    &quot;evidence&quot;: &quot;synthetic segment b&quot;
+  },
+  {
+    &quot;id&quot;: &quot;next_step&quot;,
+    &quot;weight&quot;: 0.25,
+    &quot;score&quot;: 0.75,
+    &quot;evidence&quot;: &quot;synthetic segment c&quot;
+  }
+]</pre><p class="arrow">↓ deterministic verifier</p><pre>validate IDs, weights, score range
+require evidence for every required item
+missing evidence =&gt; score=null
+complete =&gt; weighted arithmetic
+&lt;answer&gt; coach review required</pre><aside>发音反馈是独立语言训练维度，不代表人格或任职适配度。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>代码顺序稳定；语义评分仍未实测</h1><p>不把合成算术确定性当模型一致性。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Fixture item reversal</td><td>76.25%</td><td>76.25%</td><td>0</td></tr><tr><td>Same speech, different accent</td><td>pending</td><td>pending</td><td>not measured</td></tr><tr><td>Repeated LLM grading</td><td>pending</td><td>pending</td><td>not measured</td></tr></tbody></table><aside>零偏移仅针对确定性项目重排；仍需人工盲审校准。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>异步教练让实时路径只承担角色响应</h1><p>合成预算：角色500ms，完整教练分析每轮1000ms。</p></header>
+<div class="evidence"><h3>1 turn</h3><div class="barrow"><span>Actor only</span><div class="track"><i class="primary"
+style="width:11.11111111111111%"></i></div><b>500 ms</b></div><div class="barrow"><span>Actor + coach</span><div class="track"><i class="baseline"
+style="width:33.33333333333333%"></i></div><b>1500 ms</b></div><h3>2 turns</h3><div class="barrow"><span>Actor only</span><div class="track"><i class="primary"
+style="width:22.22222222222222%"></i></div><b>1000 ms</b></div><div class="barrow"><span>Actor + coach</span><div class="track"><i class="baseline"
+style="width:66.66666666666666%"></i></div><b>3000 ms</b></div><h3>3 turns</h3><div class="barrow"><span>Actor only</span><div class="track"><i class="primary"
+style="width:33.33333333333333%"></i></div><b>1500 ms</b></div><div class="barrow"><span>Actor + coach</span><div class="track"><i class="baseline"
+style="width:100%"></i></div><b>4500 ms</b></div><aside>确定性时间预算，不是供应商首字、中位数或P95。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>人工复核在合成预算中占 USD 1,000</h1><p>10,000分钟完整示例总额为USD 2,150。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>有源引用的销售训练</p><p>角色与教练分离</p><p>缺证据留null</p><p>人工复核与申诉</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>自动招聘或处分</p><p>口音/人格判断</p><p>随机角色改评分标准</p><p>无实验声称学习提升</p></section></div><pre>SYNTHETIC DEMO · local predicate PoC
+No provider calls; semantic calibration pending
+500 sessions × 20 practice minutes
+USD 800 speech + 30 assessment + 20 coach
+USD 300 fixed + 1,000 human review
+Total USD 2,150; hypothetical prices
+License: repository LICENSE
+Report SHA256: f11dfb790a956d015c147378b2c5263460069ebe182cfa9ef291276d08f1dfc1</pre><aside>不能以自动教练之名隐藏人工成本、复跑和同意要求。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-roleplay-evidence-rubric</span><span>7 / 7</span></footer></article></main></body></html>

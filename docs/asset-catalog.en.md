@@ -8,12 +8,15 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ## Evidence-first enterprise voice topics
 
+New topics are listed separately from the preserved 820-guide historical collection below.
+
 | Topic | 中文 | English | Evidence and visuals |
 | --- | --- | --- | --- |
 | Contact-center context receipts | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [Synthetic evidence](../experiments/voice-handoff-receipt/report.json) · [EN 7-card](../site/handoff-receipt-cards.html) · [中文](../site/handoff-receipt-cards.zh-CN.html) |
 | Interpretation revisions and minutes | [FAQ](meeting-interpretation-revision-selection-faq.md) | [FAQ](meeting-interpretation-revision-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/interpretation.report.json) · [EN 7-card](../site/interpretation-selection-cards.html) · [中文](../site/interpretation-selection-cards.zh-CN.html) |
 | Showroom quote consistency | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.md) | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/avatar.report.json) · [EN 7-card](../site/avatar-selection-cards.html) · [中文](../site/avatar-selection-cards.zh-CN.html) |
 | Platform quote normalization | [FAQ](voice-platform-quote-normalization-selection-faq.md) | [FAQ](voice-platform-quote-normalization-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/platform.report.json) · [EN 7-card](../site/platform-selection-cards.html) · [中文](../site/platform-selection-cards.zh-CN.html) |
+| Evidence-based coaching | [FAQ](sales-roleplay-evidence-rubric-selection-faq.md) | [FAQ](sales-roleplay-evidence-rubric-selection-faq.en.md) | [Scoring](../experiments/voice-application-selection/coaching.report.json) · [EN 7-card](../site/coaching-selection-cards.html) · [中文](../site/coaching-selection-cards.zh-CN.html) |
 
 ---
 

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>企业语音应用与选型工作台 · Enterprise Voice Selection</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1160px;margin:auto;padding:28px 24px 60px}header{padding:16px 0 28px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:18px 0}h2{font-size:24px;margin:8px 0 16px}h3{font-size:19px;margin:0 0 10px}
+p{margin:8px 0}.kicker{color:var(--cp-accent);font-weight:700}.muted{color:var(--cp-text-muted)}a{color:var(--cp-link);text-underline-offset:3px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px}
+.banner{background:var(--cp-accent-soft);border:1px solid var(--cp-border);padding:18px;border-radius:10px;margin:18px 0 24px}
+button{border:1px solid var(--cp-border-strong);background:var(--cp-surface);color:var(--cp-text);padding:10px 16px;border-radius:10px;font:inherit;cursor:pointer;min-height:44px}
+button:hover{background:var(--cp-surface-soft)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+label{display:block;margin:12px 0}label input[type=number]{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid var(--cp-border-strong);border-radius:10px;background:var(--cp-bg-elevated);color:var(--cp-text);font:inherit}
+.checks label{display:flex;gap:10px;align-items:center}.checks input{width:20px;height:20px}.result{padding:16px;border:1px solid var(--cp-border);border-radius:10px;background:var(--cp-surface-soft);font-weight:700;margin-top:18px}
+.error{color:var(--cp-danger)}.cost{font-size:34px;color:var(--cp-accent)}.topics{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px}
+.flow{font-family:Consolas,"Courier New",monospace;background:var(--cp-bg-elevated);padding:18px;border:1px solid var(--cp-border);border-radius:10px;overflow-wrap:anywhere}
+section+section{margin-top:24px}@media(max-width:720px){main{padding:16px}.grid,.topics{grid-template-columns:1fr}.panel{padding:20px}.toolbar{align-items:flex-start}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · EVIDENCE FIRST</span><div><button id="language" type="button">English</button> <button id="theme" type="button" data-en="Switch theme" data-zh="切换主题">切换主题</button></div></div>
+<h1 data-en="Voice application selection starts with business evidence" data-zh="企业语音选型，先看业务证据">企业语音选型，先看业务证据</h1>
+<p class="muted" data-en="Contact-center handoff, meeting interpretation, voice avatars and platform costs—without invented vendor benchmarks." data-zh="联络中心交接、会议同传、语音数字人与平台成本；不拼凑虚构供应商性能榜单。">联络中心交接、会议同传、语音数字人与平台成本；不拼凑虚构供应商性能榜单。</p>
+<div class="banner" data-en="SYNTHETIC WORKBENCH. No microphone, model or provider calls. Budgets are editable assumptions, not quotes. Linked 7-card reports clearly separate published prices from synthetic workloads and unmeasured performance." data-zh="合成工作台：不访问麦克风，不调用模型或供应商。预算可修改，均为假设而非报价。关联7-Card明确区分公开单位价、合成负载与未测性能。">合成工作台：不访问麦克风，不调用模型或供应商。预算可修改，均为假设而非报价。关联7-Card明确区分公开单位价、合成负载与未测性能。</div>
+</header>
+<div class="grid">
+<section class="panel"><h2 data-en="Handoff receipt sandbox" data-zh="上下文交接回执沙盒">上下文交接回执沙盒</h2>
+<p data-en="A connected-media event is not enough. Toggle a missing business receipt." data-zh="媒体接通事件不够：试着取消一项业务回执。">媒体接通事件不够：试着取消一项业务回执。</p>
+<div class="checks">
+<label><input type="checkbox" id="identity" checked><span data-en="Authorized tenant, session and destination" data-zh="授权租户、会话与目标一致">授权租户、会话与目标一致</span></label>
+<label><input type="checkbox" id="version" checked><span data-en="Current, unexpired context version" data-zh="当前且未到期的上下文版本">当前且未到期的上下文版本</span></label>
+<label><input type="checkbox" id="desktop" checked><span data-en="Agent desktop read acknowledged" data-zh="坐席桌面已读取并确认">坐席桌面已读取并确认</span></label>
+<label><input type="checkbox" id="media" checked><span data-en="Media connected" data-zh="媒体连接成功">媒体连接成功</span></label>
+<label><input type="checkbox" id="owner" checked><span data-en="Designated agent accepted ownership" data-zh="指定坐席已接受接管">指定坐席已接受接管</span></label>
+</div>
+<div id="handoff" class="result" role="status" aria-live="polite"></div>
+<p class="muted" data-en="Pure contract illustration. Production also needs authenticated events, durable state, provider-supported retention and recovery." data-zh="这里只演示契约。生产还需要事件认证、持久化、供应商支持的通道保留与回退。">这里只演示契约。生产还需要事件认证、持久化、供应商支持的通道保留与回退。</p>
+</section>
+<section class="panel"><h2 data-en="Itemized TCO assumptions" data-zh="分项TCO假设测算">分项TCO假设测算</h2>
+<div class="grid">
+<label><span data-en="AI-connected minutes" data-zh="AI连接分钟">AI连接分钟</span><input id="minutes" type="number" min="0" step="1" value="10000"></label>
+<label><span data-en="All-in variable AI/platform rate, USD/min" data-zh="AI与平台合计变动费率，USD/min">AI与平台合计变动费率，USD/min</span><input id="rate" type="number" min="0" step="0.001" value="0.125"></label>
+<label><span data-en="Transferred human minutes" data-zh="转人工处理分钟">转人工处理分钟</span><input id="humanMinutes" type="number" min="0" step="1" value="3000"></label>
+<label><span data-en="Loaded human rate, USD/min" data-zh="人工全负荷费率，USD/min">人工全负荷费率，USD/min</span><input id="humanRate" type="number" min="0" step="0.01" value="0.5"></label>
+</div>
+<label><span data-en="Fixed cost, USD" data-zh="固定成本，USD">固定成本，USD</span><input id="fixed" type="number" min="0" step="1" value="200"></label>
+<div id="cost" class="result" role="status" aria-live="polite"></div>
+<p class="muted" data-en="Formula: AI minutes × variable rate + human minutes × human rate + fixed. Excludes unquoted tax, migration, licensing and duplicate legs; never treat exclusions as zero." data-zh="公式：AI分钟×变动费率 + 人工分钟×人工费率 + 固定费。未报价税费、迁移、授权与重复通道另计，不是零成本。">公式：AI分钟×变动费率 + 人工分钟×人工费率 + 固定费。未报价税费、迁移、授权与重复通道另计，不是零成本。</p>
+</section>
+</div>
+<section class="panel"><h2 data-en="Reference application boundary" data-zh="端到端应用边界">端到端应用边界</h2>
+<p class="flow" data-en="Browser / App / Phone → media ingress → native speech or STT + LLM + TTS → enterprise state and authorization → CRM / RAG / human handoff → evidence and cost ledger" data-zh="浏览器 / App / 电话 → 媒体接入 → 原生语音或 STT + LLM + TTS → 企业状态与权限 → CRM / RAG / 人工交接 → 证据与成本账本">浏览器 / App / 电话 → 媒体接入 → 原生语音或 STT + LLM + TTS → 企业状态与权限 → CRM / RAG / 人工交接 → 证据与成本账本</p>
+<p class="muted" data-en="Product names are text labels, not substitute vendor icons. Protocol wire formats are out of scope." data-zh="产品名称仅为文本标签，不绘制替代厂商图标；底层协议字节格式不在本工作台范围。">产品名称仅为文本标签，不绘制替代厂商图标；底层协议字节格式不在本工作台范围。</p>
+</section>
+<section><h2 data-en="Independent selection guides and sealed cards" data-zh="独立选型指南与封存卡片">独立选型指南与封存卡片</h2><div class="topics">
+<article class="panel"><h3 data-en="Context receipts before releasing the AI leg" data-zh="释放AI通道前，先确认上下文回执">释放AI通道前，先确认上下文回执</h3><p data-en="A current packet, an authorized desktop and explicit ownership—not only a transfer event." data-zh="当前版本、授权桌面与明确接管，不能只看转接事件。">当前版本、授权桌面与明确接管，不能只看转接事件。</p><div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/contact-center-context-receipt-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/contact-center-context-receipt-selection-faq.en.md">English FAQ</a><a href="handoff-receipt-cards.zh-CN.html">中文 7-Card</a><a href="handoff-receipt-cards.html">English 7-Card</a></div></article>
+<article class="panel"><h3 data-en="Streaming interpretation, reviewed decisions" data-zh="流式同传，复核业务决议">流式同传，复核业务决议</h3><p data-en="Caption revisions, stable source evidence and approved minutes belong to separate workflows." data-zh="字幕修订、稳定源证据与经批准纪要分属不同流程。">字幕修订、稳定源证据与经批准纪要分属不同流程。</p><div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-interpretation-revision-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-interpretation-revision-selection-faq.en.md">English FAQ</a><a href="interpretation-selection-cards.zh-CN.html">中文 7-Card</a><a href="interpretation-selection-cards.html">English 7-Card</a></div></article>
+<article class="panel"><h3 data-en="One quote for avatar, card and checkout" data-zh="数字人、卡片与结算报价同源">数字人、卡片与结算报价同源</h3><p data-en="Stop obsolete output after product changes; revalidate the quote before purchase." data-zh="改商品后停止过期输出；购买前重新验证报价。">改商品后停止过期输出；购买前重新验证报价。</p><div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/showroom-voice-avatar-quote-consistency-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/showroom-voice-avatar-quote-consistency-selection-faq.en.md">English FAQ</a><a href="avatar-selection-cards.zh-CN.html">中文 7-Card</a><a href="avatar-selection-cards.html">English 7-Card</a></div></article>
+<article class="panel"><h3 data-en="Compare full scope, not one platform fee" data-zh="比较完整范围，不只比平台费">比较完整范围，不只比平台费</h3><p data-en="Frameworks, communication control and managed agents occupy different layers." data-zh="框架、通信控制与托管Agent处于不同产品层。">框架、通信控制与托管Agent处于不同产品层。</p><div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-platform-quote-normalization-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-platform-quote-normalization-selection-faq.en.md">English FAQ</a><a href="platform-selection-cards.zh-CN.html">中文 7-Card</a><a href="platform-selection-cards.html">English 7-Card</a></div></article>
+</div></section>
+<footer class="muted"><p data-en="AI-assisted architecture research · sources checked December 20–21, 2026 · no production-readiness claim. Static offline page; no external dependencies." data-zh="AI辅助架构研究 · 来源核验于2026-12-20/21 · 不承诺生产就绪。静态离线页面，无外部依赖。">AI辅助架构研究 · 来源核验于2026-12-20/21 · 不承诺生产就绪。静态离线页面，无外部依赖。</p><a href="index.html" data-en="Back to Voice Lab" data-zh="返回Voice Lab">返回Voice Lab</a></footer>
+</main><script>
+let lang = "zh";
+const el = id => document.getElementById(id);
+function update() {
+  const complete = ["identity", "version", "desktop", "media", "owner"].every(id => el(id).checked);
+  el("handoff").textContent = lang === "zh"
+    ? (complete ? "契约齐备：可以申请接管；仍需平台确认。" : "保留或恢复通道：缺少业务证据，不能仅凭接通释放。")
+    : (complete ? "Contract complete: request takeover; provider confirmation still required."
+      : "Retain or recover: missing business evidence; media alone cannot release.");
+  const values = ["minutes", "rate", "humanMinutes", "humanRate", "fixed"].map(id => el(id).valueAsNumber);
+  const valid = values.every(value => Number.isFinite(value) && value >= 0);
+  const target = el("cost");
+  target.classList.toggle("error", !valid);
+  if (!valid) {
+    target.textContent = lang === "zh" ? "请填写所有非负有限数值；空值不能按零处理。" : "All inputs must be finite and nonnegative; missing values are not zero.";
+    return;
+  }
+  const [minutes, rate, humanMinutes, humanRate, fixed] = values;
+  const total = minutes * rate + humanMinutes * humanRate + fixed;
+  if (!Number.isFinite(total)) {
+    target.classList.add("error");
+    target.textContent = lang === "zh" ? "数值超出可计算范围，请降低输入。" : "Result exceeds numeric range; reduce inputs.";
+    return;
+  }
+  target.textContent = (lang === "zh" ? "合成总预算 USD " : "Synthetic total USD ")
+    + total.toLocaleString(lang === "zh" ? "zh-CN" : "en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+el("language").addEventListener("click", () => {
+  lang = lang === "zh" ? "en" : "zh";
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  document.querySelectorAll("[data-en]").forEach(node => { node.textContent = node.dataset[lang]; });
+  el("language").textContent = lang === "zh" ? "English" : "中文";
+  update();
+});
+el("theme").addEventListener("click", () => {
+  document.documentElement.dataset.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+});
+document.querySelectorAll("input").forEach(node => node.addEventListener("input", update));
+update();
+</script></body></html>
