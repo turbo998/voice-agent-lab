@@ -1,0 +1,176 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>跨国会议同传：按语种生成，按听众分发 / Meeting interpretation: generate by language, deliver by listener</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="跨国会议同传：按语种生成，按听众分发" data-en="Meeting interpretation: generate by language, deliver by listener" >跨国会议同传：按语种生成，按听众分发</h1><p data-zh="原语种听众不需要重复翻译；相同目标语种可规划一条共享译音。但说话权、人工接管、会议权限与实际提供商计费必须另验。" data-en="Original-language listeners need no duplicate translation. One target stream can serve multiple listeners, subject to floor control, permissions, human priority and actual billing." >原语种听众不需要重复翻译；相同目标语种可规划一条共享译音。但说话权、人工接管、会议权限与实际提供商计费必须另验。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-language-fanout-floor-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-language-fanout-floor-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="shared" data-zh="30中文听众共用一条规划译音" data-en="Thirty Chinese listeners share one planned stream">30中文听众共用一条规划译音</option><option value="overlap" data-zh="两人同时说，先分轨/人工" data-en="Overlapping speakers: separate tracks/human">两人同时说，先分轨/人工</option><option value="human" data-zh="人工译员有翻译说话权" data-en="Human interpreter owns translation floor">人工译员有翻译说话权</option><option value="missing" data-zh="必需目标语种未核验，暂停AI译音" data-en="Required target unverified; hold AI output">必需目标语种未核验，暂停AI译音</option><option value="partial" data-zh="显式允许部分语种服务" data-en="Explicit partial-language service">显式允许部分语种服务</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="仅语言流规划，无会议录音或同传效果。单语种共享流是应用拓扑，不代表提供商自动提供共享计费或授权。" data-en="Language-stream planning only, no recordings or interpretation measurements. Shared streams are an application topology, not an automatic billing/license guarantee." class="muted">仅语言流规划，无会议录音或同传效果。单语种共享流是应用拓扑，不代表提供商自动提供共享计费或授权。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="源音频分钟" data-en="Source audio minutes" >源音频分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="独立目标语种数" data-en="Independent target languages" >独立目标语种数</span><input id="targets" type="number" value="2" min="0" step="1"></label><label><span data-zh="媒体听众分钟（额外计量）" data-en="Separately metered listener minutes" >媒体听众分钟（额外计量）</span><input id="listenerMinutes" type="number" value="900000" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="翻译按公开输入/输出token费率与合成等时音频计算；媒体$0.001/listener-min、人工40h×$40、固定$300是假设。不是完整供应商报价。" data-en="Translation uses sourced token prices with assumed equal-duration audio; media $0.001/listener-min, 40 human hours × $40 and $300 fixed are hypothetical—not a full quote." class="muted">翻译按公开输入/输出token费率与合成等时音频计算；媒体$0.001/listener-min、人工40h×$40、固定$300是假设。不是完整供应商报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="meeting-architecture.zh-CN.svg" data-image-zh="meeting-architecture.zh-CN.svg" data-image-en="meeting-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：跨国会议同传：按语种生成，按听众分发" data-alt-en="Azure meeting interpretation reference separates trusted active source, translation by language, selective media subscription and reviewed minutes."
+alt="官方Azure图标参考架构：跨国会议同传：按语种生成，按听众分发"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="路线" data-en="Route" >路线</th><th data-zh="目标语种与媒体边界" data-en="Language/media boundary" >目标语种与媒体边界</th><th data-zh="验收重点" data-en="Verify" >验收重点</th></tr></thead><tbody><tr><td data-zh="Azure Speech translation / Live Interpreter" data-en="Azure Speech translation / Live Interpreter" >Azure Speech translation / Live Interpreter</td><td data-zh="标准API多目标与Live Interpreter配置不能混为一谈" data-en="Standard API targets differ from Live Interpreter configuration" >标准API多目标与Live Interpreter配置不能混为一谈</td><td data-zh="精确语种、模式、输出/额外字符与共享分发" data-en="Exact languages/mode/output/characters/distribution" >精确语种、模式、输出/额外字符与共享分发</td></tr><tr><td data-zh="Gemini专用Translate" data-en="Dedicated Gemini Translate" >Gemini专用Translate</td><td data-zh="每目标会话与音频计量，专用翻译不调用业务工具" data-en="Per-target sessions/audio meters; no business tools" >每目标会话与音频计量，专用翻译不调用业务工具</td><td data-zh="源输入重复计费、会话生命周期与更正" data-en="Repeated source billing, lifecycle and corrections" >源输入重复计费、会话生命周期与更正</td></tr><tr><td data-zh="LiveKit / 自建会议媒体层" data-en="LiveKit / custom meeting media" >LiveKit / 自建会议媒体层</td><td data-zh="按权限订阅指定语种track，不等于翻译模型" data-en="Permissioned language tracks, not a translation model" >按权限订阅指定语种track，不等于翻译模型</td><td data-zh="自动订阅默认、双语音冲突与人工优先" data-en="Auto-subscription defaults, duplicate audio and human priority" >自动订阅默认、双语音冲突与人工优先</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="人名、金额、否定词与正式决议需源片段和人工核对；译音不能自动写行动项。" data-en="Names, amounts, negation and decisions need source evidence/review; interpreted audio cannot auto-authorize action items." >人名、金额、否定词与正式决议需源片段和人工核对；译音不能自动写行动项。</li><li data-zh="语种别名须由产品明确映射，不能静默猜源语言或默认英语。" data-en="Map language aliases explicitly; do not guess source language or silently default to English." >语种别名须由产品明确映射，不能静默猜源语言或默认英语。</li><li data-zh="真实译音准确率、落后时长、P50/P95与分发容量未测。" data-en="Actual translation accuracy, lag, P50/P95 and delivery capacity are unmeasured." >真实译音准确率、落后时长、P50/P95与分发容量未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function meetingLanguage(value) {
+  if (typeof value !== "string" || !/^[a-z]{2,3}(?:-[a-z0-9]{2,8})*$/i.test(value)) throw new TypeError("Explicit language tag required");
+  return value.toLowerCase();
+}
+function planMeetingStreams(input) {
+  const source = meetingLanguage(input.sourceLanguage);
+  if (typeof input.meetingId !== "string" || !input.meetingId.trim()) throw new TypeError("meetingId required");
+  if (!Number.isSafeInteger(input.activeSourceCount) || input.activeSourceCount < 0) throw new TypeError("Invalid source count");
+  for (const field of ["meetingAuthorized", "humanInterpreterActive", "allTargetsRequired"]) {
+    if (typeof input[field] !== "boolean") throw new TypeError(`${field} must be explicit`);
+  }
+  if (!Array.isArray(input.requests) || (input.verifiedTargets !== null && !Array.isArray(input.verifiedTargets))) {
+    throw new TypeError("Explicit listener requests and verified targets required");
+  }
+  const targets = new Map();
+  for (const request of input.requests) {
+    const language = meetingLanguage(request.language);
+    if (!Number.isSafeInteger(request.listeners) || request.listeners < 0) throw new TypeError("Invalid listener count");
+    const count = (targets.get(language) ?? 0) + request.listeners;
+    if (!Number.isSafeInteger(count)) throw new RangeError("Listener count overflow");
+    if (count) targets.set(language, count);
+  }
+  const verified = input.verifiedTargets === null ? null : new Set(input.verifiedTargets.map(meetingLanguage));
+  const originalListeners = targets.get(source) ?? 0;
+  const missing = [...targets.keys()].filter(target => target !== source && !verified?.has(target));
+  const base = { meetingId: input.meetingId, originalListeners, unavailableTargets: missing };
+  if (!input.meetingAuthorized) return { ...base, status: "meeting_authorization_required", streams: [] };
+  if (input.humanInterpreterActive) return { ...base, status: "human_has_translation_floor", streams: [] };
+  if (input.activeSourceCount !== 1) return { ...base, status: input.activeSourceCount === 0
+    ? "wait_for_active_source" : "separate_source_tracks_or_human", streams: [] };
+  if (input.allTargetsRequired && missing.length) return { ...base, status: "verify_all_required_targets", streams: [] };
+  const streams = [...targets].filter(([target]) => target !== source && verified?.has(target))
+    .map(([target, listeners]) => ({ meetingId: input.meetingId, sourceLanguage: source, targetLanguage: target, listeners }));
+  return { ...base, status: missing.length ? "explicit_partial_language_service" : "planned",
+    streams, independentTargetSessions: streams.length,
+    warning: "One stream per target is an application topology, not a provider billing guarantee." };
+}
+function meetingBudget(input) {
+  for (const field of ["sourceMinutes", "targets", "inputTokensPerSecond", "outputMinutesPerTarget",
+    "outputTokensPerSecond", "inputPricePerMillion", "outputPricePerMillion", "listenerMinutes",
+    "mediaRate", "humanHours", "humanHourlyRate", "fixed"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  if (!Number.isSafeInteger(input.targets)) throw new TypeError("targets must be an integer");
+  const translation = input.targets * (input.sourceMinutes * 60 * input.inputTokensPerSecond * input.inputPricePerMillion
+    + input.outputMinutesPerTarget * 60 * input.outputTokensPerSecond * input.outputPricePerMillion) / 1e6;
+  const media = input.listenerMinutes * input.mediaRate;
+  const human = input.humanHours * input.humanHourlyRate;
+  const total = translation + media + human + input.fixed;
+  if (![translation, media, human, total].every(Number.isFinite)) throw new RangeError("Budget overflow");
+  return { translation, media, human, total };
+}
+
+function runScenario(id) {
+  const input = { meetingId: "demo-meeting", sourceLanguage: "en", activeSourceCount: 1,
+    meetingAuthorized: true, humanInterpreterActive: false, allTargetsRequired: true, verifiedTargets: ["zh", "es"],
+    requests: [{ language: "en", listeners: 40 }, { language: "zh", listeners: 12 },
+      { language: "zh", listeners: 18 }, { language: "es", listeners: 20 }] };
+  if (id === "overlap") input.activeSourceCount = 2;
+  else if (id === "human") input.humanInterpreterActive = true;
+  else if (id === "missing") input.verifiedTargets = ["zh"];
+  else if (id === "partial") { input.verifiedTargets = ["zh"]; input.allTargetsRequired = false; }
+  else if (id !== "shared") throw new Error("Unknown synthetic scenario");
+  return { input, plan: planMeetingStreams(input), actualMediaOrTranslationCalls: 0 };
+}
+function calculateCost(input) {
+  return meetingBudget({ sourceMinutes: input.minutes, targets: input.targets, inputTokensPerSecond: 25,
+    outputMinutesPerTarget: input.minutes, outputTokensPerSecond: 25, inputPricePerMillion: 3.5,
+    outputPricePerMillion: 21, listenerMinutes: input.listenerMinutes, mediaRate: 0.001,
+    humanHours: 40, humanHourlyRate: 40, fixed: 300 }).total;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

@@ -4,7 +4,7 @@ import { readFile, readdir, stat } from "node:fs/promises";
 import { resolve } from "node:path";
 import test from "node:test";
 const root = resolve("site", "workflows");
-const ids = ["appointment", "visual", "continuation", "admission", "lifecycle", "coaching"];
+const ids = ["appointment", "visual", "continuation", "admission", "lifecycle", "coaching", "meeting"];
 test("all architecture service icons are byte-identical to reviewed official SVG assets", async () => {
   const vendor = resolve("assets", "vendor", "azure-v25");
   const hashes = new Set();

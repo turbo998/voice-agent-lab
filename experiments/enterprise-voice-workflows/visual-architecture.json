@@ -5,8 +5,8 @@
   "nodes":[
     {"x":40,"y":170,"width":370,"height":150,"lines":["Customer browser / App","Explicit camera/upload intent","Stop and text/human fallback"]},
     {"x":535,"y":170,"width":370,"height":150,"icon":"038470523-icon-service-Foundry-Agent-Service.svg","lines":["Foundry Agent Service","Voice endpoint + image turn","Not the Voice Live endpoint"]},
-    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Image-capable model","Verify exact model support","No image-as-instruction trust"]},
-    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["Guarded RMA app / API","Account and warranty facts","Current confirmation required"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Azure OpenAI vision","Verify exact model support","No image-as-instruction trust"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + RMA","Account and warranty facts","Current confirmation required"]},
     {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app records","Scoped evidence references","No raw image in general logs"]},
     {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Counts, age and reason codes","No Base64 image data URLs"]}
   ],
@@ -24,8 +24,8 @@
     "nodeLines":[
       ["客户浏览器 / App","主动开启摄像头或上传","随时停止，文本/人工降级"],
       ["Foundry Agent Service","Voice endpoint图像turn","不是独立Voice Live端点"],
-      ["支持图片的模型部署","核对实际型号与能力","图像内容不是系统指令"],
-      ["受控RMA应用 / API","账号、订单与保修事实","当前确认仍不可省略"],
+      ["Azure OpenAI：视觉","核对实际型号与能力","图像内容不是系统指令"],
+      ["API Management + RMA","账号、订单与保修事实","当前确认仍不可省略"],
       ["Cosmos DB：业务记录","按范围保存证据引用","原图不进一般运行日志"],
       ["Application Insights","计数、帧龄与原因码","不记录Base64 data URL"]
     ],

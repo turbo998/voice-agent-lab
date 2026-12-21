@@ -5,7 +5,7 @@
   "nodes":[
     {"x":40,"y":170,"width":370,"height":150,"lines":["Customer kiosk / browser","Start/stop and text fallback","No always-on camera default"]},
     {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech TTS Avatar","Text-driven visual output","Close actual service session"]},
-    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["Guarded app / API","Product and task authority","Backend work has own life"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Product and task authority","Backend work has own life"]},
     {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: usage ledger","Cumulative counters + state","Unknown end stays pending"]},
     {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: close events","Retry reconciliation safely","No duplicated cumulative fee"]},
     {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Actual active/standby/end","First frame and close lag"]}
@@ -24,7 +24,7 @@
     "nodeLines":[
       ["客户门店屏 / 浏览器","明确开始、停止与文本降级","不默认always-on摄像头"],
       ["Azure Speech TTS Avatar","文本驱动数字人输出","关闭实际服务连接"],
-      ["受控业务应用 / API","商品与业务状态权威","后端任务有独立生命周期"],
+      ["API Management + 应用","商品与业务状态权威","后端任务有独立生命周期"],
       ["Cosmos DB：用量台账","累计分桶 + 终止状态","未知结束保持待对账"],
       ["Service Bus：关闭事件","安全重试对账查询","重复累计值不重复计费"],
       ["Application Insights","实际active/standby/end","首帧、终止与结算时延"]

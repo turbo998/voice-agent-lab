@@ -1,0 +1,40 @@
+{
+  "title":"Meeting interpretation: active source, per-language output, permissioned listeners",
+  "description":"Azure reference translation flow. A trusted meeting controller selects the active source and interpreter ownership. Translation and listener media are separately metered. Reviewed minutes remain outside live translation authority.",
+  "subtitle":"One source-to-target plan can serve listeners; actual provider sessions, quotas and rights still require validation",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Meeting browser / App","Trusted active-source control","Human interpreter priority"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech translation","Exact locale / mode / voice","Original audio kept separate"]},
+    {"x":1030,"y":170,"width":370,"height":150,"lines":["Language media channels","One planned output per target","Permissioned subscriptions"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Consent and access control","No tool authority from audio"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: evidence","Source / translation revisions","Minutes need human approval"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Targets / listeners / lag","Missing targets explicit"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"source"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"targets"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"subscriptions"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"references"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"meters"}
+  ],
+  "zh":{
+    "title":"会议同传：当前说话源、逐语种译音、按权限分发",
+    "description":"Azure参考由受信会议控制器确定说话源与人工译员优先权；翻译与听众媒体分开计量，正式纪要另需人工批准。",
+    "subtitle":"每目标语种可规划共享译音；实际供应商会话、配额与授权仍须验证",
+    "nodeLines":[
+      ["会议浏览器 / App","受信控制器选择当前源","人工译员翻译优先"],
+      ["Azure Speech translation","精确语种、模式与声音","原声通道单独保留"],
+      ["逐语种媒体通道","每目标规划一条译音","按权限订阅与切换"],
+      ["API Management + 应用","同意与访问控制","译音不授予工具权限"],
+      ["Cosmos DB：证据台账","源文与译文修订引用","正式纪要另需人工批准"],
+      ["Application Insights","目标、听众与落后时长","缺失语种明确提示"]
+    ],
+    "edgeLabels":["说话源","目标语种","媒体订阅","证据引用","计量"],
+    "notes":["按语种生成不代表按听众免费；翻译、媒体分发与人工分别计量。","人工接管时抑制AI译音，重叠发言按产品策略分轨或转人工。","本地规划不调用会议平台/翻译模型，不能证明实际准确率或落后时长。"]
+  },
+  "notes":[
+    "Per-language generation does not make listener delivery free; meter translation, media and people.",
+    "Human takeover suppresses AI interpretation; overlapping sources require explicit track/fallback policy.",
+    "Local planning only: no meeting platform or translation model is contacted."
+  ]
+}

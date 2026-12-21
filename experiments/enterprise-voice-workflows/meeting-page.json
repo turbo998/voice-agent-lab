@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"跨国会议同传：按语种生成，按听众分发","en":"Meeting interpretation: generate by language, deliver by listener"},
+  "summary":{"zh":"原语种听众不需要重复翻译；相同目标语种可规划一条共享译音。但说话权、人工接管、会议权限与实际提供商计费必须另验。","en":"Original-language listeners need no duplicate translation. One target stream can serve multiple listeners, subject to floor control, permissions, human priority and actual billing."},
+  "model":"meeting.mjs","controller":"meeting-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-language-fanout-floor-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-language-fanout-floor-selection-faq.en.md",
+  "diagram":"meeting-architecture.svg","diagramAlt":"Azure meeting interpretation reference separates trusted active source, translation by language, selective media subscription and reviewed minutes.",
+  "scenarios":[
+    {"id":"shared","zh":"30中文听众共用一条规划译音","en":"Thirty Chinese listeners share one planned stream"},
+    {"id":"overlap","zh":"两人同时说，先分轨/人工","en":"Overlapping speakers: separate tracks/human"},
+    {"id":"human","zh":"人工译员有翻译说话权","en":"Human interpreter owns translation floor"},
+    {"id":"missing","zh":"必需目标语种未核验，暂停AI译音","en":"Required target unverified; hold AI output"},
+    {"id":"partial","zh":"显式允许部分语种服务","en":"Explicit partial-language service"}
+  ],
+  "limitations":{"zh":"仅语言流规划，无会议录音或同传效果。单语种共享流是应用拓扑，不代表提供商自动提供共享计费或授权。","en":"Language-stream planning only, no recordings or interpretation measurements. Shared streams are an application topology, not an automatic billing/license guarantee."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"源音频分钟","en":"Source audio minutes"},
+    {"id":"targets","value":2,"zh":"独立目标语种数","en":"Independent target languages"},
+    {"id":"listenerMinutes","value":900000,"zh":"媒体听众分钟（额外计量）","en":"Separately metered listener minutes"}
+  ],
+  "costNote":{"zh":"翻译按公开输入/输出token费率与合成等时音频计算；媒体$0.001/listener-min、人工40h×$40、固定$300是假设。不是完整供应商报价。","en":"Translation uses sourced token prices with assumed equal-duration audio; media $0.001/listener-min, 40 human hours × $40 and $300 fixed are hypothetical—not a full quote."},
+  "headers":[{"zh":"路线","en":"Route"},{"zh":"目标语种与媒体边界","en":"Language/media boundary"},{"zh":"验收重点","en":"Verify"}],
+  "rows":[
+    [{"zh":"Azure Speech translation / Live Interpreter","en":"Azure Speech translation / Live Interpreter"},{"zh":"标准API多目标与Live Interpreter配置不能混为一谈","en":"Standard API targets differ from Live Interpreter configuration"},{"zh":"精确语种、模式、输出/额外字符与共享分发","en":"Exact languages/mode/output/characters/distribution"}],
+    [{"zh":"Gemini专用Translate","en":"Dedicated Gemini Translate"},{"zh":"每目标会话与音频计量，专用翻译不调用业务工具","en":"Per-target sessions/audio meters; no business tools"},{"zh":"源输入重复计费、会话生命周期与更正","en":"Repeated source billing, lifecycle and corrections"}],
+    [{"zh":"LiveKit / 自建会议媒体层","en":"LiveKit / custom meeting media"},{"zh":"按权限订阅指定语种track，不等于翻译模型","en":"Permissioned language tracks, not a translation model"},{"zh":"自动订阅默认、双语音冲突与人工优先","en":"Auto-subscription defaults, duplicate audio and human priority"}]
+  ],
+  "notes":[
+    {"zh":"人名、金额、否定词与正式决议需源片段和人工核对；译音不能自动写行动项。","en":"Names, amounts, negation and decisions need source evidence/review; interpreted audio cannot auto-authorize action items."},
+    {"zh":"语种别名须由产品明确映射，不能静默猜源语言或默认英语。","en":"Map language aliases explicitly; do not guess source language or silently default to English."},
+    {"zh":"真实译音准确率、落后时长、P50/P95与分发容量未测。","en":"Actual translation accuracy, lag, P50/P95 and delivery capacity are unmeasured."}
+  ]
+}

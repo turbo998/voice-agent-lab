@@ -16,6 +16,8 @@
 
 [Enterprise language feedback](./site/workflows/coaching.html) · [English FAQ](./docs/enterprise-language-coaching-feedback-selection-faq.en.md) · [中文](./docs/enterprise-language-coaching-feedback-selection-faq.md): separate general tips, dedicated assessment and delivery timing.
 
+[Meeting language fan-out](./site/workflows/meeting.html) · [English FAQ](./docs/meeting-language-fanout-floor-selection-faq.en.md) · [中文](./docs/meeting-language-fanout-floor-selection-faq.md): generate by target, deliver by listener and prioritize human interpreters.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

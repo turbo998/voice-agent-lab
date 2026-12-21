@@ -5,8 +5,8 @@
   "nodes":[
     {"x":40,"y":170,"width":370,"height":150,"lines":["Adult learner browser/App","Explicit audio consent","Speak, request feedback, end"]},
     {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Natural practice interaction","Assessment is separate"]},
-    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Reviewable text coach","Stable source references","Not phoneme measurement"]},
-    {"x":1030,"y":455,"width":370,"height":160,"icon":"00797-icon-service-Speech-Services.svg","lines":["Speech assessment","Exact locale and feature","Scripted text when required"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Azure OpenAI: coach","Stable source references","Not phoneme measurement"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech: assess","Exact locale and feature","Scripted text when required"]},
     {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app evidence","Current turn and consent","Minimized training records"]},
     {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Feedback timing / failures","No unapproved raw audio"]}
   ],
@@ -24,8 +24,8 @@
     "nodeLines":[
       ["成人学员浏览器 / App","明确音频处理同意","练习、请求反馈与结束"],
       ["Azure Speech / Voice Live","自然语言练习交互","专用测评另行接入"],
-      ["可复核文本教练","当前稳定源片段引用","不伪装成音素测量"],
-      ["Speech专用测评","核对精确语种与功能","朗读时使用当前参考文本"],
+      ["Azure OpenAI：教练","当前稳定源片段引用","不伪装成音素测量"],
+      ["Azure Speech：测评","核对精确语种与功能","朗读时使用当前参考文本"],
       ["Cosmos DB：证据台账","当前turn、参考版本与同意","最小化训练资料"],
       ["Application Insights","反馈时机、队列与失败","不记录未批准原始录音"]
     ],
