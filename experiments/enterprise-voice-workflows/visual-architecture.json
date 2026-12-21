@@ -1,0 +1,25 @@
+{
+  "title":"Visual support: image evidence is scoped context, not identity or permission",
+  "description":"Azure reference using the Foundry Agent Service voice endpoint, explicitly separate from Voice Live. Approved camera or upload metadata gates image submission to an image-capable model. RMA uses authoritative account and product records. Stop capture clears local references, not provider history.",
+  "subtitle":"No actual camera/model calls in this lab; metadata lifecycle only",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer browser / App","Explicit camera/upload intent","Stop and text/human fallback"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"038470523-icon-service-Foundry-Agent-Service.svg","lines":["Foundry Agent Service","Voice endpoint + image turn","Not the Voice Live endpoint"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Image-capable deployment","Verify exact model support","No image-as-instruction trust"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["Guarded RMA app / API","Account and warranty facts","Current confirmation required"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app records","Scoped evidence references","No raw image in general logs"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Counts, age and reason codes","No Base64 image data URLs"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"approved"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"image"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"proposed tool only"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"receipt"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"metadata"}
+  ],
+  "notes":[
+    "Check tenant, session, camera source, purpose, turn, consent and freshness before using a frame.",
+    "Stopping capture prevents new frames; it does not erase provider-retained history.",
+    "Visual interpretation can request human review; it cannot approve warranty, payment or unsafe device actions."
+  ]
+}

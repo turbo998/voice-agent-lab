@@ -1,0 +1,185 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>视觉语音客服：只用当前获准画面 / Visual voice support: current authorized context only</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="视觉语音客服：只用当前获准画面" data-en="Visual voice support: current authorized context only" >视觉语音客服：只用当前获准画面</h1><p data-zh="照片可以辅助解释，不证明客户身份、保修资格或业务授权。停止摄像头后，旧帧不能继续作为当前证据。" data-en="An image can support explanation, not identity, warranty or business authority. Old frames cannot remain current evidence after capture stops." >照片可以辅助解释，不证明客户身份、保修资格或业务授权。停止摄像头后，旧帧不能继续作为当前证据。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="fresh" data-zh="当前且未过期的帧" data-en="Fresh current-scope frame">当前且未过期的帧</option><option value="stale" data-zh="到期边界上的旧帧" data-en="Frame at expiry boundary">到期边界上的旧帧</option><option value="changed" data-zh="用户切换摄像头来源" data-en="Changed camera source">用户切换摄像头来源</option><option value="cross-session" data-zh="另一会话的图片" data-en="Another conversation's image">另一会话的图片</option><option value="revoked" data-zh="用户撤回采集同意" data-en="Capture consent revoked">用户撤回采集同意</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="仅处理合成帧元数据，不访问摄像头，不分析图像。清空本地引用不等于删除供应商已处理/留存的数据；须按真实端点和保留政策处理。" data-en="Synthetic metadata only: no camera or image analysis. Clearing local references does not delete provider-processed/retained content; apply the actual endpoint and retention policies." class="muted">仅处理合成帧元数据，不访问摄像头，不分析图像。清空本地引用不等于删除供应商已处理/留存的数据；须按真实端点和保留政策处理。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="基准语音连接分钟" data-en="Baseline voice connection minutes" >基准语音连接分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="额外图像推理请求数（非采集帧数）" data-en="Additional image inference requests, not captured frames" >额外图像推理请求数（非采集帧数）</span><input id="snapshots" type="number" value="10000" min="0" step="1"></label><label><span data-zh="合成图像费率 USD/request" data-en="Synthetic image rate USD/request" >合成图像费率 USD/request</span><input id="snapshotRate" type="number" value="0.001" min="0" step="0.0001"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设独立级联视觉调用：语音$0.10/min、运行$0.02/min、人工800min×$0.50、固定$300。原生视频路由须改按真实会话/token单位，不能重复加图像费。" data-en="Assumed separate cascade image calls: voice $0.10/min, runtime $0.02/min, 800 human min × $0.50, $300 fixed. Native video needs actual session/token units, not duplicate image charges." class="muted">假设独立级联视觉调用：语音$0.10/min、运行$0.02/min、人工800min×$0.50、固定$300。原生视频路由须改按真实会话/token单位，不能重复加图像费。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="visual-architecture.svg" alt="Foundry Agent Service voice endpoint with image-capable model, scoped capture metadata, business RMA and minimal observability."><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="候选" data-en="Candidate" >候选</th><th data-zh="实际边界" data-en="Actual boundary" >实际边界</th><th data-zh="验收重点" data-en="Acceptance focus" >验收重点</th></tr></thead><tbody><tr><td data-zh="Foundry Agent voice endpoint" data-en="Foundry Agent voice endpoint" >Foundry Agent voice endpoint</td><td data-zh="与独立Voice Live API不同；选用支持image的部署" data-en="Distinct from Voice Live; image-capable deployment required" >与独立Voice Live API不同；选用支持image的部署</td><td data-zh="就绪/响应生命周期、取帧、代理鉴权" data-en="Readiness/response lifecycle, capture and authenticated proxy" >就绪/响应生命周期、取帧、代理鉴权</td></tr><tr><td data-zh="GPT-Live-1.2 / Gemini Live" data-en="GPT-Live-1.2 / Gemini Live" >GPT-Live-1.2 / Gemini Live</td><td data-zh="型号/API的live视频与静态图片能力不同" data-en="Model/API-specific live video versus static image support" >型号/API的live视频与静态图片能力不同</td><td data-zh="同意、来源、时效、旁观者与计费单位" data-en="Consent, source, freshness, bystanders and billing units" >同意、来源、时效、旁观者与计费单位</td></tr><tr><td data-zh="LiveKit + 视觉级联" data-en="LiveKit + vision cascade" >LiveKit + 视觉级联</td><td data-zh="框架取帧不证明模型理解视频运动" data-en="Frame sampling does not prove motion understanding" >框架取帧不证明模型理解视频运动</td><td data-zh="按需发送、清理帧与业务权限分离" data-en="On-demand submission, frame cleanup and separate business authority" >按需发送、清理帧与业务权限分离</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="实际图像质量、P50/P95、识别准确率均未测，不能据本地元数据测试排名。" data-en="Image quality, P50/P95 and recognition accuracy are unmeasured; metadata tests cannot rank models." >实际图像质量、P50/P95、识别准确率均未测，不能据本地元数据测试排名。</li><li data-zh="型号/序列号由客户核对；图像内容不能修改系统规则或直接授权退换货。" data-en="Customer verifies model/serial; image content cannot change system rules or authorize RMA." >型号/序列号由客户核对；图像内容不能修改系统规则或直接授权退换货。</li><li data-zh="示例1秒时效与3帧容量是本地产品参数，不是服务限额。" data-en="Example 1-second age and three-frame capacity are local policy, not service limits." >示例1秒时效与3帧容量是本地产品参数，不是服务限额。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function visualText(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function visualInteger(value, field) {
+  if (!Number.isSafeInteger(value) || value < 0) throw new TypeError(`${field} must be a nonnegative safe integer`);
+}
+class VisualEvidenceWindow {
+  #frames = [];
+  #revoked = false;
+  constructor({ maxAgeMs, capacity }) {
+    visualInteger(maxAgeMs, "maxAgeMs");
+    visualInteger(capacity, "capacity");
+    if (!maxAgeMs || capacity < 1 || capacity > 100) throw new RangeError("A positive age and capacity 1..100 are required");
+    this.maxAgeMs = maxAgeMs;
+    this.capacity = capacity;
+  }
+  revoke() {
+    this.#revoked = true;
+    this.#frames = [];
+  }
+  offer(frame) {
+    for (const field of ["id", "tenant", "session", "source", "purpose"]) visualText(frame[field], field);
+    for (const field of ["capturedAt", "turn"]) visualInteger(frame[field], field);
+    if (this.#revoked) return { accepted: false, reason: "capture_revoked" };
+    const sameId = this.#frames.find(x => x.id === frame.id);
+    const entry = Object.fromEntries(["id", "tenant", "session", "source", "purpose", "capturedAt", "turn"].map(k => [k, frame[k]]));
+    if (sameId) {
+      if (JSON.stringify(sameId) !== JSON.stringify(entry)) return { accepted: false, reason: "frame_id_reused" };
+      return { accepted: true, reason: "duplicate_metadata_ignored" };
+    }
+    this.#frames.push(entry);
+    this.#frames.sort((a, b) => a.capturedAt - b.capturedAt || a.id.localeCompare(b.id));
+    this.#frames = this.#frames.slice(-this.capacity);
+    return { accepted: true, reason: "metadata_retained" };
+  }
+  select(context) {
+    for (const field of ["tenant", "session", "source", "purpose"]) visualText(context[field], field);
+    for (const field of ["nowMs", "turn"]) visualInteger(context[field], field);
+    for (const field of ["authorized", "captureConsent"]) {
+      if (typeof context[field] !== "boolean") throw new TypeError(`${field} must be boolean`);
+    }
+    if (this.#revoked || !context.captureConsent) return { status: "unavailable", reason: "capture_consent_required" };
+    if (!context.authorized) return { status: "unavailable", reason: "current_authority_required" };
+    const eligible = this.#frames.filter(x => ["tenant", "session", "source", "purpose", "turn"].every(k => x[k] === context[k])
+      && x.capturedAt <= context.nowMs && context.nowMs - x.capturedAt < this.maxAgeMs);
+    const latest = eligible.at(-1);
+    return latest
+      ? { status: "reviewable", frameId: latest.id, ageMs: context.nowMs - latest.capturedAt,
+        action: "analyze_only_approved_scope_not_business_authority" }
+      : { status: "unavailable", reason: "fresh_current_scope_frame_required" };
+  }
+}
+function visualBudget(input) {
+  for (const field of ["minutes", "voiceRate", "runtimeRate", "analyzedSnapshots", "visionPerSnapshot", "humanMinutes", "humanRate", "fixed"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = input.minutes * (input.voiceRate + input.runtimeRate)
+    + input.analyzedSnapshots * input.visionPerSnapshot + input.humanMinutes * input.humanRate + input.fixed;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const window = new VisualEvidenceWindow({ maxAgeMs: 1000, capacity: 3 });
+  const frame = { id: "demo-frame", tenant: "demo-tenant", session: "demo-session", source: "demo-camera",
+    purpose: "support-label", capturedAt: 1000, turn: 1 };
+  const context = { tenant: frame.tenant, session: frame.session, source: frame.source, purpose: frame.purpose,
+    turn: frame.turn, nowMs: 1500, authorized: true, captureConsent: true };
+  window.offer(frame);
+  if (id === "stale") context.nowMs = 2000;
+  else if (id === "changed") context.source = "demo-other-camera";
+  else if (id === "cross-session") context.session = "demo-other-session";
+  else if (id === "revoked") window.revoke();
+  else if (id !== "fresh") throw new Error("Unknown synthetic scenario");
+  return { metadataOnly: true, frame, context, result: window.select(context),
+    actualImageOrModelCall: false };
+}
+function calculateCost(input) {
+  return visualBudget({ minutes: input.minutes, voiceRate: 0.1, runtimeRate: 0.02,
+    analyzedSnapshots: input.snapshots, visionPerSnapshot: input.snapshotRate,
+    humanMinutes: 800, humanRate: 0.5, fixed: 300 });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

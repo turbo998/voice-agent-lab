@@ -10,6 +10,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Appointment leases and confirmation](./voice-appointment-slot-lease-selection-faq.en.md) · [中文](./voice-appointment-slot-lease-selection-faq.md) · [Workbench](../site/workflows/appointment.html) · [Official-icon architecture](../site/workflows/appointment-architecture.svg).
 
+[Visual voice evidence scope](./visual-voice-support-evidence-selection-faq.en.md) · [中文](./visual-voice-support-evidence-selection-faq.md) · [Workbench](../site/workflows/visual.html) · [Official-icon architecture](../site/workflows/visual-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

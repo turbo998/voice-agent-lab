@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"视觉语音客服：只用当前获准画面","en":"Visual voice support: current authorized context only"},
+  "summary":{"zh":"照片可以辅助解释，不证明客户身份、保修资格或业务授权。停止摄像头后，旧帧不能继续作为当前证据。","en":"An image can support explanation, not identity, warranty or business authority. Old frames cannot remain current evidence after capture stops."},
+  "model":"visual.mjs","controller":"visual-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.en.md",
+  "diagram":"visual-architecture.svg","diagramAlt":"Foundry Agent Service voice endpoint with image-capable model, scoped capture metadata, business RMA and minimal observability.",
+  "scenarios":[
+    {"id":"fresh","zh":"当前且未过期的帧","en":"Fresh current-scope frame"},
+    {"id":"stale","zh":"到期边界上的旧帧","en":"Frame at expiry boundary"},
+    {"id":"changed","zh":"用户切换摄像头来源","en":"Changed camera source"},
+    {"id":"cross-session","zh":"另一会话的图片","en":"Another conversation's image"},
+    {"id":"revoked","zh":"用户撤回采集同意","en":"Capture consent revoked"}
+  ],
+  "limitations":{"zh":"仅处理合成帧元数据，不访问摄像头，不分析图像。清空本地引用不等于删除供应商已处理/留存的数据；须按真实端点和保留政策处理。","en":"Synthetic metadata only: no camera or image analysis. Clearing local references does not delete provider-processed/retained content; apply the actual endpoint and retention policies."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"基准语音连接分钟","en":"Baseline voice connection minutes"},
+    {"id":"snapshots","value":10000,"zh":"额外图像推理请求数（非采集帧数）","en":"Additional image inference requests, not captured frames"},
+    {"id":"snapshotRate","value":0.001,"step":0.0001,"zh":"合成图像费率 USD/request","en":"Synthetic image rate USD/request"}
+  ],
+  "costNote":{"zh":"假设独立级联视觉调用：语音$0.10/min、运行$0.02/min、人工800min×$0.50、固定$300。原生视频路由须改按真实会话/token单位，不能重复加图像费。","en":"Assumed separate cascade image calls: voice $0.10/min, runtime $0.02/min, 800 human min × $0.50, $300 fixed. Native video needs actual session/token units, not duplicate image charges."},
+  "headers":[{"zh":"候选","en":"Candidate"},{"zh":"实际边界","en":"Actual boundary"},{"zh":"验收重点","en":"Acceptance focus"}],
+  "rows":[
+    [{"zh":"Foundry Agent voice endpoint","en":"Foundry Agent voice endpoint"},{"zh":"与独立Voice Live API不同；选用支持image的部署","en":"Distinct from Voice Live; image-capable deployment required"},{"zh":"就绪/响应生命周期、取帧、代理鉴权","en":"Readiness/response lifecycle, capture and authenticated proxy"}],
+    [{"zh":"GPT-Live-1.2 / Gemini Live","en":"GPT-Live-1.2 / Gemini Live"},{"zh":"型号/API的live视频与静态图片能力不同","en":"Model/API-specific live video versus static image support"},{"zh":"同意、来源、时效、旁观者与计费单位","en":"Consent, source, freshness, bystanders and billing units"}],
+    [{"zh":"LiveKit + 视觉级联","en":"LiveKit + vision cascade"},{"zh":"框架取帧不证明模型理解视频运动","en":"Frame sampling does not prove motion understanding"},{"zh":"按需发送、清理帧与业务权限分离","en":"On-demand submission, frame cleanup and separate business authority"}]
+  ],
+  "notes":[
+    {"zh":"实际图像质量、P50/P95、识别准确率均未测，不能据本地元数据测试排名。","en":"Image quality, P50/P95 and recognition accuracy are unmeasured; metadata tests cannot rank models."},
+    {"zh":"型号/序列号由客户核对；图像内容不能修改系统规则或直接授权退换货。","en":"Customer verifies model/serial; image content cannot change system rules or authorize RMA."},
+    {"zh":"示例1秒时效与3帧容量是本地产品参数，不是服务限额。","en":"Example 1-second age and three-frame capacity are local policy, not service limits."}
+  ]
+}

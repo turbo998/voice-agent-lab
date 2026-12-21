@@ -15,6 +15,8 @@
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。
 
+[视觉语音客服证据工作台](./site/workflows/visual.html) · [中文设计FAQ](./docs/visual-voice-support-evidence-selection-faq.md) · [English](./docs/visual-voice-support-evidence-selection-faq.en.md)：核对端点、相机来源、同意与当前帧，不以照片授权业务。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。
