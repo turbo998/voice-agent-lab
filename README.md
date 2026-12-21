@@ -19,6 +19,8 @@
 
 [跨渠道续办工作台](./site/workflows/continuation.html) · [中文FAQ](./docs/voice-cross-channel-continuation-selection-faq.md) · [English](./docs/voice-cross-channel-continuation-selection-faq.en.md)：区分媒体恢复、身份与在途业务结果。
 
+[多语种容量准入](./site/workflows/admission.html) · [中文FAQ](./docs/voice-language-capacity-admission-selection-faq.md) · [English](./docs/voice-language-capacity-admission-selection-faq.en.md)：连接速率、媒体、模型与人工预算分开。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

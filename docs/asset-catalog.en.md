@@ -14,6 +14,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Business continuation](./voice-cross-channel-continuation-selection-faq.en.md) · [中文](./voice-cross-channel-continuation-selection-faq.md) · [Workbench](../site/workflows/continuation.html) · [Architecture](../site/workflows/continuation-architecture.svg).
 
+[Language/capacity admission](./voice-language-capacity-admission-selection-faq.en.md) · [中文](./voice-language-capacity-admission-selection-faq.md) · [Workbench](../site/workflows/admission.html) · [Architecture](../site/workflows/admission-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

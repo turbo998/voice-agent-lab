@@ -1,0 +1,35 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"多语种语音准入：别把100次新连接当100并发","en":"Voice admission: connection rate is not concurrency"},
+  "summary":{"zh":"语言路径、媒体槽位、模型TPM/并发、业务池、人工回退与成本分别核对。未知配额不能填零或猜可用。","en":"Check language, media, model tokens/concurrency, business, human fallback and spend separately. Unknown quota is not zero or verified capacity."},
+  "model":"admission.mjs","controller":"admission-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-language-capacity-admission-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-language-capacity-admission-selection-faq.en.md",
+  "diagram":"admission-architecture.svg","diagramAlt":"Azure reference separates quota-aware admission, voice, business capacity, fallback and durable reservations.",
+  "scenarios":[
+    {"id":"ready","zh":"条件齐备，仍需原子预留后创建","en":"Ready, but reserve atomically before create"},
+    {"id":"rate","zh":"新建连接额度耗尽","en":"Connection-rate allowance exhausted"},
+    {"id":"model","zh":"模型处理容量耗尽","en":"Model capacity exhausted"},
+    {"id":"unknown","zh":"媒体槽位未知","en":"Unknown media capacity"},
+    {"id":"language","zh":"语言全链路不支持","en":"Unsupported language path"},
+    {"id":"human","zh":"要求的人工预留不可用","en":"Required human reserve unavailable"}
+  ],
+  "limitations":{"zh":"只读快照规划，不向供应商创建会话，也不真正预留资源。生产必须原子预留、处理创建结果未知并按实际结束结算。","en":"Read-only snapshot planning: no provider calls or actual reservations. Production needs atomic reservations, uncertain-creation reconciliation and confirmed settlement."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"实际AI分钟","en":"Actual AI minutes"},
+    {"id":"humanMinutes","value":1000,"zh":"另计的人工处理分钟","en":"Additional human handling minutes"},
+    {"id":"reservedCost","value":50,"zh":"合成容量预留费用 USD","en":"Synthetic reserved-capacity cost USD"}
+  ],
+  "costNote":{"zh":"语音+运行假设$0.12/min，人工$0.50/min，固定$300；价格与实际配额未向任何客户订阅核验。","en":"Assumed voice/runtime $0.12/min, human $0.50/min, $300 fixed. Prices and account quotas are not tenant-verified."},
+  "headers":[{"zh":"平台","en":"Platform"},{"zh":"需要区分的单位","en":"Distinct units"},{"zh":"企业责任","en":"Enterprise duty"}],
+  "rows":[
+    [{"zh":"Azure Voice Live","en":"Azure Voice Live"},{"zh":"新连接/分钟、会话时长、底层部署模型限制","en":"New connections/minute, duration, underlying model limits"},{"zh":"不能推断固定并发数或无限容量","en":"Do not infer a fixed concurrency cap or unlimited capacity"}],
+    [{"zh":"LiveKit Inference","en":"LiveKit Inference"},{"zh":"媒体、每STT/TTS/realtime模型并发、LLM RPM/TPM","en":"Media, per-model STT/TTS/realtime concurrency, LLM RPM/TPM"},{"zh":"托管媒体容量不等于模型容量","en":"Media capacity is not model capacity"}],
+    [{"zh":"Retell / Gemini","en":"Retell / Gemini"},{"zh":"工作区并发/CPS/burst，或模型/项目限额","en":"Workspace concurrency/CPS/burst or model/project limits"},{"zh":"核对当前账户、预览范围与真实计费","en":"Verify account, preview scope and actual billing"}]
+  ],
+  "notes":[
+    {"zh":"语言兼容性包括STT、判停、LLM、TTS与人工路径，不能默认英语。","en":"Language eligibility includes STT, turns, LLM, TTS and human fallback—no silent English default."},
+    {"zh":"库内现有trial budget guard保持不变；新H5不是生产限额提升。","en":"Existing trial budget guard remains unchanged; this H5 does not increase runtime limits."},
+    {"zh":"真实并发承载、排队P95和每分钟成本均未实测。","en":"Actual capacity, queue P95 and minute cost remain unmeasured."}
+  ]
+}

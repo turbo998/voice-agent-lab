@@ -8,6 +8,8 @@
 
 [Cross-channel continuation workbench](./site/workflows/continuation.html) · [English FAQ](./docs/voice-cross-channel-continuation-selection-faq.en.md) · [中文](./docs/voice-cross-channel-continuation-selection-faq.md): separate media recovery, identity and in-flight business results.
 
+[Multilingual capacity admission](./site/workflows/admission.html) · [English FAQ](./docs/voice-language-capacity-admission-selection-faq.en.md) · [中文](./docs/voice-language-capacity-admission-selection-faq.md): separate connection rate, media, model and human budgets.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

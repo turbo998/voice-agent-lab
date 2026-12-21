@@ -1,0 +1,25 @@
+{
+  "title":"Voice admission: verify compatible language and independent capacity dimensions",
+  "description":"Azure reference implementation with app-level admission before voice creation, authoritative reservations, guarded business APIs and observability. Provider connection rates, model limits and human queues remain distinct.",
+  "subtitle":"Read-only planning lab; actual provider creation must follow an atomic application reservation",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer channels","Validated language path","Approved text/human fallback"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Fresh quota / spend snapshot","Atomic admission controller"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","New connection allowance","Underlying model capacity"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: reservations","Reserved/active/uncertain","Do not free unknown creates"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: work queue","Bounded business tasks","Human queue separate"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Rejections by quota unit","No guessed zero metrics"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"admit?"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"reserve first"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"actual lifecycle"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"bounded"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"reasons"}
+  ],
+  "notes":[
+    "Connection rate, media concurrency, model RPM/TPM, business tasks and human reserve are not one unit.",
+    "Unknown limits remain unknown. A planning recommendation does not allocate actual capacity.",
+    "Existing trial guard is unchanged; production needs admission, reconciliation and confirmed release."
+  ]
+}
