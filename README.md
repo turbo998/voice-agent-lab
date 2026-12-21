@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
+
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。
 
 [视觉语音客服证据工作台](./site/workflows/visual.html) · [中文设计FAQ](./docs/visual-voice-support-evidence-selection-faq.md) · [English](./docs/visual-voice-support-evidence-selection-faq.en.md)：核对端点、相机来源、同意与当前帧，不以照片授权业务。
@@ -20,6 +22,8 @@
 [跨渠道续办工作台](./site/workflows/continuation.html) · [中文FAQ](./docs/voice-cross-channel-continuation-selection-faq.md) · [English](./docs/voice-cross-channel-continuation-selection-faq.en.md)：区分媒体恢复、身份与在途业务结果。
 
 [多语种容量准入](./site/workflows/admission.html) · [中文FAQ](./docs/voice-language-capacity-admission-selection-faq.md) · [English](./docs/voice-language-capacity-admission-selection-faq.en.md)：连接速率、媒体、模型与人工预算分开。
+
+[数字人生命周期与结算](./site/workflows/lifecycle.html) · [中文FAQ](./docs/retail-avatar-session-accounting-selection-faq.md) · [English](./docs/retail-avatar-session-accounting-selection-faq.en.md)：静音不等于standby，重复累计usage不重复收费。
 
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 

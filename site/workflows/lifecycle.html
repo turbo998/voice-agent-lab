@@ -1,0 +1,192 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>门店数字人：静音、待机、关视频与结束不同 / Retail avatar: mute, standby, video-off and ended differ</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="门店数字人：静音、待机、关视频与结束不同" data-en="Retail avatar: mute, standby, video-off and ended differ" >门店数字人：静音、待机、关视频与结束不同</h1><p data-zh="用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。" data-en="Reconcile provider lifecycle and cumulative usage, not hidden UI/local timers. Input video and avatar output are different meters." >用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="active" data-zh="静音/隐藏界面但仍active" data-en="Muted/hidden UI, still active">静音/隐藏界面但仍active</option><option value="duplicate" data-zh="重复累计用量事件" data-en="Duplicate cumulative usage">重复累计用量事件</option><option value="unknown" data-zh="关闭结果未知" data-en="Unconfirmed close">关闭结果未知</option><option value="ended-pending" data-zh="结束已知、最终用量待到" data-en="Ended, final usage pending">结束已知、最终用量待到</option><option value="final" data-zh="结束与最终用量均确认" data-en="Confirmed end and final usage">结束与最终用量均确认</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。" data-en="Synthetic cumulative seconds/rates, no real media. releaseReservation illustrates settlement conditions; adapt actual provider termination/billing semantics." class="muted">合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="假设active语音分钟" data-en="Assumed active voice minutes" >假设active语音分钟</span><input id="activeMinutes" type="number" value="7000" min="0" step="1"></label><label><span data-zh="经提供商确认的standby分钟" data-en="Provider-confirmed standby minutes" >经提供商确认的standby分钟</span><input id="standbyMinutes" type="number" value="3000" min="0" step="1"></label><label><span data-zh="另计Avatar连接/输出分钟（按合同）" data-en="Separately billed avatar minutes under contract" >另计Avatar连接/输出分钟（按合同）</span><input id="avatarMinutes" type="number" value="4000" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。" data-en="Assumed active $0.10/min, standby $0.02, avatar $0.12; backend $150, operations $200, people $500, fixed $300. Not a vendor quote or an implicitly supported combination." class="muted">假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="lifecycle-architecture.svg" alt="Azure Speech avatar, speech session, business backend and usage ledger have distinct lifecycle and billing evidence."><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="候选" data-en="Option" >候选</th><th data-zh="实际边界" data-en="Actual boundary" >实际边界</th><th data-zh="必须验证" data-en="Verify" >必须验证</th></tr></thead><tbody><tr><td data-zh="Azure TTS Avatar" data-en="Azure TTS Avatar" >Azure TTS Avatar</td><td data-zh="文本驱动Avatar；close与speak完成不同" data-en="Text-driven avatar; close differs from synthesis completion" >文本驱动Avatar；close与speak完成不同</td><td data-zh="实际接入、会话时限、重连与独立费用" data-en="Ingress, duration/reconnect and separate charges" >实际接入、会话时限、重连与独立费用</td></tr><tr><td data-zh="GPT-Live / Gemini Duplex" data-en="GPT-Live / Gemini Duplex" >GPT-Live / Gemini Duplex</td><td data-zh="摄像头输入视频不是数字人输出；standby按型号/API" data-en="Camera input is not avatar output; standby is API/model-specific" >摄像头输入视频不是数字人输出；standby按型号/API</td><td data-zh="真实standby事件、最终usage与后端/思考费用" data-en="Actual standby events, final usage and backend/thinking cost" >真实standby事件、最终usage与后端/思考费用</td></tr><tr><td data-zh="LiveKit + Avatar插件" data-en="LiveKit + avatar plugin" >LiveKit + Avatar插件</td><td data-zh="独立Avatar participant接音频再发布音视频" data-en="Separate avatar participant receives audio and publishes media" >独立Avatar participant接音频再发布音视频</td><td data-zh="避免双声道重复播放、验证插件语言与生命周期" data-en="Avoid duplicate playback; verify SDK/plugin lifecycle" >避免双声道重复播放、验证插件语言与生命周期</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="本地静音、页面隐藏和摄像头关闭不能作为供应商停费证明。" data-en="Mute, hidden pages and stopped cameras do not prove provider billing stopped." >本地静音、页面隐藏和摄像头关闭不能作为供应商停费证明。</li><li data-zh="累计用量按新快照替换，不把重复回调再次相加。" data-en="Replace cumulative totals; do not sum duplicated callbacks again." >累计用量按新快照替换，不把重复回调再次相加。</li><li data-zh="真实首帧、延迟、自然度与实际账单均未测。" data-en="Actual first-frame, latency, naturalness and invoices are unmeasured." >真实首帧、延迟、自然度与实际账单均未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function lifecycleNumber(value, field, integer = false) {
+  if (!Number.isFinite(value) || value < 0 || (integer && !Number.isSafeInteger(value))) {
+    throw new TypeError(`${field} must be a nonnegative ${integer ? "safe integer" : "finite number"}`);
+  }
+}
+class SessionUsageLedger {
+  #current = null;
+  constructor(sessionId, rates) {
+    if (typeof sessionId !== "string" || !sessionId.trim()) throw new TypeError("sessionId required");
+    for (const field of ["audioOnly", "inputVideo", "standby"]) lifecycleNumber(rates[field], field);
+    this.sessionId = sessionId;
+    this.rates = Object.freeze({ audioOnly: rates.audioOnly, inputVideo: rates.inputVideo, standby: rates.standby });
+  }
+  accept(input) {
+    if (input.sessionId !== this.sessionId) throw new Error("Usage belongs to another session");
+    lifecycleNumber(input.sequence, "sequence", true);
+    const counters = {};
+    for (const field of ["audioOnlySeconds", "inputVideoSeconds", "standbySeconds", "totalSeconds"]) {
+      lifecycleNumber(input[field], field, true);
+      counters[field] = input[field];
+    }
+    const sum = counters.audioOnlySeconds + counters.inputVideoSeconds + counters.standbySeconds;
+    if (!Number.isSafeInteger(sum) || sum !== counters.totalSeconds) throw new RangeError("Exclusive duration buckets must sum to totalSeconds");
+    if (!["active", "unknown", "ended"].includes(input.lifecycle) || typeof input.finalUsage !== "boolean") {
+      throw new TypeError("Explicit lifecycle and finalUsage required");
+    }
+    if (input.finalUsage && input.lifecycle !== "ended") throw new Error("Final usage requires confirmed end");
+    const snapshot = { sessionId: input.sessionId, sequence: input.sequence, ...counters,
+      lifecycle: input.lifecycle, finalUsage: input.finalUsage };
+    const prior = this.#current;
+    if (prior) {
+      if (snapshot.sequence < prior.sequence) return { status: "ignored_stale", ...this.summary() };
+      if (snapshot.sequence === prior.sequence) {
+        if (JSON.stringify(snapshot) !== JSON.stringify(prior)) throw new Error("Conflicting usage at the same sequence");
+        return { status: "duplicate_ignored", ...this.summary() };
+      }
+      if (prior.finalUsage) throw new Error("Finalized session cannot accrue another usage event");
+      if (prior.lifecycle === "ended" && snapshot.lifecycle !== "ended") throw new Error("Ended session cannot become active");
+      for (const field of Object.keys(counters)) {
+        if (snapshot[field] < prior[field]) throw new RangeError("Cumulative usage cannot decrease");
+      }
+    }
+    this.#cost(snapshot);
+    this.#current = snapshot;
+    return { status: "accepted", ...this.summary() };
+  }
+  summary() {
+    if (!this.#current) return { accruedCost: null, usageComplete: false, releaseReservation: false };
+    const x = this.#current;
+    const cost = this.#cost(x);
+    return { accruedCost: cost, usageComplete: x.lifecycle === "ended" && x.finalUsage,
+      releaseReservation: x.lifecycle === "ended" && x.finalUsage };
+  }
+  #cost(x) {
+    const cost = (x.audioOnlySeconds * this.rates.audioOnly + x.inputVideoSeconds * this.rates.inputVideo
+      + x.standbySeconds * this.rates.standby) / 60;
+    if (!Number.isFinite(cost)) throw new RangeError("Cost overflow");
+    return cost;
+  }
+}
+function kioskBudget(input) {
+  for (const field of ["activeMinutes", "standbyMinutes", "activeRate", "standbyRate",
+    "avatarMinutes", "avatarRate", "backendCost", "operationsCost", "humanCost", "fixed"]) {
+    lifecycleNumber(input[field], field);
+  }
+  if (input.avatarMinutes > input.activeMinutes + input.standbyMinutes) throw new RangeError("Example avatar minutes cannot exceed modeled connected minutes");
+  const total = input.activeMinutes * input.activeRate + input.standbyMinutes * input.standbyRate
+    + input.avatarMinutes * input.avatarRate + input.backendCost + input.operationsCost + input.humanCost + input.fixed;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const x = new SessionUsageLedger("demo-session", { audioOnly: 0.1, inputVideo: 0.14, standby: 0.02 });
+  const event = { sessionId: "demo-session", sequence: 1, audioOnlySeconds: 80, inputVideoSeconds: 20,
+    standbySeconds: 0, totalSeconds: 100, lifecycle: "active", finalUsage: false };
+  const first = x.accept(event);
+  if (id === "active") return { first, note: "Muted microphone/hidden avatar is not inferred as standby." };
+  if (id === "duplicate") return { first, second: x.accept(event) };
+  if (id === "unknown") return { first, second: x.accept({ ...event, sequence: 2, lifecycle: "unknown" }) };
+  if (id === "ended-pending") return { first, second: x.accept({ ...event, sequence: 2, lifecycle: "ended" }) };
+  if (id === "final") return { first, second: x.accept({ ...event, sequence: 2, lifecycle: "ended", finalUsage: true }) };
+  throw new Error("Unknown synthetic scenario");
+}
+function calculateCost(input) {
+  return kioskBudget({ activeMinutes: input.activeMinutes, standbyMinutes: input.standbyMinutes,
+    activeRate: 0.1, standbyRate: 0.02, avatarMinutes: input.avatarMinutes, avatarRate: 0.12,
+    backendCost: 150, operationsCost: 200, humanCost: 500, fixed: 300 });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

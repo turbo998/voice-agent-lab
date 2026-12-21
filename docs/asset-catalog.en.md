@@ -16,6 +16,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Language/capacity admission](./voice-language-capacity-admission-selection-faq.en.md) · [中文](./voice-language-capacity-admission-selection-faq.md) · [Workbench](../site/workflows/admission.html) · [Architecture](../site/workflows/admission-architecture.svg).
 
+[Avatar lifecycle/accounting](./retail-avatar-session-accounting-selection-faq.en.md) · [中文](./retail-avatar-session-accounting-selection-faq.md) · [Workbench](../site/workflows/lifecycle.html) · [Architecture](../site/workflows/lifecycle-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

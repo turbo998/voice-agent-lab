@@ -1,0 +1,13 @@
+Official Microsoft Azure architecture icons, V25.
+Source: https://learn.microsoft.com/en-us/azure/architecture/icons/
+Archive: https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V25.zip
+Retrieved: 2026-12-21
+Archive SHA256: f293d99252b3638557dd08cccbff9f2529083473d39b373fb2af29a7200351339
+
+Microsoft permits these icons in architecture diagrams, training materials and documentation.
+Microsoft reserves other rights. These assets are not relicensed under this repository's license.
+Use original artwork, retain aspect ratio, do not crop, rotate or distort.
+The icons identify actual Microsoft services, not generic application components.
+
+微软官方 Azure 架构图标 V25；仅用于架构、培训与文档等获准用途。
+原始图形保持不变，不裁剪、旋转或变形；其他权利由微软保留，不按本仓库许可证重新授权。

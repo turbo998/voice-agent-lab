@@ -16,6 +16,8 @@
 
 [语言与容量准入](./voice-language-capacity-admission-selection-faq.md) · [English](./voice-language-capacity-admission-selection-faq.en.md) · [工作台](../site/workflows/admission.html) · [架构](../site/workflows/admission-architecture.svg)。
 
+[数字人生命周期与结算](./retail-avatar-session-accounting-selection-faq.md) · [English](./retail-avatar-session-accounting-selection-faq.en.md) · [工作台](../site/workflows/lifecycle.html) · [架构](../site/workflows/lifecycle-architecture.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |

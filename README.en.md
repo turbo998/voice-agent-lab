@@ -2,6 +2,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Enterprise Workflow Lab / new-topic index](./site/workflows/index.html): bilingual FAQs, official-icon architectures and offline interactive state models.
+
 [Appointment conflict/lease/confirmation workbench](./site/workflows/appointment.html) · [English design FAQ](./docs/voice-appointment-slot-lease-selection-faq.en.md) · [中文](./docs/voice-appointment-slot-lease-selection-faq.md): new enterprise workflow design, not a model benchmark.
 
 [Visual-support evidence workbench](./site/workflows/visual.html) · [English design FAQ](./docs/visual-voice-support-evidence-selection-faq.en.md) · [中文](./docs/visual-voice-support-evidence-selection-faq.md): exact endpoints, source/consent/freshness; images cannot authorize business actions.
@@ -9,6 +11,8 @@
 [Cross-channel continuation workbench](./site/workflows/continuation.html) · [English FAQ](./docs/voice-cross-channel-continuation-selection-faq.en.md) · [中文](./docs/voice-cross-channel-continuation-selection-faq.md): separate media recovery, identity and in-flight business results.
 
 [Multilingual capacity admission](./site/workflows/admission.html) · [English FAQ](./docs/voice-language-capacity-admission-selection-faq.en.md) · [中文](./docs/voice-language-capacity-admission-selection-faq.md): separate connection rate, media, model and human budgets.
+
+[Avatar lifecycle/accounting](./site/workflows/lifecycle.html) · [English FAQ](./docs/retail-avatar-session-accounting-selection-faq.en.md) · [中文](./docs/retail-avatar-session-accounting-selection-faq.md): mute is not standby; cumulative usage is not charged twice.
 
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 

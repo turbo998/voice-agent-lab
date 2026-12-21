@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"门店数字人：静音、待机、关视频与结束不同","en":"Retail avatar: mute, standby, video-off and ended differ"},
+  "summary":{"zh":"用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。","en":"Reconcile provider lifecycle and cumulative usage, not hidden UI/local timers. Input video and avatar output are different meters."},
+  "model":"lifecycle.mjs","controller":"lifecycle-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.en.md",
+  "diagram":"lifecycle-architecture.svg","diagramAlt":"Azure Speech avatar, speech session, business backend and usage ledger have distinct lifecycle and billing evidence.",
+  "scenarios":[
+    {"id":"active","zh":"静音/隐藏界面但仍active","en":"Muted/hidden UI, still active"},
+    {"id":"duplicate","zh":"重复累计用量事件","en":"Duplicate cumulative usage"},
+    {"id":"unknown","zh":"关闭结果未知","en":"Unconfirmed close"},
+    {"id":"ended-pending","zh":"结束已知、最终用量待到","en":"Ended, final usage pending"},
+    {"id":"final","zh":"结束与最终用量均确认","en":"Confirmed end and final usage"}
+  ],
+  "limitations":{"zh":"合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。","en":"Synthetic cumulative seconds/rates, no real media. releaseReservation illustrates settlement conditions; adapt actual provider termination/billing semantics."},
+  "inputs":[
+    {"id":"activeMinutes","value":7000,"zh":"假设active语音分钟","en":"Assumed active voice minutes"},
+    {"id":"standbyMinutes","value":3000,"zh":"经提供商确认的standby分钟","en":"Provider-confirmed standby minutes"},
+    {"id":"avatarMinutes","value":4000,"zh":"另计Avatar连接/输出分钟（按合同）","en":"Separately billed avatar minutes under contract"}
+  ],
+  "costNote":{"zh":"假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。","en":"Assumed active $0.10/min, standby $0.02, avatar $0.12; backend $150, operations $200, people $500, fixed $300. Not a vendor quote or an implicitly supported combination."},
+  "headers":[{"zh":"候选","en":"Option"},{"zh":"实际边界","en":"Actual boundary"},{"zh":"必须验证","en":"Verify"}],
+  "rows":[
+    [{"zh":"Azure TTS Avatar","en":"Azure TTS Avatar"},{"zh":"文本驱动Avatar；close与speak完成不同","en":"Text-driven avatar; close differs from synthesis completion"},{"zh":"实际接入、会话时限、重连与独立费用","en":"Ingress, duration/reconnect and separate charges"}],
+    [{"zh":"GPT-Live / Gemini Duplex","en":"GPT-Live / Gemini Duplex"},{"zh":"摄像头输入视频不是数字人输出；standby按型号/API","en":"Camera input is not avatar output; standby is API/model-specific"},{"zh":"真实standby事件、最终usage与后端/思考费用","en":"Actual standby events, final usage and backend/thinking cost"}],
+    [{"zh":"LiveKit + Avatar插件","en":"LiveKit + avatar plugin"},{"zh":"独立Avatar participant接音频再发布音视频","en":"Separate avatar participant receives audio and publishes media"},{"zh":"避免双声道重复播放、验证插件语言与生命周期","en":"Avoid duplicate playback; verify SDK/plugin lifecycle"}]
+  ],
+  "notes":[
+    {"zh":"本地静音、页面隐藏和摄像头关闭不能作为供应商停费证明。","en":"Mute, hidden pages and stopped cameras do not prove provider billing stopped."},
+    {"zh":"累计用量按新快照替换，不把重复回调再次相加。","en":"Replace cumulative totals; do not sum duplicated callbacks again."},
+    {"zh":"真实首帧、延迟、自然度与实际账单均未测。","en":"Actual first-frame, latency, naturalness and invoices are unmeasured."}
+  ]
+}

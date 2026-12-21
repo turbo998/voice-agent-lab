@@ -1,0 +1,83 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>企业语音工作流实验室 / Enterprise Voice Workflow Lab</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}.kicker{color:var(--cp-accent);font-weight:700}
+.notice,article{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px}.notice{margin:24px 0;background:var(--cp-accent-soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}img{width:100%;height:auto;background:var(--cp-surface-soft);border-radius:10px}
+h2{font-size:23px;margin:12px 0 8px}p{margin:10px 0}.muted{color:var(--cp-text-muted)}a{color:var(--cp-link);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:16px}a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}footer{margin-top:32px}
+@media(max-width:740px){main{padding:16px}.grid{grid-template-columns:1fr}article{padding:18px}}
+</style></head><body><main><header><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span>
+<h1>企业语音工作流：先把业务做对<br>Voice workflows: correct business outcomes first</h1>
+<p>企业场景、端到端参考架构与平台选型。Business scenarios, reference architectures and platform choices.</p>
+<div class="notice"><strong>本地合成模型，不是云端或模型benchmark。Synthetic local models, not cloud/model benchmarks.</strong>
+<p>工作台不访问麦克风、摄像头、身份库或业务服务；真实效果、P50/P95和厂商账单未测。No real media, identity, business or provider calls; performance and invoices are unmeasured.</p></div></header>
+<div class="grid"><article><img src="appointment-architecture.svg" alt="Azure reference showing voice, guarded API, conditional ledger, post-commit notifications and observability." loading="lazy">
+<h2>预约语音Agent：先占位，再确认</h2><p><strong>Appointment voice agent: hold before confirmation</strong></p><p>体验抢位、改口、租期到期与幂等重试；比较语音平台不能替代预约系统的事务能力。</p><p class="muted">Exercise conflicts, corrections, expiry and retries. Speech-platform selection cannot replace scheduling transactions.</p>
+<div class="links"><a href="appointment.html">交互 / Interactive</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-appointment-slot-lease-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-appointment-slot-lease-selection-faq.en.md">English FAQ</a></div></article><article><img src="visual-architecture.svg" alt="Foundry Agent Service voice endpoint with image-capable model, scoped capture metadata, business RMA and minimal observability." loading="lazy">
+<h2>视觉语音客服：只用当前获准画面</h2><p><strong>Visual voice support: current authorized context only</strong></p><p>照片可以辅助解释，不证明客户身份、保修资格或业务授权。停止摄像头后，旧帧不能继续作为当前证据。</p><p class="muted">An image can support explanation, not identity, warranty or business authority. Old frames cannot remain current evidence after capture stops.</p>
+<div class="links"><a href="visual.html">交互 / Interactive</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/visual-voice-support-evidence-selection-faq.en.md">English FAQ</a></div></article><article><img src="continuation-architecture.svg" alt="Cross-channel media sessions use an authoritative business continuation registry with explicit owner epoch and original-operation reconciliation." loading="lazy">
+<h2>跨渠道服务恢复：接着处理，不重放旧动作</h2><p><strong>Cross-channel continuation: resume service, not old actions</strong></p><p>电话断开后从App继续，重建当前身份、业务状态与唯一控制者；媒体重连不等于业务恢复。</p><p class="muted">Continue from phone to app with current identity, business state and one owner. Media reconnection is not business recovery.</p>
+<div class="links"><a href="continuation.html">交互 / Interactive</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-cross-channel-continuation-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-cross-channel-continuation-selection-faq.en.md">English FAQ</a></div></article><article><img src="admission-architecture.svg" alt="Azure reference separates quota-aware admission, voice, business capacity, fallback and durable reservations." loading="lazy">
+<h2>多语种语音准入：别把100次新连接当100并发</h2><p><strong>Voice admission: connection rate is not concurrency</strong></p><p>语言路径、媒体槽位、模型TPM/并发、业务池、人工回退与成本分别核对。未知配额不能填零或猜可用。</p><p class="muted">Check language, media, model tokens/concurrency, business, human fallback and spend separately. Unknown quota is not zero or verified capacity.</p>
+<div class="links"><a href="admission.html">交互 / Interactive</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-language-capacity-admission-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-language-capacity-admission-selection-faq.en.md">English FAQ</a></div></article><article><img src="lifecycle-architecture.svg" alt="Azure Speech avatar, speech session, business backend and usage ledger have distinct lifecycle and billing evidence." loading="lazy">
+<h2>门店数字人：静音、待机、关视频与结束不同</h2><p><strong>Retail avatar: mute, standby, video-off and ended differ</strong></p><p>用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。</p><p class="muted">Reconcile provider lifecycle and cumulative usage, not hidden UI/local timers. Input video and avatar output are different meters.</p>
+<div class="links"><a href="lifecycle.html">交互 / Interactive</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-session-accounting-selection-faq.en.md">English FAQ</a></div></article></div>
+<footer><p class="muted">AI-assisted architecture research · 2026-12-21/22 · official vendor artwork retained unchanged</p>
+<div class="links"><a href="../enterprise-voice-selection.html">前期证据专题 / Earlier evidence guides</a><a href="azure-icons-NOTICE.txt">官方图标来源与使用条款 / Icon provenance</a></div></footer>
+</main></body></html>
