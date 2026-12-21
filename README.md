@@ -33,6 +33,8 @@
 
 [语音客服政策RAG](./site/workflows/policy.html) · [中文FAQ](./docs/voice-rag-policy-publication-selection-faq.md) · [English](./docs/voice-rag-policy-publication-selection-faq.en.md)：相关引用不等于权限，适用政策不一定是最新版。
 
+[语音收款隔离与核对](./site/workflows/payment.html) · [中文FAQ](./docs/voice-payment-isolation-reconciliation-selection-faq.md) · [English](./docs/voice-payment-isolation-reconciliation-selection-faq.en.md)：关录音不等于隔离，绑卡、预授权、capture与账单已付不能混为成功。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

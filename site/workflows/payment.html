@@ -1,0 +1,186 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>语音收款：关录音不等于隔离，绑卡成功不等于付款 / Voice payments: no recording is not isolation; a token is not payment</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="语音收款：关录音不等于隔离，绑卡成功不等于付款" data-en="Voice payments: no recording is not isolation; a token is not payment" >语音收款：关录音不等于隔离，绑卡成功不等于付款</h1><p data-zh="独立托管收款，或隔离全部语音消费者；以权威支付台账与当前账单核对结果，不听浏览器跳转或模型自述。" data-en="Use hosted collection or isolate every voice consumer. Reconcile the payment backend with the current invoice, not redirects or model assertions." >独立托管收款，或隔离全部语音消费者；以权威支付台账与当前账单核对结果，不听浏览器跳转或模型自述。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-payment-isolation-reconciliation-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-payment-isolation-reconciliation-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="支付捕获与当前账单已核对" data-en="Capture reconciled with current invoice">支付捕获与当前账单已核对</option><option value="isolation" data-zh="只关录音，模型仍能听到" data-en="Recording paused but model still receives input">只关录音，模型仍能听到</option><option value="tokenized" data-zh="仅保存支付方式，没有收款" data-en="Payment method saved, no charge">仅保存支付方式，没有收款</option><option value="unknown" data-zh="原支付尝试结果未知" data-en="Original payment attempt unknown">原支付尝试结果未知</option><option value="changed" data-zh="收款后账单版本发生变化" data-en="Invoice version changed after collection">收款后账单版本发生变化</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="只用合成账单与状态，不接收卡号或安全码，不执行支付、不证明PCI合规或最终银行结算。" data-en="Synthetic invoice/status only. No card/security-code input, no charge, no PCI attestation or proof of final bank settlement." class="muted">只用合成账单与状态，不接收卡号或安全码，不执行支付、不证明PCI合规或最终银行结算。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="语音/运行分钟" data-en="Voice/runtime minutes" >语音/运行分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="假设计费交易笔数" data-en="Assumed billed transactions" >假设计费交易笔数</span><input id="transactions" type="number" value="2000" min="0" step="1"></label><label><span data-zh="假设收款总额USD（不是成本）" data-en="Assumed gross payments USD (not itself cost)" >假设收款总额USD（不是成本）</span><input id="grossUsd" type="number" value="40000" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设语音$0.12/min，PSP按总额2%+$0.10/笔，固定$300，人工500min×$0.50；全部为合成假设，不是厂商报价。" data-en="Assumed voice $0.12/min, PSP 2% of volume plus $0.10/transaction, fixed $300 and human 500min×$0.50. Synthetic, not vendor pricing." class="muted">假设语音$0.12/min，PSP按总额2%+$0.10/笔，固定$300，人工500min×$0.50；全部为合成假设，不是厂商报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="payment-architecture.zh-CN.svg" data-image-zh="payment-architecture.zh-CN.svg" data-image-en="payment-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：语音收款：关录音不等于隔离，绑卡成功不等于付款" data-alt-en="Azure voice, hosted payment collection and business-ledger reconciliation remain separate boundaries."
+alt="官方Azure图标参考架构：语音收款：关录音不等于隔离，绑卡成功不等于付款"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="选择" data-en="Option" >选择</th><th data-zh="实际边界" data-en="Boundary" >实际边界</th><th data-zh="重点核对" data-en="Verify" >重点核对</th></tr></thead><tbody><tr><td data-zh="Azure语音+托管PSP" data-en="Azure voice + hosted PSP" >Azure语音+托管PSP</td><td data-zh="语音编排不接收支付凭证" data-en="Voice app does not collect payment credentials" >语音编排不接收支付凭证</td><td data-zh="当前账单、收款域、独立台账核对" data-en="Current invoice, hosted origin and backend reconciliation" >当前账单、收款域、独立台账核对</td></tr><tr><td data-zh="Twilio Pay" data-en="Twilio Pay" >Twilio Pay</td><td data-zh="专用采集与Pay Connector；tokenize不同于charge" data-en="Dedicated collection/connector; tokenize differs from charge" >专用采集与Pay Connector；tokenize不同于charge</td><td data-zh="地区/connector/语言、隔离、真实交易模式" data-en="Region/connector/language, isolation and actual mode" >地区/connector/语言、隔离、真实交易模式</td></tr><tr><td data-zh="开源或托管Agent" data-en="Open-source or managed agent" >开源或托管Agent</td><td data-zh="工具调用不自动变成合规收款通道" data-en="A tool call is not a compliant collection channel" >工具调用不自动变成合规收款通道</td><td data-zh="所有媒体/转写/监听/日志消费者；未知结果不能重扣" data-en="All media/transcript/monitor/log consumers; no blind retry" >所有媒体/转写/监听/日志消费者；未知结果不能重扣</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="关闭录音只影响一个消费者；不能假定模型、转写、分析或坐席监听同时停止。" data-en="Pausing one recorder does not stop models, transcription, analytics or agent monitoring." >关闭录音只影响一个消费者；不能假定模型、转写、分析或坐席监听同时停止。</li><li data-zh="支付方式token、预授权、capture、账单入账和最终银行结算是不同状态。" data-en="Payment token, authorization, capture, invoice reconciliation and final settlement differ." >支付方式token、预授权、capture、账单入账和最终银行结算是不同状态。</li><li data-zh="本地模型不含支付凭证；真实采集隔离、支付成功率和时延未测。" data-en="No payment credentials in this model; real isolation, payment success and timing are unmeasured." >本地模型不含支付凭证；真实采集隔离、支付成功率和时延未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function paymentText(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function paymentInt(value, field) {
+  if (!Number.isSafeInteger(value) || value < 0) throw new TypeError(`${field} must be a nonnegative safe integer`);
+}
+function planVoicePayment(input) {
+  if (!["collect", "report"].includes(input.phase)) throw new TypeError("Explicit collect/report phase required");
+  if (typeof input.businessSnapshotVerified !== "boolean") throw new TypeError("Explicit business verification required");
+  if (!input.businessSnapshotVerified) return { status: "verify_business_backend", maySayPaid: false };
+  const invoice = input.invoice;
+  for (const field of ["tenant", "id", "currency"]) paymentText(invoice[field], field);
+  for (const field of ["amountMinor", "version"]) paymentInt(invoice[field], field);
+  if (!/^[A-Z]{3}$/.test(invoice.currency) || invoice.amountMinor === 0) throw new TypeError("Positive invoice amount and explicit currency required");
+  if (!["open", "paid", "cancelled"].includes(invoice.paymentStatus)) throw new TypeError("Explicit invoice payment state required");
+  if (input.phase === "collect") {
+    paymentInt(input.confirmedVersion, "confirmedVersion");
+    if (typeof input.paymentRequested !== "boolean") throw new TypeError("Explicit current payment request required");
+    if (!["none", "pending", "unknown", "completed"].includes(input.attemptState)) throw new TypeError("Invalid payment attempt state");
+    if (input.attemptState !== "none") return { status: "reconcile_existing_attempt_no_new_charge", maySayPaid: false };
+    if (invoice.paymentStatus !== "open" || !input.paymentRequested) return { status: "do_not_start_collection", maySayPaid: false };
+    if (input.confirmedVersion !== invoice.version) return { status: "reconfirm_current_invoice", maySayPaid: false };
+    if (!["hosted_checkout", "isolated_voice"].includes(input.collectionPath)) throw new TypeError("Explicit payment collection path required");
+    if (input.collectionPath === "isolated_voice") {
+      for (const field of ["assistantDetached", "transcriptionDetached", "recordingDetached", "analyticsDetached", "monitoringDetached"]) {
+        if (typeof input[field] !== "boolean") throw new TypeError(`${field} must be explicitly confirmed`);
+        if (!input[field]) return { status: "do_not_collect_until_all_consumers_isolated", failedBoundary: field, maySayPaid: false };
+      }
+    }
+    return { status: "collection_plan_only_not_a_charge", path: input.collectionPath, maySayPaid: false };
+  }
+  if (typeof input.ledgerVerified !== "boolean") throw new TypeError("Explicit payment-backend verification required");
+  if (!input.ledgerVerified) return { status: "verify_backend_not_browser_redirect", maySayPaid: false };
+  paymentText(input.expectedAttemptId, "expectedAttemptId");
+  const ledger = input.ledger;
+  for (const field of ["tenant", "invoiceId", "currency", "attemptId"]) paymentText(ledger[field], field);
+  for (const field of ["amountMinor", "invoiceVersion"]) paymentInt(ledger[field], field);
+  if (!["pending", "unknown", "failed", "tokenized", "authorized", "captured"].includes(ledger.status)) throw new TypeError("Invalid authoritative ledger state");
+  if (ledger.tenant !== invoice.tenant || ledger.invoiceId !== invoice.id || ledger.currency !== invoice.currency
+    || ledger.invoiceVersion !== invoice.version || ledger.attemptId !== input.expectedAttemptId) {
+    return { status: "reconcile_scope_or_changed_invoice_no_new_charge", maySayPaid: false };
+  }
+  if (invoice.paymentStatus === "cancelled") return { status: "reconcile_cancelled_invoice_no_new_charge", maySayPaid: false };
+  if (ledger.status === "tokenized") return { status: "payment_method_saved_not_paid", maySayPaid: false };
+  if (ledger.amountMinor !== invoice.amountMinor) return { status: "reconcile_amount_no_new_charge", maySayPaid: false };
+  if (ledger.status === "authorized") return { status: "authorized_not_captured", maySayPaid: false };
+  if (ledger.status === "captured") return invoice.paymentStatus === "paid"
+    ? { status: "invoice_paid_not_final_bank_settlement", maySayPaid: true, finalBankSettlementProven: false }
+    : { status: "capture_received_await_invoice_reconciliation", maySayPaid: false };
+  return { status: "reconcile_payment_no_automatic_retry", ledgerState: ledger.status, maySayPaid: false };
+}
+function paymentBudget(input) {
+  for (const field of ["minutes", "voiceRuntimeRate", "transactions", "grossPaymentUsd", "processorPercent",
+    "processorFixed", "fixed", "humanMinutes", "humanRate"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  if (!Number.isSafeInteger(input.transactions) || input.processorPercent > 1) throw new TypeError("Integer transaction count and fractional processor percentage required");
+  const total = input.minutes * input.voiceRuntimeRate + input.transactions * input.processorFixed
+    + input.grossPaymentUsd * input.processorPercent + input.fixed + input.humanMinutes * input.humanRate;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const invoice = { tenant: "demo-tenant", id: "demo-invoice", currency: "USD", amountMinor: 2000, version: 2, paymentStatus: "paid" };
+  const input = { phase: "report", businessSnapshotVerified: true, invoice, ledgerVerified: true, expectedAttemptId: "demo-attempt",
+    ledger: { tenant: invoice.tenant, invoiceId: invoice.id, currency: invoice.currency, amountMinor: 2000,
+      invoiceVersion: 2, attemptId: "demo-attempt", status: "captured" } };
+  if (id === "isolation") Object.assign(input, { phase: "collect", invoice: { ...invoice, paymentStatus: "open" },
+    confirmedVersion: 2, paymentRequested: true, attemptState: "none", collectionPath: "isolated_voice",
+    assistantDetached: false, transcriptionDetached: true, recordingDetached: true, analyticsDetached: true, monitoringDetached: true });
+  else if (id === "tokenized") Object.assign(input.ledger, { status: "tokenized", amountMinor: 0 });
+  else if (id === "unknown") input.ledger.status = "unknown";
+  else if (id === "changed") input.invoice.version = 3;
+  else if (id !== "ready") throw new Error("Unknown synthetic scenario");
+  return { input, decision: planVoicePayment(input), actualCollectionOrCharge: false };
+}
+function calculateCost(input) {
+  return paymentBudget({ minutes: input.minutes, voiceRuntimeRate: 0.12, transactions: input.transactions,
+    grossPaymentUsd: input.grossUsd, processorPercent: 0.02, processorFixed: 0.1, fixed: 300, humanMinutes: 500, humanRate: 0.5 });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

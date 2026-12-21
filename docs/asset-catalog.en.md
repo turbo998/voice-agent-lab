@@ -26,6 +26,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Policy-grounded voice RAG](./voice-rag-policy-publication-selection-faq.en.md) · [中文](./voice-rag-policy-publication-selection-faq.md) · [Workbench](../site/workflows/policy.html) · [Architecture](../site/workflows/policy-architecture.svg).
 
+[Payment isolation and reconciliation](./voice-payment-isolation-reconciliation-selection-faq.en.md) · [中文](./voice-payment-isolation-reconciliation-selection-faq.md) · [Workbench](../site/workflows/payment.html) · [Architecture](../site/workflows/payment-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

@@ -1,0 +1,40 @@
+{
+  "title":"Voice payments: separate collection, payment evidence and invoice reconciliation",
+  "description":"Azure reference separates voice conversation, trusted invoice selection, hosted payment collection, provider-ledger verification and minimized operational evidence.",
+  "subtitle":"No raw payment credentials in the voice model; no payment-success claim from a browser redirect",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer channels","Voice plus hosted checkout","Do not speak card details"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Conversation and handoff","No payment credential input"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current invoice and request","No charge from model text"]},
+    {"x":1030,"y":455,"width":370,"height":160,"plane":"business","lines":["Hosted PSP boundary","Independent secure collection","Verified payment ledger"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app ledger","Invoice/attempt correlation","Unknown is not failed"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","State and reason codes","No raw payment credentials"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"request"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"invoice"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"handoff"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"reconcile"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"status only"}
+  ],
+  "zh":{
+    "title":"语音收款：采集、支付证据与账单核对必须分离",
+    "description":"Azure参考将语音会话、可信账单、托管支付采集、支付台账核对与最小化观测分为独立边界。",
+    "subtitle":"支付凭证不进入语音模型；浏览器跳转不能直接触发“支付成功”播报",
+    "nodeLines":[
+      ["客户多渠道接入","语音与独立托管收款","提示不要口述卡号"],
+      ["Azure Speech / Voice Live","会话解释与收款交接","不接收支付凭证"],
+      ["API Management + 应用","当前账单与客户请求","模型文本不触发扣款"],
+      ["托管PSP支付边界","独立且隔离的凭证采集","权威支付台账"],
+      ["Cosmos DB：应用台账","账单/尝试关联核对","结果未知不等于失败"],
+      ["Application Insights","业务状态与原因码","不记录原始支付凭证"]
+    ],
+    "edgeLabels":["请求","账单","交接","核对","状态"],
+    "notes":["关录音不等于模型、转写、分析与人工监听已隔离；所有消费者需实际验收。","tokenize、预授权、capture、账单入账与银行最终结算不能混为成功。","只演示合成元数据，不进行收款，不验证真实媒体隔离，也不证明PCI合规。"]
+  },
+  "notes":[
+    "Recorder pause does not detach every model, transcriber, analytics consumer or human monitor.",
+    "Tokenization, authorization, capture, invoice payment and final bank settlement are distinct.",
+    "Synthetic metadata only: no actual collection, media isolation or PCI compliance attestation."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"语音收款：关录音不等于隔离，绑卡成功不等于付款","en":"Voice payments: no recording is not isolation; a token is not payment"},
+  "summary":{"zh":"独立托管收款，或隔离全部语音消费者；以权威支付台账与当前账单核对结果，不听浏览器跳转或模型自述。","en":"Use hosted collection or isolate every voice consumer. Reconcile the payment backend with the current invoice, not redirects or model assertions."},
+  "model":"payment.mjs","controller":"payment-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-payment-isolation-reconciliation-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-payment-isolation-reconciliation-selection-faq.en.md",
+  "diagram":"payment-architecture.svg","diagramAlt":"Azure voice, hosted payment collection and business-ledger reconciliation remain separate boundaries.",
+  "scenarios":[
+    {"id":"ready","zh":"支付捕获与当前账单已核对","en":"Capture reconciled with current invoice"},
+    {"id":"isolation","zh":"只关录音，模型仍能听到","en":"Recording paused but model still receives input"},
+    {"id":"tokenized","zh":"仅保存支付方式，没有收款","en":"Payment method saved, no charge"},
+    {"id":"unknown","zh":"原支付尝试结果未知","en":"Original payment attempt unknown"},
+    {"id":"changed","zh":"收款后账单版本发生变化","en":"Invoice version changed after collection"}
+  ],
+  "limitations":{"zh":"只用合成账单与状态，不接收卡号或安全码，不执行支付、不证明PCI合规或最终银行结算。","en":"Synthetic invoice/status only. No card/security-code input, no charge, no PCI attestation or proof of final bank settlement."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"语音/运行分钟","en":"Voice/runtime minutes"},
+    {"id":"transactions","value":2000,"zh":"假设计费交易笔数","en":"Assumed billed transactions"},
+    {"id":"grossUsd","value":40000,"zh":"假设收款总额USD（不是成本）","en":"Assumed gross payments USD (not itself cost)"}
+  ],
+  "costNote":{"zh":"假设语音$0.12/min，PSP按总额2%+$0.10/笔，固定$300，人工500min×$0.50；全部为合成假设，不是厂商报价。","en":"Assumed voice $0.12/min, PSP 2% of volume plus $0.10/transaction, fixed $300 and human 500min×$0.50. Synthetic, not vendor pricing."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"实际边界","en":"Boundary"},{"zh":"重点核对","en":"Verify"}],
+  "rows":[
+    [{"zh":"Azure语音+托管PSP","en":"Azure voice + hosted PSP"},{"zh":"语音编排不接收支付凭证","en":"Voice app does not collect payment credentials"},{"zh":"当前账单、收款域、独立台账核对","en":"Current invoice, hosted origin and backend reconciliation"}],
+    [{"zh":"Twilio Pay","en":"Twilio Pay"},{"zh":"专用采集与Pay Connector；tokenize不同于charge","en":"Dedicated collection/connector; tokenize differs from charge"},{"zh":"地区/connector/语言、隔离、真实交易模式","en":"Region/connector/language, isolation and actual mode"}],
+    [{"zh":"开源或托管Agent","en":"Open-source or managed agent"},{"zh":"工具调用不自动变成合规收款通道","en":"A tool call is not a compliant collection channel"},{"zh":"所有媒体/转写/监听/日志消费者；未知结果不能重扣","en":"All media/transcript/monitor/log consumers; no blind retry"}]
+  ],
+  "notes":[
+    {"zh":"关闭录音只影响一个消费者；不能假定模型、转写、分析或坐席监听同时停止。","en":"Pausing one recorder does not stop models, transcription, analytics or agent monitoring."},
+    {"zh":"支付方式token、预授权、capture、账单入账和最终银行结算是不同状态。","en":"Payment token, authorization, capture, invoice reconciliation and final settlement differ."},
+    {"zh":"本地模型不含支付凭证；真实采集隔离、支付成功率和时延未测。","en":"No payment credentials in this model; real isolation, payment success and timing are unmeasured."}
+  ]
+}

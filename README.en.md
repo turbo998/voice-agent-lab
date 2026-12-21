@@ -22,6 +22,8 @@
 
 [Policy-grounded voice RAG](./site/workflows/policy.html) · [English FAQ](./docs/voice-rag-policy-publication-selection-faq.en.md) · [中文](./docs/voice-rag-policy-publication-selection-faq.md): citations are not permission, and applicable policy is not always latest.
 
+[Payment isolation and reconciliation](./site/workflows/payment.html) · [English FAQ](./docs/voice-payment-isolation-reconciliation-selection-faq.en.md) · [中文](./docs/voice-payment-isolation-reconciliation-selection-faq.md): recording pause is not isolation; tokens, authorization, capture and invoice payment differ.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

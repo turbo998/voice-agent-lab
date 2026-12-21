@@ -26,6 +26,8 @@
 
 [语音政策RAG](./voice-rag-policy-publication-selection-faq.md) · [English](./voice-rag-policy-publication-selection-faq.en.md) · [工作台](../site/workflows/policy.html) · [架构](../site/workflows/policy-architecture.zh-CN.svg)。
 
+[语音收款隔离与核对](./voice-payment-isolation-reconciliation-selection-faq.md) · [English](./voice-payment-isolation-reconciliation-selection-faq.en.md) · [工作台](../site/workflows/payment.html) · [架构](../site/workflows/payment-architecture.zh-CN.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |
