@@ -28,6 +28,8 @@
 
 [语音收款隔离与核对](./voice-payment-isolation-reconciliation-selection-faq.md) · [English](./voice-payment-isolation-reconciliation-selection-faq.en.md) · [工作台](../site/workflows/payment.html) · [架构](../site/workflows/payment-architecture.zh-CN.svg)。
 
+[平台生命周期与迁移](./voice-platform-lifecycle-cutover-selection-faq.md) · [English](./voice-platform-lifecycle-cutover-selection-faq.en.md) · [工作台](../site/workflows/migration.html) · [架构](../site/workflows/migration-architecture.zh-CN.svg)。当前ACS生命周期修正不改写历史封存结论。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |

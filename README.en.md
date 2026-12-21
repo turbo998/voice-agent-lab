@@ -24,6 +24,8 @@
 
 [Payment isolation and reconciliation](./site/workflows/payment.html) · [English FAQ](./docs/voice-payment-isolation-reconciliation-selection-faq.en.md) · [中文](./docs/voice-payment-isolation-reconciliation-selection-faq.md): recording pause is not isolation; tokens, authorization, capture and invoice payment differ.
 
+[Platform lifecycle and cutover](./site/workflows/migration.html) · [English FAQ](./docs/voice-platform-lifecycle-cutover-selection-faq.en.md) · [中文](./docs/voice-platform-lifecycle-cutover-selection-faq.md): **2026-12-22 selection finding**—ACS retirement, Teams eligibility and feature parity differ; historical diagrams do not prove current purchasing eligibility.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

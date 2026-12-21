@@ -18,6 +18,10 @@ const workflows = [
   { id: "callback", cost: "2,185.00", case: "revoked", check: x => assert.equal(x.decision.action, "cancel_plan") },
   { id: "policy", cost: "1,715.00", case: "conflict", check: x => assert.equal(x.decision.status, "conflicting_current_evidence_requires_review") },
   { id: "payment", cost: "2,750.00", case: "tokenized", check: x => assert.equal(x.decision.status, "payment_method_saved_not_paid") },
+  { id: "migration", cost: "3,780.00", case: "new-number", check: x => {
+    assert.equal(x.decision.status, "new_resource_not_eligible_for_retiring_offer");
+    assert.equal(x.cutover.routeNewTraffic, false);
+  } },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {

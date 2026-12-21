@@ -1,0 +1,40 @@
+{
+  "title":"Voice migration: route new work separately from draining legacy sessions",
+  "description":"Azure reference separates customer ingress, product/capability lifecycle review, Speech model lifecycle and a shared business-state ledger. It does not claim Teams integration feature parity.",
+  "subtitle":"Communications eligibility, model capability and business completion are independent architecture decisions",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer channels","New traffic to verified route","Existing calls drain in place"]},
+    {"x":535,"y":170,"width":370,"height":150,"lines":["Lifecycle/capability review","Exact Teams or CPaaS route","No implied feature parity"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Own model/API lifecycle","Not retired by ACS guide"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current business ownership","No transaction replay"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app ledger","Calls, jobs, pending writes","Archive/export evidence"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Separate old/new receipts","Close only after drain"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"new work"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"verified route"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"business"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"one owner"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"evidence"}
+  ],
+  "zh":{
+    "title":"语音平台迁移：新流量切换与旧会话排空分开验收",
+    "description":"Azure参考将客户接入、产品/功能生命周期、Speech模型与共享业务台账分开；不因Teams接入就假设功能对等。",
+    "subtitle":"通信接入资格、语音模型能力与业务完成状态是三个独立的架构决策",
+    "nodeLines":[
+      ["客户多渠道接入","新流量进入已验证目标","现有会话原地排空"],
+      ["生命周期/功能审查","具体Teams或CPaaS路径","不默认功能对等"],
+      ["Azure Speech / Voice Live","独立模型与API生命周期","不由ACS指南直接退役"],
+      ["API Management + 应用","当前业务唯一owner","换平台不重放交易"],
+      ["Cosmos DB：应用台账","旧会话、任务与未知写入","归档/导出核对"],
+      ["Application Insights","新旧平台分开记录收据","排空后才确认关闭"]
+    ],
+    "edgeLabels":["新请求","已验证路径","业务","唯一owner","证据"],
+    "notes":["退役产品不会因接Teams而保留；breaking-change产品必须逐项核对具体集成矩阵。","新路由成功不代表旧通话、回拨、未知业务写入和录音导出已完成。","本地模型不查询租户资格，不实际迁移；日期判断是保守规划，不模拟精确停服时刻。"]
+  },
+  "notes":[
+    "Teams integration does not preserve retiring products or establish every server-side media capability.",
+    "New-route success is not completion of old calls, callbacks, unknown writes or recording exports.",
+    "Local date-only planning is not tenant eligibility, migration execution or exact shutdown timing."
+  ]
+}

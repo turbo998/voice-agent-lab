@@ -23,6 +23,7 @@ h2{font-size:23px;margin:12px 0 8px}p{margin:10px 0}.muted{color:var(--cp-text-m
 </style></head><body><main><header><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span>
 <h1>企业语音工作流：先把业务做对<br>Voice workflows: correct business outcomes first</h1>
 <p>企业场景、端到端参考架构与平台选型。Business scenarios, reference architectures and platform choices.</p>
+${ids.includes("migration") ? '<div class="notice"><strong>选型更新 / Lifecycle finding · 2026-12-22</strong><p>ACS退役产品、Teams breaking-change配置与Foundry Speech独立生命周期不同；旧图不证明新客户可用或功能对等。Retiring ACS products, supported Teams configurations and the separate Foundry Speech lifecycle differ.</p><a href="migration.html">查看选型影响 / Review migration implications</a></div>' : ""}
 <div class="notice"><strong>本地合成模型，不是云端或模型benchmark。Synthetic local models, not cloud/model benchmarks.</strong>
 <p>工作台不访问麦克风、摄像头、身份库或业务服务；真实效果、P50/P95和厂商账单未测。No real media, identity, business or provider calls; performance and invoices are unmeasured.</p></div></header>
 <div class="grid">${specs.map((s, i) => `<article><img src="${esc(s.diagram.replace(/\.svg$/, ".zh-CN.svg"))}" alt="${esc(s.diagramAlt)}" loading="lazy">

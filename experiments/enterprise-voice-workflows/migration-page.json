@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"语音平台迁移：ACS退役、Teams支持与功能对等不是一回事","en":"Voice migration: ACS retirement, Teams eligibility and feature parity differ"},
+  "summary":{"zh":"先判产品生命周期，再判具体Teams能力/许可；新流量迁移后，旧通话、在途写入、回拨与录音仍需核对。","en":"Check product lifecycle, exact Teams capabilities and licensing, then drain old calls, writes, callbacks and recordings separately from routing new traffic."},
+  "model":"migration.mjs","controller":"migration-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-platform-lifecycle-cutover-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-platform-lifecycle-cutover-selection-faq.en.md",
+  "diagram":"migration-architecture.svg","diagramAlt":"Azure reference separates new customer ingress, lifecycle review, voice model services and shared business evidence while legacy sessions drain.",
+  "scenarios":[
+    {"id":"ready","zh":"已按具体矩阵审查Teams方案","en":"Exact Teams configuration reviewed"},
+    {"id":"new-number","zh":"新资源不能假定可购退役直供号码","en":"New resource assumes retiring direct numbers"},
+    {"id":"rooms","zh":"接入Teams也不能保住退役Rooms","en":"Teams does not preserve retiring Rooms"},
+    {"id":"capability","zh":"能入Teams会议不证明服务器媒体能力","en":"Meeting access does not prove server media parity"},
+    {"id":"drain","zh":"新流量就绪，旧会话仍需排空","en":"New traffic ready, legacy sessions still active"}
+  ],
+  "limitations":{"zh":"日期级保守规划，不模拟服务实际停服时刻，也不认证租户资格或执行迁移；Foundry Speech有独立生命周期。","en":"Conservative date-only planning, not runtime shutdown timing, tenant eligibility or execution. Foundry Speech has its own lifecycle."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"目标平台运行分钟","en":"Target-platform runtime minutes"},
+    {"id":"overlapMinutes","value":2000,"zh":"额外旧平台重叠分钟","en":"Additional legacy overlap minutes"},
+    {"id":"hours","value":20,"zh":"一次性迁移工程小时","en":"One-time migration engineering hours"}
+  ],
+  "costNote":{"zh":"假设新$0.12/min、旧$0.08/min、20许可×$15、工程$100/h、导出$120；首期$3,780，不是Azure/M365报价。","en":"Assumed new $0.12/min, old $0.08/min, 20 licenses×$15, engineering $100/h and export $120: first-period $3,780, not Azure/M365 pricing."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"适用边界","en":"Fit boundary"},{"zh":"必须验证","en":"Must verify"}],
+  "rows":[
+    [{"zh":"现有ACS过渡","en":"Existing ACS transition"},{"zh":"不是新客户长期默认架构","en":"Not a default long-term greenfield architecture"},{"zh":"产品类别、资源批次、扩展和迁移截止","en":"Product category, resource cohort, expansion and deadline"}],
+    [{"zh":"Teams Phone Extensibility","en":"Teams Phone Extensibility"},{"zh":"具体Call Automation矩阵、许可和PSTN配置","en":"Exact Call Automation matrix, licensing and PSTN configuration"},{"zh":"出向音频支持不证明双向原生语音","en":"Outbound audio does not prove bidirectional native voice"}],
+    [{"zh":"CPaaS+Azure语音/开源编排","en":"CPaaS + Azure voice/open-source orchestration"},{"zh":"通信接入与模型服务独立选择","en":"Select communications ingress separately from models"},{"zh":"号码/国家、合规、转人工、媒体、对账和运维","en":"Numbers/countries, compliance, handoff, media, reconciliation and operations"}]
+  ],
+  "notes":[
+    {"zh":"官方2026-12-09指南区分退役与breaking change；今天核验不代表今天新宣布。","en":"The official 2026-12-09 guide separates retirement and breaking changes; checked today does not mean announced today."},
+    {"zh":"Teams资格不是功能对等；调用AI服务也不让独立ACS自动获得长期支持。","en":"Teams eligibility is not feature parity; connecting AI does not extend standalone ACS support."},
+    {"zh":"保持业务唯一owner与原尝试台账，不能因换通话平台而重放交易。","en":"Retain one business owner and original-attempt ledger; platform migration must not replay transactions."}
+  ]
+}
