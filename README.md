@@ -29,6 +29,8 @@
 
 [会议同传语种扇出](./site/workflows/meeting.html) · [中文FAQ](./docs/meeting-language-fanout-floor-selection-faq.md) · [English](./docs/meeting-language-fanout-floor-selection-faq.en.md)：按目标生成、按听众分发，人工译员有明确优先权。
 
+[客户请求服务回拨](./site/workflows/callback.html) · [中文FAQ](./docs/requested-voice-callback-timezone-selection-faq.md) · [English](./docs/requested-voice-callback-timezone-selection-faq.en.md)：当前许可、时区窗口与未知呼叫创建结果分别核对，仍只计划不拨号。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

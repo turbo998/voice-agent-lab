@@ -22,6 +22,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Meeting language fan-out](./meeting-language-fanout-floor-selection-faq.en.md) · [中文](./meeting-language-fanout-floor-selection-faq.md) · [Workbench](../site/workflows/meeting.html) · [Architecture](../site/workflows/meeting-architecture.svg).
 
+[Requested service callbacks](./requested-voice-callback-timezone-selection-faq.en.md) · [中文](./requested-voice-callback-timezone-selection-faq.md) · [Workbench](../site/workflows/callback.html) · [Architecture](../site/workflows/callback-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

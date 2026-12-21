@@ -1,0 +1,40 @@
+{
+  "title":"Requested callbacks: verify current permission, local time and original attempt",
+  "description":"Azure reference for customer-requested service callbacks. A durable case and consent plan enter a bounded queue. Current policy/timezone/attempt state and budget are verified before actual platform dispatch. This lab never dials.",
+  "subtitle":"Scheduling, creation, connection, business completion and final billing are different evidence",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer service request","Explicit purpose and window","Revocation / case resolution"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: plan queue","Bounded requested callbacks","Queue delay rechecked"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current policy / local time","Atomic dispatch reservation"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Speech on supported carrier","Phone provider is separate"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: plan ledger","Case / consent / original ID","Unknown creates reconciled"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Queue/attempt/result states","No raw phone in general logs"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"plan only"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"recheck"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"supported ingress"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"receipts"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"reasons"}
+  ],
+  "zh":{
+    "title":"客户请求服务回拨：核对当前许可、当地时间与原尝试",
+    "description":"Azure参考将工单、联系许可和客户窗口保存为计划；有界队列出队后重新检查政策、时区、原尝试与预算；本工作台不拨号。",
+    "subtitle":"排队、创建、接通、业务办结与最终费用是不同证据",
+    "nodeLines":[
+      ["客户服务回拨请求","明确目的与可联系窗口","支持撤回与工单办结取消"],
+      ["Service Bus：计划队列","有上限的客户请求回拨","出队延迟后重新核对"],
+      ["API Management + 应用","当前政策与客户当地时间","原子预留拨号预算/容量"],
+      ["Azure Speech / Voice Live","受支持电话接入上的语音","电话提供商边界独立"],
+      ["Cosmos DB：计划台账","工单、许可与原操作ID","未知创建先核对不重放"],
+      ["Application Insights","排队、尝试、结果与计量","原始号码不进一般日志"]
+    ],
+    "edgeLabels":["仅计划","重新核对","已验证接入","实际回执","原因码"],
+    "notes":["客户请求不等于永久许可；执行前重查撤回、工单状态与当地窗口。","平台排队可能推迟执行；API接受不代表已接通，更不代表业务办结。","仅本地计划，不启用外呼、拨号器、付费能力或营销群呼。"]
+  },
+  "notes":[
+    "A request is not permanent permission; recheck revocation, case state and local windows at dispatch.",
+    "Provider queueing can delay execution. Accepted creation is not connected or business-complete.",
+    "Plan-only local model: no outbound enablement, dialer, paid provider call or marketing campaign."
+  ]
+}

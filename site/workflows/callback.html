@@ -1,0 +1,176 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>客户请求服务回拨：到执行时再核对 / Requested service callbacks: verify again at dispatch</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="客户请求服务回拨：到执行时再核对" data-en="Requested service callbacks: verify again at dispatch" >客户请求服务回拨：到执行时再核对</h1><p data-zh="客户请求不等于永久许可；撤回、工单办结、时区窗口与未知拨号结果都应阻止重复或不合时宜的回拨。" data-en="A request is not permanent permission. Revocation, resolved cases, local windows and uncertain creation must prevent duplicate or ill-timed callbacks." >客户请求不等于永久许可；撤回、工单办结、时区窗口与未知拨号结果都应阻止重复或不合时宜的回拨。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/requested-voice-callback-timezone-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/requested-voice-callback-timezone-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="客户窗口与策略均满足，仍未拨号" data-en="Window/policy ready, still not dialed">客户窗口与策略均满足，仍未拨号</option><option value="revoked" data-zh="执行前已撤回联系许可" data-en="Permission revoked before dispatch">执行前已撤回联系许可</option><option value="quiet" data-zh="客户本地时间不在窗口内" data-en="Outside customer's local window">客户本地时间不在窗口内</option><option value="unknown" data-zh="原创建结果未知，先对账" data-en="Unknown original call creation">原创建结果未知，先对账</option><option value="closed" data-zh="工单已办结，取消计划" data-en="Case resolved; cancel plan">工单已办结，取消计划</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="只读合成计划，不启动电话。许可/策略布尔值不是法律结论；生产需现有身份、法务政策、原子预留与实际供应商回执。" data-en="Read-only synthetic plan, no calls. Permission/policy flags are not legal determinations; production needs existing identity/legal policy, atomic reservation and provider receipts." class="muted">只读合成计划，不启动电话。许可/策略布尔值不是法律结论；生产需现有身份、法务政策、原子预留与实际供应商回执。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="基准入站AI分钟" data-en="Baseline inbound AI minutes" >基准入站AI分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="额外回拨AI/电话分钟" data-en="Additional callback AI/phone minutes" >额外回拨AI/电话分钟</span><input id="callbacks" type="number" value="1000" min="0" step="1"></label><label><span data-zh="未知状态规划预留 USD" data-en="Planning reserve for uncertain attempts USD" >未知状态规划预留 USD</span><input id="reserve" type="number" value="50" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="语音/运行$0.12/min，回拨电话另$0.015/min，人工$500、固定$300，均为假设；国家/运营商/DNC政策需独立核对。" data-en="Assumed voice/runtime $0.12/min, callback phone $0.015/min, people $500, fixed $300. Country/carrier/DNC policies require separate review." class="muted">语音/运行$0.12/min，回拨电话另$0.015/min，人工$500、固定$300，均为假设；国家/运营商/DNC政策需独立核对。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="callback-architecture.zh-CN.svg" data-image-zh="callback-architecture.zh-CN.svg" data-image-en="callback-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：客户请求服务回拨：到执行时再核对" data-alt-en="Azure reference separates consented callback plan, timezone/policy gate, dispatch reservations, actual call state and business case."
+alt="官方Azure图标参考架构：客户请求服务回拨：到执行时再核对"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="边界" data-en="Boundary" >边界</th><th data-zh="应由谁决定" data-en="Owner" >应由谁决定</th><th data-zh="不能推断" data-en="Do not infer" >不能推断</th></tr></thead><tbody><tr><td data-zh="客户请求与当前许可" data-en="Request/current permission" >客户请求与当前许可</td><td data-zh="权威工单与获批联系政策" data-en="Case and approved contact policy" >权威工单与获批联系政策</td><td data-zh="模型consent=true或旧录音自动授权" data-en="Model consent=true or old audio authorizes contact" >模型consent=true或旧录音自动授权</td></tr><tr><td data-zh="CPS、并发与排队" data-en="CPS/concurrency/queue" >CPS、并发与排队</td><td data-zh="实际电话平台与应用准入" data-en="Provider and application admission" >实际电话平台与应用准入</td><td data-zh="连接已排队就一定在客户窗口内执行" data-en="Queued call necessarily starts within the requested window" >连接已排队就一定在客户窗口内执行</td></tr><tr><td data-zh="未知创建与重试" data-en="Unknown creation/retry" >未知创建与重试</td><td data-zh="原operation、供应商状态与幂等契约" data-en="Original operation/provider status/idempotency" >原operation、供应商状态与幂等契约</td><td data-zh="超时等于没打出，或幂等键永久有效" data-en="Timeout means unexecuted or keys are permanent" >超时等于没打出，或幂等键永久有效</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="只处理客户请求的服务回拨，不提供营销群呼或绕过拒接/DNC的流程。" data-en="Customer-requested service callbacks only, not marketing campaigns or DNC evasion." >只处理客户请求的服务回拨，不提供营销群呼或绕过拒接/DNC的流程。</li><li data-zh="使用IANA时区与明确UTC边界；夏令时不按固定偏移猜时间。" data-en="Use IANA zones and explicit UTC bounds; do not assume fixed DST offsets." >使用IANA时区与明确UTC边界；夏令时不按固定偏移猜时间。</li><li data-zh="现有trial外呼禁用/仅计划状态不变；真实接通率与语音效果未测。" data-en="Existing trial outbound-disabled/plan-only behavior remains; actual answer/voice outcomes unmeasured." >现有trial外呼禁用/仅计划状态不变；真实接通率与语音效果未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function callbackTime(value, field) {
+  if (!Number.isSafeInteger(value) || value < 0 || value > 8.64e15) throw new TypeError(`${field} must be a valid nonnegative epoch millisecond`);
+}
+function planServiceCallback(input) {
+  for (const field of ["nowMs", "notBeforeMs", "notAfterMs", "currentVersion", "requestedVersion"]) callbackTime(input[field], field);
+  if (input.notAfterMs <= input.notBeforeMs) throw new RangeError("A positive UTC request window is required");
+  if (!["none", "pending", "unknown", "completed"].includes(input.attemptState)) throw new TypeError("Invalid attempt state");
+  for (const field of ["customerRequested", "contactPermissionCurrent", "policyCheckCurrent", "caseOpen", "capacityAvailable"]) {
+    if (typeof input[field] !== "boolean") throw new TypeError(`${field} must be explicit`);
+  }
+  if (typeof input.timezone !== "string" || !input.timezone) throw new TypeError("IANA time zone required");
+  if (!Array.isArray(input.days) || !input.days.length || input.days.some(x => !Number.isInteger(x) || x < 0 || x > 6)) {
+    throw new TypeError("Explicit business weekdays 0..6 required");
+  }
+  for (const field of ["startMinute", "endMinute"]) {
+    if (!Number.isInteger(input[field]) || input[field] < 0 || input[field] > 1440) throw new TypeError("Invalid local business minute");
+  }
+  if (input.startMinute >= input.endMinute) throw new RangeError("Split overnight business hours into explicit windows");
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: input.timezone, hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", weekday: "short", hour: "2-digit", minute: "2-digit" })
+    .formatToParts(new Date(input.nowMs));
+  const values = Object.fromEntries(parts.map(x => [x.type, x.value]));
+  const localDate = `${values.year}-${values.month}-${values.day}`;
+  if (!Array.isArray(input.excludedLocalDates) || input.excludedLocalDates.some(x => !/^\d{4}-\d{2}-\d{2}$/.test(x))) {
+    throw new TypeError("Explicit excluded local dates required");
+  }
+  const minute = Number(values.hour) * 60 + Number(values.minute);
+  const weekday = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(values.weekday);
+  const local = { date: localDate, minute, weekday, timezone: input.timezone };
+  if (!input.customerRequested || !input.contactPermissionCurrent || !input.caseOpen) {
+    return { action: ["pending", "unknown"].includes(input.attemptState)
+      ? "cancel_new_dispatch_and_reconcile_existing" : "cancel_plan", local };
+  }
+  if (!input.policyCheckCurrent) return { action: "await_current_policy_review", local };
+  if (input.currentVersion !== input.requestedVersion) return { action: "discard_superseded_request", local };
+  if (input.attemptState !== "none") return { action: input.attemptState === "completed" ? "report_existing_attempt" : "reconcile_original_attempt", local };
+  if (input.nowMs >= input.notAfterMs) return { action: "request_new_customer_window", local };
+  if (input.nowMs < input.notBeforeMs || !input.days.includes(weekday) || minute < input.startMinute
+    || minute >= input.endMinute || input.excludedLocalDates.includes(localDate)) return { action: "wait_for_approved_window", local };
+  if (!input.capacityAvailable) return { action: "queue_without_dialing", local };
+  return { action: "ready_for_guarded_dispatch_not_dialed", local };
+}
+function callbackBudget(input) {
+  for (const field of ["inboundMinutes", "callbackMinutes", "voiceRuntimeRate", "callbackPhoneRate",
+    "humanMinutes", "humanRate", "fixed", "uncertainReserve"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = (input.inboundMinutes + input.callbackMinutes) * input.voiceRuntimeRate
+    + input.callbackMinutes * input.callbackPhoneRate + input.humanMinutes * input.humanRate + input.fixed + input.uncertainReserve;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const input = { nowMs: Date.parse("2026-12-22T15:00:00Z"), notBeforeMs: Date.parse("2026-12-21T00:00:00Z"),
+    notAfterMs: Date.parse("2026-12-23T00:00:00Z"), currentVersion: 1, requestedVersion: 1, attemptState: "none",
+    customerRequested: true, contactPermissionCurrent: true, policyCheckCurrent: true, caseOpen: true,
+    capacityAvailable: true, timezone: "America/New_York", days: [1,2,3,4,5],
+    startMinute: 540, endMinute: 1020, excludedLocalDates: [] };
+  if (id === "revoked") input.contactPermissionCurrent = false;
+  else if (id === "quiet") input.nowMs = Date.parse("2026-12-22T02:00:00Z");
+  else if (id === "unknown") input.attemptState = "unknown";
+  else if (id === "closed") input.caseOpen = false;
+  else if (id !== "ready") throw new Error("Unknown synthetic scenario");
+  return { input, decision: planServiceCallback(input), actualDialing: false };
+}
+function calculateCost(input) {
+  return callbackBudget({ inboundMinutes: input.minutes, callbackMinutes: input.callbacks,
+    voiceRuntimeRate: 0.12, callbackPhoneRate: 0.015, humanMinutes: 1000, humanRate: 0.5,
+    fixed: 300, uncertainReserve: input.reserve });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

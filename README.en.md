@@ -18,6 +18,8 @@
 
 [Meeting language fan-out](./site/workflows/meeting.html) · [English FAQ](./docs/meeting-language-fanout-floor-selection-faq.en.md) · [中文](./docs/meeting-language-fanout-floor-selection-faq.md): generate by target, deliver by listener and prioritize human interpreters.
 
+[Requested service callbacks](./site/workflows/callback.html) · [English FAQ](./docs/requested-voice-callback-timezone-selection-faq.en.md) · [中文](./docs/requested-voice-callback-timezone-selection-faq.md): current permission, time zones and unknown call creation; plan-only, no dialing.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.
