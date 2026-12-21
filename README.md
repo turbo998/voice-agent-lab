@@ -25,6 +25,8 @@
 
 [数字人生命周期与结算](./site/workflows/lifecycle.html) · [中文FAQ](./docs/retail-avatar-session-accounting-selection-faq.md) · [English](./docs/retail-avatar-session-accounting-selection-faq.en.md)：静音不等于standby，重复累计usage不重复收费。
 
+[企业语言陪练反馈](./site/workflows/coaching.html) · [中文FAQ](./docs/enterprise-language-coaching-feedback-selection-faq.md) · [English](./docs/enterprise-language-coaching-feedback-selection-faq.en.md)：一般建议、专用测评与反馈时机分开。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

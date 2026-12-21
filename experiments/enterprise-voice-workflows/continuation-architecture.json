@@ -7,7 +7,7 @@
     {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","New/resumed speech context","Not business-state authority"]},
     {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current subject and scope","Claim owner epoch atomically"]},
     {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: case ledger","Original operation / receipt","Pending != not executed"]},
-    {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: handoff events","Notify old owner to yield","Epoch check remains final"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: handoff","Notify old owner to yield","Epoch check remains final"]},
     {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Reclaim/conflict/unknown","No credentials in deep links"]}
   ],
   "edges":[
@@ -17,6 +17,21 @@
     {"path":"M1030 535 H910","x":925,"y":514,"label":"handoff"},
     {"path":"M535 535 H415","x":430,"y":514,"label":"events"}
   ],
+  "zh":{
+    "title":"跨渠道续办：同一业务对象，当前身份，唯一控制者",
+    "description":"电话与App媒体会话和业务状态分离；经认证的App核对原操作，再领取新owner epoch，结果未知不重放。",
+    "subtitle":"保留客户意图与已核验事实，不继承过期身份或重复在途写入",
+    "nodeLines":[
+      ["电话 / 浏览器 / App","媒体会话各自管理","新渠道核对当前账户"],
+      ["Azure Speech / Voice Live","重建或恢复语音上下文","不是业务状态权威"],
+      ["API Management + 应用","当前主体与业务范围","原子领取owner epoch"],
+      ["Cosmos DB：工单台账","原operation与持久回执","pending不代表未执行"],
+      ["Service Bus：接管事件","通知旧owner让出输出","最终仍检查当前版本"],
+      ["Application Insights","接管、冲突与未知结果","深链接不携带长期凭据"]
+    ],
+    "edgeLabels":["媒体","业务","当前控制者版本","接管通知","原因码"],
+    "notes":["先恢复媒体、刷新身份、核对原业务，再请求当前客户确认。","持恢复引用不等于获授权；旧owner版本不能开始新的业务写入。","仅本地状态模型，不调用身份库、电话平台或分布式数据库。"]
+  },
   "notes":[
     "Reconnect the media, refresh identity, reconcile original work, then request current confirmation.",
     "Possession of a continuation reference is not permission. Old owner epochs cannot start new writes.",

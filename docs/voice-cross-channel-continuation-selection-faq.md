@@ -32,7 +32,7 @@
 
 ## 🧭 ③ 决策、参考架构与续办时序
 
-![官方Azure图标的跨渠道业务恢复参考](../site/workflows/continuation-architecture.svg)
+![官方Azure图标的跨渠道业务恢复参考](../site/workflows/continuation-architecture.zh-CN.svg)
 
 APIM处理接口治理，应用/权威系统实现owner条件更新与operation对账。Cosmos DB台账是Azure选项，不能自动把外部CRM纳入事务；Service Bus通知旧owner让出，条件版本检查仍是最终门控。[图标来源](../assets/vendor/azure-v25/NOTICE.txt)。
 

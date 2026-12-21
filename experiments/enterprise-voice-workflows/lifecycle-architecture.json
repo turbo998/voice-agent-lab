@@ -17,6 +17,21 @@
     {"path":"M1030 535 H910","x":925,"y":514,"label":"terminal"},
     {"path":"M535 535 H415","x":430,"y":514,"label":"events"}
   ],
+  "zh":{
+    "title":"门店数字人：语音、Avatar输出与业务任务分开结算",
+    "description":"Azure参考区分文本驱动Avatar、业务后端与累计用量台账；静音、隐藏页面、播报完成和实际终止不同。",
+    "subtitle":"页面静音、隐藏、说完一句，都不证明供应商资源已停止计费",
+    "nodeLines":[
+      ["客户门店屏 / 浏览器","明确开始、停止与文本降级","不默认always-on摄像头"],
+      ["Azure Speech TTS Avatar","文本驱动数字人输出","关闭实际服务连接"],
+      ["受控业务应用 / API","商品与业务状态权威","后端任务有独立生命周期"],
+      ["Cosmos DB：用量台账","累计分桶 + 终止状态","未知结束保持待对账"],
+      ["Service Bus：关闭事件","安全重试对账查询","重复累计值不重复计费"],
+      ["Application Insights","实际active/standby/end","首帧、终止与结算时延"]
+    ],
+    "edgeLabels":["音视频输出","业务事实","用量与业务","终止回执","时间线"],
+    "notes":["模型的视频输入不是数字人视频输出；须验证真实产品组合与接口。","不按静默猜standby；实际结束与最终usage需独立核对。","仅合成累计用量，不访问真实媒体、供应商会话或客户账单。"]
+  },
   "notes":[
     "Video input to a voice model is not a talking-avatar output service; verify the actual integration.",
     "Do not infer standby from silence. Reconcile confirmed end and final provider usage.",

@@ -14,6 +14,8 @@
 
 [Avatar lifecycle/accounting](./site/workflows/lifecycle.html) · [English FAQ](./docs/retail-avatar-session-accounting-selection-faq.en.md) · [中文](./docs/retail-avatar-session-accounting-selection-faq.md): mute is not standby; cumulative usage is not charged twice.
 
+[Enterprise language feedback](./site/workflows/coaching.html) · [English FAQ](./docs/enterprise-language-coaching-feedback-selection-faq.en.md) · [中文](./docs/enterprise-language-coaching-feedback-selection-faq.md): separate general tips, dedicated assessment and delivery timing.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

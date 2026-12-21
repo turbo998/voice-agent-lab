@@ -32,7 +32,7 @@
 
 ## 🧭 ③ 多维准入决策与参考架构
 
-![官方Azure图标的语音准入参考](../site/workflows/admission-architecture.svg)
+![官方Azure图标的语音准入参考](../site/workflows/admission-architecture.zh-CN.svg)
 
 APIM不自行实现业务预算事务；应用准入控制器负责核对快照与原子预留，Cosmos DB是可选持久化，业务队列与人工队列分开。[官方图标许可](../assets/vendor/azure-v25/NOTICE.txt)。
 

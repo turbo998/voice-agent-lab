@@ -5,7 +5,7 @@
   "nodes":[
     {"x":40,"y":170,"width":370,"height":150,"lines":["Customer browser / App","Explicit camera/upload intent","Stop and text/human fallback"]},
     {"x":535,"y":170,"width":370,"height":150,"icon":"038470523-icon-service-Foundry-Agent-Service.svg","lines":["Foundry Agent Service","Voice endpoint + image turn","Not the Voice Live endpoint"]},
-    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Image-capable deployment","Verify exact model support","No image-as-instruction trust"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"03438-icon-service-Azure-OpenAI.svg","lines":["Image-capable model","Verify exact model support","No image-as-instruction trust"]},
     {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["Guarded RMA app / API","Account and warranty facts","Current confirmation required"]},
     {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app records","Scoped evidence references","No raw image in general logs"]},
     {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Counts, age and reason codes","No Base64 image data URLs"]}
@@ -17,6 +17,21 @@
     {"path":"M1030 535 H910","x":925,"y":514,"label":"receipt"},
     {"path":"M535 535 H415","x":430,"y":514,"label":"metadata"}
   ],
+  "zh":{
+    "title":"视觉语音客服：画面是获准上下文，不是身份或业务权限",
+    "description":"Azure参考使用Foundry Agent Service voice endpoint，而非独立Voice Live。当前授权与帧范围控制图片发送；RMA仍由权威账号、订单与政策决定。",
+    "subtitle":"本工作台不采集照片或调用模型；只演示最小化元数据生命周期",
+    "nodeLines":[
+      ["客户浏览器 / App","主动开启摄像头或上传","随时停止，文本/人工降级"],
+      ["Foundry Agent Service","Voice endpoint图像turn","不是独立Voice Live端点"],
+      ["支持图片的模型部署","核对实际型号与能力","图像内容不是系统指令"],
+      ["受控RMA应用 / API","账号、订单与保修事实","当前确认仍不可省略"],
+      ["Cosmos DB：业务记录","按范围保存证据引用","原图不进一般运行日志"],
+      ["Application Insights","计数、帧龄与原因码","不记录Base64 data URL"]
+    ],
+    "edgeLabels":["获准内容","图片","仅建议工具调用","业务回执","元数据"],
+    "notes":["核对租户、会话、镜头来源、目的、轮次、同意与时效。","停止采集只阻止新帧，不会追溯删除供应商已有历史。","视觉解释不能批准退款/保修，也不用于自动指导危险设备操作。"]
+  },
   "notes":[
     "Check tenant, session, camera source, purpose, turn, consent and freshness before using a frame.",
     "Stopping capture prevents new frames; it does not erase provider-retained history.",

@@ -32,7 +32,7 @@
 
 ## 🧭 ③ 决策树、架构与画面生命周期
 
-![使用官方Foundry图标的视觉客服参考架构](../site/workflows/visual-architecture.svg)
+![使用官方Foundry图标的视觉客服参考架构](../site/workflows/visual-architecture.zh-CN.svg)
 
 该图是Azure参考落地选项，Foundry Agent Service、图像模型部署与业务RMA是不同边界。原始微软图标未改动，参阅[来源与许可](../assets/vendor/azure-v25/NOTICE.txt)。本仓库现有`@azure/ai-projects`版本不因此自动具备指南所需的新voice/image SDK接口；本轮不升级生产依赖，只运行无SDK的元数据PoC。
 

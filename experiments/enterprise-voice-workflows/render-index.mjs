@@ -25,11 +25,11 @@ h2{font-size:23px;margin:12px 0 8px}p{margin:10px 0}.muted{color:var(--cp-text-m
 <p>企业场景、端到端参考架构与平台选型。Business scenarios, reference architectures and platform choices.</p>
 <div class="notice"><strong>本地合成模型，不是云端或模型benchmark。Synthetic local models, not cloud/model benchmarks.</strong>
 <p>工作台不访问麦克风、摄像头、身份库或业务服务；真实效果、P50/P95和厂商账单未测。No real media, identity, business or provider calls; performance and invoices are unmeasured.</p></div></header>
-<div class="grid">${specs.map((s, i) => `<article><img src="${esc(s.diagram)}" alt="${esc(s.diagramAlt)}" loading="lazy">
+<div class="grid">${specs.map((s, i) => `<article><img src="${esc(s.diagram.replace(/\.svg$/, ".zh-CN.svg"))}" alt="${esc(s.diagramAlt)}" loading="lazy">
 <h2>${esc(s.title.zh)}</h2><p><strong>${esc(s.title.en)}</strong></p><p>${esc(s.summary.zh)}</p><p class="muted">${esc(s.summary.en)}</p>
-<div class="links"><a href="${ids[i]}.html">交互 / Interactive</a><a href="${esc(s.docZh)}">中文 FAQ</a><a href="${esc(s.docEn)}">English FAQ</a></div></article>`).join("")}</div>
+<div class="links"><a href="${ids[i]}.html">交互 / Interactive</a><a href="${esc(s.docZh)}">中文 FAQ</a><a href="${esc(s.docEn)}">English FAQ</a><a href="${esc(s.diagram)}">English diagram</a></div></article>`).join("")}</div>
 <footer><p class="muted">AI-assisted architecture research · 2026-12-21/22 · official vendor artwork retained unchanged</p>
-<div class="links"><a href="../enterprise-voice-selection.html">前期证据专题 / Earlier evidence guides</a><a href="azure-icons-NOTICE.txt">官方图标来源与使用条款 / Icon provenance</a></div></footer>
+<div class="links"><a href="../enterprise-voice-selection.html">前期证据专题 / Earlier evidence guides</a><a href="azure-icons-NOTICE.txt">官方图标来源与使用条款 / Icon provenance</a>${ids.includes("coaching") ? '<a href="source-checks.json">公共来源核验元数据 / Source-check metadata (not model measurements)</a>' : ""}</div></footer>
 </main></body></html>`;
 await writeFile(resolve("site", "workflows", "index.html"), html);
 await writeFile(resolve("site", "workflows", "azure-icons-NOTICE.txt"), await readFile(resolve("assets", "vendor", "azure-v25", "NOTICE.txt")));

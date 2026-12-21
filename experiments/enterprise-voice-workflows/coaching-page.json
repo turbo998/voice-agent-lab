@@ -1,0 +1,35 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"企业语言陪练：对话自然，反馈不打断","en":"Enterprise language practice: natural dialogue, noninterrupting feedback"},
+  "summary":{"zh":"区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。","en":"Separate conversational tips, dedicated pronunciation assessment and verified locale features. General LLM feedback is not phoneme measurement or employee ranking."},
+  "model":"coaching.mjs","controller":"coaching-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-language-coaching-feedback-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-language-coaching-feedback-selection-faq.en.md",
+  "diagram":"coaching-architecture.svg","diagramAlt":"Azure reference separates live speech practice, approved transcript evidence, optional dedicated pronunciation assessment, feedback scheduling and human review.",
+  "scenarios":[
+    {"id":"ready","zh":"语种与参考文本齐备，回合后反馈","en":"Verified locale/reference; feedback after turn"},
+    {"id":"speaking","zh":"学员仍在说，不插话点评","en":"Learner still speaking; do not interrupt"},
+    {"id":"locale","zh":"该语种功能未核验，留未测","en":"Locale feature unverified; no score"},
+    {"id":"reference","zh":"朗读模式缺参考文本","en":"Scripted mode without reference"},
+    {"id":"obsolete","zh":"更正后旧轮次结果丢弃","en":"Discard feedback after correction"},
+    {"id":"conversation","zh":"通用对话建议，不做音素打分","en":"General coaching, not phoneme scoring"}
+  ],
+  "limitations":{"zh":"只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。","en":"Synthetic routing/timing only, no recordings or assessment scores. A true feature flag is a demo input, not evidence of customer deployment availability."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"成人企业练习分钟","en":"Adult enterprise practice minutes"},
+    {"id":"assessedMinutes","value":2000,"zh":"其中专用发音评估分钟","en":"Subset sent to pronunciation assessment"},
+    {"id":"requests","value":5000,"zh":"额外异步反馈请求数","en":"Additional async feedback requests"}
+  ],
+  "costNote":{"zh":"语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。","en":"Voice $0.08/min, runtime $0.02, assessment $0.015, feedback $0.004/request, 500 review min × $1, $300 fixed—all hypothetical, not Azure quotes."},
+  "headers":[{"zh":"路线","en":"Route"},{"zh":"适用","en":"Fit"},{"zh":"不能据此声称","en":"Not established"}],
+  "rows":[
+    [{"zh":"原生实时语音陪练","en":"Native realtime practice"},{"zh":"自然轮流说话、角色与语言交流","en":"Natural dialogue, roles and interaction"},{"zh":"音素准确度、员工能力、学习效果","en":"Phoneme accuracy, employee ability or learning gains"}],
+    [{"zh":"Azure专用发音测评","en":"Dedicated Azure pronunciation assessment"},{"zh":"按具体语种/模式核验发音、流利度等功能","en":"Locale/mode-specific speech assessment"},{"zh":"所有语种/特征、招聘或绩效判断","en":"All languages/features or hiring/performance judgments"}],
+    [{"zh":"级联/混合+异步教练","en":"Cascade/hybrid plus async coach"},{"zh":"稳定证据、可编辑反馈、人工复核","en":"Stable evidence and reviewable feedback"},{"zh":"缺证据可填零或听懂就会准确评分","en":"Zero-imputed missing evidence or automatic correct scoring"}]
+  ],
+  "notes":[
+    {"zh":"只用于成人培训，不自动做招聘、绩效处分、人格或健康推断。","en":"Adult training only; no automated hiring, discipline, personality or health inferences."},
+    {"zh":"官方来源元数据观察持续到05:15；仅文档溯源，不是模型/云性能。","en":"Official-source metadata observation runs until 05:15; document provenance only, not model/cloud performance."},
+    {"zh":"实际发音分数、自然度、P50/P95和学习提升未测。","en":"Actual pronunciation scores, naturalness, P50/P95 and learning outcomes are unmeasured."}
+  ]
+}

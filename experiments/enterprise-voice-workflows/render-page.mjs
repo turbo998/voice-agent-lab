@@ -3,6 +3,8 @@ import { dirname, resolve } from "node:path";
 const [specPath, outputPath] = process.argv.slice(2);
 if (!specPath || !outputPath) throw new Error("Usage: node render-page.mjs <page.json> <output.html>");
 const spec = JSON.parse(await readFile(specPath, "utf8"));
+if (!spec.diagram.endsWith(".svg")) throw new Error("SVG architecture required");
+const diagramZh = spec.diagram.replace(/\.svg$/, ".zh-CN.svg");
 const esc = v => String(v).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const sourcePath = name => {
   if (!/^[a-z0-9-]+\.mjs$/.test(name)) throw new Error("Invalid local module");
@@ -49,7 +51,9 @@ ${spec.scenarios.map(x=>`<option value="${esc(x.id)}" data-zh="${esc(x.zh)}" dat
 ${spec.inputs.map(x=>`<label>${i18n("span",x)}<input id="${esc(x.id)}" type="number" value="${esc(x.value)}" min="0" step="${esc(x.step??1)}"></label>`).join("")}
 <output id="budget" aria-live="polite"></output>${i18n("p",spec.costNote,'class="muted"')}</section></div>
 <section class="panel">${i18n("h2",{zh:"端到端参考架构",en:"End-to-end reference architecture"})}
-<img src="${esc(spec.diagram)}" alt="${esc(spec.diagramAlt)}">${i18n("p",{zh:"图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。",en:"Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons."},'class="muted"')}</section>
+<img src="${esc(diagramZh)}" data-image-zh="${esc(diagramZh)}" data-image-en="${esc(spec.diagram)}"
+data-alt-zh="${esc("官方Azure图标参考架构：" + spec.title.zh)}" data-alt-en="${esc(spec.diagramAlt)}"
+alt="${esc("官方Azure图标参考架构：" + spec.title.zh)}">${i18n("p",{zh:"图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。",en:"Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons."},'class="muted"')}</section>
 <section class="panel">${i18n("h2",{zh:"选型先看责任边界",en:"Select by ownership boundaries"})}
 <div class="tablewrap"><table><thead><tr>${spec.headers.map(x=>i18n("th",x)).join("")}</tr></thead><tbody>${spec.rows.map(row=>`<tr>${row.map(x=>i18n("td",x)).join("")}</tr>`).join("")}</tbody></table></div></section>
 <section class="panel">${i18n("h2",{zh:"证据与限制",en:"Evidence and limits"})}<ul>${spec.notes.map(x=>i18n("li",x)).join("")}</ul>
@@ -63,8 +67,8 @@ try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh
 catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
 element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
 document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
-element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
 updateCase();updateCost();
 </script></body></html>`;
 await writeFile(outputPath, html);
-console.log(JSON.stringify({ output: outputPath, modulesEmbedded: [spec.model, spec.controller], dependencies: [spec.diagram] }));
+console.log(JSON.stringify({ output: outputPath, modulesEmbedded: [spec.model, spec.controller], dependencies: [diagramZh, spec.diagram] }));

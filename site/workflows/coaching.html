@@ -1,0 +1,161 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>企业语言陪练：对话自然，反馈不打断 / Enterprise language practice: natural dialogue, noninterrupting feedback</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="企业语言陪练：对话自然，反馈不打断" data-en="Enterprise language practice: natural dialogue, noninterrupting feedback" >企业语言陪练：对话自然，反馈不打断</h1><p data-zh="区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。" data-en="Separate conversational tips, dedicated pronunciation assessment and verified locale features. General LLM feedback is not phoneme measurement or employee ranking." >区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-language-coaching-feedback-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-language-coaching-feedback-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="语种与参考文本齐备，回合后反馈" data-en="Verified locale/reference; feedback after turn">语种与参考文本齐备，回合后反馈</option><option value="speaking" data-zh="学员仍在说，不插话点评" data-en="Learner still speaking; do not interrupt">学员仍在说，不插话点评</option><option value="locale" data-zh="该语种功能未核验，留未测" data-en="Locale feature unverified; no score">该语种功能未核验，留未测</option><option value="reference" data-zh="朗读模式缺参考文本" data-en="Scripted mode without reference">朗读模式缺参考文本</option><option value="obsolete" data-zh="更正后旧轮次结果丢弃" data-en="Discard feedback after correction">更正后旧轮次结果丢弃</option><option value="conversation" data-zh="通用对话建议，不做音素打分" data-en="General coaching, not phoneme scoring">通用对话建议，不做音素打分</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。" data-en="Synthetic routing/timing only, no recordings or assessment scores. A true feature flag is a demo input, not evidence of customer deployment availability." class="muted">只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="成人企业练习分钟" data-en="Adult enterprise practice minutes" >成人企业练习分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="其中专用发音评估分钟" data-en="Subset sent to pronunciation assessment" >其中专用发音评估分钟</span><input id="assessedMinutes" type="number" value="2000" min="0" step="1"></label><label><span data-zh="额外异步反馈请求数" data-en="Additional async feedback requests" >额外异步反馈请求数</span><input id="requests" type="number" value="5000" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。" data-en="Voice $0.08/min, runtime $0.02, assessment $0.015, feedback $0.004/request, 500 review min × $1, $300 fixed—all hypothetical, not Azure quotes." class="muted">语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="coaching-architecture.zh-CN.svg" data-image-zh="coaching-architecture.zh-CN.svg" data-image-en="coaching-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：企业语言陪练：对话自然，反馈不打断" data-alt-en="Azure reference separates live speech practice, approved transcript evidence, optional dedicated pronunciation assessment, feedback scheduling and human review."
+alt="官方Azure图标参考架构：企业语言陪练：对话自然，反馈不打断"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="路线" data-en="Route" >路线</th><th data-zh="适用" data-en="Fit" >适用</th><th data-zh="不能据此声称" data-en="Not established" >不能据此声称</th></tr></thead><tbody><tr><td data-zh="原生实时语音陪练" data-en="Native realtime practice" >原生实时语音陪练</td><td data-zh="自然轮流说话、角色与语言交流" data-en="Natural dialogue, roles and interaction" >自然轮流说话、角色与语言交流</td><td data-zh="音素准确度、员工能力、学习效果" data-en="Phoneme accuracy, employee ability or learning gains" >音素准确度、员工能力、学习效果</td></tr><tr><td data-zh="Azure专用发音测评" data-en="Dedicated Azure pronunciation assessment" >Azure专用发音测评</td><td data-zh="按具体语种/模式核验发音、流利度等功能" data-en="Locale/mode-specific speech assessment" >按具体语种/模式核验发音、流利度等功能</td><td data-zh="所有语种/特征、招聘或绩效判断" data-en="All languages/features or hiring/performance judgments" >所有语种/特征、招聘或绩效判断</td></tr><tr><td data-zh="级联/混合+异步教练" data-en="Cascade/hybrid plus async coach" >级联/混合+异步教练</td><td data-zh="稳定证据、可编辑反馈、人工复核" data-en="Stable evidence and reviewable feedback" >稳定证据、可编辑反馈、人工复核</td><td data-zh="缺证据可填零或听懂就会准确评分" data-en="Zero-imputed missing evidence or automatic correct scoring" >缺证据可填零或听懂就会准确评分</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="只用于成人培训，不自动做招聘、绩效处分、人格或健康推断。" data-en="Adult training only; no automated hiring, discipline, personality or health inferences." >只用于成人培训，不自动做招聘、绩效处分、人格或健康推断。</li><li data-zh="官方来源元数据观察持续到05:15；仅文档溯源，不是模型/云性能。" data-en="Official-source metadata observation runs until 05:15; document provenance only, not model/cloud performance." >官方来源元数据观察持续到05:15；仅文档溯源，不是模型/云性能。</li><li data-zh="实际发音分数、自然度、P50/P95和学习提升未测。" data-en="Actual pronunciation scores, naturalness, P50/P95 and learning outcomes are unmeasured." >实际发音分数、自然度、P50/P95和学习提升未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function planCoachingFeedback(input) {
+  for (const field of ["currentTurn", "resultTurn"]) {
+    if (!Number.isSafeInteger(input[field]) || input[field] < 0) throw new TypeError(`${field} must be a nonnegative safe integer`);
+  }
+  if (!["conversation_tip", "pronunciation"].includes(input.feature)) throw new TypeError("Invalid feature");
+  if (!["scripted", "unscripted"].includes(input.practiceMode)) throw new TypeError("Invalid practice mode");
+  if (!["on_request", "after_turn", "end_session"].includes(input.deliveryPolicy)) throw new TypeError("Invalid delivery policy");
+  if (![true, false, null].includes(input.localeFeatureVerified)) throw new TypeError("localeFeatureVerified must be boolean or null");
+  for (const field of ["audioConsent", "referenceAvailable", "sourceStable", "learnerSpeaking", "feedbackRequested", "sessionEnded"]) {
+    if (typeof input[field] !== "boolean") throw new TypeError(`${field} must be explicit`);
+  }
+  if (!input.audioConsent) return { route: "do_not_process_audio", delivery: "consent_required" };
+  if (input.currentTurn !== input.resultTurn) return { route: "discard_obsolete_result", delivery: "none" };
+  if (!input.sourceStable) return { route: "wait_for_stable_evidence", delivery: "draft_only" };
+  if (input.feature === "pronunciation") {
+    if (input.localeFeatureVerified !== true) return { route: "verify_exact_locale_feature", delivery: "no_score" };
+    if (input.practiceMode === "scripted" && !input.referenceAvailable) {
+      return { route: "request_reference_text", delivery: "no_score" };
+    }
+  }
+  const route = input.feature === "pronunciation" ? "use_dedicated_speech_assessment" : "general_coaching_not_phoneme_scoring";
+  if (input.learnerSpeaking) return { route, delivery: "wait_without_interrupting" };
+  if (input.deliveryPolicy === "on_request" && !input.feedbackRequested) return { route, delivery: "wait_for_request" };
+  if (input.deliveryPolicy === "end_session" && !input.sessionEnded) return { route, delivery: "retain_reviewable_draft" };
+  return { route, delivery: "offer_reviewable_feedback" };
+}
+function coachingBudget(input) {
+  for (const field of ["minutes", "voiceRate", "runtimeRate", "assessmentMinutes", "assessmentRate",
+    "feedbackRequests", "feedbackRate", "humanMinutes", "humanRate", "fixed"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  if (input.assessmentMinutes > input.minutes) throw new RangeError("Example assessed minutes must be a subset of practice minutes");
+  const total = input.minutes * (input.voiceRate + input.runtimeRate) + input.assessmentMinutes * input.assessmentRate
+    + input.feedbackRequests * input.feedbackRate + input.humanMinutes * input.humanRate + input.fixed;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const input = { currentTurn: 2, resultTurn: 2, feature: "pronunciation", practiceMode: "scripted",
+    deliveryPolicy: "after_turn", localeFeatureVerified: true, audioConsent: true, referenceAvailable: true,
+    sourceStable: true, learnerSpeaking: false, feedbackRequested: false, sessionEnded: false };
+  if (id === "speaking") input.learnerSpeaking = true;
+  else if (id === "locale") input.localeFeatureVerified = null;
+  else if (id === "reference") input.referenceAvailable = false;
+  else if (id === "obsolete") input.currentTurn = 3;
+  else if (id === "conversation") { input.feature = "conversation_tip"; input.localeFeatureVerified = null; }
+  else if (id !== "ready") throw new Error("Unknown synthetic scenario");
+  return { input, decision: planCoachingFeedback(input), pronunciationScore: "not measured",
+    learningOutcome: "not measured", providerCalls: 0 };
+}
+function calculateCost(input) {
+  return coachingBudget({ minutes: input.minutes, voiceRate: 0.08, runtimeRate: 0.02,
+    assessmentMinutes: input.assessedMinutes, assessmentRate: 0.015,
+    feedbackRequests: input.requests, feedbackRate: 0.004, humanMinutes: 500, humanRate: 1, fixed: 300 });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

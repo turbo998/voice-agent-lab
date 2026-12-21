@@ -32,7 +32,7 @@ LiveKit/Pipecat适合需要可编程流程与跨渠道状态的团队；Retell/V
 
 ## 🧭 ③ 决策树与端到端架构
 
-![官方Azure图标的预约Agent参考架构](../site/workflows/appointment-architecture.svg)
+![官方Azure图标的预约Agent参考架构](../site/workflows/appointment-architecture.zh-CN.svg)
 
 该图是Azure参考落地选项，不暗示所有产品已部署。APIM负责接口治理，业务应用负责状态；Cosmos DB仅在应用确为权威或记录台账时使用；Service Bus只做提交后通知，不负责判定预约成功。图标来自[微软官方V25包](../assets/vendor/azure-v25/NOTICE.txt)，未改动图形。
 

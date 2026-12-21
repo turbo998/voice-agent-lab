@@ -17,6 +17,21 @@
     {"path":"M1030 535 H910","x":925,"y":514,"label":"bounded"},
     {"path":"M535 535 H415","x":430,"y":514,"label":"reasons"}
   ],
+  "zh":{
+    "title":"语音准入：语言兼容与各类容量，必须分别核对",
+    "description":"Azure参考在创建语音前做应用准入；连接速率、模型处理、业务池、人工与预算分别核对并原子预留。",
+    "subtitle":"只读规划模型；生产必须先完成应用级原子预留，再创建供应商会话",
+    "nodeLines":[
+      ["客户接入渠道","目标语种全链路已验证","已批准文本/人工出口"],
+      ["API Management + 应用","新鲜配额与费用快照","原子准入控制器"],
+      ["Azure Speech / Voice Live","新连接速率的可用额度","底层模型处理容量"],
+      ["Cosmos DB：预留台账","reserved/active/uncertain","未知创建不能提前释放"],
+      ["Service Bus：任务队列","有上限的业务请求","人工队列另行规划"],
+      ["Application Insights","按quota单位区分拒绝","未知指标不能填零"]
+    ],
+    "edgeLabels":["能否准入","先预留","实际会话生命周期","有界任务","原因码"],
+    "notes":["新建速率、媒体并发、模型RPM/TPM、业务与人工预留不是同一个单位。","未知配额保持未知；规划推荐不等于实际分配资源。","原有trial限额不变；生产仍需准入、结果核对和确认后的释放。"]
+  },
   "notes":[
     "Connection rate, media concurrency, model RPM/TPM, business tasks and human reserve are not one unit.",
     "Unknown limits remain unknown. A planning recommendation does not allocate actual capacity.",

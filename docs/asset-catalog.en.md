@@ -18,6 +18,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Avatar lifecycle/accounting](./retail-avatar-session-accounting-selection-faq.en.md) · [中文](./retail-avatar-session-accounting-selection-faq.md) · [Workbench](../site/workflows/lifecycle.html) · [Architecture](../site/workflows/lifecycle-architecture.svg).
 
+[Enterprise language feedback](./enterprise-language-coaching-feedback-selection-faq.en.md) · [中文](./enterprise-language-coaching-feedback-selection-faq.md) · [Workbench](../site/workflows/coaching.html) · [Architecture](../site/workflows/coaching-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

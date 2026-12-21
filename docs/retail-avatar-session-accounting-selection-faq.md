@@ -32,7 +32,7 @@ Azure文档提示完成后主动`close()`避免额外费用，并给出idle/连�
 
 ## 🧭 ③ 生命周期决策与参考架构
 
-![官方Azure图标的数字人生命周期参考](../site/workflows/lifecycle-architecture.svg)
+![官方Azure图标的数字人生命周期参考](../site/workflows/lifecycle-architecture.zh-CN.svg)
 
 该图是Azure文本驱动Avatar参考路线，不宣称把GPT-Live音频直接接入Azure TTS Avatar。替代路线按真实插件能力验证。[官方图标许可](../assets/vendor/azure-v25/NOTICE.txt)。
 

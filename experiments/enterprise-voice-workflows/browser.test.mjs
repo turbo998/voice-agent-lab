@@ -1,0 +1,93 @@
+import assert from "node:assert/strict";
+import { after, before, test } from "node:test";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { chromium } from "@playwright/test";
+
+let browser;
+before(async () => { browser = await chromium.launch({ headless: true }); });
+after(async () => { await browser?.close(); });
+const workflows = [
+  { id: "appointment", cost: "2,124.00", case: "expired", check: x => assert.equal(x.result.reason, "lease_expired") },
+  { id: "visual", cost: "1,910.00", case: "revoked", check: x => assert.equal(x.result.reason, "capture_consent_required") },
+  { id: "continuation", cost: "2,014.00", case: "unknown", check: x => assert.equal(x.newWrite.allowed, false) },
+  { id: "admission", cost: "2,050.00", case: "unknown", check: x => assert.ok(x.decision.reasons.includes("mediaSlots_unknown")) },
+  { id: "lifecycle", cost: "2,390.00", case: "ended-pending", check: x => assert.equal(x.second.releaseReservation, false) },
+  { id: "coaching", cost: "1,850.00", case: "locale", check: x => assert.equal(x.decision.delivery, "no_score") },
+];
+for (const workflow of workflows) {
+  test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {
+    for (const width of [1440, 390]) {
+      for (const theme of ["light", "dark"]) {
+        const page = await browser.newPage({ viewport: { width, height: 1000 } });
+        const errors = [];
+        page.on("pageerror", error => errors.push(error.message));
+        await page.route(/^https?:\/\//, route => route.abort());
+        try {
+          const url = pathToFileURL(resolve("site", "workflows", `${workflow.id}.html`));
+          url.searchParams.set("scoutTheme", theme);
+          await page.goto(url.href);
+          await page.locator("#budget").filter({ hasText: workflow.cost }).waitFor();
+          assert.equal(await page.locator("html").getAttribute("data-theme"), theme);
+          assert.equal(await page.locator("img").evaluate(img => img.complete && img.naturalWidth === 1440), true);
+          assert.equal(await page.locator("img").getAttribute("src"), `${workflow.id}-architecture.zh-CN.svg`);
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+          await page.locator("#scenario").selectOption(workflow.case);
+          workflow.check(JSON.parse(await page.locator("#result").innerText()));
+          await page.locator("#language").click();
+          assert.equal(await page.locator("html").getAttribute("lang"), "en");
+          assert.equal(await page.locator("img").getAttribute("src"), `${workflow.id}-architecture.svg`);
+          const firstInput = page.locator("input").first();
+          const original = await firstInput.inputValue();
+          await firstInput.fill("");
+          assert.match(await page.locator("#budget").innerText(), /^Input error:/);
+          await firstInput.fill(original);
+          assert.ok((await page.locator("#budget").innerText()).includes(workflow.cost));
+          assert.deepEqual(errors, []);
+        } finally { await page.close(); }
+      }
+    }
+  });
+}
+test("workflow index closes its page/diagram/notice links and has no mobile document overflow", async () => {
+  for (const width of [1440, 390]) {
+    const page = await browser.newPage({ viewport: { width, height: 1000 } });
+    await page.route(/^https?:\/\//, route => route.abort());
+    try {
+      await page.goto(pathToFileURL(resolve("site", "workflows", "index.html")).href);
+      assert.equal(await page.locator("article").count(), workflows.length);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+      const local = await page.locator('a[href]:not([href^="http"])').evaluateAll(nodes => nodes.map(n => n.getAttribute("href")));
+      assert.ok(local.includes("azure-icons-NOTICE.txt"));
+      for (const workflow of workflows) assert.ok(local.includes(`${workflow.id}.html`));
+    } finally { await page.close(); }
+  }
+});
+test("official-icon architecture text stays inside its canvas and service boxes", async () => {
+  const page = await browser.newPage({ viewport: { width: 1440, height: 960 } });
+  const allFailures = [];
+  try {
+    for (const { id } of workflows) {
+      for (const suffix of ["", ".zh-CN"]) {
+        await page.goto(pathToFileURL(resolve("site", "workflows", `${id}-architecture${suffix}.svg`)).href);
+        const failures = await page.evaluate(() => {
+          const outside = [];
+          for (const text of document.querySelectorAll("text")) {
+            const b = text.getBBox();
+            if (b.x < 0 || b.y < 0 || b.x + b.width > 1440 || b.y + b.height > 960) outside.push(text.textContent);
+          }
+          for (const group of document.querySelectorAll("svg > g > g")) {
+            const box = group.querySelector("rect").getBBox();
+            for (const text of group.querySelectorAll("text")) {
+              const b = text.getBBox();
+              if (b.x + b.width > box.x + box.width - 8) outside.push(`service box: ${text.textContent}`);
+            }
+          }
+          return outside;
+        });
+        allFailures.push(...failures.map(text => ({ id: id + suffix, text })));
+      }
+    }
+    assert.deepEqual(allFailures, []);
+  } finally { await page.close(); }
+});

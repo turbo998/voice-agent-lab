@@ -17,6 +17,21 @@
     {"path":"M1030 535 H910","x":927,"y":514,"label":"outbox"},
     {"path":"M535 535 H415","x":431,"y":514,"label":"events"}
   ],
+  "zh": {
+    "title":"预约语音Agent：先占位、再确认，核对结果后才说成功",
+    "description":"Azure参考方案，区分语音数据面与业务控制。权威日历负责预约事务，应用台账记录租期、版本与幂等回执；人工与观测不授予预约权限。",
+    "subtitle":"参考架构，非已部署系统；媒体连通不等于业务提交",
+    "nodeLines":[
+      ["浏览器 / App / 电话","明确账户与预约时区","保留现有媒体/人工边界"],
+      ["Azure Speech / Voice Live","唯一活跃语音输出","原生或托管级联路线"],
+      ["API Management + 应用","当前身份与明确确认","日历适配器负责业务写入"],
+      ["Cosmos DB：应用台账","租期 + 版本 + 回执","需原子操作时使用同分区"],
+      ["Service Bus：通知","仅在实际提交后发出","通知不是预约成功依据"],
+      ["Application Insights","时间、冲突与未知结果","一般trace不含原始身份"]
+    ],
+    "edgeLabels":["音频","工具","条件提交","提交后事件","元数据"],
+    "notes":["空位、临时保留与预约确认不同；客户改口使旧回答计划失效。","超时是结果未知，不是未执行；重试写入前核对原operation。","PoC仅为单进程合成状态模型，生产需持久权威日历与业务适配。"]
+  },
   "notes": [
     "Available != held != confirmed. User corrections invalidate old answer plans.",
     "A timeout is unknown, not failed. Check the original operation before retrying a write.",
