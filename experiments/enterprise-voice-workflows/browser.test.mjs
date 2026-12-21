@@ -30,6 +30,7 @@ const workflows = [
     assert.equal(x.decision.p95CompletedOnlyMs, null);
     assert.equal(x.decision.completedMeasuredTurns, 0);
   } },
+  { id: "attribution", cost: "2,250.00", case: "restart", check: x => assert.equal(x.decision.status, "verify_unique_current_speaker_binding") },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {

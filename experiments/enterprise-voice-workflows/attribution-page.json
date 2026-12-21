@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"会议行动项：Guest-1不是身份，说话的人也不一定是负责人","en":"Meeting actions: Guest-1 is not identity; speaker is not always task owner"},
+  "summary":{"zh":"区分说话人聚类、会议身份映射与行动项归属；转写修订、流重启和旧任务结果各自核对。","en":"Separate speaker clusters, verified meeting identities and action ownership; reconcile transcript corrections, restarted streams and prior task outcomes."},
+  "model":"attribution.mjs","controller":"attribution-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-speaker-action-attribution-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-speaker-action-attribution-selection-faq.en.md",
+  "diagram":"attribution-architecture.svg","diagramAlt":"Azure reference separates generic speaker labels, verified meeting roster mappings, named action-owner approval and task-system writes.",
+  "scenarios":[
+    {"id":"ready","zh":"说话人与任务负责人分别核对","en":"Speaker and task owner independently verified"},
+    {"id":"unknown","zh":"Unknown不猜成某个参会者","en":"Do not guess a participant for Unknown"},
+    {"id":"restart","zh":"新音频流不能沿用旧Guest-1映射","en":"New stream cannot reuse old Guest-1 mapping"},
+    {"id":"correction","zh":"转写修订使旧行动项确认失效","en":"Transcript correction invalidates prior approval"},
+    {"id":"pending","zh":"旧建任务结果未知，先对账","en":"Original task creation unknown; reconcile"}
+  ],
+  "limitations":{"zh":"本地只用合成标签/身份/确认，不做真实声纹、转写、认证或建任务；final转写也不保证正确。","en":"Synthetic labels/identities/approval only. No real voiceprint, transcription, authentication or tasks; a final transcript can still be wrong."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"源会议处理分钟（不是听众分钟）","en":"Source meeting minutes (not listener minutes)"},
+    {"id":"reviewMinutes","value":2000,"zh":"人工核对分钟","en":"Human review minutes"},
+    {"id":"taskOps","value":200,"zh":"假设任务集成运维USD","en":"Assumed task integration operations USD"}
+  ],
+  "costNote":{"zh":"假设处理$0.08/min、后处理$250、人工$0.50/min、任务运维$200，合成$2,250；不是厂商报价。","en":"Assumed pipeline $0.08/min, postprocessing $250, human $0.50/min and task ops $200: synthetic $2,250, not provider pricing."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"实际边界","en":"Boundary"},{"zh":"验收重点","en":"Verify"}],
+  "rows":[
+    [{"zh":"Azure实时diarization","en":"Azure real-time diarization"},{"zh":"泛化speaker ID，不是企业身份","en":"Generic speaker ID, not enterprise identity"},{"zh":"Unknown/中间结果、流范围与目录映射","en":"Unknown/interim labels, stream scope and roster mapping"}],
+    [{"zh":"Deepgram diarizer","en":"Deepgram diarizer"},{"zh":"batch/stream的latest可解析到不同版本","en":"Batch/stream latest can resolve to different versions"},{"zh":"实际diarize_info与标签，不能只看HTTP200","en":"Actual diarize_info and labels, not only HTTP200"}],
+    [{"zh":"AWS Transcribe / 托管会议","en":"AWS Transcribe / managed meetings"},{"zh":"speaker label与业务负责人分离","en":"Separate speaker label from business owner"},{"zh":"真实归属、修订、许可与任务导出","en":"Actual attribution, corrections, licensing and task export"}]
+  ],
+  "notes":[
+    {"zh":"谁说话与谁负责是两种关系；提到某人不等于那个人接受任务。","en":"Who spoke and who owns the action differ; mentioning someone is not their acceptance."},
+    {"zh":"绑定版本、转写修订或行动计划变化后，重新取得明确负责人确认。","en":"Changed binding, segment revision or action plan requires renewed named-owner approval."},
+    {"zh":"真实diarization错误率、身份映射准确率、摘要质量与时延未测。","en":"Actual diarization error, identity mapping, summary quality and latency are unmeasured."}
+  ]
+}

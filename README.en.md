@@ -30,6 +30,8 @@
 
 [Enterprise voice procurement](./site/workflows/evidence.html) · [English FAQ](./docs/enterprise-voice-procurement-evidence-selection-faq.en.md) · [中文](./docs/enterprise-voice-procurement-evidence-selection-faq.md): filler is not a business answer; component P95s do not add, and completed-only percentiles need coverage.
 
+[Meeting speaker/action attribution](./site/workflows/attribution.html) · [English FAQ](./docs/meeting-speaker-action-attribution-selection-faq.en.md) · [中文](./docs/meeting-speaker-action-attribution-selection-faq.md): Guest-1 is not identity; speaker attribution and named-owner approval differ.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

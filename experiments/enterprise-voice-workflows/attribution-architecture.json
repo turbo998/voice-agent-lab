@@ -1,0 +1,40 @@
+{
+  "title":"Meeting actions: speaker labels, identities and task owners are separate",
+  "description":"Azure reference separates generic speech diarization, current stream-scoped roster mappings, exact action-plan approval and authoritative task execution.",
+  "subtitle":"Unknown stays unknown; transcript corrections invalidate approvals, not the existence of prior task writes",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Meeting audio source","One meeting and stream scope","Unknown speaker stays unknown"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech diarization","Generic speaker labels","Final is not truth proof"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current roster and mapping","No guessed identity grants"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app evidence","Segment and plan revisions","Named owner approval"]},
+    {"x":535,"y":455,"width":370,"height":160,"plane":"business","lines":["Authoritative task system","Speaker may differ from owner","Reconcile original writes"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Unattributed / revised","No real speaker data here"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"audio"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"labels"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"mapping"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"approval"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"receipt"}
+  ],
+  "zh":{
+    "title":"会议行动项：说话人标签、参会身份与负责人分别核对",
+    "description":"Azure参考将语音聚类、当前流范围身份映射、精确行动项确认与任务系统写入分开。",
+    "subtitle":"Unknown不猜身份；转写修订使旧确认失效，但不能抹掉已发生的任务写入",
+    "nodeLines":[
+      ["会议音频源","明确会议与音频流范围","Unknown保持未知"],
+      ["Azure Speech diarization","泛化说话人标签","final不等于事实正确"],
+      ["API Management + 应用","当前参会目录与映射","不由标签猜出身份权限"],
+      ["Cosmos DB：应用证据","片段修订与行动计划版本","具名负责人明确确认"],
+      ["权威任务系统","说话人可以不是负责人","先核对原任务写入"],
+      ["Application Insights","未知、修订与在途状态","本例没有真实说话人数据"]
+    ],
+    "edgeLabels":["音频","标签","映射","确认","收据"],
+    "notes":["speaker label不等于企业身份；谁说话与谁接受任务是不同关系。","音频流重启不能沿用旧标签绑定；转写/映射/计划修订后重新确认。","合成业务元数据而非真实diarization、声纹认证或摘要效果测试。"]
+  },
+  "notes":[
+    "Speaker labels are not enterprise identities; who speaks and who accepts a task are distinct.",
+    "Restarted streams do not inherit labels; changed transcript, mapping or plan needs renewed approval.",
+    "Synthetic metadata only, not real diarization, voiceprint authentication or summary evaluation."
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "attribution",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "会议行动项：Guest-1不是身份，说话的人也不一定是负责人",
+    "en": "Meeting actions: Guest-1 is not identity; speaker is not always task owner"
+  },
+  "summary": {
+    "zh": "区分说话人聚类、会议身份映射与行动项归属；转写修订、流重启和旧任务结果各自核对。",
+    "en": "Separate speaker clusters, verified meeting identities and action ownership; reconcile transcript corrections, restarted streams and prior task outcomes."
+  },
+  "costNote": {
+    "zh": "假设处理$0.08/min、后处理$250、人工$0.50/min、任务运维$200，合成$2,250；不是厂商报价。",
+    "en": "Assumed pipeline $0.08/min, postprocessing $250, human $0.50/min and task ops $200: synthetic $2,250, not provider pricing."
+  },
+  "limitations": {
+    "zh": "本地只用合成标签/身份/确认，不做真实声纹、转写、认证或建任务；final转写也不保证正确。",
+    "en": "Synthetic labels/identities/approval only. No real voiceprint, transcription, authentication or tasks; a final transcript can still be wrong."
+  },
+  "notes": [
+    {
+      "zh": "谁说话与谁负责是两种关系；提到某人不等于那个人接受任务。",
+      "en": "Who spoke and who owns the action differ; mentioning someone is not their acceptance."
+    },
+    {
+      "zh": "绑定版本、转写修订或行动计划变化后，重新取得明确负责人确认。",
+      "en": "Changed binding, segment revision or action plan requires renewed named-owner approval."
+    },
+    {
+      "zh": "真实diarization错误率、身份映射准确率、摘要质量与时延未测。",
+      "en": "Actual diarization error, identity mapping, summary quality and latency are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/attribution.mjs": "d4f153cd8ba893f9fe90d66ff7eed4810f8acd085dbb2704ae058dd2780a9761",
+    "experiments/enterprise-voice-workflows/attribution-controller.mjs": "6a8405c388128750d97fc759580995e826f1755eb9ef8439ba00aec0e8b20f31",
+    "experiments/enterprise-voice-workflows/attribution-page.json": "e1073ca2ef9776ddb920f9ab9be2c12e5bb95366e6e4a9749169671b88da63db",
+    "site/workflows/attribution.html": "545fa6e672b82ecd305d64c3759db08b6af1969f0fda5831cef763c8624b2716",
+    "site/workflows/attribution-architecture.svg": "b85a5d51a78d89ef60f9d6317e24fd0ced06c195a5f72a31403f6dd0a955cc5e",
+    "site/workflows/attribution-architecture.zh-CN.svg": "0ea58e5e600af56dc67d63235e2d784819721246a6a5b321b6e65c7591b775ec"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "reviewMinutes": 2000,
+    "taskOps": 200
+  },
+  "defaultBudgetUsd": 2250,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1850
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2250
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3050
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "说话人与任务负责人分别核对",
+        "en": "Speaker and task owner independently verified"
+      },
+      "output": {
+        "input": {
+          "meeting": "demo-meeting",
+          "stream": "demo-stream-1",
+          "bindingVersion": "mapping-v2",
+          "assignee": "demo-participant-B",
+          "actionText": "Send the reviewed service summary",
+          "planRevision": 3,
+          "existingTaskState": "none",
+          "purposeCurrent": true,
+          "approvalVerified": true,
+          "approval": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "roster": [
+            "demo-participant-A",
+            "demo-participant-B"
+          ],
+          "segment": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "id": "demo-segment",
+            "revision": 2,
+            "final": true,
+            "speakerLabel": "Guest-1"
+          },
+          "bindings": [
+            {
+              "meeting": "demo-meeting",
+              "stream": "demo-stream-1",
+              "label": "Guest-1",
+              "version": "mapping-v2",
+              "hostVerified": true,
+              "participantId": "demo-participant-A"
+            }
+          ]
+        },
+        "decision": {
+          "status": "ready_for_authoritative_task_api_not_created",
+          "speakerParticipantId": "demo-participant-A",
+          "confirmedAssignee": "demo-participant-B",
+          "approvalSnapshot": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "taskCreated": false
+        },
+        "actualTaskCreation": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "Unknown不猜成某个参会者",
+        "en": "Do not guess a participant for Unknown"
+      },
+      "output": {
+        "input": {
+          "meeting": "demo-meeting",
+          "stream": "demo-stream-1",
+          "bindingVersion": "mapping-v2",
+          "assignee": "demo-participant-B",
+          "actionText": "Send the reviewed service summary",
+          "planRevision": 3,
+          "existingTaskState": "none",
+          "purposeCurrent": true,
+          "approvalVerified": true,
+          "approval": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "roster": [
+            "demo-participant-A",
+            "demo-participant-B"
+          ],
+          "segment": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "id": "demo-segment",
+            "revision": 2,
+            "final": true,
+            "speakerLabel": "Unknown"
+          },
+          "bindings": [
+            {
+              "meeting": "demo-meeting",
+              "stream": "demo-stream-1",
+              "label": "Guest-1",
+              "version": "mapping-v2",
+              "hostVerified": true,
+              "participantId": "demo-participant-A"
+            }
+          ]
+        },
+        "decision": {
+          "status": "keep_speaker_unattributed",
+          "taskCreated": false
+        },
+        "actualTaskCreation": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "restart",
+      "label": {
+        "zh": "新音频流不能沿用旧Guest-1映射",
+        "en": "New stream cannot reuse old Guest-1 mapping"
+      },
+      "output": {
+        "input": {
+          "meeting": "demo-meeting",
+          "stream": "demo-stream-2",
+          "bindingVersion": "mapping-v2",
+          "assignee": "demo-participant-B",
+          "actionText": "Send the reviewed service summary",
+          "planRevision": 3,
+          "existingTaskState": "none",
+          "purposeCurrent": true,
+          "approvalVerified": true,
+          "approval": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "roster": [
+            "demo-participant-A",
+            "demo-participant-B"
+          ],
+          "segment": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-2",
+            "id": "demo-segment",
+            "revision": 2,
+            "final": true,
+            "speakerLabel": "Guest-1"
+          },
+          "bindings": [
+            {
+              "meeting": "demo-meeting",
+              "stream": "demo-stream-1",
+              "label": "Guest-1",
+              "version": "mapping-v2",
+              "hostVerified": true,
+              "participantId": "demo-participant-A"
+            }
+          ]
+        },
+        "decision": {
+          "status": "verify_unique_current_speaker_binding",
+          "taskCreated": false
+        },
+        "actualTaskCreation": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "correction",
+      "label": {
+        "zh": "转写修订使旧行动项确认失效",
+        "en": "Transcript correction invalidates prior approval"
+      },
+      "output": {
+        "input": {
+          "meeting": "demo-meeting",
+          "stream": "demo-stream-1",
+          "bindingVersion": "mapping-v2",
+          "assignee": "demo-participant-B",
+          "actionText": "Send the reviewed service summary",
+          "planRevision": 3,
+          "existingTaskState": "none",
+          "purposeCurrent": true,
+          "approvalVerified": true,
+          "approval": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "roster": [
+            "demo-participant-A",
+            "demo-participant-B"
+          ],
+          "segment": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "id": "demo-segment",
+            "revision": 3,
+            "final": true,
+            "speakerLabel": "Guest-1"
+          },
+          "bindings": [
+            {
+              "meeting": "demo-meeting",
+              "stream": "demo-stream-1",
+              "label": "Guest-1",
+              "version": "mapping-v2",
+              "hostVerified": true,
+              "participantId": "demo-participant-A"
+            }
+          ]
+        },
+        "decision": {
+          "status": "draft_requires_named_owner_confirmation",
+          "speakerParticipantId": "demo-participant-A",
+          "suggestedAssignee": "demo-participant-B",
+          "approvalSnapshot": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 3,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "taskCreated": false
+        },
+        "actualTaskCreation": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "pending",
+      "label": {
+        "zh": "旧建任务结果未知，先对账",
+        "en": "Original task creation unknown; reconcile"
+      },
+      "output": {
+        "input": {
+          "meeting": "demo-meeting",
+          "stream": "demo-stream-1",
+          "bindingVersion": "mapping-v2",
+          "assignee": "demo-participant-B",
+          "actionText": "Send the reviewed service summary",
+          "planRevision": 3,
+          "existingTaskState": "unknown",
+          "purposeCurrent": true,
+          "approvalVerified": true,
+          "approval": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "segmentId": "demo-segment",
+            "segmentRevision": 2,
+            "bindingVersion": "mapping-v2",
+            "planRevision": 3,
+            "assignee": "demo-participant-B",
+            "actionText": "Send the reviewed service summary",
+            "approverParticipantId": "demo-participant-B"
+          },
+          "roster": [
+            "demo-participant-A",
+            "demo-participant-B"
+          ],
+          "segment": {
+            "meeting": "demo-meeting",
+            "stream": "demo-stream-1",
+            "id": "demo-segment",
+            "revision": 2,
+            "final": true,
+            "speakerLabel": "Guest-1"
+          },
+          "bindings": [
+            {
+              "meeting": "demo-meeting",
+              "stream": "demo-stream-1",
+              "label": "Guest-1",
+              "version": "mapping-v2",
+              "hostVerified": true,
+              "participantId": "demo-participant-A"
+            }
+          ]
+        },
+        "decision": {
+          "status": "reconcile_original_task_no_duplicate",
+          "taskCreated": false
+        },
+        "actualTaskCreation": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:32:30.549Z",
+  "gitBaseRevision": "b9199a9ecd5c7eb6de748cab15d89b7731a2df61"
+}

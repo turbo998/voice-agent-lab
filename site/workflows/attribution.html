@@ -1,0 +1,171 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>会议行动项：Guest-1不是身份，说话的人也不一定是负责人 / Meeting actions: Guest-1 is not identity; speaker is not always task owner</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="会议行动项：Guest-1不是身份，说话的人也不一定是负责人" data-en="Meeting actions: Guest-1 is not identity; speaker is not always task owner" >会议行动项：Guest-1不是身份，说话的人也不一定是负责人</h1><p data-zh="区分说话人聚类、会议身份映射与行动项归属；转写修订、流重启和旧任务结果各自核对。" data-en="Separate speaker clusters, verified meeting identities and action ownership; reconcile transcript corrections, restarted streams and prior task outcomes." >区分说话人聚类、会议身份映射与行动项归属；转写修订、流重启和旧任务结果各自核对。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-speaker-action-attribution-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-speaker-action-attribution-selection-faq.en.md">English FAQ</a><a href="attribution-cards.zh-CN.html">中文 7-Card</a><a href="attribution-cards.html">English 7-Card</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="说话人与任务负责人分别核对" data-en="Speaker and task owner independently verified">说话人与任务负责人分别核对</option><option value="unknown" data-zh="Unknown不猜成某个参会者" data-en="Do not guess a participant for Unknown">Unknown不猜成某个参会者</option><option value="restart" data-zh="新音频流不能沿用旧Guest-1映射" data-en="New stream cannot reuse old Guest-1 mapping">新音频流不能沿用旧Guest-1映射</option><option value="correction" data-zh="转写修订使旧行动项确认失效" data-en="Transcript correction invalidates prior approval">转写修订使旧行动项确认失效</option><option value="pending" data-zh="旧建任务结果未知，先对账" data-en="Original task creation unknown; reconcile">旧建任务结果未知，先对账</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="本地只用合成标签/身份/确认，不做真实声纹、转写、认证或建任务；final转写也不保证正确。" data-en="Synthetic labels/identities/approval only. No real voiceprint, transcription, authentication or tasks; a final transcript can still be wrong." class="muted">本地只用合成标签/身份/确认，不做真实声纹、转写、认证或建任务；final转写也不保证正确。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="源会议处理分钟（不是听众分钟）" data-en="Source meeting minutes (not listener minutes)" >源会议处理分钟（不是听众分钟）</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="人工核对分钟" data-en="Human review minutes" >人工核对分钟</span><input id="reviewMinutes" type="number" value="2000" min="0" step="1"></label><label><span data-zh="假设任务集成运维USD" data-en="Assumed task integration operations USD" >假设任务集成运维USD</span><input id="taskOps" type="number" value="200" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设处理$0.08/min、后处理$250、人工$0.50/min、任务运维$200，合成$2,250；不是厂商报价。" data-en="Assumed pipeline $0.08/min, postprocessing $250, human $0.50/min and task ops $200: synthetic $2,250, not provider pricing." class="muted">假设处理$0.08/min、后处理$250、人工$0.50/min、任务运维$200，合成$2,250；不是厂商报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="attribution-architecture.zh-CN.svg" data-image-zh="attribution-architecture.zh-CN.svg" data-image-en="attribution-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：会议行动项：Guest-1不是身份，说话的人也不一定是负责人" data-alt-en="Azure reference separates generic speaker labels, verified meeting roster mappings, named action-owner approval and task-system writes."
+alt="官方Azure图标参考架构：会议行动项：Guest-1不是身份，说话的人也不一定是负责人"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="选择" data-en="Option" >选择</th><th data-zh="实际边界" data-en="Boundary" >实际边界</th><th data-zh="验收重点" data-en="Verify" >验收重点</th></tr></thead><tbody><tr><td data-zh="Azure实时diarization" data-en="Azure real-time diarization" >Azure实时diarization</td><td data-zh="泛化speaker ID，不是企业身份" data-en="Generic speaker ID, not enterprise identity" >泛化speaker ID，不是企业身份</td><td data-zh="Unknown/中间结果、流范围与目录映射" data-en="Unknown/interim labels, stream scope and roster mapping" >Unknown/中间结果、流范围与目录映射</td></tr><tr><td data-zh="Deepgram diarizer" data-en="Deepgram diarizer" >Deepgram diarizer</td><td data-zh="batch/stream的latest可解析到不同版本" data-en="Batch/stream latest can resolve to different versions" >batch/stream的latest可解析到不同版本</td><td data-zh="实际diarize_info与标签，不能只看HTTP200" data-en="Actual diarize_info and labels, not only HTTP200" >实际diarize_info与标签，不能只看HTTP200</td></tr><tr><td data-zh="AWS Transcribe / 托管会议" data-en="AWS Transcribe / managed meetings" >AWS Transcribe / 托管会议</td><td data-zh="speaker label与业务负责人分离" data-en="Separate speaker label from business owner" >speaker label与业务负责人分离</td><td data-zh="真实归属、修订、许可与任务导出" data-en="Actual attribution, corrections, licensing and task export" >真实归属、修订、许可与任务导出</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="谁说话与谁负责是两种关系；提到某人不等于那个人接受任务。" data-en="Who spoke and who owns the action differ; mentioning someone is not their acceptance." >谁说话与谁负责是两种关系；提到某人不等于那个人接受任务。</li><li data-zh="绑定版本、转写修订或行动计划变化后，重新取得明确负责人确认。" data-en="Changed binding, segment revision or action plan requires renewed named-owner approval." >绑定版本、转写修订或行动计划变化后，重新取得明确负责人确认。</li><li data-zh="真实diarization错误率、身份映射准确率、摘要质量与时延未测。" data-en="Actual diarization error, identity mapping, summary quality and latency are unmeasured." >真实diarization错误率、身份映射准确率、摘要质量与时延未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function attributionText(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function attributionInt(value, field) {
+  if (!Number.isSafeInteger(value) || value < 0) throw new TypeError(`${field} must be a nonnegative safe integer`);
+}
+function planMeetingAction(input) {
+  for (const field of ["meeting", "stream", "bindingVersion", "assignee", "actionText"]) attributionText(input[field], field);
+  attributionInt(input.planRevision, "planRevision");
+  if (!["none", "pending", "unknown", "created"].includes(input.existingTaskState)) throw new TypeError("Explicit task attempt state required");
+  if (typeof input.purposeCurrent !== "boolean" || typeof input.approvalVerified !== "boolean") throw new TypeError("Explicit purpose and approval verification required");
+  if (!Array.isArray(input.roster) || input.roster.some(id => typeof id !== "string" || !id)) throw new TypeError("Explicit current participant IDs required");
+  if (!Array.isArray(input.bindings)) throw new TypeError("Explicit speaker bindings required");
+  if (input.existingTaskState !== "none") return { status: "reconcile_original_task_no_duplicate", taskCreated: false };
+  if (!input.purposeCurrent) return { status: "do_not_publish_outside_current_purpose", taskCreated: false };
+  const segment = input.segment;
+  for (const field of ["meeting", "stream", "id"]) attributionText(segment[field], field);
+  attributionInt(segment.revision, "segment.revision");
+  if (typeof segment.final !== "boolean") throw new TypeError("Explicit segment finality required");
+  if (segment.speakerLabel !== null) attributionText(segment.speakerLabel, "speakerLabel");
+  if (segment.meeting !== input.meeting || segment.stream !== input.stream) return { status: "reject_cross_meeting_or_stream_evidence", taskCreated: false };
+  if (!segment.final) return { status: "await_final_segment_not_truth_guarantee", taskCreated: false };
+  if (segment.speakerLabel === null || segment.speakerLabel.toLowerCase() === "unknown") return { status: "keep_speaker_unattributed", taskCreated: false };
+  const matches = input.bindings.filter(binding => binding.meeting === input.meeting && binding.stream === input.stream
+    && binding.label === segment.speakerLabel && binding.version === input.bindingVersion && binding.hostVerified === true);
+  if (matches.length !== 1 || !input.roster.includes(matches[0].participantId)) return { status: "verify_unique_current_speaker_binding", taskCreated: false };
+  if (!input.roster.includes(input.assignee)) return { status: "verify_named_action_owner", taskCreated: false };
+  const snapshot = { meeting: input.meeting, stream: input.stream, segmentId: segment.id,
+    segmentRevision: segment.revision, bindingVersion: input.bindingVersion, planRevision: input.planRevision,
+    assignee: input.assignee, actionText: input.actionText, approverParticipantId: input.assignee };
+  if (!input.approvalVerified || !input.approval || Object.entries(snapshot).some(([field, value]) => input.approval[field] !== value)) {
+    return { status: "draft_requires_named_owner_confirmation", speakerParticipantId: matches[0].participantId,
+      suggestedAssignee: input.assignee, approvalSnapshot: snapshot, taskCreated: false };
+  }
+  return { status: "ready_for_authoritative_task_api_not_created", speakerParticipantId: matches[0].participantId,
+    confirmedAssignee: input.assignee, approvalSnapshot: snapshot, taskCreated: false };
+}
+function attributionBudget(input) {
+  for (const field of ["meetingMinutes", "pipelineRate", "postprocessing", "reviewMinutes", "humanRate", "taskOps"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = input.meetingMinutes * input.pipelineRate + input.postprocessing + input.reviewMinutes * input.humanRate + input.taskOps;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const segment = { meeting: "demo-meeting", stream: "demo-stream-1", id: "demo-segment", revision: 2, final: true, speakerLabel: "Guest-1" };
+  const input = { meeting: segment.meeting, stream: segment.stream, bindingVersion: "mapping-v2", assignee: "demo-participant-B",
+    actionText: "Send the reviewed service summary",
+    planRevision: 3, existingTaskState: "none", purposeCurrent: true, approvalVerified: false, approval: null,
+    roster: ["demo-participant-A", "demo-participant-B"], segment,
+    bindings: [{ meeting: segment.meeting, stream: segment.stream, label: "Guest-1", version: "mapping-v2", hostVerified: true, participantId: "demo-participant-A" }] };
+  input.approval = planMeetingAction(input).approvalSnapshot;
+  input.approvalVerified = true;
+  if (id === "unknown") segment.speakerLabel = "Unknown";
+  else if (id === "restart") { input.stream = "demo-stream-2"; segment.stream = input.stream; }
+  else if (id === "correction") segment.revision = 3;
+  else if (id === "pending") input.existingTaskState = "unknown";
+  else if (id !== "ready") throw new Error("Unknown synthetic scenario");
+  return { input, decision: planMeetingAction(input), actualTaskCreation: false };
+}
+function calculateCost(input) {
+  return attributionBudget({ meetingMinutes: input.minutes, pipelineRate: 0.08, postprocessing: 250,
+    reviewMinutes: input.reviewMinutes, humanRate: 0.5, taskOps: input.taskOps });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

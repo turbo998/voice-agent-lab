@@ -34,6 +34,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Enterprise voice procurement](./enterprise-voice-procurement-evidence-selection-faq.en.md) · [中文](./enterprise-voice-procurement-evidence-selection-faq.md) · [Workbench](../site/workflows/evidence.html) · [Architecture](../site/workflows/evidence-architecture.svg).
 
+[Meeting speaker/action attribution](./meeting-speaker-action-attribution-selection-faq.en.md) · [中文](./meeting-speaker-action-attribution-selection-faq.md) · [Workbench](../site/workflows/attribution.html) · [Architecture](../site/workflows/attribution-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |
