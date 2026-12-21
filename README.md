@@ -37,6 +37,8 @@
 
 [平台生命周期与迁移](./site/workflows/migration.html) · [中文FAQ](./docs/voice-platform-lifecycle-cutover-selection-faq.md) · [English](./docs/voice-platform-lifecycle-cutover-selection-faq.en.md)：**2026-12-22选型更新**，ACS退役、Teams支持与功能对等须分开，历史架构不证明当前购买资格。
 
+[现场服务语音订件](./site/workflows/parts.html) · [中文FAQ](./docs/field-service-voice-parts-readback-selection-faq.md) · [English](./docs/field-service-voice-parts-readback-selection-faq.en.md)：词表不是订单，12盒与12件不同，回读绑定业务草稿而非语音turn。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

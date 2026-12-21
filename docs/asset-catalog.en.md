@@ -30,6 +30,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Platform lifecycle and cutover](./voice-platform-lifecycle-cutover-selection-faq.en.md) · [中文](./voice-platform-lifecycle-cutover-selection-faq.md) · [Workbench](../site/workflows/migration.html) · [Architecture](../site/workflows/migration-architecture.svg). Current ACS lifecycle findings do not silently rewrite sealed historical evidence.
 
+[Field-service parts ordering](./field-service-voice-parts-readback-selection-faq.en.md) · [中文](./field-service-voice-parts-readback-selection-faq.md) · [Workbench](../site/workflows/parts.html) · [Architecture](../site/workflows/parts-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

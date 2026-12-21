@@ -26,6 +26,8 @@
 
 [Platform lifecycle and cutover](./site/workflows/migration.html) · [English FAQ](./docs/voice-platform-lifecycle-cutover-selection-faq.en.md) · [中文](./docs/voice-platform-lifecycle-cutover-selection-faq.md): **2026-12-22 selection finding**—ACS retirement, Teams eligibility and feature parity differ; historical diagrams do not prove current purchasing eligibility.
 
+[Field-service parts ordering](./site/workflows/parts.html) · [English FAQ](./docs/field-service-voice-parts-readback-selection-faq.en.md) · [中文](./docs/field-service-voice-parts-readback-selection-faq.md): hints are not orders; each/box conversion and confirmation bind a business draft, not a speech turn.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

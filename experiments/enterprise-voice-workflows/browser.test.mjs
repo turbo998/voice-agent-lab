@@ -22,6 +22,10 @@ const workflows = [
     assert.equal(x.decision.status, "new_resource_not_eligible_for_retiring_offer");
     assert.equal(x.cutover.routeNewTraffic, false);
   } },
+  { id: "parts", cost: "1,618.00", case: "each", check: x => {
+    assert.equal(x.decision.status, "read_back_exact_current_business_draft");
+    assert.equal(x.decision.draft.baseUnits, 12);
+  } },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {

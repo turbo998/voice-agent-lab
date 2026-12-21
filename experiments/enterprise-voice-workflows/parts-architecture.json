@@ -1,0 +1,40 @@
+{
+  "title":"Voice parts orders: bind readback to a business draft, not a transcript",
+  "description":"Azure reference separates runtime speech vocabulary hints, exact tenant-scoped parts catalog, quantity/pack normalization, immutable business confirmation and authoritative order execution.",
+  "subtitle":"Twelve boxes and twelve each differ; normal next-turn confirmation does not change the business draft",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Field-service caller","Part name, quantity, unit","Clarify ambiguous catalog ID"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Runtime vocabulary hints","Recognition is not an order"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Exact catalog and pack size","Current price and stock"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app draft","SKU, unit, amount, revision","Explicit business readback"]},
+    {"x":535,"y":455,"width":370,"height":160,"plane":"business","lines":["Authoritative order service","Verify current stock and price","Atomic business write, not LLM"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Clarify / reconfirm reasons","No actual audio in this demo"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"speech"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"candidates"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"draft"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"confirm"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"receipt"}
+  ],
+  "zh":{
+    "title":"语音订件：回读绑定业务草稿，不把转写当订单",
+    "description":"Azure参考将词表提示、精确目录、数量包装换算、不可变业务确认与权威下单分离。",
+    "subtitle":"12盒与12件不是同一数量；正常下一轮“确认”不改变业务草稿版本",
+    "nodeLines":[
+      ["现场服务来电","品名、数量与单位","相似SKU先澄清"],
+      ["Azure Speech / Voice Live","按场景加载词表提示","识别文字不等于订单"],
+      ["API Management + 应用","精确目录与包装大小","当前价格和库存"],
+      ["Cosmos DB：应用草稿","SKU、单位、金额与版本","明确业务回读确认"],
+      ["权威订单服务","再查当前库存与价格","原子业务写入，不由LLM执行"],
+      ["Application Insights","澄清与重新确认原因","本例不含真实音频"]
+    ],
+    "edgeLabels":["语音","候选","草稿","确认","收据"],
+    "notes":["词表改善识别倾向，不证明SKU、件/盒、金额或业务授权正确。","业务草稿版本和语音turn分离；正常确认可跨turn，改数量/价格则必须重读。","本地候选与目录均合成；真实识别准确率、库存锁定、时延和下单结果未测。"]
+  },
+  "notes":[
+    "Vocabulary hints bias recognition; they do not prove SKU, each/box, amount or authorization.",
+    "Business revision differs from speech turn: accept ordinary confirmation, reconfirm changed fields.",
+    "Synthetic catalog/candidates only; no measured recognition quality, reservation, timing or order result."
+  ]
+}
