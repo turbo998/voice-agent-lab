@@ -1,0 +1,25 @@
+{
+  "title": "Booking voice agent: hold a slot, confirm once, reconcile before speaking success",
+  "description": "Azure reference implementation. The voice path calls a guarded business API; the scheduling system remains authoritative. Lease state and idempotent receipts share a transactional boundary. Human recovery and observability do not authorize a booking.",
+  "subtitle": "Reference architecture, not a deployed system · data plane and business control separated",
+  "nodes": [
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Browser / App / Phone","Explicit account and time zone","Existing media/CCaaS boundary"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","One active spoken response","Native or managed cascade"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current identity / confirmation","Calendar adapter owns writes"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app ledger","Lease + version + receipt","Same partition when atomic"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: notifications","Outbox after actual commit","Not the booking authority"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Timings, conflicts, unknowns","No raw identity in traces"]}
+  ],
+  "edges": [
+    {"path":"M410 240 H530","x":430,"y":220,"label":"audio"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"tools"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"conditional commit"},
+    {"path":"M1030 535 H910","x":927,"y":514,"label":"outbox"},
+    {"path":"M535 535 H415","x":431,"y":514,"label":"events"}
+  ],
+  "notes": [
+    "Available != held != confirmed. User corrections invalidate old answer plans.",
+    "A timeout is unknown, not failed. Check the original operation before retrying a write.",
+    "PoC is a single-process synthetic state model; production needs a durable authoritative calendar."
+  ]
+}

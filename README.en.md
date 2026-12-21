@@ -2,6 +2,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Appointment conflict/lease/confirmation workbench](./site/workflows/appointment.html) · [English design FAQ](./docs/voice-appointment-slot-lease-selection-faq.en.md) · [中文](./docs/voice-appointment-slot-lease-selection-faq.md): new enterprise workflow design, not a model benchmark.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

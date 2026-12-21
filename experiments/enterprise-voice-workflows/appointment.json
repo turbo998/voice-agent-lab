@@ -1,0 +1,28 @@
+{
+  "id": "appointment-slot-lease-and-confirmation",
+  "date": "2026-12-21",
+  "kind": "architecture_and_local_state_model",
+  "provenance": "synthetic",
+  "live_provider_calls": 0,
+  "real_audio_latency_ms": null,
+  "real_model_accuracy": null,
+  "budget": {
+    "minutes": 10000, "voiceRate": 0.1, "runtimeRate": 0.02,
+    "heldCalls": 2000, "extraHoldSeconds": 6,
+    "humanMinutes": 1200, "humanRate": 0.5, "fixed": 300,
+    "currency": "USD", "expectedTotal": 2124,
+    "excluded": ["tax", "phone-number rental", "licensing", "migration", "recording not included in the assumed runtime"]
+  },
+  "latency_design_budget_ms": {
+    "provenance": "synthetic_design_target_not_measurement",
+    "end_of_turn": 350, "intent_and_policy": 200, "availability_and_hold": 600,
+    "approved_confirmation_audio": 300, "sequential_total": 1450,
+    "note": "End-to-end P95 cannot be derived by adding component percentiles. Unknown tool delay gets bounded progress and a human exit."
+  },
+  "sources": [
+    {"url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live", "checked": "2026-12-21", "fact": "Unified managed API has multiple native and STT/text/TTS configurations."},
+    {"url": "https://docs.livekit.io/agents/logic/tools/async/", "checked": "2026-12-21", "fact": "Progress updates/filler and cancellation are framework features; calendar transaction ownership remains in the application."},
+    {"url": "https://docs.livekit.io/agents/prebuilt/tasks/", "checked": "2026-12-21", "fact": "Prebuilt tasks are documented as Python beta; not automatically available in Node.js."},
+    {"url": "https://www.twilio.com/docs/voice/conversationrelay/best-practices", "checked": "2026-12-21", "fact": "Text streaming and normalization trade off latency and speaking consistency."}
+  ]
+}

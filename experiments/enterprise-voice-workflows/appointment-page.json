@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-21",
+  "title":{"zh":"预约语音Agent：先占位，再确认","en":"Appointment voice agent: hold before confirmation"},
+  "summary":{"zh":"体验抢位、改口、租期到期与幂等重试；比较语音平台不能替代预约系统的事务能力。","en":"Exercise conflicts, corrections, expiry and retries. Speech-platform selection cannot replace scheduling transactions."},
+  "model":"appointment.mjs","controller":"appointment-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-appointment-slot-lease-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-appointment-slot-lease-selection-faq.en.md",
+  "diagram":"appointment-architecture.svg","diagramAlt":"Azure reference showing voice, guarded API, conditional ledger, post-commit notifications and observability.",
+  "scenarios":[
+    {"id":"happy","zh":"正常占位与确认","en":"Hold and confirm"},
+    {"id":"race","zh":"两客户争同一版本空位","en":"Two callers contest one revision"},
+    {"id":"expired","zh":"租期边界到期","en":"Lease expires at confirmation"},
+    {"id":"corrected","zh":"改口后旧确认失效","en":"Correction invalidates old confirmation"},
+    {"id":"retry","zh":"超时后同请求幂等查询","en":"Idempotent retry of same request"}
+  ],
+  "limitations":{"zh":"单进程内存模型，不接真实日历。授权/确认布尔值仅为合成输入；生产需服务端证据、持久化和权威日历适配。","en":"Single-process in-memory model, no real calendar. Boolean authority/confirmation are synthetic inputs; production requires server evidence, persistence and an authoritative adapter."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"基准AI分钟","en":"Baseline AI minutes"},
+    {"id":"voiceRate","value":0.1,"step":0.001,"zh":"假设语音费率 USD/min","en":"Assumed voice rate USD/min"},
+    {"id":"waitSeconds","value":6,"zh":"2,000通各额外等待秒数","en":"Additional wait seconds for each of 2,000 calls"}
+  ],
+  "costNote":{"zh":"另含运行$0.02/min、人工1,200min×$0.50、固定$300。等待仅计基准外增量；税/号码/许可/迁移/未包含录音待报价。","en":"Also includes runtime $0.02/min, 1,200 human min × $0.50 and $300 fixed. Waiting is incremental only; taxes/numbers/licenses/migration/unincluded recording remain unquoted."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"语音与业务边界","en":"Speech/business boundary"},{"zh":"未测项与费用","en":"Unmeasured / cost"}],
+  "rows":[
+    [{"zh":"Azure Voice Live","en":"Azure Voice Live"},{"zh":"托管语音，企业日历拥有hold/幂等","en":"Managed speech; calendar owns holds/idempotency"},{"zh":"延迟/质量未测；模型tier与通道报价","en":"Latency/quality unmeasured; tier/channel quote"}],
+    [{"zh":"LiveKit / Pipecat","en":"LiveKit / Pipecat"},{"zh":"流程可编程，状态与运行责任归企业","en":"Programmable flow; enterprise owns state/runtime"},{"zh":"媒体、模型、运维与人工分别计量","en":"Meter media/models/operations/humans"}],
+    [{"zh":"Twilio / Retell / Vapi","en":"Twilio / Retell / Vapi"},{"zh":"验证电话/模型路径；不自动拥有日历事务","en":"Verify phone/model path; no implicit calendar transaction"},{"zh":"平台、模型、电话多腿与月费分项","en":"Platform/models/phone legs/plans itemized"}]
+  ],
+  "notes":[
+    {"zh":"“空位”“临时保留”“已确认”使用不同口播。","en":"Use different speech for available, held and confirmed."},
+    {"zh":"实际P50/P95、音色自然度与模型准确率均为未测，不补零。","en":"Actual P50/P95, naturalness and accuracy are unmeasured, not zero."},
+    {"zh":"官方图标保持原始图形，参阅仓库assets/vendor/azure-v25/NOTICE.txt。","en":"Original official icon artwork; see assets/vendor/azure-v25/NOTICE.txt."}
+  ]
+}

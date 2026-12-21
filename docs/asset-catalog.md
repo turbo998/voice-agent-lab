@@ -8,6 +8,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[企业预约占位与确认](./voice-appointment-slot-lease-selection-faq.md) · [English](./voice-appointment-slot-lease-selection-faq.en.md) · [交互工作台](../site/workflows/appointment.html) · [官方图标架构](../site/workflows/appointment-architecture.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |
