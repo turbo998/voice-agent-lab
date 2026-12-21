@@ -1,0 +1,40 @@
+{
+  "title":"Voice policy RAG: authorize retrieval, verify publication, then explain current facts",
+  "description":"Azure reference uses authenticated query-time document permission filtering in Foundry IQ/Azure AI Search. Application policy metadata verifies market, product, language, version and effective interval. Business actions remain separate.",
+  "subtitle":"A relevant citation is neither an access grant nor proof that a policy applies to the current customer",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer voice channels","Current identity and intent","Explicit market and product"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","One active spoken response","Old answer plans invalidated"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"038470497-icon-service-Azure-AI-Foundry-IQ.svg","lines":["Foundry IQ / AI Search","Query-time permissions first","Relevant authorized context"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current policy and evidence","No action approval from text"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app evidence","Applicable policy/rights epoch","Conflicts require review"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Requery / stale / conflict","No unauthorized body logs"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"question"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"guarded query"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"scoped evidence"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"publication"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"reason codes"}
+  ],
+  "zh":{
+    "title":"语音政策RAG：先授权检索，再核对发布，最后解释事实",
+    "description":"Azure参考在Foundry IQ/Azure AI Search查询时执行文档权限；应用再核对市场、产品、源语言、版本与生效期，业务动作仍独立批准。",
+    "subtitle":"相关引用不是访问授权，也不证明该政策适用于当前客户",
+    "nodeLines":[
+      ["客户语音接入","当前身份与业务意图","明确市场与产品"],
+      ["Azure Speech / Voice Live","唯一活跃语音回答","旧回答计划及时失效"],
+      ["Foundry IQ / AI Search","查询时先核对文档权限","仅相关且获准的上下文"],
+      ["API Management + 应用","当前政策与证据检查","文本不授予业务动作权限"],
+      ["Cosmos DB：证据台账","业务适用政策与权限版本","冲突证据需人工复核"],
+      ["Application Insights","重查、过期、冲突原因","未授权正文不进日志"]
+    ],
+    "edgeLabels":["问题","受控查询","范围化证据","发布版本","原因码"],
+    "notes":["权限在文档进入模型前处理；事后过滤答案不能撤回已经暴露的数据。","政策版本、市场、产品与生效期必须同时满足，当前证据冲突不取top-one强答。","本地元数据模型不是认证/ACL实现；公开文档hash仅用于溯源，不证明政策真伪。"]
+  },
+  "notes":[
+    "Apply permissions before document content reaches a model; post-filtering cannot undo exposure.",
+    "Version, market, product and effective interval all matter; conflicting current evidence is not top-one answered.",
+    "Metadata model only, not an authentication/ACL implementation. Public HTML hashes are provenance, not truth."
+  ]
+}

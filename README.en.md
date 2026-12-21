@@ -20,6 +20,8 @@
 
 [Requested service callbacks](./site/workflows/callback.html) · [English FAQ](./docs/requested-voice-callback-timezone-selection-faq.en.md) · [中文](./docs/requested-voice-callback-timezone-selection-faq.md): current permission, time zones and unknown call creation; plan-only, no dialing.
 
+[Policy-grounded voice RAG](./site/workflows/policy.html) · [English FAQ](./docs/voice-rag-policy-publication-selection-faq.en.md) · [中文](./docs/voice-rag-policy-publication-selection-faq.md): citations are not permission, and applicable policy is not always latest.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

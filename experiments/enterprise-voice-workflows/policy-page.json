@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"语音客服RAG：相关文档不等于业务适用政策","en":"Voice-support RAG: relevant documents are not applicable policy"},
+  "summary":{"zh":"权限先在查询时裁剪；适用版本/日期由权威业务系统判断，不一律强推最新政策。市场/产品/语种与冲突仍需核对。","en":"Trim permissions first. Authoritative business context selects version/as-of date, not always the newest policy; verify market/product/locale and conflicts."},
+  "model":"policy.mjs","controller":"policy-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-rag-policy-publication-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-rag-policy-publication-selection-faq.en.md",
+  "diagram":"policy-architecture.svg","diagramAlt":"Azure reference separates authenticated permission-filtered Foundry IQ retrieval, authoritative business policy publication and voice explanations.",
+  "scenarios":[
+    {"id":"ready","zh":"权限与政策均为当前版本","en":"Current permissions and policy"},
+    {"id":"permissions","zh":"权限变更，旧查询结果失效","en":"Permissions changed after retrieval"},
+    {"id":"version","zh":"业务适用版本变化，旧结果失效","en":"Applicable version changed; stale result"},
+    {"id":"market","zh":"相关内容来自另一市场","en":"Relevant content from another market"},
+    {"id":"conflict","zh":"两份当前获批事实相互冲突","en":"Conflicting approved current facts"}
+  ],
+  "limitations":{"zh":"只检查合成元数据，不执行身份认证或搜索ACL；生产必须在文档进入模型前落实查询权限，事后过滤不能撤回泄露。","en":"Synthetic metadata only, not authentication or search ACL. Production filters before model exposure; post-filtering cannot undo a leak."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"基准语音/运行分钟","en":"Baseline voice/runtime minutes"},
+    {"id":"queries","value":5000,"zh":"额外RAG查询次数","en":"Additional RAG queries"},
+    {"id":"reviewMinutes","value":500,"zh":"人工政策核对分钟","en":"Human policy-review minutes"}
+  ],
+  "costNote":{"zh":"假设语音/运行$0.12/min、查询$0.003/次、索引固定$200、更新$50、人工$0.50/min；不是Azure报价。","en":"Assumed voice/runtime $0.12/min, query $0.003, index $200, refresh $50, human $0.50/min—not an Azure quote."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"实际边界","en":"Actual boundary"},{"zh":"验收重点","en":"Verify"}],
+  "rows":[
+    [{"zh":"Foundry IQ / Azure AI Search","en":"Foundry IQ / Azure AI Search"},{"zh":"原生权限过滤与应用字符串filter能力不同","en":"Native permission filtering differs from app-managed string filters"},{"zh":"实际API/数据源/GA或preview范围、权限同步","en":"API/source/GA versus preview and permission sync"}],
+    [{"zh":"LiveKit / Pipecat外部RAG","en":"LiveKit / Pipecat external RAG"},{"zh":"框架可调工具，身份与政策版本仍由应用实现","en":"Framework tools do not supply enterprise identity/policy versions"},{"zh":"先权限裁剪，再进模型；缓存按当前范围","en":"Filter before model; scope caches to current authority"}],
+    [{"zh":"托管Agent知识库","en":"Managed agent knowledge base"},{"zh":"上传知识不证明每用户ACL或当前业务政策","en":"Uploaded knowledge does not prove per-user ACL/current policy"},{"zh":"来源、更新、删除、语种与冲突明确处理","en":"Sources, refresh/delete, locales and conflicts"}]
+  ],
+  "notes":[
+    {"zh":"检索相关性、引用、Last-Modified或hash都不是授权或政策真实性证明。","en":"Relevance, citations, Last-Modified and hashes are not authority or policy truth."},
+    {"zh":"输出仅为可草拟解释的事实引用，不批准退款/承诺或真实业务写入。","en":"Facts support a draft explanation, not refund authority or business writes."},
+    {"zh":"本班公开来源元数据在05:15冻结；真实检索/语音准确率和时延未测。","en":"Shift source metadata freezes at 05:15; actual retrieval/speech accuracy and latency are unmeasured."}
+  ]
+}

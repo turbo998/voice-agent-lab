@@ -16,6 +16,7 @@ const workflows = [
   { id: "coaching", cost: "1,850.00", case: "locale", check: x => assert.equal(x.decision.delivery, "no_score") },
   { id: "meeting", cost: "3,535.00", case: "human", check: x => assert.equal(x.plan.status, "human_has_translation_floor") },
   { id: "callback", cost: "2,185.00", case: "revoked", check: x => assert.equal(x.decision.action, "cancel_plan") },
+  { id: "policy", cost: "1,715.00", case: "conflict", check: x => assert.equal(x.decision.status, "conflicting_current_evidence_requires_review") },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {

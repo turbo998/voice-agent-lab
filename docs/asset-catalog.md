@@ -24,6 +24,8 @@
 
 [客户请求服务回拨](./requested-voice-callback-timezone-selection-faq.md) · [English](./requested-voice-callback-timezone-selection-faq.en.md) · [工作台](../site/workflows/callback.html) · [架构](../site/workflows/callback-architecture.zh-CN.svg)。
 
+[语音政策RAG](./voice-rag-policy-publication-selection-faq.md) · [English](./voice-rag-policy-publication-selection-faq.en.md) · [工作台](../site/workflows/policy.html) · [架构](../site/workflows/policy-architecture.zh-CN.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |
