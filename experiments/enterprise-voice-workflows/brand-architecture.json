@@ -1,0 +1,40 @@
+{
+  "title":"Brand voice: qualify rights, model pairing and current use independently",
+  "description":"Azure reference separates reviewed voice-use rights, provider qualification, current asset/model registry, synthesis/playback gating and bounded retirement receipts.",
+  "subtitle":"A provider consent record is not unlimited brand use; disabling an app is not global audio deletion",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Brand voice governance","Reviewed rights and purposes","No real talent audio here"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current scope and expiry","Generation/playback gate"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech","Custom voice/model pair","Actual markup capabilities"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app registry","Asset and rights revisions","Reviewed cached audio"]},
+    {"x":535,"y":455,"width":370,"height":160,"plane":"business","lines":["Retirement workflow","Stop new use and stale replay","Provider receipts separate"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Scope / model / expiry","No voice identity evidence"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"approved use"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"qualified"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"version"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"withdrawal"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"receipt"}
+  ],
+  "zh":{
+    "title":"品牌音色：声音权利、模型组合与当前用途分别验收",
+    "description":"Azure参考将已审声音用途、厂商资格、音色/模型注册、生成/回放门禁与有限退役收据分开。",
+    "subtitle":"厂商同意记录不等于无限品牌用途；应用停用也不证明全球音频已删除",
+    "nodeLines":[
+      ["品牌音色治理","已审声音权利与用途","本例没有真实人才音频"],
+      ["API Management + 应用","当前用途范围与到期","生成/回放分别检查"],
+      ["Azure Speech","已验收定制voice/model","实际markup能力"],
+      ["Cosmos DB：应用注册表","资产与权限版本","已审缓存音频"],
+      ["退役工作流","停止新用和旧范围回放","厂商处理收据独立核对"],
+      ["Application Insights","用途、模型与到期原因","不是声音身份证据"]
+    ],
+    "edgeLabels":["已审用途","已验收","版本","撤销","收据"],
+    "notes":["权利审查、厂商准入与音质验收独立；取得录音不等于三者都满足。","音色、模型、文字或权限版本变化时，旧缓存回放必须重新核对。","合成元数据而非真实克隆或法律结论；退役收据不证明全部副本或已播放声音可撤回。"]
+  },
+  "notes":[
+    "Rights review, provider eligibility and audio quality are separate; recordings alone establish none.",
+    "Changed voice, model, content or rights revisions require current checks before cached replay.",
+    "Synthetic metadata, not cloning or legal advice; tracked retirement receipts do not prove global erasure."
+  ]
+}

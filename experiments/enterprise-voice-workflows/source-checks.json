@@ -1,7 +1,7 @@
 {
   "kind": "official_public_document_metadata",
   "shift": "2026-12-21",
-  "collection_complete": false,
+  "collection_complete": true,
   "stop_at": "2026-12-22T05:15:00+08:00",
   "live_provider_calls": 0,
   "real_model_performance": "not_measured",
@@ -9,8 +9,8 @@
   "sources": [
     {
       "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
-      "observations": 4,
-      "successful": 4,
+      "observations": 11,
+      "successful": 11,
       "unconfirmed": 0,
       "distinct_html_hashes": [
         "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca"
@@ -18,8 +18,8 @@
     },
     {
       "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
-      "observations": 4,
-      "successful": 4,
+      "observations": 10,
+      "successful": 10,
       "unconfirmed": 0,
       "distinct_html_hashes": [
         "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f"
@@ -27,14 +27,20 @@
     },
     {
       "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
-      "observations": 4,
-      "successful": 4,
+      "observations": 10,
+      "successful": 10,
       "unconfirmed": 0,
       "distinct_html_hashes": [
         "47710c286f9d98a4e67980e3f9cf6754afa9240a6c00795b9dfa3d07f18c52a2",
         "49a8d8e70729a902a8531fe9989bcf53b2f672eeacaf6fa181dc817b4d09c44a",
         "0a0734d9612baf4c2dbc48c9a3f015bf58fd135fc89a3a0013c9776db32e1057",
-        "dcf610a9cf9f119bfa158f369f0060f27debfa8a68688e31c9d37f8f6c1873b2"
+        "dcf610a9cf9f119bfa158f369f0060f27debfa8a68688e31c9d37f8f6c1873b2",
+        "8fa81a791f83e02eab64e55d3d33846ffd629989a7eb85d710d5a4abdf07b972",
+        "77f04b1b452e290a28f818de62f0ae89a892e9837e8df5573a9d0de621bce8d2",
+        "bfc4d9a89edea7641c039f0c6a499e7194790a250011a6e320ed289ded16d286",
+        "684e4fb3c982a25a0bcea65f33e6fdf435205fdce7e152a1888be47757bf197b",
+        "b42e338e248b88b32a2ee4d6a163f4925da0f9eba6233aa0dace302bb49b5cec",
+        "5521209b3877e114f4ba00d8c0223c77d8c31c65da9e987287e03630feb4c9eb"
       ]
     }
   ],
@@ -134,6 +140,158 @@
       "bytes": 53605,
       "sha256": "dcf610a9cf9f119bfa158f369f0060f27debfa8a68688e31c9d37f8f6c1873b2",
       "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T02:42:14.2217083+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T02:42:15.9857745+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T02:42:17.5002136+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53644,
+      "sha256": "8fa81a791f83e02eab64e55d3d33846ffd629989a7eb85d710d5a4abdf07b972",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T03:12:19.3267209+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T03:12:20.7678584+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T03:12:22.0915500+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53630,
+      "sha256": "77f04b1b452e290a28f818de62f0ae89a892e9837e8df5573a9d0de621bce8d2",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T03:42:26.3435637+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T03:42:28.3732708+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T03:42:29.4846856+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53690,
+      "sha256": "bfc4d9a89edea7641c039f0c6a499e7194790a250011a6e320ed289ded16d286",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T04:12:35.7483415+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T04:12:37.5933443+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T04:12:38.4874836+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53562,
+      "sha256": "684e4fb3c982a25a0bcea65f33e6fdf435205fdce7e152a1888be47757bf197b",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T04:42:40.2269698+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T04:42:41.6580860+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T04:42:45.3257459+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53580,
+      "sha256": "b42e338e248b88b32a2ee4d6a163f4925da0f9eba6233aa0dace302bb49b5cec",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T05:12:47.5780130+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T05:12:49.5781794+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/send-image-input-voice-agent",
+      "status": 200,
+      "bytes": 71788,
+      "sha256": "e5e11078db8d23c4180dfaca5f90440c542ef6aa3575117aa5bb3b569d4eab8f",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
+    },
+    {
+      "checked_at": "2026-12-22T05:12:51.0854058+08:00",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "status": 200,
+      "bytes": 53601,
+      "sha256": "5521209b3877e114f4ba00d8c0223c77d8c31c65da9e987287e03630feb4c9eb",
+      "last_modified": ""
+    },
+    {
+      "checked_at": "2026-12-22T05:14:59.6497509+08:00",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment",
+      "status": 200,
+      "bytes": 115166,
+      "sha256": "65a4e9a220404e34e21069df8d76b3edcdbecaed7ab02072bacba6e55a88bbca",
+      "last_modified": "Wed, 16 Dec 2026 01:09:42 GMT"
     }
   ]
 }

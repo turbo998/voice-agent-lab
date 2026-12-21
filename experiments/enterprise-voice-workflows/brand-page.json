@@ -1,0 +1,36 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"企业品牌音色：有录音不等于可克隆，有授权不等于平台准入","en":"Brand voice: recordings are not cloning rights; rights are not platform eligibility"},
+  "summary":{"zh":"声音权利、厂商资格、具体voice/model质量与运行用途分别核验；模型升级、缓存回放和撤销不能绕过当前范围。","en":"Verify rights, provider eligibility, exact voice/model quality and runtime scope separately; upgrades, cached playback and withdrawal obey current approval."},
+  "model":"brand.mjs","controller":"brand-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-qualification-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-qualification-selection-faq.en.md",
+  "diagram":"brand-architecture.svg","diagramAlt":"Azure reference separates voice-use rights review, provider eligibility, qualified voice/model pairs, generation/playback scope and retirement receipts.",
+  "scenarios":[
+    {"id":"ready","zh":"范围与voice/model资格均匹配","en":"Scope and voice/model qualification match"},
+    {"id":"revoked","zh":"授权撤销，旧队列和缓存不得再用","en":"Rights withdrawn; no new use or stale replay"},
+    {"id":"scope","zh":"客服音色被拿去新广告用途","en":"Support voice used for unapproved advertising"},
+    {"id":"model","zh":"同一voice升级到未验收模型","en":"Same voice on an unqualified new model"},
+    {"id":"ssml","zh":"请求SSML，但该模型不支持","en":"SSML required but model does not support it"},
+    {"id":"cache","zh":"旧权限版本的缓存音频","en":"Cached audio carries old rights epoch"},
+    {"id":"retire","zh":"应用停用不等于厂商数据已删","en":"Application disable is not provider-data deletion"}
+  ],
+  "limitations":{"zh":"仅合成权限/资产元数据，不处理真实声音、身份、同意录音或克隆；布尔门禁不是法律审查或平台资格认证。","en":"Synthetic rights/asset metadata only. No real voice, identity, consent audio or cloning; booleans are not legal review or platform certification."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"假设输出音频分钟","en":"Assumed output audio minutes"},
+    {"id":"preparation","value":900,"zh":"一次性素材/录音准备USD","en":"One-time recording/preparation USD"},
+    {"id":"qaMinutes","value":200,"zh":"人工音质核验分钟","en":"Human audio-review minutes"}
+  ],
+  "costNote":{"zh":"归一化假设$0.06/输出分钟，准备$900、训练$300、hosting$150、QA$0.50/min；首期合成$2,050，不是实际计费单位或报价。","en":"Normalized assumption $0.06/output minute, preparation $900, training $300, hosting $150 and QA $0.50/min: synthetic first-period $2,050, not actual billing units or a quote."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"实际边界","en":"Boundary"},{"zh":"先验收","en":"Verify first"}],
+  "rows":[
+    [{"zh":"标准库存音色","en":"Standard catalog voice"},{"zh":"无需自建人才音色，但仍有许可/模型条款","en":"No custom talent voice creation, still subject to license/model terms"},{"zh":"风格、语种、话术和品牌可接受性","en":"Style, languages, wording and brand fit"}],
+    [{"zh":"Azure custom voice","en":"Azure custom voice"},{"zh":"limited access、明确人才同意与具体端点","en":"Limited access, explicit talent consent and actual endpoint"},{"zh":"准入、用途、voice/model/SSML与成本","en":"Eligibility, purpose, voice/model/SSML and cost"}],
+    [{"zh":"ElevenLabs PVC / IVC","en":"ElevenLabs PVC / IVC"},{"zh":"PVC本人验证与IVC权限要求不能互换","en":"PVC self-verification and IVC rights requirements differ"},{"zh":"模型版本、共享路径、语言、markup与回放权限","en":"Model, sharing path, language, markup and playback scope"}]
+  ],
+  "notes":[
+    {"zh":"当前Eleven v4/v4 Turbo文档写明不支持SSML；品牌音色不能盲目复用旧模型参数。","en":"Current Eleven v4/v4 Turbo documentation says no SSML; a branded voice cannot blindly reuse older-model settings."},
+    {"zh":"撤销需停止新生成与不合范围回放；不能召回已经说出或分发的声音。","en":"Withdrawal gates new synthesis and out-of-scope replay; it cannot recall already played or distributed speech."},
+    {"zh":"真实相似度、MOS、跨语种表现、首音与训练时长均未测。","en":"Actual likeness, MOS, cross-language quality, first audio and training time are unmeasured."}
+  ]
+}

@@ -5,8 +5,12 @@ import { pathToFileURL } from "node:url";
 import { chromium } from "@playwright/test";
 
 let browser;
-before(async () => { browser = await chromium.launch({ headless: true }); });
-after(async () => { await browser?.close(); });
+let browserServer;
+before(async () => {
+  browserServer = await chromium.launchServer({ headless: true });
+  browser = await chromium.connect(browserServer.wsEndpoint());
+});
+after(async () => { await browserServer?.kill(); });
 const workflows = [
   { id: "appointment", cost: "2,124.00", case: "expired", check: x => assert.equal(x.result.reason, "lease_expired") },
   { id: "visual", cost: "1,910.00", case: "revoked", check: x => assert.equal(x.result.reason, "capture_consent_required") },
@@ -31,6 +35,7 @@ const workflows = [
     assert.equal(x.decision.completedMeasuredTurns, 0);
   } },
   { id: "attribution", cost: "2,250.00", case: "restart", check: x => assert.equal(x.decision.status, "verify_unique_current_speaker_binding") },
+  { id: "brand", cost: "2,050.00", case: "cache", check: x => assert.equal(x.decision.status, "reject_stale_or_unreviewed_cached_audio") },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {

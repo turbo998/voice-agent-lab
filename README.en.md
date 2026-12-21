@@ -32,6 +32,8 @@
 
 [Meeting speaker/action attribution](./site/workflows/attribution.html) · [English FAQ](./docs/meeting-speaker-action-attribution-selection-faq.en.md) · [中文](./docs/meeting-speaker-action-attribution-selection-faq.md): Guest-1 is not identity; speaker attribution and named-owner approval differ.
 
+[Brand voice/model qualification](./site/workflows/brand.html) · [English FAQ](./docs/enterprise-brand-voice-qualification-selection-faq.en.md) · [中文](./docs/enterprise-brand-voice-qualification-selection-faq.md): rights, provider eligibility, exact voice/model quality and cached-playback scope are independent.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

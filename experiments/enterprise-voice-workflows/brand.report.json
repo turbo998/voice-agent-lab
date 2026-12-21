@@ -1,0 +1,514 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "brand",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "企业品牌音色：有录音不等于可克隆，有授权不等于平台准入",
+    "en": "Brand voice: recordings are not cloning rights; rights are not platform eligibility"
+  },
+  "summary": {
+    "zh": "声音权利、厂商资格、具体voice/model质量与运行用途分别核验；模型升级、缓存回放和撤销不能绕过当前范围。",
+    "en": "Verify rights, provider eligibility, exact voice/model quality and runtime scope separately; upgrades, cached playback and withdrawal obey current approval."
+  },
+  "costNote": {
+    "zh": "归一化假设$0.06/输出分钟，准备$900、训练$300、hosting$150、QA$0.50/min；首期合成$2,050，不是实际计费单位或报价。",
+    "en": "Normalized assumption $0.06/output minute, preparation $900, training $300, hosting $150 and QA $0.50/min: synthetic first-period $2,050, not actual billing units or a quote."
+  },
+  "limitations": {
+    "zh": "仅合成权限/资产元数据，不处理真实声音、身份、同意录音或克隆；布尔门禁不是法律审查或平台资格认证。",
+    "en": "Synthetic rights/asset metadata only. No real voice, identity, consent audio or cloning; booleans are not legal review or platform certification."
+  },
+  "notes": [
+    {
+      "zh": "当前Eleven v4/v4 Turbo文档写明不支持SSML；品牌音色不能盲目复用旧模型参数。",
+      "en": "Current Eleven v4/v4 Turbo documentation says no SSML; a branded voice cannot blindly reuse older-model settings."
+    },
+    {
+      "zh": "撤销需停止新生成与不合范围回放；不能召回已经说出或分发的声音。",
+      "en": "Withdrawal gates new synthesis and out-of-scope replay; it cannot recall already played or distributed speech."
+    },
+    {
+      "zh": "真实相似度、MOS、跨语种表现、首音与训练时长均未测。",
+      "en": "Actual likeness, MOS, cross-language quality, first audio and training time are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/brand.mjs": "222389fd87a7f8d58b4548d7191cc31b6f7d2c7373afac62fafdc238e29f3baa",
+    "experiments/enterprise-voice-workflows/brand-controller.mjs": "11ef13d41c52a973b8e942cae7e2db9cc46c0d380a66d79e50b04ab6dc64c203",
+    "experiments/enterprise-voice-workflows/brand-page.json": "99f26412e1b13941630c9d872a11213482b8a431db18c774876905fa2a0fc20e",
+    "site/workflows/brand.html": "52e71c9f103d292d997d81056af070f6283d35e7948fd14db375204b1f751ea5",
+    "site/workflows/brand-architecture.svg": "b273c523740c68b010695d4023edf5fc6f4a2027cacab2232865c5642530294f",
+    "site/workflows/brand-architecture.zh-CN.svg": "1e6cc33aad3076cb7469f374371c1c5b3c00136f6fb85c1bb6b6812d0d3249b8"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "preparation": 900,
+    "qaMinutes": 200
+  },
+  "defaultBudgetUsd": 2050,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1750
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2050
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 2650
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "范围与voice/model资格均匹配",
+        "en": "Scope and voice/model qualification match"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "approved",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          }
+        },
+        "decision": {
+          "status": "ready_for_guarded_synthesis_not_generated",
+          "snapshot": {
+            "tenant": "demo-tenant",
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3"
+          },
+          "actionExecuted": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "revoked",
+      "label": {
+        "zh": "授权撤销，旧队列和缓存不得再用",
+        "en": "Rights withdrawn; no new use or stale replay"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "revoked",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          }
+        },
+        "decision": {
+          "status": "stop_new_use_and_stale_replay",
+          "actionExecuted": false,
+          "deletionProven": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "scope",
+      "label": {
+        "zh": "客服音色被拿去新广告用途",
+        "en": "Support voice used for unapproved advertising"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "approved",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "advertising",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          }
+        },
+        "decision": {
+          "status": "request_outside_approved_voice_use_scope",
+          "actionExecuted": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "model",
+      "label": {
+        "zh": "同一voice升级到未验收模型",
+        "en": "Same voice on an unqualified new model"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "approved",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "unqualified-new-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          }
+        },
+        "decision": {
+          "status": "requalify_exact_voice_model_pair",
+          "actionExecuted": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "ssml",
+      "label": {
+        "zh": "请求SSML，但该模型不支持",
+        "en": "SSML required but model does not support it"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "approved",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": false,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": true
+          }
+        },
+        "decision": {
+          "status": "select_qualified_markup_capable_path",
+          "actionExecuted": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "cache",
+      "label": {
+        "zh": "旧权限版本的缓存音频",
+        "en": "Cached audio carries old rights epoch"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "playback",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "approved",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          },
+          "cached": {
+            "tenant": "demo-tenant",
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v1",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "audioReviewed": true
+          }
+        },
+        "decision": {
+          "status": "reject_stale_or_unreviewed_cached_audio",
+          "actionExecuted": false
+        },
+        "retirement": null,
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "retire",
+      "label": {
+        "zh": "应用停用不等于厂商数据已删",
+        "en": "Application disable is not provider-data deletion"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "nowMs": 1500,
+          "phase": "generate",
+          "asset": {
+            "tenant": "demo-tenant",
+            "id": "demo-voice",
+            "revision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "qualifiedModel": "demo-qualified-model",
+            "rightsReference": "demo-reviewed-record",
+            "status": "revoked",
+            "expiresAtMs": 2000,
+            "rightsReviewed": true,
+            "providerEligibilityVerified": true,
+            "voiceQualificationVerified": true,
+            "supportsSsml": true,
+            "locales": [
+              "en-US",
+              "zh-CN"
+            ],
+            "channels": [
+              "service"
+            ],
+            "purposes": [
+              "customer-support"
+            ]
+          },
+          "request": {
+            "voiceId": "demo-voice",
+            "assetRevision": "voice-v2",
+            "consentEpoch": "rights-v2",
+            "model": "demo-qualified-model",
+            "locale": "en-US",
+            "channel": "service",
+            "purpose": "customer-support",
+            "contentRevision": "text-v3",
+            "requiresSsml": false
+          }
+        },
+        "decision": {
+          "status": "stop_new_use_and_stale_replay",
+          "actionExecuted": false,
+          "deletionProven": false
+        },
+        "retirement": {
+          "trackedStepsComplete": false,
+          "unconfirmed": [
+            "providerEndpointRetired",
+            "providerDataRequestCompleted",
+            "applicationCachePurged"
+          ],
+          "scope": "Tracked receipts only, not proof of global erasure or recall of already played/distributed audio"
+        },
+        "actualAudioOrCloneCreated": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 14,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:57:52.256Z",
+  "gitBaseRevision": "e6a1d8763ca3bed50aa7436e8020f7b322ba145b"
+}

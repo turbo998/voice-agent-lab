@@ -3,14 +3,15 @@ import { createHash } from "node:crypto";
 import { readFile, readdir } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
-import { after, before, test } from "node:test";
+import { after, test } from "node:test";
+import { runInNewContext } from "node:vm";
 import { chromium } from "@playwright/test";
 
 const root = resolve("experiments", "enterprise-voice-workflows");
 const ids = (await readdir(root)).filter(name => name.endsWith("-page.json")).map(name => name.slice(0, -10));
 let browser;
-before(async () => { browser = await chromium.launch({ headless: true }); });
-after(async () => { await browser?.close(); });
+let browserServer;
+after(async () => { await browserServer?.kill(); });
 test("sealed synthetic evidence matches source inputs and never supplies real-model scores or latency", async () => {
   for (const id of ids) {
     const report = JSON.parse(await readFile(resolve(root, `${id}.report.json`), "utf8"));
@@ -21,6 +22,15 @@ test("sealed synthetic evidence matches source inputs and never supplies real-mo
     assert.equal(report.modelMeasurements.modelConfidence, null);
     assert.equal(report.localExecutionCount, report.cases.length * 2);
     assert.ok(report.cases.every(item => item.exactLocalRepeat));
+    const spec = JSON.parse(await readFile(resolve(root, `${id}-page.json`), "utf8"));
+    const model = (await readFile(resolve(root, spec.model), "utf8")).replace(/^export /gm, "");
+    const controller = await readFile(resolve(root, spec.controller), "utf8");
+    const replay = JSON.parse(runInNewContext(`${model}\n${controller}\nJSON.stringify({
+      cases: ${JSON.stringify(report.cases.map(item => item.id))}.map(id => ({id, output: runScenario(id)})),
+      budget: calculateCost(${JSON.stringify(report.defaultInputs)})
+    })`, { structuredClone }, { timeout: 5000 }));
+    assert.deepEqual(replay.cases, report.cases.map(({ id: caseId, output }) => ({ id: caseId, output })), `${id} source replay`);
+    assert.equal(replay.budget, report.defaultBudgetUsd, `${id} budget replay`);
     for (const [file, expected] of Object.entries(report.sourceInputSha256)) {
       const text = (await readFile(resolve(...file.split("/")), "utf8")).replaceAll("\r\n", "\n");
       assert.equal(createHash("sha256").update(text).digest("hex"), expected, `${id}: ${file}`);
@@ -28,6 +38,8 @@ test("sealed synthetic evidence matches source inputs and never supplies real-mo
   }
 });
 test("each bilingual seven-card report is offline, exactly 4:5 and unclipped on desktop and mobile", async () => {
+  browserServer = await chromium.launchServer({ headless: true });
+  browser = await chromium.connect(browserServer.wsEndpoint());
   const failures = [];
   for (const id of ids) {
     for (const suffix of ["", ".zh-CN"]) {

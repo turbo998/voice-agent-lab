@@ -43,6 +43,8 @@
 
 [会议发言与行动项归属](./site/workflows/attribution.html) · [中文FAQ](./docs/meeting-speaker-action-attribution-selection-faq.md) · [English](./docs/meeting-speaker-action-attribution-selection-faq.en.md)：Guest-1不是身份，说话人与具名行动负责人分别确认。
 
+[品牌音色与模型资格](./site/workflows/brand.html) · [中文FAQ](./docs/enterprise-brand-voice-qualification-selection-faq.md) · [English](./docs/enterprise-brand-voice-qualification-selection-faq.en.md)：声音权利、平台准入、voice/model质量与缓存回放范围独立核验。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

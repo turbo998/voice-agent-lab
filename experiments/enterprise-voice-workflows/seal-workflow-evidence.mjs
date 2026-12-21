@@ -13,8 +13,9 @@ if (!ids.length || new Set(ids).size !== ids.length || ids.some(id => !/^[a-z0-9
 const hash = bytes => createHash("sha256").update(bytes.toString("utf8").replaceAll("\r\n", "\n")).digest("hex");
 const root = resolve("experiments", "enterprise-voice-workflows");
 const gitBase = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
-const browser = await chromium.launch({ headless: true });
+const browserServer = await chromium.launchServer({ headless: true });
 try {
+  const browser = await chromium.connect(browserServer.wsEndpoint());
   for (const id of ids) {
     const spec = JSON.parse(await readFile(resolve(root, `${id}-page.json`), "utf8"));
     const sourceHashes = {};
@@ -71,4 +72,4 @@ try {
       console.log(JSON.stringify({ id, mode: verify ? "verified" : "sealed", cases: cases.length, executions: payload.localExecutionCount, budgetUsd }));
     } finally { await page.close(); }
   }
-} finally { await browser.close(); }
+} finally { await browserServer.kill(); }

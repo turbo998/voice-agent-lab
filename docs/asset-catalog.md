@@ -36,6 +36,8 @@
 
 [会议发言与行动项归属](./meeting-speaker-action-attribution-selection-faq.md) · [English](./meeting-speaker-action-attribution-selection-faq.en.md) · [工作台](../site/workflows/attribution.html) · [架构](../site/workflows/attribution-architecture.zh-CN.svg)。
 
+[品牌音色与模型资格](./enterprise-brand-voice-qualification-selection-faq.md) · [English](./enterprise-brand-voice-qualification-selection-faq.en.md) · [工作台](../site/workflows/brand.html) · [架构](../site/workflows/brand-architecture.zh-CN.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |
