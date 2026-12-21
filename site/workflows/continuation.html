@@ -1,0 +1,187 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>跨渠道服务恢复：接着处理，不重放旧动作 / Cross-channel continuation: resume service, not old actions</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="跨渠道服务恢复：接着处理，不重放旧动作" data-en="Cross-channel continuation: resume service, not old actions" >跨渠道服务恢复：接着处理，不重放旧动作</h1><p data-zh="电话断开后从App继续，重建当前身份、业务状态与唯一控制者；媒体重连不等于业务恢复。" data-en="Continue from phone to app with current identity, business state and one owner. Media reconnection is not business recovery." >电话断开后从App继续，重建当前身份、业务状态与唯一控制者；媒体重连不等于业务恢复。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-cross-channel-continuation-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-cross-channel-continuation-selection-faq.en.md">English FAQ</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="无在途业务，可进入当前业务核验" data-en="No pending work; current business validation">无在途业务，可进入当前业务核验</option><option value="unknown" data-zh="原提交结果未知，先对账" data-en="Unknown original result; reconcile first">原提交结果未知，先对账</option><option value="race" data-zh="网页与手机争同一控制权版本" data-en="Web and mobile contest one owner epoch">网页与手机争同一控制权版本</option><option value="old-owner" data-zh="旧电话通道试图继续写入" data-en="Old phone owner attempts a write">旧电话通道试图继续写入</option><option value="wrong-account" data-zh="持链接但登录另一账户" data-en="Reference holder signed into another account">持链接但登录另一账户</option><option value="expired" data-zh="恢复引用到期" data-en="Continuation reference expired">恢复引用到期</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="仅本地合成状态，布尔身份/确认不能用作生产凭据。允许结果也只是进入权威业务系统再核验，不直接执行。" data-en="Local synthetic state only; Boolean identity/confirmation are not production credentials. Allowed means proceed to authoritative validation, not execute." class="muted">仅本地合成状态，布尔身份/确认不能用作生产凭据。允许结果也只是进入权威业务系统再核验，不直接执行。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="基准AI分钟" data-en="Baseline AI minutes" >基准AI分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="新旧通道重叠额外分钟" data-en="Extra overlapping old/new channel minutes" >新旧通道重叠额外分钟</span><input id="overlap" type="number" value="100" min="0" step="1"></label><label><span data-zh="额外业务对账读取次数" data-en="Additional business reconciliation reads" >额外业务对账读取次数</span><input id="reads" type="number" value="2000" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设语音+运行$0.12/min、读取$0.001/次、人工1,000min×$0.50、固定$300；不是厂商报价。" data-en="Assumed voice/runtime $0.12/min, reads $0.001 each, 1,000 human min × $0.50 and $300 fixed—not vendor quotes." class="muted">假设语音+运行$0.12/min、读取$0.001/次、人工1,000min×$0.50、固定$300；不是厂商报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="continuation-architecture.svg" alt="Cross-channel media sessions use an authoritative business continuation registry with explicit owner epoch and original-operation reconciliation."><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="选择" data-en="Option" >选择</th><th data-zh="恢复边界" data-en="Recovery boundary" >恢复边界</th><th data-zh="责任与计费" data-en="Ownership and cost" >责任与计费</th></tr></thead><tbody><tr><td data-zh="供应商会话恢复" data-en="Provider session resumption" >供应商会话恢复</td><td data-zh="按API/型号保留媒体或模型上下文" data-en="API/model-specific media or model context" >按API/型号保留媒体或模型上下文</td><td data-zh="不包含企业身份、事务与人工接管" data-en="Not enterprise identity, transactions or human takeover" >不包含企业身份、事务与人工接管</td></tr><tr><td data-zh="应用级业务恢复" data-en="Application business continuation" >应用级业务恢复</td><td data-zh="权威业务记录、当前身份、控制权版本" data-en="Authoritative records, current identity and owner epoch" >权威业务记录、当前身份、控制权版本</td><td data-zh="后端状态、对账、重叠通道与运维" data-en="State, reconciliation, overlapping media and operations" >后端状态、对账、重叠通道与运维</td></tr><tr><td data-zh="人工续办" data-en="Human continuation" >人工续办</td><td data-zh="带当前上下文接手，不重报所有信息" data-en="Receive current context, not re-collect everything" >带当前上下文接手，不重报所有信息</td><td data-zh="人工容量与回执验证仍需预留" data-en="Reserve human capacity and verify receipts" >人工容量与回执验证仍需预留</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="一条链接不是身份证明；使用既有身份库/会话认证，不设计自制加密令牌。" data-en="A link is not identity. Use established authentication, not a custom cryptographic token." >一条链接不是身份证明；使用既有身份库/会话认证，不设计自制加密令牌。</li><li data-zh="原操作结果未知不得自动重放；控制权切换使旧通道失去新写权限。" data-en="Unknown original execution cannot be replayed; owner changes fence old-channel writes." >原操作结果未知不得自动重放；控制权切换使旧通道失去新写权限。</li><li data-zh="真实恢复率、P50/P95、模型质量均未测。" data-en="Actual recovery rates, P50/P95 and model quality are unmeasured." >真实恢复率、P50/P95、模型质量均未测。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function resumeString(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function resumeInt(value, field) {
+  if (!Number.isSafeInteger(value) || value < 0) throw new TypeError(`${field} must be a nonnegative safe integer`);
+}
+function resumeKey(tenant, businessId) {
+  return JSON.stringify([tenant, businessId]);
+}
+class ContinuationRegistry {
+  #records = new Map();
+  register(input) {
+    for (const field of ["tenant", "businessId", "subject", "owner", "operationId"]) resumeString(input[field], field);
+    for (const field of ["expiresMs", "epoch"]) resumeInt(input[field], field);
+    if (!["none", "pending", "unknown", "committed"].includes(input.operationState)) throw new TypeError("Invalid operation state");
+    const key = resumeKey(input.tenant, input.businessId);
+    if (this.#records.has(key)) throw new Error("Business record already registered");
+    this.#records.set(key, Object.fromEntries(["tenant", "businessId", "subject", "owner",
+      "operationId", "expiresMs", "epoch", "operationState"].map(k => [k, input[k]])));
+  }
+  claim(input) {
+    for (const field of ["tenant", "businessId", "subject", "newOwner"]) resumeString(input[field], field);
+    for (const field of ["nowMs", "expectedEpoch"]) resumeInt(input[field], field);
+    if (typeof input.currentAuthorization !== "boolean") throw new TypeError("currentAuthorization must be explicit");
+    const state = this.#records.get(resumeKey(input.tenant, input.businessId));
+    if (!input.currentAuthorization || !state || state.subject !== input.subject || input.nowMs >= state.expiresMs) {
+      return { status: "unavailable", reason: "current_authorized_business_context_required" };
+    }
+    if (state.epoch !== input.expectedEpoch) return { status: "conflict", reason: "refresh_owner_epoch" };
+    if (!Number.isSafeInteger(state.epoch + 1)) throw new RangeError("Epoch overflow");
+    state.epoch++;
+    state.owner = input.newOwner;
+    return { status: "claimed", owner: state.owner, epoch: state.epoch,
+      operationId: state.operationId, operationState: state.operationState,
+      next: ["unknown", "pending"].includes(state.operationState) ? "reconcile_original_operation" : "review_current_business_state" };
+  }
+  authorizeNewWrite(input) {
+    for (const field of ["tenant", "businessId", "subject", "owner"]) resumeString(input[field], field);
+    for (const field of ["nowMs", "epoch"]) resumeInt(input[field], field);
+    for (const field of ["currentAuthorization", "currentConfirmation"]) {
+      if (typeof input[field] !== "boolean") throw new TypeError(`${field} must be explicit`);
+    }
+    const state = this.#records.get(resumeKey(input.tenant, input.businessId));
+    if (!state || !input.currentAuthorization || !input.currentConfirmation || state.subject !== input.subject
+      || state.owner !== input.owner || state.epoch !== input.epoch || input.nowMs >= state.expiresMs) {
+      return { allowed: false, reason: "current_owner_authority_and_confirmation_required" };
+    }
+    if (state.operationState !== "none") return { allowed: false, reason: "reconcile_or_report_original_operation" };
+    return { allowed: true, reason: "ready_for_authoritative_business_validation" };
+  }
+}
+function continuationBudget(input) {
+  for (const field of ["minutes", "voiceRate", "runtimeRate", "overlapMinutes", "extraReads", "readRate",
+    "humanMinutes", "humanRate", "fixed"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = (input.minutes + input.overlapMinutes) * (input.voiceRate + input.runtimeRate)
+    + input.extraReads * input.readRate + input.humanMinutes * input.humanRate + input.fixed;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+function runScenario(id) {
+  const registry = new ContinuationRegistry();
+  const record = { tenant: "demo-tenant", businessId: "demo-case", subject: "demo-account", owner: "demo-phone",
+    operationId: "demo-original-op", expiresMs: 2000, epoch: 0, operationState: id === "ready" ? "none" : "unknown" };
+  registry.register(record);
+  const claim = { tenant: record.tenant, businessId: record.businessId, subject: record.subject,
+    newOwner: "demo-web", expectedEpoch: 0, nowMs: 1500, currentAuthorization: true };
+  if (id === "wrong-account") claim.subject = "demo-other-account";
+  else if (id === "expired") claim.nowMs = 2000;
+  else if (!["ready", "unknown", "race", "old-owner"].includes(id)) throw new Error("Unknown synthetic scenario");
+  const result = registry.claim(claim);
+  const write = { tenant: record.tenant, businessId: record.businessId, subject: record.subject,
+    owner: id === "old-owner" ? "demo-phone" : "demo-web", epoch: id === "old-owner" ? 0 : 1,
+    nowMs: 1500, currentAuthorization: true, currentConfirmation: true };
+  return { claim: result, secondClaim: id === "race" ? registry.claim({ ...claim, newOwner: "demo-mobile" }) : "not requested",
+    newWrite: registry.authorizeNewWrite(write), noMediaOrIdentityProviderCalls: true };
+}
+function calculateCost(input) {
+  return continuationBudget({ minutes: input.minutes, voiceRate: 0.1, runtimeRate: 0.02,
+    overlapMinutes: input.overlap, extraReads: input.reads, readRate: 0.001,
+    humanMinutes: 1000, humanRate: 0.5, fixed: 300 });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

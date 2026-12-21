@@ -1,0 +1,25 @@
+{
+  "title":"Cross-channel continuation: one business case, current identity, one active owner",
+  "description":"Phone and app media sessions are separate from enterprise business state. An authenticated app reads the original operation and claims a new owner epoch. Unknown results require reconciliation. Azure reference only.",
+  "subtitle":"Keep customer intent and verified facts; do not inherit stale authentication or replay pending writes",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Phone / browser / App","Separate media sessions","Current account sign-in"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","New/resumed speech context","Not business-state authority"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Current subject and scope","Claim owner epoch atomically"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: case ledger","Original operation / receipt","Pending != not executed"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"10836-icon-service-Azure-Service-Bus.svg","lines":["Service Bus: handoff events","Notify old owner to yield","Epoch check remains final"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Reclaim/conflict/unknown","No credentials in deep links"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"media"},
+    {"path":"M905 240 H1025","x":920,"y":220,"label":"business"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"current owner epoch"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"handoff"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"events"}
+  ],
+  "notes":[
+    "Reconnect the media, refresh identity, reconcile original work, then request current confirmation.",
+    "Possession of a continuation reference is not permission. Old owner epochs cannot start new writes.",
+    "Local state model only: no identity provider, phone platform or distributed store is contacted."
+  ]
+}

@@ -12,6 +12,8 @@
 
 [视觉语音证据范围](./visual-voice-support-evidence-selection-faq.md) · [English](./visual-voice-support-evidence-selection-faq.en.md) · [工作台](../site/workflows/visual.html) · [官方图标架构](../site/workflows/visual-architecture.svg)。
 
+[跨渠道业务续办](./voice-cross-channel-continuation-selection-faq.md) · [English](./voice-cross-channel-continuation-selection-faq.en.md) · [工作台](../site/workflows/continuation.html) · [架构](../site/workflows/continuation-architecture.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |

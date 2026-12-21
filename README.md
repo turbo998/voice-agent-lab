@@ -17,6 +17,8 @@
 
 [视觉语音客服证据工作台](./site/workflows/visual.html) · [中文设计FAQ](./docs/visual-voice-support-evidence-selection-faq.md) · [English](./docs/visual-voice-support-evidence-selection-faq.en.md)：核对端点、相机来源、同意与当前帧，不以照片授权业务。
 
+[跨渠道续办工作台](./site/workflows/continuation.html) · [中文FAQ](./docs/voice-cross-channel-continuation-selection-faq.md) · [English](./docs/voice-cross-channel-continuation-selection-faq.en.md)：区分媒体恢复、身份与在途业务结果。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

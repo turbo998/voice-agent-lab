@@ -12,6 +12,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Visual voice evidence scope](./visual-voice-support-evidence-selection-faq.en.md) · [中文](./visual-voice-support-evidence-selection-faq.md) · [Workbench](../site/workflows/visual.html) · [Official-icon architecture](../site/workflows/visual-architecture.svg).
 
+[Business continuation](./voice-cross-channel-continuation-selection-faq.en.md) · [中文](./voice-cross-channel-continuation-selection-faq.md) · [Workbench](../site/workflows/continuation.html) · [Architecture](../site/workflows/continuation-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

@@ -6,6 +6,8 @@
 
 [Visual-support evidence workbench](./site/workflows/visual.html) · [English design FAQ](./docs/visual-voice-support-evidence-selection-faq.en.md) · [中文](./docs/visual-voice-support-evidence-selection-faq.md): exact endpoints, source/consent/freshness; images cannot authorize business actions.
 
+[Cross-channel continuation workbench](./site/workflows/continuation.html) · [English FAQ](./docs/voice-cross-channel-continuation-selection-faq.en.md) · [中文](./docs/voice-cross-channel-continuation-selection-faq.md): separate media recovery, identity and in-flight business results.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.
