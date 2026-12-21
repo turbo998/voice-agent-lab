@@ -1,0 +1,305 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>企业语言陪练：对话自然，反馈不打断 · SYNTHETIC 7-CARD</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#e2e8f0;color:#0f172a;font-family:"Segoe UI",Aptos,Calibri,sans-serif}.deck{width:900px;max-width:100%;margin:auto;container-type:inline-size}.card{width:100%;height:125cqw;aspect-ratio:4/5;container-type:inline-size;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;overflow:hidden;margin-bottom:24px}.accent{height:1.1cqw;background:linear-gradient(90deg,#6366f1,#4f46e5,#3b82f6)}.inner{height:calc(100% - 1.1cqw);padding:4cqw 4.5cqw 2.8cqw;display:flex;flex-direction:column;gap:2cqw}header p{font-size:1.7cqw;font-weight:700;letter-spacing:.08em;color:#4f46e5;margin:0 0 1.1cqw}h2{font-size:4.15cqw;line-height:1.14;margin:0}h3{font-size:2cqw;margin:0 0 1cqw}p{margin:.8cqw 0}main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.7cqw;font-size:2cqw;line-height:1.45}section,aside,blockquote{background:#eef2f6;border:1px solid #e2e8f0;border-radius:10px;padding:1.6cqw;margin:0;overflow-wrap:anywhere}aside{font-size:1.85cqw}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#e2e8f0;padding:1.6cqw;border-radius:10px;font:1.55cqw/1.35 Consolas,"Courier New",monospace;margin:0}.workbench{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:1cqw}.workbench section{font-size:1.65cqw;background:#fff}.workbench pre{font-size:1.4cqw}.pill{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:6px;padding:.4cqw .8cqw;font-size:1.65cqw;font-weight:700}.stack{display:flex;flex-direction:column;gap:1.5cqw}.stack section{background:#fff}.answer{font-size:2.5cqw;font-weight:700;overflow-wrap:anywhere}.transition{font-weight:700;color:#3b82f6}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.8cqw}th,td{text-align:left;padding:1.2cqw .7cqw;border-bottom:1px solid #cbd5e1;vertical-align:top;overflow-wrap:anywhere}th{font-size:1.4cqw;color:#475569}th:first-child{width:18%}.fit{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}.good{background:#ecfdf5;border-color:#a7f3d0}.bad{background:#fff1f2;border-color:#fecdd3}.dark{background:#0f172a;color:#f8fafc;border-radius:12px;padding:2cqw;font-size:1.9cqw}footer{display:flex;justify-content:space-between;gap:2cqw;border-top:1px solid #cbd5e1;padding-top:1.4cqw;font-size:1.5cqw;color:#475569}footer span:first-child{max-width:80%;overflow-wrap:anywhere}.outside{font-size:16px;overflow-wrap:anywhere;margin:20px 0}.outside pre{font-size:13px}a{color:#1d4ed8}@media print{@page{size:900px 1125px;margin:0}body{padding:0}.deck{width:900px;max-width:none}.card{border:0;border-radius:0;margin:0;break-after:page}.outside{display:none}}</style></head><body><div class="deck">
+<article class="card" data-card="1"><div class="accent"></div><div class="inner"><header><p>1 / 7 · HANDS-ON · ENTERPRISE WORKFLOW · SYNTHETIC DEMO</p><h2>6个本地情形，不是模型排名</h2></header><main><p>区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。</p><div class="workbench"><section><h3>情形</h3><p>语种与参考文本齐备，回合后反馈</p><p>学员仍在说，不插话点评</p><p>该语种功能未核验，留未测</p><p>朗读模式缺参考文本</p><p>更正后旧轮次结果丢弃</p><p>通用对话建议，不做音素打分</p></section><section><h3>预算输入</h3><pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;assessedMinutes&quot;: 2000,
+  &quot;requests&quot;: 5000
+}</pre></section><section><h3>证据范围</h3><div class="pill">USD 1850.00</div><p>12 次本地执行</p><p>厂商调用: 0</p><p>P50 / P95: null</p><p>置信度：不适用</p></section></div><aside><strong>SYNTHETIC DEMO</strong> · win32 / v26.13.0 / Chromium. 无麦克风、摄像头、凭证或厂商调用。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>1 / 7</span></footer></div></article><article class="card" data-card="2"><div class="accent"></div><div class="inner"><header><p>2 / 7 · SCENARIO: speaking · SYNTHETIC DEMO</p><h2>一个业务边界情形，不执行真实动作</h2></header><main><blockquote>学员仍在说，不插话点评</blockquote><div class="stack"><section><span class="pill">choice · deterministic</span><h3>decision.delivery</h3><p class="answer">wait_without_interrupting</p><p>无模型概率，也不授予自动执行权。</p></section></div><aside>只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>2 / 7</span></footer></div></article><article class="card" data-card="3"><div class="accent"></div><div class="inner"><header><p>3 / 7 · WHAT WAS EXERCISED · SYNTHETIC DEMO</p><h2>6个情形保留精确业务结果</h2></header><main><table><thead><tr><th>SCENARIO</th><th>业务情形</th><th>本地结果</th><th>执行</th></tr></thead><tbody><tr><td>ready</td><td>语种与参考文本齐备，回合后反馈</td><td>offer_reviewable_feedback</td><td>仅本地计划</td></tr><tr><td>speaking</td><td>学员仍在说，不插话点评</td><td>wait_without_interrupting</td><td>仅本地计划</td></tr><tr><td>locale</td><td>该语种功能未核验，留未测</td><td>no_score</td><td>仅本地计划</td></tr><tr><td>reference</td><td>朗读模式缺参考文本</td><td>no_score</td><td>仅本地计划</td></tr><tr><td>obsolete</td><td>更正后旧轮次结果丢弃</td><td>none</td><td>仅本地计划</td></tr><tr><td>conversation</td><td>通用对话建议，不做音素打分</td><td>offer_reviewable_feedback</td><td>仅本地计划</td></tr></tbody></table><aside>样例执行不是正确率或模型准确率；独立单元测试检查选定业务不变量。</aside><aside>不画概率条：确定性业务状态不是校准模型置信度。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>3 / 7</span></footer></div></article><article class="card" data-card="4"><div class="accent"></div><div class="inner"><header><p>4 / 7 · UNDER THE HOOD · SYNTHETIC DEMO</p><h2>结构化输入形成可核对的本地计划</h2></header><main><p>精确摘录；完整封存输入/结果见卡片下方。</p><pre>{
+  &quot;currentTurn&quot;: 2,
+  &quot;resultTurn&quot;: 2,
+  &quot;feature&quot;: &quot;pronunciation&quot;,
+  &quot;practiceMode&quot;: &quot;scripted&quot;,
+  &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+  &quot;localeFeatureVerified&quot;: true,
+  &quot;audioConsent&quot;: true,
+  &quot;referenceAvailable&quot;: true,
+  &quot;sourceStable&quot;: true,
+  &quot;learnerSpeaking&quot;: true,
+  &quot;feedbackRequested&quot;: false,
+  &quot;sessionEnded&quot;: false
+... [excerpt; full data below]</pre><div class="transition">↓ 本地业务函数，不是LLM提示词</div><pre>{
+  &quot;decision&quot;: {
+    &quot;route&quot;: &quot;use_dedicated_speech_assessment&quot;,
+    &quot;delivery&quot;: &quot;wait_without_interrupting&quot;
+  },
+  &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+  &quot;learningOutcome&quot;: &quot;not measured&quot;,
+  &quot;providerCalls&quot;: 0
+}</pre><aside>没有模型推理；源码哈希绑定模型、控制器、页面配置、H5及双语SVG。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>4 / 7</span></footer></div></article><article class="card" data-card="5"><div class="accent"></div><div class="inner"><header><p>5 / 7 · LOCAL REPEAT CHECK · SYNTHETIC DEMO</p><h2>6/6个固定样例重复结果相同</h2></header><main><table><thead><tr><th>情形</th><th>原始</th><th>重复</th><th>置信度变化</th></tr></thead><tbody><tr><td>ready</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>speaking</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>locale</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>reference</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>obsolete</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>conversation</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr></tbody></table><aside>同一隔离页面内，每个固定样例执行两次；仅本地重复稳定性，不是提示词/口音/噪声鲁棒性，也不是独立模型样本。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>5 / 7</span></footer></div></article><article class="card" data-card="6"><div class="accent"></div><div class="inner"><header><p>6 / 7 · LATENCY / SYNTHETIC BUDGET · SYNTHETIC DEMO</p><h2>真实语音P50/P95仍为null</h2></header><main><p>没有测量厂商音频；缺测不是零，不绘制时延条形图。</p><table><thead><tr><th>缩放输入</th><th>USD</th><th>P50 ms</th><th>P95 ms</th></tr></thead><tbody><tr><td>minutes = 5000</td><td>1350.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 10000</td><td>1850.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 20000</td><td>2850.00</td><td>null</td><td>null</td></tr></tbody></table><aside>语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。</aside><aside>只改变表中首项输入，其余假设不变；是计算出的合成预算，不是厂商报价或吞吐测试。</aside></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>6 / 7</span></footer></div></article><article class="card" data-card="7"><div class="accent"></div><div class="inner"><header><p>7 / 7 · MY TAKE · SYNTHETIC DEMO</p><h2>用于架构学习，不是生产认证</h2></header><main><div class="fit"><section class="good"><h3>✅ 适用</h3><p>架构工作坊</p><p>业务状态边界核对</p><p>明确报价假设</p><p>可复现本地教学</p></section><section class="bad"><h3>⛔ 不适用</h3><p>模型排名</p><p>生产授权</p><p>真实语音效果宣称</p><p>缺测按零处理</p></section></div><div class="dark"><strong>SYNTHETIC DEMO · independently_reproduced=false</strong><p>只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。</p><p>真实时延、准确率与置信度仍为null；核对合同、服务范围与客户实测。</p><p>源码及许可声明保留于领域仓库。</p></div></main><footer><span>企业语言陪练：对话自然，反馈不打断</span><span>7 / 7</span></footer></div></article>
+<nav class="outside"><a href="coaching.html">交互工作台</a> · <a href="coaching-cards.html">English</a> · <a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/enterprise-voice-workflows/coaching.report.json">封存报告JSON</a></nav>
+<details class="outside"><summary>精确合成证据与源码哈希</summary><p>report.json SHA256: b0630918d51107dac9e2597bccf05c257989c643fc784f593372ad103d6573c7</p><pre>{
+  &quot;schema&quot;: &quot;enterprise-voice-synthetic-evidence-v1&quot;,
+  &quot;id&quot;: &quot;coaching&quot;,
+  &quot;provenance&quot;: &quot;synthetic&quot;,
+  &quot;independently_reproduced&quot;: false,
+  &quot;scope&quot;: &quot;Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark&quot;,
+  &quot;title&quot;: {
+    &quot;zh&quot;: &quot;企业语言陪练：对话自然，反馈不打断&quot;,
+    &quot;en&quot;: &quot;Enterprise language practice: natural dialogue, noninterrupting feedback&quot;
+  },
+  &quot;summary&quot;: {
+    &quot;zh&quot;: &quot;区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。&quot;,
+    &quot;en&quot;: &quot;Separate conversational tips, dedicated pronunciation assessment and verified locale features. General LLM feedback is not phoneme measurement or employee ranking.&quot;
+  },
+  &quot;costNote&quot;: {
+    &quot;zh&quot;: &quot;语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。&quot;,
+    &quot;en&quot;: &quot;Voice $0.08/min, runtime $0.02, assessment $0.015, feedback $0.004/request, 500 review min × $1, $300 fixed—all hypothetical, not Azure quotes.&quot;
+  },
+  &quot;limitations&quot;: {
+    &quot;zh&quot;: &quot;只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。&quot;,
+    &quot;en&quot;: &quot;Synthetic routing/timing only, no recordings or assessment scores. A true feature flag is a demo input, not evidence of customer deployment availability.&quot;
+  },
+  &quot;notes&quot;: [
+    {
+      &quot;zh&quot;: &quot;只用于成人培训，不自动做招聘、绩效处分、人格或健康推断。&quot;,
+      &quot;en&quot;: &quot;Adult training only; no automated hiring, discipline, personality or health inferences.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;官方来源元数据观察持续到05:15；仅文档溯源，不是模型/云性能。&quot;,
+      &quot;en&quot;: &quot;Official-source metadata observation runs until 05:15; document provenance only, not model/cloud performance.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;实际发音分数、自然度、P50/P95和学习提升未测。&quot;,
+      &quot;en&quot;: &quot;Actual pronunciation scores, naturalness, P50/P95 and learning outcomes are unmeasured.&quot;
+    }
+  ],
+  &quot;sourceInputSha256&quot;: {
+    &quot;experiments/enterprise-voice-workflows/coaching.mjs&quot;: &quot;0c43687a0ea9b09f3db4a54b075afe8f250611c3ce8f583db5e76b1ba76d0537&quot;,
+    &quot;experiments/enterprise-voice-workflows/coaching-controller.mjs&quot;: &quot;130db0cf310a6341d7276b482cd01b8879d89ba050aeae2f1a5424efe524a82b&quot;,
+    &quot;experiments/enterprise-voice-workflows/coaching-page.json&quot;: &quot;87244448afdb277495fd99bfb1e33cd3da7833f6aa1d4c0799c8379cc61dd919&quot;,
+    &quot;site/workflows/coaching.html&quot;: &quot;467010b6f254c8e4cdb7f2a1e07f85a04ced6ecc785ed1669d0bb48cff9091fd&quot;,
+    &quot;site/workflows/coaching-architecture.svg&quot;: &quot;e9465f7a823f75826bf516bafbbceae6e50f79fc25addac8c9fa76afb15bb067&quot;,
+    &quot;site/workflows/coaching-architecture.zh-CN.svg&quot;: &quot;f637128e623ef2eae1e13dfa2bd3b75767bd0aaf46fceed1dede7c24a421448c&quot;
+  },
+  &quot;defaultInputs&quot;: {
+    &quot;minutes&quot;: 10000,
+    &quot;assessedMinutes&quot;: 2000,
+    &quot;requests&quot;: 5000
+  },
+  &quot;defaultBudgetUsd&quot;: 1850,
+  &quot;scale&quot;: [
+    {
+      &quot;multiplier&quot;: 0.5,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 5000,
+      &quot;budgetUsd&quot;: 1350
+    },
+    {
+      &quot;multiplier&quot;: 1,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 10000,
+      &quot;budgetUsd&quot;: 1850
+    },
+    {
+      &quot;multiplier&quot;: 2,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 20000,
+      &quot;budgetUsd&quot;: 2850
+    }
+  ],
+  &quot;cases&quot;: [
+    {
+      &quot;id&quot;: &quot;ready&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;语种与参考文本齐备，回合后反馈&quot;,
+        &quot;en&quot;: &quot;Verified locale/reference; feedback after turn&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;pronunciation&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: true,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: true,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: false,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;use_dedicated_speech_assessment&quot;,
+          &quot;delivery&quot;: &quot;offer_reviewable_feedback&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;speaking&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;学员仍在说，不插话点评&quot;,
+        &quot;en&quot;: &quot;Learner still speaking; do not interrupt&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;pronunciation&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: true,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: true,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: true,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;use_dedicated_speech_assessment&quot;,
+          &quot;delivery&quot;: &quot;wait_without_interrupting&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;locale&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;该语种功能未核验，留未测&quot;,
+        &quot;en&quot;: &quot;Locale feature unverified; no score&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;pronunciation&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: null,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: true,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: false,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;verify_exact_locale_feature&quot;,
+          &quot;delivery&quot;: &quot;no_score&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;reference&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;朗读模式缺参考文本&quot;,
+        &quot;en&quot;: &quot;Scripted mode without reference&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;pronunciation&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: true,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: false,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: false,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;request_reference_text&quot;,
+          &quot;delivery&quot;: &quot;no_score&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;obsolete&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;更正后旧轮次结果丢弃&quot;,
+        &quot;en&quot;: &quot;Discard feedback after correction&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 3,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;pronunciation&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: true,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: true,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: false,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;discard_obsolete_result&quot;,
+          &quot;delivery&quot;: &quot;none&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;conversation&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;通用对话建议，不做音素打分&quot;,
+        &quot;en&quot;: &quot;General coaching, not phoneme scoring&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;feature&quot;: &quot;conversation_tip&quot;,
+          &quot;practiceMode&quot;: &quot;scripted&quot;,
+          &quot;deliveryPolicy&quot;: &quot;after_turn&quot;,
+          &quot;localeFeatureVerified&quot;: null,
+          &quot;audioConsent&quot;: true,
+          &quot;referenceAvailable&quot;: true,
+          &quot;sourceStable&quot;: true,
+          &quot;learnerSpeaking&quot;: false,
+          &quot;feedbackRequested&quot;: false,
+          &quot;sessionEnded&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;route&quot;: &quot;general_coaching_not_phoneme_scoring&quot;,
+          &quot;delivery&quot;: &quot;offer_reviewable_feedback&quot;
+        },
+        &quot;pronunciationScore&quot;: &quot;not measured&quot;,
+        &quot;learningOutcome&quot;: &quot;not measured&quot;,
+        &quot;providerCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    }
+  ],
+  &quot;localRunsPerCase&quot;: 2,
+  &quot;localExecutionCount&quot;: 12,
+  &quot;modelMeasurements&quot;: {
+    &quot;providerCalls&quot;: 0,
+    &quot;realAudioP50Ms&quot;: null,
+    &quot;realAudioP95Ms&quot;: null,
+    &quot;modelAccuracy&quot;: null,
+    &quot;modelConfidence&quot;: null
+  },
+  &quot;runtime&quot;: {
+    &quot;node&quot;: &quot;v26.13.0&quot;,
+    &quot;platform&quot;: &quot;win32&quot;,
+    &quot;browser&quot;: &quot;153.0.8010.12&quot;
+  },
+  &quot;collectedAt&quot;: &quot;2026-12-21T20:15:40.671Z&quot;,
+  &quot;gitBaseRevision&quot;: &quot;c0247bf1f21a2622a33082ef3cf2b981285affb4&quot;
+}
+</pre></details></div></body></html>

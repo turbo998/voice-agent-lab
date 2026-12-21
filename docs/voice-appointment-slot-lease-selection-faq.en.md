@@ -92,6 +92,8 @@ Plan voice, calendar tasks and human fallback separately. Twenty arrivals/minute
 
 [Local model](../experiments/enterprise-voice-workflows/appointment.mjs), [fixed inputs](../experiments/enterprise-voice-workflows/appointment.json) and [interactive workbench](../site/workflows/appointment.html) exercise conflicts, corrections, expiry and retries. Single-process tests are not distributed transaction or model benchmarks; no benchmark deck is generated.
 
+[English 7-card synthetic evidence](../site/workflows/appointment-cards.html) · [中文](../site/workflows/appointment-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Presales and launch checklist
 
 - [ ] Establish one authoritative calendar; no fictitious ledger commits.

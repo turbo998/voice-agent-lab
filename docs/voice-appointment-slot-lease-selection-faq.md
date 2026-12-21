@@ -92,6 +92,8 @@ sequenceDiagram
 
 [本地状态模型](../experiments/enterprise-voice-workflows/appointment.mjs)与[固定预算输入](../experiments/enterprise-voice-workflows/appointment.json)可复现；[交互工作台](../site/workflows/appointment.html)可体验抢位、改口、过期与重复确认。单进程测试不是分布式事务或云端延迟测评，因此不生成模型benchmark七卡。
 
+[中文7-Card合成证据](../site/workflows/appointment-cards.zh-CN.html) · [English](../site/workflows/appointment-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前设计与上线验收Checklist
 
 - [ ] 确认哪个系统是预约唯一权威，外部日历不被自有台账“虚拟提交”。

@@ -91,6 +91,8 @@ Gemini Translate公开音频输入$3.50/百万token、输出$21/百万token，�
 
 [本地流规划](../experiments/enterprise-voice-workflows/meeting.mjs)与[双语工作台](../site/workflows/meeting.html)验证语种去重、原声听众、重叠发言、人工优先与显式部分服务；不是语音识别、同传或媒体吞吐测试。
 
+[中文7-Card合成证据](../site/workflows/meeting-cards.zh-CN.html) · [English](../site/workflows/meeting-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 定义会议权限、说话源、翻译owner和人工译员优先权。

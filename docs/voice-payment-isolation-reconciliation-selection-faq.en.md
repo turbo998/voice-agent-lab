@@ -93,6 +93,8 @@ A synthetic 650ms acknowledgment budget (350ms endpointing + 300ms first audio) 
 
 [Model](../experiments/enterprise-voice-workflows/payment.mjs) · [Workbench](../site/workflows/payment.html). No actual payment, callback verification, isolation or PCI assessment occurs. This is architecture research, not a model benchmark.
 
+[English 7-card synthetic evidence](../site/workflows/payment-cards.html) · [中文](../site/workflows/payment-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Confirm invoice tenant/version/amount/currency before collection.

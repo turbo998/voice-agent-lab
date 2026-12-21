@@ -91,6 +91,8 @@ Agentic retrieval的查询规划与classic hybrid/semantic retrieval也不同；
 
 本专题同时归档[本班公开来源元数据](../experiments/enterprise-voice-workflows/source-checks.json)：观察窗口于05:15冻结，保留原始时间/HTTP状态/哈希而不保存完整页面。**hash、Last-Modified、HTTP200均不是政策真实性、服务可用性或模型性能证明**；文档语义仍需读原文复核。发布包须绑定实际Git revision与完整相对依赖，不能把早期草稿验收套用到新版本。
 
+[中文7-Card合成证据](../site/workflows/policy-cards.zh-CN.html) · [English](../site/workflows/policy-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 确认查询权限来源、API/数据源范围与GA/preview边界。

@@ -1,0 +1,269 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "migration",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "语音平台迁移：ACS退役、Teams支持与功能对等不是一回事",
+    "en": "Voice migration: ACS retirement, Teams eligibility and feature parity differ"
+  },
+  "summary": {
+    "zh": "先判产品生命周期，再判具体Teams能力/许可；新流量迁移后，旧通话、在途写入、回拨与录音仍需核对。",
+    "en": "Check product lifecycle, exact Teams capabilities and licensing, then drain old calls, writes, callbacks and recordings separately from routing new traffic."
+  },
+  "costNote": {
+    "zh": "假设新$0.12/min、旧$0.08/min、20许可×$15、工程$100/h、导出$120；首期$3,780，不是Azure/M365报价。",
+    "en": "Assumed new $0.12/min, old $0.08/min, 20 licenses×$15, engineering $100/h and export $120: first-period $3,780, not Azure/M365 pricing."
+  },
+  "limitations": {
+    "zh": "日期级保守规划，不模拟服务实际停服时刻，也不认证租户资格或执行迁移；Foundry Speech有独立生命周期。",
+    "en": "Conservative date-only planning, not runtime shutdown timing, tenant eligibility or execution. Foundry Speech has its own lifecycle."
+  },
+  "notes": [
+    {
+      "zh": "官方2026-12-09指南区分退役与breaking change；今天核验不代表今天新宣布。",
+      "en": "The official 2026-12-09 guide separates retirement and breaking changes; checked today does not mean announced today."
+    },
+    {
+      "zh": "Teams资格不是功能对等；调用AI服务也不让独立ACS自动获得长期支持。",
+      "en": "Teams eligibility is not feature parity; connecting AI does not extend standalone ACS support."
+    },
+    {
+      "zh": "保持业务唯一owner与原尝试台账，不能因换通话平台而重放交易。",
+      "en": "Retain one business owner and original-attempt ledger; platform migration must not replay transactions."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/migration.mjs": "4667e529d7d5246493af2ae58b74787c14784726407214f437cf532582115814",
+    "experiments/enterprise-voice-workflows/migration-controller.mjs": "a9dba2aa41babb93e8fa5dcd41fb2608c0480bdf196e0489cef045457491e0e1",
+    "experiments/enterprise-voice-workflows/migration-page.json": "907dfb83729bc6ee12b214c1933b891ba470a2c4554035563431ae6fc591a6f0",
+    "site/workflows/migration.html": "99d56eaee0783432903c4ff4b4125c248d85f5f313b903ba8c33bee34b7b87f0",
+    "site/workflows/migration-architecture.svg": "4000cd35529c4ca8e85070858a8ac5ee4e1582d798592712ae897a7bea402a14",
+    "site/workflows/migration-architecture.zh-CN.svg": "e7612315e54f493c3d84fa52d8ea16180acab9fb57a40942c280eb08ec9ad931"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "overlapMinutes": 2000,
+    "hours": 20
+  },
+  "defaultBudgetUsd": 3780,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 3180
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 3780
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 4980
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "已按具体矩阵审查Teams方案",
+        "en": "Exact Teams configuration reviewed"
+      },
+      "output": {
+        "input": {
+          "planningDate": "2026-12-22",
+          "requiredThroughDate": "2029-01-01",
+          "resourceCreatedDate": "2026-09-01",
+          "product": "call_automation",
+          "teamsPath": "tpe",
+          "existingWorkload": true,
+          "expansionRequested": false,
+          "capabilityMatrixVerified": true,
+          "licensingVerified": true,
+          "sdkUpgradeVerified": true
+        },
+        "decision": {
+          "status": "review_documented_teams_configuration",
+          "category": "breaking_change",
+          "missing": [],
+          "featureParityAssumed": false
+        },
+        "cutover": {
+          "status": "request_legacy_close_not_yet_complete",
+          "routeNewTraffic": true,
+          "mayMarkMigrationComplete": false
+        },
+        "actualMigration": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "new-number",
+      "label": {
+        "zh": "新资源不能假定可购退役直供号码",
+        "en": "New resource assumes retiring direct numbers"
+      },
+      "output": {
+        "input": {
+          "planningDate": "2026-12-22",
+          "requiredThroughDate": "2029-01-01",
+          "resourceCreatedDate": "2026-11-01",
+          "product": "number_direct",
+          "teamsPath": "tpe",
+          "existingWorkload": true,
+          "expansionRequested": false,
+          "capabilityMatrixVerified": true,
+          "licensingVerified": true,
+          "sdkUpgradeVerified": true
+        },
+        "decision": {
+          "status": "new_resource_not_eligible_for_retiring_offer",
+          "category": "retiring"
+        },
+        "cutover": {
+          "status": "cutover_blocked_pending_evidence",
+          "missing": [
+            "targetCapabilitiesVerified"
+          ],
+          "unresolvedWrites": 0,
+          "routeNewTraffic": false,
+          "mayMarkMigrationComplete": false
+        },
+        "actualMigration": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "rooms",
+      "label": {
+        "zh": "接入Teams也不能保住退役Rooms",
+        "en": "Teams does not preserve retiring Rooms"
+      },
+      "output": {
+        "input": {
+          "planningDate": "2026-12-22",
+          "requiredThroughDate": "2029-01-01",
+          "resourceCreatedDate": "2026-09-01",
+          "product": "rooms",
+          "teamsPath": "tpe",
+          "existingWorkload": true,
+          "expansionRequested": false,
+          "capabilityMatrixVerified": true,
+          "licensingVerified": true,
+          "sdkUpgradeVerified": true
+        },
+        "decision": {
+          "status": "replace_retiring_product_before_deadline",
+          "category": "retiring"
+        },
+        "cutover": {
+          "status": "cutover_blocked_pending_evidence",
+          "missing": [
+            "targetCapabilitiesVerified"
+          ],
+          "unresolvedWrites": 0,
+          "routeNewTraffic": false,
+          "mayMarkMigrationComplete": false
+        },
+        "actualMigration": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "capability",
+      "label": {
+        "zh": "能入Teams会议不证明服务器媒体能力",
+        "en": "Meeting access does not prove server media parity"
+      },
+      "output": {
+        "input": {
+          "planningDate": "2026-12-22",
+          "requiredThroughDate": "2029-01-01",
+          "resourceCreatedDate": "2026-09-01",
+          "product": "call_automation",
+          "teamsPath": "meeting_interop",
+          "existingWorkload": true,
+          "expansionRequested": false,
+          "capabilityMatrixVerified": false,
+          "licensingVerified": true,
+          "sdkUpgradeVerified": true
+        },
+        "decision": {
+          "status": "verify_exact_teams_capabilities_and_requirements",
+          "category": "breaking_change",
+          "missing": [
+            "capabilityMatrixVerified"
+          ],
+          "featureParityAssumed": false
+        },
+        "cutover": {
+          "status": "cutover_blocked_pending_evidence",
+          "missing": [
+            "targetCapabilitiesVerified"
+          ],
+          "unresolvedWrites": 0,
+          "routeNewTraffic": false,
+          "mayMarkMigrationComplete": false
+        },
+        "actualMigration": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "drain",
+      "label": {
+        "zh": "新流量就绪，旧会话仍需排空",
+        "en": "New traffic ready, legacy sessions still active"
+      },
+      "output": {
+        "input": {
+          "planningDate": "2026-12-22",
+          "requiredThroughDate": "2029-01-01",
+          "resourceCreatedDate": "2026-09-01",
+          "product": "call_automation",
+          "teamsPath": "tpe",
+          "existingWorkload": true,
+          "expansionRequested": false,
+          "capabilityMatrixVerified": true,
+          "licensingVerified": true,
+          "sdkUpgradeVerified": true
+        },
+        "decision": {
+          "status": "review_documented_teams_configuration",
+          "category": "breaking_change",
+          "missing": [],
+          "featureParityAssumed": false
+        },
+        "cutover": {
+          "status": "route_new_traffic_then_drain_legacy",
+          "routeNewTraffic": true,
+          "mayMarkMigrationComplete": false
+        },
+        "actualMigration": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:44.025Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

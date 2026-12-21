@@ -91,6 +91,8 @@ Twenty meetings × two targets = forty target sessions, not approved quota. Nine
 
 [Planner](../experiments/enterprise-voice-workflows/meeting.mjs) and [workbench](../site/workflows/meeting.html) test target deduplication, original listeners, overlap, human priority and explicit partial service—not translation/media performance.
 
+[English 7-card synthetic evidence](../site/workflows/meeting-cards.html) · [中文](../site/workflows/meeting-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Define meeting/source/translation ownership and human priority.

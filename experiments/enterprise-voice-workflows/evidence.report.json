@@ -1,0 +1,349 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "evidence",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "语音采购验收：100ms安抚不等于业务答复，P95不能相加",
+    "en": "Voice procurement: fast filler is not a business answer; P95s do not add"
+  },
+  "summary": {
+    "zh": "区分可听有意义答复、组件首字节与业务完成；保留打断/超时/缺证据分母，费用按已验证解决案件核算。",
+    "en": "Separate meaningful audible reply, component first byte and business completion. Retain interruptions/timeouts/missing evidence and verified-resolution cost."
+  },
+  "costNote": {
+    "zh": "假设运行$0.12/min、人工$0.50/min、固定$300与重测$300，总$2,300；800个已验证解决案件时为$2.875/案，非报价。",
+    "en": "Assumed runtime $0.12/min, human $0.50/min, fixed $300 and reserve $300: $2,300, or $2.875 per 800 verified resolutions—not a quote."
+  },
+  "limitations": {
+    "zh": "时间戳全部为合成输入，不是真实语音计时；有意义答复需外部定义和标注，不能由模型自证。",
+    "en": "All timestamps are synthetic inputs, not voice measurements. Meaningful-response labels need external definition/review, not model self-attestation."
+  },
+  "notes": [
+    {
+      "zh": "本地合成P95仅验证计算逻辑，真实模型/语音指标始终未测。",
+      "en": "Synthetic P95 tests calculation logic only; real model/voice metrics remain unmeasured."
+    },
+    {
+      "zh": "已完成样本P95必须同时给覆盖率，不能把打断/超时转成零时延成功。",
+      "en": "Completed-only P95 needs coverage; interruptions/timeouts cannot become zero-latency successes."
+    },
+    {
+      "zh": "合成案例可出7卡证据页，但不能宣称模型benchmark或采购SLA已验证。",
+      "en": "Synthetic cases can have 7-card evidence decks without claiming model benchmarks or verified procurement SLAs."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/evidence.mjs": "b373f5b260d8864a056081003c16d5f24a5e1ab51dc55e49fbf98f0005d3f1fa",
+    "experiments/enterprise-voice-workflows/evidence-controller.mjs": "8e1d06fbb5d2e8449e0cc41fbef45da618ee54596148f2fc53374de97bf7658b",
+    "experiments/enterprise-voice-workflows/evidence-page.json": "72621298413010698077397bc5eab5df9ab98fc989ee859eb4b5c4f079a774f0",
+    "site/workflows/evidence.html": "028b62c615d9830d46d5d46a1a8d561af33028e3d359bda1c88434b39d15787f",
+    "site/workflows/evidence-architecture.svg": "376813dca1af0dcfc7c7f5bc921fb8f68997a570c3e4c426272bd34cea08aedc",
+    "site/workflows/evidence-architecture.zh-CN.svg": "ebcd2dc5952f0e9f489b5b494688358fc316a87205afb3c644bc8babdb1d2b71"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "humanMinutes": 1000,
+    "reserve": 300
+  },
+  "defaultBudgetUsd": 2300,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1700
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2300
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3500
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "合成完成样本与打断分别统计",
+        "en": "Synthetic completed replies and interruption"
+      },
+      "output": {
+        "provenance": "synthetic",
+        "decision": {
+          "totalEligibleTurns": 4,
+          "completedMeasuredTurns": 3,
+          "reasons": {
+            "measured_completed_reply": 3,
+            "interrupted": 1
+          },
+          "p50CompletedOnlyMs": 900,
+          "p95CompletedOnlyMs": 1400,
+          "measuredCoverage": 0.75,
+          "verifiedWithinTarget": 2,
+          "verifiedWithinTargetFractionOfAllTurns": 0.5,
+          "resolvedBusinessOutcomes": 0,
+          "results": [
+            {
+              "session": "demo-session",
+              "turn": "a",
+              "status": "measured_completed_reply",
+              "latencyMs": 500
+            },
+            {
+              "session": "demo-session",
+              "turn": "b",
+              "status": "measured_completed_reply",
+              "latencyMs": 900
+            },
+            {
+              "session": "demo-session",
+              "turn": "c",
+              "status": "measured_completed_reply",
+              "latencyMs": 1400
+            },
+            {
+              "session": "demo-session",
+              "turn": "d",
+              "status": "interrupted",
+              "latencyMs": null
+            }
+          ]
+        },
+        "actualVoiceMeasurements": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "filler",
+      "label": {
+        "zh": "只有100ms安抚，没有有意义答复",
+        "en": "Only 100ms filler, no meaningful reply"
+      },
+      "output": {
+        "provenance": "synthetic",
+        "decision": {
+          "totalEligibleTurns": 4,
+          "completedMeasuredTurns": 0,
+          "reasons": {
+            "missing_meaningful_reply_pair": 3,
+            "interrupted": 1
+          },
+          "p50CompletedOnlyMs": null,
+          "p95CompletedOnlyMs": null,
+          "measuredCoverage": 0,
+          "verifiedWithinTarget": 0,
+          "verifiedWithinTargetFractionOfAllTurns": 0,
+          "resolvedBusinessOutcomes": 0,
+          "results": [
+            {
+              "session": "demo-session",
+              "turn": "a",
+              "status": "missing_meaningful_reply_pair",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "b",
+              "status": "missing_meaningful_reply_pair",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "c",
+              "status": "missing_meaningful_reply_pair",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "d",
+              "status": "interrupted",
+              "latencyMs": null
+            }
+          ]
+        },
+        "actualVoiceMeasurements": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "clock",
+      "label": {
+        "zh": "客户端与服务端时钟不直接相减",
+        "en": "Client and server clocks are not directly subtracted"
+      },
+      "output": {
+        "provenance": "synthetic",
+        "decision": {
+          "totalEligibleTurns": 4,
+          "completedMeasuredTurns": 0,
+          "reasons": {
+            "clock_domains_not_comparable": 3,
+            "interrupted": 1
+          },
+          "p50CompletedOnlyMs": null,
+          "p95CompletedOnlyMs": null,
+          "measuredCoverage": 0,
+          "verifiedWithinTarget": 0,
+          "verifiedWithinTargetFractionOfAllTurns": 0,
+          "resolvedBusinessOutcomes": 0,
+          "results": [
+            {
+              "session": "demo-session",
+              "turn": "a",
+              "status": "clock_domains_not_comparable",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "b",
+              "status": "clock_domains_not_comparable",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "c",
+              "status": "clock_domains_not_comparable",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "d",
+              "status": "interrupted",
+              "latencyMs": null
+            }
+          ]
+        },
+        "actualVoiceMeasurements": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "partial",
+      "label": {
+        "zh": "部分完成记录缺少播放证据",
+        "en": "Some completed records lack playback evidence"
+      },
+      "output": {
+        "provenance": "synthetic",
+        "decision": {
+          "totalEligibleTurns": 4,
+          "completedMeasuredTurns": 2,
+          "reasons": {
+            "measured_completed_reply": 2,
+            "missing_meaningful_reply_pair": 1,
+            "interrupted": 1
+          },
+          "p50CompletedOnlyMs": 500,
+          "p95CompletedOnlyMs": 900,
+          "measuredCoverage": 0.5,
+          "verifiedWithinTarget": 2,
+          "verifiedWithinTargetFractionOfAllTurns": 0.5,
+          "resolvedBusinessOutcomes": 0,
+          "results": [
+            {
+              "session": "demo-session",
+              "turn": "a",
+              "status": "measured_completed_reply",
+              "latencyMs": 500
+            },
+            {
+              "session": "demo-session",
+              "turn": "b",
+              "status": "measured_completed_reply",
+              "latencyMs": 900
+            },
+            {
+              "session": "demo-session",
+              "turn": "c",
+              "status": "missing_meaningful_reply_pair",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "d",
+              "status": "interrupted",
+              "latencyMs": null
+            }
+          ]
+        },
+        "actualVoiceMeasurements": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "timeout",
+      "label": {
+        "zh": "全部超时，P95保持null",
+        "en": "All timeout; P95 stays null"
+      },
+      "output": {
+        "provenance": "synthetic",
+        "decision": {
+          "totalEligibleTurns": 4,
+          "completedMeasuredTurns": 0,
+          "reasons": {
+            "timeout": 4
+          },
+          "p50CompletedOnlyMs": null,
+          "p95CompletedOnlyMs": null,
+          "measuredCoverage": 0,
+          "verifiedWithinTarget": 0,
+          "verifiedWithinTargetFractionOfAllTurns": 0,
+          "resolvedBusinessOutcomes": 0,
+          "results": [
+            {
+              "session": "demo-session",
+              "turn": "a",
+              "status": "timeout",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "b",
+              "status": "timeout",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "c",
+              "status": "timeout",
+              "latencyMs": null
+            },
+            {
+              "session": "demo-session",
+              "turn": "d",
+              "status": "timeout",
+              "latencyMs": null
+            }
+          ]
+        },
+        "actualVoiceMeasurements": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:45.427Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

@@ -1,0 +1,285 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "admission",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "多语种语音准入：别把100次新连接当100并发",
+    "en": "Voice admission: connection rate is not concurrency"
+  },
+  "summary": {
+    "zh": "语言路径、媒体槽位、模型TPM/并发、业务池、人工回退与成本分别核对。未知配额不能填零或猜可用。",
+    "en": "Check language, media, model tokens/concurrency, business, human fallback and spend separately. Unknown quota is not zero or verified capacity."
+  },
+  "costNote": {
+    "zh": "语音+运行假设$0.12/min，人工$0.50/min，固定$300；价格与实际配额未向任何客户订阅核验。",
+    "en": "Assumed voice/runtime $0.12/min, human $0.50/min, $300 fixed. Prices and account quotas are not tenant-verified."
+  },
+  "limitations": {
+    "zh": "只读快照规划，不向供应商创建会话，也不真正预留资源。生产必须原子预留、处理创建结果未知并按实际结束结算。",
+    "en": "Read-only snapshot planning: no provider calls or actual reservations. Production needs atomic reservations, uncertain-creation reconciliation and confirmed settlement."
+  },
+  "notes": [
+    {
+      "zh": "语言兼容性包括STT、判停、LLM、TTS与人工路径，不能默认英语。",
+      "en": "Language eligibility includes STT, turns, LLM, TTS and human fallback—no silent English default."
+    },
+    {
+      "zh": "库内现有trial budget guard保持不变；新H5不是生产限额提升。",
+      "en": "Existing trial budget guard remains unchanged; this H5 does not increase runtime limits."
+    },
+    {
+      "zh": "真实并发承载、排队P95和每分钟成本均未实测。",
+      "en": "Actual capacity, queue P95 and minute cost remain unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/admission.mjs": "fd4e436ac9776f58e6385a45dfec5afee33bfc812edd98ba26f471d70b6b1d6a",
+    "experiments/enterprise-voice-workflows/admission-controller.mjs": "36d2ed75410730228c11325157ff9e6565576f52234172a8cdd88af34d606128",
+    "experiments/enterprise-voice-workflows/admission-page.json": "163af1d1831cce379061422f4a4240844ce46d23ed5b86ec89d12093acb2063f",
+    "site/workflows/admission.html": "fe3b413f4cd98152b15c8b19ec1a93c7bdae4b1b516ff6065c9fa3baaee93830",
+    "site/workflows/admission-architecture.svg": "ab3fb6d7c7368e602d41bf889305facef5ae87059441523178a190cca5d8cad3",
+    "site/workflows/admission-architecture.zh-CN.svg": "bfa1d64ae692f57501e55dfbb87c3496161c632a8c6daacf9744f07bb4932f20"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "humanMinutes": 1000,
+    "reservedCost": 50
+  },
+  "defaultBudgetUsd": 2050,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1450
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2050
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3250
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "条件齐备，仍需原子预留后创建",
+        "en": "Ready, but reserve atomically before create"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "validated",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 5,
+          "businessSlots": 2,
+          "humanSlots": 2,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": true
+        },
+        "decision": {
+          "recommendation": "reserve_then_create",
+          "reasons": [],
+          "fallback": "not_needed",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "rate",
+      "label": {
+        "zh": "新建连接额度耗尽",
+        "en": "Connection-rate allowance exhausted"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "validated",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 0,
+          "mediaSlots": 5,
+          "businessSlots": 2,
+          "humanSlots": 2,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": true
+        },
+        "decision": {
+          "recommendation": "do_not_create",
+          "reasons": [
+            "newConnectionAllowance_exhausted"
+          ],
+          "fallback": "offer_human_subject_to_actual_admission",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "model",
+      "label": {
+        "zh": "模型处理容量耗尽",
+        "en": "Model capacity exhausted"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "validated",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 5,
+          "businessSlots": 2,
+          "humanSlots": 2,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": false
+        },
+        "decision": {
+          "recommendation": "do_not_create",
+          "reasons": [
+            "model_capacity_exhausted"
+          ],
+          "fallback": "offer_human_subject_to_actual_admission",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "媒体槽位未知",
+        "en": "Unknown media capacity"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "validated",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 2,
+          "mediaSlots": null,
+          "businessSlots": 2,
+          "humanSlots": 2,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": true
+        },
+        "decision": {
+          "recommendation": "do_not_create",
+          "reasons": [
+            "mediaSlots_unknown"
+          ],
+          "fallback": "offer_human_subject_to_actual_admission",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "language",
+      "label": {
+        "zh": "语言全链路不支持",
+        "en": "Unsupported language path"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "unsupported",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 5,
+          "businessSlots": 2,
+          "humanSlots": 2,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": true
+        },
+        "decision": {
+          "recommendation": "do_not_create",
+          "reasons": [
+            "language_unsupported"
+          ],
+          "fallback": "offer_human_subject_to_actual_admission",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "human",
+      "label": {
+        "zh": "要求的人工预留不可用",
+        "en": "Required human reserve unavailable"
+      },
+      "output": {
+        "snapshot": {
+          "languagePath": "validated",
+          "nowMs": 1500,
+          "checkedAt": 1000,
+          "maxAgeMs": 1000,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 5,
+          "businessSlots": 2,
+          "humanSlots": 0,
+          "minimumHumanSlots": 1,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 0.6,
+          "modelCapacityVerified": true
+        },
+        "decision": {
+          "recommendation": "do_not_create",
+          "reasons": [
+            "required_human_reserve_missing"
+          ],
+          "fallback": "offer_text_or_callback_if_approved",
+          "snapshotOnly": true
+        },
+        "providerOrReservationCalls": 0
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 12,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:39.290Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

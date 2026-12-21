@@ -90,6 +90,8 @@ Fifty active customers with 20% temporarily dual-channel may add ten media conne
 
 [Local model](../experiments/enterprise-voice-workflows/continuation.mjs) and [workbench](../site/workflows/continuation.html) test contention, stale owners, accounts, expiry and unknown results. No real authentication/media shutdown; allowed means further authoritative validation, not execution.
 
+[English 7-card synthetic evidence](../site/workflows/continuation-cards.html) · [中文](../site/workflows/continuation-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Define media, history, identity and CRM recovery separately.

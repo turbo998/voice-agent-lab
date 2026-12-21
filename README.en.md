@@ -28,6 +28,8 @@
 
 [Field-service parts ordering](./site/workflows/parts.html) · [English FAQ](./docs/field-service-voice-parts-readback-selection-faq.en.md) · [中文](./docs/field-service-voice-parts-readback-selection-faq.md): hints are not orders; each/box conversion and confirmation bind a business draft, not a speech turn.
 
+[Enterprise voice procurement](./site/workflows/evidence.html) · [English FAQ](./docs/enterprise-voice-procurement-evidence-selection-faq.en.md) · [中文](./docs/enterprise-voice-procurement-evidence-selection-faq.md): filler is not a business answer; component P95s do not add, and completed-only percentiles need coverage.
+
 [Interactive bilingual selection/TCO workbench](./site/enterprise-voice-selection.html) (offline synthetic sandbox, no provider calls).
 
 These new evidence topics are maintained separately from the preserved 820-guide historical collection below.

@@ -89,6 +89,8 @@ sequenceDiagram
 
 [累计用量模型](../experiments/enterprise-voice-workflows/lifecycle.mjs)与[交互工作台](../site/workflows/lifecycle.html)验证重复/乱序、回退计数、unknown、ended待最终usage、final结算。**真实供应商最终用量与财务结算契约需单独适配**，不假设所有产品都有同样序号或终止字段。
 
+[中文7-Card合成证据](../site/workflows/lifecycle-cards.zh-CN.html) · [English](../site/workflows/lifecycle-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 输入摄像头与输出Avatar分开描述/计费，不把voice video支持当数字人。

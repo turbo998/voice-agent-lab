@@ -1,0 +1,213 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "appointment",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "预约语音Agent：先占位，再确认",
+    "en": "Appointment voice agent: hold before confirmation"
+  },
+  "summary": {
+    "zh": "体验抢位、改口、租期到期与幂等重试；比较语音平台不能替代预约系统的事务能力。",
+    "en": "Exercise conflicts, corrections, expiry and retries. Speech-platform selection cannot replace scheduling transactions."
+  },
+  "costNote": {
+    "zh": "另含运行$0.02/min、人工1,200min×$0.50、固定$300。等待仅计基准外增量；税/号码/许可/迁移/未包含录音待报价。",
+    "en": "Also includes runtime $0.02/min, 1,200 human min × $0.50 and $300 fixed. Waiting is incremental only; taxes/numbers/licenses/migration/unincluded recording remain unquoted."
+  },
+  "limitations": {
+    "zh": "单进程内存模型，不接真实日历。授权/确认布尔值仅为合成输入；生产需服务端证据、持久化和权威日历适配。",
+    "en": "Single-process in-memory model, no real calendar. Boolean authority/confirmation are synthetic inputs; production requires server evidence, persistence and an authoritative adapter."
+  },
+  "notes": [
+    {
+      "zh": "“空位”“临时保留”“已确认”使用不同口播。",
+      "en": "Use different speech for available, held and confirmed."
+    },
+    {
+      "zh": "实际P50/P95、音色自然度与模型准确率均为未测，不补零。",
+      "en": "Actual P50/P95, naturalness and accuracy are unmeasured, not zero."
+    },
+    {
+      "zh": "官方图标保持原始图形，参阅仓库assets/vendor/azure-v25/NOTICE.txt。",
+      "en": "Original official icon artwork; see assets/vendor/azure-v25/NOTICE.txt."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/appointment.mjs": "b52adefc452ccf7df91246940d13803867beb0fffa99ba7a4d8c8fe1c2cbf309",
+    "experiments/enterprise-voice-workflows/appointment-controller.mjs": "c5653ff4db1ab3b9077f5b4d3dca8c4732264edff8185c50da10e74981e09637",
+    "experiments/enterprise-voice-workflows/appointment-page.json": "a288b1e2c5aa2fa7c9c5de88debbcae81d19d55de199503a79bc6cc4f7a1ffad",
+    "site/workflows/appointment.html": "b9e4342f895df35e9fdd8943f7287719dd0ea238b06a1375f14612d5491da8fa",
+    "site/workflows/appointment-architecture.svg": "1b9a841a91ca715b9dd09e92bfb84dce9fbda94aa94064fa82b99ca3a779df87",
+    "site/workflows/appointment-architecture.zh-CN.svg": "c7406906fba04511207fd771ef69a4cefecf34ed41adabdc251435b9077c2b0a"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "voiceRate": 0.1,
+    "waitSeconds": 6
+  },
+  "defaultBudgetUsd": 2124,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1524
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2124
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3324
+    }
+  ],
+  "cases": [
+    {
+      "id": "happy",
+      "label": {
+        "zh": "正常占位与确认",
+        "en": "Hold and confirm"
+      },
+      "output": {
+        "first": {
+          "revision": 1,
+          "status": "held",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "expiresMs": 2000,
+          "turn": 1
+        },
+        "result": {
+          "status": "booked",
+          "revision": 2,
+          "replay": false
+        },
+        "state": {
+          "revision": 2,
+          "status": "booked",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "turn": 1
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "race",
+      "label": {
+        "zh": "两客户争同一版本空位",
+        "en": "Two callers contest one revision"
+      },
+      "output": {
+        "first": {
+          "revision": 1,
+          "status": "held",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "expiresMs": 2000,
+          "turn": 1
+        },
+        "second": {
+          "status": "recheck",
+          "reason": "revision_changed"
+        },
+        "message": "Only one local holder. Production requires authoritative atomic writes."
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "expired",
+      "label": {
+        "zh": "租期边界到期",
+        "en": "Lease expires at confirmation"
+      },
+      "output": {
+        "first": {
+          "revision": 1,
+          "status": "held",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "expiresMs": 2000,
+          "turn": 1
+        },
+        "result": {
+          "status": "blocked",
+          "reason": "lease_expired"
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "corrected",
+      "label": {
+        "zh": "改口后旧确认失效",
+        "en": "Correction invalidates old confirmation"
+      },
+      "output": {
+        "first": {
+          "revision": 1,
+          "status": "held",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "expiresMs": 2000,
+          "turn": 1
+        },
+        "result": {
+          "status": "blocked",
+          "reason": "current_lease_required"
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "retry",
+      "label": {
+        "zh": "超时后同请求幂等查询",
+        "en": "Idempotent retry of same request"
+      },
+      "output": {
+        "first": {
+          "status": "booked",
+          "revision": 2,
+          "replay": false
+        },
+        "retry": {
+          "status": "booked",
+          "revision": 2,
+          "replay": true
+        },
+        "state": {
+          "revision": 2,
+          "status": "booked",
+          "customer": "demo-customer",
+          "leaseId": "demo-lease",
+          "turn": 1
+        }
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:37.326Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

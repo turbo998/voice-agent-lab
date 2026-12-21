@@ -39,6 +39,8 @@
 
 [现场服务语音订件](./site/workflows/parts.html) · [中文FAQ](./docs/field-service-voice-parts-readback-selection-faq.md) · [English](./docs/field-service-voice-parts-readback-selection-faq.en.md)：词表不是订单，12盒与12件不同，回读绑定业务草稿而非语音turn。
 
+[企业语音采购验收](./site/workflows/evidence.html) · [中文FAQ](./docs/enterprise-voice-procurement-evidence-selection-faq.md) · [English](./docs/enterprise-voice-procurement-evidence-selection-faq.en.md)：安抚不等于业务答复，组件P95不可相加，完成样本必须并列覆盖率。
+
 [交互式双语选型与TCO工作台](./site/enterprise-voice-selection.html)（离线合成沙盒，不调用供应商）。
 
 以下新增证据专题独立维护；下方 820 篇历史合集及其原有导航保留不变。

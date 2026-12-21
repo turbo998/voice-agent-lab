@@ -32,6 +32,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 [Field-service parts ordering](./field-service-voice-parts-readback-selection-faq.en.md) · [中文](./field-service-voice-parts-readback-selection-faq.md) · [Workbench](../site/workflows/parts.html) · [Architecture](../site/workflows/parts-architecture.svg).
 
+[Enterprise voice procurement](./enterprise-voice-procurement-evidence-selection-faq.en.md) · [中文](./enterprise-voice-procurement-evidence-selection-faq.md) · [Workbench](../site/workflows/evidence.html) · [Architecture](../site/workflows/evidence-architecture.svg).
+
 New topics are listed separately from the preserved 820-guide historical collection below.
 
 | Topic | 中文 | English | Evidence and visuals |

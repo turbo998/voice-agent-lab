@@ -1,0 +1,198 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>语音采购验收：100ms安抚不等于业务答复，P95不能相加 / Voice procurement: fast filler is not a business answer; P95s do not add</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="语音采购验收：100ms安抚不等于业务答复，P95不能相加" data-en="Voice procurement: fast filler is not a business answer; P95s do not add" >语音采购验收：100ms安抚不等于业务答复，P95不能相加</h1><p data-zh="区分可听有意义答复、组件首字节与业务完成；保留打断/超时/缺证据分母，费用按已验证解决案件核算。" data-en="Separate meaningful audible reply, component first byte and business completion. Retain interruptions/timeouts/missing evidence and verified-resolution cost." >区分可听有意义答复、组件首字节与业务完成；保留打断/超时/缺证据分母，费用按已验证解决案件核算。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-procurement-evidence-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-procurement-evidence-selection-faq.en.md">English FAQ</a><a href="evidence-cards.zh-CN.html">中文 7-Card</a><a href="evidence-cards.html">English 7-Card</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="ready" data-zh="合成完成样本与打断分别统计" data-en="Synthetic completed replies and interruption">合成完成样本与打断分别统计</option><option value="filler" data-zh="只有100ms安抚，没有有意义答复" data-en="Only 100ms filler, no meaningful reply">只有100ms安抚，没有有意义答复</option><option value="clock" data-zh="客户端与服务端时钟不直接相减" data-en="Client and server clocks are not directly subtracted">客户端与服务端时钟不直接相减</option><option value="partial" data-zh="部分完成记录缺少播放证据" data-en="Some completed records lack playback evidence">部分完成记录缺少播放证据</option><option value="timeout" data-zh="全部超时，P95保持null" data-en="All timeout; P95 stays null">全部超时，P95保持null</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="时间戳全部为合成输入，不是真实语音计时；有意义答复需外部定义和标注，不能由模型自证。" data-en="All timestamps are synthetic inputs, not voice measurements. Meaningful-response labels need external definition/review, not model self-attestation." class="muted">时间戳全部为合成输入，不是真实语音计时；有意义答复需外部定义和标注，不能由模型自证。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="基准运行分钟" data-en="Baseline runtime minutes" >基准运行分钟</span><input id="minutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="人工服务/核对分钟" data-en="Human service/review minutes" >人工服务/核对分钟</span><input id="humanMinutes" type="number" value="1000" min="0" step="1"></label><label><span data-zh="假设重测预留USD" data-en="Assumed retest reserve USD" >假设重测预留USD</span><input id="reserve" type="number" value="300" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="假设运行$0.12/min、人工$0.50/min、固定$300与重测$300，总$2,300；800个已验证解决案件时为$2.875/案，非报价。" data-en="Assumed runtime $0.12/min, human $0.50/min, fixed $300 and reserve $300: $2,300, or $2.875 per 800 verified resolutions—not a quote." class="muted">假设运行$0.12/min、人工$0.50/min、固定$300与重测$300，总$2,300；800个已验证解决案件时为$2.875/案，非报价。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="evidence-architecture.zh-CN.svg" data-image-zh="evidence-architecture.zh-CN.svg" data-image-en="evidence-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：语音采购验收：100ms安抚不等于业务答复，P95不能相加" data-alt-en="Azure reference separates client audible-response clocks, provider component metrics and authoritative business outcome/cost ledgers."
+alt="官方Azure图标参考架构：语音采购验收：100ms安抚不等于业务答复，P95不能相加"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="选择" data-en="Option" >选择</th><th data-zh="正确指标口径" data-en="Metric boundary" >正确指标口径</th><th data-zh="采购验收" data-en="Acceptance" >采购验收</th></tr></thead><tbody><tr><td data-zh="原生语音" data-en="Native voice" >原生语音</td><td data-zh="模型首音字节不是客户端实际播放" data-en="First model audio byte is not client playback" >模型首音字节不是客户端实际播放</td><td data-zh="同一音频、真实客户端与有意义答复标注" data-en="Matched audio, client evidence and meaningful-reply labels" >同一音频、真实客户端与有意义答复标注</td></tr><tr><td data-zh="级联STT/LLM/TTS" data-en="STT/LLM/TTS cascade" >级联STT/LLM/TTS</td><td data-zh="组件P95不能直接相加成端到端P95" data-en="Component P95s cannot be added into end-to-end P95" >组件P95不能直接相加成端到端P95</td><td data-zh="同请求关联trace与端到端直接测量" data-en="Correlated per-request traces and direct end-to-end timing" >同请求关联trace与端到端直接测量</td></tr><tr><td data-zh="托管Agent平台" data-en="Managed agent platform" >托管Agent平台</td><td data-zh="厂商响应时间不自动覆盖业务/人工链" data-en="Vendor response metrics do not automatically cover business/human paths" >厂商响应时间不自动覆盖业务/人工链</td><td data-zh="原始trace、缺失分母、失败费用与对账导出" data-en="Raw traces, missing denominators, failure cost and reconciliation exports" >原始trace、缺失分母、失败费用与对账导出</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="本地合成P95仅验证计算逻辑，真实模型/语音指标始终未测。" data-en="Synthetic P95 tests calculation logic only; real model/voice metrics remain unmeasured." >本地合成P95仅验证计算逻辑，真实模型/语音指标始终未测。</li><li data-zh="已完成样本P95必须同时给覆盖率，不能把打断/超时转成零时延成功。" data-en="Completed-only P95 needs coverage; interruptions/timeouts cannot become zero-latency successes." >已完成样本P95必须同时给覆盖率，不能把打断/超时转成零时延成功。</li><li data-zh="合成案例可出7卡证据页，但不能宣称模型benchmark或采购SLA已验证。" data-en="Synthetic cases can have 7-card evidence decks without claiming model benchmarks or verified procurement SLAs." >合成案例可出7卡证据页，但不能宣称模型benchmark或采购SLA已验证。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-22 · no production-readiness claim</p></section>
+</main><script>function evidenceText(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function measureMeaningfulReply(trace) {
+  for (const field of ["cohort", "session", "turn"]) evidenceText(trace[field], field);
+  if (!["completed", "interrupted", "timeout"].includes(trace.outcome)) throw new TypeError("Explicit response outcome required");
+  if (!["resolved", "unresolved", "unknown"].includes(trace.businessOutcome)) throw new TypeError("Explicit business outcome required");
+  if (!Array.isArray(trace.events)) throw new TypeError("Explicit trace events required");
+  const kinds = new Set();
+  for (const event of trace.events) {
+    for (const field of ["session", "turn", "clock"]) evidenceText(event[field], field);
+    if (!["speech_ended", "first_progress_audio", "first_meaningful_audio", "business_confirmed"].includes(event.kind)) throw new TypeError("Unknown trace event kind");
+    if (!Number.isFinite(event.atMs) || event.atMs < 0) throw new TypeError("Finite nonnegative event time required");
+    if (kinds.has(event.kind)) throw new TypeError("Duplicate first-event kind requires source reconciliation");
+    kinds.add(event.kind);
+  }
+  if (trace.events.some(event => event.session !== trace.session || event.turn !== trace.turn)) return { status: "trace_scope_mismatch", latencyMs: null };
+  if (trace.outcome !== "completed") return { status: trace.outcome, latencyMs: null };
+  const start = trace.events.find(event => event.kind === "speech_ended");
+  const reply = trace.events.find(event => event.kind === "first_meaningful_audio");
+  if (!start || !reply) return { status: "missing_meaningful_reply_pair", latencyMs: null };
+  if (start.clock !== reply.clock) return { status: "clock_domains_not_comparable", latencyMs: null };
+  if (reply.atMs < start.atMs) return { status: "invalid_event_order", latencyMs: null };
+  return { status: "measured_completed_reply", latencyMs: reply.atMs - start.atMs };
+}
+function nearestRank(values, percentile) {
+  if (!Array.isArray(values) || values.some(value => !Number.isFinite(value) || value < 0)) throw new TypeError("Explicit finite nonnegative observations required");
+  if (!Number.isFinite(percentile) || percentile <= 0 || percentile > 1) throw new TypeError("Percentile must be in (0,1]");
+  if (!values.length) return null;
+  return [...values].sort((a, b) => a - b)[Math.ceil(percentile * values.length) - 1];
+}
+function summarizeVoiceEvidence(traces, targetMs) {
+  if (!Array.isArray(traces) || !Number.isFinite(targetMs) || targetMs < 0) throw new TypeError("Explicit traces and nonnegative target required");
+  const seen = new Set();
+  const measured = [];
+  const results = [];
+  const reasons = {};
+  const cohorts = new Set();
+  for (const trace of traces) {
+    const result = measureMeaningfulReply(trace);
+    const key = JSON.stringify([trace.session, trace.turn]);
+    if (seen.has(key)) throw new TypeError("A physical session/turn cannot be counted twice");
+    seen.add(key);
+    cohorts.add(trace.cohort);
+    if (cohorts.size > 1) throw new TypeError("Separate model/path/configuration cohorts before comparison");
+    results.push({ session: trace.session, turn: trace.turn, ...result });
+    if (result.latencyMs !== null) measured.push(result.latencyMs);
+    reasons[result.status] = (reasons[result.status] ?? 0) + 1;
+  }
+  const total = traces.length;
+  const verifiedWithinTarget = measured.filter(ms => ms <= targetMs).length;
+  return { totalEligibleTurns: total, completedMeasuredTurns: measured.length, reasons,
+    p50CompletedOnlyMs: nearestRank(measured, 0.5), p95CompletedOnlyMs: nearestRank(measured, 0.95),
+    measuredCoverage: total ? measured.length / total : null,
+    verifiedWithinTarget, verifiedWithinTargetFractionOfAllTurns: total ? verifiedWithinTarget / total : null,
+    resolvedBusinessOutcomes: traces.filter(trace => trace.businessOutcome === "resolved").length, results };
+}
+function procurementBudget(input) {
+  for (const field of ["minutes", "runtimeRate", "humanMinutes", "humanRate", "fixed", "retestReserve"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = input.minutes * input.runtimeRate + input.humanMinutes * input.humanRate + input.fixed + input.retestReserve;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+function costPerVerifiedResolution(totalCost, counts) {
+  if (!Number.isFinite(totalCost) || totalCost < 0) throw new TypeError("Finite nonnegative cost required");
+  for (const field of ["total", "resolved", "unresolved", "unknown"]) {
+    if (!Number.isSafeInteger(counts[field]) || counts[field] < 0) throw new TypeError(`Explicit ${field} case count required`);
+  }
+  if (counts.resolved + counts.unresolved + counts.unknown !== counts.total) throw new RangeError("Case outcome counts must reconcile");
+  return { costPerVerifiedResolvedCase: counts.resolved ? totalCost / counts.resolved : null,
+    verifiedResolvedCount: counts.resolved, unknownCount: counts.unknown, totalCount: counts.total };
+}
+
+function runScenario(id) {
+  const make = (turn, ms, outcome = "completed") => ({ cohort: "synthetic-path", session: "demo-session", turn,
+    outcome, businessOutcome: "unknown", events: [
+      { session: "demo-session", turn, clock: "client-monotonic", kind: "speech_ended", atMs: 2000 },
+      { session: "demo-session", turn, clock: "client-monotonic", kind: "first_progress_audio", atMs: 2100 },
+      ...(ms === null ? [] : [{ session: "demo-session", turn, clock: "client-monotonic", kind: "first_meaningful_audio", atMs: 2000 + ms }]) ] });
+  const traces = [make("a", 500), make("b", 900), make("c", 1400), make("d", null, "interrupted")];
+  if (id === "filler") traces.forEach(trace => { trace.events = trace.events.filter(event => event.kind !== "first_meaningful_audio"); });
+  else if (id === "clock") traces.forEach(trace => { const event = trace.events.find(event => event.kind === "first_meaningful_audio"); if (event) event.clock = "server"; });
+  else if (id === "partial") traces[2].events.pop();
+  else if (id === "timeout") traces.forEach(trace => { trace.outcome = "timeout"; });
+  else if (id !== "ready") throw new Error("Unknown synthetic scenario");
+  return { provenance: "synthetic", decision: summarizeVoiceEvidence(traces, 1000), actualVoiceMeasurements: false };
+}
+function calculateCost(input) {
+  return procurementBudget({ minutes: input.minutes, runtimeRate: 0.12, humanMinutes: input.humanMinutes,
+    humanRate: 0.5, fixed: 300, retestReserve: input.reserve });
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

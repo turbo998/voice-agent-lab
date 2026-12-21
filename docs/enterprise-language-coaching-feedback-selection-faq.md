@@ -93,6 +93,8 @@ sequenceDiagram
 
 本班来源观察仅保留公开页面URL、访问时间、HTTP状态、字节数、SHA256与Last-Modified，不保存整页或客户数据。页面动态内容可改变hash，**语义变化仍需人工读原文复核**；请求失败明确unconfirmed，不推断服务已下线。
 
+[中文7-Card合成证据](../site/workflows/coaching-cards.zh-CN.html) · [English](../site/workflows/coaching-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 成人培训目的、同意、保留/删除、第三方处理与人工复核经批准。

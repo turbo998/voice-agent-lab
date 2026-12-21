@@ -1,0 +1,498 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>现场服务语音订件：识别了品名，不代表确认了SKU与12盒 · SYNTHETIC 7-CARD</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#e2e8f0;color:#0f172a;font-family:"Segoe UI",Aptos,Calibri,sans-serif}.deck{width:900px;max-width:100%;margin:auto;container-type:inline-size}.card{width:100%;height:125cqw;aspect-ratio:4/5;container-type:inline-size;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;overflow:hidden;margin-bottom:24px}.accent{height:1.1cqw;background:linear-gradient(90deg,#6366f1,#4f46e5,#3b82f6)}.inner{height:calc(100% - 1.1cqw);padding:4cqw 4.5cqw 2.8cqw;display:flex;flex-direction:column;gap:2cqw}header p{font-size:1.7cqw;font-weight:700;letter-spacing:.08em;color:#4f46e5;margin:0 0 1.1cqw}h2{font-size:4.15cqw;line-height:1.14;margin:0}h3{font-size:2cqw;margin:0 0 1cqw}p{margin:.8cqw 0}main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.7cqw;font-size:2cqw;line-height:1.45}section,aside,blockquote{background:#eef2f6;border:1px solid #e2e8f0;border-radius:10px;padding:1.6cqw;margin:0;overflow-wrap:anywhere}aside{font-size:1.85cqw}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#e2e8f0;padding:1.6cqw;border-radius:10px;font:1.55cqw/1.35 Consolas,"Courier New",monospace;margin:0}.workbench{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:1cqw}.workbench section{font-size:1.65cqw;background:#fff}.workbench pre{font-size:1.4cqw}.pill{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:6px;padding:.4cqw .8cqw;font-size:1.65cqw;font-weight:700}.stack{display:flex;flex-direction:column;gap:1.5cqw}.stack section{background:#fff}.answer{font-size:2.5cqw;font-weight:700;overflow-wrap:anywhere}.transition{font-weight:700;color:#3b82f6}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.8cqw}th,td{text-align:left;padding:1.2cqw .7cqw;border-bottom:1px solid #cbd5e1;vertical-align:top;overflow-wrap:anywhere}th{font-size:1.4cqw;color:#475569}th:first-child{width:18%}.fit{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}.good{background:#ecfdf5;border-color:#a7f3d0}.bad{background:#fff1f2;border-color:#fecdd3}.dark{background:#0f172a;color:#f8fafc;border-radius:12px;padding:2cqw;font-size:1.9cqw}footer{display:flex;justify-content:space-between;gap:2cqw;border-top:1px solid #cbd5e1;padding-top:1.4cqw;font-size:1.5cqw;color:#475569}footer span:first-child{max-width:80%;overflow-wrap:anywhere}.outside{font-size:16px;overflow-wrap:anywhere;margin:20px 0}.outside pre{font-size:13px}a{color:#1d4ed8}@media print{@page{size:900px 1125px;margin:0}body{padding:0}.deck{width:900px;max-width:none}.card{border:0;border-radius:0;margin:0;break-after:page}.outside{display:none}}</style></head><body><div class="deck">
+<article class="card" data-card="1"><div class="accent"></div><div class="inner"><header><p>1 / 7 · HANDS-ON · ENTERPRISE WORKFLOW · SYNTHETIC DEMO</p><h2>5个本地情形，不是模型排名</h2></header><main><p>词表提示只帮助识别；精确目录、件/盒换算、当前价格库存和业务草稿回读，才决定能否进入订单API。</p><div class="workbench"><section><h3>情形</h3><p>精确草稿已回读确认，仍未下单</p><p>两个相似SKU，不取第一个</p><p>确认12盒后改成12件</p><p>回读后价格变化</p><p>库存未知，不视作无限</p></section><section><h3>预算输入</h3><pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;readbacks&quot;: 2000,
+  &quot;reviewMinutes&quot;: 400
+}</pre></section><section><h3>证据范围</h3><div class="pill">USD 1618.00</div><p>10 次本地执行</p><p>厂商调用: 0</p><p>P50 / P95: null</p><p>置信度：不适用</p></section></div><aside><strong>SYNTHETIC DEMO</strong> · win32 / v26.13.0 / Chromium. 无麦克风、摄像头、凭证或厂商调用。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>1 / 7</span></footer></div></article><article class="card" data-card="2"><div class="accent"></div><div class="inner"><header><p>2 / 7 · SCENARIO: ambiguous · SYNTHETIC DEMO</p><h2>一个业务边界情形，不执行真实动作</h2></header><main><blockquote>两个相似SKU，不取第一个</blockquote><div class="stack"><section><span class="pill">choice · deterministic</span><h3>decision.status</h3><p class="answer">clarify_exact_catalog_item</p><p>无模型概率，也不授予自动执行权。</p></section></div><aside>只用合成目录和候选，不调用真实STT或订单服务；不证明词表准确率，也不保证库存锁定。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>2 / 7</span></footer></div></article><article class="card" data-card="3"><div class="accent"></div><div class="inner"><header><p>3 / 7 · WHAT WAS EXERCISED · SYNTHETIC DEMO</p><h2>5个情形保留精确业务结果</h2></header><main><table><thead><tr><th>SCENARIO</th><th>业务情形</th><th>本地结果</th><th>执行</th></tr></thead><tbody><tr><td>ready</td><td>精确草稿已回读确认，仍未下单</td><td>ready_for_authoritative_order_api_not_submitted</td><td>仅本地计划</td></tr><tr><td>ambiguous</td><td>两个相似SKU，不取第一个</td><td>clarify_exact_catalog_item</td><td>仅本地计划</td></tr><tr><td>each</td><td>确认12盒后改成12件</td><td>read_back_exact_current_business_draft</td><td>仅本地计划</td></tr><tr><td>price</td><td>回读后价格变化</td><td>read_back_exact_current_business_draft</td><td>仅本地计划</td></tr><tr><td>stock</td><td>库存未知，不视作无限</td><td>verify_inventory_not_zero_or_unlimited</td><td>仅本地计划</td></tr></tbody></table><aside>样例执行不是正确率或模型准确率；独立单元测试检查选定业务不变量。</aside><aside>不画概率条：确定性业务状态不是校准模型置信度。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>3 / 7</span></footer></div></article><article class="card" data-card="4"><div class="accent"></div><div class="inner"><header><p>4 / 7 · UNDER THE HOOD · SYNTHETIC DEMO</p><h2>结构化输入形成可核对的本地计划</h2></header><main><p>精确摘录；完整封存输入/结果见卡片下方。</p><pre>{
+  &quot;tenant&quot;: &quot;demo-tenant&quot;,
+  &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+  &quot;candidateSkuIds&quot;: [
+    &quot;DEMO-PART-A&quot;,
+    &quot;DEMO-PART-B&quot;
+  ],
+  &quot;catalog&quot;: [
+    {
+      &quot;tenant&quot;: &quot;demo-tenant&quot;,
+      &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+      &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+... [excerpt; full data below]</pre><div class="transition">↓ 本地业务函数，不是LLM提示词</div><pre>{
+  &quot;originalReadback&quot;: {
+    &quot;tenant&quot;: &quot;demo-tenant&quot;,
+    &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+    &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+    &quot;draftRevision&quot;: 4,
+    &quot;quantity&quot;: 12,
+    &quot;unit&quot;: &quot;box&quot;,
+    &quot;packSize&quot;: 10,
+    &quot;baseUnits&quot;: 120,
+    &quot;unitPriceMinor&quot;: 125,
+    &quot;amountMinor&quot;: 15000,
+    &quot;currency&quot;: &quot;USD&quot;
+... [excerpt; full data below]</pre><aside>没有模型推理；源码哈希绑定模型、控制器、页面配置、H5及双语SVG。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>4 / 7</span></footer></div></article><article class="card" data-card="5"><div class="accent"></div><div class="inner"><header><p>5 / 7 · LOCAL REPEAT CHECK · SYNTHETIC DEMO</p><h2>5/5个固定样例重复结果相同</h2></header><main><table><thead><tr><th>情形</th><th>原始</th><th>重复</th><th>置信度变化</th></tr></thead><tbody><tr><td>ready</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>ambiguous</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>each</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>price</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>stock</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr></tbody></table><aside>同一隔离页面内，每个固定样例执行两次；仅本地重复稳定性，不是提示词/口音/噪声鲁棒性，也不是独立模型样本。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>5 / 7</span></footer></div></article><article class="card" data-card="6"><div class="accent"></div><div class="inner"><header><p>6 / 7 · LATENCY / SYNTHETIC BUDGET · SYNTHETIC DEMO</p><h2>真实语音P50/P95仍为null</h2></header><main><p>没有测量厂商音频；缺测不是零，不绘制时延条形图。</p><table><thead><tr><th>缩放输入</th><th>USD</th><th>P50 ms</th><th>P95 ms</th></tr></thead><tbody><tr><td>minutes = 5000</td><td>1068.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 10000</td><td>1618.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 20000</td><td>2718.00</td><td>null</td><td>null</td></tr></tbody></table><aside>假设总语音$0.11/min，1000次目录查询×$0.002，人工$0.50/min，固定$250；合成$1,618，不是报价。</aside><aside>只改变表中首项输入，其余假设不变；是计算出的合成预算，不是厂商报价或吞吐测试。</aside></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>6 / 7</span></footer></div></article><article class="card" data-card="7"><div class="accent"></div><div class="inner"><header><p>7 / 7 · MY TAKE · SYNTHETIC DEMO</p><h2>用于架构学习，不是生产认证</h2></header><main><div class="fit"><section class="good"><h3>✅ 适用</h3><p>架构工作坊</p><p>业务状态边界核对</p><p>明确报价假设</p><p>可复现本地教学</p></section><section class="bad"><h3>⛔ 不适用</h3><p>模型排名</p><p>生产授权</p><p>真实语音效果宣称</p><p>缺测按零处理</p></section></div><div class="dark"><strong>SYNTHETIC DEMO · independently_reproduced=false</strong><p>只用合成目录和候选，不调用真实STT或订单服务；不证明词表准确率，也不保证库存锁定。</p><p>真实时延、准确率与置信度仍为null；核对合同、服务范围与客户实测。</p><p>源码及许可声明保留于领域仓库。</p></div></main><footer><span>现场服务语音订件：识别了品名，不代表确认了SKU与12盒</span><span>7 / 7</span></footer></div></article>
+<nav class="outside"><a href="parts.html">交互工作台</a> · <a href="parts-cards.html">English</a> · <a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/enterprise-voice-workflows/parts.report.json">封存报告JSON</a></nav>
+<details class="outside"><summary>精确合成证据与源码哈希</summary><p>report.json SHA256: 1e0448d13868eaf7fb0f20bfdf48b45268006433224413a9ae8eacea71cd6965</p><pre>{
+  &quot;schema&quot;: &quot;enterprise-voice-synthetic-evidence-v1&quot;,
+  &quot;id&quot;: &quot;parts&quot;,
+  &quot;provenance&quot;: &quot;synthetic&quot;,
+  &quot;independently_reproduced&quot;: false,
+  &quot;scope&quot;: &quot;Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark&quot;,
+  &quot;title&quot;: {
+    &quot;zh&quot;: &quot;现场服务语音订件：识别了品名，不代表确认了SKU与12盒&quot;,
+    &quot;en&quot;: &quot;Field-service voice orders: recognizing a name is not confirming SKU and twelve boxes&quot;
+  },
+  &quot;summary&quot;: {
+    &quot;zh&quot;: &quot;词表提示只帮助识别；精确目录、件/盒换算、当前价格库存和业务草稿回读，才决定能否进入订单API。&quot;,
+    &quot;en&quot;: &quot;Vocabulary hints help recognition. Exact catalog identity, each/box conversion, price/stock and a confirmed business draft gate the order API.&quot;
+  },
+  &quot;costNote&quot;: {
+    &quot;zh&quot;: &quot;假设总语音$0.11/min，1000次目录查询×$0.002，人工$0.50/min，固定$250；合成$1,618，不是报价。&quot;,
+    &quot;en&quot;: &quot;Assumed runtime $0.11/min, 1,000 catalog queries×$0.002, human $0.50/min and fixed $250: synthetic $1,618, not a quote.&quot;
+  },
+  &quot;limitations&quot;: {
+    &quot;zh&quot;: &quot;只用合成目录和候选，不调用真实STT或订单服务；不证明词表准确率，也不保证库存锁定。&quot;,
+    &quot;en&quot;: &quot;Synthetic catalog/candidates only, no STT or order service. No measured vocabulary accuracy or inventory reservation.&quot;
+  },
+  &quot;notes&quot;: [
+    {
+      &quot;zh&quot;: &quot;业务draftRevision与语音turn不同；下一句“确认”不应仅因新turn而无效。&quot;,
+      &quot;en&quot;: &quot;Business draft revision differs from speech turn; a normal next-turn confirmation must remain usable.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;价格、币种、包装、数量或SKU变更后必须重新确认，库存仍由后端事务校验。&quot;,
+      &quot;en&quot;: &quot;Price, currency, pack, quantity or SKU changes require reconfirmation; backend transactions still verify stock.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;真实WER、字段准确率、延迟和下单成功率未测，不拿合成状态通过率代替。&quot;,
+      &quot;en&quot;: &quot;WER, field accuracy, latency and order success are unmeasured; synthetic state checks are not substitutes.&quot;
+    }
+  ],
+  &quot;sourceInputSha256&quot;: {
+    &quot;experiments/enterprise-voice-workflows/parts.mjs&quot;: &quot;a5418fd564c947f28426dec8e1b2e4478cb22b457a5cc721608872fb402041a1&quot;,
+    &quot;experiments/enterprise-voice-workflows/parts-controller.mjs&quot;: &quot;00dd6c60a3c8e314c678dc01e1a14f2aa3e217f8430ba11351024d1747991e50&quot;,
+    &quot;experiments/enterprise-voice-workflows/parts-page.json&quot;: &quot;cd9d2625c730457e148f8feff874ad238fad62ed9916e167d1a296837ffbe616&quot;,
+    &quot;site/workflows/parts.html&quot;: &quot;e3c1665867ea617021ea3b083cfb9d9434f3abe8417ab0ee270b5fb809573524&quot;,
+    &quot;site/workflows/parts-architecture.svg&quot;: &quot;a6fdaba908a22be5866614a8c8050df8fba2ab6c46b6d5010e28fec55909bf0a&quot;,
+    &quot;site/workflows/parts-architecture.zh-CN.svg&quot;: &quot;92ea885b67cba6e8f5009107bff341583c88425657e04e0ed1a3b2e4fc04ad2e&quot;
+  },
+  &quot;defaultInputs&quot;: {
+    &quot;minutes&quot;: 10000,
+    &quot;readbacks&quot;: 2000,
+    &quot;reviewMinutes&quot;: 400
+  },
+  &quot;defaultBudgetUsd&quot;: 1618,
+  &quot;scale&quot;: [
+    {
+      &quot;multiplier&quot;: 0.5,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 5000,
+      &quot;budgetUsd&quot;: 1068
+    },
+    {
+      &quot;multiplier&quot;: 1,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 10000,
+      &quot;budgetUsd&quot;: 1618
+    },
+    {
+      &quot;multiplier&quot;: 2,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 20000,
+      &quot;budgetUsd&quot;: 2718
+    }
+  ],
+  &quot;cases&quot;: [
+    {
+      &quot;id&quot;: &quot;ready&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;精确草稿已回读确认，仍未下单&quot;,
+        &quot;en&quot;: &quot;Exact draft confirmed; still not submitted&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;candidateSkuIds&quot;: [
+            &quot;DEMO-PART-A&quot;
+          ],
+          &quot;catalog&quot;: [
+            {
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+              &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+              &quot;currency&quot;: &quot;USD&quot;,
+              &quot;packSize&quot;: 10,
+              &quot;unitPriceMinor&quot;: 125,
+              &quot;availableBaseUnits&quot;: 200
+            }
+          ],
+          &quot;requestCurrent&quot;: true,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;readbackAccepted&quot;: true,
+          &quot;confirmationSnapshot&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          }
+        },
+        &quot;originalReadback&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;packSize&quot;: 10,
+          &quot;baseUnits&quot;: 120,
+          &quot;unitPriceMinor&quot;: 125,
+          &quot;amountMinor&quot;: 15000,
+          &quot;currency&quot;: &quot;USD&quot;
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;ready_for_authoritative_order_api_not_submitted&quot;,
+          &quot;draft&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          },
+          &quot;orderSubmitted&quot;: false
+        },
+        &quot;actualOrderSubmission&quot;: false
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;ambiguous&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;两个相似SKU，不取第一个&quot;,
+        &quot;en&quot;: &quot;Two similar SKUs; do not choose first&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;candidateSkuIds&quot;: [
+            &quot;DEMO-PART-A&quot;,
+            &quot;DEMO-PART-B&quot;
+          ],
+          &quot;catalog&quot;: [
+            {
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+              &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+              &quot;currency&quot;: &quot;USD&quot;,
+              &quot;packSize&quot;: 10,
+              &quot;unitPriceMinor&quot;: 125,
+              &quot;availableBaseUnits&quot;: 200
+            }
+          ],
+          &quot;requestCurrent&quot;: true,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;readbackAccepted&quot;: true,
+          &quot;confirmationSnapshot&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          }
+        },
+        &quot;originalReadback&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;packSize&quot;: 10,
+          &quot;baseUnits&quot;: 120,
+          &quot;unitPriceMinor&quot;: 125,
+          &quot;amountMinor&quot;: 15000,
+          &quot;currency&quot;: &quot;USD&quot;
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;clarify_exact_catalog_item&quot;,
+          &quot;candidateCount&quot;: 2,
+          &quot;orderSubmitted&quot;: false
+        },
+        &quot;actualOrderSubmission&quot;: false
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;each&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;确认12盒后改成12件&quot;,
+        &quot;en&quot;: &quot;Change twelve boxes to twelve each&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;candidateSkuIds&quot;: [
+            &quot;DEMO-PART-A&quot;
+          ],
+          &quot;catalog&quot;: [
+            {
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+              &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+              &quot;currency&quot;: &quot;USD&quot;,
+              &quot;packSize&quot;: 10,
+              &quot;unitPriceMinor&quot;: 125,
+              &quot;availableBaseUnits&quot;: 200
+            }
+          ],
+          &quot;requestCurrent&quot;: true,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;each&quot;,
+          &quot;readbackAccepted&quot;: true,
+          &quot;confirmationSnapshot&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          }
+        },
+        &quot;originalReadback&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;packSize&quot;: 10,
+          &quot;baseUnits&quot;: 120,
+          &quot;unitPriceMinor&quot;: 125,
+          &quot;amountMinor&quot;: 15000,
+          &quot;currency&quot;: &quot;USD&quot;
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;read_back_exact_current_business_draft&quot;,
+          &quot;draft&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;each&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 12,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 1500,
+            &quot;currency&quot;: &quot;USD&quot;
+          },
+          &quot;orderSubmitted&quot;: false
+        },
+        &quot;actualOrderSubmission&quot;: false
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;price&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;回读后价格变化&quot;,
+        &quot;en&quot;: &quot;Price changes after readback&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;candidateSkuIds&quot;: [
+            &quot;DEMO-PART-A&quot;
+          ],
+          &quot;catalog&quot;: [
+            {
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+              &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+              &quot;currency&quot;: &quot;USD&quot;,
+              &quot;packSize&quot;: 10,
+              &quot;unitPriceMinor&quot;: 126,
+              &quot;availableBaseUnits&quot;: 200
+            }
+          ],
+          &quot;requestCurrent&quot;: true,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;readbackAccepted&quot;: true,
+          &quot;confirmationSnapshot&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          }
+        },
+        &quot;originalReadback&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;packSize&quot;: 10,
+          &quot;baseUnits&quot;: 120,
+          &quot;unitPriceMinor&quot;: 125,
+          &quot;amountMinor&quot;: 15000,
+          &quot;currency&quot;: &quot;USD&quot;
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;read_back_exact_current_business_draft&quot;,
+          &quot;draft&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 126,
+            &quot;amountMinor&quot;: 15120,
+            &quot;currency&quot;: &quot;USD&quot;
+          },
+          &quot;orderSubmitted&quot;: false
+        },
+        &quot;actualOrderSubmission&quot;: false
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;stock&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;库存未知，不视作无限&quot;,
+        &quot;en&quot;: &quot;Unknown stock is not unlimited&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;candidateSkuIds&quot;: [
+            &quot;DEMO-PART-A&quot;
+          ],
+          &quot;catalog&quot;: [
+            {
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;id&quot;: &quot;DEMO-PART-A&quot;,
+              &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+              &quot;currency&quot;: &quot;USD&quot;,
+              &quot;packSize&quot;: 10,
+              &quot;unitPriceMinor&quot;: 125,
+              &quot;availableBaseUnits&quot;: null
+            }
+          ],
+          &quot;requestCurrent&quot;: true,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;readbackAccepted&quot;: true,
+          &quot;confirmationSnapshot&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          }
+        },
+        &quot;originalReadback&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+          &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+          &quot;draftRevision&quot;: 4,
+          &quot;quantity&quot;: 12,
+          &quot;unit&quot;: &quot;box&quot;,
+          &quot;packSize&quot;: 10,
+          &quot;baseUnits&quot;: 120,
+          &quot;unitPriceMinor&quot;: 125,
+          &quot;amountMinor&quot;: 15000,
+          &quot;currency&quot;: &quot;USD&quot;
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;verify_inventory_not_zero_or_unlimited&quot;,
+          &quot;draft&quot;: {
+            &quot;tenant&quot;: &quot;demo-tenant&quot;,
+            &quot;skuId&quot;: &quot;DEMO-PART-A&quot;,
+            &quot;catalogVersion&quot;: &quot;catalog-v2&quot;,
+            &quot;draftRevision&quot;: 4,
+            &quot;quantity&quot;: 12,
+            &quot;unit&quot;: &quot;box&quot;,
+            &quot;packSize&quot;: 10,
+            &quot;baseUnits&quot;: 120,
+            &quot;unitPriceMinor&quot;: 125,
+            &quot;amountMinor&quot;: 15000,
+            &quot;currency&quot;: &quot;USD&quot;
+          },
+          &quot;orderSubmitted&quot;: false
+        },
+        &quot;actualOrderSubmission&quot;: false
+      },
+      &quot;exactLocalRepeat&quot;: true
+    }
+  ],
+  &quot;localRunsPerCase&quot;: 2,
+  &quot;localExecutionCount&quot;: 10,
+  &quot;modelMeasurements&quot;: {
+    &quot;providerCalls&quot;: 0,
+    &quot;realAudioP50Ms&quot;: null,
+    &quot;realAudioP95Ms&quot;: null,
+    &quot;modelAccuracy&quot;: null,
+    &quot;modelConfidence&quot;: null
+  },
+  &quot;runtime&quot;: {
+    &quot;node&quot;: &quot;v26.13.0&quot;,
+    &quot;platform&quot;: &quot;win32&quot;,
+    &quot;browser&quot;: &quot;153.0.8010.12&quot;
+  },
+  &quot;collectedAt&quot;: &quot;2026-12-21T20:15:44.727Z&quot;,
+  &quot;gitBaseRevision&quot;: &quot;c0247bf1f21a2622a33082ef3cf2b981285affb4&quot;
+}
+</pre></details></div></body></html>

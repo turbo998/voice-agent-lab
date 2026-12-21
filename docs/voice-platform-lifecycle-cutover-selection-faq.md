@@ -94,6 +94,8 @@ LiveKit当前文档列明Cloud直供美国local/toll-free号码，并支持第�
 
 [本地模型](../experiments/enterprise-voice-workflows/migration.mjs) · [交互工作台](../site/workflows/migration.html)。日期级规划对截止日保守处理，具体合同解释需确认，不能推断某时区零点精确停服。
 
+[中文7-Card合成证据](../site/workflows/migration-cards.zh-CN.html) · [English](../site/workflows/migration-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 盘点具体产品、资源批次、号码与现有工作负载。

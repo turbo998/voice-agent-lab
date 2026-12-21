@@ -90,6 +90,8 @@ sequenceDiagram
 
 [元数据模型](../experiments/enterprise-voice-workflows/visual.mjs)和[交互工作台](../site/workflows/visual.html)检查撤回、时效、跨会话、来源变化与乱序。没有图像字节、真实摄像头或供应商调用；清除本地引用也不证明服务端删除。
 
+[中文7-Card合成证据](../site/workflows/visual-cards.zh-CN.html) · [English](../site/workflows/visual-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 确认实际产品端点、模型部署、SDK与图像输入能力，不以“支持voice”推断。

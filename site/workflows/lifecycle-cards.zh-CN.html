@@ -1,0 +1,220 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>门店数字人：静音、待机、关视频与结束不同 · SYNTHETIC 7-CARD</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#e2e8f0;color:#0f172a;font-family:"Segoe UI",Aptos,Calibri,sans-serif}.deck{width:900px;max-width:100%;margin:auto;container-type:inline-size}.card{width:100%;height:125cqw;aspect-ratio:4/5;container-type:inline-size;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;overflow:hidden;margin-bottom:24px}.accent{height:1.1cqw;background:linear-gradient(90deg,#6366f1,#4f46e5,#3b82f6)}.inner{height:calc(100% - 1.1cqw);padding:4cqw 4.5cqw 2.8cqw;display:flex;flex-direction:column;gap:2cqw}header p{font-size:1.7cqw;font-weight:700;letter-spacing:.08em;color:#4f46e5;margin:0 0 1.1cqw}h2{font-size:4.15cqw;line-height:1.14;margin:0}h3{font-size:2cqw;margin:0 0 1cqw}p{margin:.8cqw 0}main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.7cqw;font-size:2cqw;line-height:1.45}section,aside,blockquote{background:#eef2f6;border:1px solid #e2e8f0;border-radius:10px;padding:1.6cqw;margin:0;overflow-wrap:anywhere}aside{font-size:1.85cqw}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#e2e8f0;padding:1.6cqw;border-radius:10px;font:1.55cqw/1.35 Consolas,"Courier New",monospace;margin:0}.workbench{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:1cqw}.workbench section{font-size:1.65cqw;background:#fff}.workbench pre{font-size:1.4cqw}.pill{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:6px;padding:.4cqw .8cqw;font-size:1.65cqw;font-weight:700}.stack{display:flex;flex-direction:column;gap:1.5cqw}.stack section{background:#fff}.answer{font-size:2.5cqw;font-weight:700;overflow-wrap:anywhere}.transition{font-weight:700;color:#3b82f6}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.8cqw}th,td{text-align:left;padding:1.2cqw .7cqw;border-bottom:1px solid #cbd5e1;vertical-align:top;overflow-wrap:anywhere}th{font-size:1.4cqw;color:#475569}th:first-child{width:18%}.fit{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}.good{background:#ecfdf5;border-color:#a7f3d0}.bad{background:#fff1f2;border-color:#fecdd3}.dark{background:#0f172a;color:#f8fafc;border-radius:12px;padding:2cqw;font-size:1.9cqw}footer{display:flex;justify-content:space-between;gap:2cqw;border-top:1px solid #cbd5e1;padding-top:1.4cqw;font-size:1.5cqw;color:#475569}footer span:first-child{max-width:80%;overflow-wrap:anywhere}.outside{font-size:16px;overflow-wrap:anywhere;margin:20px 0}.outside pre{font-size:13px}a{color:#1d4ed8}@media print{@page{size:900px 1125px;margin:0}body{padding:0}.deck{width:900px;max-width:none}.card{border:0;border-radius:0;margin:0;break-after:page}.outside{display:none}}</style></head><body><div class="deck">
+<article class="card" data-card="1"><div class="accent"></div><div class="inner"><header><p>1 / 7 · HANDS-ON · ENTERPRISE WORKFLOW · SYNTHETIC DEMO</p><h2>5个本地情形，不是模型排名</h2></header><main><p>用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。</p><div class="workbench"><section><h3>情形</h3><p>静音/隐藏界面但仍active</p><p>重复累计用量事件</p><p>关闭结果未知</p><p>结束已知、最终用量待到</p><p>结束与最终用量均确认</p></section><section><h3>预算输入</h3><pre>{
+  &quot;activeMinutes&quot;: 7000,
+  &quot;standbyMinutes&quot;: 3000,
+  &quot;avatarMinutes&quot;: 4000
+}</pre></section><section><h3>证据范围</h3><div class="pill">USD 2390.00</div><p>10 次本地执行</p><p>厂商调用: 0</p><p>P50 / P95: null</p><p>置信度：不适用</p></section></div><aside><strong>SYNTHETIC DEMO</strong> · win32 / v26.13.0 / Chromium. 无麦克风、摄像头、凭证或厂商调用。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>1 / 7</span></footer></div></article><article class="card" data-card="2"><div class="accent"></div><div class="inner"><header><p>2 / 7 · SCENARIO: duplicate · SYNTHETIC DEMO</p><h2>一个业务边界情形，不执行真实动作</h2></header><main><blockquote>重复累计用量事件</blockquote><div class="stack"><section><span class="pill">choice · deterministic</span><h3>first.status</h3><p class="answer">accepted</p><p>无模型概率，也不授予自动执行权。</p></section><section><span class="pill">choice · deterministic</span><h3>second.status</h3><p class="answer">duplicate_ignored</p><p>无模型概率，也不授予自动执行权。</p></section></div><aside>合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>2 / 7</span></footer></div></article><article class="card" data-card="3"><div class="accent"></div><div class="inner"><header><p>3 / 7 · WHAT WAS EXERCISED · SYNTHETIC DEMO</p><h2>5个情形保留精确业务结果</h2></header><main><table><thead><tr><th>SCENARIO</th><th>业务情形</th><th>本地结果</th><th>执行</th></tr></thead><tbody><tr><td>active</td><td>静音/隐藏界面但仍active</td><td>accepted</td><td>仅本地计划</td></tr><tr><td>duplicate</td><td>重复累计用量事件</td><td>accepted / duplicate_ignored</td><td>仅本地计划</td></tr><tr><td>unknown</td><td>关闭结果未知</td><td>accepted / accepted</td><td>仅本地计划</td></tr><tr><td>ended-pending</td><td>结束已知、最终用量待到</td><td>accepted / accepted</td><td>仅本地计划</td></tr><tr><td>final</td><td>结束与最终用量均确认</td><td>accepted / accepted</td><td>仅本地计划</td></tr></tbody></table><aside>样例执行不是正确率或模型准确率；独立单元测试检查选定业务不变量。</aside><aside>不画概率条：确定性业务状态不是校准模型置信度。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>3 / 7</span></footer></div></article><article class="card" data-card="4"><div class="accent"></div><div class="inner"><header><p>4 / 7 · UNDER THE HOOD · SYNTHETIC DEMO</p><h2>结构化输入形成可核对的本地计划</h2></header><main><p>精确摘录；完整封存输入/结果见卡片下方。</p><pre>{
+  &quot;activeMinutes&quot;: 7000,
+  &quot;standbyMinutes&quot;: 3000,
+  &quot;avatarMinutes&quot;: 4000
+}</pre><div class="transition">↓ 本地业务函数，不是LLM提示词</div><pre>{
+  &quot;first&quot;: {
+    &quot;status&quot;: &quot;accepted&quot;,
+    &quot;accruedCost&quot;: 0.18000000000000002,
+    &quot;usageComplete&quot;: false,
+    &quot;releaseReservation&quot;: false
+  },
+  &quot;second&quot;: {
+    &quot;status&quot;: &quot;duplicate_ignored&quot;,
+    &quot;accruedCost&quot;: 0.18000000000000002,
+    &quot;usageComplete&quot;: false,
+    &quot;releaseReservation&quot;: false
+  }
+... [excerpt; full data below]</pre><aside>没有模型推理；源码哈希绑定模型、控制器、页面配置、H5及双语SVG。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>4 / 7</span></footer></div></article><article class="card" data-card="5"><div class="accent"></div><div class="inner"><header><p>5 / 7 · LOCAL REPEAT CHECK · SYNTHETIC DEMO</p><h2>5/5个固定样例重复结果相同</h2></header><main><table><thead><tr><th>情形</th><th>原始</th><th>重复</th><th>置信度变化</th></tr></thead><tbody><tr><td>active</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>duplicate</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>unknown</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>ended-pending</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>final</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr></tbody></table><aside>同一隔离页面内，每个固定样例执行两次；仅本地重复稳定性，不是提示词/口音/噪声鲁棒性，也不是独立模型样本。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>5 / 7</span></footer></div></article><article class="card" data-card="6"><div class="accent"></div><div class="inner"><header><p>6 / 7 · LATENCY / SYNTHETIC BUDGET · SYNTHETIC DEMO</p><h2>真实语音P50/P95仍为null</h2></header><main><p>没有测量厂商音频；缺测不是零，不绘制时延条形图。</p><table><thead><tr><th>缩放输入</th><th>USD</th><th>P50 ms</th><th>P95 ms</th></tr></thead><tbody><tr><td>activeMinutes = 3500</td><td>2040.00</td><td>null</td><td>null</td></tr><tr><td>activeMinutes = 7000</td><td>2390.00</td><td>null</td><td>null</td></tr><tr><td>activeMinutes = 14000</td><td>3090.00</td><td>null</td><td>null</td></tr></tbody></table><aside>假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。</aside><aside>只改变表中首项输入，其余假设不变；是计算出的合成预算，不是厂商报价或吞吐测试。</aside></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>6 / 7</span></footer></div></article><article class="card" data-card="7"><div class="accent"></div><div class="inner"><header><p>7 / 7 · MY TAKE · SYNTHETIC DEMO</p><h2>用于架构学习，不是生产认证</h2></header><main><div class="fit"><section class="good"><h3>✅ 适用</h3><p>架构工作坊</p><p>业务状态边界核对</p><p>明确报价假设</p><p>可复现本地教学</p></section><section class="bad"><h3>⛔ 不适用</h3><p>模型排名</p><p>生产授权</p><p>真实语音效果宣称</p><p>缺测按零处理</p></section></div><div class="dark"><strong>SYNTHETIC DEMO · independently_reproduced=false</strong><p>合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。</p><p>真实时延、准确率与置信度仍为null；核对合同、服务范围与客户实测。</p><p>源码及许可声明保留于领域仓库。</p></div></main><footer><span>门店数字人：静音、待机、关视频与结束不同</span><span>7 / 7</span></footer></div></article>
+<nav class="outside"><a href="lifecycle.html">交互工作台</a> · <a href="lifecycle-cards.html">English</a> · <a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/enterprise-voice-workflows/lifecycle.report.json">封存报告JSON</a></nav>
+<details class="outside"><summary>精确合成证据与源码哈希</summary><p>report.json SHA256: 37c946a1316cf33bb5682fbc77b821b911dd7e45d75798b81b090d5443e3bc93</p><pre>{
+  &quot;schema&quot;: &quot;enterprise-voice-synthetic-evidence-v1&quot;,
+  &quot;id&quot;: &quot;lifecycle&quot;,
+  &quot;provenance&quot;: &quot;synthetic&quot;,
+  &quot;independently_reproduced&quot;: false,
+  &quot;scope&quot;: &quot;Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark&quot;,
+  &quot;title&quot;: {
+    &quot;zh&quot;: &quot;门店数字人：静音、待机、关视频与结束不同&quot;,
+    &quot;en&quot;: &quot;Retail avatar: mute, standby, video-off and ended differ&quot;
+  },
+  &quot;summary&quot;: {
+    &quot;zh&quot;: &quot;用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。&quot;,
+    &quot;en&quot;: &quot;Reconcile provider lifecycle and cumulative usage, not hidden UI/local timers. Input video and avatar output are different meters.&quot;
+  },
+  &quot;costNote&quot;: {
+    &quot;zh&quot;: &quot;假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。&quot;,
+    &quot;en&quot;: &quot;Assumed active $0.10/min, standby $0.02, avatar $0.12; backend $150, operations $200, people $500, fixed $300. Not a vendor quote or an implicitly supported combination.&quot;
+  },
+  &quot;limitations&quot;: {
+    &quot;zh&quot;: &quot;合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。&quot;,
+    &quot;en&quot;: &quot;Synthetic cumulative seconds/rates, no real media. releaseReservation illustrates settlement conditions; adapt actual provider termination/billing semantics.&quot;
+  },
+  &quot;notes&quot;: [
+    {
+      &quot;zh&quot;: &quot;本地静音、页面隐藏和摄像头关闭不能作为供应商停费证明。&quot;,
+      &quot;en&quot;: &quot;Mute, hidden pages and stopped cameras do not prove provider billing stopped.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;累计用量按新快照替换，不把重复回调再次相加。&quot;,
+      &quot;en&quot;: &quot;Replace cumulative totals; do not sum duplicated callbacks again.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;真实首帧、延迟、自然度与实际账单均未测。&quot;,
+      &quot;en&quot;: &quot;Actual first-frame, latency, naturalness and invoices are unmeasured.&quot;
+    }
+  ],
+  &quot;sourceInputSha256&quot;: {
+    &quot;experiments/enterprise-voice-workflows/lifecycle.mjs&quot;: &quot;7de3576e0c438576b978f4cf5afdbf5973a84f2d7ab2f8fe0e8f7a03b0ac56e4&quot;,
+    &quot;experiments/enterprise-voice-workflows/lifecycle-controller.mjs&quot;: &quot;686aef037acfb8200a6f7ab8b79d72a7fa691886c8d655bc842d0461d014adac&quot;,
+    &quot;experiments/enterprise-voice-workflows/lifecycle-page.json&quot;: &quot;6140c7a47b2d820836dbb8e7586a211667cce23a88f5ab713432f97eaeb83bbb&quot;,
+    &quot;site/workflows/lifecycle.html&quot;: &quot;f3a34895d39f70df9d9545409de0305c38d72a7f2ead108a6a5457c49341f826&quot;,
+    &quot;site/workflows/lifecycle-architecture.svg&quot;: &quot;9b6b657f8b5653777e8e9c25a309193703ef6bcf9df2681018dee0ef71bbfe9b&quot;,
+    &quot;site/workflows/lifecycle-architecture.zh-CN.svg&quot;: &quot;3233e74795dac49d903fe4c0e9754877a5ec08bd140f87930f0336d7a7e4b4db&quot;
+  },
+  &quot;defaultInputs&quot;: {
+    &quot;activeMinutes&quot;: 7000,
+    &quot;standbyMinutes&quot;: 3000,
+    &quot;avatarMinutes&quot;: 4000
+  },
+  &quot;defaultBudgetUsd&quot;: 2390,
+  &quot;scale&quot;: [
+    {
+      &quot;multiplier&quot;: 0.5,
+      &quot;changedInput&quot;: &quot;activeMinutes&quot;,
+      &quot;changedValue&quot;: 3500,
+      &quot;budgetUsd&quot;: 2040
+    },
+    {
+      &quot;multiplier&quot;: 1,
+      &quot;changedInput&quot;: &quot;activeMinutes&quot;,
+      &quot;changedValue&quot;: 7000,
+      &quot;budgetUsd&quot;: 2390
+    },
+    {
+      &quot;multiplier&quot;: 2,
+      &quot;changedInput&quot;: &quot;activeMinutes&quot;,
+      &quot;changedValue&quot;: 14000,
+      &quot;budgetUsd&quot;: 3090
+    }
+  ],
+  &quot;cases&quot;: [
+    {
+      &quot;id&quot;: &quot;active&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;静音/隐藏界面但仍active&quot;,
+        &quot;en&quot;: &quot;Muted/hidden UI, still active&quot;
+      },
+      &quot;output&quot;: {
+        &quot;first&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        },
+        &quot;note&quot;: &quot;Muted microphone/hidden avatar is not inferred as standby.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;duplicate&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;重复累计用量事件&quot;,
+        &quot;en&quot;: &quot;Duplicate cumulative usage&quot;
+      },
+      &quot;output&quot;: {
+        &quot;first&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        },
+        &quot;second&quot;: {
+          &quot;status&quot;: &quot;duplicate_ignored&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        }
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;unknown&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;关闭结果未知&quot;,
+        &quot;en&quot;: &quot;Unconfirmed close&quot;
+      },
+      &quot;output&quot;: {
+        &quot;first&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        },
+        &quot;second&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        }
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;ended-pending&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;结束已知、最终用量待到&quot;,
+        &quot;en&quot;: &quot;Ended, final usage pending&quot;
+      },
+      &quot;output&quot;: {
+        &quot;first&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        },
+        &quot;second&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        }
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;final&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;结束与最终用量均确认&quot;,
+        &quot;en&quot;: &quot;Confirmed end and final usage&quot;
+      },
+      &quot;output&quot;: {
+        &quot;first&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: false,
+          &quot;releaseReservation&quot;: false
+        },
+        &quot;second&quot;: {
+          &quot;status&quot;: &quot;accepted&quot;,
+          &quot;accruedCost&quot;: 0.18000000000000002,
+          &quot;usageComplete&quot;: true,
+          &quot;releaseReservation&quot;: true
+        }
+      },
+      &quot;exactLocalRepeat&quot;: true
+    }
+  ],
+  &quot;localRunsPerCase&quot;: 2,
+  &quot;localExecutionCount&quot;: 10,
+  &quot;modelMeasurements&quot;: {
+    &quot;providerCalls&quot;: 0,
+    &quot;realAudioP50Ms&quot;: null,
+    &quot;realAudioP95Ms&quot;: null,
+    &quot;modelAccuracy&quot;: null,
+    &quot;modelConfidence&quot;: null
+  },
+  &quot;runtime&quot;: {
+    &quot;node&quot;: &quot;v26.13.0&quot;,
+    &quot;platform&quot;: &quot;win32&quot;,
+    &quot;browser&quot;: &quot;153.0.8010.12&quot;
+  },
+  &quot;collectedAt&quot;: &quot;2026-12-21T20:15:40.043Z&quot;,
+  &quot;gitBaseRevision&quot;: &quot;c0247bf1f21a2622a33082ef3cf2b981285affb4&quot;
+}
+</pre></details></div></body></html>

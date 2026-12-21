@@ -1,0 +1,309 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "callback",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "客户请求服务回拨：到执行时再核对",
+    "en": "Requested service callbacks: verify again at dispatch"
+  },
+  "summary": {
+    "zh": "客户请求不等于永久许可；撤回、工单办结、时区窗口与未知拨号结果都应阻止重复或不合时宜的回拨。",
+    "en": "A request is not permanent permission. Revocation, resolved cases, local windows and uncertain creation must prevent duplicate or ill-timed callbacks."
+  },
+  "costNote": {
+    "zh": "语音/运行$0.12/min，回拨电话另$0.015/min，人工$500、固定$300，均为假设；国家/运营商/DNC政策需独立核对。",
+    "en": "Assumed voice/runtime $0.12/min, callback phone $0.015/min, people $500, fixed $300. Country/carrier/DNC policies require separate review."
+  },
+  "limitations": {
+    "zh": "只读合成计划，不启动电话。许可/策略布尔值不是法律结论；生产需现有身份、法务政策、原子预留与实际供应商回执。",
+    "en": "Read-only synthetic plan, no calls. Permission/policy flags are not legal determinations; production needs existing identity/legal policy, atomic reservation and provider receipts."
+  },
+  "notes": [
+    {
+      "zh": "只处理客户请求的服务回拨，不提供营销群呼或绕过拒接/DNC的流程。",
+      "en": "Customer-requested service callbacks only, not marketing campaigns or DNC evasion."
+    },
+    {
+      "zh": "使用IANA时区与明确UTC边界；夏令时不按固定偏移猜时间。",
+      "en": "Use IANA zones and explicit UTC bounds; do not assume fixed DST offsets."
+    },
+    {
+      "zh": "现有trial外呼禁用/仅计划状态不变；真实接通率与语音效果未测。",
+      "en": "Existing trial outbound-disabled/plan-only behavior remains; actual answer/voice outcomes unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/callback.mjs": "1fcde2e82f61059ef5dcfd3b476daa95f45f362db295e44e00233aa2ae3ff09f",
+    "experiments/enterprise-voice-workflows/callback-controller.mjs": "dd50617e731416782d9b20affc806f1b7f7735ff3201a23f1bc4044ed3a0d49a",
+    "experiments/enterprise-voice-workflows/callback-page.json": "3f53817e24962b7f8a0225f416dfc038809439ff722c718d4bada0d3af791f3b",
+    "site/workflows/callback.html": "42523b548c7d5a108bff3ce22475fb925a10d5b6ea5f8fbe09959cb91424c28d",
+    "site/workflows/callback-architecture.svg": "2b0524b3a6f453a30e92d0125f806033fa3012aeef8593ca6f8e6be437e8e5c0",
+    "site/workflows/callback-architecture.zh-CN.svg": "a466ac477085e7ac35c3dbe7a4e7d1aa9602f647f46b178e6c12ea770227260f"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "callbacks": 1000,
+    "reserve": 50
+  },
+  "defaultBudgetUsd": 2185,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1585
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2185
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3385
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "客户窗口与策略均满足，仍未拨号",
+        "en": "Window/policy ready, still not dialed"
+      },
+      "output": {
+        "input": {
+          "nowMs": 1797951600000,
+          "notBeforeMs": 1797811200000,
+          "notAfterMs": 1797984000000,
+          "currentVersion": 1,
+          "requestedVersion": 1,
+          "attemptState": "none",
+          "customerRequested": true,
+          "contactPermissionCurrent": true,
+          "policyCheckCurrent": true,
+          "caseOpen": true,
+          "capacityAvailable": true,
+          "timezone": "America/New_York",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMinute": 540,
+          "endMinute": 1020,
+          "excludedLocalDates": []
+        },
+        "decision": {
+          "action": "ready_for_guarded_dispatch_not_dialed",
+          "local": {
+            "date": "2026-12-22",
+            "minute": 600,
+            "weekday": 2,
+            "timezone": "America/New_York"
+          }
+        },
+        "actualDialing": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "revoked",
+      "label": {
+        "zh": "执行前已撤回联系许可",
+        "en": "Permission revoked before dispatch"
+      },
+      "output": {
+        "input": {
+          "nowMs": 1797951600000,
+          "notBeforeMs": 1797811200000,
+          "notAfterMs": 1797984000000,
+          "currentVersion": 1,
+          "requestedVersion": 1,
+          "attemptState": "none",
+          "customerRequested": true,
+          "contactPermissionCurrent": false,
+          "policyCheckCurrent": true,
+          "caseOpen": true,
+          "capacityAvailable": true,
+          "timezone": "America/New_York",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMinute": 540,
+          "endMinute": 1020,
+          "excludedLocalDates": []
+        },
+        "decision": {
+          "action": "cancel_plan",
+          "local": {
+            "date": "2026-12-22",
+            "minute": 600,
+            "weekday": 2,
+            "timezone": "America/New_York"
+          }
+        },
+        "actualDialing": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "quiet",
+      "label": {
+        "zh": "客户本地时间不在窗口内",
+        "en": "Outside customer's local window"
+      },
+      "output": {
+        "input": {
+          "nowMs": 1797904800000,
+          "notBeforeMs": 1797811200000,
+          "notAfterMs": 1797984000000,
+          "currentVersion": 1,
+          "requestedVersion": 1,
+          "attemptState": "none",
+          "customerRequested": true,
+          "contactPermissionCurrent": true,
+          "policyCheckCurrent": true,
+          "caseOpen": true,
+          "capacityAvailable": true,
+          "timezone": "America/New_York",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMinute": 540,
+          "endMinute": 1020,
+          "excludedLocalDates": []
+        },
+        "decision": {
+          "action": "wait_for_approved_window",
+          "local": {
+            "date": "2026-12-21",
+            "minute": 1260,
+            "weekday": 1,
+            "timezone": "America/New_York"
+          }
+        },
+        "actualDialing": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "原创建结果未知，先对账",
+        "en": "Unknown original call creation"
+      },
+      "output": {
+        "input": {
+          "nowMs": 1797951600000,
+          "notBeforeMs": 1797811200000,
+          "notAfterMs": 1797984000000,
+          "currentVersion": 1,
+          "requestedVersion": 1,
+          "attemptState": "unknown",
+          "customerRequested": true,
+          "contactPermissionCurrent": true,
+          "policyCheckCurrent": true,
+          "caseOpen": true,
+          "capacityAvailable": true,
+          "timezone": "America/New_York",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMinute": 540,
+          "endMinute": 1020,
+          "excludedLocalDates": []
+        },
+        "decision": {
+          "action": "reconcile_original_attempt",
+          "local": {
+            "date": "2026-12-22",
+            "minute": 600,
+            "weekday": 2,
+            "timezone": "America/New_York"
+          }
+        },
+        "actualDialing": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "closed",
+      "label": {
+        "zh": "工单已办结，取消计划",
+        "en": "Case resolved; cancel plan"
+      },
+      "output": {
+        "input": {
+          "nowMs": 1797951600000,
+          "notBeforeMs": 1797811200000,
+          "notAfterMs": 1797984000000,
+          "currentVersion": 1,
+          "requestedVersion": 1,
+          "attemptState": "none",
+          "customerRequested": true,
+          "contactPermissionCurrent": true,
+          "policyCheckCurrent": true,
+          "caseOpen": false,
+          "capacityAvailable": true,
+          "timezone": "America/New_York",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startMinute": 540,
+          "endMinute": 1020,
+          "excludedLocalDates": []
+        },
+        "decision": {
+          "action": "cancel_plan",
+          "local": {
+            "date": "2026-12-22",
+            "minute": 600,
+            "weekday": 2,
+            "timezone": "America/New_York"
+          }
+        },
+        "actualDialing": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:41.927Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

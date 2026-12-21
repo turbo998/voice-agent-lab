@@ -92,6 +92,8 @@ Azure phrase list是运行时能力，不支持batch transcription。[1] Deepgra
 
 [本地模型](../experiments/enterprise-voice-workflows/parts.mjs) · [交互工作台](../site/workflows/parts.html)。
 
+[中文7-Card合成证据](../site/workflows/parts-cards.zh-CN.html) · [English](../site/workflows/parts-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 精确解析tenant/目录SKU，歧义不取第一项。

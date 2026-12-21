@@ -93,6 +93,8 @@ Retell文档有内部DNC选项且并非默认总是执行；必须按当前获�
 
 [只读回拨规划](../experiments/enterprise-voice-workflows/callback.mjs)与[交互工作台](../site/workflows/callback.html)覆盖撤回、办结、旧版本、quiet hours、unknown和夏令时转换。**不调用电话API、不放宽trial外呼禁用，也不声称完成真实DNC筛查**。
 
+[中文7-Card合成证据](../site/workflows/callback-cards.zh-CN.html) · [English](../site/workflows/callback-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 服务回拨目的、客户请求、窗口/时区与可撤回渠道清晰。

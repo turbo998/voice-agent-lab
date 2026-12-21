@@ -91,6 +91,8 @@ Fifty sessions with two queries/minute imply one hundred queries/minute demand; 
 
 [Shift public-source metadata](../experiments/enterprise-voice-workflows/source-checks.json) freezes at 05:15. It retains timestamps/status/hashes, not pages. Hashes, Last-Modified and HTTP200 are not truth, availability or model-performance proof. Final artifact acceptance binds actual Git revision/dependencies; prior drafts cannot stand in for changed content.
 
+[English 7-card synthetic evidence](../site/workflows/policy-cards.html) · [中文](../site/workflows/policy-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Verify trusted query authority/API/source/GA-preview scope.

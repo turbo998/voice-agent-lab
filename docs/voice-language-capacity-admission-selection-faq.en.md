@@ -94,6 +94,8 @@ Retell's public $0.10/min burst surcharge illustrates scope: 500 minutes of call
 
 [Read-only planner](../experiments/enterprise-voice-workflows/admission.mjs) and [workbench](../site/workflows/admission.html) preserve unknown/rate/model/human/language blockers. `reserve_then_create` is a recommendation, not an allocation. The [existing trial guard](../apps/retell-demo/server/budget.ts) demonstrates transactional reservations; its fixed trial limits are not production sizing.
 
+[English 7-card synthetic evidence](../site/workflows/admission-cards.html) · [中文](../site/workflows/admission-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Record quota unit/scope/model/region/current allocation/check time.

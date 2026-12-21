@@ -1,0 +1,34 @@
+{
+  "date":"2026-12-22",
+  "title":{"zh":"语音采购验收：100ms安抚不等于业务答复，P95不能相加","en":"Voice procurement: fast filler is not a business answer; P95s do not add"},
+  "summary":{"zh":"区分可听有意义答复、组件首字节与业务完成；保留打断/超时/缺证据分母，费用按已验证解决案件核算。","en":"Separate meaningful audible reply, component first byte and business completion. Retain interruptions/timeouts/missing evidence and verified-resolution cost."},
+  "model":"evidence.mjs","controller":"evidence-controller.mjs",
+  "docZh":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-procurement-evidence-selection-faq.md",
+  "docEn":"https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-procurement-evidence-selection-faq.en.md",
+  "diagram":"evidence-architecture.svg","diagramAlt":"Azure reference separates client audible-response clocks, provider component metrics and authoritative business outcome/cost ledgers.",
+  "scenarios":[
+    {"id":"ready","zh":"合成完成样本与打断分别统计","en":"Synthetic completed replies and interruption"},
+    {"id":"filler","zh":"只有100ms安抚，没有有意义答复","en":"Only 100ms filler, no meaningful reply"},
+    {"id":"clock","zh":"客户端与服务端时钟不直接相减","en":"Client and server clocks are not directly subtracted"},
+    {"id":"partial","zh":"部分完成记录缺少播放证据","en":"Some completed records lack playback evidence"},
+    {"id":"timeout","zh":"全部超时，P95保持null","en":"All timeout; P95 stays null"}
+  ],
+  "limitations":{"zh":"时间戳全部为合成输入，不是真实语音计时；有意义答复需外部定义和标注，不能由模型自证。","en":"All timestamps are synthetic inputs, not voice measurements. Meaningful-response labels need external definition/review, not model self-attestation."},
+  "inputs":[
+    {"id":"minutes","value":10000,"zh":"基准运行分钟","en":"Baseline runtime minutes"},
+    {"id":"humanMinutes","value":1000,"zh":"人工服务/核对分钟","en":"Human service/review minutes"},
+    {"id":"reserve","value":300,"zh":"假设重测预留USD","en":"Assumed retest reserve USD"}
+  ],
+  "costNote":{"zh":"假设运行$0.12/min、人工$0.50/min、固定$300与重测$300，总$2,300；800个已验证解决案件时为$2.875/案，非报价。","en":"Assumed runtime $0.12/min, human $0.50/min, fixed $300 and reserve $300: $2,300, or $2.875 per 800 verified resolutions—not a quote."},
+  "headers":[{"zh":"选择","en":"Option"},{"zh":"正确指标口径","en":"Metric boundary"},{"zh":"采购验收","en":"Acceptance"}],
+  "rows":[
+    [{"zh":"原生语音","en":"Native voice"},{"zh":"模型首音字节不是客户端实际播放","en":"First model audio byte is not client playback"},{"zh":"同一音频、真实客户端与有意义答复标注","en":"Matched audio, client evidence and meaningful-reply labels"}],
+    [{"zh":"级联STT/LLM/TTS","en":"STT/LLM/TTS cascade"},{"zh":"组件P95不能直接相加成端到端P95","en":"Component P95s cannot be added into end-to-end P95"},{"zh":"同请求关联trace与端到端直接测量","en":"Correlated per-request traces and direct end-to-end timing"}],
+    [{"zh":"托管Agent平台","en":"Managed agent platform"},{"zh":"厂商响应时间不自动覆盖业务/人工链","en":"Vendor response metrics do not automatically cover business/human paths"},{"zh":"原始trace、缺失分母、失败费用与对账导出","en":"Raw traces, missing denominators, failure cost and reconciliation exports"}]
+  ],
+  "notes":[
+    {"zh":"本地合成P95仅验证计算逻辑，真实模型/语音指标始终未测。","en":"Synthetic P95 tests calculation logic only; real model/voice metrics remain unmeasured."},
+    {"zh":"已完成样本P95必须同时给覆盖率，不能把打断/超时转成零时延成功。","en":"Completed-only P95 needs coverage; interruptions/timeouts cannot become zero-latency successes."},
+    {"zh":"合成案例可出7卡证据页，但不能宣称模型benchmark或采购SLA已验证。","en":"Synthetic cases can have 7-card evidence decks without claiming model benchmarks or verified procurement SLAs."}
+  ]
+}

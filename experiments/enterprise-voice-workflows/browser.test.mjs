@@ -26,6 +26,10 @@ const workflows = [
     assert.equal(x.decision.status, "read_back_exact_current_business_draft");
     assert.equal(x.decision.draft.baseUnits, 12);
   } },
+  { id: "evidence", cost: "2,300.00", case: "clock", check: x => {
+    assert.equal(x.decision.p95CompletedOnlyMs, null);
+    assert.equal(x.decision.completedMeasuredTurns, 0);
+  } },
 ];
 for (const workflow of workflows) {
   test(`${workflow.id}: offline desktop/mobile, both themes, model control and bilingual cost errors`, async () => {
@@ -48,6 +52,8 @@ for (const workflow of workflows) {
           workflow.check(JSON.parse(await page.locator("#result").innerText()));
           await page.locator("#language").click();
           assert.equal(await page.locator("html").getAttribute("lang"), "en");
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `${workflow.id}: English ${width}px`);
+          assert.equal(await page.locator("html").getAttribute("data-theme"), theme);
           assert.equal(await page.locator("img").getAttribute("src"), `${workflow.id}-architecture.svg`);
           const firstInput = page.locator("input").first();
           const original = await firstInput.inputValue();

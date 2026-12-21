@@ -1,0 +1,275 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "coaching",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "企业语言陪练：对话自然，反馈不打断",
+    "en": "Enterprise language practice: natural dialogue, noninterrupting feedback"
+  },
+  "summary": {
+    "zh": "区分自然对话建议、专用发音测评和已核验语种功能；不把通用LLM反馈当音素测量或员工能力排名。",
+    "en": "Separate conversational tips, dedicated pronunciation assessment and verified locale features. General LLM feedback is not phoneme measurement or employee ranking."
+  },
+  "costNote": {
+    "zh": "语音$0.08/min、运行$0.02、测评$0.015、反馈$0.004/次、人工500min×$1、固定$300，均为假设；不是Azure报价。",
+    "en": "Voice $0.08/min, runtime $0.02, assessment $0.015, feedback $0.004/request, 500 review min × $1, $300 fixed—all hypothetical, not Azure quotes."
+  },
+  "limitations": {
+    "zh": "只有合成路由与反馈时机，不录音、不输出测评分数。localeFeatureVerified=true为演示输入，不证明任何客户部署/功能可用。",
+    "en": "Synthetic routing/timing only, no recordings or assessment scores. A true feature flag is a demo input, not evidence of customer deployment availability."
+  },
+  "notes": [
+    {
+      "zh": "只用于成人培训，不自动做招聘、绩效处分、人格或健康推断。",
+      "en": "Adult training only; no automated hiring, discipline, personality or health inferences."
+    },
+    {
+      "zh": "官方来源元数据观察持续到05:15；仅文档溯源，不是模型/云性能。",
+      "en": "Official-source metadata observation runs until 05:15; document provenance only, not model/cloud performance."
+    },
+    {
+      "zh": "实际发音分数、自然度、P50/P95和学习提升未测。",
+      "en": "Actual pronunciation scores, naturalness, P50/P95 and learning outcomes are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/coaching.mjs": "0c43687a0ea9b09f3db4a54b075afe8f250611c3ce8f583db5e76b1ba76d0537",
+    "experiments/enterprise-voice-workflows/coaching-controller.mjs": "130db0cf310a6341d7276b482cd01b8879d89ba050aeae2f1a5424efe524a82b",
+    "experiments/enterprise-voice-workflows/coaching-page.json": "87244448afdb277495fd99bfb1e33cd3da7833f6aa1d4c0799c8379cc61dd919",
+    "site/workflows/coaching.html": "467010b6f254c8e4cdb7f2a1e07f85a04ced6ecc785ed1669d0bb48cff9091fd",
+    "site/workflows/coaching-architecture.svg": "e9465f7a823f75826bf516bafbbceae6e50f79fc25addac8c9fa76afb15bb067",
+    "site/workflows/coaching-architecture.zh-CN.svg": "f637128e623ef2eae1e13dfa2bd3b75767bd0aaf46fceed1dede7c24a421448c"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "assessedMinutes": 2000,
+    "requests": 5000
+  },
+  "defaultBudgetUsd": 1850,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1350
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 1850
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 2850
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "语种与参考文本齐备，回合后反馈",
+        "en": "Verified locale/reference; feedback after turn"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 2,
+          "resultTurn": 2,
+          "feature": "pronunciation",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": true,
+          "audioConsent": true,
+          "referenceAvailable": true,
+          "sourceStable": true,
+          "learnerSpeaking": false,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "use_dedicated_speech_assessment",
+          "delivery": "offer_reviewable_feedback"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "speaking",
+      "label": {
+        "zh": "学员仍在说，不插话点评",
+        "en": "Learner still speaking; do not interrupt"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 2,
+          "resultTurn": 2,
+          "feature": "pronunciation",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": true,
+          "audioConsent": true,
+          "referenceAvailable": true,
+          "sourceStable": true,
+          "learnerSpeaking": true,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "use_dedicated_speech_assessment",
+          "delivery": "wait_without_interrupting"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "locale",
+      "label": {
+        "zh": "该语种功能未核验，留未测",
+        "en": "Locale feature unverified; no score"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 2,
+          "resultTurn": 2,
+          "feature": "pronunciation",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": null,
+          "audioConsent": true,
+          "referenceAvailable": true,
+          "sourceStable": true,
+          "learnerSpeaking": false,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "verify_exact_locale_feature",
+          "delivery": "no_score"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "reference",
+      "label": {
+        "zh": "朗读模式缺参考文本",
+        "en": "Scripted mode without reference"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 2,
+          "resultTurn": 2,
+          "feature": "pronunciation",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": true,
+          "audioConsent": true,
+          "referenceAvailable": false,
+          "sourceStable": true,
+          "learnerSpeaking": false,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "request_reference_text",
+          "delivery": "no_score"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "obsolete",
+      "label": {
+        "zh": "更正后旧轮次结果丢弃",
+        "en": "Discard feedback after correction"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 3,
+          "resultTurn": 2,
+          "feature": "pronunciation",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": true,
+          "audioConsent": true,
+          "referenceAvailable": true,
+          "sourceStable": true,
+          "learnerSpeaking": false,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "discard_obsolete_result",
+          "delivery": "none"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "conversation",
+      "label": {
+        "zh": "通用对话建议，不做音素打分",
+        "en": "General coaching, not phoneme scoring"
+      },
+      "output": {
+        "input": {
+          "currentTurn": 2,
+          "resultTurn": 2,
+          "feature": "conversation_tip",
+          "practiceMode": "scripted",
+          "deliveryPolicy": "after_turn",
+          "localeFeatureVerified": null,
+          "audioConsent": true,
+          "referenceAvailable": true,
+          "sourceStable": true,
+          "learnerSpeaking": false,
+          "feedbackRequested": false,
+          "sessionEnded": false
+        },
+        "decision": {
+          "route": "general_coaching_not_phoneme_scoring",
+          "delivery": "offer_reviewable_feedback"
+        },
+        "pronunciationScore": "not measured",
+        "learningOutcome": "not measured",
+        "providerCalls": 0
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 12,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:40.671Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

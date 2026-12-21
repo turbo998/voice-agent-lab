@@ -1,0 +1,228 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "continuation",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "跨渠道服务恢复：接着处理，不重放旧动作",
+    "en": "Cross-channel continuation: resume service, not old actions"
+  },
+  "summary": {
+    "zh": "电话断开后从App继续，重建当前身份、业务状态与唯一控制者；媒体重连不等于业务恢复。",
+    "en": "Continue from phone to app with current identity, business state and one owner. Media reconnection is not business recovery."
+  },
+  "costNote": {
+    "zh": "假设语音+运行$0.12/min、读取$0.001/次、人工1,000min×$0.50、固定$300；不是厂商报价。",
+    "en": "Assumed voice/runtime $0.12/min, reads $0.001 each, 1,000 human min × $0.50 and $300 fixed—not vendor quotes."
+  },
+  "limitations": {
+    "zh": "仅本地合成状态，布尔身份/确认不能用作生产凭据。允许结果也只是进入权威业务系统再核验，不直接执行。",
+    "en": "Local synthetic state only; Boolean identity/confirmation are not production credentials. Allowed means proceed to authoritative validation, not execute."
+  },
+  "notes": [
+    {
+      "zh": "一条链接不是身份证明；使用既有身份库/会话认证，不设计自制加密令牌。",
+      "en": "A link is not identity. Use established authentication, not a custom cryptographic token."
+    },
+    {
+      "zh": "原操作结果未知不得自动重放；控制权切换使旧通道失去新写权限。",
+      "en": "Unknown original execution cannot be replayed; owner changes fence old-channel writes."
+    },
+    {
+      "zh": "真实恢复率、P50/P95、模型质量均未测。",
+      "en": "Actual recovery rates, P50/P95 and model quality are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/continuation.mjs": "54185f506424d30cf4e56213f2b9e1a4b9f35376c55b5e7b06a8c6f7d1717e43",
+    "experiments/enterprise-voice-workflows/continuation-controller.mjs": "2fe3dc5833f1d13491ae3e0947878a5425d4b8298045c0318be07ea491873c69",
+    "experiments/enterprise-voice-workflows/continuation-page.json": "ea011b48f3ee312a6265345136e1b0d684362361a0bb63ee67c87eeb2ab8e78d",
+    "site/workflows/continuation.html": "a2531ad72c0bffa4034742202bc89f400f1f454cea9f43c0db782be2c7a952f6",
+    "site/workflows/continuation-architecture.svg": "bf29c507fb380f8262b0d3fed0b05586ab15407777dfdc4ad4930fd5963503ea",
+    "site/workflows/continuation-architecture.zh-CN.svg": "1473025cf22df2a5a8f0ef96dfcf04de195f049283d5cc4cb8103517b9acee91"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "overlap": 100,
+    "reads": 2000
+  },
+  "defaultBudgetUsd": 2014,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1414
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2014
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3214
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "无在途业务，可进入当前业务核验",
+        "en": "No pending work; current business validation"
+      },
+      "output": {
+        "claim": {
+          "status": "claimed",
+          "owner": "demo-web",
+          "epoch": 1,
+          "operationId": "demo-original-op",
+          "operationState": "none",
+          "next": "review_current_business_state"
+        },
+        "secondClaim": "not requested",
+        "newWrite": {
+          "allowed": true,
+          "reason": "ready_for_authoritative_business_validation"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "原提交结果未知，先对账",
+        "en": "Unknown original result; reconcile first"
+      },
+      "output": {
+        "claim": {
+          "status": "claimed",
+          "owner": "demo-web",
+          "epoch": 1,
+          "operationId": "demo-original-op",
+          "operationState": "unknown",
+          "next": "reconcile_original_operation"
+        },
+        "secondClaim": "not requested",
+        "newWrite": {
+          "allowed": false,
+          "reason": "reconcile_or_report_original_operation"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "race",
+      "label": {
+        "zh": "网页与手机争同一控制权版本",
+        "en": "Web and mobile contest one owner epoch"
+      },
+      "output": {
+        "claim": {
+          "status": "claimed",
+          "owner": "demo-web",
+          "epoch": 1,
+          "operationId": "demo-original-op",
+          "operationState": "unknown",
+          "next": "reconcile_original_operation"
+        },
+        "secondClaim": {
+          "status": "conflict",
+          "reason": "refresh_owner_epoch"
+        },
+        "newWrite": {
+          "allowed": false,
+          "reason": "reconcile_or_report_original_operation"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "old-owner",
+      "label": {
+        "zh": "旧电话通道试图继续写入",
+        "en": "Old phone owner attempts a write"
+      },
+      "output": {
+        "claim": {
+          "status": "claimed",
+          "owner": "demo-web",
+          "epoch": 1,
+          "operationId": "demo-original-op",
+          "operationState": "unknown",
+          "next": "reconcile_original_operation"
+        },
+        "secondClaim": "not requested",
+        "newWrite": {
+          "allowed": false,
+          "reason": "current_owner_authority_and_confirmation_required"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "wrong-account",
+      "label": {
+        "zh": "持链接但登录另一账户",
+        "en": "Reference holder signed into another account"
+      },
+      "output": {
+        "claim": {
+          "status": "unavailable",
+          "reason": "current_authorized_business_context_required"
+        },
+        "secondClaim": "not requested",
+        "newWrite": {
+          "allowed": false,
+          "reason": "current_owner_authority_and_confirmation_required"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "expired",
+      "label": {
+        "zh": "恢复引用到期",
+        "en": "Continuation reference expired"
+      },
+      "output": {
+        "claim": {
+          "status": "unavailable",
+          "reason": "current_authorized_business_context_required"
+        },
+        "secondClaim": "not requested",
+        "newWrite": {
+          "allowed": false,
+          "reason": "current_owner_authority_and_confirmation_required"
+        },
+        "noMediaOrIdentityProviderCalls": true
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 12,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:38.629Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

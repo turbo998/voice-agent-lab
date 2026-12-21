@@ -94,6 +94,8 @@ Retell公开burst附加$0.10/min仅作单位解释：若500分钟通话在burst�
 
 [只读准入模型](../experiments/enterprise-voice-workflows/admission.mjs)和[交互工作台](../site/workflows/admission.html)显式展示unknown、rate/model/人工缺额和未支持语种；**推荐reserve_then_create不代表已经预留**。生产可复用仓库[trial预算实现](../apps/retell-demo/server/budget.ts)的事务预留/uncertain思路，但不能把试验固定限额当生产配置。
 
+[中文7-Card合成证据](../site/workflows/admission-cards.zh-CN.html) · [English](../site/workflows/admission-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 每项quota写清单位、scope、模型/地区、当前批准值与核验时间。

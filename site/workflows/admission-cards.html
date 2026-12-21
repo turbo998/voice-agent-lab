@@ -1,0 +1,324 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>Voice admission: connection rate is not concurrency · SYNTHETIC 7-CARD</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#e2e8f0;color:#0f172a;font-family:"Segoe UI",Aptos,Calibri,sans-serif}.deck{width:900px;max-width:100%;margin:auto;container-type:inline-size}.card{width:100%;height:125cqw;aspect-ratio:4/5;container-type:inline-size;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;overflow:hidden;margin-bottom:24px}.accent{height:1.1cqw;background:linear-gradient(90deg,#6366f1,#4f46e5,#3b82f6)}.inner{height:calc(100% - 1.1cqw);padding:4cqw 4.5cqw 2.8cqw;display:flex;flex-direction:column;gap:2cqw}header p{font-size:1.7cqw;font-weight:700;letter-spacing:.08em;color:#4f46e5;margin:0 0 1.1cqw}h2{font-size:4.15cqw;line-height:1.14;margin:0}h3{font-size:2cqw;margin:0 0 1cqw}p{margin:.8cqw 0}main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.7cqw;font-size:2cqw;line-height:1.45}section,aside,blockquote{background:#eef2f6;border:1px solid #e2e8f0;border-radius:10px;padding:1.6cqw;margin:0;overflow-wrap:anywhere}aside{font-size:1.85cqw}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#e2e8f0;padding:1.6cqw;border-radius:10px;font:1.55cqw/1.35 Consolas,"Courier New",monospace;margin:0}.workbench{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:1cqw}.workbench section{font-size:1.65cqw;background:#fff}.workbench pre{font-size:1.4cqw}.pill{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:6px;padding:.4cqw .8cqw;font-size:1.65cqw;font-weight:700}.stack{display:flex;flex-direction:column;gap:1.5cqw}.stack section{background:#fff}.answer{font-size:2.5cqw;font-weight:700;overflow-wrap:anywhere}.transition{font-weight:700;color:#3b82f6}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.8cqw}th,td{text-align:left;padding:1.2cqw .7cqw;border-bottom:1px solid #cbd5e1;vertical-align:top;overflow-wrap:anywhere}th{font-size:1.4cqw;color:#475569}th:first-child{width:18%}.fit{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}.good{background:#ecfdf5;border-color:#a7f3d0}.bad{background:#fff1f2;border-color:#fecdd3}.dark{background:#0f172a;color:#f8fafc;border-radius:12px;padding:2cqw;font-size:1.9cqw}footer{display:flex;justify-content:space-between;gap:2cqw;border-top:1px solid #cbd5e1;padding-top:1.4cqw;font-size:1.5cqw;color:#475569}footer span:first-child{max-width:80%;overflow-wrap:anywhere}.outside{font-size:16px;overflow-wrap:anywhere;margin:20px 0}.outside pre{font-size:13px}a{color:#1d4ed8}@media print{@page{size:900px 1125px;margin:0}body{padding:0}.deck{width:900px;max-width:none}.card{border:0;border-radius:0;margin:0;break-after:page}.outside{display:none}}</style></head><body><div class="deck">
+<article class="card" data-card="1"><div class="accent"></div><div class="inner"><header><p>1 / 7 · HANDS-ON · ENTERPRISE WORKFLOW · SYNTHETIC DEMO</p><h2>6 local cases; no model ranking</h2></header><main><p>Check language, media, model tokens/concurrency, business, human fallback and spend separately. Unknown quota is not zero or verified capacity.</p><div class="workbench"><section><h3>Scenarios</h3><p>Ready, but reserve atomically before create</p><p>Connection-rate allowance exhausted</p><p>Model capacity exhausted</p><p>Unknown media capacity</p><p>Unsupported language path</p><p>Required human reserve unavailable</p></section><section><h3>Budget input</h3><pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;humanMinutes&quot;: 1000,
+  &quot;reservedCost&quot;: 50
+}</pre></section><section><h3>Evidence scope</h3><div class="pill">USD 2050.00</div><p>12 local executions</p><p>Provider calls: 0</p><p>P50 / P95: null</p><p>Confidence: not applicable</p></section></div><aside><strong>SYNTHETIC DEMO</strong> · win32 / v26.13.0 / Chromium. No microphone, camera, credentials or provider calls.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>1 / 7</span></footer></div></article><article class="card" data-card="2"><div class="accent"></div><div class="inner"><header><p>2 / 7 · SCENARIO: rate · SYNTHETIC DEMO</p><h2>One boundary case, no real-world action</h2></header><main><blockquote>Connection-rate allowance exhausted</blockquote><div class="stack"><pre>{
+  &quot;snapshot&quot;: {
+    &quot;languagePath&quot;: &quot;validated&quot;,
+    &quot;nowMs&quot;: 1500,
+    &quot;checkedAt&quot;: 1000,
+    &quot;maxAgeMs&quot;: 1000,
+    &quot;newConnectionAllowance&quot;: 0,
+    &quot;mediaSlots&quot;: 5,
+    &quot;businessSlots&quot;: 2,
+    &quot;humanSlots&quot;: 2,
+    &quot;minimumHumanSlots&quot;: 1,
+    &quot;remainingBudgetUsd&quot;: 10,
+    &quot;sessionCeilingUsd&quot;: 0.6,
+... [excerpt; full data below]</pre></div><aside>Read-only snapshot planning: no provider calls or actual reservations. Production needs atomic reservations, uncertain-creation reconciliation and confirmed settlement.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>2 / 7</span></footer></div></article><article class="card" data-card="3"><div class="accent"></div><div class="inner"><header><p>3 / 7 · WHAT WAS EXERCISED · SYNTHETIC DEMO</p><h2>6 dropdown cases retain exact outcomes</h2></header><main><table><thead><tr><th>SCENARIO</th><th>BUSINESS CASE</th><th>LOCAL OUTCOME</th><th>EXECUTION</th></tr></thead><tbody><tr><td>ready</td><td>Ready, but reserve atomically before create</td><td>See exact output</td><td>Local plan only</td></tr><tr><td>rate</td><td>Connection-rate allowance exhausted</td><td>See exact output</td><td>Local plan only</td></tr><tr><td>model</td><td>Model capacity exhausted</td><td>See exact output</td><td>Local plan only</td></tr><tr><td>unknown</td><td>Unknown media capacity</td><td>See exact output</td><td>Local plan only</td></tr><tr><td>language</td><td>Unsupported language path</td><td>See exact output</td><td>Local plan only</td></tr><tr><td>human</td><td>Required human reserve unavailable</td><td>See exact output</td><td>Local plan only</td></tr></tbody></table><aside>Fixture execution is not correctness scoring or model accuracy. Independent unit tests cover selected business invariants.</aside><aside>No probability bars: deterministic state labels are not calibrated confidence.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>3 / 7</span></footer></div></article><article class="card" data-card="4"><div class="accent"></div><div class="inner"><header><p>4 / 7 · UNDER THE HOOD · SYNTHETIC DEMO</p><h2>Structured inputs produce an auditable local plan</h2></header><main><p>Exact excerpts; full sealed inputs/results follow the deck.</p><pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;humanMinutes&quot;: 1000,
+  &quot;reservedCost&quot;: 50
+}</pre><div class="transition">↓ Local workflow function, not an LLM prompt</div><pre>{
+  &quot;snapshot&quot;: {
+    &quot;languagePath&quot;: &quot;validated&quot;,
+    &quot;nowMs&quot;: 1500,
+    &quot;checkedAt&quot;: 1000,
+    &quot;maxAgeMs&quot;: 1000,
+    &quot;newConnectionAllowance&quot;: 0,
+    &quot;mediaSlots&quot;: 5,
+    &quot;businessSlots&quot;: 2,
+    &quot;humanSlots&quot;: 2,
+    &quot;minimumHumanSlots&quot;: 1,
+    &quot;remainingBudgetUsd&quot;: 10,
+    &quot;sessionCeilingUsd&quot;: 0.6,
+... [excerpt; full data below]</pre><aside>No inference occurs. Source hashes bind the model, controller, page specification, H5 and bilingual SVGs.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>4 / 7</span></footer></div></article><article class="card" data-card="5"><div class="accent"></div><div class="inner"><header><p>5 / 7 · LOCAL REPEAT CHECK · SYNTHETIC DEMO</p><h2>6/6 fixtures repeated identically</h2></header><main><table><thead><tr><th>CASE</th><th>ORIGINAL</th><th>REPEAT</th><th>CONFIDENCE Δ</th></tr></thead><tbody><tr><td>ready</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr><tr><td>rate</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr><tr><td>model</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr><tr><td>unknown</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr><tr><td>language</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr><tr><td>human</td><td>Exact output</td><td>Identical</td><td>Not applicable</td></tr></tbody></table><aside>Two calls per fixed fixture on one isolated page. This is local repeat stability, not prompt/accent/noise robustness or independent model samples.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>5 / 7</span></footer></div></article><article class="card" data-card="6"><div class="accent"></div><div class="inner"><header><p>6 / 7 · LATENCY / SYNTHETIC BUDGET · SYNTHETIC DEMO</p><h2>Real audio P50/P95 remain null</h2></header><main><p>No provider audio was measured; missing latency is not zero. No latency bars are drawn.</p><table><thead><tr><th>SCALED INPUT</th><th>USD</th><th>P50 ms</th><th>P95 ms</th></tr></thead><tbody><tr><td>minutes = 5000</td><td>1450.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 10000</td><td>2050.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 20000</td><td>3250.00</td><td>null</td><td>null</td></tr></tbody></table><aside>Assumed voice/runtime $0.12/min, human $0.50/min, $300 fixed. Prices and account quotas are not tenant-verified.</aside><aside>Only the named first input changes; other assumptions stay fixed. These are computed synthetic budgets, not provider prices or throughput tests.</aside></main><footer><span>Voice admission: connection rate is not concurrency</span><span>6 / 7</span></footer></div></article><article class="card" data-card="7"><div class="accent"></div><div class="inner"><header><p>7 / 7 · MY TAKE · SYNTHETIC DEMO</p><h2>Architecture teaching, not production certification</h2></header><main><div class="fit"><section class="good"><h3>✅ Good fit</h3><p>Architecture workshops</p><p>Business-state boundary review</p><p>Explicit quote assumptions</p><p>Reproducible local teaching</p></section><section class="bad"><h3>⛔ Not for</h3><p>Model rankings</p><p>Production authorization</p><p>Real speech-quality claims</p><p>Treating null as zero</p></section></div><div class="dark"><strong>SYNTHETIC DEMO · independently_reproduced=false</strong><p>Read-only snapshot planning: no provider calls or actual reservations. Production needs atomic reservations, uncertain-creation reconciliation and confirmed settlement.</p><p>Real latency, accuracy and confidence remain null. Verify contracts, service scope and actual customer tests.</p><p>Source and license notices remain in the domain repository.</p></div></main><footer><span>Voice admission: connection rate is not concurrency</span><span>7 / 7</span></footer></div></article>
+<nav class="outside"><a href="admission.html">Interactive workflow</a> · <a href="admission-cards.zh-CN.html">中文</a> · <a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/enterprise-voice-workflows/admission.report.json">Sealed report JSON</a></nav>
+<details class="outside"><summary>Exact synthetic evidence and source hashes</summary><p>report.json SHA256: 4a869d7a219865b740ca6c985a04f5858f349d30186c347028afa63d635ca388</p><pre>{
+  &quot;schema&quot;: &quot;enterprise-voice-synthetic-evidence-v1&quot;,
+  &quot;id&quot;: &quot;admission&quot;,
+  &quot;provenance&quot;: &quot;synthetic&quot;,
+  &quot;independently_reproduced&quot;: false,
+  &quot;scope&quot;: &quot;Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark&quot;,
+  &quot;title&quot;: {
+    &quot;zh&quot;: &quot;多语种语音准入：别把100次新连接当100并发&quot;,
+    &quot;en&quot;: &quot;Voice admission: connection rate is not concurrency&quot;
+  },
+  &quot;summary&quot;: {
+    &quot;zh&quot;: &quot;语言路径、媒体槽位、模型TPM/并发、业务池、人工回退与成本分别核对。未知配额不能填零或猜可用。&quot;,
+    &quot;en&quot;: &quot;Check language, media, model tokens/concurrency, business, human fallback and spend separately. Unknown quota is not zero or verified capacity.&quot;
+  },
+  &quot;costNote&quot;: {
+    &quot;zh&quot;: &quot;语音+运行假设$0.12/min，人工$0.50/min，固定$300；价格与实际配额未向任何客户订阅核验。&quot;,
+    &quot;en&quot;: &quot;Assumed voice/runtime $0.12/min, human $0.50/min, $300 fixed. Prices and account quotas are not tenant-verified.&quot;
+  },
+  &quot;limitations&quot;: {
+    &quot;zh&quot;: &quot;只读快照规划，不向供应商创建会话，也不真正预留资源。生产必须原子预留、处理创建结果未知并按实际结束结算。&quot;,
+    &quot;en&quot;: &quot;Read-only snapshot planning: no provider calls or actual reservations. Production needs atomic reservations, uncertain-creation reconciliation and confirmed settlement.&quot;
+  },
+  &quot;notes&quot;: [
+    {
+      &quot;zh&quot;: &quot;语言兼容性包括STT、判停、LLM、TTS与人工路径，不能默认英语。&quot;,
+      &quot;en&quot;: &quot;Language eligibility includes STT, turns, LLM, TTS and human fallback—no silent English default.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;库内现有trial budget guard保持不变；新H5不是生产限额提升。&quot;,
+      &quot;en&quot;: &quot;Existing trial budget guard remains unchanged; this H5 does not increase runtime limits.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;真实并发承载、排队P95和每分钟成本均未实测。&quot;,
+      &quot;en&quot;: &quot;Actual capacity, queue P95 and minute cost remain unmeasured.&quot;
+    }
+  ],
+  &quot;sourceInputSha256&quot;: {
+    &quot;experiments/enterprise-voice-workflows/admission.mjs&quot;: &quot;fd4e436ac9776f58e6385a45dfec5afee33bfc812edd98ba26f471d70b6b1d6a&quot;,
+    &quot;experiments/enterprise-voice-workflows/admission-controller.mjs&quot;: &quot;36d2ed75410730228c11325157ff9e6565576f52234172a8cdd88af34d606128&quot;,
+    &quot;experiments/enterprise-voice-workflows/admission-page.json&quot;: &quot;163af1d1831cce379061422f4a4240844ce46d23ed5b86ec89d12093acb2063f&quot;,
+    &quot;site/workflows/admission.html&quot;: &quot;fe3b413f4cd98152b15c8b19ec1a93c7bdae4b1b516ff6065c9fa3baaee93830&quot;,
+    &quot;site/workflows/admission-architecture.svg&quot;: &quot;ab3fb6d7c7368e602d41bf889305facef5ae87059441523178a190cca5d8cad3&quot;,
+    &quot;site/workflows/admission-architecture.zh-CN.svg&quot;: &quot;bfa1d64ae692f57501e55dfbb87c3496161c632a8c6daacf9744f07bb4932f20&quot;
+  },
+  &quot;defaultInputs&quot;: {
+    &quot;minutes&quot;: 10000,
+    &quot;humanMinutes&quot;: 1000,
+    &quot;reservedCost&quot;: 50
+  },
+  &quot;defaultBudgetUsd&quot;: 2050,
+  &quot;scale&quot;: [
+    {
+      &quot;multiplier&quot;: 0.5,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 5000,
+      &quot;budgetUsd&quot;: 1450
+    },
+    {
+      &quot;multiplier&quot;: 1,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 10000,
+      &quot;budgetUsd&quot;: 2050
+    },
+    {
+      &quot;multiplier&quot;: 2,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 20000,
+      &quot;budgetUsd&quot;: 3250
+    }
+  ],
+  &quot;cases&quot;: [
+    {
+      &quot;id&quot;: &quot;ready&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;条件齐备，仍需原子预留后创建&quot;,
+        &quot;en&quot;: &quot;Ready, but reserve atomically before create&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;validated&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 2,
+          &quot;mediaSlots&quot;: 5,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 2,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: true
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;reserve_then_create&quot;,
+          &quot;reasons&quot;: [],
+          &quot;fallback&quot;: &quot;not_needed&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;rate&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;新建连接额度耗尽&quot;,
+        &quot;en&quot;: &quot;Connection-rate allowance exhausted&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;validated&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 0,
+          &quot;mediaSlots&quot;: 5,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 2,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: true
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;do_not_create&quot;,
+          &quot;reasons&quot;: [
+            &quot;newConnectionAllowance_exhausted&quot;
+          ],
+          &quot;fallback&quot;: &quot;offer_human_subject_to_actual_admission&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;model&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;模型处理容量耗尽&quot;,
+        &quot;en&quot;: &quot;Model capacity exhausted&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;validated&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 2,
+          &quot;mediaSlots&quot;: 5,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 2,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: false
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;do_not_create&quot;,
+          &quot;reasons&quot;: [
+            &quot;model_capacity_exhausted&quot;
+          ],
+          &quot;fallback&quot;: &quot;offer_human_subject_to_actual_admission&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;unknown&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;媒体槽位未知&quot;,
+        &quot;en&quot;: &quot;Unknown media capacity&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;validated&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 2,
+          &quot;mediaSlots&quot;: null,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 2,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: true
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;do_not_create&quot;,
+          &quot;reasons&quot;: [
+            &quot;mediaSlots_unknown&quot;
+          ],
+          &quot;fallback&quot;: &quot;offer_human_subject_to_actual_admission&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;language&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;语言全链路不支持&quot;,
+        &quot;en&quot;: &quot;Unsupported language path&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;unsupported&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 2,
+          &quot;mediaSlots&quot;: 5,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 2,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: true
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;do_not_create&quot;,
+          &quot;reasons&quot;: [
+            &quot;language_unsupported&quot;
+          ],
+          &quot;fallback&quot;: &quot;offer_human_subject_to_actual_admission&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;human&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;要求的人工预留不可用&quot;,
+        &quot;en&quot;: &quot;Required human reserve unavailable&quot;
+      },
+      &quot;output&quot;: {
+        &quot;snapshot&quot;: {
+          &quot;languagePath&quot;: &quot;validated&quot;,
+          &quot;nowMs&quot;: 1500,
+          &quot;checkedAt&quot;: 1000,
+          &quot;maxAgeMs&quot;: 1000,
+          &quot;newConnectionAllowance&quot;: 2,
+          &quot;mediaSlots&quot;: 5,
+          &quot;businessSlots&quot;: 2,
+          &quot;humanSlots&quot;: 0,
+          &quot;minimumHumanSlots&quot;: 1,
+          &quot;remainingBudgetUsd&quot;: 10,
+          &quot;sessionCeilingUsd&quot;: 0.6,
+          &quot;modelCapacityVerified&quot;: true
+        },
+        &quot;decision&quot;: {
+          &quot;recommendation&quot;: &quot;do_not_create&quot;,
+          &quot;reasons&quot;: [
+            &quot;required_human_reserve_missing&quot;
+          ],
+          &quot;fallback&quot;: &quot;offer_text_or_callback_if_approved&quot;,
+          &quot;snapshotOnly&quot;: true
+        },
+        &quot;providerOrReservationCalls&quot;: 0
+      },
+      &quot;exactLocalRepeat&quot;: true
+    }
+  ],
+  &quot;localRunsPerCase&quot;: 2,
+  &quot;localExecutionCount&quot;: 12,
+  &quot;modelMeasurements&quot;: {
+    &quot;providerCalls&quot;: 0,
+    &quot;realAudioP50Ms&quot;: null,
+    &quot;realAudioP95Ms&quot;: null,
+    &quot;modelAccuracy&quot;: null,
+    &quot;modelConfidence&quot;: null
+  },
+  &quot;runtime&quot;: {
+    &quot;node&quot;: &quot;v26.13.0&quot;,
+    &quot;platform&quot;: &quot;win32&quot;,
+    &quot;browser&quot;: &quot;153.0.8010.12&quot;
+  },
+  &quot;collectedAt&quot;: &quot;2026-12-21T20:15:39.290Z&quot;,
+  &quot;gitBaseRevision&quot;: &quot;c0247bf1f21a2622a33082ef3cf2b981285affb4&quot;
+}
+</pre></details></div></body></html>

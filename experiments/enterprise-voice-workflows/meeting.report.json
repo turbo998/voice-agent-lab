@@ -1,0 +1,355 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "meeting",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "跨国会议同传：按语种生成，按听众分发",
+    "en": "Meeting interpretation: generate by language, deliver by listener"
+  },
+  "summary": {
+    "zh": "原语种听众不需要重复翻译；相同目标语种可规划一条共享译音。但说话权、人工接管、会议权限与实际提供商计费必须另验。",
+    "en": "Original-language listeners need no duplicate translation. One target stream can serve multiple listeners, subject to floor control, permissions, human priority and actual billing."
+  },
+  "costNote": {
+    "zh": "翻译按公开输入/输出token费率与合成等时音频计算；媒体$0.001/listener-min、人工40h×$40、固定$300是假设。不是完整供应商报价。",
+    "en": "Translation uses sourced token prices with assumed equal-duration audio; media $0.001/listener-min, 40 human hours × $40 and $300 fixed are hypothetical—not a full quote."
+  },
+  "limitations": {
+    "zh": "仅语言流规划，无会议录音或同传效果。单语种共享流是应用拓扑，不代表提供商自动提供共享计费或授权。",
+    "en": "Language-stream planning only, no recordings or interpretation measurements. Shared streams are an application topology, not an automatic billing/license guarantee."
+  },
+  "notes": [
+    {
+      "zh": "人名、金额、否定词与正式决议需源片段和人工核对；译音不能自动写行动项。",
+      "en": "Names, amounts, negation and decisions need source evidence/review; interpreted audio cannot auto-authorize action items."
+    },
+    {
+      "zh": "语种别名须由产品明确映射，不能静默猜源语言或默认英语。",
+      "en": "Map language aliases explicitly; do not guess source language or silently default to English."
+    },
+    {
+      "zh": "真实译音准确率、落后时长、P50/P95与分发容量未测。",
+      "en": "Actual translation accuracy, lag, P50/P95 and delivery capacity are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/meeting.mjs": "01aff6ffa8e23216e1d7a82abd6b3a61a316916cbf744f0e340f3b2b4a84ae9c",
+    "experiments/enterprise-voice-workflows/meeting-controller.mjs": "8e9da69b899ca7fc06cbdaef14aef1e72c4e0b75b3690a29ba457749f7f645f6",
+    "experiments/enterprise-voice-workflows/meeting-page.json": "a2051730aab4f6c8f380dacc6e711fa037ee1942ada517275e7990a90a3442f0",
+    "site/workflows/meeting.html": "5cfe2d5b7cd1ab9521a86e6ec63487f3aa48aafb347c1b2b01a1d27da7c0cedf",
+    "site/workflows/meeting-architecture.svg": "11e4d73b52b07697020a08b496bc677bf22cdecb6e59ee5bfeb5fbbcf2aad259",
+    "site/workflows/meeting-architecture.zh-CN.svg": "22462764db509ebc3a61a065e994b96598d801bf97dde9fe784be2c2fd748e2b"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "targets": 2,
+    "listenerMinutes": 900000
+  },
+  "defaultBudgetUsd": 3535,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 3167.5
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 3535
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 4270
+    }
+  ],
+  "cases": [
+    {
+      "id": "shared",
+      "label": {
+        "zh": "30中文听众共用一条规划译音",
+        "en": "Thirty Chinese listeners share one planned stream"
+      },
+      "output": {
+        "input": {
+          "meetingId": "demo-meeting",
+          "sourceLanguage": "en",
+          "activeSourceCount": 1,
+          "meetingAuthorized": true,
+          "humanInterpreterActive": false,
+          "allTargetsRequired": true,
+          "verifiedTargets": [
+            "zh",
+            "es"
+          ],
+          "requests": [
+            {
+              "language": "en",
+              "listeners": 40
+            },
+            {
+              "language": "zh",
+              "listeners": 12
+            },
+            {
+              "language": "zh",
+              "listeners": 18
+            },
+            {
+              "language": "es",
+              "listeners": 20
+            }
+          ]
+        },
+        "plan": {
+          "meetingId": "demo-meeting",
+          "originalListeners": 40,
+          "unavailableTargets": [],
+          "status": "planned",
+          "streams": [
+            {
+              "meetingId": "demo-meeting",
+              "sourceLanguage": "en",
+              "targetLanguage": "zh",
+              "listeners": 30
+            },
+            {
+              "meetingId": "demo-meeting",
+              "sourceLanguage": "en",
+              "targetLanguage": "es",
+              "listeners": 20
+            }
+          ],
+          "independentTargetSessions": 2,
+          "warning": "One stream per target is an application topology, not a provider billing guarantee."
+        },
+        "actualMediaOrTranslationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "overlap",
+      "label": {
+        "zh": "两人同时说，先分轨/人工",
+        "en": "Overlapping speakers: separate tracks/human"
+      },
+      "output": {
+        "input": {
+          "meetingId": "demo-meeting",
+          "sourceLanguage": "en",
+          "activeSourceCount": 2,
+          "meetingAuthorized": true,
+          "humanInterpreterActive": false,
+          "allTargetsRequired": true,
+          "verifiedTargets": [
+            "zh",
+            "es"
+          ],
+          "requests": [
+            {
+              "language": "en",
+              "listeners": 40
+            },
+            {
+              "language": "zh",
+              "listeners": 12
+            },
+            {
+              "language": "zh",
+              "listeners": 18
+            },
+            {
+              "language": "es",
+              "listeners": 20
+            }
+          ]
+        },
+        "plan": {
+          "meetingId": "demo-meeting",
+          "originalListeners": 40,
+          "unavailableTargets": [],
+          "status": "separate_source_tracks_or_human",
+          "streams": []
+        },
+        "actualMediaOrTranslationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "human",
+      "label": {
+        "zh": "人工译员有翻译说话权",
+        "en": "Human interpreter owns translation floor"
+      },
+      "output": {
+        "input": {
+          "meetingId": "demo-meeting",
+          "sourceLanguage": "en",
+          "activeSourceCount": 1,
+          "meetingAuthorized": true,
+          "humanInterpreterActive": true,
+          "allTargetsRequired": true,
+          "verifiedTargets": [
+            "zh",
+            "es"
+          ],
+          "requests": [
+            {
+              "language": "en",
+              "listeners": 40
+            },
+            {
+              "language": "zh",
+              "listeners": 12
+            },
+            {
+              "language": "zh",
+              "listeners": 18
+            },
+            {
+              "language": "es",
+              "listeners": 20
+            }
+          ]
+        },
+        "plan": {
+          "meetingId": "demo-meeting",
+          "originalListeners": 40,
+          "unavailableTargets": [],
+          "status": "human_has_translation_floor",
+          "streams": []
+        },
+        "actualMediaOrTranslationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "missing",
+      "label": {
+        "zh": "必需目标语种未核验，暂停AI译音",
+        "en": "Required target unverified; hold AI output"
+      },
+      "output": {
+        "input": {
+          "meetingId": "demo-meeting",
+          "sourceLanguage": "en",
+          "activeSourceCount": 1,
+          "meetingAuthorized": true,
+          "humanInterpreterActive": false,
+          "allTargetsRequired": true,
+          "verifiedTargets": [
+            "zh"
+          ],
+          "requests": [
+            {
+              "language": "en",
+              "listeners": 40
+            },
+            {
+              "language": "zh",
+              "listeners": 12
+            },
+            {
+              "language": "zh",
+              "listeners": 18
+            },
+            {
+              "language": "es",
+              "listeners": 20
+            }
+          ]
+        },
+        "plan": {
+          "meetingId": "demo-meeting",
+          "originalListeners": 40,
+          "unavailableTargets": [
+            "es"
+          ],
+          "status": "verify_all_required_targets",
+          "streams": []
+        },
+        "actualMediaOrTranslationCalls": 0
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "partial",
+      "label": {
+        "zh": "显式允许部分语种服务",
+        "en": "Explicit partial-language service"
+      },
+      "output": {
+        "input": {
+          "meetingId": "demo-meeting",
+          "sourceLanguage": "en",
+          "activeSourceCount": 1,
+          "meetingAuthorized": true,
+          "humanInterpreterActive": false,
+          "allTargetsRequired": false,
+          "verifiedTargets": [
+            "zh"
+          ],
+          "requests": [
+            {
+              "language": "en",
+              "listeners": 40
+            },
+            {
+              "language": "zh",
+              "listeners": 12
+            },
+            {
+              "language": "zh",
+              "listeners": 18
+            },
+            {
+              "language": "es",
+              "listeners": 20
+            }
+          ]
+        },
+        "plan": {
+          "meetingId": "demo-meeting",
+          "originalListeners": 40,
+          "unavailableTargets": [
+            "es"
+          ],
+          "status": "explicit_partial_language_service",
+          "streams": [
+            {
+              "meetingId": "demo-meeting",
+              "sourceLanguage": "en",
+              "targetLanguage": "zh",
+              "listeners": 30
+            }
+          ],
+          "independentTargetSessions": 1,
+          "warning": "One stream per target is an application topology, not a provider billing guarantee."
+        },
+        "actualMediaOrTranslationCalls": 0
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:41.303Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

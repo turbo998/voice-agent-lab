@@ -1,0 +1,291 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "payment",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "语音收款：关录音不等于隔离，绑卡成功不等于付款",
+    "en": "Voice payments: no recording is not isolation; a token is not payment"
+  },
+  "summary": {
+    "zh": "独立托管收款，或隔离全部语音消费者；以权威支付台账与当前账单核对结果，不听浏览器跳转或模型自述。",
+    "en": "Use hosted collection or isolate every voice consumer. Reconcile the payment backend with the current invoice, not redirects or model assertions."
+  },
+  "costNote": {
+    "zh": "假设语音$0.12/min，PSP按总额2%+$0.10/笔，固定$300，人工500min×$0.50；全部为合成假设，不是厂商报价。",
+    "en": "Assumed voice $0.12/min, PSP 2% of volume plus $0.10/transaction, fixed $300 and human 500min×$0.50. Synthetic, not vendor pricing."
+  },
+  "limitations": {
+    "zh": "只用合成账单与状态，不接收卡号或安全码，不执行支付、不证明PCI合规或最终银行结算。",
+    "en": "Synthetic invoice/status only. No card/security-code input, no charge, no PCI attestation or proof of final bank settlement."
+  },
+  "notes": [
+    {
+      "zh": "关闭录音只影响一个消费者；不能假定模型、转写、分析或坐席监听同时停止。",
+      "en": "Pausing one recorder does not stop models, transcription, analytics or agent monitoring."
+    },
+    {
+      "zh": "支付方式token、预授权、capture、账单入账和最终银行结算是不同状态。",
+      "en": "Payment token, authorization, capture, invoice reconciliation and final settlement differ."
+    },
+    {
+      "zh": "本地模型不含支付凭证；真实采集隔离、支付成功率和时延未测。",
+      "en": "No payment credentials in this model; real isolation, payment success and timing are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/payment.mjs": "92a7e904115c727212e6cca883169885ec38d78f0bbc44aa8311b081174ff33b",
+    "experiments/enterprise-voice-workflows/payment-controller.mjs": "e7a48f4cfe780e2ba5f018716946c0fd2d85587672c6df8b628d4be4f8e416f7",
+    "experiments/enterprise-voice-workflows/payment-page.json": "e7dd11756439da0673a01704b4ca9b83a966529361f69695f3d68b38a71e01de",
+    "site/workflows/payment.html": "dd958221986c85c94261475ed3712f9f36087446a0ce63f6d46e6301bed20c76",
+    "site/workflows/payment-architecture.svg": "531a39c1426ae8ae52f222841b9fcf9b92ca946bacb61268094a5938b06e6c4b",
+    "site/workflows/payment-architecture.zh-CN.svg": "94b972e9f550f34e99d5269d5f41b0726fa1b0ce31b1c7464813e5407231af4e"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "transactions": 2000,
+    "grossUsd": 40000
+  },
+  "defaultBudgetUsd": 2750,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 2150
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 2750
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 3950
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "支付捕获与当前账单已核对",
+        "en": "Capture reconciled with current invoice"
+      },
+      "output": {
+        "input": {
+          "phase": "report",
+          "businessSnapshotVerified": true,
+          "invoice": {
+            "tenant": "demo-tenant",
+            "id": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "version": 2,
+            "paymentStatus": "paid"
+          },
+          "ledgerVerified": true,
+          "expectedAttemptId": "demo-attempt",
+          "ledger": {
+            "tenant": "demo-tenant",
+            "invoiceId": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "invoiceVersion": 2,
+            "attemptId": "demo-attempt",
+            "status": "captured"
+          }
+        },
+        "decision": {
+          "status": "invoice_paid_not_final_bank_settlement",
+          "maySayPaid": true,
+          "finalBankSettlementProven": false
+        },
+        "actualCollectionOrCharge": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "isolation",
+      "label": {
+        "zh": "只关录音，模型仍能听到",
+        "en": "Recording paused but model still receives input"
+      },
+      "output": {
+        "input": {
+          "phase": "collect",
+          "businessSnapshotVerified": true,
+          "invoice": {
+            "tenant": "demo-tenant",
+            "id": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "version": 2,
+            "paymentStatus": "open"
+          },
+          "ledgerVerified": true,
+          "expectedAttemptId": "demo-attempt",
+          "ledger": {
+            "tenant": "demo-tenant",
+            "invoiceId": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "invoiceVersion": 2,
+            "attemptId": "demo-attempt",
+            "status": "captured"
+          },
+          "confirmedVersion": 2,
+          "paymentRequested": true,
+          "attemptState": "none",
+          "collectionPath": "isolated_voice",
+          "assistantDetached": false,
+          "transcriptionDetached": true,
+          "recordingDetached": true,
+          "analyticsDetached": true,
+          "monitoringDetached": true
+        },
+        "decision": {
+          "status": "do_not_collect_until_all_consumers_isolated",
+          "failedBoundary": "assistantDetached",
+          "maySayPaid": false
+        },
+        "actualCollectionOrCharge": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "tokenized",
+      "label": {
+        "zh": "仅保存支付方式，没有收款",
+        "en": "Payment method saved, no charge"
+      },
+      "output": {
+        "input": {
+          "phase": "report",
+          "businessSnapshotVerified": true,
+          "invoice": {
+            "tenant": "demo-tenant",
+            "id": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "version": 2,
+            "paymentStatus": "paid"
+          },
+          "ledgerVerified": true,
+          "expectedAttemptId": "demo-attempt",
+          "ledger": {
+            "tenant": "demo-tenant",
+            "invoiceId": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 0,
+            "invoiceVersion": 2,
+            "attemptId": "demo-attempt",
+            "status": "tokenized"
+          }
+        },
+        "decision": {
+          "status": "payment_method_saved_not_paid",
+          "maySayPaid": false
+        },
+        "actualCollectionOrCharge": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "原支付尝试结果未知",
+        "en": "Original payment attempt unknown"
+      },
+      "output": {
+        "input": {
+          "phase": "report",
+          "businessSnapshotVerified": true,
+          "invoice": {
+            "tenant": "demo-tenant",
+            "id": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "version": 2,
+            "paymentStatus": "paid"
+          },
+          "ledgerVerified": true,
+          "expectedAttemptId": "demo-attempt",
+          "ledger": {
+            "tenant": "demo-tenant",
+            "invoiceId": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "invoiceVersion": 2,
+            "attemptId": "demo-attempt",
+            "status": "unknown"
+          }
+        },
+        "decision": {
+          "status": "reconcile_payment_no_automatic_retry",
+          "ledgerState": "unknown",
+          "maySayPaid": false
+        },
+        "actualCollectionOrCharge": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "changed",
+      "label": {
+        "zh": "收款后账单版本发生变化",
+        "en": "Invoice version changed after collection"
+      },
+      "output": {
+        "input": {
+          "phase": "report",
+          "businessSnapshotVerified": true,
+          "invoice": {
+            "tenant": "demo-tenant",
+            "id": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "version": 3,
+            "paymentStatus": "paid"
+          },
+          "ledgerVerified": true,
+          "expectedAttemptId": "demo-attempt",
+          "ledger": {
+            "tenant": "demo-tenant",
+            "invoiceId": "demo-invoice",
+            "currency": "USD",
+            "amountMinor": 2000,
+            "invoiceVersion": 2,
+            "attemptId": "demo-attempt",
+            "status": "captured"
+          }
+        },
+        "decision": {
+          "status": "reconcile_scope_or_changed_invoice_no_new_charge",
+          "maySayPaid": false
+        },
+        "actualCollectionOrCharge": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:43.345Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

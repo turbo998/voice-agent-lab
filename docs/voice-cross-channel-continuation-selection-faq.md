@@ -90,6 +90,8 @@ AzureVoiceLive文档区分资源类型、模型和区域处理范围；[3] 换�
 
 [本地续办模型](../experiments/enterprise-voice-workflows/continuation.mjs)和[工作台](../site/workflows/continuation.html)验证同版本争用、旧owner、新账号、过期和unknown。模型不实现真实认证/媒体关闭，`allowed`仅代表可进入权威业务系统再校验。
 
+[中文7-Card合成证据](../site/workflows/continuation-cards.zh-CN.html) · [English](../site/workflows/continuation-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 媒体、模型history、身份与CRM恢复各有定义和可观测里程碑。

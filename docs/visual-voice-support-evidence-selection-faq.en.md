@@ -90,6 +90,8 @@ Separate-vision cascade example: 10,000 voice minutes × $0.12 including runtime
 
 [Metadata model](../experiments/enterprise-voice-workflows/visual.mjs) and [workbench](../site/workflows/visual.html) exercise consent, expiry, scope, source changes and ordering. No image bytes, real camera or provider calls; local cleanup does not prove remote deletion.
 
+[English 7-card synthetic evidence](../site/workflows/visual-cards.html) · [中文](../site/workflows/visual-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Verify endpoint, image model and SDK, not “voice support” alone.

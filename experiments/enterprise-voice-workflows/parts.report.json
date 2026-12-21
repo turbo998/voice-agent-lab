@@ -1,0 +1,463 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "parts",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "现场服务语音订件：识别了品名，不代表确认了SKU与12盒",
+    "en": "Field-service voice orders: recognizing a name is not confirming SKU and twelve boxes"
+  },
+  "summary": {
+    "zh": "词表提示只帮助识别；精确目录、件/盒换算、当前价格库存和业务草稿回读，才决定能否进入订单API。",
+    "en": "Vocabulary hints help recognition. Exact catalog identity, each/box conversion, price/stock and a confirmed business draft gate the order API."
+  },
+  "costNote": {
+    "zh": "假设总语音$0.11/min，1000次目录查询×$0.002，人工$0.50/min，固定$250；合成$1,618，不是报价。",
+    "en": "Assumed runtime $0.11/min, 1,000 catalog queries×$0.002, human $0.50/min and fixed $250: synthetic $1,618, not a quote."
+  },
+  "limitations": {
+    "zh": "只用合成目录和候选，不调用真实STT或订单服务；不证明词表准确率，也不保证库存锁定。",
+    "en": "Synthetic catalog/candidates only, no STT or order service. No measured vocabulary accuracy or inventory reservation."
+  },
+  "notes": [
+    {
+      "zh": "业务draftRevision与语音turn不同；下一句“确认”不应仅因新turn而无效。",
+      "en": "Business draft revision differs from speech turn; a normal next-turn confirmation must remain usable."
+    },
+    {
+      "zh": "价格、币种、包装、数量或SKU变更后必须重新确认，库存仍由后端事务校验。",
+      "en": "Price, currency, pack, quantity or SKU changes require reconfirmation; backend transactions still verify stock."
+    },
+    {
+      "zh": "真实WER、字段准确率、延迟和下单成功率未测，不拿合成状态通过率代替。",
+      "en": "WER, field accuracy, latency and order success are unmeasured; synthetic state checks are not substitutes."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/parts.mjs": "a5418fd564c947f28426dec8e1b2e4478cb22b457a5cc721608872fb402041a1",
+    "experiments/enterprise-voice-workflows/parts-controller.mjs": "00dd6c60a3c8e314c678dc01e1a14f2aa3e217f8430ba11351024d1747991e50",
+    "experiments/enterprise-voice-workflows/parts-page.json": "cd9d2625c730457e148f8feff874ad238fad62ed9916e167d1a296837ffbe616",
+    "site/workflows/parts.html": "e3c1665867ea617021ea3b083cfb9d9434f3abe8417ab0ee270b5fb809573524",
+    "site/workflows/parts-architecture.svg": "a6fdaba908a22be5866614a8c8050df8fba2ab6c46b6d5010e28fec55909bf0a",
+    "site/workflows/parts-architecture.zh-CN.svg": "92ea885b67cba6e8f5009107bff341583c88425657e04e0ed1a3b2e4fc04ad2e"
+  },
+  "defaultInputs": {
+    "minutes": 10000,
+    "readbacks": 2000,
+    "reviewMinutes": 400
+  },
+  "defaultBudgetUsd": 1618,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "minutes",
+      "changedValue": 5000,
+      "budgetUsd": 1068
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "minutes",
+      "changedValue": 10000,
+      "budgetUsd": 1618
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "minutes",
+      "changedValue": 20000,
+      "budgetUsd": 2718
+    }
+  ],
+  "cases": [
+    {
+      "id": "ready",
+      "label": {
+        "zh": "精确草稿已回读确认，仍未下单",
+        "en": "Exact draft confirmed; still not submitted"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "catalogVersion": "catalog-v2",
+          "candidateSkuIds": [
+            "DEMO-PART-A"
+          ],
+          "catalog": [
+            {
+              "tenant": "demo-tenant",
+              "id": "DEMO-PART-A",
+              "catalogVersion": "catalog-v2",
+              "currency": "USD",
+              "packSize": 10,
+              "unitPriceMinor": 125,
+              "availableBaseUnits": 200
+            }
+          ],
+          "requestCurrent": true,
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "readbackAccepted": true,
+          "confirmationSnapshot": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          }
+        },
+        "originalReadback": {
+          "tenant": "demo-tenant",
+          "skuId": "DEMO-PART-A",
+          "catalogVersion": "catalog-v2",
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "packSize": 10,
+          "baseUnits": 120,
+          "unitPriceMinor": 125,
+          "amountMinor": 15000,
+          "currency": "USD"
+        },
+        "decision": {
+          "status": "ready_for_authoritative_order_api_not_submitted",
+          "draft": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          },
+          "orderSubmitted": false
+        },
+        "actualOrderSubmission": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "ambiguous",
+      "label": {
+        "zh": "两个相似SKU，不取第一个",
+        "en": "Two similar SKUs; do not choose first"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "catalogVersion": "catalog-v2",
+          "candidateSkuIds": [
+            "DEMO-PART-A",
+            "DEMO-PART-B"
+          ],
+          "catalog": [
+            {
+              "tenant": "demo-tenant",
+              "id": "DEMO-PART-A",
+              "catalogVersion": "catalog-v2",
+              "currency": "USD",
+              "packSize": 10,
+              "unitPriceMinor": 125,
+              "availableBaseUnits": 200
+            }
+          ],
+          "requestCurrent": true,
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "readbackAccepted": true,
+          "confirmationSnapshot": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          }
+        },
+        "originalReadback": {
+          "tenant": "demo-tenant",
+          "skuId": "DEMO-PART-A",
+          "catalogVersion": "catalog-v2",
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "packSize": 10,
+          "baseUnits": 120,
+          "unitPriceMinor": 125,
+          "amountMinor": 15000,
+          "currency": "USD"
+        },
+        "decision": {
+          "status": "clarify_exact_catalog_item",
+          "candidateCount": 2,
+          "orderSubmitted": false
+        },
+        "actualOrderSubmission": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "each",
+      "label": {
+        "zh": "确认12盒后改成12件",
+        "en": "Change twelve boxes to twelve each"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "catalogVersion": "catalog-v2",
+          "candidateSkuIds": [
+            "DEMO-PART-A"
+          ],
+          "catalog": [
+            {
+              "tenant": "demo-tenant",
+              "id": "DEMO-PART-A",
+              "catalogVersion": "catalog-v2",
+              "currency": "USD",
+              "packSize": 10,
+              "unitPriceMinor": 125,
+              "availableBaseUnits": 200
+            }
+          ],
+          "requestCurrent": true,
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "each",
+          "readbackAccepted": true,
+          "confirmationSnapshot": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          }
+        },
+        "originalReadback": {
+          "tenant": "demo-tenant",
+          "skuId": "DEMO-PART-A",
+          "catalogVersion": "catalog-v2",
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "packSize": 10,
+          "baseUnits": 120,
+          "unitPriceMinor": 125,
+          "amountMinor": 15000,
+          "currency": "USD"
+        },
+        "decision": {
+          "status": "read_back_exact_current_business_draft",
+          "draft": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "each",
+            "packSize": 10,
+            "baseUnits": 12,
+            "unitPriceMinor": 125,
+            "amountMinor": 1500,
+            "currency": "USD"
+          },
+          "orderSubmitted": false
+        },
+        "actualOrderSubmission": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "price",
+      "label": {
+        "zh": "回读后价格变化",
+        "en": "Price changes after readback"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "catalogVersion": "catalog-v2",
+          "candidateSkuIds": [
+            "DEMO-PART-A"
+          ],
+          "catalog": [
+            {
+              "tenant": "demo-tenant",
+              "id": "DEMO-PART-A",
+              "catalogVersion": "catalog-v2",
+              "currency": "USD",
+              "packSize": 10,
+              "unitPriceMinor": 126,
+              "availableBaseUnits": 200
+            }
+          ],
+          "requestCurrent": true,
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "readbackAccepted": true,
+          "confirmationSnapshot": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          }
+        },
+        "originalReadback": {
+          "tenant": "demo-tenant",
+          "skuId": "DEMO-PART-A",
+          "catalogVersion": "catalog-v2",
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "packSize": 10,
+          "baseUnits": 120,
+          "unitPriceMinor": 125,
+          "amountMinor": 15000,
+          "currency": "USD"
+        },
+        "decision": {
+          "status": "read_back_exact_current_business_draft",
+          "draft": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 126,
+            "amountMinor": 15120,
+            "currency": "USD"
+          },
+          "orderSubmitted": false
+        },
+        "actualOrderSubmission": false
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "stock",
+      "label": {
+        "zh": "库存未知，不视作无限",
+        "en": "Unknown stock is not unlimited"
+      },
+      "output": {
+        "input": {
+          "tenant": "demo-tenant",
+          "catalogVersion": "catalog-v2",
+          "candidateSkuIds": [
+            "DEMO-PART-A"
+          ],
+          "catalog": [
+            {
+              "tenant": "demo-tenant",
+              "id": "DEMO-PART-A",
+              "catalogVersion": "catalog-v2",
+              "currency": "USD",
+              "packSize": 10,
+              "unitPriceMinor": 125,
+              "availableBaseUnits": null
+            }
+          ],
+          "requestCurrent": true,
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "readbackAccepted": true,
+          "confirmationSnapshot": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          }
+        },
+        "originalReadback": {
+          "tenant": "demo-tenant",
+          "skuId": "DEMO-PART-A",
+          "catalogVersion": "catalog-v2",
+          "draftRevision": 4,
+          "quantity": 12,
+          "unit": "box",
+          "packSize": 10,
+          "baseUnits": 120,
+          "unitPriceMinor": 125,
+          "amountMinor": 15000,
+          "currency": "USD"
+        },
+        "decision": {
+          "status": "verify_inventory_not_zero_or_unlimited",
+          "draft": {
+            "tenant": "demo-tenant",
+            "skuId": "DEMO-PART-A",
+            "catalogVersion": "catalog-v2",
+            "draftRevision": 4,
+            "quantity": 12,
+            "unit": "box",
+            "packSize": 10,
+            "baseUnits": 120,
+            "unitPriceMinor": 125,
+            "amountMinor": 15000,
+            "currency": "USD"
+          },
+          "orderSubmitted": false
+        },
+        "actualOrderSubmission": false
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:44.727Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}

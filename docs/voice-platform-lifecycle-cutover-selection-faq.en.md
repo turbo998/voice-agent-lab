@@ -94,6 +94,8 @@ Latency/voice quality/call success/porting downtime are **not_measured**. Use ex
 
 [Model](../experiments/enterprise-voice-workflows/migration.mjs) · [Workbench](../site/workflows/migration.html). Date-only planning treats the deadline day conservatively; verify exact contractual interpretation instead of assuming a midnight shutdown.
 
+[English 7-card synthetic evidence](../site/workflows/migration-cards.html) · [中文](../site/workflows/migration-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Inventory exact products, resource cohorts, numbers and existing workloads.

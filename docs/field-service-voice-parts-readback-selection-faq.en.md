@@ -92,6 +92,8 @@ Use matched real-audio samples, field-level labels, locale/noise conditions and 
 
 [Model](../experiments/enterprise-voice-workflows/parts.mjs) · [Workbench](../site/workflows/parts.html).
 
+[English 7-card synthetic evidence](../site/workflows/parts-cards.html) · [中文](../site/workflows/parts-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Resolve exact tenant/catalog SKU; retain ambiguity rather than selecting first.

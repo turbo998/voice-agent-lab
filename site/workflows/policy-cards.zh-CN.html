@@ -1,0 +1,429 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'"><title>语音客服RAG：相关文档不等于业务适用政策 · SYNTHETIC 7-CARD</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:#e2e8f0;color:#0f172a;font-family:"Segoe UI",Aptos,Calibri,sans-serif}.deck{width:900px;max-width:100%;margin:auto;container-type:inline-size}.card{width:100%;height:125cqw;aspect-ratio:4/5;container-type:inline-size;background:#f8fafc;border:1px solid #cbd5e1;border-radius:16px;overflow:hidden;margin-bottom:24px}.accent{height:1.1cqw;background:linear-gradient(90deg,#6366f1,#4f46e5,#3b82f6)}.inner{height:calc(100% - 1.1cqw);padding:4cqw 4.5cqw 2.8cqw;display:flex;flex-direction:column;gap:2cqw}header p{font-size:1.7cqw;font-weight:700;letter-spacing:.08em;color:#4f46e5;margin:0 0 1.1cqw}h2{font-size:4.15cqw;line-height:1.14;margin:0}h3{font-size:2cqw;margin:0 0 1cqw}p{margin:.8cqw 0}main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:1.7cqw;font-size:2cqw;line-height:1.45}section,aside,blockquote{background:#eef2f6;border:1px solid #e2e8f0;border-radius:10px;padding:1.6cqw;margin:0;overflow-wrap:anywhere}aside{font-size:1.85cqw}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#e2e8f0;padding:1.6cqw;border-radius:10px;font:1.55cqw/1.35 Consolas,"Courier New",monospace;margin:0}.workbench{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:1cqw}.workbench section{font-size:1.65cqw;background:#fff}.workbench pre{font-size:1.4cqw}.pill{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:6px;padding:.4cqw .8cqw;font-size:1.65cqw;font-weight:700}.stack{display:flex;flex-direction:column;gap:1.5cqw}.stack section{background:#fff}.answer{font-size:2.5cqw;font-weight:700;overflow-wrap:anywhere}.transition{font-weight:700;color:#3b82f6}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1.8cqw}th,td{text-align:left;padding:1.2cqw .7cqw;border-bottom:1px solid #cbd5e1;vertical-align:top;overflow-wrap:anywhere}th{font-size:1.4cqw;color:#475569}th:first-child{width:18%}.fit{display:grid;grid-template-columns:1fr 1fr;gap:1.5cqw}.good{background:#ecfdf5;border-color:#a7f3d0}.bad{background:#fff1f2;border-color:#fecdd3}.dark{background:#0f172a;color:#f8fafc;border-radius:12px;padding:2cqw;font-size:1.9cqw}footer{display:flex;justify-content:space-between;gap:2cqw;border-top:1px solid #cbd5e1;padding-top:1.4cqw;font-size:1.5cqw;color:#475569}footer span:first-child{max-width:80%;overflow-wrap:anywhere}.outside{font-size:16px;overflow-wrap:anywhere;margin:20px 0}.outside pre{font-size:13px}a{color:#1d4ed8}@media print{@page{size:900px 1125px;margin:0}body{padding:0}.deck{width:900px;max-width:none}.card{border:0;border-radius:0;margin:0;break-after:page}.outside{display:none}}</style></head><body><div class="deck">
+<article class="card" data-card="1"><div class="accent"></div><div class="inner"><header><p>1 / 7 · HANDS-ON · ENTERPRISE WORKFLOW · SYNTHETIC DEMO</p><h2>5个本地情形，不是模型排名</h2></header><main><p>权限先在查询时裁剪；适用版本/日期由权威业务系统判断，不一律强推最新政策。市场/产品/语种与冲突仍需核对。</p><div class="workbench"><section><h3>情形</h3><p>权限与政策均为当前版本</p><p>权限变更，旧查询结果失效</p><p>业务适用版本变化，旧结果失效</p><p>相关内容来自另一市场</p><p>两份当前获批事实相互冲突</p></section><section><h3>预算输入</h3><pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;queries&quot;: 5000,
+  &quot;reviewMinutes&quot;: 500
+}</pre></section><section><h3>证据范围</h3><div class="pill">USD 1715.00</div><p>10 次本地执行</p><p>厂商调用: 0</p><p>P50 / P95: null</p><p>置信度：不适用</p></section></div><aside><strong>SYNTHETIC DEMO</strong> · win32 / v26.13.0 / Chromium. 无麦克风、摄像头、凭证或厂商调用。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>1 / 7</span></footer></div></article><article class="card" data-card="2"><div class="accent"></div><div class="inner"><header><p>2 / 7 · SCENARIO: permissions · SYNTHETIC DEMO</p><h2>一个业务边界情形，不执行真实动作</h2></header><main><blockquote>权限变更，旧查询结果失效</blockquote><div class="stack"><section><span class="pill">choice · deterministic</span><h3>decision.status</h3><p class="answer">requery_with_current_permissions_before_model</p><p>无模型概率，也不授予自动执行权。</p></section></div><aside>只检查合成元数据，不执行身份认证或搜索ACL；生产必须在文档进入模型前落实查询权限，事后过滤不能撤回泄露。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>2 / 7</span></footer></div></article><article class="card" data-card="3"><div class="accent"></div><div class="inner"><header><p>3 / 7 · WHAT WAS EXERCISED · SYNTHETIC DEMO</p><h2>5个情形保留精确业务结果</h2></header><main><table><thead><tr><th>SCENARIO</th><th>业务情形</th><th>本地结果</th><th>执行</th></tr></thead><tbody><tr><td>ready</td><td>权限与政策均为当前版本</td><td>draft_grounded_explanation_not_business_approval</td><td>仅本地计划</td></tr><tr><td>permissions</td><td>权限变更，旧查询结果失效</td><td>requery_with_current_permissions_before_model</td><td>仅本地计划</td></tr><tr><td>version</td><td>业务适用版本变化，旧结果失效</td><td>insufficient_current_evidence / policy_version_mismatch</td><td>仅本地计划</td></tr><tr><td>market</td><td>相关内容来自另一市场</td><td>insufficient_current_evidence / business_scope_mismatch</td><td>仅本地计划</td></tr><tr><td>conflict</td><td>两份当前获批事实相互冲突</td><td>conflicting_current_evidence_requires_review</td><td>仅本地计划</td></tr></tbody></table><aside>样例执行不是正确率或模型准确率；独立单元测试检查选定业务不变量。</aside><aside>不画概率条：确定性业务状态不是校准模型置信度。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>3 / 7</span></footer></div></article><article class="card" data-card="4"><div class="accent"></div><div class="inner"><header><p>4 / 7 · UNDER THE HOOD · SYNTHETIC DEMO</p><h2>结构化输入形成可核对的本地计划</h2></header><main><p>精确摘录；完整封存输入/结果见卡片下方。</p><pre>{
+  &quot;tenant&quot;: &quot;demo-tenant&quot;,
+  &quot;product&quot;: &quot;demo-product&quot;,
+  &quot;market&quot;: &quot;demo-market&quot;,
+  &quot;applicableVersion&quot;: &quot;v2&quot;,
+  &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+  &quot;queryPermissionEpoch&quot;: &quot;old&quot;,
+  &quot;policyAsOfMs&quot;: 1500,
+  &quot;currentTurn&quot;: 2,
+  &quot;resultTurn&quot;: 2,
+  &quot;queryPermissionFilteringVerified&quot;: true,
+  &quot;authorizedDocIds&quot;: [
+    &quot;demo-policy&quot;
+... [excerpt; full data below]</pre><div class="transition">↓ 本地业务函数，不是LLM提示词</div><pre>{
+  &quot;decision&quot;: {
+    &quot;status&quot;: &quot;requery_with_current_permissions_before_model&quot;,
+    &quot;facts&quot;: [],
+    &quot;citations&quot;: []
+  },
+  &quot;realSearchOrModelCalls&quot;: 0,
+  &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+}</pre><aside>没有模型推理；源码哈希绑定模型、控制器、页面配置、H5及双语SVG。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>4 / 7</span></footer></div></article><article class="card" data-card="5"><div class="accent"></div><div class="inner"><header><p>5 / 7 · LOCAL REPEAT CHECK · SYNTHETIC DEMO</p><h2>5/5个固定样例重复结果相同</h2></header><main><table><thead><tr><th>情形</th><th>原始</th><th>重复</th><th>置信度变化</th></tr></thead><tbody><tr><td>ready</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>permissions</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>version</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>market</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr><tr><td>conflict</td><td>精确输出</td><td>完全相同</td><td>不适用</td></tr></tbody></table><aside>同一隔离页面内，每个固定样例执行两次；仅本地重复稳定性，不是提示词/口音/噪声鲁棒性，也不是独立模型样本。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>5 / 7</span></footer></div></article><article class="card" data-card="6"><div class="accent"></div><div class="inner"><header><p>6 / 7 · LATENCY / SYNTHETIC BUDGET · SYNTHETIC DEMO</p><h2>真实语音P50/P95仍为null</h2></header><main><p>没有测量厂商音频；缺测不是零，不绘制时延条形图。</p><table><thead><tr><th>缩放输入</th><th>USD</th><th>P50 ms</th><th>P95 ms</th></tr></thead><tbody><tr><td>minutes = 5000</td><td>1115.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 10000</td><td>1715.00</td><td>null</td><td>null</td></tr><tr><td>minutes = 20000</td><td>2915.00</td><td>null</td><td>null</td></tr></tbody></table><aside>假设语音/运行$0.12/min、查询$0.003/次、索引固定$200、更新$50、人工$0.50/min；不是Azure报价。</aside><aside>只改变表中首项输入，其余假设不变；是计算出的合成预算，不是厂商报价或吞吐测试。</aside></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>6 / 7</span></footer></div></article><article class="card" data-card="7"><div class="accent"></div><div class="inner"><header><p>7 / 7 · MY TAKE · SYNTHETIC DEMO</p><h2>用于架构学习，不是生产认证</h2></header><main><div class="fit"><section class="good"><h3>✅ 适用</h3><p>架构工作坊</p><p>业务状态边界核对</p><p>明确报价假设</p><p>可复现本地教学</p></section><section class="bad"><h3>⛔ 不适用</h3><p>模型排名</p><p>生产授权</p><p>真实语音效果宣称</p><p>缺测按零处理</p></section></div><div class="dark"><strong>SYNTHETIC DEMO · independently_reproduced=false</strong><p>只检查合成元数据，不执行身份认证或搜索ACL；生产必须在文档进入模型前落实查询权限，事后过滤不能撤回泄露。</p><p>真实时延、准确率与置信度仍为null；核对合同、服务范围与客户实测。</p><p>源码及许可声明保留于领域仓库。</p></div></main><footer><span>语音客服RAG：相关文档不等于业务适用政策</span><span>7 / 7</span></footer></div></article>
+<nav class="outside"><a href="policy.html">交互工作台</a> · <a href="policy-cards.html">English</a> · <a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/enterprise-voice-workflows/policy.report.json">封存报告JSON</a></nav>
+<details class="outside"><summary>精确合成证据与源码哈希</summary><p>report.json SHA256: b3bce6a1a6833ed116ed02429cff1147e8d762c1537cf565704f310ad2a560d4</p><pre>{
+  &quot;schema&quot;: &quot;enterprise-voice-synthetic-evidence-v1&quot;,
+  &quot;id&quot;: &quot;policy&quot;,
+  &quot;provenance&quot;: &quot;synthetic&quot;,
+  &quot;independently_reproduced&quot;: false,
+  &quot;scope&quot;: &quot;Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark&quot;,
+  &quot;title&quot;: {
+    &quot;zh&quot;: &quot;语音客服RAG：相关文档不等于业务适用政策&quot;,
+    &quot;en&quot;: &quot;Voice-support RAG: relevant documents are not applicable policy&quot;
+  },
+  &quot;summary&quot;: {
+    &quot;zh&quot;: &quot;权限先在查询时裁剪；适用版本/日期由权威业务系统判断，不一律强推最新政策。市场/产品/语种与冲突仍需核对。&quot;,
+    &quot;en&quot;: &quot;Trim permissions first. Authoritative business context selects version/as-of date, not always the newest policy; verify market/product/locale and conflicts.&quot;
+  },
+  &quot;costNote&quot;: {
+    &quot;zh&quot;: &quot;假设语音/运行$0.12/min、查询$0.003/次、索引固定$200、更新$50、人工$0.50/min；不是Azure报价。&quot;,
+    &quot;en&quot;: &quot;Assumed voice/runtime $0.12/min, query $0.003, index $200, refresh $50, human $0.50/min—not an Azure quote.&quot;
+  },
+  &quot;limitations&quot;: {
+    &quot;zh&quot;: &quot;只检查合成元数据，不执行身份认证或搜索ACL；生产必须在文档进入模型前落实查询权限，事后过滤不能撤回泄露。&quot;,
+    &quot;en&quot;: &quot;Synthetic metadata only, not authentication or search ACL. Production filters before model exposure; post-filtering cannot undo a leak.&quot;
+  },
+  &quot;notes&quot;: [
+    {
+      &quot;zh&quot;: &quot;检索相关性、引用、Last-Modified或hash都不是授权或政策真实性证明。&quot;,
+      &quot;en&quot;: &quot;Relevance, citations, Last-Modified and hashes are not authority or policy truth.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;输出仅为可草拟解释的事实引用，不批准退款/承诺或真实业务写入。&quot;,
+      &quot;en&quot;: &quot;Facts support a draft explanation, not refund authority or business writes.&quot;
+    },
+    {
+      &quot;zh&quot;: &quot;本班公开来源元数据在05:15冻结；真实检索/语音准确率和时延未测。&quot;,
+      &quot;en&quot;: &quot;Shift source metadata freezes at 05:15; actual retrieval/speech accuracy and latency are unmeasured.&quot;
+    }
+  ],
+  &quot;sourceInputSha256&quot;: {
+    &quot;experiments/enterprise-voice-workflows/policy.mjs&quot;: &quot;86f6acf2668a86dc204849ebde61d24e655a016e7a38d3e74a6e8f77c01e63f8&quot;,
+    &quot;experiments/enterprise-voice-workflows/policy-controller.mjs&quot;: &quot;f63c74bf09e88d26206e527591c111257eca8a84dcb5949d822c8066d6469b15&quot;,
+    &quot;experiments/enterprise-voice-workflows/policy-page.json&quot;: &quot;5c26096c92b0af4727722eeb34fc008170a0e2b042684d290b7d741af630cdde&quot;,
+    &quot;site/workflows/policy.html&quot;: &quot;64a13a2969df40b09d024a41af7a2caa8568244f24c7e14418868062dc628448&quot;,
+    &quot;site/workflows/policy-architecture.svg&quot;: &quot;e445e0b500849eb8c44f4b45173a550bb78e4b84e6f0236275a78cc60b12ec8d&quot;,
+    &quot;site/workflows/policy-architecture.zh-CN.svg&quot;: &quot;56adf5458f90cd6d87db3153e9f2bad11163afc2367f7680608671fb227a4985&quot;
+  },
+  &quot;defaultInputs&quot;: {
+    &quot;minutes&quot;: 10000,
+    &quot;queries&quot;: 5000,
+    &quot;reviewMinutes&quot;: 500
+  },
+  &quot;defaultBudgetUsd&quot;: 1715,
+  &quot;scale&quot;: [
+    {
+      &quot;multiplier&quot;: 0.5,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 5000,
+      &quot;budgetUsd&quot;: 1115
+    },
+    {
+      &quot;multiplier&quot;: 1,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 10000,
+      &quot;budgetUsd&quot;: 1715
+    },
+    {
+      &quot;multiplier&quot;: 2,
+      &quot;changedInput&quot;: &quot;minutes&quot;,
+      &quot;changedValue&quot;: 20000,
+      &quot;budgetUsd&quot;: 2915
+    }
+  ],
+  &quot;cases&quot;: [
+    {
+      &quot;id&quot;: &quot;ready&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;权限与政策均为当前版本&quot;,
+        &quot;en&quot;: &quot;Current permissions and policy&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;product&quot;: &quot;demo-product&quot;,
+          &quot;market&quot;: &quot;demo-market&quot;,
+          &quot;applicableVersion&quot;: &quot;v2&quot;,
+          &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;queryPermissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;policyAsOfMs&quot;: 1500,
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;queryPermissionFilteringVerified&quot;: true,
+          &quot;authorizedDocIds&quot;: [
+            &quot;demo-policy&quot;
+          ],
+          &quot;allowedSourceLocales&quot;: [
+            &quot;en&quot;
+          ],
+          &quot;requiredFacts&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;documents&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;demo-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;30&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            }
+          ]
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;draft_grounded_explanation_not_business_approval&quot;,
+          &quot;facts&quot;: [
+            {
+              &quot;key&quot;: &quot;return_days&quot;,
+              &quot;value&quot;: &quot;30&quot;,
+              &quot;citations&quot;: [
+                &quot;demo-policy&quot;
+              ]
+            }
+          ],
+          &quot;citations&quot;: [
+            &quot;demo-policy&quot;
+          ],
+          &quot;rejected&quot;: []
+        },
+        &quot;realSearchOrModelCalls&quot;: 0,
+        &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;permissions&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;权限变更，旧查询结果失效&quot;,
+        &quot;en&quot;: &quot;Permissions changed after retrieval&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;product&quot;: &quot;demo-product&quot;,
+          &quot;market&quot;: &quot;demo-market&quot;,
+          &quot;applicableVersion&quot;: &quot;v2&quot;,
+          &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;queryPermissionEpoch&quot;: &quot;old&quot;,
+          &quot;policyAsOfMs&quot;: 1500,
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;queryPermissionFilteringVerified&quot;: true,
+          &quot;authorizedDocIds&quot;: [
+            &quot;demo-policy&quot;
+          ],
+          &quot;allowedSourceLocales&quot;: [
+            &quot;en&quot;
+          ],
+          &quot;requiredFacts&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;documents&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;demo-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;30&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            }
+          ]
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;requery_with_current_permissions_before_model&quot;,
+          &quot;facts&quot;: [],
+          &quot;citations&quot;: []
+        },
+        &quot;realSearchOrModelCalls&quot;: 0,
+        &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;version&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;业务适用版本变化，旧结果失效&quot;,
+        &quot;en&quot;: &quot;Applicable version changed; stale result&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;product&quot;: &quot;demo-product&quot;,
+          &quot;market&quot;: &quot;demo-market&quot;,
+          &quot;applicableVersion&quot;: &quot;v3&quot;,
+          &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;queryPermissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;policyAsOfMs&quot;: 1500,
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;queryPermissionFilteringVerified&quot;: true,
+          &quot;authorizedDocIds&quot;: [
+            &quot;demo-policy&quot;
+          ],
+          &quot;allowedSourceLocales&quot;: [
+            &quot;en&quot;
+          ],
+          &quot;requiredFacts&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;documents&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;demo-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;30&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            }
+          ]
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;insufficient_current_evidence&quot;,
+          &quot;missing&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;facts&quot;: [],
+          &quot;citations&quot;: [],
+          &quot;rejected&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;reason&quot;: &quot;policy_version_mismatch&quot;
+            }
+          ]
+        },
+        &quot;realSearchOrModelCalls&quot;: 0,
+        &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;market&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;相关内容来自另一市场&quot;,
+        &quot;en&quot;: &quot;Relevant content from another market&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;product&quot;: &quot;demo-product&quot;,
+          &quot;market&quot;: &quot;demo-market&quot;,
+          &quot;applicableVersion&quot;: &quot;v2&quot;,
+          &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;queryPermissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;policyAsOfMs&quot;: 1500,
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;queryPermissionFilteringVerified&quot;: true,
+          &quot;authorizedDocIds&quot;: [
+            &quot;demo-policy&quot;
+          ],
+          &quot;allowedSourceLocales&quot;: [
+            &quot;en&quot;
+          ],
+          &quot;requiredFacts&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;documents&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;other-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;30&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            }
+          ]
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;insufficient_current_evidence&quot;,
+          &quot;missing&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;facts&quot;: [],
+          &quot;citations&quot;: [],
+          &quot;rejected&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;reason&quot;: &quot;business_scope_mismatch&quot;
+            }
+          ]
+        },
+        &quot;realSearchOrModelCalls&quot;: 0,
+        &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;conflict&quot;,
+      &quot;label&quot;: {
+        &quot;zh&quot;: &quot;两份当前获批事实相互冲突&quot;,
+        &quot;en&quot;: &quot;Conflicting approved current facts&quot;
+      },
+      &quot;output&quot;: {
+        &quot;input&quot;: {
+          &quot;tenant&quot;: &quot;demo-tenant&quot;,
+          &quot;product&quot;: &quot;demo-product&quot;,
+          &quot;market&quot;: &quot;demo-market&quot;,
+          &quot;applicableVersion&quot;: &quot;v2&quot;,
+          &quot;permissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;queryPermissionEpoch&quot;: &quot;grant-v2&quot;,
+          &quot;policyAsOfMs&quot;: 1500,
+          &quot;currentTurn&quot;: 2,
+          &quot;resultTurn&quot;: 2,
+          &quot;queryPermissionFilteringVerified&quot;: true,
+          &quot;authorizedDocIds&quot;: [
+            &quot;demo-policy&quot;,
+            &quot;demo-conflict&quot;
+          ],
+          &quot;allowedSourceLocales&quot;: [
+            &quot;en&quot;
+          ],
+          &quot;requiredFacts&quot;: [
+            &quot;return_days&quot;
+          ],
+          &quot;documents&quot;: [
+            {
+              &quot;id&quot;: &quot;demo-policy&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;demo-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;30&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            },
+            {
+              &quot;id&quot;: &quot;demo-conflict&quot;,
+              &quot;tenant&quot;: &quot;demo-tenant&quot;,
+              &quot;product&quot;: &quot;demo-product&quot;,
+              &quot;market&quot;: &quot;demo-market&quot;,
+              &quot;locale&quot;: &quot;en&quot;,
+              &quot;version&quot;: &quot;v2&quot;,
+              &quot;factKey&quot;: &quot;return_days&quot;,
+              &quot;normalizedValue&quot;: &quot;14&quot;,
+              &quot;effectiveFromMs&quot;: 1000,
+              &quot;effectiveToMs&quot;: 2000,
+              &quot;approved&quot;: true
+            }
+          ]
+        },
+        &quot;decision&quot;: {
+          &quot;status&quot;: &quot;conflicting_current_evidence_requires_review&quot;,
+          &quot;conflict&quot;: &quot;return_days&quot;,
+          &quot;facts&quot;: [],
+          &quot;citations&quot;: [],
+          &quot;rejected&quot;: []
+        },
+        &quot;realSearchOrModelCalls&quot;: 0,
+        &quot;warning&quot;: &quot;Metadata model is not authentication, query security trimming or a production RAG implementation.&quot;
+      },
+      &quot;exactLocalRepeat&quot;: true
+    }
+  ],
+  &quot;localRunsPerCase&quot;: 2,
+  &quot;localExecutionCount&quot;: 10,
+  &quot;modelMeasurements&quot;: {
+    &quot;providerCalls&quot;: 0,
+    &quot;realAudioP50Ms&quot;: null,
+    &quot;realAudioP95Ms&quot;: null,
+    &quot;modelAccuracy&quot;: null,
+    &quot;modelConfidence&quot;: null
+  },
+  &quot;runtime&quot;: {
+    &quot;node&quot;: &quot;v26.13.0&quot;,
+    &quot;platform&quot;: &quot;win32&quot;,
+    &quot;browser&quot;: &quot;153.0.8010.12&quot;
+  },
+  &quot;collectedAt&quot;: &quot;2026-12-21T20:15:42.663Z&quot;,
+  &quot;gitBaseRevision&quot;: &quot;c0247bf1f21a2622a33082ef3cf2b981285affb4&quot;
+}
+</pre></details></div></body></html>

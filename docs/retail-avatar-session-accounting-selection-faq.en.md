@@ -89,6 +89,8 @@ Fifty connected kiosks at 40% interaction average twenty active conversations, b
 
 [Cumulative model](../experiments/enterprise-voice-workflows/lifecycle.mjs) and [workbench](../site/workflows/lifecycle.html) test duplicates/order, decreasing counters, unknown/end/final. Adapt actual provider usage/finance contracts; fields are not universally shared.
 
+[English 7-card synthetic evidence](../site/workflows/lifecycle-cards.html) · [中文](../site/workflows/lifecycle-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Separate camera input from avatar output.

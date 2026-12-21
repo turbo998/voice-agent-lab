@@ -93,6 +93,8 @@ Twenty arrivals/minute × five minutes gives one hundred mean practice sessions.
 
 Source observations retain only public URL/time/status/bytes/hash/Last-Modified, no page copies or customer content. Dynamic HTML changes require semantic review; failed observations remain unconfirmed, not inferred service retirement.
 
+[English 7-card synthetic evidence](../site/workflows/coaching-cards.html) · [中文](../site/workflows/coaching-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Approve adult-training purpose, consent, retention/deletion/processors/review.

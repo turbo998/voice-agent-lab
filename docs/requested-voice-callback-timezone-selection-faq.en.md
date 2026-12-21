@@ -91,6 +91,8 @@ These are not country/provider quotes. Reserve is not consumed spend: report con
 
 [Read-only planner](../experiments/enterprise-voice-workflows/callback.mjs) and [workbench](../site/workflows/callback.html) cover revocation/resolution/version/quiet hours/unknown/DST. No phone API or real DNC screening; trial outbound remains disabled.
 
+[English 7-card synthetic evidence](../site/workflows/callback-cards.html) · [中文](../site/workflows/callback-cards.zh-CN.html): fixed workflow cases and budgets, not measured model performance.
+
 ## 🛠️ ⑥ Launch checklist
 
 - [ ] Define service purpose/request/window/zone/revocation.

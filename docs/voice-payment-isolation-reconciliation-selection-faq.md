@@ -93,6 +93,8 @@ Twilio Pay Connector指南要求启用PCI Mode，并警告其账户级日志脱�
 
 [本地模型](../experiments/enterprise-voice-workflows/payment.mjs) · [交互工作台](../site/workflows/payment.html)。不实际支付、不验回调、不测试媒体隔离，也不出具PCI认证；属于架构研究，不是模型benchmark。
 
+[中文7-Card合成证据](../site/workflows/payment-cards.zh-CN.html) · [English](../site/workflows/payment-cards.html)：固定业务样例与预算，不是模型实测。
+
 ## 🛠️ ⑥ 售前与上线验收Checklist
 
 - [ ] 采集前确认tenant、账单版本、金额和币种。

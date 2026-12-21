@@ -1,0 +1,40 @@
+{
+  "title":"Voice acceptance: measure audible answers and business outcomes separately",
+  "description":"Azure reference separates same-clock client playback evidence, provider-component metrics and authoritative business/cost ledgers. Missing measurements remain null.",
+  "subtitle":"A fast progress phrase, first provider byte and resolved customer case are not interchangeable metrics",
+  "nodes":[
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Customer-side evidence","Speech end to meaningful audio","One comparable clock domain"]},
+    {"x":535,"y":170,"width":370,"height":150,"icon":"00797-icon-service-Speech-Services.svg","lines":["Azure Speech / Voice Live","Provider component metrics","Not client audible latency"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","plane":"business","lines":["API Management + app","Correlated business requests","Independent outcome proof"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","plane":"business","lines":["Cosmos DB: app evidence","Resolved / unknown cases","Separate cost denominators"]},
+    {"x":535,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Path/configuration cohorts","Missing metrics stay null"]},
+    {"x":40,"y":455,"width":370,"height":160,"lines":["Procurement acceptance","Latency plus evidence coverage","No invented model ranking"]}
+  ],
+  "edges":[
+    {"path":"M410 240 H530","x":430,"y":220,"label":"correlate"},
+    {"path":"M905 240 H1025","x":922,"y":220,"label":"business"},
+    {"path":"M1215 320 V450","x":1234,"y":395,"label":"outcome"},
+    {"path":"M1030 535 H910","x":925,"y":514,"label":"evidence"},
+    {"path":"M535 535 H415","x":430,"y":514,"label":"acceptance"}
+  ],
+  "zh":{
+    "title":"语音采购验收：可听业务答复与案件结果分开测",
+    "description":"Azure参考将客户端同一时钟的播放证据、厂商组件指标和权威业务/费用台账分开，缺测保持null。",
+    "subtitle":"安抚首句、厂商首字节与客户案件解决，不是同一个指标",
+    "nodeLines":[
+      ["客户侧证据","用户说完到有意义音频播放","使用可比较的同一时钟"],
+      ["Azure Speech / Voice Live","厂商组件指标","不是客户端可听延迟"],
+      ["API Management + 应用","关联业务请求","独立业务结果证据"],
+      ["Cosmos DB：应用证据","已解决与未知案件","费用分母分别核算"],
+      ["Application Insights","按路径/配置分组","缺测指标保持null"],
+      ["采购验收","延迟与证据覆盖率并列","不虚构模型排名"]
+    ],
+    "edgeLabels":["关联","业务","结果","证据","验收"],
+    "notes":["完成样本P95是条件统计；缺证据、超时与打断不能变成零延迟成功。","原生、级联和托管路径使用同一业务/播放验收定义，而非强行比较不同首字节指标。","全部本地时间戳为合成输入；不证明真实语音时延、SLA、效果或生产就绪。"]
+  },
+  "notes":[
+    "Completed-only P95 is conditional; missing evidence, timeout and interruption are not zero latency.",
+    "Compare native, cascaded and managed paths with one business/playback definition, not mismatched TTFB.",
+    "All local timestamps are synthetic inputs, not real speech latency, SLA, quality or readiness."
+  ]
+}

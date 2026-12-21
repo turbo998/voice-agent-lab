@@ -32,6 +32,8 @@
 
 [现场服务语音订件](./field-service-voice-parts-readback-selection-faq.md) · [English](./field-service-voice-parts-readback-selection-faq.en.md) · [工作台](../site/workflows/parts.html) · [架构](../site/workflows/parts-architecture.zh-CN.svg)。
 
+[企业语音采购验收](./enterprise-voice-procurement-evidence-selection-faq.md) · [English](./enterprise-voice-procurement-evidence-selection-faq.en.md) · [工作台](../site/workflows/evidence.html) · [架构](../site/workflows/evidence-architecture.zh-CN.svg)。
+
 新增专题独立列出，不改写下方 820 篇历史合集的导航与分类。
 
 | 专题 | 中文 | English | 证据与图解 |

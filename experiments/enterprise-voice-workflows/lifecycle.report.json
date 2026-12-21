@@ -1,0 +1,194 @@
+{
+  "schema": "enterprise-voice-synthetic-evidence-v1",
+  "id": "lifecycle",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "scope": "Local deterministic workflow execution and hypothetical cost arithmetic, not a model benchmark",
+  "title": {
+    "zh": "门店数字人：静音、待机、关视频与结束不同",
+    "en": "Retail avatar: mute, standby, video-off and ended differ"
+  },
+  "summary": {
+    "zh": "用供应商真实生命周期与累计用量对账，不按UI隐藏或本地计时器猜停费。视频输入与Avatar输出也不是同一个计费项。",
+    "en": "Reconcile provider lifecycle and cumulative usage, not hidden UI/local timers. Input video and avatar output are different meters."
+  },
+  "costNote": {
+    "zh": "假设active $0.10/min、standby $0.02、Avatar $0.12；后端$150、运行$200、人工$500、固定$300。不是任一供应商报价或默认支持的组合。",
+    "en": "Assumed active $0.10/min, standby $0.02, avatar $0.12; backend $150, operations $200, people $500, fixed $300. Not a vendor quote or an implicitly supported combination."
+  },
+  "limitations": {
+    "zh": "合成累计秒数和费率；不接真实语音或视频。releaseReservation仅表达示例结算条件，实际要按提供商终止/计费契约适配。",
+    "en": "Synthetic cumulative seconds/rates, no real media. releaseReservation illustrates settlement conditions; adapt actual provider termination/billing semantics."
+  },
+  "notes": [
+    {
+      "zh": "本地静音、页面隐藏和摄像头关闭不能作为供应商停费证明。",
+      "en": "Mute, hidden pages and stopped cameras do not prove provider billing stopped."
+    },
+    {
+      "zh": "累计用量按新快照替换，不把重复回调再次相加。",
+      "en": "Replace cumulative totals; do not sum duplicated callbacks again."
+    },
+    {
+      "zh": "真实首帧、延迟、自然度与实际账单均未测。",
+      "en": "Actual first-frame, latency, naturalness and invoices are unmeasured."
+    }
+  ],
+  "sourceInputSha256": {
+    "experiments/enterprise-voice-workflows/lifecycle.mjs": "7de3576e0c438576b978f4cf5afdbf5973a84f2d7ab2f8fe0e8f7a03b0ac56e4",
+    "experiments/enterprise-voice-workflows/lifecycle-controller.mjs": "686aef037acfb8200a6f7ab8b79d72a7fa691886c8d655bc842d0461d014adac",
+    "experiments/enterprise-voice-workflows/lifecycle-page.json": "6140c7a47b2d820836dbb8e7586a211667cce23a88f5ab713432f97eaeb83bbb",
+    "site/workflows/lifecycle.html": "f3a34895d39f70df9d9545409de0305c38d72a7f2ead108a6a5457c49341f826",
+    "site/workflows/lifecycle-architecture.svg": "9b6b657f8b5653777e8e9c25a309193703ef6bcf9df2681018dee0ef71bbfe9b",
+    "site/workflows/lifecycle-architecture.zh-CN.svg": "3233e74795dac49d903fe4c0e9754877a5ec08bd140f87930f0336d7a7e4b4db"
+  },
+  "defaultInputs": {
+    "activeMinutes": 7000,
+    "standbyMinutes": 3000,
+    "avatarMinutes": 4000
+  },
+  "defaultBudgetUsd": 2390,
+  "scale": [
+    {
+      "multiplier": 0.5,
+      "changedInput": "activeMinutes",
+      "changedValue": 3500,
+      "budgetUsd": 2040
+    },
+    {
+      "multiplier": 1,
+      "changedInput": "activeMinutes",
+      "changedValue": 7000,
+      "budgetUsd": 2390
+    },
+    {
+      "multiplier": 2,
+      "changedInput": "activeMinutes",
+      "changedValue": 14000,
+      "budgetUsd": 3090
+    }
+  ],
+  "cases": [
+    {
+      "id": "active",
+      "label": {
+        "zh": "静音/隐藏界面但仍active",
+        "en": "Muted/hidden UI, still active"
+      },
+      "output": {
+        "first": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        },
+        "note": "Muted microphone/hidden avatar is not inferred as standby."
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "duplicate",
+      "label": {
+        "zh": "重复累计用量事件",
+        "en": "Duplicate cumulative usage"
+      },
+      "output": {
+        "first": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        },
+        "second": {
+          "status": "duplicate_ignored",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "unknown",
+      "label": {
+        "zh": "关闭结果未知",
+        "en": "Unconfirmed close"
+      },
+      "output": {
+        "first": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        },
+        "second": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "ended-pending",
+      "label": {
+        "zh": "结束已知、最终用量待到",
+        "en": "Ended, final usage pending"
+      },
+      "output": {
+        "first": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        },
+        "second": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        }
+      },
+      "exactLocalRepeat": true
+    },
+    {
+      "id": "final",
+      "label": {
+        "zh": "结束与最终用量均确认",
+        "en": "Confirmed end and final usage"
+      },
+      "output": {
+        "first": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": false,
+          "releaseReservation": false
+        },
+        "second": {
+          "status": "accepted",
+          "accruedCost": 0.18000000000000002,
+          "usageComplete": true,
+          "releaseReservation": true
+        }
+      },
+      "exactLocalRepeat": true
+    }
+  ],
+  "localRunsPerCase": 2,
+  "localExecutionCount": 10,
+  "modelMeasurements": {
+    "providerCalls": 0,
+    "realAudioP50Ms": null,
+    "realAudioP95Ms": null,
+    "modelAccuracy": null,
+    "modelConfidence": null
+  },
+  "runtime": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "browser": "153.0.8010.12"
+  },
+  "collectedAt": "2026-12-21T20:15:40.043Z",
+  "gitBaseRevision": "c0247bf1f21a2622a33082ef3cf2b981285affb4"
+}
