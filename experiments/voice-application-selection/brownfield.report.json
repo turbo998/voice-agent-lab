@@ -1,0 +1,299 @@
+{
+  "topic": "contact-center-brownfield-augmentation",
+  "title": "先增补既有联络中心，再讨论替换",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "cases": 2500,
+    "initialAiMinutesPerCase": 4,
+    "handoffShare": 0.35,
+    "consultationMinutes": 0.75,
+    "humanMinutesPerHandoff": 6,
+    "aiStreamsDuringConsultation": 2,
+    "phoneLegsDuringConsultation": 2,
+    "phoneLegsAfterHandoff": 2,
+    "phoneLegRate": 0.015,
+    "humanMinuteRate": 0.5,
+    "arrivalsPerHour": 120,
+    "planningUtilization": 0.7,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiSessionMinuteRate": 0.1,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0
+      },
+      {
+        "id": "managed-overlay",
+        "aiSessionMinuteRate": 0.16,
+        "operations": 500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0
+      },
+      {
+        "id": "replacement-transition",
+        "aiSessionMinuteRate": 0.14,
+        "operations": 800,
+        "migrationAllocation": 1800,
+        "licenseOverlap": 400
+      }
+    ]
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "firstMeaningfulAudioMs": null,
+    "initialAiMinutes": 10000,
+    "handoffs": 875,
+    "consultationWallMinutes": 656.25,
+    "aiSessionMinutes": 11312.5,
+    "humanTalkMinutes": 5250,
+    "humanMinutes": 5906.25,
+    "phoneLegMinutes": 21812.5,
+    "phoneCost": 327.1875,
+    "humanCost": 2953.125,
+    "meanAiSessions": 9.05,
+    "meanBusyHumans": 4.725,
+    "planningAiSlots": 13,
+    "planningHumanSlots": 7,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiCost": 1131.25,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0,
+        "total": 5911.5625,
+        "perInitialAiMinute": 0.59115625
+      },
+      {
+        "id": "managed-overlay",
+        "aiCost": 1810,
+        "operations": 500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0,
+        "total": 5590.3125,
+        "perInitialAiMinute": 0.55903125
+      },
+      {
+        "id": "replacement-transition",
+        "aiCost": 1583.7500000000002,
+        "operations": 800,
+        "migrationAllocation": 1800,
+        "licenseOverlap": 400,
+        "total": 7864.0625,
+        "perInitialAiMinute": 0.78640625
+      }
+    ]
+  },
+  "sources_verified": "2026-12-22",
+  "sources": [
+    "https://docs.livekit.io/telephony/features/transfers/warm/",
+    "https://docs.pipecat.ai/pipecat/telephony/overview",
+    "https://docs.retellai.com/build/single-multi-prompt/transfer-call",
+    "https://docs.vapi.ai/calls/assistant-based-warm-transfer",
+    "https://learn.microsoft.com/en-us/azure/communication-services/concepts/call-automation/call-automation"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT CENTER",
+      "headline": "3条路线，都不能省掉人工队列",
+      "subtitle": "相同合成负载，不是供应商benchmark。",
+      "columns": [
+        {
+          "title": "选型门控",
+          "lines": [
+            "保留既有队列？",
+            "人工确认接听？",
+            "业务上下文已收到？"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"cases\": 2500,\n  \"ai_min_per_case\": 4,\n  \"handoff_share\": 0.35\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "Latency / tokens: null",
+            "AI session min: 11312.5",
+            "Human min: 5906.25"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地算术，无推理硬件或API key；不主张任何供应商单价。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BROWNFIELD",
+      "headline": "875次转人工增加1,312.5个AI会话分钟",
+      "subtitle": "假设0.75分钟咨询期间计费2个AI会话。",
+      "quote": "试点能否保留现有号码、队列和坐席桌面？",
+      "decisions": [
+        {
+          "field": "Queue ownership",
+          "answer": "首批保留既有队列",
+          "evidence": "application design choice",
+          "action": "Confirm"
+        },
+        {
+          "field": "Handoff",
+          "answer": "人工接受与上下文回执分别验收",
+          "evidence": "two independent acceptance events",
+          "action": "Confirm"
+        },
+        {
+          "field": "Exception",
+          "answer": "无人接受时回到AI或提供已许可回拨",
+          "evidence": "fallback must be configured",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "置信度未测。产品、接入通道、模型的精确组合须单独验证。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "此组预算中托管路线低USD 321.25",
+      "subtitle": "假设业务结果相同；不代表厂商质量或真实节省。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "self-operated-overlay",
+          "same workload + all declared costs",
+          "USD 5911.56",
+          "Obtain actual quote"
+        ],
+        [
+          "managed-overlay",
+          "same workload + all declared costs",
+          "USD 5590.31",
+          "Obtain actual quote"
+        ],
+        [
+          "replacement-transition",
+          "same workload + all declared costs",
+          "USD 7864.06",
+          "Obtain actual quote"
+        ]
+      ],
+      "notes": [
+        "没有可用概率阈值；采购决策均需确认。",
+        "✕ 漏掉转接重叠或人工费用是预算错误，不是实测模型失误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "AI分钟与电话腿分钟分母不同",
+      "subtitle": "计算器独立计量这两种单位。",
+      "input": "{\n  \"initial_ai_min\": 10000,\n  \"consultation_wall_min\": 656.25,\n  \"ai_streams_during_consultation\": 2,\n  \"human_work_min\": 5906.25\n}",
+      "transition": "deterministic accounting",
+      "verifier": "AI = 10000 + 656.25 * 2 = 11312.5\nPhone = 10000 + 656.25 * 2 + 5250 * 2\nPhone leg-min = 21812.5\nTCO = AI + phone + human + operations\n    + migration allocation + license overlap\n<answer> unknown quotes are not zero",
+      "notes": [
+        "暂停会话免计费必须改输入，不能从营销页面推断。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "少计1路hold会话，自建预算仅减少USD 65.63",
+      "subtitle": "账务敏感性，不是模型鲁棒性。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Billed consultation sessions",
+          "2",
+          "1",
+          "not a score"
+        ],
+        [
+          "Self-operated AI cost",
+          "USD 1131.25",
+          "USD 1065.63",
+          "-USD 65.63"
+        ],
+        [
+          "Model / speech robustness",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "噪声、口音、打断与人工拒接仍需相同音频样本验收。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "3档负载的语音时延均未实测",
+      "subtitle": "平均负载容量算术不是P95或队列SLA。",
+      "unmeasured": true,
+      "headers": [
+        "ARRIVALS / HOUR",
+        "PLANNING AI SLOTS",
+        "VOICE LATENCY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          60,
+          7,
+          "not measured",
+          "Load test required"
+        ],
+        [
+          120,
+          13,
+          "not measured",
+          "Load test required"
+        ],
+        [
+          240,
+          26,
+          "not measured",
+          "Load test required"
+        ]
+      ],
+      "notes": [
+        "70%预算利用率为合成假设。不编造时延柱、重复数或推理硬件。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "先保留坐席桌面，验收完整转接",
+      "subtitle": "整个平台替换应独立立项测算。",
+      "good": [
+        "先选一个队列和客群",
+        "接入与模型组合已证明",
+        "上下文回执与人工接受",
+        "完整分项报价"
+      ],
+      "bad": [
+        "媒体转接当业务完成",
+        "AI分钟当全部计费分钟",
+        "不审资格就新建通用ACS电话方案",
+        "合成预算当厂商排名"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider calls\nAudio SLA / production approval: pending\nSource: brownfield.mjs and bilingual FAQ\nLocal arithmetic tests only\nLicense: repository LICENSE",
+      "notes": [
+        "来源核验日期不是产品发布日期。"
+      ]
+    }
+  ]
+}

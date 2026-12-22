@@ -1,0 +1,299 @@
+{
+  "topic": "contact-center-brownfield-augmentation",
+  "title": "Augment the contact center before replacing it",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "cases": 2500,
+    "initialAiMinutesPerCase": 4,
+    "handoffShare": 0.35,
+    "consultationMinutes": 0.75,
+    "humanMinutesPerHandoff": 6,
+    "aiStreamsDuringConsultation": 2,
+    "phoneLegsDuringConsultation": 2,
+    "phoneLegsAfterHandoff": 2,
+    "phoneLegRate": 0.015,
+    "humanMinuteRate": 0.5,
+    "arrivalsPerHour": 120,
+    "planningUtilization": 0.7,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiSessionMinuteRate": 0.1,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0
+      },
+      {
+        "id": "managed-overlay",
+        "aiSessionMinuteRate": 0.16,
+        "operations": 500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0
+      },
+      {
+        "id": "replacement-transition",
+        "aiSessionMinuteRate": 0.14,
+        "operations": 800,
+        "migrationAllocation": 1800,
+        "licenseOverlap": 400
+      }
+    ]
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "firstMeaningfulAudioMs": null,
+    "initialAiMinutes": 10000,
+    "handoffs": 875,
+    "consultationWallMinutes": 656.25,
+    "aiSessionMinutes": 11312.5,
+    "humanTalkMinutes": 5250,
+    "humanMinutes": 5906.25,
+    "phoneLegMinutes": 21812.5,
+    "phoneCost": 327.1875,
+    "humanCost": 2953.125,
+    "meanAiSessions": 9.05,
+    "meanBusyHumans": 4.725,
+    "planningAiSlots": 13,
+    "planningHumanSlots": 7,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiCost": 1131.25,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0,
+        "total": 5911.5625,
+        "perInitialAiMinute": 0.59115625
+      },
+      {
+        "id": "managed-overlay",
+        "aiCost": 1810,
+        "operations": 500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0,
+        "total": 5590.3125,
+        "perInitialAiMinute": 0.55903125
+      },
+      {
+        "id": "replacement-transition",
+        "aiCost": 1583.7500000000002,
+        "operations": 800,
+        "migrationAllocation": 1800,
+        "licenseOverlap": 400,
+        "total": 7864.0625,
+        "perInitialAiMinute": 0.78640625
+      }
+    ]
+  },
+  "sources_verified": "2026-12-22",
+  "sources": [
+    "https://docs.livekit.io/telephony/features/transfers/warm/",
+    "https://docs.pipecat.ai/pipecat/telephony/overview",
+    "https://docs.retellai.com/build/single-multi-prompt/transfer-call",
+    "https://docs.vapi.ai/calls/assistant-based-warm-transfer",
+    "https://learn.microsoft.com/en-us/azure/communication-services/concepts/call-automation/call-automation"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT CENTER",
+      "headline": "3 routes; the human queue remains a dependency",
+      "subtitle": "A common synthetic workload, not a vendor benchmark.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Keep existing queues?",
+            "Operator accepts?",
+            "Business context received?"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"cases\": 2500,\n  \"ai_min_per_case\": 4,\n  \"handoff_share\": 0.35\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "Latency / tokens: null",
+            "AI session min: 11312.5",
+            "Human min: 5906.25"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local arithmetic; no inference hardware or API key. No vendor unit prices are asserted."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BROWNFIELD",
+      "headline": "875 handoffs add 1,312.5 AI session-minutes",
+      "subtitle": "Assumes two billed AI sessions during a 0.75-minute consultation.",
+      "quote": "Can the pilot keep our numbers, queues and agent desktop?",
+      "decisions": [
+        {
+          "field": "Queue ownership",
+          "answer": "Keep the incumbent queue in the first cohort",
+          "evidence": "application design choice",
+          "action": "Confirm"
+        },
+        {
+          "field": "Handoff",
+          "answer": "Require operator acceptance and business context receipt",
+          "evidence": "two independent acceptance events",
+          "action": "Confirm"
+        },
+        {
+          "field": "Exception",
+          "answer": "Return or offer a permitted callback when no operator accepts",
+          "evidence": "fallback must be configured",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured. Product/transport/model compatibility must be verified for the exact path."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "The managed planning path is USD 321.25 lower here",
+      "subtitle": "Same outcomes assumed; no vendor quality or savings claim.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "self-operated-overlay",
+          "same workload + all declared costs",
+          "USD 5911.56",
+          "Obtain actual quote"
+        ],
+        [
+          "managed-overlay",
+          "same workload + all declared costs",
+          "USD 5590.31",
+          "Obtain actual quote"
+        ],
+        [
+          "replacement-transition",
+          "same workload + all declared costs",
+          "USD 7864.06",
+          "Obtain actual quote"
+        ]
+      ],
+      "notes": [
+        "No probability threshold is justified; all procurement choices require confirmation.",
+        "✕ Omitting overlap or human cost is a budgeting error, not a measured model miss."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "AI minutes and phone-leg minutes use different denominators",
+      "subtitle": "The calculator keeps these units separate.",
+      "input": "{\n  \"initial_ai_min\": 10000,\n  \"consultation_wall_min\": 656.25,\n  \"ai_streams_during_consultation\": 2,\n  \"human_work_min\": 5906.25\n}",
+      "transition": "deterministic accounting",
+      "verifier": "AI = 10000 + 656.25 * 2 = 11312.5\nPhone = 10000 + 656.25 * 2 + 5250 * 2\nPhone leg-min = 21812.5\nTCO = AI + phone + human + operations\n    + migration allocation + license overlap\n<answer> unknown quotes are not zero",
+      "notes": [
+        "A held-session exemption changes the input; never assume one from a marketing page."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Removing one billed hold stream saves only USD 65.63 in the self-operated path",
+      "subtitle": "Accounting sensitivity; not model robustness.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Billed consultation sessions",
+          "2",
+          "1",
+          "not a score"
+        ],
+        [
+          "Self-operated AI cost",
+          "USD 1131.25",
+          "USD 1065.63",
+          "-USD 65.63"
+        ],
+        [
+          "Model / speech robustness",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Noise, accents, barge-in and operator refusal still need the same audio test cohort."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "None of the 3 load tiers has measured voice latency",
+      "subtitle": "Mean-load capacity arithmetic is not a P95 or queue SLA.",
+      "unmeasured": true,
+      "headers": [
+        "ARRIVALS / HOUR",
+        "PLANNING AI SLOTS",
+        "VOICE LATENCY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          60,
+          7,
+          "not measured",
+          "Load test required"
+        ],
+        [
+          120,
+          13,
+          "not measured",
+          "Load test required"
+        ],
+        [
+          240,
+          26,
+          "not measured",
+          "Load test required"
+        ]
+      ],
+      "notes": [
+        "70% planning utilization is synthetic. No timing bars, repeat count or inference hardware is invented."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Preserve the desktop; test the complete handoff",
+      "subtitle": "Replacement is a separate migration business case.",
+      "good": [
+        "One queue and one service cohort first",
+        "Transport/model compatibility proved",
+        "Context receipt and operator acceptance",
+        "Itemized full quote"
+      ],
+      "bad": [
+        "Media transfer as case completion",
+        "AI minutes as all billed minutes",
+        "New generic ACS telephony without eligibility review",
+        "Synthetic budgets as vendor rankings"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider calls\nAudio SLA / production approval: pending\nSource: brownfield.mjs and bilingual FAQ\nLocal arithmetic tests only\nLicense: repository LICENSE",
+      "notes": [
+        "Source verification date is not a product launch date."
+      ]
+    }
+  ]
+}

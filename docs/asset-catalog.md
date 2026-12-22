@@ -42,6 +42,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 既有联络中心增补与替换 | [FAQ](contact-center-brownfield-augmentation-selection-faq.md) | [FAQ](contact-center-brownfield-augmentation-selection-faq.en.md) | [预算](../experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](../site/brownfield-selection-cards.zh-CN.html) · [EN](../site/brownfield-selection-cards.html) |
 | 联络中心上下文交接回执 | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [合成证据](../experiments/voice-handoff-receipt/report.json) · [中文 7-Card](../site/handoff-receipt-cards.zh-CN.html) · [EN](../site/handoff-receipt-cards.html) |
 | 跨国会议同传修订与纪要 | [FAQ](meeting-interpretation-revision-selection-faq.md) | [FAQ](meeting-interpretation-revision-selection-faq.en.md) | [预算](../experiments/voice-application-selection/interpretation.report.json) · [中文 7-Card](../site/interpretation-selection-cards.zh-CN.html) · [EN](../site/interpretation-selection-cards.html) |
 | 展厅数字人报价一致性 | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.md) | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [预算](../experiments/voice-application-selection/avatar.report.json) · [中文 7-Card](../site/avatar-selection-cards.zh-CN.html) · [EN](../site/avatar-selection-cards.html) |

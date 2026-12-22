@@ -42,6 +42,7 @@ New topics are listed separately from the preserved 820-guide historical collect
 
 | Topic | 中文 | English | Evidence and visuals |
 | --- | --- | --- | --- |
+| Contact-center augmentation versus replacement | [FAQ](contact-center-brownfield-augmentation-selection-faq.md) | [FAQ](contact-center-brownfield-augmentation-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/brownfield.report.json) · [EN 7-card](../site/brownfield-selection-cards.html) · [中文](../site/brownfield-selection-cards.zh-CN.html) |
 | Contact-center context receipts | [FAQ](contact-center-context-receipt-selection-faq.md) | [FAQ](contact-center-context-receipt-selection-faq.en.md) | [Synthetic evidence](../experiments/voice-handoff-receipt/report.json) · [EN 7-card](../site/handoff-receipt-cards.html) · [中文](../site/handoff-receipt-cards.zh-CN.html) |
 | Interpretation revisions and minutes | [FAQ](meeting-interpretation-revision-selection-faq.md) | [FAQ](meeting-interpretation-revision-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/interpretation.report.json) · [EN 7-card](../site/interpretation-selection-cards.html) · [中文](../site/interpretation-selection-cards.zh-CN.html) |
 | Showroom quote consistency | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.md) | [FAQ](showroom-voice-avatar-quote-consistency-selection-faq.en.md) | [Budget](../experiments/voice-application-selection/avatar.report.json) · [EN 7-card](../site/avatar-selection-cards.html) · [中文](../site/avatar-selection-cards.zh-CN.html) |

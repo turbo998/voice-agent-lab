@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Augment the contact center before replacing it</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT CENTER</small><h1>3 routes; the human queue remains a dependency</h1><p>A common synthetic workload, not a vendor benchmark.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Keep existing queues?</p><p>Operator accepts?</p><p>Business context received?</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;cases&quot;: 2500,
+  &quot;ai_min_per_case&quot;: 4,
+  &quot;handoff_share&quot;: 0.35
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Latency / tokens: null</p><p>AI session min: 11312.5</p><p>Human min: 5906.25</p></section></div><aside>SYNTHETIC DEMO · Local arithmetic; no inference hardware or API key. No vendor unit prices are asserted.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: BROWNFIELD</small><h1>875 handoffs add 1,312.5 AI session-minutes</h1><p>Assumes two billed AI sessions during a 0.75-minute consultation.</p></header>
+<div class="evidence"><blockquote>Can the pilot keep our numbers, queues and agent desktop?</blockquote><section class="decision">
+<b>Queue ownership</b> <span class="pill">choice</span><p>Keep the incumbent queue in the first cohort</p>
+<small>application design choice · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Handoff</b> <span class="pill">choice</span><p>Require operator acceptance and business context receipt</p>
+<small>two independent acceptance events · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Exception</b> <span class="pill">choice</span><p>Return or offer a permitted callback when no operator accepts</p>
+<small>fallback must be configured · Confidence: not measured · Send to a human</small></section><aside>Confidence is not measured. Product/transport/model compatibility must be verified for the exact path.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>The managed planning path is USD 321.25 lower here</h1><p>Same outcomes assumed; no vendor quality or savings claim.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>self-operated-overlay</td><td>same workload + all declared costs</td><td>USD 5911.56</td><td>Obtain actual quote</td></tr><tr><td>managed-overlay</td><td>same workload + all declared costs</td><td>USD 5590.31</td><td>Obtain actual quote</td></tr><tr><td>replacement-transition</td><td>same workload + all declared costs</td><td>USD 7864.06</td><td>Obtain actual quote</td></tr></tbody></table><aside>No probability threshold is justified; all procurement choices require confirmation.</aside><aside>✕ Omitting overlap or human cost is a budgeting error, not a measured model miss.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>AI minutes and phone-leg minutes use different denominators</h1><p>The calculator keeps these units separate.</p></header>
+<div class="evidence"><pre>{
+  &quot;initial_ai_min&quot;: 10000,
+  &quot;consultation_wall_min&quot;: 656.25,
+  &quot;ai_streams_during_consultation&quot;: 2,
+  &quot;human_work_min&quot;: 5906.25
+}</pre><p class="arrow">↓ deterministic accounting</p><pre>AI = 10000 + 656.25 * 2 = 11312.5
+Phone = 10000 + 656.25 * 2 + 5250 * 2
+Phone leg-min = 21812.5
+TCO = AI + phone + human + operations
+    + migration allocation + license overlap
+&lt;answer&gt; unknown quotes are not zero</pre><aside>A held-session exemption changes the input; never assume one from a marketing page.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Removing one billed hold stream saves only USD 65.63 in the self-operated path</h1><p>Accounting sensitivity; not model robustness.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Billed consultation sessions</td><td>2</td><td>1</td><td>not a score</td></tr><tr><td>Self-operated AI cost</td><td>USD 1131.25</td><td>USD 1065.63</td><td>-USD 65.63</td></tr><tr><td>Model / speech robustness</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>Noise, accents, barge-in and operator refusal still need the same audio test cohort.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>None of the 3 load tiers has measured voice latency</h1><p>Mean-load capacity arithmetic is not a P95 or queue SLA.</p></header>
+<div class="evidence"><table><thead><tr><th>ARRIVALS / HOUR</th><th>PLANNING AI SLOTS</th><th>VOICE LATENCY</th><th>STATUS</th></tr></thead><tbody><tr><td>60</td><td>7</td><td>not measured</td><td>Load test required</td></tr><tr><td>120</td><td>13</td><td>not measured</td><td>Load test required</td></tr><tr><td>240</td><td>26</td><td>not measured</td><td>Load test required</td></tr></tbody></table><aside>70% planning utilization is synthetic. No timing bars, repeat count or inference hardware is invented.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Preserve the desktop; test the complete handoff</h1><p>Replacement is a separate migration business case.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>One queue and one service cohort first</p><p>Transport/model compatibility proved</p><p>Context receipt and operator acceptance</p><p>Itemized full quote</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Media transfer as case completion</p><p>AI minutes as all billed minutes</p><p>New generic ACS telephony without eligibility review</p><p>Synthetic budgets as vendor rankings</p></section></div><pre>SYNTHETIC DEMO · no provider calls
+Audio SLA / production approval: pending
+Source: brownfield.mjs and bilingual FAQ
+Local arithmetic tests only
+License: repository LICENSE
+Report SHA256: 897ff621bea639aba9b0033c0e35ecd3ccdbe992282a144b1d488911a90773e4</pre><aside>Source verification date is not a product launch date.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-brownfield-augmentation</span><span>7 / 7</span></footer></article></main></body></html>
