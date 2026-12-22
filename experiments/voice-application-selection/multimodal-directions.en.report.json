@@ -1,0 +1,542 @@
+{
+  "topic": "camera-input-versus-avatar-output",
+  "title": "Camera understanding and avatar presentation are different purchases",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_frames_captured": 0,
+  "first_audio_latency_ms": null,
+  "billingPeriod": "one-month",
+  "inputs": [
+    {
+      "id": "voice-only",
+      "speechBilledSeconds": 600000,
+      "cameraInputBilledSeconds": 0,
+      "avatarBillableMinutes": 0,
+      "avatarMode": "lite",
+      "avatarPlan": "none",
+      "overageAuthorized": false
+    },
+    {
+      "id": "camera-without-avatar",
+      "speechBilledSeconds": 600000,
+      "cameraInputBilledSeconds": 120000,
+      "avatarBillableMinutes": 0,
+      "avatarMode": "lite",
+      "avatarPlan": "none",
+      "overageAuthorized": false
+    },
+    {
+      "id": "avatar-without-camera",
+      "speechBilledSeconds": 600000,
+      "cameraInputBilledSeconds": 0,
+      "avatarBillableMinutes": 4000,
+      "avatarMode": "lite",
+      "avatarPlan": "essential",
+      "overageAuthorized": true
+    },
+    {
+      "id": "camera-and-avatar",
+      "speechBilledSeconds": 600000,
+      "cameraInputBilledSeconds": 120000,
+      "avatarBillableMinutes": 4000,
+      "avatarMode": "lite",
+      "avatarPlan": "essential",
+      "overageAuthorized": true
+    }
+  ],
+  "results": [
+    {
+      "id": "voice-only",
+      "provenance": "synthetic",
+      "providerCalls": 0,
+      "actualFramesCaptured": 0,
+      "native": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "listedRates": {
+          "model": "gemini-live-duplex-1",
+          "surface": "live-interactions-v1beta",
+          "currency": "USD",
+          "audioMinute": 0.09,
+          "audioVideoMinute": 0.105,
+          "standbyMinute": 0.02,
+          "thinkingInputMillion": 1.5,
+          "cachedThinkingInputMillion": 0.075,
+          "thinkingOutputMillion": 7.5,
+          "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+          "verified": "2026-12-23",
+          "classification": "published_component_rates_not_customer_quote"
+        },
+        "sessionCost": 900,
+        "thinkingCost": null,
+        "missing": [
+          "uncachedThinkingInputTokens",
+          "cachedThinkingInputTokens",
+          "thinkingOutputTokens"
+        ],
+        "modelComponentSubtotal": null,
+        "contractTco": null,
+        "measuredSpeechLatencyMs": null,
+        "measuredQuality": null
+      },
+      "plannedFramesAtDocumentedOneFps": 0,
+      "avatarCredits": 0,
+      "avatarBaseFeeUsd": 0,
+      "avatarAccrualEstimateUsd": 0,
+      "avatarCreditBudgetFunded": true,
+      "unfundedCredits": 0,
+      "knownComponentAccrualUsd": 900,
+      "actualInvoiceUsd": null,
+      "completeTcoUsd": null,
+      "integrationQualified": false,
+      "visualAccuracy": null,
+      "measuredLatencyMs": null,
+      "exclusions": [
+        "thinking usage",
+        "other platform/media charges",
+        "operations",
+        "taxes and invoice rounding"
+      ]
+    },
+    {
+      "id": "camera-without-avatar",
+      "provenance": "synthetic",
+      "providerCalls": 0,
+      "actualFramesCaptured": 0,
+      "native": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "listedRates": {
+          "model": "gemini-live-duplex-1",
+          "surface": "live-interactions-v1beta",
+          "currency": "USD",
+          "audioMinute": 0.09,
+          "audioVideoMinute": 0.105,
+          "standbyMinute": 0.02,
+          "thinkingInputMillion": 1.5,
+          "cachedThinkingInputMillion": 0.075,
+          "thinkingOutputMillion": 7.5,
+          "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+          "verified": "2026-12-23",
+          "classification": "published_component_rates_not_customer_quote"
+        },
+        "sessionCost": 930,
+        "thinkingCost": null,
+        "missing": [
+          "uncachedThinkingInputTokens",
+          "cachedThinkingInputTokens",
+          "thinkingOutputTokens"
+        ],
+        "modelComponentSubtotal": null,
+        "contractTco": null,
+        "measuredSpeechLatencyMs": null,
+        "measuredQuality": null
+      },
+      "plannedFramesAtDocumentedOneFps": 120000,
+      "avatarCredits": 0,
+      "avatarBaseFeeUsd": 0,
+      "avatarAccrualEstimateUsd": 0,
+      "avatarCreditBudgetFunded": true,
+      "unfundedCredits": 0,
+      "knownComponentAccrualUsd": 930,
+      "actualInvoiceUsd": null,
+      "completeTcoUsd": null,
+      "integrationQualified": false,
+      "visualAccuracy": null,
+      "measuredLatencyMs": null,
+      "exclusions": [
+        "thinking usage",
+        "other platform/media charges",
+        "operations",
+        "taxes and invoice rounding"
+      ]
+    },
+    {
+      "id": "avatar-without-camera",
+      "provenance": "synthetic",
+      "providerCalls": 0,
+      "actualFramesCaptured": 0,
+      "native": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "listedRates": {
+          "model": "gemini-live-duplex-1",
+          "surface": "live-interactions-v1beta",
+          "currency": "USD",
+          "audioMinute": 0.09,
+          "audioVideoMinute": 0.105,
+          "standbyMinute": 0.02,
+          "thinkingInputMillion": 1.5,
+          "cachedThinkingInputMillion": 0.075,
+          "thinkingOutputMillion": 7.5,
+          "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+          "verified": "2026-12-23",
+          "classification": "published_component_rates_not_customer_quote"
+        },
+        "sessionCost": 900,
+        "thinkingCost": null,
+        "missing": [
+          "uncachedThinkingInputTokens",
+          "cachedThinkingInputTokens",
+          "thinkingOutputTokens"
+        ],
+        "modelComponentSubtotal": null,
+        "contractTco": null,
+        "measuredSpeechLatencyMs": null,
+        "measuredQuality": null
+      },
+      "plannedFramesAtDocumentedOneFps": 0,
+      "avatarCredits": 4000,
+      "avatarBaseFeeUsd": 99,
+      "avatarAccrualEstimateUsd": 374.5,
+      "avatarCreditBudgetFunded": true,
+      "unfundedCredits": 0,
+      "knownComponentAccrualUsd": 1274.5,
+      "actualInvoiceUsd": null,
+      "completeTcoUsd": null,
+      "integrationQualified": false,
+      "visualAccuracy": null,
+      "measuredLatencyMs": null,
+      "exclusions": [
+        "thinking usage",
+        "other platform/media charges",
+        "operations",
+        "taxes and invoice rounding"
+      ]
+    },
+    {
+      "id": "camera-and-avatar",
+      "provenance": "synthetic",
+      "providerCalls": 0,
+      "actualFramesCaptured": 0,
+      "native": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "listedRates": {
+          "model": "gemini-live-duplex-1",
+          "surface": "live-interactions-v1beta",
+          "currency": "USD",
+          "audioMinute": 0.09,
+          "audioVideoMinute": 0.105,
+          "standbyMinute": 0.02,
+          "thinkingInputMillion": 1.5,
+          "cachedThinkingInputMillion": 0.075,
+          "thinkingOutputMillion": 7.5,
+          "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+          "verified": "2026-12-23",
+          "classification": "published_component_rates_not_customer_quote"
+        },
+        "sessionCost": 930,
+        "thinkingCost": null,
+        "missing": [
+          "uncachedThinkingInputTokens",
+          "cachedThinkingInputTokens",
+          "thinkingOutputTokens"
+        ],
+        "modelComponentSubtotal": null,
+        "contractTco": null,
+        "measuredSpeechLatencyMs": null,
+        "measuredQuality": null
+      },
+      "plannedFramesAtDocumentedOneFps": 120000,
+      "avatarCredits": 4000,
+      "avatarBaseFeeUsd": 99,
+      "avatarAccrualEstimateUsd": 374.5,
+      "avatarCreditBudgetFunded": true,
+      "unfundedCredits": 0,
+      "knownComponentAccrualUsd": 1304.5,
+      "actualInvoiceUsd": null,
+      "completeTcoUsd": null,
+      "integrationQualified": false,
+      "visualAccuracy": null,
+      "measuredLatencyMs": null,
+      "exclusions": [
+        "thinking usage",
+        "other platform/media charges",
+        "operations",
+        "taxes and invoice rounding"
+      ]
+    }
+  ],
+  "publishedAvatarPlans": {
+    "essential": {
+      "monthlyUsd": 99,
+      "includedBaseCredits": 1100,
+      "bonusCreditsExcludedFromEstimate": 10,
+      "overageUsdPerCredit": 0.095
+    },
+    "business": {
+      "monthlyUsd": 475,
+      "includedBaseCredits": 6000,
+      "bonusCreditsExcludedFromEstimate": 10,
+      "overageUsdPerCredit": 0.09
+    }
+  },
+  "unapprovedOverage": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "actualFramesCaptured": 0,
+    "native": {
+      "provenance": "synthetic",
+      "providerCalls": 0,
+      "listedRates": {
+        "model": "gemini-live-duplex-1",
+        "surface": "live-interactions-v1beta",
+        "currency": "USD",
+        "audioMinute": 0.09,
+        "audioVideoMinute": 0.105,
+        "standbyMinute": 0.02,
+        "thinkingInputMillion": 1.5,
+        "cachedThinkingInputMillion": 0.075,
+        "thinkingOutputMillion": 7.5,
+        "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+        "verified": "2026-12-23",
+        "classification": "published_component_rates_not_customer_quote"
+      },
+      "sessionCost": 930,
+      "thinkingCost": null,
+      "missing": [
+        "uncachedThinkingInputTokens",
+        "cachedThinkingInputTokens",
+        "thinkingOutputTokens"
+      ],
+      "modelComponentSubtotal": null,
+      "contractTco": null,
+      "measuredSpeechLatencyMs": null,
+      "measuredQuality": null
+    },
+    "plannedFramesAtDocumentedOneFps": 120000,
+    "avatarCredits": 4000,
+    "avatarBaseFeeUsd": 99,
+    "avatarAccrualEstimateUsd": null,
+    "avatarCreditBudgetFunded": false,
+    "unfundedCredits": 2900,
+    "knownComponentAccrualUsd": null,
+    "actualInvoiceUsd": null,
+    "completeTcoUsd": null,
+    "integrationQualified": false,
+    "visualAccuracy": null,
+    "measuredLatencyMs": null,
+    "exclusions": [
+      "thinking usage",
+      "other platform/media charges",
+      "operations",
+      "taxes and invoice rounding"
+    ]
+  },
+  "sources_verified": "2026-12-23",
+  "sources": [
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/realtime-2",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#azure-text-to-speech-avatar",
+    "https://docs.liveavatar.com/docs/faq/credits.md"
+  ],
+  "avatarPricingScope": "Published LITE plan accrual estimate; excludes 10 bonus credits like the vendor examples. Overage invoices use USD 100 increments; actual invoice remains null.",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MULTIMODAL RETAIL",
+      "headline": "4 experiences come from 2 independent video directions",
+      "subtitle": "Camera input is not avatar output.",
+      "columns": [
+        {
+          "title": "Choices",
+          "lines": [
+            "Voice only",
+            "Camera without avatar",
+            "Avatar without camera",
+            "Both, if qualified"
+          ]
+        },
+        {
+          "title": "Workload",
+          "code": "{\n  \"speech_min\": 10000,\n  \"camera_input_min\": 2000,\n  \"avatar_billed_min\": 4000\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Provider calls: 0",
+            "Frames captured: 0",
+            "Visual accuracy: null",
+            "Integration: unqualified"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Published component rates × planned usage. No vendor interoperability or model benchmark."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: CAMERA DECLINED",
+      "headline": "An avatar can be useful with zero customer-camera frames",
+      "subtitle": "An architectural option, not a deployed integration.",
+      "quote": "I want an onscreen guide, but I do not want to turn on my camera.",
+      "decisions": [
+        {
+          "field": "Camera",
+          "answer": "Do not require camera permission for avatar playback",
+          "evidence": "input/output separation",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business",
+          "answer": "Use voice and product cards without claiming visual evidence",
+          "evidence": "zero image input in fixture",
+          "action": "Confirm"
+        },
+        {
+          "field": "Avatar",
+          "answer": "Qualify the output renderer and voice path separately",
+          "evidence": "no live integration tested",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured. Camera consent and avatar/brand rights are different approvals."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "USD 30 of input-video increment does not buy avatar output",
+      "subtitle": "Exact Gemini session component and separate LITE plan estimate.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "KNOWN COMPONENTS",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "voice-only",
+          "0 planned frames / 0 credits",
+          "USD 900.00",
+          "Full TCO null"
+        ],
+        [
+          "camera-without-avatar",
+          "120000 planned frames / 0 credits",
+          "USD 930.00",
+          "Full TCO null"
+        ],
+        [
+          "avatar-without-camera",
+          "0 planned frames / 4000 credits",
+          "USD 1274.50",
+          "Full TCO null"
+        ],
+        [
+          "camera-and-avatar",
+          "120000 planned frames / 4000 credits",
+          "USD 1304.50",
+          "Full TCO null"
+        ]
+      ],
+      "notes": [
+        "Gemini audio session components are USD 900/930; LITE estimates add separately where selected.",
+        "✕ Component arithmetic does not prove the exact model/API/connector combination works."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "120,000 planned input frames and 4,000 output credits use different meters",
+      "subtitle": "Neither is a count of successful product recognitions.",
+      "input": "{\n  \"speech_seconds\": 600000,\n  \"input_video_seconds\": 120000,\n  \"avatar_billable_minutes\": 4000,\n  \"avatar_mode\": \"LITE\"\n}",
+      "transition": "deterministic unit separation",
+      "verifier": "Gemini session = 8000*0.09 + 2000*0.105 = 930\nPlanned frames at 1 FPS = 2000*60 = 120000\nLITE credits = 4000*1 = 4000\nEssential estimate = 99 + (4000-1100)*0.095\n                   = USD 374.50\n<answer> known components 1304.50; TCO null",
+      "notes": [
+        "10 bonus credits are excluded. Thinking, other media, operations, tax and invoice rounding are not priced here."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Disabled overage leaves 2,900 credits unfunded",
+      "subtitle": "The calculator does not enable any real account setting.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Overage authorization",
+          "true fixture",
+          "false fixture",
+          "not a score"
+        ],
+        [
+          "LITE service estimate",
+          "USD 374.50",
+          "null",
+          "not priced"
+        ],
+        [
+          "Monthly credits covered",
+          "4,000",
+          "1,100 base",
+          "2,900 unfunded"
+        ]
+      ],
+      "notes": [
+        "A zero-use purchased subscription still has its base fee; no plan is an explicit different scenario."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Seeing, answering and animating need separate clocks",
+      "subtitle": "No visual accuracy, lip-sync quality or speech latency is measured.",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "VISUAL ANSWER",
+        "AVATAR FIRST FRAME",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "40 sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ]
+      ],
+      "notes": [
+        "1 FPS is a documented input characteristic, not an action-recognition SLA."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1,304.50 is only a component estimate",
+      "subtitle": "No complete invoice, customer quote or integration approval.",
+      "good": [
+        "Separate camera and avatar decisions",
+        "User-initiated visual evidence",
+        "Exact model/API/plugin qualification",
+        "Currency and credits reconciled"
+      ],
+      "bad": [
+        "Avatar means the model can see",
+        "Camera permission required to watch an avatar",
+        "FULL defaults plus duplicate voice billing",
+        "Public plan estimate as an invoice"
+      ],
+      "readiness": "SYNTHETIC DEMO · cameras/provider calls 0\nGemini and LiveAvatar rates checked 2026-12-23\nExact cross-vendor integration not qualified\nSource: multimodal-directions.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Review privacy, model maturity, rights and current contracts before any deployment."
+      ]
+    }
+  ]
+}
