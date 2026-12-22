@@ -1,0 +1,525 @@
+{
+  "topic": "device-activation-plane",
+  "title": "Device idle is not cloud API standby",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_devices_tested": 0,
+  "actual_wake_events": 0,
+  "first_audio_latency_ms": null,
+  "results": [
+    {
+      "id": "bounded-session-baseline",
+      "input": {
+        "devices": 1000,
+        "operatingDays": 30,
+        "operatingHoursPerDay": 8,
+        "settledAudioSeconds": 600000,
+        "settledStandbySeconds": 0,
+        "unsettledSessions": 0,
+        "cloudUse": "bounded-user-session",
+        "transport": "webrtc",
+        "activationAllocationPerDevice": 0.2,
+        "deviceOperatingAllocationPerDevice": 0.3,
+        "appRuntimePerBilledMinute": 0.01,
+        "fleetOperations": 500,
+        "supportAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "actualDevicesTested": 0,
+        "actualWakeEvents": 0,
+        "nominalDeviceWindowMinutes": 14400000,
+        "settledCloudMinutes": 10000,
+        "windowOutsideSettledCloudMinutes": 14390000,
+        "native": {
+          "provenance": "synthetic",
+          "providerCalls": 0,
+          "listedRates": {
+            "model": "gemini-live-duplex-1",
+            "surface": "live-interactions-v1beta",
+            "currency": "USD",
+            "audioMinute": 0.09,
+            "audioVideoMinute": 0.105,
+            "standbyMinute": 0.02,
+            "thinkingInputMillion": 1.5,
+            "cachedThinkingInputMillion": 0.075,
+            "thinkingOutputMillion": 7.5,
+            "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+            "verified": "2026-12-23",
+            "classification": "published_component_rates_not_customer_quote"
+          },
+          "sessionCost": 900,
+          "thinkingCost": null,
+          "missing": [
+            "uncachedThinkingInputTokens",
+            "cachedThinkingInputTokens",
+            "thinkingOutputTokens"
+          ],
+          "modelComponentSubtotal": null,
+          "contractTco": null,
+          "measuredSpeechLatencyMs": null,
+          "measuredQuality": null
+        },
+        "allocations": {
+          "activation": 200,
+          "deviceOperation": 300,
+          "appRuntime": 100,
+          "fleetOperations": 500,
+          "support": 200
+        },
+        "specifiedSubtotal": 2200,
+        "activationPathAssumption": "button-or-qualified-local-only",
+        "assumedCloudKeywordVerificationEnabled": false,
+        "sessionTimeLedgerFullySettled": true,
+        "finalSessionTimeCostUsd": 900,
+        "actualLicenseQuoteUsd": null,
+        "completeTcoUsd": null,
+        "deviceIntegrationQualified": false,
+        "measuredWakeFalseAcceptRate": null,
+        "measuredDevicePower": null,
+        "measuredPeakConcurrency": null,
+        "warning": "Nominal window outside settled cloud usage is not proof of microphone-off, no local capture or no further unsettled billing."
+      }
+    },
+    {
+      "id": "extra-quiet-cloud-minutes",
+      "input": {
+        "devices": 1000,
+        "operatingDays": 30,
+        "operatingHoursPerDay": 8,
+        "settledAudioSeconds": 660000,
+        "settledStandbySeconds": 0,
+        "unsettledSessions": 0,
+        "cloudUse": "bounded-user-session",
+        "transport": "webrtc",
+        "activationAllocationPerDevice": 0.2,
+        "deviceOperatingAllocationPerDevice": 0.3,
+        "appRuntimePerBilledMinute": 0.01,
+        "fleetOperations": 500,
+        "supportAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "actualDevicesTested": 0,
+        "actualWakeEvents": 0,
+        "nominalDeviceWindowMinutes": 14400000,
+        "settledCloudMinutes": 11000,
+        "windowOutsideSettledCloudMinutes": 14389000,
+        "native": {
+          "provenance": "synthetic",
+          "providerCalls": 0,
+          "listedRates": {
+            "model": "gemini-live-duplex-1",
+            "surface": "live-interactions-v1beta",
+            "currency": "USD",
+            "audioMinute": 0.09,
+            "audioVideoMinute": 0.105,
+            "standbyMinute": 0.02,
+            "thinkingInputMillion": 1.5,
+            "cachedThinkingInputMillion": 0.075,
+            "thinkingOutputMillion": 7.5,
+            "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+            "verified": "2026-12-23",
+            "classification": "published_component_rates_not_customer_quote"
+          },
+          "sessionCost": 990,
+          "thinkingCost": null,
+          "missing": [
+            "uncachedThinkingInputTokens",
+            "cachedThinkingInputTokens",
+            "thinkingOutputTokens"
+          ],
+          "modelComponentSubtotal": null,
+          "contractTco": null,
+          "measuredSpeechLatencyMs": null,
+          "measuredQuality": null
+        },
+        "allocations": {
+          "activation": 200,
+          "deviceOperation": 300,
+          "appRuntime": 110,
+          "fleetOperations": 500,
+          "support": 200
+        },
+        "specifiedSubtotal": 2300,
+        "activationPathAssumption": "button-or-qualified-local-only",
+        "assumedCloudKeywordVerificationEnabled": false,
+        "sessionTimeLedgerFullySettled": true,
+        "finalSessionTimeCostUsd": 990,
+        "actualLicenseQuoteUsd": null,
+        "completeTcoUsd": null,
+        "deviceIntegrationQualified": false,
+        "measuredWakeFalseAcceptRate": null,
+        "measuredDevicePower": null,
+        "measuredPeakConcurrency": null,
+        "warning": "Nominal window outside settled cloud usage is not proof of microphone-off, no local capture or no further unsettled billing."
+      }
+    },
+    {
+      "id": "verified-api-standby",
+      "input": {
+        "devices": 1000,
+        "operatingDays": 30,
+        "operatingHoursPerDay": 8,
+        "settledAudioSeconds": 600000,
+        "settledStandbySeconds": 60000,
+        "unsettledSessions": 0,
+        "cloudUse": "bounded-user-session",
+        "transport": "webrtc",
+        "activationAllocationPerDevice": 0.2,
+        "deviceOperatingAllocationPerDevice": 0.3,
+        "appRuntimePerBilledMinute": 0.01,
+        "fleetOperations": 500,
+        "supportAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "actualDevicesTested": 0,
+        "actualWakeEvents": 0,
+        "nominalDeviceWindowMinutes": 14400000,
+        "settledCloudMinutes": 11000,
+        "windowOutsideSettledCloudMinutes": 14389000,
+        "native": {
+          "provenance": "synthetic",
+          "providerCalls": 0,
+          "listedRates": {
+            "model": "gemini-live-duplex-1",
+            "surface": "live-interactions-v1beta",
+            "currency": "USD",
+            "audioMinute": 0.09,
+            "audioVideoMinute": 0.105,
+            "standbyMinute": 0.02,
+            "thinkingInputMillion": 1.5,
+            "cachedThinkingInputMillion": 0.075,
+            "thinkingOutputMillion": 7.5,
+            "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+            "verified": "2026-12-23",
+            "classification": "published_component_rates_not_customer_quote"
+          },
+          "sessionCost": 920,
+          "thinkingCost": null,
+          "missing": [
+            "uncachedThinkingInputTokens",
+            "cachedThinkingInputTokens",
+            "thinkingOutputTokens"
+          ],
+          "modelComponentSubtotal": null,
+          "contractTco": null,
+          "measuredSpeechLatencyMs": null,
+          "measuredQuality": null
+        },
+        "allocations": {
+          "activation": 200,
+          "deviceOperation": 300,
+          "appRuntime": 110,
+          "fleetOperations": 500,
+          "support": 200
+        },
+        "specifiedSubtotal": 2230,
+        "activationPathAssumption": "button-or-qualified-local-only",
+        "assumedCloudKeywordVerificationEnabled": false,
+        "sessionTimeLedgerFullySettled": true,
+        "finalSessionTimeCostUsd": 920,
+        "actualLicenseQuoteUsd": null,
+        "completeTcoUsd": null,
+        "deviceIntegrationQualified": false,
+        "measuredWakeFalseAcceptRate": null,
+        "measuredDevicePower": null,
+        "measuredPeakConcurrency": null,
+        "warning": "Nominal window outside settled cloud usage is not proof of microphone-off, no local capture or no further unsettled billing."
+      }
+    },
+    {
+      "id": "unconfirmed-session-closes",
+      "input": {
+        "devices": 1000,
+        "operatingDays": 30,
+        "operatingHoursPerDay": 8,
+        "settledAudioSeconds": 600000,
+        "settledStandbySeconds": 0,
+        "unsettledSessions": 2,
+        "cloudUse": "bounded-user-session",
+        "transport": "webrtc",
+        "activationAllocationPerDevice": 0.2,
+        "deviceOperatingAllocationPerDevice": 0.3,
+        "appRuntimePerBilledMinute": 0.01,
+        "fleetOperations": 500,
+        "supportAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "actualDevicesTested": 0,
+        "actualWakeEvents": 0,
+        "nominalDeviceWindowMinutes": 14400000,
+        "settledCloudMinutes": 10000,
+        "windowOutsideSettledCloudMinutes": 14390000,
+        "native": {
+          "provenance": "synthetic",
+          "providerCalls": 0,
+          "listedRates": {
+            "model": "gemini-live-duplex-1",
+            "surface": "live-interactions-v1beta",
+            "currency": "USD",
+            "audioMinute": 0.09,
+            "audioVideoMinute": 0.105,
+            "standbyMinute": 0.02,
+            "thinkingInputMillion": 1.5,
+            "cachedThinkingInputMillion": 0.075,
+            "thinkingOutputMillion": 7.5,
+            "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+            "verified": "2026-12-23",
+            "classification": "published_component_rates_not_customer_quote"
+          },
+          "sessionCost": 900,
+          "thinkingCost": null,
+          "missing": [
+            "uncachedThinkingInputTokens",
+            "cachedThinkingInputTokens",
+            "thinkingOutputTokens"
+          ],
+          "modelComponentSubtotal": null,
+          "contractTco": null,
+          "measuredSpeechLatencyMs": null,
+          "measuredQuality": null
+        },
+        "allocations": {
+          "activation": 200,
+          "deviceOperation": 300,
+          "appRuntime": 100,
+          "fleetOperations": 500,
+          "support": 200
+        },
+        "specifiedSubtotal": 2200,
+        "activationPathAssumption": "button-or-qualified-local-only",
+        "assumedCloudKeywordVerificationEnabled": false,
+        "sessionTimeLedgerFullySettled": false,
+        "finalSessionTimeCostUsd": null,
+        "actualLicenseQuoteUsd": null,
+        "completeTcoUsd": null,
+        "deviceIntegrationQualified": false,
+        "measuredWakeFalseAcceptRate": null,
+        "measuredDevicePower": null,
+        "measuredPeakConcurrency": null,
+        "warning": "Nominal window outside settled cloud usage is not proof of microphone-off, no local capture or no further unsettled billing."
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/keyword-recognition-overview",
+    "https://picovoice.ai/docs/porcupine/",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/embedded-speech",
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · DEVICE VOICE",
+      "headline": "Device idle is not cloud API standby",
+      "subtitle": "Separate activation, active conversation and business authority.",
+      "columns": [
+        {
+          "title": "Choices",
+          "lines": [
+            "Push to talk",
+            "Qualified local wake",
+            "Bounded cloud session",
+            "Independent business permissions"
+          ]
+        },
+        {
+          "title": "Fleet fixture",
+          "code": "{\n  \"devices\": 1000,\n  \"days\": 30,\n  \"operating_hours\": 8,\n  \"cloud_min\": 10000\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Actual devices: 0",
+            "Wake error rate: null",
+            "Power / peak: null",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No microphones, local engines or cloud sessions were started."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: VOICE ACTIVATION",
+      "headline": "Wake detection, turn detection and identity are 3 different checks",
+      "subtitle": "Hearing speech is not permission to perform business work.",
+      "quote": "The device heard a wake phrase. Can it act for this customer now?",
+      "decisions": [
+        {
+          "field": "Activation",
+          "answer": "Use the approved input/consent policy",
+          "evidence": "local/cloud paths reviewed separately",
+          "action": "Confirm"
+        },
+        {
+          "field": "Conversation",
+          "answer": "VAD belongs inside the qualified conversation",
+          "evidence": "not an identity credential",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business",
+          "answer": "Recheck trusted identity, scope and confirmation",
+          "evidence": "wake event grants no business authority",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No measured confidence or biometric identity inference."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "1,000 devices do not imply 1,000 open cloud sessions",
+      "subtitle": "Known component ledgers and explicit allocations, not vendor quotes.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "KNOWN SESSION TIME",
+        "DECLARED SUBTOTAL"
+      ],
+      "rows": [
+        [
+          "bounded-session-baseline",
+          "10000 settled min",
+          "USD 900",
+          "USD 2200"
+        ],
+        [
+          "extra-quiet-cloud-minutes",
+          "11000 settled min",
+          "USD 990",
+          "USD 2300"
+        ],
+        [
+          "verified-api-standby",
+          "11000 settled min",
+          "USD 920",
+          "USD 2230"
+        ],
+        [
+          "unconfirmed-session-closes",
+          "10000 settled min",
+          "USD 900",
+          "USD 2200"
+        ]
+      ],
+      "notes": [
+        "Extra quiet and API standby minutes are synthetic server-metered fixtures, not inferred from mute.",
+        "✕ The selected Gemini model's documented non-always-on intent cannot be waived by cost arithmetic."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "14.4 million device-window minutes are not a cloud bill",
+      "subtitle": "Nominal availability is not proof of capture, upload or no billing.",
+      "input": "{\n  \"devices\": 1000,\n  \"operating_days\": 30,\n  \"hours_per_day\": 8,\n  \"settled_cloud_min\": 10000\n}",
+      "transition": "deterministic unit separation",
+      "verifier": "Device window = 1000 * 30 * 8 * 60 = 14400000\nSettled cloud usage = 10000 min\nWindow outside that ledger = 14390000 min\nThis remainder is not a privacy attestation\n<answer> cloud billed seconds need their own receipts",
+      "notes": [
+        "A local SDK can also invoke cloud verification; inspect the exact path."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "2 unsettled sessions keep the final session-time total null",
+      "subtitle": "Unknown closure is not free unused time.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Unsettled sessions",
+          "0",
+          "2",
+          "not a score"
+        ],
+        [
+          "Known settled fee",
+          "USD 900",
+          "USD 900",
+          "no invented refund"
+        ],
+        [
+          "Final session-time fee",
+          "USD 900",
+          "null",
+          "pending reconciliation"
+        ]
+      ],
+      "notes": [
+        "The complete model bill still needs thinking usage; the complete project needs real quotes."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Wake quality, device power and first speech are all unmeasured",
+      "subtitle": "Evaluate exact hardware, SDK, model and environment.",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "WAKE",
+        "FIRST SPEECH",
+        "POWER"
+      ],
+      "rows": [
+        [
+          "Quiet room",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Nearby media / speakers",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Simultaneous fleet activation",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Monthly minutes cannot establish peak concurrency or a hardware performance claim."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 2,200 is a declared partial plan, not complete TCO",
+      "subtitle": "Includes hypothetical device/activation/runtime/operations allocations.",
+      "good": [
+        "Explicit user-session boundary",
+        "Reviewed local/cloud path",
+        "Server usage reconciliation",
+        "Separate business authorization"
+      ],
+      "bad": [
+        "VAD treated as wake/identity",
+        "Local demo proves no cloud ever",
+        "Idle device means cheaper API standby",
+        "Unclosed sessions silently released"
+      ],
+      "readiness": "SYNTHETIC DEMO · devices/inference calls 0\nKnown session time 900 + assumed allocations 1300\nNo cloud keyword verification/STT in fixture\nThinking, licenses, device qualification: pending\nSource: device-activation.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Selected Gemini profile is bounded-user-session only; other products require their own qualification."
+      ]
+    }
+  ]
+}

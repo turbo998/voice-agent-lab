@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Device idle is not cloud API standby</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · DEVICE VOICE</small><h1>Device idle is not cloud API standby</h1><p>Separate activation, active conversation and business authority.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Choices</h3>
+<p>Push to talk</p><p>Qualified local wake</p><p>Bounded cloud session</p><p>Independent business permissions</p></section><section><h3>Fleet fixture</h3>
+<pre>{
+  &quot;devices&quot;: 1000,
+  &quot;days&quot;: 30,
+  &quot;operating_hours&quot;: 8,
+  &quot;cloud_min&quot;: 10000
+}</pre></section><section><h3>Evidence</h3>
+<p>Actual devices: 0</p><p>Wake error rate: null</p><p>Power / peak: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · No microphones, local engines or cloud sessions were started.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VOICE ACTIVATION</small><h1>Wake detection, turn detection and identity are 3 different checks</h1><p>Hearing speech is not permission to perform business work.</p></header>
+<div class="evidence"><blockquote>The device heard a wake phrase. Can it act for this customer now?</blockquote><section class="decision">
+<b>Activation</b> <span class="pill">choice</span><p>Use the approved input/consent policy</p>
+<small>local/cloud paths reviewed separately · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Conversation</b> <span class="pill">choice</span><p>VAD belongs inside the qualified conversation</p>
+<small>not an identity credential · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>Recheck trusted identity, scope and confirmation</p>
+<small>wake event grants no business authority · Confidence: not measured · Send to a human</small></section><aside>No measured confidence or biometric identity inference.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>1,000 devices do not imply 1,000 open cloud sessions</h1><p>Known component ledgers and explicit allocations, not vendor quotes.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>KNOWN SESSION TIME</th><th>DECLARED SUBTOTAL</th></tr></thead><tbody><tr><td>bounded-session-baseline</td><td>10000 settled min</td><td>USD 900</td><td>USD 2200</td></tr><tr><td>extra-quiet-cloud-minutes</td><td>11000 settled min</td><td>USD 990</td><td>USD 2300</td></tr><tr><td>verified-api-standby</td><td>11000 settled min</td><td>USD 920</td><td>USD 2230</td></tr><tr><td>unconfirmed-session-closes</td><td>10000 settled min</td><td>USD 900</td><td>USD 2200</td></tr></tbody></table><aside>Extra quiet and API standby minutes are synthetic server-metered fixtures, not inferred from mute.</aside><aside>✕ The selected Gemini model's documented non-always-on intent cannot be waived by cost arithmetic.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>14.4 million device-window minutes are not a cloud bill</h1><p>Nominal availability is not proof of capture, upload or no billing.</p></header>
+<div class="evidence"><pre>{
+  &quot;devices&quot;: 1000,
+  &quot;operating_days&quot;: 30,
+  &quot;hours_per_day&quot;: 8,
+  &quot;settled_cloud_min&quot;: 10000
+}</pre><p class="arrow">↓ deterministic unit separation</p><pre>Device window = 1000 * 30 * 8 * 60 = 14400000
+Settled cloud usage = 10000 min
+Window outside that ledger = 14390000 min
+This remainder is not a privacy attestation
+&lt;answer&gt; cloud billed seconds need their own receipts</pre><aside>A local SDK can also invoke cloud verification; inspect the exact path.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>2 unsettled sessions keep the final session-time total null</h1><p>Unknown closure is not free unused time.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Unsettled sessions</td><td>0</td><td>2</td><td>not a score</td></tr><tr><td>Known settled fee</td><td>USD 900</td><td>USD 900</td><td>no invented refund</td></tr><tr><td>Final session-time fee</td><td>USD 900</td><td>null</td><td>pending reconciliation</td></tr></tbody></table><aside>The complete model bill still needs thinking usage; the complete project needs real quotes.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Wake quality, device power and first speech are all unmeasured</h1><p>Evaluate exact hardware, SDK, model and environment.</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>WAKE</th><th>FIRST SPEECH</th><th>POWER</th></tr></thead><tbody><tr><td>Quiet room</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Nearby media / speakers</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Simultaneous fleet activation</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>Monthly minutes cannot establish peak concurrency or a hardware performance claim.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 2,200 is a declared partial plan, not complete TCO</h1><p>Includes hypothetical device/activation/runtime/operations allocations.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Explicit user-session boundary</p><p>Reviewed local/cloud path</p><p>Server usage reconciliation</p><p>Separate business authorization</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>VAD treated as wake/identity</p><p>Local demo proves no cloud ever</p><p>Idle device means cheaper API standby</p><p>Unclosed sessions silently released</p></section></div><pre>SYNTHETIC DEMO · devices/inference calls 0
+Known session time 900 + assumed allocations 1300
+No cloud keyword verification/STT in fixture
+Thinking, licenses, device qualification: pending
+Source: device-activation.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 136bb838e3214843d4c9444e5d58bb982314cc404eebcc8ce18189e4ac40dcad</pre><aside>Selected Gemini profile is bounded-user-session only; other products require their own qualification.</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>7 / 7</span></footer></article></main></body></html>

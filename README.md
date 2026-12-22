@@ -53,6 +53,7 @@
 
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
+| 智能设备：本地激活与限定云会话 | [选型FAQ](./docs/device-voice-activation-plane-selection-faq.md) | [Selection FAQ](./docs/device-voice-activation-plane-selection-faq.en.md) | [封存设备群预算](./experiments/voice-application-selection/device-activation.report.json) · [中文7-Card](./site/device-activation-selection-cards.zh-CN.html) · [EN](./site/device-activation-selection-cards.html) |
 | 既有联络中心：AI增补还是平台替换 | [选型FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.md) | [Selection FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](./site/brownfield-selection-cards.zh-CN.html) · [EN](./site/brownfield-selection-cards.html) |
 | 企业会议同传：内置体验还是自建服务 | [选型FAQ](./docs/enterprise-meeting-interpretation-buy-build-selection-faq.md) | [Selection FAQ](./docs/enterprise-meeting-interpretation-buy-build-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/meeting-procurement.report.json) · [中文7-Card](./site/meeting-procurement-selection-cards.zh-CN.html) · [EN](./site/meeting-procurement-selection-cards.html) |
 | 展厅数字人：视频降级而业务不断 | [选型FAQ](./docs/retail-voice-avatar-degradation-selection-faq.md) | [Selection FAQ](./docs/retail-voice-avatar-degradation-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/showroom-degradation.report.json) · [中文7-Card](./site/showroom-degradation-selection-cards.zh-CN.html) · [EN](./site/showroom-degradation-selection-cards.html) |

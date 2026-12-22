@@ -44,6 +44,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 设备激活与限定云会话 | [FAQ](device-voice-activation-plane-selection-faq.md) | [FAQ](device-voice-activation-plane-selection-faq.en.md) | [证据](../experiments/voice-application-selection/device-activation.report.json) · [中文7-Card](../site/device-activation-selection-cards.zh-CN.html) · [EN](../site/device-activation-selection-cards.html) |
 | 既有联络中心增补与替换 | [FAQ](contact-center-brownfield-augmentation-selection-faq.md) | [FAQ](contact-center-brownfield-augmentation-selection-faq.en.md) | [预算](../experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](../site/brownfield-selection-cards.zh-CN.html) · [EN](../site/brownfield-selection-cards.html) |
 | 企业会议同传采购与自建 | [FAQ](enterprise-meeting-interpretation-buy-build-selection-faq.md) | [FAQ](enterprise-meeting-interpretation-buy-build-selection-faq.en.md) | [预算](../experiments/voice-application-selection/meeting-procurement.report.json) · [中文7-Card](../site/meeting-procurement-selection-cards.zh-CN.html) · [EN](../site/meeting-procurement-selection-cards.html) |
 | 数字人降级与导购连续性 | [FAQ](retail-voice-avatar-degradation-selection-faq.md) | [FAQ](retail-voice-avatar-degradation-selection-faq.en.md) | [预算](../experiments/voice-application-selection/showroom-degradation.report.json) · [中文7-Card](../site/showroom-degradation-selection-cards.zh-CN.html) · [EN](../site/showroom-degradation-selection-cards.html) |

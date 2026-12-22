@@ -1,0 +1,82 @@
+import { writeFile } from "node:fs/promises";
+import { deviceActivationBudget, deviceActivationInput } from "./device-activation.mjs";
+
+const results = [
+  { id: "bounded-session-baseline", input: deviceActivationInput },
+  { id: "extra-quiet-cloud-minutes", input: { ...deviceActivationInput, settledAudioSeconds: 660000 } },
+  { id: "verified-api-standby", input: { ...deviceActivationInput, settledStandbySeconds: 60000 } },
+  { id: "unconfirmed-session-closes", input: { ...deviceActivationInput, unsettledSessions: 2 } },
+].map(item => ({ ...item, result: deviceActivationBudget(item.input) }));
+for (const locale of ["zh-CN", "en"]) {
+  const zh = locale === "zh-CN";
+  const t = (en, cn) => zh ? cn : en;
+  const report = {
+    topic: "device-activation-plane", title: t("Device idle is not cloud API standby", "设备待命不是云API standby"),
+    locale, provenance: "synthetic", independently_reproduced: false,
+    provider_calls: 0, actual_devices_tested: 0, actual_wake_events: 0, first_audio_latency_ms: null,
+    results, source_verification_date: "2026-12-23",
+    sources: ["https://learn.microsoft.com/en-us/azure/ai-services/speech-service/keyword-recognition-overview",
+      "https://picovoice.ai/docs/porcupine/",
+      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/embedded-speech",
+      "https://aistudio.google.com/docs/models/gemini-live-duplex-1"],
+    cards: [
+      { eyebrow: "HANDS-ON · DEVICE VOICE", headline: t("Device idle is not cloud API standby", "设备待命，不等于云API standby"),
+        subtitle: t("Separate activation, active conversation and business authority.", "分开激活、主动会话与业务授权。"),
+        columns: [
+          { title: t("Choices", "选择"), lines: ["Push to talk", "Qualified local wake", "Bounded cloud session", "Independent business permissions"] },
+          { title: t("Fleet fixture", "设备群样例"), code: '{\n  "devices": 1000,\n  "days": 30,\n  "operating_hours": 8,\n  "cloud_min": 10000\n}' },
+          { title: t("Evidence", "证据"), lines: ["Actual devices: 0", "Wake error rate: null", "Power / peak: null", "Provider calls: 0"] },
+        ], notes: [t("SYNTHETIC DEMO · No microphones, local engines or cloud sessions were started.",
+          "SYNTHETIC DEMO · 未启动麦克风、本地引擎或云会话。")] },
+      { eyebrow: "SCENARIO: VOICE ACTIVATION", headline: t("Wake detection, turn detection and identity are 3 different checks", "唤醒、轮次与身份，是3种不同检查"),
+        subtitle: t("Hearing speech is not permission to perform business work.", "听见说话，不是执行业务的授权。"),
+        quote: t("The device heard a wake phrase. Can it act for this customer now?", "设备听到了唤醒词，现在就能替客户办事吗？"),
+        decisions: [
+          { field: "Activation", answer: t("Use the approved input/consent policy", "遵循已批准的输入与同意策略"), evidence: "local/cloud paths reviewed separately", action: "Confirm" },
+          { field: "Conversation", answer: t("VAD belongs inside the qualified conversation", "轮次检测放在已合格会话内"), evidence: "not an identity credential", action: "Confirm" },
+          { field: "Business", answer: t("Recheck trusted identity, scope and confirmation", "另查可信身份、范围与当前确认"), evidence: "wake event grants no business authority", action: "Send to a human" },
+        ], notes: [t("No measured confidence or biometric identity inference.", "没有实测置信度，也不做生物身份推断。")] },
+      { eyebrow: "WHAT I TESTED", headline: t("1,000 devices do not imply 1,000 open cloud sessions", "1,000台设备，不等于1,000路常开云会话"),
+        subtitle: t("Known component ledgers and explicit allocations, not vendor quotes.", "已知组件账本与明确分摊，不是厂商完整报价。"),
+        headers: ["SCENARIO", "QUESTION / TASK", "KNOWN SESSION TIME", "DECLARED SUBTOTAL"],
+        rows: results.map(item => [item.id, `${item.result.settledCloudMinutes} settled min`,
+          `USD ${item.result.native.sessionCost}`, `USD ${item.result.specifiedSubtotal}`]),
+        notes: [t("Extra quiet and API standby minutes are synthetic server-metered fixtures, not inferred from mute.",
+          "额外静音与API standby是合成的服务端计量样例，不从静音按钮推断。"),
+          t("✕ The selected Gemini model's documented non-always-on intent cannot be waived by cost arithmetic.",
+          "✕ 不能用成本算术改写指定Gemini型号非always-on的用途限制。")] },
+      { eyebrow: "UNDER THE HOOD", headline: t("14.4 million device-window minutes are not a cloud bill", "1,440万设备窗口分钟，不是云账单分钟"),
+        subtitle: t("Nominal availability is not proof of capture, upload or no billing.", "名义可用窗口不证明采集、上传或无计费。"),
+        input: JSON.stringify({ devices: 1000, operating_days: 30, hours_per_day: 8, settled_cloud_min: 10000 }, null, 2),
+        transition: "deterministic unit separation",
+        verifier: "Device window = 1000 * 30 * 8 * 60 = 14400000\nSettled cloud usage = 10000 min\nWindow outside that ledger = 14390000 min\nThis remainder is not a privacy attestation\n<answer> cloud billed seconds need their own receipts",
+        notes: [t("A local SDK can also invoke cloud verification; inspect the exact path.", "本地SDK也可能触发云端复核，须核对实际路径。")] },
+      { eyebrow: "ROBUSTNESS CHECK", headline: t("2 unsettled sessions keep the final session-time total null", "2个会话未核对，最终会话时间费仍为null"),
+        subtitle: t("Unknown closure is not free unused time.", "关闭未知，不是免费闲置时间。"),
+        headers: ["QUESTION / ANSWER", "ORIGINAL", "PERTURBED", "CHANGE (PTS)"],
+        rows: [["Unsettled sessions", "0", "2", "not a score"],
+          ["Known settled fee", "USD 900", "USD 900", "no invented refund"],
+          ["Final session-time fee", "USD 900", "null", "pending reconciliation"]],
+        notes: [t("The complete model bill still needs thinking usage; the complete project needs real quotes.",
+          "完整模型费仍缺thinking用量；完整项目仍需真实报价。")] },
+      { eyebrow: "LATENCY", headline: t("Wake quality, device power and first speech are all unmeasured", "唤醒质量、功耗和首音均未实测"),
+        subtitle: t("Evaluate exact hardware, SDK, model and environment.", "验收精确硬件、SDK、模型与环境。"),
+        unmeasured: true, headers: ["CONDITION", "WAKE", "FIRST SPEECH", "POWER"],
+        rows: [["Quiet room", "not measured", "not measured", "not measured"],
+          ["Nearby media / speakers", "not measured", "not measured", "not measured"],
+          ["Simultaneous fleet activation", "not measured", "not measured", "not measured"]],
+        notes: [t("Monthly minutes cannot establish peak concurrency or a hardware performance claim.",
+          "月度分钟数不能证明峰值并发或硬件性能。")] },
+      { eyebrow: "MY TAKE", headline: t("USD 2,200 is a declared partial plan, not complete TCO", "USD 2,200是已声明分项，不是完整TCO"),
+        subtitle: t("Includes hypothetical device/activation/runtime/operations allocations.", "包含假设的设备、激活、运行与运维分摊。"),
+        good: [t("Explicit user-session boundary", "明确用户会话边界"), t("Reviewed local/cloud path", "已审查端云路径"),
+          t("Server usage reconciliation", "服务端用量核对"), t("Separate business authorization", "独立业务授权")],
+        bad: [t("VAD treated as wake/identity", "VAD当唤醒或身份"), t("Local demo proves no cloud ever", "本地演示当永不进云"),
+          t("Idle device means cheaper API standby", "设备待命当API低费standby"), t("Unclosed sessions silently released", "未确认关闭就释放预算")],
+        readiness: "SYNTHETIC DEMO · devices/inference calls 0\nKnown session time 900 + assumed allocations 1300\nNo cloud keyword verification/STT in fixture\nThinking, licenses, device qualification: pending\nSource: device-activation.mjs + bilingual FAQ\nLicense: repository LICENSE",
+        notes: [t("Selected Gemini profile is bounded-user-session only; other products require their own qualification.",
+          "此Gemini配置只用于限定用户会话；其他产品另行核验。")] },
+    ],
+  };
+  await writeFile(new URL(`./device-activation${zh ? "" : ".en"}.report.json`, import.meta.url), JSON.stringify(report, null, 2) + "\n");
+}

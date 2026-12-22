@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>设备待命不是云API standby</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · DEVICE VOICE</small><h1>设备待命，不等于云API standby</h1><p>分开激活、主动会话与业务授权。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>选择</h3>
+<p>Push to talk</p><p>Qualified local wake</p><p>Bounded cloud session</p><p>Independent business permissions</p></section><section><h3>设备群样例</h3>
+<pre>{
+  &quot;devices&quot;: 1000,
+  &quot;days&quot;: 30,
+  &quot;operating_hours&quot;: 8,
+  &quot;cloud_min&quot;: 10000
+}</pre></section><section><h3>证据</h3>
+<p>Actual devices: 0</p><p>Wake error rate: null</p><p>Power / peak: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 未启动麦克风、本地引擎或云会话。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VOICE ACTIVATION</small><h1>唤醒、轮次与身份，是3种不同检查</h1><p>听见说话，不是执行业务的授权。</p></header>
+<div class="evidence"><blockquote>设备听到了唤醒词，现在就能替客户办事吗？</blockquote><section class="decision">
+<b>Activation</b> <span class="pill">choice</span><p>遵循已批准的输入与同意策略</p>
+<small>local/cloud paths reviewed separately · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Conversation</b> <span class="pill">choice</span><p>轮次检测放在已合格会话内</p>
+<small>not an identity credential · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>另查可信身份、范围与当前确认</p>
+<small>wake event grants no business authority · Confidence: not measured · Send to a human</small></section><aside>没有实测置信度，也不做生物身份推断。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>1,000台设备，不等于1,000路常开云会话</h1><p>已知组件账本与明确分摊，不是厂商完整报价。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>KNOWN SESSION TIME</th><th>DECLARED SUBTOTAL</th></tr></thead><tbody><tr><td>bounded-session-baseline</td><td>10000 settled min</td><td>USD 900</td><td>USD 2200</td></tr><tr><td>extra-quiet-cloud-minutes</td><td>11000 settled min</td><td>USD 990</td><td>USD 2300</td></tr><tr><td>verified-api-standby</td><td>11000 settled min</td><td>USD 920</td><td>USD 2230</td></tr><tr><td>unconfirmed-session-closes</td><td>10000 settled min</td><td>USD 900</td><td>USD 2200</td></tr></tbody></table><aside>额外静音与API standby是合成的服务端计量样例，不从静音按钮推断。</aside><aside>✕ 不能用成本算术改写指定Gemini型号非always-on的用途限制。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>1,440万设备窗口分钟，不是云账单分钟</h1><p>名义可用窗口不证明采集、上传或无计费。</p></header>
+<div class="evidence"><pre>{
+  &quot;devices&quot;: 1000,
+  &quot;operating_days&quot;: 30,
+  &quot;hours_per_day&quot;: 8,
+  &quot;settled_cloud_min&quot;: 10000
+}</pre><p class="arrow">↓ deterministic unit separation</p><pre>Device window = 1000 * 30 * 8 * 60 = 14400000
+Settled cloud usage = 10000 min
+Window outside that ledger = 14390000 min
+This remainder is not a privacy attestation
+&lt;answer&gt; cloud billed seconds need their own receipts</pre><aside>本地SDK也可能触发云端复核，须核对实际路径。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>2个会话未核对，最终会话时间费仍为null</h1><p>关闭未知，不是免费闲置时间。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Unsettled sessions</td><td>0</td><td>2</td><td>not a score</td></tr><tr><td>Known settled fee</td><td>USD 900</td><td>USD 900</td><td>no invented refund</td></tr><tr><td>Final session-time fee</td><td>USD 900</td><td>null</td><td>pending reconciliation</td></tr></tbody></table><aside>完整模型费仍缺thinking用量；完整项目仍需真实报价。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>唤醒质量、功耗和首音均未实测</h1><p>验收精确硬件、SDK、模型与环境。</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>WAKE</th><th>FIRST SPEECH</th><th>POWER</th></tr></thead><tbody><tr><td>Quiet room</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Nearby media / speakers</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Simultaneous fleet activation</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>月度分钟数不能证明峰值并发或硬件性能。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 2,200是已声明分项，不是完整TCO</h1><p>包含假设的设备、激活、运行与运维分摊。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确用户会话边界</p><p>已审查端云路径</p><p>服务端用量核对</p><p>独立业务授权</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>VAD当唤醒或身份</p><p>本地演示当永不进云</p><p>设备待命当API低费standby</p><p>未确认关闭就释放预算</p></section></div><pre>SYNTHETIC DEMO · devices/inference calls 0
+Known session time 900 + assumed allocations 1300
+No cloud keyword verification/STT in fixture
+Thinking, licenses, device qualification: pending
+Source: device-activation.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 68fda1882f9293c8e0f8175402b40cc92608ee68e0322d50c946e82f0f9ed699</pre><aside>此Gemini配置只用于限定用户会话；其他产品另行核验。</aside></div>
+<footer><span>SYNTHETIC DEMO · device-activation-plane</span><span>7 / 7</span></footer></article></main></body></html>
