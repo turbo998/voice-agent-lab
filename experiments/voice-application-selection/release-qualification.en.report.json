@@ -1,0 +1,392 @@
+{
+  "topic": "voice-model-version-release-qualification",
+  "title": "Version pinning is not permanent production qualification",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "model": "gemini-live-duplex-1",
+    "surface": "live-interactions-v1beta",
+    "transport": "webrtc",
+    "audioOnlySeconds": 405000,
+    "audioVideoSeconds": 135000,
+    "standbySeconds": 60000,
+    "uncachedThinkingInputTokens": 2000000,
+    "cachedThinkingInputTokens": 1000000,
+    "thinkingOutputTokens": 500000
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "listedRates": {
+      "model": "gemini-live-duplex-1",
+      "surface": "live-interactions-v1beta",
+      "currency": "USD",
+      "audioMinute": 0.09,
+      "audioVideoMinute": 0.105,
+      "standbyMinute": 0.02,
+      "thinkingInputMillion": 1.5,
+      "cachedThinkingInputMillion": 0.075,
+      "thinkingOutputMillion": 7.5,
+      "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+      "verified": "2026-12-23",
+      "classification": "published_component_rates_not_customer_quote"
+    },
+    "sessionCost": 863.75,
+    "thinkingCost": 6.825,
+    "missing": [],
+    "modelComponentSubtotal": 870.575,
+    "contractTco": null,
+    "measuredSpeechLatencyMs": null,
+    "measuredQuality": null
+  },
+  "noStandby": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "listedRates": {
+      "model": "gemini-live-duplex-1",
+      "surface": "live-interactions-v1beta",
+      "currency": "USD",
+      "audioMinute": 0.09,
+      "audioVideoMinute": 0.105,
+      "standbyMinute": 0.02,
+      "thinkingInputMillion": 1.5,
+      "cachedThinkingInputMillion": 0.075,
+      "thinkingOutputMillion": 7.5,
+      "source": "https://aistudio.google.com/docs/models/gemini-live-duplex-1#pricing",
+      "verified": "2026-12-23",
+      "classification": "published_component_rates_not_customer_quote"
+    },
+    "sessionCost": 933.75,
+    "thinkingCost": 6.825,
+    "missing": [],
+    "modelComponentSubtotal": 940.575,
+    "contractTco": null,
+    "measuredSpeechLatencyMs": null,
+    "measuredQuality": null
+  },
+  "fixtures": [
+    {
+      "id": "fixture-A",
+      "evidenceFor": "fixture-A",
+      "servedVersion": "fixture-version-A",
+      "checks": {
+        "endpointEligible": "pass",
+        "languageQualified": "pass",
+        "voiceCompatible": "pass",
+        "brandRightsApproved": "pass",
+        "businessToolsQualified": "pass",
+        "playbackQualified": "pass",
+        "rollbackEligible": "pass",
+        "usageReconciled": "pass",
+        "governanceReviewed": "pass"
+      }
+    },
+    {
+      "id": "fixture-EU-availability",
+      "evidenceFor": "fixture-EU-availability",
+      "servedVersion": "fixture-version-A",
+      "checks": {
+        "endpointEligible": "fail",
+        "languageQualified": "pass",
+        "voiceCompatible": "pass",
+        "brandRightsApproved": "pass",
+        "businessToolsQualified": "pass",
+        "playbackQualified": "pass",
+        "rollbackEligible": "pass",
+        "usageReconciled": "pass",
+        "governanceReviewed": "pass"
+      }
+    },
+    {
+      "id": "fixture-new-alias-resolution",
+      "evidenceFor": "fixture-old-candidate",
+      "servedVersion": "fixture-version-B",
+      "checks": {
+        "endpointEligible": "pass",
+        "languageQualified": "pass",
+        "voiceCompatible": "pass",
+        "brandRightsApproved": "pass",
+        "businessToolsQualified": "pass",
+        "playbackQualified": "pass",
+        "rollbackEligible": "pass",
+        "usageReconciled": "pass",
+        "governanceReviewed": "pass"
+      }
+    },
+    {
+      "id": "fixture-missing-usage",
+      "evidenceFor": "fixture-missing-usage",
+      "servedVersion": null,
+      "checks": {
+        "endpointEligible": "pass",
+        "languageQualified": "pass",
+        "voiceCompatible": "pass",
+        "brandRightsApproved": "pass",
+        "businessToolsQualified": "pass",
+        "playbackQualified": "pass",
+        "rollbackEligible": "pass",
+        "usageReconciled": "unknown",
+        "governanceReviewed": "pass"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "fixture-A",
+      "decision": "eligible-for-human-release-review",
+      "blockers": [],
+      "changesProduction": false,
+      "independentProviderValidation": false
+    },
+    {
+      "id": "fixture-EU-availability",
+      "decision": "blocked",
+      "blockers": [
+        "endpointEligible"
+      ],
+      "changesProduction": false,
+      "independentProviderValidation": false
+    },
+    {
+      "id": "fixture-new-alias-resolution",
+      "decision": "blocked",
+      "blockers": [
+        "evidenceForDifferentCandidate"
+      ],
+      "changesProduction": false,
+      "independentProviderValidation": false
+    },
+    {
+      "id": "fixture-missing-usage",
+      "decision": "blocked",
+      "blockers": [
+        "usageReconciled",
+        "servedVersionUnknown"
+      ],
+      "changesProduction": false,
+      "independentProviderValidation": false
+    }
+  ],
+  "illustrativeNonModelAllocations": {
+    "media": 120,
+    "operations": 500,
+    "humanReview": 200,
+    "fallbackReserve": 300
+  },
+  "planningRunTotal": 1990.575,
+  "firstMonthProjectTco": null,
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://developers.deepgram.com/docs/flux/model-versions",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/working-with-models",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-gpt-live",
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE RELEASE",
+      "headline": "An unchanged alias can serve a different model version",
+      "subtitle": "Pin the complete candidate and requalify business behavior.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Model + API + endpoint",
+            "Language / voice / rights",
+            "Tools + playback",
+            "Rollback + usage"
+          ]
+        },
+        {
+          "title": "Candidate",
+          "code": "{\n  \"candidate\": \"fixture-A\",\n  \"served_version\": \"fixture-version-A\",\n  \"provider_calls\": 0\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "4 local gate fixtures",
+            "No provider benchmark",
+            "Latency / quality: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local preflight logic. Published Gemini component prices are cited, not measured usage."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ALIAS CHANGE",
+      "headline": "Evidence for candidate A cannot approve candidate B",
+      "subtitle": "This checks evidence binding, not model accuracy.",
+      "quote": "The endpoint still connects. Can we reuse last month's sign-off?",
+      "decisions": [
+        {
+          "field": "Served version",
+          "answer": "Record the resolved version/build where exposed",
+          "evidence": "provider-defined runtime metadata",
+          "action": "Confirm"
+        },
+        {
+          "field": "Evidence",
+          "answer": "Bind it to the full candidate",
+          "evidence": "local stale-evidence fixture",
+          "action": "Confirm"
+        },
+        {
+          "field": "Release",
+          "answer": "Require independent human release approval",
+          "evidence": "preflight does not change production",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No model confidence. A connected socket is not a qualified business service."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "3 of 4 local fixtures are blocked; none changes production",
+      "subtitle": "Deterministic preflight fixtures, not a model pass rate.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / PREFLIGHT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "fixture-A",
+          "candidate-specific evidence",
+          "eligible-for-human-release-review",
+          "Human review"
+        ],
+        [
+          "fixture-EU-availability",
+          "candidate-specific evidence",
+          "blocked",
+          "endpointEligible"
+        ],
+        [
+          "fixture-new-alias-resolution",
+          "candidate-specific evidence",
+          "blocked",
+          "evidenceForDifferentCandidate"
+        ],
+        [
+          "fixture-missing-usage",
+          "candidate-specific evidence",
+          "blocked",
+          "usageReconciled, servedVersionUnknown"
+        ]
+      ],
+      "notes": [
+        "Every required status must be explicit; unknown is not a pass.",
+        "✕ The negative fixtures are intentional policy cases, not measured model misses."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "10,000 planned minutes produce USD 870.58 in model components",
+      "subtitle": "Official component rates × synthetic usage; full customer TCO is null.",
+      "input": "{\n  \"audio_only_min\": 6750,\n  \"audio_video_min\": 2250,\n  \"observed_standby_min\": 1000,\n  \"uncached_input_tokens\": 2000000,\n  \"cached_input_tokens\": 1000000,\n  \"output_tokens\": 500000\n}",
+      "transition": "documented component meter",
+      "verifier": "Session = 6750*0.09 + 2250*0.105 + 1000*0.02\n        = USD 863.75\nThinking = 2*1.50 + 1*0.075 + 0.5*7.50\n         = USD 6.825\n<answer> model components USD 870.575",
+      "notes": [
+        "Exact model/API and supported WebRTC standby only; do not infer standby from client mute."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "No standby adds USD 70 for these 1,000 minutes",
+      "subtitle": "Billing sensitivity; no interaction or quality improvement is claimed.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Confirmed standby",
+          "1,000 min",
+          "0 min",
+          "-1,000 min"
+        ],
+        [
+          "Model component subtotal",
+          "870.575",
+          "940.575",
+          "+USD 70"
+        ],
+        [
+          "New version quality",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Missing thinking usage makes the component subtotal null rather than free."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "A documented capability is not a measured application SLA",
+      "subtitle": "Test exact model, API, voice, language and tool path.",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "CANDIDATE",
+        "CURRENT",
+        "TIMING"
+      ],
+      "rows": [
+        [
+          "1 concurrent session",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "10 concurrent sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "40 concurrent sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ]
+      ],
+      "notes": [
+        "Page fingerprints are not runtime model-build evidence."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Pin evidence; plan retirement and rollback separately",
+      "subtitle": "Version names, defaults, builds and API surfaces differ.",
+      "good": [
+        "Exact endpoint eligibility",
+        "Observed model metadata",
+        "Business outcome acceptance",
+        "Still-supported rollback target"
+      ],
+      "bad": [
+        "Alias means latest everywhere",
+        "Pinned means immutable forever",
+        "Preview sold as production SLA",
+        "Green preflight as deployment approval"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider calls 0\nNo deployment, model or production settings changed\nPublished Gemini rates checked 2026-12-23\nSources and exact scope in bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Full quotes, production audio and release approval remain pending."
+      ]
+    }
+  ]
+}

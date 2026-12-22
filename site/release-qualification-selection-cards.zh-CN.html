@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>固定版本不等于永久通过生产验收</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE RELEASE</small><h1>别名不改，实际服务版本也可能变</h1><p>固定完整候选配置，重新验收业务行为。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Model + API + endpoint</p><p>Language / voice / rights</p><p>Tools + playback</p><p>Rollback + usage</p></section><section><h3>候选</h3>
+<pre>{
+  &quot;candidate&quot;: &quot;fixture-A&quot;,
+  &quot;served_version&quot;: &quot;fixture-version-A&quot;,
+  &quot;provider_calls&quot;: 0
+}</pre></section><section><h3>证据</h3>
+<p>4 local gate fixtures</p><p>No provider benchmark</p><p>Latency / quality: null</p></section></div><aside>SYNTHETIC DEMO · 本地预检逻辑。Gemini组件单价有官方来源，但usage并非实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ALIAS CHANGE</small><h1>候选A的证据不能批准候选B</h1><p>这里只核对证据绑定，不测模型准确率。</p></header>
+<div class="evidence"><blockquote>端点还能连通，可以沿用上个月验收吗？</blockquote><section class="decision">
+<b>Served version</b> <span class="pill">choice</span><p>记录可获得的实际版本/构建</p>
+<small>provider-defined runtime metadata · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Evidence</b> <span class="pill">choice</span><p>绑定完整候选配置</p>
+<small>local stale-evidence fixture · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Release</b> <span class="pill">choice</span><p>仍须独立人工发布批准</p>
+<small>preflight does not change production · Confidence: not measured · Send to a human</small></section><aside>没有模型置信度。能连接不等于业务服务已验收。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>4个本地样例拦下3个，均不修改生产</h1><p>确定性预检样例，不是模型通过率。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / PREFLIGHT</th><th>ACTION</th></tr></thead><tbody><tr><td>fixture-A</td><td>candidate-specific evidence</td><td>eligible-for-human-release-review</td><td>Human review</td></tr><tr><td>fixture-EU-availability</td><td>candidate-specific evidence</td><td>blocked</td><td>endpointEligible</td></tr><tr><td>fixture-new-alias-resolution</td><td>candidate-specific evidence</td><td>blocked</td><td>evidenceForDifferentCandidate</td></tr><tr><td>fixture-missing-usage</td><td>candidate-specific evidence</td><td>blocked</td><td>usageReconciled, servedVersionUnknown</td></tr></tbody></table><aside>所有必需状态都须明确；未知不算通过。</aside><aside>✕ 反例是设计的策略样例，不是实测模型失误。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>10,000预算分钟产生USD 870.58模型组件费</h1><p>官方组件费率×合成usage；完整客户TCO仍为null。</p></header>
+<div class="evidence"><pre>{
+  &quot;audio_only_min&quot;: 6750,
+  &quot;audio_video_min&quot;: 2250,
+  &quot;observed_standby_min&quot;: 1000,
+  &quot;uncached_input_tokens&quot;: 2000000,
+  &quot;cached_input_tokens&quot;: 1000000,
+  &quot;output_tokens&quot;: 500000
+}</pre><p class="arrow">↓ documented component meter</p><pre>Session = 6750*0.09 + 2250*0.105 + 1000*0.02
+        = USD 863.75
+Thinking = 2*1.50 + 1*0.075 + 0.5*7.50
+         = USD 6.825
+&lt;answer&gt; model components USD 870.575</pre><aside>仅适用精确模型/API及受支持的WebRTC standby；不能从客户端静音推断。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>这1,000分钟不进standby，组件费增加USD 70</h1><p>计费敏感性，不主张交互或质量提升。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Confirmed standby</td><td>1,000 min</td><td>0 min</td><td>-1,000 min</td></tr><tr><td>Model component subtotal</td><td>870.575</td><td>940.575</td><td>+USD 70</td></tr><tr><td>New version quality</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>缺少thinking usage时组件总价为null，不算免费。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>文档有能力，不等于应用SLA已实测</h1><p>验收精确模型、API、声音、语言与工具路径。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>CANDIDATE</th><th>CURRENT</th><th>TIMING</th></tr></thead><tbody><tr><td>1 concurrent session</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>10 concurrent sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>40 concurrent sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr></tbody></table><aside>页面指纹不是运行时模型构建证据。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>绑定证据，另做退役与回滚计划</h1><p>版本名、默认值、构建与API表面不同。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>精确端点资格</p><p>实际模型元数据</p><p>业务结果验收</p><p>仍受支持的回滚目标</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>别名等于全球最新</p><p>pin等于永久不变</p><p>预览当生产SLA</p><p>预检通过当发布批准</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+No deployment, model or production settings changed
+Published Gemini rates checked 2026-12-23
+Sources and exact scope in bilingual FAQ
+License: repository LICENSE
+Report SHA256: 34420adc970a488d0504fec24d2045aec03f01c049a343d92dff33efbb649798</pre><aside>完整报价、生产音频与发布批准仍待取得。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-model-version-release-qualification</span><span>7 / 7</span></footer></article></main></body></html>
