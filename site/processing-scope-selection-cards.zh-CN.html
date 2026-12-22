@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>资源区域不是完整语音数据边界</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE DATA BOUNDARIES</small><h1>一个资源区域，定义不了7个处理环节</h1><p>媒体、模型、工具、遥测与存储分别检查。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Purpose + data classes</p><p>Processing boundary</p><p>Storage + retention</p><p>Fallback + evidence</p></section><section><h3>政策样例</h3>
+<pre>{
+  &quot;candidate&quot;: &quot;fixture-config-A&quot;,
+  &quot;required_hops&quot;: 7,
+  &quot;allowed_zone&quot;: &quot;fixture-approved-zone&quot;
+}</pre></section><section><h3>证据</h3>
+<p>5 local inventory fixtures</p><p>Provider calls: 0</p><p>Legal certification: false</p></section></div><aside>SYNTHETIC DEMO · 样例标签不是供应商证明、实际司法辖区或法律结论。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LOCAL STORAGE</small><h1>本地存储不能替全球推理过关</h1><p>处理地点与持久化是两个问题。</p></header>
+<div class="evidence"><blockquote>录音留在本地，就证明实时模型也在本地处理吗？</blockquote><section class="decision">
+<b>Model</b> <span class="pill">choice</span><p>核对精确模型的推理范围</p>
+<small>separate provider model table · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Voice features</b> <span class="pill">choice</span><p>STT、HD声音与Avatar分别核对</p>
+<small>separate speech-feature scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Approval</b> <span class="pill">choice</span><p>完整数据流仍需架构与隐私评审</p>
+<small>local preflight is not a certificate · Confidence: not measured · Send to a human</small></section><aside>没有模型置信度。不录音不等于不处理。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>5个数据流样例有4个被拦待审</h1><p>确定性政策匹配，不是合规认证。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>PREFLIGHT RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>complete-inventory</td><td>all declared hops</td><td>eligible-for-architecture-review</td><td>Human review</td></tr><tr><td>local-storage-global-model</td><td>all declared hops</td><td>blocked-for-review</td><td>llm:processing-boundary</td></tr><tr><td>global-telemetry</td><td>all declared hops</td><td>blocked-for-review</td><td>telemetry:processing-boundary</td></tr><tr><td>missing-output-evidence</td><td>all declared hops</td><td>blocked-for-review</td><td>speech-output:inventory-missing</td></tr><tr><td>unapproved-fallback</td><td>all declared hops</td><td>blocked-for-review</td><td>fallback-model:processing-boundary</td></tr></tbody></table><aside>每个必需环节都要在册；新增fallback也检查。</aside><aside>✕ 反例是设计的架构样例，不是实测供应商违规。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>备用模型也是一个待审核处理环节</h1><p>可用性不能覆盖声明的数据政策。</p></header>
+<div class="evidence"><pre>{
+  &quot;hop&quot;: &quot;fallback-model&quot;,
+  &quot;data&quot;: [
+    &quot;audio&quot;,
+    &quot;transcript&quot;
+  ],
+  &quot;processing&quot;: &quot;global&quot;,
+  &quot;required&quot;: &quot;fixture-approved-zone&quot;
+}</pre><p class="arrow">↓ deterministic inventory check</p><pre>require all mandatory hops
+check every primary and fallback processor
+check storage separately from processing
+bind review evidence to this candidate
+reject unknown scope or disallowed fields
+&lt;answer&gt; architecture review, not legal approval</pre><aside>不能只凭主机名、region字符串、加密或store=false推断边界。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>本预算关录音减少USD 2.40，不改变推理边界</h1><p>负载、存储和美元输入全部是假设。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Stored archive footprint</td><td>120 GB</td><td>0 GB</td><td>-120 GB</td></tr><tr><td>Storage allocation</td><td>USD 2.40</td><td>USD 0.00</td><td>-USD 2.40</td></tr><tr><td>Global model fixture</td><td>blocked</td><td>still blocked</td><td>not a score</td></tr></tbody></table><aside>这里的零存储是明确情景，不是把未知价格填零。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>处理范围不能推导出延迟排名</h1><p>未测客户端播放或区域内切换时延。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>APPROVED PATH</th><th>APPROVED FALLBACK</th><th>TIMING</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>40 sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr></tbody></table><aside>未获准全球路径不是可承诺的SLA兜底。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>本例运营预算USD 2,552.40</h1><p>不由此得出客户报价或法律资格。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>完整处理者清单</p><p>精确组件范围证据</p><p>最少工具/日志字段</p><p>已审查同边界替代方案</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>资源区域当全链保证</p><p>不录音当不处理</p><p>脱敏ID当完全匿名</p><p>未审批切便宜全球兜底</p></section></div><pre>SYNTHETIC DEMO · no live deployment checked
+Actual contracts, legal approval, latency: pending
+Source: processing-scope.mjs + bilingual FAQ
+No customer data is included
+License: repository LICENSE
+Report SHA256: dec1e855db211fbab502675839cbbfe88a0dfdd839bb3433124f6a4d95dfa8af</pre><aside>2026-12-23核验官方范围；隐私与法律评审仍独立完成。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>7 / 7</span></footer></article></main></body></html>

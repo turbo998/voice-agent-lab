@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Resource region is not the complete voice data boundary</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE DATA BOUNDARIES</small><h1>One resource region does not define 7 processing hops</h1><p>Inspect media, models, tools, telemetry and storage separately.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Purpose + data classes</p><p>Processing boundary</p><p>Storage + retention</p><p>Fallback + evidence</p></section><section><h3>Policy fixture</h3>
+<pre>{
+  &quot;candidate&quot;: &quot;fixture-config-A&quot;,
+  &quot;required_hops&quot;: 7,
+  &quot;allowed_zone&quot;: &quot;fixture-approved-zone&quot;
+}</pre></section><section><h3>Evidence</h3>
+<p>5 local inventory fixtures</p><p>Provider calls: 0</p><p>Legal certification: false</p></section></div><aside>SYNTHETIC DEMO · Fixture labels are not vendor attestations, jurisdictions or legal conclusions.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LOCAL STORAGE</small><h1>Local storage cannot qualify global inference</h1><p>Processing and persistence are independent questions.</p></header>
+<div class="evidence"><blockquote>Our recordings stay locally. Does that prove the live model stays locally too?</blockquote><section class="decision">
+<b>Model</b> <span class="pill">choice</span><p>Check its exact inference scope</p>
+<small>separate provider model table · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Voice features</b> <span class="pill">choice</span><p>Check STT, HD voice and avatar independently</p>
+<small>separate speech-feature scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Approval</b> <span class="pill">choice</span><p>Keep the full flow in architecture/privacy review</p>
+<small>local preflight is not a certificate · Confidence: not measured · Send to a human</small></section><aside>No model confidence. 'Not recorded' does not mean 'not processed'.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>4 of 5 inventory fixtures are blocked for review</h1><p>Deterministic policy matching, not compliance certification.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>PREFLIGHT RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>complete-inventory</td><td>all declared hops</td><td>eligible-for-architecture-review</td><td>Human review</td></tr><tr><td>local-storage-global-model</td><td>all declared hops</td><td>blocked-for-review</td><td>llm:processing-boundary</td></tr><tr><td>global-telemetry</td><td>all declared hops</td><td>blocked-for-review</td><td>telemetry:processing-boundary</td></tr><tr><td>missing-output-evidence</td><td>all declared hops</td><td>blocked-for-review</td><td>speech-output:inventory-missing</td></tr><tr><td>unapproved-fallback</td><td>all declared hops</td><td>blocked-for-review</td><td>fallback-model:processing-boundary</td></tr></tbody></table><aside>Every required hop must be present; extra fallback hops are checked too.</aside><aside>✕ The negative fixtures are intentional architecture examples, not measured provider violations.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>A fallback model is another reviewed processing hop</h1><p>Availability does not override the declared data policy.</p></header>
+<div class="evidence"><pre>{
+  &quot;hop&quot;: &quot;fallback-model&quot;,
+  &quot;data&quot;: [
+    &quot;audio&quot;,
+    &quot;transcript&quot;
+  ],
+  &quot;processing&quot;: &quot;global&quot;,
+  &quot;required&quot;: &quot;fixture-approved-zone&quot;
+}</pre><p class="arrow">↓ deterministic inventory check</p><pre>require all mandatory hops
+check every primary and fallback processor
+check storage separately from processing
+bind review evidence to this candidate
+reject unknown scope or disallowed fields
+&lt;answer&gt; architecture review, not legal approval</pre><aside>Do not infer scope from a hostname, region string, encryption or store=false alone.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>No recording reduces this budget by USD 2.40, not the inference scope</h1><p>All workload, storage and dollar inputs are hypothetical.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Stored archive footprint</td><td>120 GB</td><td>0 GB</td><td>-120 GB</td></tr><tr><td>Storage allocation</td><td>USD 2.40</td><td>USD 0.00</td><td>-USD 2.40</td></tr><tr><td>Global model fixture</td><td>blocked</td><td>still blocked</td><td>not a score</td></tr></tbody></table><aside>Zero storage here is an explicit scenario, not an unknown price filled with zero.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Processing scope does not establish a latency ranking</h1><p>No client playback or regional failover timing is measured.</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>APPROVED PATH</th><th>APPROVED FALLBACK</th><th>TIMING</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>40 sessions</td><td>not measured</td><td>not measured</td><td>PoC</td></tr></tbody></table><aside>An unapproved global route is not a valid SLA fallback.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>The illustrative operating budget is USD 2,552.40</h1><p>No customer quote or legal qualification follows from it.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Complete processor inventory</p><p>Exact component scope evidence</p><p>Minimized tool/log fields</p><p>Reviewed in-boundary alternatives</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Resource region as blanket guarantee</p><p>No recording as no processing</p><p>Redacted IDs assumed anonymous</p><p>Cheaper global fallback without approval</p></section></div><pre>SYNTHETIC DEMO · no live deployment checked
+Actual contracts, legal approval, latency: pending
+Source: processing-scope.mjs + bilingual FAQ
+No customer data is included
+License: repository LICENSE
+Report SHA256: 03eae86fc2a992e0db543916fc5df5580db4c924260a92cb76ddb5f84b32013f</pre><aside>Official scope sources checked 2026-12-23; privacy/legal review remains independent.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-processing-scope</span><span>7 / 7</span></footer></article></main></body></html>

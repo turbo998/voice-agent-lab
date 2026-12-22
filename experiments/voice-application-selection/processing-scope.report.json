@@ -1,0 +1,755 @@
+{
+  "topic": "voice-processing-scope",
+  "title": "资源区域不是完整语音数据边界",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "policy": {
+    "candidate": "fixture-config-A",
+    "processingBoundaries": [
+      "fixture-approved-zone"
+    ],
+    "storageBoundaries": [
+      "fixture-approved-zone"
+    ],
+    "requiredHops": [
+      "media",
+      "speech-input",
+      "llm",
+      "speech-output",
+      "tools",
+      "telemetry",
+      "recording"
+    ],
+    "allowedDataClasses": [
+      "audio",
+      "transcript",
+      "approved-case-fields",
+      "redacted-diagnostics"
+    ]
+  },
+  "fixtures": [
+    {
+      "id": "complete-inventory",
+      "hops": [
+        {
+          "id": "media",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-input",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "llm",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-output",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "tools",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "approved-case-fields"
+          ]
+        },
+        {
+          "id": "telemetry",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "redacted-diagnostics"
+          ]
+        },
+        {
+          "id": "recording",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-storage-global-model",
+      "hops": [
+        {
+          "id": "media",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-input",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "llm",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "global",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-output",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "tools",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "approved-case-fields"
+          ]
+        },
+        {
+          "id": "telemetry",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "redacted-diagnostics"
+          ]
+        },
+        {
+          "id": "recording",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global-telemetry",
+      "hops": [
+        {
+          "id": "media",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-input",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "llm",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-output",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "tools",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "approved-case-fields"
+          ]
+        },
+        {
+          "id": "telemetry",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "global",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "redacted-diagnostics"
+          ]
+        },
+        {
+          "id": "recording",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing-output-evidence",
+      "hops": [
+        {
+          "id": "media",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-input",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "llm",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "tools",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "approved-case-fields"
+          ]
+        },
+        {
+          "id": "telemetry",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "redacted-diagnostics"
+          ]
+        },
+        {
+          "id": "recording",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unapproved-fallback",
+      "hops": [
+        {
+          "id": "media",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-input",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "llm",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "speech-output",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "tools",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "approved-case-fields"
+          ]
+        },
+        {
+          "id": "telemetry",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "redacted-diagnostics"
+          ]
+        },
+        {
+          "id": "recording",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "fixture-approved-zone",
+          "storageBoundary": "fixture-approved-zone",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        },
+        {
+          "id": "fallback-model",
+          "review": "verified-fixture",
+          "evidenceFor": "fixture-config-A",
+          "processingBoundary": "global",
+          "storageBoundary": "not-stored",
+          "dataClasses": [
+            "audio",
+            "transcript"
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "complete-inventory",
+      "decision": "eligible-for-architecture-review",
+      "blockers": [],
+      "providerCalls": 0,
+      "changesDeployment": false,
+      "legalComplianceCertified": false
+    },
+    {
+      "id": "local-storage-global-model",
+      "decision": "blocked-for-review",
+      "blockers": [
+        "llm:processing-boundary"
+      ],
+      "providerCalls": 0,
+      "changesDeployment": false,
+      "legalComplianceCertified": false
+    },
+    {
+      "id": "global-telemetry",
+      "decision": "blocked-for-review",
+      "blockers": [
+        "telemetry:processing-boundary"
+      ],
+      "providerCalls": 0,
+      "changesDeployment": false,
+      "legalComplianceCertified": false
+    },
+    {
+      "id": "missing-output-evidence",
+      "decision": "blocked-for-review",
+      "blockers": [
+        "speech-output:inventory-missing"
+      ],
+      "providerCalls": 0,
+      "changesDeployment": false,
+      "legalComplianceCertified": false
+    },
+    {
+      "id": "unapproved-fallback",
+      "decision": "blocked-for-review",
+      "blockers": [
+        "fallback-model:processing-boundary"
+      ],
+      "providerCalls": 0,
+      "changesDeployment": false,
+      "legalComplianceCertified": false
+    }
+  ],
+  "budgetInput": {
+    "minutes": 10000,
+    "archiveMbPerMinute": 2,
+    "retentionBillingMonths": 3,
+    "copies": 2,
+    "storagePerGbMonth": 0.02,
+    "modelPerMinute": 0.1,
+    "channelPerMinute": 0.015,
+    "observabilityPerMinute": 0.01,
+    "privateConnectivity": 200,
+    "governanceOperations": 600,
+    "humanReview": 500
+  },
+  "budget": {
+    "provenance": "synthetic",
+    "newArchiveGb": 20,
+    "steadyStoredGb": 120,
+    "storageCost": 2.4,
+    "components": {
+      "model": 1000,
+      "channel": 150,
+      "observability": 100,
+      "storage": 2.4,
+      "privateConnectivity": 200,
+      "governanceOperations": 600,
+      "humanReview": 500
+    },
+    "planningTotal": 2552.4,
+    "actualContractTco": null,
+    "actualProcessingVerified": false,
+    "deletionProven": false,
+    "measuredSpeechLatencyMs": null
+  },
+  "noRecording": {
+    "provenance": "synthetic",
+    "newArchiveGb": 20,
+    "steadyStoredGb": 0,
+    "storageCost": 0,
+    "components": {
+      "model": 1000,
+      "channel": 150,
+      "observability": 100,
+      "storage": 0,
+      "privateConnectivity": 200,
+      "governanceOperations": 600,
+      "humanReview": 500
+    },
+    "planningTotal": 2550,
+    "actualContractTco": null,
+    "actualProcessingVerified": false,
+    "deletionProven": false,
+    "measuredSpeechLatencyMs": null
+  },
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/regions?tabs=voice-live",
+    "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/voice-live/data-privacy-security",
+    "https://docs.cloud.google.com/gemini/platform/resources/data-residency",
+    "https://docs.cloud.google.com/gemini/platform/resources/locations"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE DATA BOUNDARIES",
+      "headline": "一个资源区域，定义不了7个处理环节",
+      "subtitle": "媒体、模型、工具、遥测与存储分别检查。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Purpose + data classes",
+            "Processing boundary",
+            "Storage + retention",
+            "Fallback + evidence"
+          ]
+        },
+        {
+          "title": "政策样例",
+          "code": "{\n  \"candidate\": \"fixture-config-A\",\n  \"required_hops\": 7,\n  \"allowed_zone\": \"fixture-approved-zone\"\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "5 local inventory fixtures",
+            "Provider calls: 0",
+            "Legal certification: false"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 样例标签不是供应商证明、实际司法辖区或法律结论。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: LOCAL STORAGE",
+      "headline": "本地存储不能替全球推理过关",
+      "subtitle": "处理地点与持久化是两个问题。",
+      "quote": "录音留在本地，就证明实时模型也在本地处理吗？",
+      "decisions": [
+        {
+          "field": "Model",
+          "answer": "核对精确模型的推理范围",
+          "evidence": "separate provider model table",
+          "action": "Confirm"
+        },
+        {
+          "field": "Voice features",
+          "answer": "STT、HD声音与Avatar分别核对",
+          "evidence": "separate speech-feature scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "Approval",
+          "answer": "完整数据流仍需架构与隐私评审",
+          "evidence": "local preflight is not a certificate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "没有模型置信度。不录音不等于不处理。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "5个数据流样例有4个被拦待审",
+      "subtitle": "确定性政策匹配，不是合规认证。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "PREFLIGHT RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "complete-inventory",
+          "all declared hops",
+          "eligible-for-architecture-review",
+          "Human review"
+        ],
+        [
+          "local-storage-global-model",
+          "all declared hops",
+          "blocked-for-review",
+          "llm:processing-boundary"
+        ],
+        [
+          "global-telemetry",
+          "all declared hops",
+          "blocked-for-review",
+          "telemetry:processing-boundary"
+        ],
+        [
+          "missing-output-evidence",
+          "all declared hops",
+          "blocked-for-review",
+          "speech-output:inventory-missing"
+        ],
+        [
+          "unapproved-fallback",
+          "all declared hops",
+          "blocked-for-review",
+          "fallback-model:processing-boundary"
+        ]
+      ],
+      "notes": [
+        "每个必需环节都要在册；新增fallback也检查。",
+        "✕ 反例是设计的架构样例，不是实测供应商违规。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "备用模型也是一个待审核处理环节",
+      "subtitle": "可用性不能覆盖声明的数据政策。",
+      "input": "{\n  \"hop\": \"fallback-model\",\n  \"data\": [\n    \"audio\",\n    \"transcript\"\n  ],\n  \"processing\": \"global\",\n  \"required\": \"fixture-approved-zone\"\n}",
+      "transition": "deterministic inventory check",
+      "verifier": "require all mandatory hops\ncheck every primary and fallback processor\ncheck storage separately from processing\nbind review evidence to this candidate\nreject unknown scope or disallowed fields\n<answer> architecture review, not legal approval",
+      "notes": [
+        "不能只凭主机名、region字符串、加密或store=false推断边界。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "本预算关录音减少USD 2.40，不改变推理边界",
+      "subtitle": "负载、存储和美元输入全部是假设。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Stored archive footprint",
+          "120 GB",
+          "0 GB",
+          "-120 GB"
+        ],
+        [
+          "Storage allocation",
+          "USD 2.40",
+          "USD 0.00",
+          "-USD 2.40"
+        ],
+        [
+          "Global model fixture",
+          "blocked",
+          "still blocked",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "这里的零存储是明确情景，不是把未知价格填零。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "处理范围不能推导出延迟排名",
+      "subtitle": "未测客户端播放或区域内切换时延。",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "APPROVED PATH",
+        "APPROVED FALLBACK",
+        "TIMING"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          "40 sessions",
+          "not measured",
+          "not measured",
+          "PoC"
+        ]
+      ],
+      "notes": [
+        "未获准全球路径不是可承诺的SLA兜底。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "本例运营预算USD 2,552.40",
+      "subtitle": "不由此得出客户报价或法律资格。",
+      "good": [
+        "完整处理者清单",
+        "精确组件范围证据",
+        "最少工具/日志字段",
+        "已审查同边界替代方案"
+      ],
+      "bad": [
+        "资源区域当全链保证",
+        "不录音当不处理",
+        "脱敏ID当完全匿名",
+        "未审批切便宜全球兜底"
+      ],
+      "readiness": "SYNTHETIC DEMO · no live deployment checked\nActual contracts, legal approval, latency: pending\nSource: processing-scope.mjs + bilingual FAQ\nNo customer data is included\nLicense: repository LICENSE",
+      "notes": [
+        "2026-12-23核验官方范围；隐私与法律评审仍独立完成。"
+      ]
+    }
+  ]
+}
