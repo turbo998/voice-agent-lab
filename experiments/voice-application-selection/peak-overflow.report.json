@@ -1,0 +1,511 @@
+{
+  "topic": "contact-center-peak-overflow",
+  "title": "多开AI不消除人工队列瓶颈",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_calls_placed": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "arrivalsPerHour": 900,
+    "peakHours": 1,
+    "aiMinutesPerCase": 4,
+    "handoffShare": 0.35,
+    "consultationMinutes": 0.75,
+    "aiStreamsDuringConsultation": 2,
+    "humanMinutesAfterConsultation": 8,
+    "aiSlots": 50,
+    "humanAgents": 40,
+    "humanCallbackShare": 0.4,
+    "drainHours": 2,
+    "futureInboundPerHour": 200,
+    "targetSeconds": 20
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "actualCallsPlaced": 0,
+    "actualModelLatencyMs": null,
+    "peak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": false,
+      "humanArrivalsPerHour": 315,
+      "human": {
+        "offeredLoad": 45.9375,
+        "utilization": 1.1484375,
+        "stable": false,
+        "waitProbability": null,
+        "expectedWaitSeconds": null,
+        "withinTargetProbability": null
+      }
+    },
+    "callbackPeak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": false,
+      "humanArrivalsPerHour": 189,
+      "human": {
+        "offeredLoad": 27.5625,
+        "utilization": 0.6890625,
+        "stable": true,
+        "waitProbability": 0.017269970272424075,
+        "expectedWaitSeconds": 0.7289836697907651,
+        "withinTargetProbability": 0.9892472703098475
+      }
+    },
+    "callbackPlans": 126,
+    "aiCallbackAssumption": "No AI capacity reduction is credited for human callbacks; actual consultation/verification timing needs traces.",
+    "future": {
+      "newCustomerCasesPerHour": 200,
+      "callbackHumanArrivalsPerHour": 63,
+      "humanArrivalsPerHour": 133,
+      "aiCallbackCapacityValidated": false,
+      "human": {
+        "offeredLoad": 19.395833333333332,
+        "utilization": 0.4848958333333333,
+        "stable": true,
+        "waitProbability": 0.000028926356484480455,
+        "expectedWaitSeconds": 0.0007370517526884806,
+        "withinTargetProbability": 0.9999868050717315
+      }
+    },
+    "assumptions": "Stationary Poisson arrivals, exponential human service, identical agents, infinite patience; not a production queue or finite-burst forecast."
+  },
+  "aiOnly": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "actualCallsPlaced": 0,
+    "actualModelLatencyMs": null,
+    "peak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": true,
+      "humanArrivalsPerHour": 315,
+      "human": {
+        "offeredLoad": 45.9375,
+        "utilization": 1.1484375,
+        "stable": false,
+        "waitProbability": null,
+        "expectedWaitSeconds": null,
+        "withinTargetProbability": null
+      }
+    },
+    "callbackPeak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": true,
+      "humanArrivalsPerHour": 189,
+      "human": {
+        "offeredLoad": 27.5625,
+        "utilization": 0.6890625,
+        "stable": true,
+        "waitProbability": 0.017269970272424075,
+        "expectedWaitSeconds": 0.7289836697907651,
+        "withinTargetProbability": 0.9892472703098475
+      }
+    },
+    "callbackPlans": 126,
+    "aiCallbackAssumption": "No AI capacity reduction is credited for human callbacks; actual consultation/verification timing needs traces.",
+    "future": {
+      "newCustomerCasesPerHour": 200,
+      "callbackHumanArrivalsPerHour": 63,
+      "humanArrivalsPerHour": 133,
+      "aiCallbackCapacityValidated": false,
+      "human": {
+        "offeredLoad": 19.395833333333332,
+        "utilization": 0.4848958333333333,
+        "stable": true,
+        "waitProbability": 0.000028926356484480455,
+        "expectedWaitSeconds": 0.0007370517526884806,
+        "withinTargetProbability": 0.9999868050717315
+      }
+    },
+    "assumptions": "Stationary Poisson arrivals, exponential human service, identical agents, infinite patience; not a production queue or finite-burst forecast."
+  },
+  "paired": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "actualCallsPlaced": 0,
+    "actualModelLatencyMs": null,
+    "peak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": true,
+      "humanArrivalsPerHour": 315,
+      "human": {
+        "offeredLoad": 45.9375,
+        "utilization": 0.765625,
+        "stable": true,
+        "waitProbability": 0.030733660141589993,
+        "expectedWaitSeconds": 1.1473899786193595,
+        "withinTargetProbability": 0.9820130914627258
+      }
+    },
+    "callbackPeak": {
+      "arrivalsPerHour": 900,
+      "aiOfferedLoad": 67.875,
+      "aiMeanLoadBelowSlots": true,
+      "humanArrivalsPerHour": 189,
+      "human": {
+        "offeredLoad": 27.5625,
+        "utilization": 0.459375,
+        "stable": true,
+        "waitProbability": 6.248902901106916e-8,
+        "expectedWaitSeconds": 0.0000010113831285028536,
+        "withinTargetProbability": 0.9999999818389949
+      }
+    },
+    "callbackPlans": 126,
+    "aiCallbackAssumption": "No AI capacity reduction is credited for human callbacks; actual consultation/verification timing needs traces.",
+    "future": {
+      "newCustomerCasesPerHour": 200,
+      "callbackHumanArrivalsPerHour": 63,
+      "humanArrivalsPerHour": 133,
+      "aiCallbackCapacityValidated": false,
+      "human": {
+        "offeredLoad": 19.395833333333332,
+        "utilization": 0.32326388888888885,
+        "stable": true,
+        "waitProbability": 1.2257701099928562e-13,
+        "expectedWaitSeconds": 1.5848849036336566e-12,
+        "withinTargetProbability": 0.9999999999999739
+      }
+    },
+    "assumptions": "Stationary Poisson arrivals, exponential human service, identical agents, infinite patience; not a production queue or finite-burst forecast."
+  },
+  "accountingInput": {
+    "cases": 2500,
+    "initialAiMinutesPerCase": 4,
+    "handoffShare": 0.35,
+    "consultationMinutes": 0.75,
+    "humanMinutesPerHandoff": 8,
+    "aiStreamsDuringConsultation": 2,
+    "phoneLegsDuringConsultation": 2,
+    "phoneLegsAfterHandoff": 2,
+    "phoneLegRate": 0.015,
+    "humanMinuteRate": 0.5,
+    "arrivalsPerHour": 900,
+    "planningUtilization": 0.7,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiSessionMinuteRate": 0.1,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0
+      }
+    ]
+  },
+  "accounting": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "firstMeaningfulAudioMs": null,
+    "initialAiMinutes": 10000,
+    "handoffs": 875,
+    "consultationWallMinutes": 656.25,
+    "aiSessionMinutes": 11312.5,
+    "humanTalkMinutes": 7000,
+    "humanMinutes": 7656.25,
+    "phoneLegMinutes": 25312.5,
+    "phoneCost": 379.6875,
+    "humanCost": 3828.125,
+    "meanAiSessions": 67.875,
+    "meanBusyHumans": 45.9375,
+    "planningAiSlots": 97,
+    "planningHumanSlots": 66,
+    "paths": [
+      {
+        "id": "self-operated-overlay",
+        "aiCost": 1131.25,
+        "operations": 1500,
+        "migrationAllocation": 0,
+        "licenseOverlap": 0,
+        "total": 6839.0625,
+        "perInitialAiMinute": 0.68390625
+      }
+    ]
+  },
+  "budgetAssumptions": {
+    "aiCapacityReservation": 300,
+    "humanCapacityReservation": 1200,
+    "callbackOperations": 350,
+    "offerMinutes": 0.5,
+    "ivrPerMinute": 0.03,
+    "phoneLegPerMinute": 0.015,
+    "attemptsPerCallback": 1.2,
+    "costPerAttempt": 0.04
+  },
+  "budget": {
+    "baseTotal": 6839.0625,
+    "budgetCallbacks": 350,
+    "callbackAttempts": 420,
+    "offerCost": 7.875,
+    "attemptCost": 16.8,
+    "callbackTotal": 7513.7375,
+    "pairedCapacityTotal": 8339.0625,
+    "actualContractTco": null
+  },
+  "queueTiers": [
+    {
+      "arrivals": 600,
+      "current": {
+        "offeredLoad": 30.625,
+        "utilization": 0.765625,
+        "stable": true,
+        "waitProbability": 0.07166886166982533,
+        "expectedWaitSeconds": 4.013456253510219,
+        "withinTargetProbability": 0.9498552657046861
+      },
+      "expanded": {
+        "offeredLoad": 30.625,
+        "utilization": 0.6805555555555556,
+        "stable": true,
+        "waitProbability": 0.009783783050625895,
+        "expectedWaitSeconds": 0.3573207722837283,
+        "withinTargetProbability": 0.9943417923263878
+      }
+    },
+    {
+      "arrivals": 700,
+      "current": {
+        "offeredLoad": 35.72916666666666,
+        "utilization": 0.8932291666666664,
+        "stable": true,
+        "waitProbability": 0.3834700924606483,
+        "expectedWaitSeconds": 47.13876258540641,
+        "withinTargetProbability": 0.6741089186322697
+      },
+      "expanded": {
+        "offeredLoad": 35.72916666666666,
+        "utilization": 0.7939814814814813,
+        "stable": true,
+        "waitProbability": 0.09305970264361857,
+        "expectedWaitSeconds": 5.269897767683563,
+        "withinTargetProbability": 0.9346297901427962
+      }
+    },
+    {
+      "arrivals": 780,
+      "current": {
+        "offeredLoad": 39.8125,
+        "utilization": 0.9953125,
+        "stable": true,
+        "waitProbability": 0.964725138027667,
+        "expectedWaitSeconds": 2701.230386477467,
+        "withinTargetProbability": 0.04214120397178356
+      },
+      "expanded": {
+        "offeredLoad": 39.8125,
+        "utilization": 0.8847222222222222,
+        "stable": true,
+        "waitProbability": 0.32457570431486615,
+        "expectedWaitSeconds": 32.84862549692621,
+        "withinTargetProbability": 0.7336264207961256
+      }
+    }
+  ],
+  "sources_verified": "2026-12-23",
+  "sources": [
+    "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-customer-first-callback",
+    "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/manage-overflow",
+    "https://www.twilio.com/docs/voice/api/call-resource"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT-CENTER PEAKS",
+      "headline": "80路AI也不能稳定过载的40人队列",
+      "subtitle": "AI与人工工作量分别做容量决策。",
+      "columns": [
+        {
+          "title": "选择",
+          "lines": [
+            "AI capacity",
+            "Human staffing",
+            "Bounded admission",
+            "Consented callback"
+          ]
+        },
+        {
+          "title": "峰值输入",
+          "code": "{\n  \"arrivals_per_hour\": 900,\n  \"handoff_share\": 0.35,\n  \"human_service_min\": 8.75\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model / phone calls: 0",
+            "Human load: 45.9375",
+            "Current humans: 40"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · M/M/c规划与本地计费，不是供应商负载实测。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PEAK OVERFLOW",
+      "headline": "40%人工升级请求产生126个回拨计划",
+      "subtitle": "一小时峰值为合成负载。",
+      "quote": "机器人还能说话，就能让所有客户一直等吗？",
+      "decisions": [
+        {
+          "field": "Human admission",
+          "answer": "立即进入人工189案/小时",
+          "evidence": "900 * 0.35 * (1 - 0.4)",
+          "action": "Confirm"
+        },
+        {
+          "field": "Future work",
+          "answer": "后续两小时人工133案/小时",
+          "evidence": "200 * 0.35 + 126/2",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business result",
+          "answer": "计划、发起、接通与解决分别记录",
+          "evidence": "no calls placed",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "排队模型概率不是模型置信度，也不是实测客户行为。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "只扩AI，人工队列仍不稳定",
+      "subtitle": "稳定性是必要规划条件，不是SLA。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "PLANNING RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "50 AI / 40 humans",
+          "900 cases/hour",
+          "both overloaded",
+          "Bound admission"
+        ],
+        [
+          "80 AI / 40 humans",
+          "900 cases/hour",
+          "human unstable",
+          "Do not call solved"
+        ],
+        [
+          "80 AI / 60 humans",
+          "900 cases/hour",
+          "mean loads fit",
+          "Validate full service"
+        ],
+        [
+          "80 AI + human callbacks",
+          "189 human cases/h now",
+          "human load fits",
+          "Future AI still needs validation"
+        ]
+      ],
+      "notes": [
+        "不稳定时稳态等待为null，不是零或实测无限等待。",
+        "✕ 机器人仍在说话，不证明人工容量充足。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "人工负载相当于45.9375个持续忙碌坐席",
+      "subtitle": "Erlang C假设稳定的到达与服务分布。",
+      "input": "{\n  \"cases_per_hour\": 900,\n  \"handoff_share\": 0.35,\n  \"human_service_min\": 8.75,\n  \"agents\": 40\n}",
+      "transition": "deterministic queueing calculation",
+      "verifier": "Human arrivals = 900 * 0.35 = 315/hour\nOffered load = 315 * 8.75 / 60 = 45.9375\n45.9375 >= 40 → no stable M/M/c estimate\nCallback work is shifted, not deleted\n<answer> trace-based capacity validation required",
+      "notes": [
+        "泊松到达、指数服务、同质坐席和无弃呼均是假设，不是观测。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "780案/小时，45人仍未达20秒内80%的预算目标",
+      "subtitle": "合成阈值检查，不是生产服务水平。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "600 cases/h",
+          "94.99% / 40 humans",
+          "99.43% / 45 humans",
+          "4.45 pp"
+        ],
+        [
+          "700 cases/h",
+          "67.41% / 40 humans",
+          "93.46% / 45 humans",
+          "26.05 pp"
+        ],
+        [
+          "780 cases/h",
+          "4.21% / 40 humans",
+          "73.36% / 45 humans",
+          "69.15 pp"
+        ]
+      ],
+      "notes": [
+        "不能用平均等待代替在目标时间内服务的概率。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "接近满载时，预测人工等待会非线性上升",
+      "subtitle": "合成期望排队等待，不是模型首音或厂商P95。",
+      "primaryLabel": "45 humans",
+      "baselineLabel": "40 humans",
+      "rows": [
+        {
+          "label": "600 cases/h",
+          "primaryMs": 357,
+          "baselineMs": 4013
+        },
+        {
+          "label": "700 cases/h",
+          "primaryMs": 5270,
+          "baselineMs": 47139
+        },
+        {
+          "label": "780 cases/h",
+          "primaryMs": 32849,
+          "baselineMs": 2701230
+        }
+      ],
+      "notes": [
+        "四舍五入到毫秒，仅解析模型；无重复实测或推理硬件。真实语音时延：null。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "AI预留加回拨增加USD 674.68",
+      "subtitle": "假设最终案件工作量相同；真实回拨接受和结果未测。",
+      "good": [
+        "AI与人工分别准入",
+        "有界且获同意的回拨积压",
+        "未来容量预算",
+        "实际业务结果台账"
+      ],
+      "bad": [
+        "扩AI当人工排班",
+        "CPS当并发",
+        "回拨计划当已解决",
+        "不可逆平台开关随意试用"
+      ],
+      "readiness": "SYNTHETIC DEMO · no calls or provider tests\nAll prices are hypothetical; contract TCO null\nSource: peak-overflow.mjs + bilingual FAQ\nModel assumptions exclude abandonment/skills\nLicense: repository LICENSE",
+      "notes": [
+        "Customer-first回拨可能消耗AI Credits且启用不可逆，先审查精确产品。"
+      ]
+    }
+  ]
+}
