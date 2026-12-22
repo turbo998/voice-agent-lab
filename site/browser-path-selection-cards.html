@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Session proxy is not media proxy</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · BROWSER VOICE</small><h1>Session proxy is not media proxy</h1><p>Assign media, control and observation to explicit owners.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Choices</h3>
+<p>Provider-direct media</p><p>Session broker + sideband</p><p>Own media relay</p><p>Managed browser SDK</p></section><section><h3>Synthetic workload</h3>
+<pre>{
+  &quot;cloud_min&quot;: 10000,
+  &quot;planned_peak&quot;: 40,
+  &quot;actual_calls&quot;: 0,
+  &quot;measured_latency&quot;: null
+}</pre></section><section><h3>Contract check</h3>
+<p>Repo SDK: 3.0.2</p><p>Both client exports present</p><p>Latest at check: v3.0.5</p><p>No automatic upgrade</p></section></div><aside>SYNTHETIC DEMO · Metadata inspection is not live call compatibility or measured performance.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: AUDIO LIVE, OBSERVER LOST</small><h1>Live audio can coexist with an unavailable transcript</h1><p>Do not paint all required paths green from one audio callback.</p></header>
+<div class="evidence"><blockquote>The customer still hears the agent. Does that prove our required evidence path works?</blockquote><section class="decision">
+<b>Media</b> <span class="pill">choice</span><p>Keep the observed live state</p>
+<small>do not invent audio failure · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Transcript</b> <span class="pill">choice</span><p>Keep lost/unknown explicit</p>
+<small>no implicit success from audio · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Controlled business</b> <span class="pill">choice</span><p>Apply the declared required-channel policy</p>
+<small>synthetic review rule, not vendor auto-behavior · Confidence: not measured · Send to a human</small></section><aside>Retell documents optional transcript connection loss while audio continues; no provider call was made here.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>4 frontend choices assign media responsibility differently</h1><p>A browser SDK or setup proxy does not identify the whole media path.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>MEDIA OWNER</th><th>CONTROL</th><th>QUALIFICATION</th></tr></thead><tbody><tr><td>Azure token flow</td><td>Browser ↔ Azure</td><td>Backend token / business</td><td>exact Realtime API</td></tr><tr><td>Azure session proxy</td><td>Still browser ↔ Azure</td><td>Setup + sideband</td><td>not own audio relay</td></tr><tr><td>LiveKit / Pipecat</td><td>Room/transport + agent/bot</td><td>Dispatch / own business</td><td>actual deployment</td></tr><tr><td>Retell Web SDK</td><td>Managed call runtime</td><td>SDK + business backend</td><td>exact SDK and options</td></tr></tbody></table><aside>This is an architecture matrix, not a measured model scorecard.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Media, trusted control and observation form 3 separate paths</h1><p>The fixture tests a declared application policy, not provider enforcement.</p></header>
+<div class="evidence"><pre>{
+  &quot;media&quot;: &quot;live&quot;,
+  &quot;trustedControl&quot;: &quot;ready&quot;,
+  &quot;transcript&quot;: &quot;lost&quot;,
+  &quot;transcriptRequired&quot;: true,
+  &quot;businessIdentity&quot;: &quot;verified&quot;,
+  &quot;sdkContract&quot;: &quot;qualified&quot;
+}</pre><p class="arrow">↓ deterministic application review policy</p><pre>Audio live: true
+Required transcript: lost
+Trusted control: ready
+Business identity: verified fixture
+&lt;answer&gt; hold-controlled-business-review
+No tool action, token issuance or network request</pre><aside>Business identity is a fixture status, not inferred from a public SDK key or client metadata.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Optional observation loss remains visible instead of becoming success</h1><p>Required-policy perturbation is not a model robustness score.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>REQUIRED</th><th>OPTIONAL</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Audio</td><td>live</td><td>live</td><td>no score</td></tr><tr><td>Transcript</td><td>lost</td><td>lost</td><td>never imputed</td></tr><tr><td>Control review</td><td>hold</td><td>eligible for human review</td><td>policy changes</td></tr><tr><td>Observation warning</td><td>visible</td><td>visible</td><td>not suppressed</td></tr></tbody></table><aside>Lost trusted control still blocks the example even with a healthy transcript.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Without end-to-end measurements, no path is proven faster</h1><p>Do not add component P95s or infer capacity from monthly minutes.</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>DIRECT PATH</th><th>OWN RELAY</th><th>BUSINESS COMPLETION</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>40 planned sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>40 is a planning input, not a qualified relay capacity.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 351.60 is only a hypothetical own-relay increment</h1><p>Declared infrastructure: 530.16 direct versus 881.76 relay; full TCO null.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Exact model/API and SDK contract</p><p>Backend-owned business authority</p><p>Separate required-path health</p><p>Measured media-owner workload</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Session proxy called audio relay</p><p>Live audio proves evidence complete</p><p>Development token service in production</p><p>Hypothetical rates called cloud prices</p></section></div><pre>SYNTHETIC DEMO · all infra rates hypothetical
+Direct: 530.16; own relay: 881.76 USD
+Model/platform quotes and full TCO: null
+No live SDK/media/latency tests
+Source: browser-path.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: b16bfc77ca3b725eccd1e1eb6ce459fc62cca2ff5facf0c3ebcd21a892b93538</pre><aside>Use a relay for a justified media-processing need, not a presumed control requirement.</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>7 / 7</span></footer></article></main></body></html>

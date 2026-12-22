@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>会话代理不等于媒体代理</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · BROWSER VOICE</small><h1>会话代理，不等于媒体代理</h1><p>明确媒体、控制和观测分别由谁负责。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>选择</h3>
+<p>Provider-direct media</p><p>Session broker + sideband</p><p>Own media relay</p><p>Managed browser SDK</p></section><section><h3>合成工作负载</h3>
+<pre>{
+  &quot;cloud_min&quot;: 10000,
+  &quot;planned_peak&quot;: 40,
+  &quot;actual_calls&quot;: 0,
+  &quot;measured_latency&quot;: null
+}</pre></section><section><h3>契约核对</h3>
+<p>Repo SDK: 3.0.2</p><p>Both client exports present</p><p>Latest at check: v3.0.5</p><p>No automatic upgrade</p></section></div><aside>SYNTHETIC DEMO · 元数据核对不是实际通话兼容性或性能实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: AUDIO LIVE, OBSERVER LOST</small><h1>音频live，转写仍可能不可用</h1><p>不能用一个音频回调把全部必需链路标绿。</p></header>
+<div class="evidence"><blockquote>客户还能听见Agent，是否证明必需的证据通道也正常？</blockquote><section class="decision">
+<b>Media</b> <span class="pill">choice</span><p>保留已观测的live状态</p>
+<small>do not invent audio failure · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Transcript</b> <span class="pill">choice</span><p>丢失或未知明确显示</p>
+<small>no implicit success from audio · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Controlled business</b> <span class="pill">choice</span><p>应用已声明的必需通道策略</p>
+<small>synthetic review rule, not vendor auto-behavior · Confidence: not measured · Send to a human</small></section><aside>Retell文档描述可选转写连接失败但音频继续；本轮未发起实际通话。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>4种前端接入，媒体责任不相同</h1><p>浏览器SDK或建连代理，都不能代表整条媒体路径。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>MEDIA OWNER</th><th>CONTROL</th><th>QUALIFICATION</th></tr></thead><tbody><tr><td>Azure token flow</td><td>Browser ↔ Azure</td><td>Backend token / business</td><td>exact Realtime API</td></tr><tr><td>Azure session proxy</td><td>Still browser ↔ Azure</td><td>Setup + sideband</td><td>not own audio relay</td></tr><tr><td>LiveKit / Pipecat</td><td>Room/transport + agent/bot</td><td>Dispatch / own business</td><td>actual deployment</td></tr><tr><td>Retell Web SDK</td><td>Managed call runtime</td><td>SDK + business backend</td><td>exact SDK and options</td></tr></tbody></table><aside>这是架构矩阵，不是模型实测评分表。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>媒体、可信控制、观测分成3条链</h1><p>样例测试应用声明的策略，不冒称供应商自动执行。</p></header>
+<div class="evidence"><pre>{
+  &quot;media&quot;: &quot;live&quot;,
+  &quot;trustedControl&quot;: &quot;ready&quot;,
+  &quot;transcript&quot;: &quot;lost&quot;,
+  &quot;transcriptRequired&quot;: true,
+  &quot;businessIdentity&quot;: &quot;verified&quot;,
+  &quot;sdkContract&quot;: &quot;qualified&quot;
+}</pre><p class="arrow">↓ deterministic application review policy</p><pre>Audio live: true
+Required transcript: lost
+Trusted control: ready
+Business identity: verified fixture
+&lt;answer&gt; hold-controlled-business-review
+No tool action, token issuance or network request</pre><aside>身份是样例输入状态，不从SDK公钥或客户端metadata推断。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>可选观测丢失，也不能伪装成完整正常</h1><p>改变必需策略不是模型鲁棒性得分。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>REQUIRED</th><th>OPTIONAL</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Audio</td><td>live</td><td>live</td><td>no score</td></tr><tr><td>Transcript</td><td>lost</td><td>lost</td><td>never imputed</td></tr><tr><td>Control review</td><td>hold</td><td>eligible for human review</td><td>policy changes</td></tr><tr><td>Observation warning</td><td>visible</td><td>visible</td><td>not suppressed</td></tr></tbody></table><aside>即使转写正常，可信控制丢失仍阻断本例评审。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>没有端到端测量，就不能证明哪条更快</h1><p>不相加组件P95，也不从月度分钟推峰值容量。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>DIRECT PATH</th><th>OWN RELAY</th><th>BUSINESS COMPLETION</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>40 planned sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>40只是规划输入，不是已验收的中转容量。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 351.60只是自有中转的假设增量</h1><p>已声明基础设施：直连530.16、中转881.76；完整TCO为null。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>精确模型/API与SDK契约</p><p>后端掌握业务授权</p><p>必需链路独立健康状态</p><p>按媒体责任核对实际工作量</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>会话代理说成音频中转</p><p>音频live当证据完整</p><p>开发token服务直接上生产</p><p>假设单价冒充云价</p></section></div><pre>SYNTHETIC DEMO · all infra rates hypothetical
+Direct: 530.16; own relay: 881.76 USD
+Model/platform quotes and full TCO: null
+No live SDK/media/latency tests
+Source: browser-path.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 3692e9f8d205975565ea3d426cd3ce54c334eb48bed8c75fc857e6981c8df333</pre><aside>仅因明确媒体处理需求选择中转，不把它当控制后端的当然前提。</aside></div>
+<footer><span>SYNTHETIC DEMO · browser-media-control-paths</span><span>7 / 7</span></footer></article></main></body></html>

@@ -53,6 +53,7 @@
 
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
+| 浏览器语音：媒体、控制与观测路径 | [选型FAQ](./docs/browser-voice-media-control-path-selection-faq.md) | [Selection FAQ](./docs/browser-voice-media-control-path-selection-faq.en.md) | [封存架构分项与状态](./experiments/voice-application-selection/browser-path.report.json) · [中文7-Card](./site/browser-path-selection-cards.zh-CN.html) · [EN](./site/browser-path-selection-cards.html) |
 | 智能设备：本地激活与限定云会话 | [选型FAQ](./docs/device-voice-activation-plane-selection-faq.md) | [Selection FAQ](./docs/device-voice-activation-plane-selection-faq.en.md) | [封存设备群预算](./experiments/voice-application-selection/device-activation.report.json) · [中文7-Card](./site/device-activation-selection-cards.zh-CN.html) · [EN](./site/device-activation-selection-cards.html) |
 | 既有联络中心：AI增补还是平台替换 | [选型FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.md) | [Selection FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](./site/brownfield-selection-cards.zh-CN.html) · [EN](./site/brownfield-selection-cards.html) |
 | 企业会议同传：内置体验还是自建服务 | [选型FAQ](./docs/enterprise-meeting-interpretation-buy-build-selection-faq.md) | [Selection FAQ](./docs/enterprise-meeting-interpretation-buy-build-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/meeting-procurement.report.json) · [中文7-Card](./site/meeting-procurement-selection-cards.zh-CN.html) · [EN](./site/meeting-procurement-selection-cards.html) |

@@ -1,0 +1,362 @@
+{
+  "topic": "browser-media-control-paths",
+  "title": "Session proxy is not media proxy",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "infrastructure": [
+    {
+      "provenance": "synthetic",
+      "allRatesHypothetical": true,
+      "mediaRoute": "provider-direct",
+      "controlPlanUsd": 530.16,
+      "relayPlanUsd": 0,
+      "specifiedInfrastructurePlanUsd": 530.16,
+      "ownMediaOutboundGb": 0,
+      "plannedPeakSessions": 40,
+      "measuredRelayCapacity": null,
+      "measuredEndToEndLatencyMs": null,
+      "modelQuoteUsd": null,
+      "managedPlatformQuoteUsd": null,
+      "completeTcoUsd": null,
+      "providerCalls": 0,
+      "note": "Direct means no own application media relay, not zero control traffic, no provider processing or a physically relay-free network."
+    },
+    {
+      "provenance": "synthetic",
+      "allRatesHypothetical": true,
+      "mediaRoute": "app-media-relay",
+      "controlPlanUsd": 530.16,
+      "relayPlanUsd": 351.6,
+      "specifiedInfrastructurePlanUsd": 881.76,
+      "ownMediaOutboundGb": 20,
+      "plannedPeakSessions": 40,
+      "measuredRelayCapacity": null,
+      "measuredEndToEndLatencyMs": null,
+      "modelQuoteUsd": null,
+      "managedPlatformQuoteUsd": null,
+      "completeTcoUsd": null,
+      "providerCalls": 0,
+      "note": "Direct means no own application media relay, not zero control traffic, no provider processing or a physically relay-free network."
+    }
+  ],
+  "controls": [
+    {
+      "input": {
+        "media": "live",
+        "trustedControl": "ready",
+        "transcript": "ready",
+        "transcriptRequired": true,
+        "businessIdentity": "verified",
+        "sdkContract": "qualified"
+      },
+      "result": {
+        "mediaConnected": true,
+        "blockers": [],
+        "decision": "eligible-for-human-control-review",
+        "observation": "transcript-ready",
+        "warnings": [],
+        "performsBusinessAction": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "media": "live",
+        "trustedControl": "ready",
+        "transcript": "lost",
+        "transcriptRequired": true,
+        "businessIdentity": "verified",
+        "sdkContract": "qualified"
+      },
+      "result": {
+        "mediaConnected": true,
+        "blockers": [
+          "required-transcript-not-ready"
+        ],
+        "decision": "hold-controlled-business-review",
+        "observation": "transcript-lost",
+        "warnings": [
+          "transcript-availability-is-not-implied-by-live-audio"
+        ],
+        "performsBusinessAction": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "media": "live",
+        "trustedControl": "ready",
+        "transcript": "lost",
+        "transcriptRequired": false,
+        "businessIdentity": "verified",
+        "sdkContract": "qualified"
+      },
+      "result": {
+        "mediaConnected": true,
+        "blockers": [],
+        "decision": "eligible-for-human-control-review",
+        "observation": "transcript-lost",
+        "warnings": [
+          "transcript-availability-is-not-implied-by-live-audio"
+        ],
+        "performsBusinessAction": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "media": "live",
+        "trustedControl": "lost",
+        "transcript": "ready",
+        "transcriptRequired": true,
+        "businessIdentity": "verified",
+        "sdkContract": "qualified"
+      },
+      "result": {
+        "mediaConnected": true,
+        "blockers": [
+          "trusted-control-not-ready"
+        ],
+        "decision": "hold-controlled-business-review",
+        "observation": "transcript-ready",
+        "warnings": [],
+        "performsBusinessAction": false,
+        "providerCalls": 0
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sdk_metadata_snapshot": {
+    "package": "retell-client-js-sdk",
+    "repository_pin": "3.0.2",
+    "pinned_index_blob": "a6f99620931d7a4be4f900c1e72ed95825178f2e",
+    "exports_inspected": [
+      "RetellClient",
+      "legacy RetellWebClient"
+    ],
+    "latest_release_at_check": "v3.0.5",
+    "latest_release_published_at": "2026-12-09T04:29:43Z",
+    "runtime_call_integration_tested": false
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio-webrtc",
+    "https://docs.retellai.com/deploy/web-call",
+    "https://docs.livekit.io/frontends/build/sessions/",
+    "https://docs.livekit.io/frontends/build/authentication.md",
+    "https://docs.pipecat.ai/client/get-started/quickstart",
+    "https://github.com/RetellAI/retell-client-js-sdk/releases/tag/v3.0.5"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · BROWSER VOICE",
+      "headline": "Session proxy is not media proxy",
+      "subtitle": "Assign media, control and observation to explicit owners.",
+      "columns": [
+        {
+          "title": "Choices",
+          "lines": [
+            "Provider-direct media",
+            "Session broker + sideband",
+            "Own media relay",
+            "Managed browser SDK"
+          ]
+        },
+        {
+          "title": "Synthetic workload",
+          "code": "{\n  \"cloud_min\": 10000,\n  \"planned_peak\": 40,\n  \"actual_calls\": 0,\n  \"measured_latency\": null\n}"
+        },
+        {
+          "title": "Contract check",
+          "lines": [
+            "Repo SDK: 3.0.2",
+            "Both client exports present",
+            "Latest at check: v3.0.5",
+            "No automatic upgrade"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Metadata inspection is not live call compatibility or measured performance."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: AUDIO LIVE, OBSERVER LOST",
+      "headline": "Live audio can coexist with an unavailable transcript",
+      "subtitle": "Do not paint all required paths green from one audio callback.",
+      "quote": "The customer still hears the agent. Does that prove our required evidence path works?",
+      "decisions": [
+        {
+          "field": "Media",
+          "answer": "Keep the observed live state",
+          "evidence": "do not invent audio failure",
+          "action": "Confirm"
+        },
+        {
+          "field": "Transcript",
+          "answer": "Keep lost/unknown explicit",
+          "evidence": "no implicit success from audio",
+          "action": "Confirm"
+        },
+        {
+          "field": "Controlled business",
+          "answer": "Apply the declared required-channel policy",
+          "evidence": "synthetic review rule, not vendor auto-behavior",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Retell documents optional transcript connection loss while audio continues; no provider call was made here."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "4 frontend choices assign media responsibility differently",
+      "subtitle": "A browser SDK or setup proxy does not identify the whole media path.",
+      "headers": [
+        "PATH",
+        "MEDIA OWNER",
+        "CONTROL",
+        "QUALIFICATION"
+      ],
+      "rows": [
+        [
+          "Azure token flow",
+          "Browser ↔ Azure",
+          "Backend token / business",
+          "exact Realtime API"
+        ],
+        [
+          "Azure session proxy",
+          "Still browser ↔ Azure",
+          "Setup + sideband",
+          "not own audio relay"
+        ],
+        [
+          "LiveKit / Pipecat",
+          "Room/transport + agent/bot",
+          "Dispatch / own business",
+          "actual deployment"
+        ],
+        [
+          "Retell Web SDK",
+          "Managed call runtime",
+          "SDK + business backend",
+          "exact SDK and options"
+        ]
+      ],
+      "notes": [
+        "This is an architecture matrix, not a measured model scorecard."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Media, trusted control and observation form 3 separate paths",
+      "subtitle": "The fixture tests a declared application policy, not provider enforcement.",
+      "input": "{\n  \"media\": \"live\",\n  \"trustedControl\": \"ready\",\n  \"transcript\": \"lost\",\n  \"transcriptRequired\": true,\n  \"businessIdentity\": \"verified\",\n  \"sdkContract\": \"qualified\"\n}",
+      "transition": "deterministic application review policy",
+      "verifier": "Audio live: true\nRequired transcript: lost\nTrusted control: ready\nBusiness identity: verified fixture\n<answer> hold-controlled-business-review\nNo tool action, token issuance or network request",
+      "notes": [
+        "Business identity is a fixture status, not inferred from a public SDK key or client metadata."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Optional observation loss remains visible instead of becoming success",
+      "subtitle": "Required-policy perturbation is not a model robustness score.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "REQUIRED",
+        "OPTIONAL",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Audio",
+          "live",
+          "live",
+          "no score"
+        ],
+        [
+          "Transcript",
+          "lost",
+          "lost",
+          "never imputed"
+        ],
+        [
+          "Control review",
+          "hold",
+          "eligible for human review",
+          "policy changes"
+        ],
+        [
+          "Observation warning",
+          "visible",
+          "visible",
+          "not suppressed"
+        ]
+      ],
+      "notes": [
+        "Lost trusted control still blocks the example even with a healthy transcript."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Without end-to-end measurements, no path is proven faster",
+      "subtitle": "Do not add component P95s or infer capacity from monthly minutes.",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "DIRECT PATH",
+        "OWN RELAY",
+        "BUSINESS COMPLETION"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "40 planned sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "40 is a planning input, not a qualified relay capacity."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 351.60 is only a hypothetical own-relay increment",
+      "subtitle": "Declared infrastructure: 530.16 direct versus 881.76 relay; full TCO null.",
+      "good": [
+        "Exact model/API and SDK contract",
+        "Backend-owned business authority",
+        "Separate required-path health",
+        "Measured media-owner workload"
+      ],
+      "bad": [
+        "Session proxy called audio relay",
+        "Live audio proves evidence complete",
+        "Development token service in production",
+        "Hypothetical rates called cloud prices"
+      ],
+      "readiness": "SYNTHETIC DEMO · all infra rates hypothetical\nDirect: 530.16; own relay: 881.76 USD\nModel/platform quotes and full TCO: null\nNo live SDK/media/latency tests\nSource: browser-path.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Use a relay for a justified media-processing need, not a presumed control requirement."
+      ]
+    }
+  ]
+}
