@@ -36,7 +36,7 @@ for (const locale of ["zh-CN", "en"]) {
           { field: "Avatar", answer: t("Qualify the output renderer and voice path separately", "单独验收输出渲染与声音路径"), evidence: "no live integration tested", action: "Send to a human" },
         ], notes: [t("Confidence is not measured. Camera consent and avatar/brand rights are different approvals.",
           "置信度未测。客户相机同意与数字人/品牌权利是不同批准。")] },
-      { eyebrow: "WHAT I TESTED", headline: t("USD 30 of input-video increment does not buy avatar output", "USD 30输入视频增量费，买不到数字人输出"),
+      { eyebrow: "WHAT I TESTED", headline: t("USD 30 of input-video increment does not buy avatar output", "USD 30输入视频费，不含数字人"),
         subtitle: t("Exact Gemini session component and separate LITE plan estimate.", "精确Gemini会话组件费，另算LITE计划估算。"),
         headers: ["SCENARIO", "QUESTION / TASK", "KNOWN COMPONENTS", "ACTION"],
         rows: results.map(r => [r.id, `${r.plannedFramesAtDocumentedOneFps} planned frames / ${r.avatarCredits} credits`,
