@@ -29,8 +29,11 @@ ${x.code ? `<pre>${esc(x.code)}</pre>` : x.lines.map(y => `<p>${esc(y)}</p>`).jo
     return c.rows.map(x => {
       const draw = (v, name, cls) => {
         assert.ok(Number.isFinite(v) && v >= 0);
+        const label = v >= 1000
+          ? `${(v / 1000).toLocaleString("en-US", { maximumFractionDigits: 3 })} s`
+          : `${v} ms`;
         return `<div class="barrow"><span>${esc(name)}</span><div class="track"><i class="${cls}"
-style="width:${v / max * 100}%"></i></div><b>${v} ms</b></div>`;
+style="width:${v / max * 100}%"></i></div><b>${label}</b></div>`;
       };
       return `<h3>${esc(x.label)}</h3>${draw(x.primaryMs, c.primaryLabel, "primary")}${draw(x.baselineMs, c.baselineLabel, "baseline")}`;
     }).join("");

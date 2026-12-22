@@ -483,7 +483,7 @@
         }
       ],
       "notes": [
-        "Rounded to the nearest millisecond. Analytic model only; repeats/hardware are not applicable. Real voice latency: null."
+        "Computed to the nearest millisecond, displayed as ms/s. Analytic model only; no repeated measurements or inference hardware. Real voice latency: null."
       ]
     },
     {
