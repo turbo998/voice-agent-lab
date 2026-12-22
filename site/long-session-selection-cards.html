@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Long voice sessions need the right billing contract</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · LONG VOICE SESSIONS</small><h1>Native speech does not imply one billing model</h1><p>Token history, audio duration and delegation must be separated.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Exact model + API</p><p>Duration vs token billing</p><p>Cache evidence</p><p>Business state outside memory</p></section><section><h3>Workload</h3>
+<pre>{
+  &quot;cases&quot;: 400,
+  &quot;min_per_case&quot;: 25,
+  &quot;turns_per_case&quot;: 50
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Quality / latency: null</p><p>All rates: hypothetical</p></section></div><aside>SYNTHETIC DEMO · Local token accounting; no inference hardware or provider usage claim.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LONG SUPPORT CALL</small><h1>4 retained audio turns budget 95 million history tokens</h1><p>Unbounded illustrative history is 612.5 million tokens.</p></header>
+<div class="evidence"><blockquote>Can we keep a 25-minute call natural without retaining every old audio turn?</blockquote><section class="decision">
+<b>Recent audio</b> <span class="pill">choice</span><p>Keep a declared recent window</p>
+<small>synthetic accounting only · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Older context</b> <span class="pill">choice</span><p>Review summary loss and quote provenance</p>
+<small>quality not measured · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business authority</b> <span class="pill">choice</span><p>Rehydrate trusted state separately</p>
+<small>memory cannot renew authorization · Confidence: not measured · Send to a human</small></section><aside>No model confidence. This is not a universal truncation configuration for all APIs.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>4 synthetic cost paths do not rank model quality</h1><p>Same planning minutes; experience and semantics are not equivalent.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Token-native, unbounded</td><td>80% assumed history caching</td><td>USD 8794</td><td>Validate usage</td></tr><tr><td>Token-native, 4 turns</td><td>summary cost included</td><td>USD 3452</td><td>Test information loss</td></tr><tr><td>Separate cascade</td><td>STT + text LLM + TTS</td><td>USD 1719.52</td><td>Test experience</td></tr><tr><td>Duration + delegation</td><td>audio + 4,000 delegated calls</td><td>USD 2324.8</td><td>Check preview/SLA</td></tr></tbody></table><aside>There is no measured quality score or safe auto-action threshold.</aside><aside>✕ Applying token-history growth to a duration-priced frontend is a contract error.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Fresh, cached history and delegated work use different meters</h1><p>Every denominator is archived in the input/result JSON.</p></header>
+<div class="evidence"><pre>{
+  &quot;fresh_audio_tokens&quot;: 500,
+  &quot;output_audio_tokens&quot;: 750,
+  &quot;turns&quot;: 50,
+  &quot;retained_audio_turns&quot;: 4,
+  &quot;assumed_cached_history_share&quot;: 0.8
+}</pre><p class="arrow">↓ deterministic billing verifier</p><pre>sum retained history over all turns
+split cached / uncached audio input
+add output audio + text input + summaries
+OR duration-priced audio + delegation usage
+add common media, operations and human review
+&lt;answer&gt; no price claim without a quote</pre><aside>Actual provider cache hits, context handling and tokenization must replace assumptions.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>No assumed cache raises unbounded token TCO to USD 22,024</h1><p>Cost sensitivity, not a model robustness result.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Historical cache share</td><td>80%</td><td>0%</td><td>-80 percentage points</td></tr><tr><td>Unbounded token TCO</td><td>8794</td><td>22024</td><td>USD 13230</td></tr><tr><td>Duration frontend TCO</td><td>2324.8</td><td>2324.8</td><td>unchanged by this input</td></tr></tbody></table><aside>Do not report an assumed cache fraction as a measured hit rate.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Context savings do not establish a faster conversation</h1><p>No primary/baseline audio timings are available.</p></header>
+<div class="evidence"><table><thead><tr><th>CALL LENGTH</th><th>PRIMARY</th><th>BASELINE</th><th>AUDIO TIMING</th></tr></thead><tbody><tr><td>5 minutes</td><td>bounded history</td><td>full retained history</td><td>not measured</td></tr><tr><td>25 minutes</td><td>bounded history</td><td>full retained history</td><td>not measured</td></tr><tr><td>50 minutes</td><td>bounded history</td><td>full retained history</td><td>not measured</td></tr></tbody></table><aside>Test remembered facts, corrections, tools and client playback at every length.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Bound costs without turning summaries into authority</h1><p>Exact API and service maturity are procurement gates.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Itemized provider usage</p><p>Memory-loss acceptance cases</p><p>Independent business state</p><p>Explicit preview and SLA review</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>All native costs called quadratic</p><p>Resumption handle as identity proof</p><p>Summary renews approvals</p><p>Synthetic budgets as model rankings</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+Latency and memory quality: unmeasured
+Managed GPT-Live source marks public preview
+Source: long-session.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 931a2f7a4dae1c08c08b14566031bc0061d5789c3612cd4e4b4a272a8b565b40</pre><aside>Official boundaries checked 2026-12-22; customer pricing and production fitness remain unverified.</aside></div>
+<footer><span>SYNTHETIC DEMO · long-session-context-and-billing</span><span>7 / 7</span></footer></article></main></body></html>

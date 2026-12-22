@@ -1,0 +1,341 @@
+{
+  "topic": "long-session-context-and-billing",
+  "title": "长语音会话先分清计费契约",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "cases": 400,
+    "minutesPerCase": 25,
+    "turns": 50,
+    "nativeRetainedTurns": 4,
+    "cascadeRetainedTurns": 10,
+    "summaryEveryTurns": 10,
+    "freshAudioTokens": 500,
+    "outputAudioTokens": 750,
+    "baseTextTokens": 1000,
+    "freshTextTokens": 100,
+    "outputTextTokens": 120,
+    "summaryTextTokens": 500,
+    "cachedHistoryShare": 0.8,
+    "audioInputPerMillion": 32,
+    "cachedAudioInputPerMillion": 5,
+    "audioOutputPerMillion": 64,
+    "textInputPerMillion": 2,
+    "cachedTextInputPerMillion": 0.2,
+    "textOutputPerMillion": 10,
+    "summaryInputTokens": 3000,
+    "sttPerMinute": 0.02,
+    "ttsCharactersPerTurn": 600,
+    "ttsPerMillionCharacters": 20,
+    "mediaPerMinute": 0.01,
+    "operations": 500,
+    "humanReviewMinutes": 1000,
+    "humanReviewPerMinute": 0.5,
+    "durationAudioPerMinute": 0.12,
+    "delegatedTurnShare": 0.2,
+    "delegationInputTokens": 3000,
+    "delegationCachedTokens": 1000,
+    "delegationOutputTokens": 200
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredAudioLatencyMs": null,
+    "modelQuality": null,
+    "minutes": 10000,
+    "common": 1100,
+    "unboundedNative": {
+      "historyAudio": 612500000,
+      "freshAudio": 10000000,
+      "cachedAudio": 490000000,
+      "uncachedAudio": 132500000,
+      "textInput": 22000000,
+      "summaryCalls": 0,
+      "summaryCost": 0,
+      "modelCost": 7694,
+      "total": 8794
+    },
+    "boundedNative": {
+      "historyAudio": 95000000,
+      "freshAudio": 10000000,
+      "cachedAudio": 76000000,
+      "uncachedAudio": 29000000,
+      "textInput": 31000000,
+      "summaryCalls": 2000,
+      "summaryCost": 22,
+      "modelCost": 2330,
+      "total": 3452
+    },
+    "cascade": {
+      "textInput": 68960000,
+      "modelCost": 161.92,
+      "sttCost": 200,
+      "ttsCost": 240,
+      "summaryCost": 17.6,
+      "total": 1719.52
+    },
+    "durationDelegated": {
+      "delegatedCalls": 4000,
+      "delegationCost": 24.8,
+      "audioCost": 1200,
+      "total": 2324.8
+    }
+  },
+  "noCache": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredAudioLatencyMs": null,
+    "modelQuality": null,
+    "minutes": 10000,
+    "common": 1100,
+    "unboundedNative": {
+      "historyAudio": 612500000,
+      "freshAudio": 10000000,
+      "cachedAudio": 0,
+      "uncachedAudio": 622500000,
+      "textInput": 22000000,
+      "summaryCalls": 0,
+      "summaryCost": 0,
+      "modelCost": 20924,
+      "total": 22024
+    },
+    "boundedNative": {
+      "historyAudio": 95000000,
+      "freshAudio": 10000000,
+      "cachedAudio": 0,
+      "uncachedAudio": 105000000,
+      "textInput": 31000000,
+      "summaryCalls": 2000,
+      "summaryCost": 22,
+      "modelCost": 4382,
+      "total": 5504
+    },
+    "cascade": {
+      "textInput": 68960000,
+      "modelCost": 161.92,
+      "sttCost": 200,
+      "ttsCost": 240,
+      "summaryCost": 17.6,
+      "total": 1719.52
+    },
+    "durationDelegated": {
+      "delegatedCalls": 4000,
+      "delegationCost": 24.8,
+      "audioCost": 1200,
+      "total": 2324.8
+    }
+  },
+  "sources_verified": "2026-12-22",
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-gpt-live",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio",
+    "https://aistudio.google.com/docs/live-api/session-management"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · LONG VOICE SESSIONS",
+      "headline": "原生语音不代表只有一种计费模型",
+      "subtitle": "历史token、音频时长和委派分别计量。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Exact model + API",
+            "Duration vs token billing",
+            "Cache evidence",
+            "Business state outside memory"
+          ]
+        },
+        {
+          "title": "负载",
+          "code": "{\n  \"cases\": 400,\n  \"min_per_case\": 25,\n  \"turns_per_case\": 50\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "Quality / latency: null",
+            "All rates: hypothetical"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地token预算，无推理硬件或供应商usage实测。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: LONG SUPPORT CALL",
+      "headline": "保留4轮音频，预算历史token为9,500万",
+      "subtitle": "未限历史的示例为6.125亿token。",
+      "quote": "25分钟通话，是否必须保留全部旧音频才能自然？",
+      "decisions": [
+        {
+          "field": "Recent audio",
+          "answer": "保留明确的近期窗口",
+          "evidence": "synthetic accounting only",
+          "action": "Confirm"
+        },
+        {
+          "field": "Older context",
+          "answer": "审查摘要损失与事实来源",
+          "evidence": "quality not measured",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business authority",
+          "answer": "单独恢复可信业务状态",
+          "evidence": "memory cannot renew authorization",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "无模型置信度，也不是所有API通用的裁剪配置。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "4条合成成本路线不排名模型质量",
+      "subtitle": "预算分钟相同，不代表体验与语义保真相同。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Token-native, unbounded",
+          "80% assumed history caching",
+          "USD 8794",
+          "Validate usage"
+        ],
+        [
+          "Token-native, 4 turns",
+          "summary cost included",
+          "USD 3452",
+          "Test information loss"
+        ],
+        [
+          "Separate cascade",
+          "STT + text LLM + TTS",
+          "USD 1719.52",
+          "Test experience"
+        ],
+        [
+          "Duration + delegation",
+          "audio + 4,000 delegated calls",
+          "USD 2324.8",
+          "Check preview/SLA"
+        ]
+      ],
+      "notes": [
+        "没有实测质量分或安全自动动作阈值。",
+        "✕ 把token历史增长套到时长计费前端，是计费契约错误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "新输入、缓存历史和委派采用不同计量",
+      "subtitle": "每个分母均封存在输入/输出JSON。",
+      "input": "{\n  \"fresh_audio_tokens\": 500,\n  \"output_audio_tokens\": 750,\n  \"turns\": 50,\n  \"retained_audio_turns\": 4,\n  \"assumed_cached_history_share\": 0.8\n}",
+      "transition": "deterministic billing verifier",
+      "verifier": "sum retained history over all turns\nsplit cached / uncached audio input\nadd output audio + text input + summaries\nOR duration-priced audio + delegation usage\nadd common media, operations and human review\n<answer> no price claim without a quote",
+      "notes": [
+        "真实缓存命中、上下文处理与分词必须替换假设。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "假设无缓存，未限历史预算升至USD 22,024",
+      "subtitle": "成本敏感性，不是模型鲁棒性结果。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Historical cache share",
+          "80%",
+          "0%",
+          "-80 percentage points"
+        ],
+        [
+          "Unbounded token TCO",
+          "8794",
+          "22024",
+          "USD 13230"
+        ],
+        [
+          "Duration frontend TCO",
+          "2324.8",
+          "2324.8",
+          "unchanged by this input"
+        ]
+      ],
+      "notes": [
+        "不把假定缓存比例报告成实测命中率。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "上下文省费不证明对话更快",
+      "subtitle": "没有主路径/基线音频时延。",
+      "unmeasured": true,
+      "headers": [
+        "CALL LENGTH",
+        "PRIMARY",
+        "BASELINE",
+        "AUDIO TIMING"
+      ],
+      "rows": [
+        [
+          "5 minutes",
+          "bounded history",
+          "full retained history",
+          "not measured"
+        ],
+        [
+          "25 minutes",
+          "bounded history",
+          "full retained history",
+          "not measured"
+        ],
+        [
+          "50 minutes",
+          "bounded history",
+          "full retained history",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "每档时长都验证事实记忆、纠正、工具与客户端播放。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "限制成本，不把摘要变成业务授权",
+      "subtitle": "精确API与服务成熟度都是采购门控。",
+      "good": [
+        "分项usage",
+        "记忆损失验收",
+        "独立业务状态",
+        "明确预览与SLA审查"
+      ],
+      "bad": [
+        "把所有原生费用说成二次增长",
+        "恢复句柄当身份证明",
+        "摘要续期业务批准",
+        "合成预算当模型排名"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider calls 0\nLatency and memory quality: unmeasured\nManaged GPT-Live source marks public preview\nSource: long-session.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "2026-12-22核验官方边界；客户价格与生产适用性仍未验证。"
+      ]
+    }
+  ]
+}

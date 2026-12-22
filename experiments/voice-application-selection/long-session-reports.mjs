@@ -1,0 +1,80 @@
+import { writeFile } from "node:fs/promises";
+import { longSessionBudget, longSessionInput } from "./long-session.mjs";
+
+const result = longSessionBudget(longSessionInput);
+const noCache = longSessionBudget({ ...longSessionInput, cachedHistoryShare: 0 });
+for (const locale of ["zh-CN", "en"]) {
+  const zh = locale === "zh-CN";
+  const t = (en, cn) => zh ? cn : en;
+  const report = {
+    topic: "long-session-context-and-billing", title: t("Long voice sessions need the right billing contract", "长语音会话先分清计费契约"),
+    locale, provenance: "synthetic", independently_reproduced: false,
+    provider_calls: 0, first_audio_latency_ms: null, input: longSessionInput, result, noCache,
+    sources_verified: "2026-12-22",
+    sources: ["https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-gpt-live",
+      "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio",
+      "https://aistudio.google.com/docs/live-api/session-management"],
+    cards: [
+      { eyebrow: "HANDS-ON · LONG VOICE SESSIONS", headline: t("Native speech does not imply one billing model", "原生语音不代表只有一种计费模型"),
+        subtitle: t("Token history, audio duration and delegation must be separated.", "历史token、音频时长和委派分别计量。"),
+        columns: [
+          { title: t("Gates", "门控"), lines: ["Exact model + API", "Duration vs token billing", "Cache evidence", "Business state outside memory"] },
+          { title: t("Workload", "负载"), code: '{\n  "cases": 400,\n  "min_per_case": 25,\n  "turns_per_case": 50\n}' },
+          { title: t("Evidence", "证据"), lines: ["Model calls: 0", "Quality / latency: null", "All rates: hypothetical"] },
+        ], notes: [t("SYNTHETIC DEMO · Local token accounting; no inference hardware or provider usage claim.",
+          "SYNTHETIC DEMO · 本地token预算，无推理硬件或供应商usage实测。")] },
+      { eyebrow: "SCENARIO: LONG SUPPORT CALL", headline: t("4 retained audio turns budget 95 million history tokens", "保留4轮音频，预算历史token为9,500万"),
+        subtitle: t("Unbounded illustrative history is 612.5 million tokens.", "未限历史的示例为6.125亿token。"),
+        quote: t("Can we keep a 25-minute call natural without retaining every old audio turn?", "25分钟通话，是否必须保留全部旧音频才能自然？"),
+        decisions: [
+          { field: "Recent audio", answer: t("Keep a declared recent window", "保留明确的近期窗口"), evidence: "synthetic accounting only", action: "Confirm" },
+          { field: "Older context", answer: t("Review summary loss and quote provenance", "审查摘要损失与事实来源"), evidence: "quality not measured", action: "Confirm" },
+          { field: "Business authority", answer: t("Rehydrate trusted state separately", "单独恢复可信业务状态"), evidence: "memory cannot renew authorization", action: "Send to a human" },
+        ], notes: [t("No model confidence. This is not a universal truncation configuration for all APIs.",
+          "无模型置信度，也不是所有API通用的裁剪配置。")] },
+      { eyebrow: "WHAT I TESTED", headline: t("4 synthetic cost paths do not rank model quality", "4条合成成本路线不排名模型质量"),
+        subtitle: t("Same planning minutes; experience and semantics are not equivalent.", "预算分钟相同，不代表体验与语义保真相同。"),
+        headers: ["SCENARIO", "QUESTION / TASK", "MODEL ANSWER / BUDGET", "ACTION"],
+        rows: [["Token-native, unbounded", "80% assumed history caching", `USD ${result.unboundedNative.total}`, "Validate usage"],
+          ["Token-native, 4 turns", "summary cost included", `USD ${result.boundedNative.total}`, "Test information loss"],
+          ["Separate cascade", "STT + text LLM + TTS", `USD ${result.cascade.total}`, "Test experience"],
+          ["Duration + delegation", "audio + 4,000 delegated calls", `USD ${result.durationDelegated.total}`, "Check preview/SLA"]],
+        notes: [t("There is no measured quality score or safe auto-action threshold.", "没有实测质量分或安全自动动作阈值。"),
+          t("✕ Applying token-history growth to a duration-priced frontend is a contract error.",
+          "✕ 把token历史增长套到时长计费前端，是计费契约错误。")] },
+      { eyebrow: "UNDER THE HOOD", headline: t("Fresh, cached history and delegated work use different meters", "新输入、缓存历史和委派采用不同计量"),
+        subtitle: t("Every denominator is archived in the input/result JSON.", "每个分母均封存在输入/输出JSON。"),
+        input: JSON.stringify({ fresh_audio_tokens: 500, output_audio_tokens: 750, turns: 50,
+          retained_audio_turns: 4, assumed_cached_history_share: 0.8 }, null, 2),
+        transition: "deterministic billing verifier",
+        verifier: "sum retained history over all turns\nsplit cached / uncached audio input\nadd output audio + text input + summaries\nOR duration-priced audio + delegation usage\nadd common media, operations and human review\n<answer> no price claim without a quote",
+        notes: [t("Actual provider cache hits, context handling and tokenization must replace assumptions.",
+          "真实缓存命中、上下文处理与分词必须替换假设。")] },
+      { eyebrow: "ROBUSTNESS CHECK", headline: t("No assumed cache raises unbounded token TCO to USD 22,024", "假设无缓存，未限历史预算升至USD 22,024"),
+        subtitle: t("Cost sensitivity, not a model robustness result.", "成本敏感性，不是模型鲁棒性结果。"),
+        headers: ["QUESTION / ANSWER", "ORIGINAL", "PERTURBED", "CHANGE (PTS)"],
+        rows: [["Historical cache share", "80%", "0%", "-80 percentage points"],
+          ["Unbounded token TCO", String(result.unboundedNative.total), String(noCache.unboundedNative.total), `USD ${noCache.unboundedNative.total - result.unboundedNative.total}`],
+          ["Duration frontend TCO", String(result.durationDelegated.total), String(noCache.durationDelegated.total), "unchanged by this input"]],
+        notes: [t("Do not report an assumed cache fraction as a measured hit rate.", "不把假定缓存比例报告成实测命中率。")] },
+      { eyebrow: "LATENCY", headline: t("Context savings do not establish a faster conversation", "上下文省费不证明对话更快"),
+        subtitle: t("No primary/baseline audio timings are available.", "没有主路径/基线音频时延。"),
+        unmeasured: true, headers: ["CALL LENGTH", "PRIMARY", "BASELINE", "AUDIO TIMING"],
+        rows: [["5 minutes", "bounded history", "full retained history", "not measured"],
+          ["25 minutes", "bounded history", "full retained history", "not measured"],
+          ["50 minutes", "bounded history", "full retained history", "not measured"]],
+        notes: [t("Test remembered facts, corrections, tools and client playback at every length.",
+          "每档时长都验证事实记忆、纠正、工具与客户端播放。")] },
+      { eyebrow: "MY TAKE", headline: t("Bound costs without turning summaries into authority", "限制成本，不把摘要变成业务授权"),
+        subtitle: t("Exact API and service maturity are procurement gates.", "精确API与服务成熟度都是采购门控。"),
+        good: [t("Itemized provider usage", "分项usage"), t("Memory-loss acceptance cases", "记忆损失验收"),
+          t("Independent business state", "独立业务状态"), t("Explicit preview and SLA review", "明确预览与SLA审查")],
+        bad: [t("All native costs called quadratic", "把所有原生费用说成二次增长"), t("Resumption handle as identity proof", "恢复句柄当身份证明"),
+          t("Summary renews approvals", "摘要续期业务批准"), t("Synthetic budgets as model rankings", "合成预算当模型排名")],
+        readiness: "SYNTHETIC DEMO · provider calls 0\nLatency and memory quality: unmeasured\nManaged GPT-Live source marks public preview\nSource: long-session.mjs + bilingual FAQ\nLicense: repository LICENSE",
+        notes: [t("Official boundaries checked 2026-12-22; customer pricing and production fitness remain unverified.",
+          "2026-12-22核验官方边界；客户价格与生产适用性仍未验证。")] },
+    ],
+  };
+  await writeFile(new URL(`./long-session${zh ? "" : ".en"}.report.json`, import.meta.url), JSON.stringify(report, null, 2) + "\n");
+}
