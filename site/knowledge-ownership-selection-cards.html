@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Relevant knowledge is not user authorization</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE KNOWLEDGE</small><h1>Managed KB and shared RAG start with different ownership boundaries</h1><p>Compare publication, user permissions, freshness and billing units.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Enterprise choices</h3>
+<p>Public support FAQ</p><p>Shared authorized retrieval</p><p>Structured account API</p><p>Independent permission evidence</p></section><section><h3>Synthetic workload</h3>
+<pre>{
+  &quot;voice_min&quot;: 10000,
+  &quot;sessions&quot;: 2000,
+  &quot;grounded_turns&quot;: 6000,
+  &quot;billable_extra_kbs&quot;: 2
+}</pre></section><section><h3>Evidence</h3>
+<p>Actual retrievals: 0</p><p>Answer quality: null</p><p>Cache authorization: fixture</p><p>Contract TCO: null</p></section></div><aside>SYNTHETIC DEMO · Public component rates mixed with clearly hypothetical own-layer allocations.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE SUPPORT KNOWLEDGE</small><h1>Relevant text does not establish that this caller may read it</h1><p>A synchronization connector is not proof of end-user permission inheritance.</p></header>
+<div class="evidence"><blockquote>The file is in OneDrive and matched the question. Can every voice caller receive its answer?</blockquote><section class="decision">
+<b>Public FAQ</b> <span class="pill">choice</span><p>Publish only approved public material</p>
+<small>separate publication scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Restricted content</b> <span class="pill">choice</span><p>Use a qualified identity-aware retrieval path</p>
+<small>connector access is not caller permission · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Account facts</b> <span class="pill">choice</span><p>Use authorized business APIs</p>
+<small>retrieved relevance is not transaction authority · Confidence: not measured · Send to a human</small></section><aside>No real permission or source account was accessed.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Minutes, retrieval requests and stored KBs are 3 different units</h1><p>Do not multiply one per-call-minute KB fee by chunks or attached KB count.</p></header>
+<div class="evidence"><table><thead><tr><th>COMPONENT</th><th>UNIT</th><th>DECLARED FIXTURE</th><th>BOUNDARY</th></tr></thead><tbody><tr><td>Retell KB usage</td><td>KB-enabled call minute</td><td>10000 × USD 0.005 = 50</td><td>not per query</td></tr><tr><td>Retell extra storage</td><td>billable KB / month</td><td>2 × USD 8 = 16</td><td>free allowance not inferred</td></tr><tr><td>Own retrieval workload</td><td>planned attempt</td><td>4950</td><td>not Azure retail query price</td></tr><tr><td>Common voice infrastructure</td><td>voice minute</td><td>10000 × USD 0.055 = 550</td><td>model/voice extras unresolved</td></tr></tbody></table><aside>Known managed components 616; shared components 1099.5 under hypothetical own allocations. Neither is full TCO.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>6,000 planned retrieval turns become 4,950 external attempts</h1><p>Credit only scoped cache hits; apply one-extra-attempt share to misses.</p></header>
+<div class="evidence"><pre>{
+  &quot;sessions&quot;: 2000,
+  &quot;question_turns&quot;: 5,
+  &quot;grounded_share&quot;: 0.6,
+  &quot;scoped_cache_share&quot;: 0.25,
+  &quot;single_extra_attempt_share&quot;: 0.1
+}</pre><p class="arrow">↓ deterministic planning arithmetic, not live query logs</p><pre>Intended = 2000 * 5 * 0.6 = 6000
+Scoped hits = 1500; misses = 4500
+One additional attempt on 10% of misses = 450
+External attempts = 4950
+&lt;answer&gt; managed internal query count remains null</pre><aside>The fixture's cache-scope flag is hypothetical, not actual authorization evidence.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>More cache hits do not discount KB-enabled minute billing</h1><p>Configured billing and own retrieval attempts change independently.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>25% SCOPED HIT</th><th>50% SCOPED HIT</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Own planned attempts</td><td>4950</td><td>3300</td><td>not a quality score</td></tr><tr><td>Managed KB minute fee</td><td>USD 50</td><td>USD 50</td><td>unchanged</td></tr><tr><td>Own query allocation</td><td>USD 49.5</td><td>USD 33</td><td>hypothetical allocation</td></tr><tr><td>Actual scope review</td><td>null</td><td>null</td><td>not inferred</td></tr></tbody></table><aside>A retained billable KB still costs storage even if routing retrieval elsewhere.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Retrieval and end-to-end first speech are both unmeasured</h1><p>Do not adopt a vendor latency statement as this application's P95.</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>MANAGED KB</th><th>SHARED RAG</th><th>FIRST SPEECH</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>40 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>Measure permission, retrieval, generation and playback on the complete qualified path.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 66 is a knowledge increment, not a complete voice quote</h1><p>Select by data/permission ownership, then compare the complete scope.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Approved public FAQ in managed KB</p><p>Qualified shared enterprise permissions</p><p>Freshness/deletion receipts</p><p>Explicit minute/query/storage units</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Connector access equals caller access</p><p>Query instructions become an ACL</p><p>Refresh failure means old data gone</p><p>Unknown storage or pricing becomes zero</p></section></div><pre>SYNTHETIC DEMO · actual queries 0
+Retell KB usage 50 + explicit storage 16 = 66
+Own retrieval layer 549.5 is hypothetical
+Actual permissions, quality and full TCO: null
+Source: knowledge-ownership.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: ebc6fe471c20681c4764a0e7d660a666c926da40dd6fb013786dc88838835363</pre><aside>Public documentation is not evidence that your model/identity/data combination is qualified.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>7 / 7</span></footer></article></main></body></html>

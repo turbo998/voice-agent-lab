@@ -1,0 +1,417 @@
+{
+  "topic": "voice-knowledge-ownership",
+  "title": "Relevant knowledge is not user authorization",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_retrieval_requests": 0,
+  "first_audio_latency_ms": null,
+  "listed_rates": {
+    "voiceInfrastructureMinute": 0.055,
+    "knowledgeEnabledMinute": 0.005,
+    "billableKnowledgeBaseMonth": 8,
+    "currency": "USD",
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.retellai.com/pricing",
+      "https://docs.retellai.com/build/knowledge-base"
+    ],
+    "classification": "published_components_not_complete_quote"
+  },
+  "cases": [
+    {
+      "id": "declared-base",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 49.5,
+        "sharedRetrievalLayer": 549.5,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": 1099.5,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "more-scoped-cache",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.5,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 3000,
+        "misses": 3000,
+        "extraAttempts": 300,
+        "retrievalAttempts": 3300,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 33,
+        "sharedRetrievalLayer": 533,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": 1083,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "retained-managed-storage",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 2,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 49.5,
+        "sharedRetrievalLayer": 549.5,
+        "sharedRetainedStorage": 16,
+        "sharedKnownComponents": 1115.5,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "unquoted-own-unit",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": null,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": null,
+        "sharedRetrievalLayer": null,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": null,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://www.retellai.com/pricing",
+    "https://docs.retellai.com/build/knowledge-base",
+    "https://docs.retellai.com/integrations/microsoft-onedrive-knowledge-base.md",
+    "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE KNOWLEDGE",
+      "headline": "Managed KB and shared RAG start with different ownership boundaries",
+      "subtitle": "Compare publication, user permissions, freshness and billing units.",
+      "columns": [
+        {
+          "title": "Enterprise choices",
+          "lines": [
+            "Public support FAQ",
+            "Shared authorized retrieval",
+            "Structured account API",
+            "Independent permission evidence"
+          ]
+        },
+        {
+          "title": "Synthetic workload",
+          "code": "{\n  \"voice_min\": 10000,\n  \"sessions\": 2000,\n  \"grounded_turns\": 6000,\n  \"billable_extra_kbs\": 2\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Actual retrievals: 0",
+            "Answer quality: null",
+            "Cache authorization: fixture",
+            "Contract TCO: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Public component rates mixed with clearly hypothetical own-layer allocations."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE SUPPORT KNOWLEDGE",
+      "headline": "Relevant text does not establish that this caller may read it",
+      "subtitle": "A synchronization connector is not proof of end-user permission inheritance.",
+      "quote": "The file is in OneDrive and matched the question. Can every voice caller receive its answer?",
+      "decisions": [
+        {
+          "field": "Public FAQ",
+          "answer": "Publish only approved public material",
+          "evidence": "separate publication scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "Restricted content",
+          "answer": "Use a qualified identity-aware retrieval path",
+          "evidence": "connector access is not caller permission",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Account facts",
+          "answer": "Use authorized business APIs",
+          "evidence": "retrieved relevance is not transaction authority",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No real permission or source account was accessed."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Minutes, retrieval requests and stored KBs are 3 different units",
+      "subtitle": "Do not multiply one per-call-minute KB fee by chunks or attached KB count.",
+      "headers": [
+        "COMPONENT",
+        "UNIT",
+        "DECLARED FIXTURE",
+        "BOUNDARY"
+      ],
+      "rows": [
+        [
+          "Retell KB usage",
+          "KB-enabled call minute",
+          "10000 × USD 0.005 = 50",
+          "not per query"
+        ],
+        [
+          "Retell extra storage",
+          "billable KB / month",
+          "2 × USD 8 = 16",
+          "free allowance not inferred"
+        ],
+        [
+          "Own retrieval workload",
+          "planned attempt",
+          "4950",
+          "not Azure retail query price"
+        ],
+        [
+          "Common voice infrastructure",
+          "voice minute",
+          "10000 × USD 0.055 = 550",
+          "model/voice extras unresolved"
+        ]
+      ],
+      "notes": [
+        "Known managed components 616; shared components 1099.5 under hypothetical own allocations. Neither is full TCO."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "6,000 planned retrieval turns become 4,950 external attempts",
+      "subtitle": "Credit only scoped cache hits; apply one-extra-attempt share to misses.",
+      "input": "{\n  \"sessions\": 2000,\n  \"question_turns\": 5,\n  \"grounded_share\": 0.6,\n  \"scoped_cache_share\": 0.25,\n  \"single_extra_attempt_share\": 0.1\n}",
+      "transition": "deterministic planning arithmetic, not live query logs",
+      "verifier": "Intended = 2000 * 5 * 0.6 = 6000\nScoped hits = 1500; misses = 4500\nOne additional attempt on 10% of misses = 450\nExternal attempts = 4950\n<answer> managed internal query count remains null",
+      "notes": [
+        "The fixture's cache-scope flag is hypothetical, not actual authorization evidence."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "More cache hits do not discount KB-enabled minute billing",
+      "subtitle": "Configured billing and own retrieval attempts change independently.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "25% SCOPED HIT",
+        "50% SCOPED HIT",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Own planned attempts",
+          "4950",
+          "3300",
+          "not a quality score"
+        ],
+        [
+          "Managed KB minute fee",
+          "USD 50",
+          "USD 50",
+          "unchanged"
+        ],
+        [
+          "Own query allocation",
+          "USD 49.5",
+          "USD 33",
+          "hypothetical allocation"
+        ],
+        [
+          "Actual scope review",
+          "null",
+          "null",
+          "not inferred"
+        ]
+      ],
+      "notes": [
+        "A retained billable KB still costs storage even if routing retrieval elsewhere."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Retrieval and end-to-end first speech are both unmeasured",
+      "subtitle": "Do not adopt a vendor latency statement as this application's P95.",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "MANAGED KB",
+        "SHARED RAG",
+        "FIRST SPEECH"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "40 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Measure permission, retrieval, generation and playback on the complete qualified path."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 66 is a knowledge increment, not a complete voice quote",
+      "subtitle": "Select by data/permission ownership, then compare the complete scope.",
+      "good": [
+        "Approved public FAQ in managed KB",
+        "Qualified shared enterprise permissions",
+        "Freshness/deletion receipts",
+        "Explicit minute/query/storage units"
+      ],
+      "bad": [
+        "Connector access equals caller access",
+        "Query instructions become an ACL",
+        "Refresh failure means old data gone",
+        "Unknown storage or pricing becomes zero"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual queries 0\nRetell KB usage 50 + explicit storage 16 = 66\nOwn retrieval layer 549.5 is hypothetical\nActual permissions, quality and full TCO: null\nSource: knowledge-ownership.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Public documentation is not evidence that your model/identity/data combination is qualified."
+      ]
+    }
+  ]
+}

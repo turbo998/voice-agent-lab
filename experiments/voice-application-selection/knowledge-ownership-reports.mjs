@@ -1,0 +1,83 @@
+import { writeFile } from "node:fs/promises";
+import { knowledgeOwnershipInput, knowledgeOwnershipPlan, listedRetellKnowledgeRates } from "./knowledge-ownership.mjs";
+
+const cases = [
+  { id: "declared-base", input: knowledgeOwnershipInput },
+  { id: "more-scoped-cache", input: { ...knowledgeOwnershipInput, qualifiedCacheShare: 0.5 } },
+  { id: "retained-managed-storage", input: { ...knowledgeOwnershipInput, sharedRetainedBillableExtraKBs: 2 } },
+  { id: "unquoted-own-unit", input: { ...knowledgeOwnershipInput, ownRetrievalUnitAllocation: null } },
+].map(item => ({ ...item, result: knowledgeOwnershipPlan(item.input) }));
+for (const locale of ["zh-CN", "en"]) {
+  const zh = locale === "zh-CN";
+  const t = (en, cn) => zh ? cn : en;
+  const report = {
+    topic: "voice-knowledge-ownership", title: t("Relevant knowledge is not user authorization", "知识相关，不等于当前用户可读"),
+    locale, provenance: "synthetic", independently_reproduced: false,
+    provider_calls: 0, actual_retrieval_requests: 0, first_audio_latency_ms: null,
+    listed_rates: listedRetellKnowledgeRates, cases, source_verification_date: "2026-12-23",
+    sources: [...listedRetellKnowledgeRates.sources,
+      "https://docs.retellai.com/integrations/microsoft-onedrive-knowledge-base.md",
+      "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"],
+    cards: [
+      { eyebrow: "HANDS-ON · VOICE KNOWLEDGE", headline: t("Managed KB and shared RAG start with different ownership boundaries", "内置KB与共享RAG，先划责任边界"),
+        subtitle: t("Compare publication, user permissions, freshness and billing units.", "比较发布、用户权限、新鲜度和计费单位。"),
+        columns: [
+          { title: t("Enterprise choices", "企业选择"), lines: ["Public support FAQ", "Shared authorized retrieval", "Structured account API", "Independent permission evidence"] },
+          { title: t("Synthetic workload", "合成工作量"), code: '{\n  "voice_min": 10000,\n  "sessions": 2000,\n  "grounded_turns": 6000,\n  "billable_extra_kbs": 2\n}' },
+          { title: t("Evidence", "证据"), lines: ["Actual retrievals: 0", "Answer quality: null", "Cache authorization: fixture", "Contract TCO: null"] },
+        ], notes: [t("SYNTHETIC DEMO · Public component rates mixed with clearly hypothetical own-layer allocations.",
+          "SYNTHETIC DEMO · 公开组件费率与明确标注的自建层假设分摊分开。")] },
+      { eyebrow: "SCENARIO: ENTERPRISE SUPPORT KNOWLEDGE", headline: t("Relevant text does not establish that this caller may read it", "相关文本，不等于当前来电者有权读取"),
+        subtitle: t("A synchronization connector is not proof of end-user permission inheritance.", "同步连接器不是终端用户权限继承的证明。"),
+        quote: t("The file is in OneDrive and matched the question. Can every voice caller receive its answer?",
+          "OneDrive文件与问题相关，就能给每位语音来电者回答吗？"),
+        decisions: [
+          { field: "Public FAQ", answer: t("Publish only approved public material", "仅发布已获准公开资料"), evidence: "separate publication scope", action: "Confirm" },
+          { field: "Restricted content", answer: t("Use a qualified identity-aware retrieval path", "使用合格的身份感知检索路径"), evidence: "connector access is not caller permission", action: "Send to a human" },
+          { field: "Account facts", answer: t("Use authorized business APIs", "使用获授权的业务API"), evidence: "retrieved relevance is not transaction authority", action: "Send to a human" },
+        ], notes: [t("No real permission or source account was accessed.", "没有访问实际权限或源账户。")] },
+      { eyebrow: "WHAT I TESTED", headline: t("Minutes, retrieval requests and stored KBs are 3 different units", "分钟、检索请求、知识库存储是3种量"),
+        subtitle: t("Do not multiply one per-call-minute KB fee by chunks or attached KB count.", "不把一次按会话分钟计的KB费乘以片段数或挂载库数。"),
+        headers: ["COMPONENT", "UNIT", "DECLARED FIXTURE", "BOUNDARY"],
+        rows: [["Retell KB usage", "KB-enabled call minute", "10000 × USD 0.005 = 50", "not per query"],
+          ["Retell extra storage", "billable KB / month", "2 × USD 8 = 16", "free allowance not inferred"],
+          ["Own retrieval workload", "planned attempt", "4950", "not Azure retail query price"],
+          ["Common voice infrastructure", "voice minute", "10000 × USD 0.055 = 550", "model/voice extras unresolved"]],
+        notes: [t("Known managed components 616; shared components 1099.5 under hypothetical own allocations. Neither is full TCO.",
+          "内置已知组件616；共享方案按假设分摊1099.5；均非完整TCO。")] },
+      { eyebrow: "UNDER THE HOOD", headline: t("6,000 planned retrieval turns become 4,950 external attempts", "6,000次检索意图，合成计划4,950次外查"),
+        subtitle: t("Credit only scoped cache hits; apply one-extra-attempt share to misses.", "只计合格范围缓存；额外一次尝试比例用于未命中。"),
+        input: JSON.stringify({ sessions: 2000, question_turns: 5, grounded_share: 0.6,
+          scoped_cache_share: 0.25, single_extra_attempt_share: 0.1 }, null, 2),
+        transition: "deterministic planning arithmetic, not live query logs",
+        verifier: "Intended = 2000 * 5 * 0.6 = 6000\nScoped hits = 1500; misses = 4500\nOne additional attempt on 10% of misses = 450\nExternal attempts = 4950\n<answer> managed internal query count remains null",
+        notes: [t("The fixture's cache-scope flag is hypothetical, not actual authorization evidence.",
+          "样例缓存范围资格是假设，不是实际权限证据。")] },
+      { eyebrow: "ROBUSTNESS CHECK", headline: t("More cache hits do not discount KB-enabled minute billing", "缓存命中更多，不削减KB按分钟收费"),
+        subtitle: t("Configured billing and own retrieval attempts change independently.", "配置计费与自有检索尝试分别变化。"),
+        headers: ["QUESTION / ANSWER", "25% SCOPED HIT", "50% SCOPED HIT", "CHANGE (PTS)"],
+        rows: [["Own planned attempts", String(cases[0].result.retrievalAttempts), String(cases[1].result.retrievalAttempts), "not a quality score"],
+          ["Managed KB minute fee", "USD 50", "USD 50", "unchanged"],
+          ["Own query allocation", "USD 49.5", "USD 33", "hypothetical allocation"],
+          ["Actual scope review", "null", "null", "not inferred"]],
+        notes: [t("A retained billable KB still costs storage even if routing retrieval elsewhere.", "改走其他检索，并不会自动删除仍计费的知识库。")] },
+      { eyebrow: "LATENCY", headline: t("Retrieval and end-to-end first speech are both unmeasured", "检索与端到端首音，均未实测"),
+        subtitle: t("Do not adopt a vendor latency statement as this application's P95.", "不把厂商时延描述当成本应用P95。"),
+        unmeasured: true, headers: ["LOAD", "MANAGED KB", "SHARED RAG", "FIRST SPEECH"],
+        rows: [["1 session", "not measured", "not measured", "not measured"],
+          ["10 sessions", "not measured", "not measured", "not measured"],
+          ["40 sessions", "not measured", "not measured", "not measured"]],
+        notes: [t("Measure permission, retrieval, generation and playback on the complete qualified path.", "在合格完整路径测权限、检索、生成与播放。")] },
+      { eyebrow: "MY TAKE", headline: t("USD 66 is a knowledge increment, not a complete voice quote", "USD 66是知识增量，不是整条语音报价"),
+        subtitle: t("Select by data/permission ownership, then compare the complete scope.", "先按数据与权限责任选型，再比较完整范围。"),
+        good: [t("Approved public FAQ in managed KB", "内置KB放获准公开FAQ"), t("Qualified shared enterprise permissions", "共享企业权限路径合格"),
+          t("Freshness/deletion receipts", "新鲜度与删除有回执"), t("Explicit minute/query/storage units", "分钟、查询、存储单位明确")],
+        bad: [t("Connector access equals caller access", "连接器权限当来电者权限"), t("Query instructions become an ACL", "查询指令当ACL"),
+          t("Refresh failure means old data gone", "刷新失败当旧资料已删除"), t("Unknown storage or pricing becomes zero", "未知存储或报价当零")],
+        readiness: "SYNTHETIC DEMO · actual queries 0\nRetell KB usage 50 + explicit storage 16 = 66\nOwn retrieval layer 549.5 is hypothetical\nActual permissions, quality and full TCO: null\nSource: knowledge-ownership.mjs + bilingual FAQ\nLicense: repository LICENSE",
+        notes: [t("Public documentation is not evidence that your model/identity/data combination is qualified.",
+          "公开文档不证明你的模型、身份与数据组合已合格。")] },
+    ],
+  };
+  await writeFile(new URL(`./knowledge-ownership${zh ? "" : ".en"}.report.json`, import.meta.url), JSON.stringify(report, null, 2) + "\n");
+}

@@ -1,0 +1,417 @@
+{
+  "topic": "voice-knowledge-ownership",
+  "title": "知识相关，不等于当前用户可读",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_retrieval_requests": 0,
+  "first_audio_latency_ms": null,
+  "listed_rates": {
+    "voiceInfrastructureMinute": 0.055,
+    "knowledgeEnabledMinute": 0.005,
+    "billableKnowledgeBaseMonth": 8,
+    "currency": "USD",
+    "verified": "2026-12-23",
+    "sources": [
+      "https://www.retellai.com/pricing",
+      "https://docs.retellai.com/build/knowledge-base"
+    ],
+    "classification": "published_components_not_complete_quote"
+  },
+  "cases": [
+    {
+      "id": "declared-base",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 49.5,
+        "sharedRetrievalLayer": 549.5,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": 1099.5,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "more-scoped-cache",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.5,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 3000,
+        "misses": 3000,
+        "extraAttempts": 300,
+        "retrievalAttempts": 3300,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 33,
+        "sharedRetrievalLayer": 533,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": 1083,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "retained-managed-storage",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 2,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": 0.01,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": 49.5,
+        "sharedRetrievalLayer": 549.5,
+        "sharedRetainedStorage": 16,
+        "sharedKnownComponents": 1115.5,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    },
+    {
+      "id": "unquoted-own-unit",
+      "input": {
+        "voiceMinutes": 10000,
+        "knowledgeEnabledMinutes": 10000,
+        "managedBillableExtraKBs": 2,
+        "sharedRetainedBillableExtraKBs": 0,
+        "sessions": 2000,
+        "questionTurnsPerSession": 5,
+        "groundedTurnShare": 0.6,
+        "qualifiedCacheShare": 0.25,
+        "cacheScopeQualified": true,
+        "singleExtraAttemptShare": 0.1,
+        "ownRetrievalUnitAllocation": null,
+        "retrievalCapacityAllocation": 200,
+        "retrievalOperationsAllocation": 250,
+        "ingestionUpdateAllocation": 50
+      },
+      "result": {
+        "provenance": "synthetic",
+        "providerCalls": 0,
+        "intendedRetrievalTurns": 6000,
+        "cacheHits": 1500,
+        "misses": 4500,
+        "extraAttempts": 450,
+        "retrievalAttempts": 4950,
+        "commonVoiceInfrastructure": 550,
+        "managedKnowledgeUsage": 50,
+        "managedStorage": 16,
+        "managedKnowledgeIncrement": 66,
+        "managedKnownComponents": 616,
+        "sharedQueryAllocation": null,
+        "sharedRetrievalLayer": null,
+        "sharedRetainedStorage": 0,
+        "sharedKnownComponents": null,
+        "actualInternalManagedQueryCount": null,
+        "actualCacheScopeReview": null,
+        "actualEndToEndRetrievalLatencyMs": null,
+        "measuredAnswerQuality": null,
+        "actualContractTco": null,
+        "exactModelIntegrationQualified": false,
+        "ownRetrievalRatesAreHypothetical": true
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://www.retellai.com/pricing",
+    "https://docs.retellai.com/build/knowledge-base",
+    "https://docs.retellai.com/integrations/microsoft-onedrive-knowledge-base.md",
+    "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE KNOWLEDGE",
+      "headline": "内置KB与共享RAG，先划责任边界",
+      "subtitle": "比较发布、用户权限、新鲜度和计费单位。",
+      "columns": [
+        {
+          "title": "企业选择",
+          "lines": [
+            "Public support FAQ",
+            "Shared authorized retrieval",
+            "Structured account API",
+            "Independent permission evidence"
+          ]
+        },
+        {
+          "title": "合成工作量",
+          "code": "{\n  \"voice_min\": 10000,\n  \"sessions\": 2000,\n  \"grounded_turns\": 6000,\n  \"billable_extra_kbs\": 2\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Actual retrievals: 0",
+            "Answer quality: null",
+            "Cache authorization: fixture",
+            "Contract TCO: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 公开组件费率与明确标注的自建层假设分摊分开。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE SUPPORT KNOWLEDGE",
+      "headline": "相关文本，不等于当前来电者有权读取",
+      "subtitle": "同步连接器不是终端用户权限继承的证明。",
+      "quote": "OneDrive文件与问题相关，就能给每位语音来电者回答吗？",
+      "decisions": [
+        {
+          "field": "Public FAQ",
+          "answer": "仅发布已获准公开资料",
+          "evidence": "separate publication scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "Restricted content",
+          "answer": "使用合格的身份感知检索路径",
+          "evidence": "connector access is not caller permission",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Account facts",
+          "answer": "使用获授权的业务API",
+          "evidence": "retrieved relevance is not transaction authority",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "没有访问实际权限或源账户。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "分钟、检索请求、知识库存储是3种量",
+      "subtitle": "不把一次按会话分钟计的KB费乘以片段数或挂载库数。",
+      "headers": [
+        "COMPONENT",
+        "UNIT",
+        "DECLARED FIXTURE",
+        "BOUNDARY"
+      ],
+      "rows": [
+        [
+          "Retell KB usage",
+          "KB-enabled call minute",
+          "10000 × USD 0.005 = 50",
+          "not per query"
+        ],
+        [
+          "Retell extra storage",
+          "billable KB / month",
+          "2 × USD 8 = 16",
+          "free allowance not inferred"
+        ],
+        [
+          "Own retrieval workload",
+          "planned attempt",
+          "4950",
+          "not Azure retail query price"
+        ],
+        [
+          "Common voice infrastructure",
+          "voice minute",
+          "10000 × USD 0.055 = 550",
+          "model/voice extras unresolved"
+        ]
+      ],
+      "notes": [
+        "内置已知组件616；共享方案按假设分摊1099.5；均非完整TCO。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "6,000次检索意图，合成计划4,950次外查",
+      "subtitle": "只计合格范围缓存；额外一次尝试比例用于未命中。",
+      "input": "{\n  \"sessions\": 2000,\n  \"question_turns\": 5,\n  \"grounded_share\": 0.6,\n  \"scoped_cache_share\": 0.25,\n  \"single_extra_attempt_share\": 0.1\n}",
+      "transition": "deterministic planning arithmetic, not live query logs",
+      "verifier": "Intended = 2000 * 5 * 0.6 = 6000\nScoped hits = 1500; misses = 4500\nOne additional attempt on 10% of misses = 450\nExternal attempts = 4950\n<answer> managed internal query count remains null",
+      "notes": [
+        "样例缓存范围资格是假设，不是实际权限证据。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "缓存命中更多，不削减KB按分钟收费",
+      "subtitle": "配置计费与自有检索尝试分别变化。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "25% SCOPED HIT",
+        "50% SCOPED HIT",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Own planned attempts",
+          "4950",
+          "3300",
+          "not a quality score"
+        ],
+        [
+          "Managed KB minute fee",
+          "USD 50",
+          "USD 50",
+          "unchanged"
+        ],
+        [
+          "Own query allocation",
+          "USD 49.5",
+          "USD 33",
+          "hypothetical allocation"
+        ],
+        [
+          "Actual scope review",
+          "null",
+          "null",
+          "not inferred"
+        ]
+      ],
+      "notes": [
+        "改走其他检索，并不会自动删除仍计费的知识库。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "检索与端到端首音，均未实测",
+      "subtitle": "不把厂商时延描述当成本应用P95。",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "MANAGED KB",
+        "SHARED RAG",
+        "FIRST SPEECH"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "40 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "在合格完整路径测权限、检索、生成与播放。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 66是知识增量，不是整条语音报价",
+      "subtitle": "先按数据与权限责任选型，再比较完整范围。",
+      "good": [
+        "内置KB放获准公开FAQ",
+        "共享企业权限路径合格",
+        "新鲜度与删除有回执",
+        "分钟、查询、存储单位明确"
+      ],
+      "bad": [
+        "连接器权限当来电者权限",
+        "查询指令当ACL",
+        "刷新失败当旧资料已删除",
+        "未知存储或报价当零"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual queries 0\nRetell KB usage 50 + explicit storage 16 = 66\nOwn retrieval layer 549.5 is hypothetical\nActual permissions, quality and full TCO: null\nSource: knowledge-ownership.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "公开文档不证明你的模型、身份与数据组合已合格。"
+      ]
+    }
+  ]
+}

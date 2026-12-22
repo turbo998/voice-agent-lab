@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>知识相关，不等于当前用户可读</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE KNOWLEDGE</small><h1>内置KB与共享RAG，先划责任边界</h1><p>比较发布、用户权限、新鲜度和计费单位。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>企业选择</h3>
+<p>Public support FAQ</p><p>Shared authorized retrieval</p><p>Structured account API</p><p>Independent permission evidence</p></section><section><h3>合成工作量</h3>
+<pre>{
+  &quot;voice_min&quot;: 10000,
+  &quot;sessions&quot;: 2000,
+  &quot;grounded_turns&quot;: 6000,
+  &quot;billable_extra_kbs&quot;: 2
+}</pre></section><section><h3>证据</h3>
+<p>Actual retrievals: 0</p><p>Answer quality: null</p><p>Cache authorization: fixture</p><p>Contract TCO: null</p></section></div><aside>SYNTHETIC DEMO · 公开组件费率与明确标注的自建层假设分摊分开。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE SUPPORT KNOWLEDGE</small><h1>相关文本，不等于当前来电者有权读取</h1><p>同步连接器不是终端用户权限继承的证明。</p></header>
+<div class="evidence"><blockquote>OneDrive文件与问题相关，就能给每位语音来电者回答吗？</blockquote><section class="decision">
+<b>Public FAQ</b> <span class="pill">choice</span><p>仅发布已获准公开资料</p>
+<small>separate publication scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Restricted content</b> <span class="pill">choice</span><p>使用合格的身份感知检索路径</p>
+<small>connector access is not caller permission · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Account facts</b> <span class="pill">choice</span><p>使用获授权的业务API</p>
+<small>retrieved relevance is not transaction authority · Confidence: not measured · Send to a human</small></section><aside>没有访问实际权限或源账户。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>分钟、检索请求、知识库存储是3种量</h1><p>不把一次按会话分钟计的KB费乘以片段数或挂载库数。</p></header>
+<div class="evidence"><table><thead><tr><th>COMPONENT</th><th>UNIT</th><th>DECLARED FIXTURE</th><th>BOUNDARY</th></tr></thead><tbody><tr><td>Retell KB usage</td><td>KB-enabled call minute</td><td>10000 × USD 0.005 = 50</td><td>not per query</td></tr><tr><td>Retell extra storage</td><td>billable KB / month</td><td>2 × USD 8 = 16</td><td>free allowance not inferred</td></tr><tr><td>Own retrieval workload</td><td>planned attempt</td><td>4950</td><td>not Azure retail query price</td></tr><tr><td>Common voice infrastructure</td><td>voice minute</td><td>10000 × USD 0.055 = 550</td><td>model/voice extras unresolved</td></tr></tbody></table><aside>内置已知组件616；共享方案按假设分摊1099.5；均非完整TCO。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>6,000次检索意图，合成计划4,950次外查</h1><p>只计合格范围缓存；额外一次尝试比例用于未命中。</p></header>
+<div class="evidence"><pre>{
+  &quot;sessions&quot;: 2000,
+  &quot;question_turns&quot;: 5,
+  &quot;grounded_share&quot;: 0.6,
+  &quot;scoped_cache_share&quot;: 0.25,
+  &quot;single_extra_attempt_share&quot;: 0.1
+}</pre><p class="arrow">↓ deterministic planning arithmetic, not live query logs</p><pre>Intended = 2000 * 5 * 0.6 = 6000
+Scoped hits = 1500; misses = 4500
+One additional attempt on 10% of misses = 450
+External attempts = 4950
+&lt;answer&gt; managed internal query count remains null</pre><aside>样例缓存范围资格是假设，不是实际权限证据。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>缓存命中更多，不削减KB按分钟收费</h1><p>配置计费与自有检索尝试分别变化。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>25% SCOPED HIT</th><th>50% SCOPED HIT</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Own planned attempts</td><td>4950</td><td>3300</td><td>not a quality score</td></tr><tr><td>Managed KB minute fee</td><td>USD 50</td><td>USD 50</td><td>unchanged</td></tr><tr><td>Own query allocation</td><td>USD 49.5</td><td>USD 33</td><td>hypothetical allocation</td></tr><tr><td>Actual scope review</td><td>null</td><td>null</td><td>not inferred</td></tr></tbody></table><aside>改走其他检索，并不会自动删除仍计费的知识库。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>检索与端到端首音，均未实测</h1><p>不把厂商时延描述当成本应用P95。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>MANAGED KB</th><th>SHARED RAG</th><th>FIRST SPEECH</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>40 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>在合格完整路径测权限、检索、生成与播放。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 66是知识增量，不是整条语音报价</h1><p>先按数据与权限责任选型，再比较完整范围。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>内置KB放获准公开FAQ</p><p>共享企业权限路径合格</p><p>新鲜度与删除有回执</p><p>分钟、查询、存储单位明确</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>连接器权限当来电者权限</p><p>查询指令当ACL</p><p>刷新失败当旧资料已删除</p><p>未知存储或报价当零</p></section></div><pre>SYNTHETIC DEMO · actual queries 0
+Retell KB usage 50 + explicit storage 16 = 66
+Own retrieval layer 549.5 is hypothetical
+Actual permissions, quality and full TCO: null
+Source: knowledge-ownership.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 1c58044b627909d03fd859e687f2bdaa878275f1bf0301d0ac4555027999ed71</pre><aside>公开文档不证明你的模型、身份与数据组合已合格。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-knowledge-ownership</span><span>7 / 7</span></footer></article></main></body></html>
