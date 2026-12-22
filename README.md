@@ -53,6 +53,7 @@
 
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
+| 平台退出：资产边界与迁移回本 | [选型FAQ](./docs/voice-platform-exit-assets-selection-faq.md) | [Selection FAQ](./docs/voice-platform-exit-assets-selection-faq.en.md) | [封存退出预算](./experiments/voice-application-selection/migration-assets.report.json) · [中文7-Card](./site/migration-assets-selection-cards.zh-CN.html) · [EN](./site/migration-assets-selection-cards.html) |
 | 浏览器语音：媒体、控制与观测路径 | [选型FAQ](./docs/browser-voice-media-control-path-selection-faq.md) | [Selection FAQ](./docs/browser-voice-media-control-path-selection-faq.en.md) | [封存架构分项与状态](./experiments/voice-application-selection/browser-path.report.json) · [中文7-Card](./site/browser-path-selection-cards.zh-CN.html) · [EN](./site/browser-path-selection-cards.html) |
 | 智能设备：本地激活与限定云会话 | [选型FAQ](./docs/device-voice-activation-plane-selection-faq.md) | [Selection FAQ](./docs/device-voice-activation-plane-selection-faq.en.md) | [封存设备群预算](./experiments/voice-application-selection/device-activation.report.json) · [中文7-Card](./site/device-activation-selection-cards.zh-CN.html) · [EN](./site/device-activation-selection-cards.html) |
 | 既有联络中心：AI增补还是平台替换 | [选型FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.md) | [Selection FAQ](./docs/contact-center-brownfield-augmentation-selection-faq.en.md) | [封存预算](./experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](./site/brownfield-selection-cards.zh-CN.html) · [EN](./site/brownfield-selection-cards.html) |

@@ -1,0 +1,366 @@
+{
+  "topic": "voice-platform-exit-assets",
+  "title": "导出配置，不等于可迁移的运行Agent",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_migrations": 0,
+  "first_audio_latency_ms": null,
+  "cases": [
+    {
+      "id": "10000-min",
+      "input": {
+        "monthlyMinutes": 10000,
+        "oldMinuteRate": 0.1,
+        "newMinuteRate": 0.07,
+        "oldMonthlyOperations": 1000,
+        "newMonthlyOperations": 2000,
+        "inventoryAllocation": 1500,
+        "toolRebuildAllocation": 2500,
+        "voiceKnowledgeAllocation": 2000,
+        "acceptanceAllocation": 1500,
+        "parallelRunAllocation": 1500
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "monthlyMinutes": 10000,
+        "missing": [],
+        "oldMonthlyPlan": 2000,
+        "newMonthlyPlan": 2700,
+        "transitionPlan": 9000,
+        "monthlySavings": -700,
+        "simplePaybackMonths": null,
+        "interpretation": "no-positive-recurring-savings",
+        "actualContractTco": null,
+        "targetMigrationQualification": null,
+        "measuredBrandVoiceEquivalence": null,
+        "actualMigrationTrials": 0,
+        "providerCalls": 0,
+        "changesProduction": false
+      }
+    },
+    {
+      "id": "20000-min",
+      "input": {
+        "monthlyMinutes": 20000,
+        "oldMinuteRate": 0.1,
+        "newMinuteRate": 0.07,
+        "oldMonthlyOperations": 1000,
+        "newMonthlyOperations": 2000,
+        "inventoryAllocation": 1500,
+        "toolRebuildAllocation": 2500,
+        "voiceKnowledgeAllocation": 2000,
+        "acceptanceAllocation": 1500,
+        "parallelRunAllocation": 1500
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "monthlyMinutes": 20000,
+        "missing": [],
+        "oldMonthlyPlan": 3000,
+        "newMonthlyPlan": 3400,
+        "transitionPlan": 9000,
+        "monthlySavings": -400,
+        "simplePaybackMonths": null,
+        "interpretation": "no-positive-recurring-savings",
+        "actualContractTco": null,
+        "targetMigrationQualification": null,
+        "measuredBrandVoiceEquivalence": null,
+        "actualMigrationTrials": 0,
+        "providerCalls": 0,
+        "changesProduction": false
+      }
+    },
+    {
+      "id": "100000-min",
+      "input": {
+        "monthlyMinutes": 100000,
+        "oldMinuteRate": 0.1,
+        "newMinuteRate": 0.07,
+        "oldMonthlyOperations": 1000,
+        "newMonthlyOperations": 2000,
+        "inventoryAllocation": 1500,
+        "toolRebuildAllocation": 2500,
+        "voiceKnowledgeAllocation": 2000,
+        "acceptanceAllocation": 1500,
+        "parallelRunAllocation": 1500
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "monthlyMinutes": 100000,
+        "missing": [],
+        "oldMonthlyPlan": 11000,
+        "newMonthlyPlan": 9000,
+        "transitionPlan": 9000,
+        "monthlySavings": 2000,
+        "simplePaybackMonths": 4.5,
+        "interpretation": "conditional-plan-only",
+        "actualContractTco": null,
+        "targetMigrationQualification": null,
+        "measuredBrandVoiceEquivalence": null,
+        "actualMigrationTrials": 0,
+        "providerCalls": 0,
+        "changesProduction": false
+      }
+    },
+    {
+      "id": "target-price-unquoted",
+      "input": {
+        "monthlyMinutes": 100000,
+        "oldMinuteRate": 0.1,
+        "newMinuteRate": null,
+        "oldMonthlyOperations": 1000,
+        "newMonthlyOperations": 2000,
+        "inventoryAllocation": 1500,
+        "toolRebuildAllocation": 2500,
+        "voiceKnowledgeAllocation": 2000,
+        "acceptanceAllocation": 1500,
+        "parallelRunAllocation": 1500
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "monthlyMinutes": 100000,
+        "missing": [
+          "newMinuteRate"
+        ],
+        "oldMonthlyPlan": 11000,
+        "newMonthlyPlan": null,
+        "transitionPlan": 9000,
+        "monthlySavings": null,
+        "simplePaybackMonths": null,
+        "interpretation": "incomplete-hypothetical-plan",
+        "actualContractTco": null,
+        "targetMigrationQualification": null,
+        "measuredBrandVoiceEquivalence": null,
+        "actualMigrationTrials": 0,
+        "providerCalls": 0,
+        "changesProduction": false
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "retell_documented_spec_revision": "2026-12-21-6967f3e",
+  "sources": [
+    "https://docs.retellai.com/api-references/get-agent",
+    "https://docs.retellai.com/api-references/get-retell-llm",
+    "https://docs.retellai.com/agent/version",
+    "https://docs.vapi.ai/api-reference/assistants/get",
+    "https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-export-my-voice-clones.md"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE PLATFORM EXIT",
+      "headline": "导出配置，不等于可运行的目标Agent",
+      "subtitle": "先查权利、引用资产与目标行为，再算省钱。",
+      "columns": [
+        {
+          "title": "资产边界",
+          "lines": [
+            "Prompts / policy",
+            "Versioned configuration",
+            "Knowledge sources / index",
+            "Voice access / model",
+            "Business interfaces"
+          ]
+        },
+        {
+          "title": "合成计划",
+          "code": "{\n  \"monthly_min\": 100000,\n  \"old_rate\": 0.10,\n  \"new_rate\": 0.07,\n  \"transition\": 9000\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Actual exports: 0",
+            "Actual migrations: 0",
+            "Voice equivalence: null",
+            "Contract TCO: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 未导出账户、克隆音色、迁移密钥或切流。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: VOICE ASSET EXIT",
+      "headline": "换个前端调音色，不等于退出音色服务商",
+      "subtitle": "API复用和独立模型迁移，是两种不同能力与权利。",
+      "quote": "已经下载Agent JSON和一段语音，是否就有可独立运行的音色模型？",
+      "decisions": [
+        {
+          "field": "Configuration",
+          "answer": "核对完整的版本依赖图",
+          "evidence": "agent JSON alone may reference another response engine",
+          "action": "Confirm"
+        },
+        {
+          "field": "Voice",
+          "answer": "核对账户实际权利与导出能力",
+          "evidence": "ElevenLabs public FAQ: no standalone clone export",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Target",
+          "answer": "重建并独立验收目标业务行为",
+          "evidence": "no one-click equivalence claim",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "编排平台的voice ID，不证明你的独立音色账户拥有该音色权限。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "5类资产逐项核对，不承诺一键迁移",
+      "subtitle": "这是资产边界矩阵，不是模型benchmark。",
+      "headers": [
+        "ASSET",
+        "SOURCE MATERIAL",
+        "TARGET REQUIREMENT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Prompts / policy",
+          "authorized text",
+          "voice/backend roles + behavior",
+          "requalify"
+        ],
+        [
+          "Configuration",
+          "numeric versions + references",
+          "map product-specific objects",
+          "not copy IDs"
+        ],
+        [
+          "Knowledge",
+          "approved original sources",
+          "reindex / permissions / retrieval",
+          "test tasks"
+        ],
+        [
+          "Voice clone",
+          "account/API access",
+          "rights + actual export support",
+          "✕ standalone export not promised"
+        ],
+        [
+          "Business interface",
+          "contract + result evidence",
+          "authorized endpoints / semantics",
+          "test side effects"
+        ]
+      ],
+      "notes": [
+        "历史录音、同意、账单与在途业务另列清单。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "声音角色与后台业务，可能是2份提示词资产",
+      "subtitle": "本轮Retell duplex契约区分voice_prompt与general_prompt。",
+      "input": "{\n  \"agent_version\": \"resolved numeric version\",\n  \"response_engine\": \"matching version\",\n  \"voice_prompt\": \"persona and style\",\n  \"general_prompt\": \"backend procedures and facts\"\n}",
+      "transition": "documented asset inventory, not executed API export",
+      "verifier": "Read matching agent + response-engine versions\nRecord knowledge / voice / business references\nKeep approved content and private credentials separate\nRebuild target objects and test business tasks\n<answer> configuration readability is not interoperability",
+      "notes": [
+        "其他产品使用各自schema，不能改字段名就认定等价。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "分钟价更低，1万分钟/月仍多花USD 700",
+      "subtitle": "全部费率是假设；用量与运维改变结论。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "100,000 MIN",
+        "10,000 MIN",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Old / new monthly plan",
+          "11000 / 9000",
+          "2000 / 2700",
+          "not a score"
+        ],
+        [
+          "Declared monthly savings",
+          "USD 2000",
+          "USD -700",
+          "costlier at low volume"
+        ],
+        [
+          "Simple conditional payback",
+          "4.5 months",
+          "null",
+          "no positive savings"
+        ]
+      ],
+      "notes": [
+        "两种情形都不证明目标质量、权利或完整合同收益。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "目标迁移、音色一致性与时延均未测",
+      "subtitle": "配置可读、预算为正，都不是上线证据。",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "VOICE",
+        "BUSINESS",
+        "LATENCY"
+      ],
+      "rows": [
+        [
+          "Original scenario",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Rebuilt target",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Parallel acceptance",
+          "not run",
+          "not run",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "峰值容量与回退资格仍需独立目标测试。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "先列USD 9,000迁移分项，再谈条件回收",
+      "subtitle": "10000-min: USD 2,700 · 20000-min: USD 3,400 · 100000-min: USD 9,000 · target-price-unquoted: null",
+      "good": [
+        "持有获准原始内容与接口契约",
+        "引用资产有精确版本",
+        "音色与API权利单独核对",
+        "按用量评估迁移分摊"
+      ],
+      "bad": [
+        "Agent JSON当可运行系统",
+        "语音样本当音色权重",
+        "分钟价低就保证省钱",
+        "目标未报价当免费"
+      ],
+      "readiness": "SYNTHETIC DEMO · all rates hypothetical\nInventory 1500 + tools 2500 + voice/KB 2000\nAcceptance 1500 + parallel run 1500 = 9000\nActual migration, rights and contract TCO: unverified\nSource: migration-assets.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "4.5月只是已声明假设的简单回收期，不是预测或发布批准。"
+      ]
+    }
+  ]
+}

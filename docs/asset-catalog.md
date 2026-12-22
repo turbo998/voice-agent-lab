@@ -44,6 +44,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 平台退出资产与回本 | [FAQ](voice-platform-exit-assets-selection-faq.md) | [FAQ](voice-platform-exit-assets-selection-faq.en.md) | [证据](../experiments/voice-application-selection/migration-assets.report.json) · [中文7-Card](../site/migration-assets-selection-cards.zh-CN.html) · [EN](../site/migration-assets-selection-cards.html) |
 | 浏览器媒体与控制路径 | [FAQ](browser-voice-media-control-path-selection-faq.md) | [FAQ](browser-voice-media-control-path-selection-faq.en.md) | [证据](../experiments/voice-application-selection/browser-path.report.json) · [中文7-Card](../site/browser-path-selection-cards.zh-CN.html) · [EN](../site/browser-path-selection-cards.html) |
 | 设备激活与限定云会话 | [FAQ](device-voice-activation-plane-selection-faq.md) | [FAQ](device-voice-activation-plane-selection-faq.en.md) | [证据](../experiments/voice-application-selection/device-activation.report.json) · [中文7-Card](../site/device-activation-selection-cards.zh-CN.html) · [EN](../site/device-activation-selection-cards.html) |
 | 既有联络中心增补与替换 | [FAQ](contact-center-brownfield-augmentation-selection-faq.md) | [FAQ](contact-center-brownfield-augmentation-selection-faq.en.md) | [预算](../experiments/voice-application-selection/brownfield.report.json) · [中文7-Card](../site/brownfield-selection-cards.zh-CN.html) · [EN](../site/brownfield-selection-cards.html) |
