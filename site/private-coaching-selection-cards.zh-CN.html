@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>内部建议，不等于客户可听的话</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT-CENTER COPILOT</small><h1>内部建议，不等于客户可听的话</h1><p>分开观测、私有建议与面向客户的干预。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>不同动作</h3>
+<p>Listen / observe</p><p>Agent desktop suggestion</p><p>Qualified private coaching</p><p>Reviewed customer speech</p><p>Explicit takeover</p></section><section><h3>合成评审</h3>
+<pre>{
+  &quot;class&quot;: &quot;internal-advice&quot;,
+  &quot;recipient&quot;: &quot;current-agent&quot;,
+  &quot;destination&quot;: &quot;desktop&quot;,
+  &quot;actual_calls&quot;: 0
+}</pre></section><section><h3>证据</h3>
+<p>Actual monitored calls: 0</p><p>Private audio: unqualified</p><p>Productivity gain: null</p><p>Contract TCO: null</p></section></div><aside>SYNTHETIC DEMO · 仅讨论获授权企业监督，不实施隐蔽监听。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SUPERVISOR COACHING</small><h1>文字引导、语音私教与接管是3种控制</h1><p>不从监控或上下文API推断支持语音whisper。</p></header>
+<div class="evidence"><blockquote>主管能否给人工坐席建议，而不把内部资料播放给客户？</blockquote><section class="decision">
+<b>Retell</b> <span class="pill">choice</span><p>核验文档不支持语音whisper；接管不可逆</p>
+<small>text steering is not a private agent audio channel · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Twilio Conference</b> <span class="pill">choice</span><p>coaching针对指定参与者</p>
+<small>qualify recipient binding and required notice · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Own copilot</b> <span class="pill">choice</span><p>私有桌面投递与客户发声分开</p>
+<small>data routing is not audio audience proof · Confidence: not measured · Send to a human</small></section><aside>按组织要求告知、逐通话授权与审计；技术上不提示不等于已获同意。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>加了review标志，也不能把内部建议直接外放</h1><p>可信应用掌握用途、当前会话范围与接收者绑定。</p></header>
+<div class="evidence"><table><thead><tr><th>FIXTURE</th><th>PURPOSE / CHANNEL</th><th>RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>1</td><td>internal-advice / agent-desktop</td><td>eligible-for-human-delivery-review</td><td>human review only</td></tr><tr><td>2</td><td>internal-advice / customer-audio</td><td>hold</td><td>internal-advice-audience-mismatch</td></tr><tr><td>3</td><td>internal-advice / agent-only-audio</td><td>hold</td><td>private-audio-path-not-qualified</td></tr><tr><td>4</td><td>internal-advice / agent-desktop</td><td>hold</td><td>no-live-evidence-for-this-realtime-suggestion</td></tr></tbody></table><aside>标志为合成输入；没有发送消息、音频或呼叫控制。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>当前通话、epoch与受众需要3项明确绑定</h1><p>已暂停的来源不能冒充当前实时证据。</p></header>
+<div class="evidence"><pre>{
+  &quot;active_scope&quot;: &quot;fixture-call-A&quot;,
+  &quot;suggestion_scope&quot;: &quot;fixture-call-A&quot;,
+  &quot;epoch&quot;: &quot;current&quot;,
+  &quot;message_class&quot;: &quot;internal-advice&quot;,
+  &quot;destination&quot;: &quot;agent-desktop&quot;
+}</pre><p class="arrow">↓ deterministic delivery review, not vendor call control</p><pre>Verify trusted actor + notice policy
+Match current conversation and epoch
+Require live evidence for this realtime suggestion
+Internal advice -&gt; current agent private channel only
+&lt;answer&gt; eligible for human review, never automatic send</pre><aside>生产用途分类与权限不能来自LLM自贴标签。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Retell接管会停Agent，也会暂停实时转写</h1><p>不承诺自动恢复AI或原监测转写持续可用。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>BEFORE</th><th>AFTER</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>AI agent</td><td>active</td><td>permanently stopped for call</td><td>not a score</td></tr><tr><td>Native live transcript</td><td>streaming</td><td>paused</td><td>not live evidence</td></tr><tr><td>Our realtime advice gate</td><td>eligible with other checks</td><td>hold if source paused</td><td>explicit gap</td></tr><tr><td>Caller telephony</td><td>may bill</td><td>may still bill</td><td>not a free call</td></tr></tbody></table><aside>接管后的独立坐席助手必须另有合格实时数据来源。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>建议可用性、私有音频与接管时延均未测</h1><p>规划样例不证明实际受众隔离或产品互操作。</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>ADVICE</th><th>PRIVATE AUDIO</th><th>TAKEOVER</th></tr></thead><tbody><tr><td>1 call</td><td>not measured</td><td>not tested</td><td>not measured</td></tr><tr><td>10 calls</td><td>not measured</td><td>not tested</td><td>not measured</td></tr><tr><td>40 calls</td><td>not measured</td><td>not tested</td><td>not measured</td></tr></tbody></table><aside>验收误投受众与业务结果，不只测速度。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>监督组件免费，不等于人力与电话时间免费</h1><p>已声明分项USD 2162；实际LLM、音色与完整TCO未定。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>私有建议留在私有通道</p><p>客户话术独立审查</p><p>逐通话授权与告知</p><p>AI、线路与人力分账</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>能监控就当能whisper</p><p>接管当可逆暂停</p><p>事后脱敏当实时原文已保护</p><p>Retell免费组件套到所有平台</p></section></div><pre>SYNTHETIC DEMO · actual calls 0
+Retell: infra 440 + original line 150 + number 2
+Monitor increment 0; assumed assist/staff/ops 1570
+Specified 2162 USD, not complete TCO
+Source: private-coaching.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: d64ebf80c1e5660a38f628c079abde469b2a9aa474a40877ffaf3ff7a586d2b4</pre><aside>额外私有助手只是预算提案，不证明能继续用Retell接管后暂停的转写运行。</aside></div>
+<footer><span>SYNTHETIC DEMO · private-coaching-audiences</span><span>7 / 7</span></footer></article></main></body></html>

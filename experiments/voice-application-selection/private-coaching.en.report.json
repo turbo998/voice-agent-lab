@@ -1,0 +1,451 @@
+{
+  "topic": "private-coaching-audiences",
+  "title": "Internal advice is not customer speech",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_monitored_calls": 0,
+  "first_audio_latency_ms": null,
+  "deliveries": [
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-desktop",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "eligible-for-human-delivery-review",
+        "blockers": [],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "customer-audio",
+        "recipient": "current-customer",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": true
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "internal-advice-audience-mismatch"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-only-audio",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "private-audio-path-not-qualified"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-desktop",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "paused",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "no-live-evidence-for-this-realtime-suggestion"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 8000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 440,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2162,
+        "postTakeoverCallerTelephonyComponent": 30,
+        "reconciledSpecifiedPlan": 2162,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 10000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 550,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2272,
+        "postTakeoverCallerTelephonyComponent": 0,
+        "reconciledSpecifiedPlan": 2272,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 8000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": false
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 440,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2162,
+        "postTakeoverCallerTelephonyComponent": 30,
+        "reconciledSpecifiedPlan": null,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://docs.retellai.com/features/live-monitoring",
+    "https://www.retellai.com/pricing",
+    "https://www.twilio.com/docs/voice/conference",
+    "https://docs.livekit.io/frontends/build/media-data.md"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT-CENTER COPILOT",
+      "headline": "Internal advice is not customer speech",
+      "subtitle": "Separate observation, private suggestions and customer-facing intervention.",
+      "columns": [
+        {
+          "title": "Different actions",
+          "lines": [
+            "Listen / observe",
+            "Agent desktop suggestion",
+            "Qualified private coaching",
+            "Reviewed customer speech",
+            "Explicit takeover"
+          ]
+        },
+        {
+          "title": "Synthetic review",
+          "code": "{\n  \"class\": \"internal-advice\",\n  \"recipient\": \"current-agent\",\n  \"destination\": \"desktop\",\n  \"actual_calls\": 0\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Actual monitored calls: 0",
+            "Private audio: unqualified",
+            "Productivity gain: null",
+            "Contract TCO: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Authorized enterprise supervision only; no covert monitoring workflow."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SUPERVISOR COACHING",
+      "headline": "Text steering, voice coaching and takeover are 3 different controls",
+      "subtitle": "Do not infer whisper support from a monitoring or context API.",
+      "quote": "Can the supervisor advise the human agent without playing internal material to the customer?",
+      "decisions": [
+        {
+          "field": "Retell",
+          "answer": "No voice whisper in checked docs; takeover is permanent",
+          "evidence": "text steering is not a private agent audio channel",
+          "action": "Confirm"
+        },
+        {
+          "field": "Twilio Conference",
+          "answer": "Coaching targets one participant",
+          "evidence": "qualify recipient binding and required notice",
+          "action": "Confirm"
+        },
+        {
+          "field": "Own copilot",
+          "answer": "Separate private desktop delivery from customer output",
+          "evidence": "data routing is not audio audience proof",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Use organization-approved notice, call-level authority and audit; technical silence is not consent."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "A reviewed flag cannot turn internal advice into customer audio",
+      "subtitle": "The trusted application owns purpose, current scope and recipient binding.",
+      "headers": [
+        "FIXTURE",
+        "PURPOSE / CHANNEL",
+        "RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "1",
+          "internal-advice / agent-desktop",
+          "eligible-for-human-delivery-review",
+          "human review only"
+        ],
+        [
+          "2",
+          "internal-advice / customer-audio",
+          "hold",
+          "internal-advice-audience-mismatch"
+        ],
+        [
+          "3",
+          "internal-advice / agent-only-audio",
+          "hold",
+          "private-audio-path-not-qualified"
+        ],
+        [
+          "4",
+          "internal-advice / agent-desktop",
+          "hold",
+          "no-live-evidence-for-this-realtime-suggestion"
+        ]
+      ],
+      "notes": [
+        "Flags are synthetic; no message, audio or call control was sent."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Current call, epoch and audience need 3 explicit bindings",
+      "subtitle": "A source marked paused cannot masquerade as current realtime evidence.",
+      "input": "{\n  \"active_scope\": \"fixture-call-A\",\n  \"suggestion_scope\": \"fixture-call-A\",\n  \"epoch\": \"current\",\n  \"message_class\": \"internal-advice\",\n  \"destination\": \"agent-desktop\"\n}",
+      "transition": "deterministic delivery review, not vendor call control",
+      "verifier": "Verify trusted actor + notice policy\nMatch current conversation and epoch\nRequire live evidence for this realtime suggestion\nInternal advice -> current agent private channel only\n<answer> eligible for human review, never automatic send",
+      "notes": [
+        "Production classification/authority must not come from an LLM's self-label."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Retell takeover can stop the agent while pausing live transcription",
+      "subtitle": "Do not promise automatic AI resumption or continuous native monitoring evidence.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "BEFORE",
+        "AFTER",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "AI agent",
+          "active",
+          "permanently stopped for call",
+          "not a score"
+        ],
+        [
+          "Native live transcript",
+          "streaming",
+          "paused",
+          "not live evidence"
+        ],
+        [
+          "Our realtime advice gate",
+          "eligible with other checks",
+          "hold if source paused",
+          "explicit gap"
+        ],
+        [
+          "Caller telephony",
+          "may bill",
+          "may still bill",
+          "not a free call"
+        ]
+      ],
+      "notes": [
+        "A separate post-takeover assistant needs its own qualified current data source."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Advice usability, private-audio routing and takeover latency are unmeasured",
+      "subtitle": "Planner cases do not establish privacy isolation or actual product interoperability.",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "ADVICE",
+        "PRIVATE AUDIO",
+        "TAKEOVER"
+      ],
+      "rows": [
+        [
+          "1 call",
+          "not measured",
+          "not tested",
+          "not measured"
+        ],
+        [
+          "10 calls",
+          "not measured",
+          "not tested",
+          "not measured"
+        ],
+        [
+          "40 calls",
+          "not measured",
+          "not tested",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Measure errors reaching the wrong audience and business outcomes, not only speed."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Free monitoring does not make human work or caller time free",
+      "subtitle": "Declared components USD 2162; actual LLM/voice/full TCO unresolved.",
+      "good": [
+        "Private suggestions stay private",
+        "Explicit reviewed customer responses",
+        "Call-level authority and notice",
+        "Separate AI/line/human ledgers"
+      ],
+      "bad": [
+        "Monitoring implies voice whisper",
+        "Takeover treated as reversible pause",
+        "Post-call scrubbing protects live raw text",
+        "Retell free rate applied to every platform"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual calls 0\nRetell: infra 440 + original line 150 + number 2\nMonitor increment 0; assumed assist/staff/ops 1570\nSpecified 2162 USD, not complete TCO\nSource: private-coaching.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Additional private assistance is a budget proposal, not proof it works from Retell's paused post-takeover transcript."
+      ]
+    }
+  ]
+}

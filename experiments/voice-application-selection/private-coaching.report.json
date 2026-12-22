@@ -1,0 +1,451 @@
+{
+  "topic": "private-coaching-audiences",
+  "title": "内部建议，不等于客户可听的话",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_monitored_calls": 0,
+  "first_audio_latency_ms": null,
+  "deliveries": [
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-desktop",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "eligible-for-human-delivery-review",
+        "blockers": [],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "customer-audio",
+        "recipient": "current-customer",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": true
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "internal-advice-audience-mismatch"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-only-audio",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "live",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "private-audio-path-not-qualified"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "activeScope": "fixture-call-A",
+        "suggestionScope": "fixture-call-A",
+        "activeEpoch": "epoch-A",
+        "suggestionEpoch": "epoch-A",
+        "messageClass": "internal-advice",
+        "destination": "agent-desktop",
+        "recipient": "current-human-agent",
+        "privateAudioPath": "unknown",
+        "customerAudioPath": "qualified",
+        "sourceState": "paused",
+        "actorAuthorizedForCall": true,
+        "noticePolicyQualified": true,
+        "customerResponseReviewed": false
+      },
+      "result": {
+        "decision": "hold",
+        "blockers": [
+          "no-live-evidence-for-this-realtime-suggestion"
+        ],
+        "sendsAudioOrText": false,
+        "changesCallOwnership": false,
+        "providerCalls": 0
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 8000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 440,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2162,
+        "postTakeoverCallerTelephonyComponent": 30,
+        "reconciledSpecifiedPlan": 2162,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 10000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 550,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2272,
+        "postTakeoverCallerTelephonyComponent": 0,
+        "reconciledSpecifiedPlan": 2272,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "profile": "retell-standard-us-number",
+        "connectedMinutes": 10000,
+        "aiActiveMinutes": 8000,
+        "billablePhoneNumbers": 1,
+        "monitorConnectionMinutes": 1200,
+        "assistMinutes": 3000,
+        "staffWorkMinutes": 3200,
+        "assistMinuteAllocation": 0.03,
+        "staffMinuteAllocation": 0.4,
+        "operationsAllocation": 200,
+        "takeoverUsageReconciled": false
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "voiceInfrastructure": 440,
+          "originalCallerTelephony": 150,
+          "phoneNumberMonth": 2,
+          "retellMonitoringIncrement": 0,
+          "privateAssistAllocation": 90,
+          "staffAllocation": 1280,
+          "operations": 200
+        },
+        "specified": 2162,
+        "postTakeoverCallerTelephonyComponent": 30,
+        "reconciledSpecifiedPlan": null,
+        "actualContractTco": null,
+        "privateAssistIntegrationQualified": null,
+        "actualCalls": 0,
+        "providerCalls": 0,
+        "pricingSources": [
+          "https://www.retellai.com/pricing",
+          "https://docs.retellai.com/features/live-monitoring"
+        ],
+        "warning": "Voice infra/US telephony/monitoring are scoped published components; assist/staff/operations are hypothetical. LLM, voice and other unquoted scope are not zero."
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://docs.retellai.com/features/live-monitoring",
+    "https://www.retellai.com/pricing",
+    "https://www.twilio.com/docs/voice/conference",
+    "https://docs.livekit.io/frontends/build/media-data.md"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT-CENTER COPILOT",
+      "headline": "内部建议，不等于客户可听的话",
+      "subtitle": "分开观测、私有建议与面向客户的干预。",
+      "columns": [
+        {
+          "title": "不同动作",
+          "lines": [
+            "Listen / observe",
+            "Agent desktop suggestion",
+            "Qualified private coaching",
+            "Reviewed customer speech",
+            "Explicit takeover"
+          ]
+        },
+        {
+          "title": "合成评审",
+          "code": "{\n  \"class\": \"internal-advice\",\n  \"recipient\": \"current-agent\",\n  \"destination\": \"desktop\",\n  \"actual_calls\": 0\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Actual monitored calls: 0",
+            "Private audio: unqualified",
+            "Productivity gain: null",
+            "Contract TCO: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 仅讨论获授权企业监督，不实施隐蔽监听。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SUPERVISOR COACHING",
+      "headline": "文字引导、语音私教与接管是3种控制",
+      "subtitle": "不从监控或上下文API推断支持语音whisper。",
+      "quote": "主管能否给人工坐席建议，而不把内部资料播放给客户？",
+      "decisions": [
+        {
+          "field": "Retell",
+          "answer": "核验文档不支持语音whisper；接管不可逆",
+          "evidence": "text steering is not a private agent audio channel",
+          "action": "Confirm"
+        },
+        {
+          "field": "Twilio Conference",
+          "answer": "coaching针对指定参与者",
+          "evidence": "qualify recipient binding and required notice",
+          "action": "Confirm"
+        },
+        {
+          "field": "Own copilot",
+          "answer": "私有桌面投递与客户发声分开",
+          "evidence": "data routing is not audio audience proof",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "按组织要求告知、逐通话授权与审计；技术上不提示不等于已获同意。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "加了review标志，也不能把内部建议直接外放",
+      "subtitle": "可信应用掌握用途、当前会话范围与接收者绑定。",
+      "headers": [
+        "FIXTURE",
+        "PURPOSE / CHANNEL",
+        "RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "1",
+          "internal-advice / agent-desktop",
+          "eligible-for-human-delivery-review",
+          "human review only"
+        ],
+        [
+          "2",
+          "internal-advice / customer-audio",
+          "hold",
+          "internal-advice-audience-mismatch"
+        ],
+        [
+          "3",
+          "internal-advice / agent-only-audio",
+          "hold",
+          "private-audio-path-not-qualified"
+        ],
+        [
+          "4",
+          "internal-advice / agent-desktop",
+          "hold",
+          "no-live-evidence-for-this-realtime-suggestion"
+        ]
+      ],
+      "notes": [
+        "标志为合成输入；没有发送消息、音频或呼叫控制。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "当前通话、epoch与受众需要3项明确绑定",
+      "subtitle": "已暂停的来源不能冒充当前实时证据。",
+      "input": "{\n  \"active_scope\": \"fixture-call-A\",\n  \"suggestion_scope\": \"fixture-call-A\",\n  \"epoch\": \"current\",\n  \"message_class\": \"internal-advice\",\n  \"destination\": \"agent-desktop\"\n}",
+      "transition": "deterministic delivery review, not vendor call control",
+      "verifier": "Verify trusted actor + notice policy\nMatch current conversation and epoch\nRequire live evidence for this realtime suggestion\nInternal advice -> current agent private channel only\n<answer> eligible for human review, never automatic send",
+      "notes": [
+        "生产用途分类与权限不能来自LLM自贴标签。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Retell接管会停Agent，也会暂停实时转写",
+      "subtitle": "不承诺自动恢复AI或原监测转写持续可用。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "BEFORE",
+        "AFTER",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "AI agent",
+          "active",
+          "permanently stopped for call",
+          "not a score"
+        ],
+        [
+          "Native live transcript",
+          "streaming",
+          "paused",
+          "not live evidence"
+        ],
+        [
+          "Our realtime advice gate",
+          "eligible with other checks",
+          "hold if source paused",
+          "explicit gap"
+        ],
+        [
+          "Caller telephony",
+          "may bill",
+          "may still bill",
+          "not a free call"
+        ]
+      ],
+      "notes": [
+        "接管后的独立坐席助手必须另有合格实时数据来源。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "建议可用性、私有音频与接管时延均未测",
+      "subtitle": "规划样例不证明实际受众隔离或产品互操作。",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "ADVICE",
+        "PRIVATE AUDIO",
+        "TAKEOVER"
+      ],
+      "rows": [
+        [
+          "1 call",
+          "not measured",
+          "not tested",
+          "not measured"
+        ],
+        [
+          "10 calls",
+          "not measured",
+          "not tested",
+          "not measured"
+        ],
+        [
+          "40 calls",
+          "not measured",
+          "not tested",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "验收误投受众与业务结果，不只测速度。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "监督组件免费，不等于人力与电话时间免费",
+      "subtitle": "已声明分项USD 2162；实际LLM、音色与完整TCO未定。",
+      "good": [
+        "私有建议留在私有通道",
+        "客户话术独立审查",
+        "逐通话授权与告知",
+        "AI、线路与人力分账"
+      ],
+      "bad": [
+        "能监控就当能whisper",
+        "接管当可逆暂停",
+        "事后脱敏当实时原文已保护",
+        "Retell免费组件套到所有平台"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual calls 0\nRetell: infra 440 + original line 150 + number 2\nMonitor increment 0; assumed assist/staff/ops 1570\nSpecified 2162 USD, not complete TCO\nSource: private-coaching.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "额外私有助手只是预算提案，不证明能继续用Retell接管后暂停的转写运行。"
+      ]
+    }
+  ]
+}

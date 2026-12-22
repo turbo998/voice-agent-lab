@@ -44,6 +44,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 监督与私有坐席建议 | [FAQ](contact-center-supervision-private-coaching-selection-faq.md) | [FAQ](contact-center-supervision-private-coaching-selection-faq.en.md) | [证据](../experiments/voice-application-selection/private-coaching.report.json) · [中文7-Card](../site/private-coaching-selection-cards.zh-CN.html) · [EN](../site/private-coaching-selection-cards.html) |
 | 字幕与独立文本业务 | [FAQ](enterprise-voice-caption-text-access-selection-faq.md) | [FAQ](enterprise-voice-caption-text-access-selection-faq.en.md) | [证据](../experiments/voice-application-selection/caption-access.report.json) · [中文7-Card](../site/caption-access-selection-cards.zh-CN.html) · [EN](../site/caption-access-selection-cards.html) |
 | 内置KB与共享企业检索 | [FAQ](voice-knowledge-ownership-selection-faq.md) | [FAQ](voice-knowledge-ownership-selection-faq.en.md) | [证据](../experiments/voice-application-selection/knowledge-ownership.report.json) · [中文7-Card](../site/knowledge-ownership-selection-cards.zh-CN.html) · [EN](../site/knowledge-ownership-selection-cards.html) |
 | 平台退出资产与回本 | [FAQ](voice-platform-exit-assets-selection-faq.md) | [FAQ](voice-platform-exit-assets-selection-faq.en.md) | [证据](../experiments/voice-application-selection/migration-assets.report.json) · [中文7-Card](../site/migration-assets-selection-cards.zh-CN.html) · [EN](../site/migration-assets-selection-cards.html) |
