@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>数字人视频不可用，导购对话仍应继续</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · RETAIL AVATAR</small><h1>60路导购对话不等于60路数字人</h1><p>业务对话状态与展示容量分开。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Customer choice</p><p>Video readiness</p><p>Explicit admission</p><p>Audio / text fallback</p></section><section><h3>峰值快照</h3>
+<pre>{
+  &quot;conversations&quot;: 60,
+  &quot;avatar_requests&quot;: 30,
+  &quot;ready_slots&quot;: 12
+}</pre></section><section><h3>证据</h3>
+<p>Model calls: 0</p><p>Voice / video latency: null</p><p>Audio fallbacks: 18</p></section></div><aside>SYNTHETIC DEMO · 本地预算与展示决策，不是厂商容量或硬件benchmark。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VIDEO FAILURE</small><h1>峰值18个请求在没有数字人准入时继续服务</h1><p>预算快照，不是实测生产故障率。</p></header>
+<div class="evidence"><blockquote>数字人画面卡住了，客户还能继续选购吗？</blockquote><section class="decision">
+<b>Presentation</b> <span class="pill">choice</span><p>优先健康语音，再退到文字</p>
+<small>local readiness fixture · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business state</b> <span class="pill">choice</span><p>保留同一获授权购物篮与报价</p>
+<small>independent business system · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>No usable channel</b> <span class="pill">choice</span><p>明确提示需要其他协助</p>
+<small>no success-shaped fallback · Confidence: not measured · Send to a human</small></section><aside>无实测置信度。切换展示不授权、也不重放购买。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>选择性视频比纯语音预算增加USD 914</h1><p>全部费率和参与数量均为假设。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Voice only</td><td>10,000 conversation min</td><td>USD 1825</td><td>Evaluate baseline</td></tr><tr><td>Selective avatar</td><td>800 admitted sessions + setup</td><td>USD 2739</td><td>Validate acceptance</td></tr><tr><td>Always avatar</td><td>2,500 sessions + setup</td><td>USD 4256.25</td><td>Separate capacity plan</td></tr><tr><td>Real conversion uplift?</td><td>Business experiment</td><td>not measured</td><td>Do not infer</td></tr></tbody></table><aside>展示可用性门控不是模型置信度阈值。</aside><aside>✕ 隐藏或静音不证明已停止计费。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>800次准入，预算数字人分钟3,400</h1><p>本例合同假定建立阶段也计费。</p></header>
+<div class="evidence"><pre>{
+  &quot;admitted&quot;: 800,
+  &quot;conversation_min&quot;: 4,
+  &quot;setup_billed_min&quot;: 0.25,
+  &quot;avatar_only_rate&quot;: 0.2
+}</pre><p class="arrow">↓ deterministic meter separation</p><pre>Avatar min = 800 * (4 + 0.25) = 3400
+Voice min = 2500 * 4 = 10000
+Increment = 3400 * (0.20 + 0.01) + 200
+&lt;answer&gt; voice budget + USD 914
+Check bundled voice/model fees before adding</pre><aside>本例数字人费不含语音智能，不能把此加法照搬到捆绑FULL模式报价。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>视频故障改变展示，不改变业务授权</h1><p>本地确定性样例，不是模型或网络实测。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Granted + healthy video/audio</td><td>avatar</td><td>video unavailable → voice</td><td>not a score</td></tr><tr><td>Audio unavailable</td><td>voice</td><td>text if ready</td><td>not a score</td></tr><tr><td>All channels unavailable</td><td>text</td><td>assistance-required</td><td>not a score</td></tr></tbody></table><aside>真实集成仍需验证播报取消与业务续接。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>语音与画面可用性须分别测量</h1><p>未测视频时延或唇音同步准确率。</p></header>
+<div class="evidence"><table><thead><tr><th>PEAK CONVERSATIONS</th><th>AVATAR REQUESTS</th><th>AUDIO / VIDEO LATENCY</th><th>STATUS</th></tr></thead><tbody><tr><td>10</td><td>5</td><td>not measured</td><td>Test</td></tr><tr><td>30</td><td>15</td><td>not measured</td><td>Test</td></tr><tr><td>60</td><td>30</td><td>not measured</td><td>Test</td></tr></tbody></table><aside>建立速率、并发会话与有效播放是不同约束。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>让面孔可选，让服务连续性明确</h1><p>不从技术演示推断销售提升。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>语音/文字服务基线</p><p>明确视频准入</p><p>跨展示保留业务上下文</p><p>实际关闭会话证据</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>视频阻塞业务完成</p><p>假设原生模型支持任意TTS声音</p><p>隐藏视频当免费</p><p>合成转化率宣传</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+Voice/video/lip-sync and conversion: unmeasured
+Source: showroom-degradation.mjs + bilingual FAQ
+Production quotas and prices: unverified
+License: repository LICENSE
+Report SHA256: 8fe57d4ef76d16c01d67f684ee552f9dd349aa7b6f1952e920a42ebb4077e5a4</pre><aside>来源核验日期2026-12-22，不是发布声明。</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>7 / 7</span></footer></article></main></body></html>

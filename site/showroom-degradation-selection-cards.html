@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Keep the showroom conversation working without video</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · RETAIL AVATAR</small><h1>60 conversations need not require 60 avatars</h1><p>Conversation state and presentation capacity are separate.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Customer choice</p><p>Video readiness</p><p>Explicit admission</p><p>Audio / text fallback</p></section><section><h3>Peak snapshot</h3>
+<pre>{
+  &quot;conversations&quot;: 60,
+  &quot;avatar_requests&quot;: 30,
+  &quot;ready_slots&quot;: 12
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Voice / video latency: null</p><p>Audio fallbacks: 18</p></section></div><aside>SYNTHETIC DEMO · Local budgeting and presentation decisions. No vendor capacity or hardware benchmark.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VIDEO FAILURE</small><h1>18 peak requests continue without an admitted avatar</h1><p>A planning snapshot, not an observed production failure rate.</p></header>
+<div class="evidence"><blockquote>The avatar is frozen. Can the customer still finish product selection?</blockquote><section class="decision">
+<b>Presentation</b> <span class="pill">choice</span><p>Use healthy audio, then text</p>
+<small>local readiness fixture · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business state</b> <span class="pill">choice</span><p>Keep the same authorized basket and quote</p>
+<small>independent business system · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>No usable channel</b> <span class="pill">choice</span><p>Expose that assistance is required</p>
+<small>no success-shaped fallback · Confidence: not measured · Send to a human</small></section><aside>No measured confidence. Changing presentation does not authorize or replay a purchase.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Selective video adds USD 914 to the voice-only plan</h1><p>All rates and engagement counts are hypothetical.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Voice only</td><td>10,000 conversation min</td><td>USD 1825</td><td>Evaluate baseline</td></tr><tr><td>Selective avatar</td><td>800 admitted sessions + setup</td><td>USD 2739</td><td>Validate acceptance</td></tr><tr><td>Always avatar</td><td>2,500 sessions + setup</td><td>USD 4256.25</td><td>Separate capacity plan</td></tr><tr><td>Real conversion uplift?</td><td>Business experiment</td><td>not measured</td><td>Do not infer</td></tr></tbody></table><aside>Presentation readiness gates are not model confidence thresholds.</aside><aside>✕ A hidden or muted avatar is not proof of stopped billing.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>800 admissions budget 3,400 avatar minutes</h1><p>Setup is billed in this illustrative contract.</p></header>
+<div class="evidence"><pre>{
+  &quot;admitted&quot;: 800,
+  &quot;conversation_min&quot;: 4,
+  &quot;setup_billed_min&quot;: 0.25,
+  &quot;avatar_only_rate&quot;: 0.2
+}</pre><p class="arrow">↓ deterministic meter separation</p><pre>Avatar min = 800 * (4 + 0.25) = 3400
+Voice min = 2500 * 4 = 10000
+Increment = 3400 * (0.20 + 0.01) + 200
+&lt;answer&gt; voice budget + USD 914
+Check bundled voice/model fees before adding</pre><aside>The avatar rate here excludes speech intelligence. Do not copy this addition into a bundled FULL-mode quote.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Video failure changes the presentation, not business authority</h1><p>Local deterministic fixtures, not a model or network test.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Granted + healthy video/audio</td><td>avatar</td><td>video unavailable → voice</td><td>not a score</td></tr><tr><td>Audio unavailable</td><td>voice</td><td>text if ready</td><td>not a score</td></tr><tr><td>All channels unavailable</td><td>text</td><td>assistance-required</td><td>not a score</td></tr></tbody></table><aside>Verify playback cancellation and state continuity against the actual integration.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Audio and visual readiness require separate measurements</h1><p>No video latency or lip-sync accuracy is measured.</p></header>
+<div class="evidence"><table><thead><tr><th>PEAK CONVERSATIONS</th><th>AVATAR REQUESTS</th><th>AUDIO / VIDEO LATENCY</th><th>STATUS</th></tr></thead><tbody><tr><td>10</td><td>5</td><td>not measured</td><td>Test</td></tr><tr><td>30</td><td>15</td><td>not measured</td><td>Test</td></tr><tr><td>60</td><td>30</td><td>not measured</td><td>Test</td></tr></tbody></table><aside>Connection rate, concurrent sessions and active playback are different constraints.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Make the face optional; keep service continuity explicit</h1><p>Do not infer sales uplift from a technical demo.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Voice/text-first service baseline</p><p>Explicit video admission</p><p>Same business context across modes</p><p>Actual session-close evidence</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Video gates business completion</p><p>Arbitrary TTS voice on every native model</p><p>Hidden video treated as free</p><p>Synthetic conversion-rate claims</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+Voice/video/lip-sync and conversion: unmeasured
+Source: showroom-degradation.mjs + bilingual FAQ
+Production quotas and prices: unverified
+License: repository LICENSE
+Report SHA256: a74420ed9cfc2f1a619d4dcd1a8ef73c9ea585237c4021688acab1366046e569</pre><aside>Source check date is 2026-12-22, not a launch claim.</aside></div>
+<footer><span>SYNTHETIC DEMO · showroom-voice-avatar-degradation</span><span>7 / 7</span></footer></article></main></body></html>

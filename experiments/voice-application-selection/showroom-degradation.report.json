@@ -1,0 +1,258 @@
+{
+  "topic": "showroom-voice-avatar-degradation",
+  "title": "数字人视频不可用，导购对话仍应继续",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "sessions": 2500,
+    "minutesPerSession": 4,
+    "requestedAvatarSessions": 1000,
+    "admittedAvatarSessions": 800,
+    "setupBillableMinutes": 0.25,
+    "voiceMinuteRate": 0.08,
+    "voiceDeliveryRate": 0.005,
+    "avatarMinuteRate": 0.2,
+    "videoDeliveryRate": 0.01,
+    "operations": 600,
+    "avatarIntegration": 200,
+    "humanFallbackSessions": 125,
+    "humanMinutesPerFallback": 6,
+    "humanMinuteRate": 0.5,
+    "peakConversations": 60,
+    "peakAvatarRequests": 30,
+    "readyAvatarSlots": 12
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredAudioLatencyMs": null,
+    "measuredVideoLatencyMs": null,
+    "conversationMinutes": 10000,
+    "selectedAvatarMinutes": 3400,
+    "alwaysAvatarMinutes": 10625,
+    "voiceCost": 800,
+    "voiceDeliveryCost": 50,
+    "humanCost": 375,
+    "nonAvatarSessions": 1700,
+    "deniedAvatarRequests": 200,
+    "peakAvatarAdmissions": 12,
+    "peakAudioFallbacks": 18,
+    "voiceOnlyTotal": 1825,
+    "selectiveAvatarTotal": 2739,
+    "alwaysAvatarTotal": 4256.25
+  },
+  "sources_verified": "2026-12-22",
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#azure-text-to-speech-avatar",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits",
+    "https://docs.liveavatar.com/"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · RETAIL AVATAR",
+      "headline": "60路导购对话不等于60路数字人",
+      "subtitle": "业务对话状态与展示容量分开。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Customer choice",
+            "Video readiness",
+            "Explicit admission",
+            "Audio / text fallback"
+          ]
+        },
+        {
+          "title": "峰值快照",
+          "code": "{\n  \"conversations\": 60,\n  \"avatar_requests\": 30,\n  \"ready_slots\": 12\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "Voice / video latency: null",
+            "Audio fallbacks: 18"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地预算与展示决策，不是厂商容量或硬件benchmark。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: VIDEO FAILURE",
+      "headline": "峰值18个请求在没有数字人准入时继续服务",
+      "subtitle": "预算快照，不是实测生产故障率。",
+      "quote": "数字人画面卡住了，客户还能继续选购吗？",
+      "decisions": [
+        {
+          "field": "Presentation",
+          "answer": "优先健康语音，再退到文字",
+          "evidence": "local readiness fixture",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business state",
+          "answer": "保留同一获授权购物篮与报价",
+          "evidence": "independent business system",
+          "action": "Confirm"
+        },
+        {
+          "field": "No usable channel",
+          "answer": "明确提示需要其他协助",
+          "evidence": "no success-shaped fallback",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "无实测置信度。切换展示不授权、也不重放购买。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "选择性视频比纯语音预算增加USD 914",
+      "subtitle": "全部费率和参与数量均为假设。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Voice only",
+          "10,000 conversation min",
+          "USD 1825",
+          "Evaluate baseline"
+        ],
+        [
+          "Selective avatar",
+          "800 admitted sessions + setup",
+          "USD 2739",
+          "Validate acceptance"
+        ],
+        [
+          "Always avatar",
+          "2,500 sessions + setup",
+          "USD 4256.25",
+          "Separate capacity plan"
+        ],
+        [
+          "Real conversion uplift?",
+          "Business experiment",
+          "not measured",
+          "Do not infer"
+        ]
+      ],
+      "notes": [
+        "展示可用性门控不是模型置信度阈值。",
+        "✕ 隐藏或静音不证明已停止计费。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "800次准入，预算数字人分钟3,400",
+      "subtitle": "本例合同假定建立阶段也计费。",
+      "input": "{\n  \"admitted\": 800,\n  \"conversation_min\": 4,\n  \"setup_billed_min\": 0.25,\n  \"avatar_only_rate\": 0.2\n}",
+      "transition": "deterministic meter separation",
+      "verifier": "Avatar min = 800 * (4 + 0.25) = 3400\nVoice min = 2500 * 4 = 10000\nIncrement = 3400 * (0.20 + 0.01) + 200\n<answer> voice budget + USD 914\nCheck bundled voice/model fees before adding",
+      "notes": [
+        "本例数字人费不含语音智能，不能把此加法照搬到捆绑FULL模式报价。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "视频故障改变展示，不改变业务授权",
+      "subtitle": "本地确定性样例，不是模型或网络实测。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Granted + healthy video/audio",
+          "avatar",
+          "video unavailable → voice",
+          "not a score"
+        ],
+        [
+          "Audio unavailable",
+          "voice",
+          "text if ready",
+          "not a score"
+        ],
+        [
+          "All channels unavailable",
+          "text",
+          "assistance-required",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "真实集成仍需验证播报取消与业务续接。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "语音与画面可用性须分别测量",
+      "subtitle": "未测视频时延或唇音同步准确率。",
+      "unmeasured": true,
+      "headers": [
+        "PEAK CONVERSATIONS",
+        "AVATAR REQUESTS",
+        "AUDIO / VIDEO LATENCY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          10,
+          5,
+          "not measured",
+          "Test"
+        ],
+        [
+          30,
+          15,
+          "not measured",
+          "Test"
+        ],
+        [
+          60,
+          30,
+          "not measured",
+          "Test"
+        ]
+      ],
+      "notes": [
+        "建立速率、并发会话与有效播放是不同约束。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "让面孔可选，让服务连续性明确",
+      "subtitle": "不从技术演示推断销售提升。",
+      "good": [
+        "语音/文字服务基线",
+        "明确视频准入",
+        "跨展示保留业务上下文",
+        "实际关闭会话证据"
+      ],
+      "bad": [
+        "视频阻塞业务完成",
+        "假设原生模型支持任意TTS声音",
+        "隐藏视频当免费",
+        "合成转化率宣传"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider calls 0\nVoice/video/lip-sync and conversion: unmeasured\nSource: showroom-degradation.mjs + bilingual FAQ\nProduction quotas and prices: unverified\nLicense: repository LICENSE",
+      "notes": [
+        "来源核验日期2026-12-22，不是发布声明。"
+      ]
+    }
+  ]
+}
