@@ -1,0 +1,293 @@
+{
+  "topic": "speech-api-versus-self-hosted",
+  "title": "语音自托管先核权利与峰值容量",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "minutes": 10000,
+    "ttsActiveShare": 0.4,
+    "charactersPerTtsMinute": 600,
+    "apiSttPerMinute": 0.02,
+    "apiTtsPerMillionCharacters": 20,
+    "apiOperations": 300,
+    "commonCost": 400,
+    "peakSessions": 40,
+    "planningSessionsPerWorker": 20,
+    "utilization": 0.7,
+    "standbyWorkers": 1,
+    "gpuHours": 730,
+    "gpuHourly": 1.1,
+    "selfOperations": 1800,
+    "storageMonthly": 200,
+    "selfVariablePerMinute": 0.002,
+    "licenseMonthly": 0
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 3212.0000000000005,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 5632,
+    "selfTotal": 5632,
+    "breakEvenMinutes": 215438.59649122806
+  },
+  "scheduled": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 774.4000000000001,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 3194.4,
+    "selfTotal": 3194.4,
+    "breakEvenMinutes": 108526.31578947368
+  },
+  "unquotedLicense": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 3212.0000000000005,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 5632,
+    "selfTotal": null,
+    "breakEvenMinutes": null
+  },
+  "sources_verified": "2026-12-23",
+  "source_revisions": {
+    "whisper": "86098128c0b4f24f0e2aa2994de830614b474227",
+    "cosyvoice_code": "06becc8476ae40d1cb9afe8143e7311e650a301c",
+    "cosyvoice_weights": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
+    "fish_speech": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SPEECH HOSTING",
+      "headline": "可下载权重不等于免费生产语音服务",
+      "subtitle": "Whisper是STT；CosyVoice/Fish是TTS候选，不能直接互相替换。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Code + weight license",
+            "Voice / input rights",
+            "Joint STT/TTS capacity",
+            "On-call and fallback"
+          ]
+        },
+        {
+          "title": "负载",
+          "code": "{\n  \"minutes\": 10000,\n  \"peak_sessions\": 40,\n  \"tts_activity\": 0.4\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Model calls: 0",
+            "GPU SKU / rate: null",
+            "Throughput: not measured"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 未运行GPU推理；下列美元价与单节点容量均是假设。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE RIGHTS",
+      "headline": "代码、权重与生成声音分别核验",
+      "subtitle": "仓库license不能替全部模型资产定性。",
+      "quote": "代码能下载，就能把任意Fish Speech权重商用吗？",
+      "decisions": [
+        {
+          "field": "Exact artifact",
+          "answer": "固定模型/权重及随附条款",
+          "evidence": "official repository revisions archived",
+          "action": "Confirm"
+        },
+        {
+          "field": "Fish variants",
+          "answer": "Community条款与S2-Pro研究条款不同",
+          "evidence": "current upstream README/license",
+          "action": "Confirm"
+        },
+        {
+          "field": "Enterprise use",
+          "answer": "完成审查并取得所需书面许可",
+          "evidence": "not legal approval",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "没有模型置信度；这是工程检查表，不是法律意见。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "每万分钟自营预算为USD 5,632",
+      "subtitle": "假设API路线USD 948；两者都不是厂商报价。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Speech API",
+          "STT + TTS + ops + common",
+          "USD 948",
+          "Replace assumed prices"
+        ],
+        [
+          "Self, 730 GPU hours",
+          "4 workers + ops + storage",
+          "USD 5632.00",
+          "Measure capacity"
+        ],
+        [
+          "Self, 176 GPU hours",
+          "Different availability coverage",
+          "USD 3194.40",
+          "Do not call equivalent SLA"
+        ],
+        [
+          "Unquoted license",
+          "Known subtotal only",
+          "total null",
+          "Obtain terms/quote"
+        ]
+      ],
+      "notes": [
+        "没有质量分数或自动放行阈值。",
+        "✕ 单次离线RTF的倒数不是服务并发验收。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "3个工作节点加1个备用决定固定算力费",
+      "subtitle": "20会话/节点明确尚未实测。",
+      "input": "{\n  \"peak\": 40,\n  \"planning_sessions_per_worker\": 20,\n  \"utilization\": 0.7,\n  \"standby\": 1\n}",
+      "transition": "deterministic planning arithmetic",
+      "verifier": "Active = ceil(40 / (20 * 0.7)) = 3\nWorkers = 3 + 1 = 4\nCompute = 4 * 730 * 1.10 = USD 3212\nBreak-even assumes this fixed peak envelope\n<answer> capacity qualification remains pending",
+      "notes": [
+        "采购前须验证真实SKU、显存、批处理及STT/TTS混合负载。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "减少运行小时，也改变服务覆盖",
+      "subtitle": "成本敏感性不是模型benchmark。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "GPU hours/worker",
+          "730",
+          "176",
+          "-554 hours"
+        ],
+        [
+          "Self total",
+          "5632.00",
+          "3194.40",
+          "USD -2437.60"
+        ],
+        [
+          "Accent / noise / TTS fidelity",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "若需7×24服务，定时GPU池的非运行时段必须另有已计费路径。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "GPU吞吐与端到端语音时延均未测",
+      "subtitle": "使用接近生产的STT/TTS混合负载。",
+      "unmeasured": true,
+      "headers": [
+        "PEAK SESSIONS",
+        "SELF-OPERATED",
+        "API",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          10,
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          20,
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          40,
+          "not measured",
+          "not measured",
+          "PoC"
+        ]
+      ],
+      "notes": [
+        "不能用厂商首字节或离线RTF填补这块缺测。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "盈亏点以已验证的峰值容量为前提",
+      "subtitle": "示例盈亏点约215439分钟，不是采购门槛。",
+      "good": [
+        "精确资产与许可记录",
+        "稳定且已测需求",
+        "已验收节点池与值守",
+        "已审查品牌与声音权利"
+      ],
+      "bad": [
+        "免费权重当免费服务",
+        "STT与TTS当替代品",
+        "未报价权利填零",
+        "假设并发当已获容量"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider/GPU tests\nActual GPU SKU, rate, capacity: null\nSource revisions pinned in report and FAQ\nSource: speech-hosting.mjs\nLicense: repository LICENSE; upstream rights separate",
+      "notes": [
+        "2026-12-23核验官方资产条款；法律和生产审批仍待完成。"
+      ]
+    }
+  ]
+}

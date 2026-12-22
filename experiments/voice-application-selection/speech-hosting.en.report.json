@@ -1,0 +1,293 @@
+{
+  "topic": "speech-api-versus-self-hosted",
+  "title": "Speech self-hosting needs rights and peak capacity",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "minutes": 10000,
+    "ttsActiveShare": 0.4,
+    "charactersPerTtsMinute": 600,
+    "apiSttPerMinute": 0.02,
+    "apiTtsPerMillionCharacters": 20,
+    "apiOperations": 300,
+    "commonCost": 400,
+    "peakSessions": 40,
+    "planningSessionsPerWorker": 20,
+    "utilization": 0.7,
+    "standbyWorkers": 1,
+    "gpuHours": 730,
+    "gpuHourly": 1.1,
+    "selfOperations": 1800,
+    "storageMonthly": 200,
+    "selfVariablePerMinute": 0.002,
+    "licenseMonthly": 0
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 3212.0000000000005,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 5632,
+    "selfTotal": 5632,
+    "breakEvenMinutes": 215438.59649122806
+  },
+  "scheduled": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 774.4000000000001,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 3194.4,
+    "selfTotal": 3194.4,
+    "breakEvenMinutes": 108526.31578947368
+  },
+  "unquotedLicense": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "measuredSessionsPerWorker": null,
+    "measuredSpeechLatencyMs": null,
+    "productionCapacityValidated": false,
+    "actualGpuSku": null,
+    "actualGpuRetailPrice": null,
+    "activeWorkers": 3,
+    "workers": 4,
+    "gpuCost": 3212.0000000000005,
+    "ttsCharacters": 2400000,
+    "apiVariablePerMinute": 0.024800000000000003,
+    "apiTotal": 948,
+    "selfKnownSubtotal": 5632,
+    "selfTotal": null,
+    "breakEvenMinutes": null
+  },
+  "sources_verified": "2026-12-23",
+  "source_revisions": {
+    "whisper": "86098128c0b4f24f0e2aa2994de830614b474227",
+    "cosyvoice_code": "06becc8476ae40d1cb9afe8143e7311e650a301c",
+    "cosyvoice_weights": "29e01c4e8d000f4bcd70751be16fa94bf3d85a18",
+    "fish_speech": "0f8a12e8a651062fdee9c33a894bdccd3a8513f1"
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SPEECH HOSTING",
+      "headline": "Open weights are not a free production speech service",
+      "subtitle": "Whisper is STT; CosyVoice/Fish are TTS candidates, not interchangeable models.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Code + weight license",
+            "Voice / input rights",
+            "Joint STT/TTS capacity",
+            "On-call and fallback"
+          ]
+        },
+        {
+          "title": "Workload",
+          "code": "{\n  \"minutes\": 10000,\n  \"peak_sessions\": 40,\n  \"tts_activity\": 0.4\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "GPU SKU / rate: null",
+            "Throughput: not measured"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No GPU inference. USD rates and worker capacity below are planning assumptions."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE RIGHTS",
+      "headline": "Code, weights and generated voice require separate checks",
+      "subtitle": "A repository license does not settle every model artifact.",
+      "quote": "Can we use any Fish Speech checkpoint commercially because the code is available?",
+      "decisions": [
+        {
+          "field": "Exact artifact",
+          "answer": "Pin model/checkpoint and its accompanying terms",
+          "evidence": "official repository revisions archived",
+          "action": "Confirm"
+        },
+        {
+          "field": "Fish variants",
+          "answer": "Community terms and S2-Pro research terms differ",
+          "evidence": "current upstream README/license",
+          "action": "Confirm"
+        },
+        {
+          "field": "Enterprise use",
+          "answer": "Obtain review and any required written license",
+          "evidence": "not legal approval",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No model confidence. This guide is an engineering checklist, not legal advice."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "The 10,000-minute self-operated plan is USD 5,632",
+      "subtitle": "The hypothetical API path is USD 948; no vendor is assigned either quote.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Speech API",
+          "STT + TTS + ops + common",
+          "USD 948",
+          "Replace assumed prices"
+        ],
+        [
+          "Self, 730 GPU hours",
+          "4 workers + ops + storage",
+          "USD 5632.00",
+          "Measure capacity"
+        ],
+        [
+          "Self, 176 GPU hours",
+          "Different availability coverage",
+          "USD 3194.40",
+          "Do not call equivalent SLA"
+        ],
+        [
+          "Unquoted license",
+          "Known subtotal only",
+          "total null",
+          "Obtain terms/quote"
+        ]
+      ],
+      "notes": [
+        "No quality score or safe auto-action threshold exists.",
+        "✕ Dividing one offline real-time factor into concurrency is not a service capacity test."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "3 active workers plus 1 standby determine fixed compute cost",
+      "subtitle": "20 sessions/worker is explicitly unmeasured.",
+      "input": "{\n  \"peak\": 40,\n  \"planning_sessions_per_worker\": 20,\n  \"utilization\": 0.7,\n  \"standby\": 1\n}",
+      "transition": "deterministic planning arithmetic",
+      "verifier": "Active = ceil(40 / (20 * 0.7)) = 3\nWorkers = 3 + 1 = 4\nCompute = 4 * 730 * 1.10 = USD 3212\nBreak-even assumes this fixed peak envelope\n<answer> capacity qualification remains pending",
+      "notes": [
+        "Actual SKU, memory fit, batching and joint STT/TTS tests are required before purchase."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Removing hours changes coverage, not just cost",
+      "subtitle": "Cost sensitivity is not a model benchmark.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "GPU hours/worker",
+          "730",
+          "176",
+          "-554 hours"
+        ],
+        [
+          "Self total",
+          "5632.00",
+          "3194.40",
+          "USD -2437.60"
+        ],
+        [
+          "Accent / noise / TTS fidelity",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "A scheduled fleet needs an explicitly funded out-of-hours route if 24/7 service is required."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Neither GPU throughput nor end-to-end speech latency is measured",
+      "subtitle": "Use production-like joint workloads.",
+      "unmeasured": true,
+      "headers": [
+        "PEAK SESSIONS",
+        "SELF-OPERATED",
+        "API",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          10,
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          20,
+          "not measured",
+          "not measured",
+          "PoC"
+        ],
+        [
+          40,
+          "not measured",
+          "not measured",
+          "PoC"
+        ]
+      ],
+      "notes": [
+        "Vendor first-byte or offline RTF numbers cannot fill this missing evidence."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Break-even is conditional on a validated peak envelope",
+      "subtitle": "Illustrative break-even: 215439 minutes, not a buying threshold.",
+      "good": [
+        "Exact artifact/license records",
+        "Stable measured demand",
+        "Qualified service fleet and on-call",
+        "Reviewed brand/voice rights"
+      ],
+      "bad": [
+        "Free weights treated as free service",
+        "STT and TTS compared as substitutes",
+        "Unquoted rights set to zero",
+        "Hypothetical GPU sessions sold as capacity"
+      ],
+      "readiness": "SYNTHETIC DEMO · no provider/GPU tests\nActual GPU SKU, rate, capacity: null\nSource revisions pinned in report and FAQ\nSource: speech-hosting.mjs\nLicense: repository LICENSE; upstream rights separate",
+      "notes": [
+        "Official artifact terms checked 2026-12-23; legal and production approval remain pending."
+      ]
+    }
+  ]
+}

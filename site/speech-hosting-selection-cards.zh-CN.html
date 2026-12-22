@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>语音自托管先核权利与峰值容量</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SPEECH HOSTING</small><h1>可下载权重不等于免费生产语音服务</h1><p>Whisper是STT；CosyVoice/Fish是TTS候选，不能直接互相替换。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Code + weight license</p><p>Voice / input rights</p><p>Joint STT/TTS capacity</p><p>On-call and fallback</p></section><section><h3>负载</h3>
+<pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;peak_sessions&quot;: 40,
+  &quot;tts_activity&quot;: 0.4
+}</pre></section><section><h3>证据</h3>
+<p>Model calls: 0</p><p>GPU SKU / rate: null</p><p>Throughput: not measured</p></section></div><aside>SYNTHETIC DEMO · 未运行GPU推理；下列美元价与单节点容量均是假设。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE RIGHTS</small><h1>代码、权重与生成声音分别核验</h1><p>仓库license不能替全部模型资产定性。</p></header>
+<div class="evidence"><blockquote>代码能下载，就能把任意Fish Speech权重商用吗？</blockquote><section class="decision">
+<b>Exact artifact</b> <span class="pill">choice</span><p>固定模型/权重及随附条款</p>
+<small>official repository revisions archived · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Fish variants</b> <span class="pill">choice</span><p>Community条款与S2-Pro研究条款不同</p>
+<small>current upstream README/license · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Enterprise use</b> <span class="pill">choice</span><p>完成审查并取得所需书面许可</p>
+<small>not legal approval · Confidence: not measured · Send to a human</small></section><aside>没有模型置信度；这是工程检查表，不是法律意见。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>每万分钟自营预算为USD 5,632</h1><p>假设API路线USD 948；两者都不是厂商报价。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Speech API</td><td>STT + TTS + ops + common</td><td>USD 948</td><td>Replace assumed prices</td></tr><tr><td>Self, 730 GPU hours</td><td>4 workers + ops + storage</td><td>USD 5632.00</td><td>Measure capacity</td></tr><tr><td>Self, 176 GPU hours</td><td>Different availability coverage</td><td>USD 3194.40</td><td>Do not call equivalent SLA</td></tr><tr><td>Unquoted license</td><td>Known subtotal only</td><td>total null</td><td>Obtain terms/quote</td></tr></tbody></table><aside>没有质量分数或自动放行阈值。</aside><aside>✕ 单次离线RTF的倒数不是服务并发验收。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>3个工作节点加1个备用决定固定算力费</h1><p>20会话/节点明确尚未实测。</p></header>
+<div class="evidence"><pre>{
+  &quot;peak&quot;: 40,
+  &quot;planning_sessions_per_worker&quot;: 20,
+  &quot;utilization&quot;: 0.7,
+  &quot;standby&quot;: 1
+}</pre><p class="arrow">↓ deterministic planning arithmetic</p><pre>Active = ceil(40 / (20 * 0.7)) = 3
+Workers = 3 + 1 = 4
+Compute = 4 * 730 * 1.10 = USD 3212
+Break-even assumes this fixed peak envelope
+&lt;answer&gt; capacity qualification remains pending</pre><aside>采购前须验证真实SKU、显存、批处理及STT/TTS混合负载。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>减少运行小时，也改变服务覆盖</h1><p>成本敏感性不是模型benchmark。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>GPU hours/worker</td><td>730</td><td>176</td><td>-554 hours</td></tr><tr><td>Self total</td><td>5632.00</td><td>3194.40</td><td>USD -2437.60</td></tr><tr><td>Accent / noise / TTS fidelity</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>若需7×24服务，定时GPU池的非运行时段必须另有已计费路径。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>GPU吞吐与端到端语音时延均未测</h1><p>使用接近生产的STT/TTS混合负载。</p></header>
+<div class="evidence"><table><thead><tr><th>PEAK SESSIONS</th><th>SELF-OPERATED</th><th>API</th><th>STATUS</th></tr></thead><tbody><tr><td>10</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>20</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>40</td><td>not measured</td><td>not measured</td><td>PoC</td></tr></tbody></table><aside>不能用厂商首字节或离线RTF填补这块缺测。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>盈亏点以已验证的峰值容量为前提</h1><p>示例盈亏点约215439分钟，不是采购门槛。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>精确资产与许可记录</p><p>稳定且已测需求</p><p>已验收节点池与值守</p><p>已审查品牌与声音权利</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>免费权重当免费服务</p><p>STT与TTS当替代品</p><p>未报价权利填零</p><p>假设并发当已获容量</p></section></div><pre>SYNTHETIC DEMO · no provider/GPU tests
+Actual GPU SKU, rate, capacity: null
+Source revisions pinned in report and FAQ
+Source: speech-hosting.mjs
+License: repository LICENSE; upstream rights separate
+Report SHA256: ddcccc9b515dc32e77fde1dc81a46b6310d1186919173ef54369defb81343c82</pre><aside>2026-12-23核验官方资产条款；法律和生产审批仍待完成。</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>7 / 7</span></footer></article></main></body></html>

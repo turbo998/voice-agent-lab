@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Speech self-hosting needs rights and peak capacity</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SPEECH HOSTING</small><h1>Open weights are not a free production speech service</h1><p>Whisper is STT; CosyVoice/Fish are TTS candidates, not interchangeable models.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Code + weight license</p><p>Voice / input rights</p><p>Joint STT/TTS capacity</p><p>On-call and fallback</p></section><section><h3>Workload</h3>
+<pre>{
+  &quot;minutes&quot;: 10000,
+  &quot;peak_sessions&quot;: 40,
+  &quot;tts_activity&quot;: 0.4
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>GPU SKU / rate: null</p><p>Throughput: not measured</p></section></div><aside>SYNTHETIC DEMO · No GPU inference. USD rates and worker capacity below are planning assumptions.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE RIGHTS</small><h1>Code, weights and generated voice require separate checks</h1><p>A repository license does not settle every model artifact.</p></header>
+<div class="evidence"><blockquote>Can we use any Fish Speech checkpoint commercially because the code is available?</blockquote><section class="decision">
+<b>Exact artifact</b> <span class="pill">choice</span><p>Pin model/checkpoint and its accompanying terms</p>
+<small>official repository revisions archived · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Fish variants</b> <span class="pill">choice</span><p>Community terms and S2-Pro research terms differ</p>
+<small>current upstream README/license · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Enterprise use</b> <span class="pill">choice</span><p>Obtain review and any required written license</p>
+<small>not legal approval · Confidence: not measured · Send to a human</small></section><aside>No model confidence. This guide is an engineering checklist, not legal advice.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>The 10,000-minute self-operated plan is USD 5,632</h1><p>The hypothetical API path is USD 948; no vendor is assigned either quote.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Speech API</td><td>STT + TTS + ops + common</td><td>USD 948</td><td>Replace assumed prices</td></tr><tr><td>Self, 730 GPU hours</td><td>4 workers + ops + storage</td><td>USD 5632.00</td><td>Measure capacity</td></tr><tr><td>Self, 176 GPU hours</td><td>Different availability coverage</td><td>USD 3194.40</td><td>Do not call equivalent SLA</td></tr><tr><td>Unquoted license</td><td>Known subtotal only</td><td>total null</td><td>Obtain terms/quote</td></tr></tbody></table><aside>No quality score or safe auto-action threshold exists.</aside><aside>✕ Dividing one offline real-time factor into concurrency is not a service capacity test.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>3 active workers plus 1 standby determine fixed compute cost</h1><p>20 sessions/worker is explicitly unmeasured.</p></header>
+<div class="evidence"><pre>{
+  &quot;peak&quot;: 40,
+  &quot;planning_sessions_per_worker&quot;: 20,
+  &quot;utilization&quot;: 0.7,
+  &quot;standby&quot;: 1
+}</pre><p class="arrow">↓ deterministic planning arithmetic</p><pre>Active = ceil(40 / (20 * 0.7)) = 3
+Workers = 3 + 1 = 4
+Compute = 4 * 730 * 1.10 = USD 3212
+Break-even assumes this fixed peak envelope
+&lt;answer&gt; capacity qualification remains pending</pre><aside>Actual SKU, memory fit, batching and joint STT/TTS tests are required before purchase.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Removing hours changes coverage, not just cost</h1><p>Cost sensitivity is not a model benchmark.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>GPU hours/worker</td><td>730</td><td>176</td><td>-554 hours</td></tr><tr><td>Self total</td><td>5632.00</td><td>3194.40</td><td>USD -2437.60</td></tr><tr><td>Accent / noise / TTS fidelity</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>A scheduled fleet needs an explicitly funded out-of-hours route if 24/7 service is required.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Neither GPU throughput nor end-to-end speech latency is measured</h1><p>Use production-like joint workloads.</p></header>
+<div class="evidence"><table><thead><tr><th>PEAK SESSIONS</th><th>SELF-OPERATED</th><th>API</th><th>STATUS</th></tr></thead><tbody><tr><td>10</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>20</td><td>not measured</td><td>not measured</td><td>PoC</td></tr><tr><td>40</td><td>not measured</td><td>not measured</td><td>PoC</td></tr></tbody></table><aside>Vendor first-byte or offline RTF numbers cannot fill this missing evidence.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Break-even is conditional on a validated peak envelope</h1><p>Illustrative break-even: 215439 minutes, not a buying threshold.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Exact artifact/license records</p><p>Stable measured demand</p><p>Qualified service fleet and on-call</p><p>Reviewed brand/voice rights</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Free weights treated as free service</p><p>STT and TTS compared as substitutes</p><p>Unquoted rights set to zero</p><p>Hypothetical GPU sessions sold as capacity</p></section></div><pre>SYNTHETIC DEMO · no provider/GPU tests
+Actual GPU SKU, rate, capacity: null
+Source revisions pinned in report and FAQ
+Source: speech-hosting.mjs
+License: repository LICENSE; upstream rights separate
+Report SHA256: 6cc37ba71e02f46ab5829a857d968357074161444e50bb02c69aa004895bde05</pre><aside>Official artifact terms checked 2026-12-23; legal and production approval remain pending.</aside></div>
+<footer><span>SYNTHETIC DEMO · speech-api-versus-self-hosted</span><span>7 / 7</span></footer></article></main></body></html>
