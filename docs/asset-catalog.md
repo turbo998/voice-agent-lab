@@ -44,6 +44,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 字幕与独立文本业务 | [FAQ](enterprise-voice-caption-text-access-selection-faq.md) | [FAQ](enterprise-voice-caption-text-access-selection-faq.en.md) | [证据](../experiments/voice-application-selection/caption-access.report.json) · [中文7-Card](../site/caption-access-selection-cards.zh-CN.html) · [EN](../site/caption-access-selection-cards.html) |
 | 内置KB与共享企业检索 | [FAQ](voice-knowledge-ownership-selection-faq.md) | [FAQ](voice-knowledge-ownership-selection-faq.en.md) | [证据](../experiments/voice-application-selection/knowledge-ownership.report.json) · [中文7-Card](../site/knowledge-ownership-selection-cards.zh-CN.html) · [EN](../site/knowledge-ownership-selection-cards.html) |
 | 平台退出资产与回本 | [FAQ](voice-platform-exit-assets-selection-faq.md) | [FAQ](voice-platform-exit-assets-selection-faq.en.md) | [证据](../experiments/voice-application-selection/migration-assets.report.json) · [中文7-Card](../site/migration-assets-selection-cards.zh-CN.html) · [EN](../site/migration-assets-selection-cards.html) |
 | 浏览器媒体与控制路径 | [FAQ](browser-voice-media-control-path-selection-faq.md) | [FAQ](browser-voice-media-control-path-selection-faq.en.md) | [证据](../experiments/voice-application-selection/browser-path.report.json) · [中文7-Card](../site/browser-path-selection-cards.zh-CN.html) · [EN](../site/browser-path-selection-cards.html) |

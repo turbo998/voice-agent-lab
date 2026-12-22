@@ -53,6 +53,7 @@
 
 | 专题 | 中文 | English | 可复现证据 |
 | --- | --- | --- | --- |
+| 可访问服务：字幕、输入与独立文本入口 | [选型FAQ](./docs/enterprise-voice-caption-text-access-selection-faq.md) | [Selection FAQ](./docs/enterprise-voice-caption-text-access-selection-faq.en.md) | [封存模式与计量反例](./experiments/voice-application-selection/caption-access.report.json) · [中文7-Card](./site/caption-access-selection-cards.zh-CN.html) · [EN](./site/caption-access-selection-cards.html) |
 | 知识层：内置KB与共享企业检索 | [选型FAQ](./docs/voice-knowledge-ownership-selection-faq.md) | [Selection FAQ](./docs/voice-knowledge-ownership-selection-faq.en.md) | [封存分项与检索工作量](./experiments/voice-application-selection/knowledge-ownership.report.json) · [中文7-Card](./site/knowledge-ownership-selection-cards.zh-CN.html) · [EN](./site/knowledge-ownership-selection-cards.html) |
 | 平台退出：资产边界与迁移回本 | [选型FAQ](./docs/voice-platform-exit-assets-selection-faq.md) | [Selection FAQ](./docs/voice-platform-exit-assets-selection-faq.en.md) | [封存退出预算](./experiments/voice-application-selection/migration-assets.report.json) · [中文7-Card](./site/migration-assets-selection-cards.zh-CN.html) · [EN](./site/migration-assets-selection-cards.html) |
 | 浏览器语音：媒体、控制与观测路径 | [选型FAQ](./docs/browser-voice-media-control-path-selection-faq.md) | [Selection FAQ](./docs/browser-voice-media-control-path-selection-faq.en.md) | [封存架构分项与状态](./experiments/voice-application-selection/browser-path.report.json) · [中文7-Card](./site/browser-path-selection-cards.zh-CN.html) · [EN](./site/browser-path-selection-cards.html) |

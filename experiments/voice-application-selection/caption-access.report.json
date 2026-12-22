@@ -1,0 +1,448 @@
+{
+  "topic": "voice-captions-text-access",
+  "title": "字幕输出，不等于独立文本业务入口",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_users_tested": 0,
+  "first_audio_latency_ms": null,
+  "budgets": [
+    {
+      "input": {
+        "voiceMinutes": 10000,
+        "captionMinutes": 10000,
+        "textTurns": 0,
+        "voiceMinuteRate": 0.1,
+        "captionMinuteRate": 0.01,
+        "textTurnRate": 0.002,
+        "operationsAllocation": 200,
+        "textOperationsAllocation": 0,
+        "voiceUsageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "voice": 1000,
+          "captions": 100,
+          "text": 0,
+          "operations": 200
+        },
+        "specified": 1300,
+        "finalHypotheticalPlan": 1300,
+        "actualContractTco": null,
+        "measuredCaptionAccuracy": null,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "voiceMinutes": 10000,
+        "captionMinutes": 8000,
+        "textTurns": 2000,
+        "voiceMinuteRate": 0.1,
+        "captionMinuteRate": 0.01,
+        "textTurnRate": 0.002,
+        "operationsAllocation": 200,
+        "textOperationsAllocation": 50,
+        "voiceUsageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "voice": 1000,
+          "captions": 80,
+          "text": 4,
+          "operations": 250
+        },
+        "specified": 1334,
+        "finalHypotheticalPlan": 1334,
+        "actualContractTco": null,
+        "measuredCaptionAccuracy": null,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "voiceMinutes": 8000,
+        "captionMinutes": 8000,
+        "textTurns": 2000,
+        "voiceMinuteRate": 0.1,
+        "captionMinuteRate": 0.01,
+        "textTurnRate": 0.002,
+        "operationsAllocation": 200,
+        "textOperationsAllocation": 50,
+        "voiceUsageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "voice": 800,
+          "captions": 80,
+          "text": 4,
+          "operations": 250
+        },
+        "specified": 1134,
+        "finalHypotheticalPlan": 1134,
+        "actualContractTco": null,
+        "measuredCaptionAccuracy": null,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "voiceMinutes": 8000,
+        "captionMinutes": 8000,
+        "textTurns": 2000,
+        "voiceMinuteRate": 0.1,
+        "captionMinuteRate": 0.01,
+        "textTurnRate": 0.002,
+        "operationsAllocation": 200,
+        "textOperationsAllocation": 50,
+        "voiceUsageFinal": false
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "voice": 800,
+          "captions": 80,
+          "text": 4,
+          "operations": 250
+        },
+        "specified": 1134,
+        "finalHypotheticalPlan": null,
+        "actualContractTco": null,
+        "measuredCaptionAccuracy": null,
+        "providerCalls": 0
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "input": {
+        "requestedMode": "voice-with-captions",
+        "microphone": "granted",
+        "playback": "ready",
+        "captionCapability": "interim",
+        "captionHealth": "ready",
+        "requiredCaptionMode": "interim",
+        "textPath": "independent-ready",
+        "voicePathQualified": true,
+        "keyboardWorkflowQualified": true,
+        "businessSessionQualified": true
+      },
+      "result": {
+        "decision": "ready-voice-with-captions",
+        "voiceReady": true,
+        "independentTextReady": true,
+        "requestedCaptionModeReady": true,
+        "switchesModeAutomatically": false,
+        "performsBusinessAction": false,
+        "providerCalls": 0,
+        "actualAssistiveTechnologyTrials": 0,
+        "actualWcagConformance": null,
+        "note": "A display transcript is not a text input channel, user confirmation or a conformance certificate."
+      }
+    },
+    {
+      "input": {
+        "requestedMode": "text",
+        "microphone": "denied",
+        "playback": "ready",
+        "captionCapability": "interim",
+        "captionHealth": "ready",
+        "requiredCaptionMode": "interim",
+        "textPath": "depends-on-media",
+        "voicePathQualified": true,
+        "keyboardWorkflowQualified": true,
+        "businessSessionQualified": true
+      },
+      "result": {
+        "decision": "needs-accessible-assistance",
+        "voiceReady": false,
+        "independentTextReady": false,
+        "requestedCaptionModeReady": true,
+        "switchesModeAutomatically": false,
+        "performsBusinessAction": false,
+        "providerCalls": 0,
+        "actualAssistiveTechnologyTrials": 0,
+        "actualWcagConformance": null,
+        "note": "A display transcript is not a text input channel, user confirmation or a conformance certificate."
+      }
+    },
+    {
+      "input": {
+        "requestedMode": "text",
+        "microphone": "denied",
+        "playback": "blocked",
+        "captionCapability": "interim",
+        "captionHealth": "ready",
+        "requiredCaptionMode": "interim",
+        "textPath": "independent-ready",
+        "voicePathQualified": true,
+        "keyboardWorkflowQualified": true,
+        "businessSessionQualified": true
+      },
+      "result": {
+        "decision": "ready-independent-text",
+        "voiceReady": false,
+        "independentTextReady": true,
+        "requestedCaptionModeReady": true,
+        "switchesModeAutomatically": false,
+        "performsBusinessAction": false,
+        "providerCalls": 0,
+        "actualAssistiveTechnologyTrials": 0,
+        "actualWcagConformance": null,
+        "note": "A display transcript is not a text input channel, user confirmation or a conformance certificate."
+      }
+    },
+    {
+      "input": {
+        "requestedMode": "voice-with-captions",
+        "microphone": "granted",
+        "playback": "ready",
+        "captionCapability": "turn-final",
+        "captionHealth": "ready",
+        "requiredCaptionMode": "interim",
+        "textPath": "independent-ready",
+        "voicePathQualified": true,
+        "keyboardWorkflowQualified": true,
+        "businessSessionQualified": true
+      },
+      "result": {
+        "decision": "offer-independent-text-choice",
+        "voiceReady": true,
+        "independentTextReady": true,
+        "requestedCaptionModeReady": false,
+        "switchesModeAutomatically": false,
+        "performsBusinessAction": false,
+        "providerCalls": 0,
+        "actualAssistiveTechnologyTrials": 0,
+        "actualWcagConformance": null,
+        "note": "A display transcript is not a text input channel, user confirmation or a conformance certificate."
+      }
+    }
+  ],
+  "source_verification_date": "2026-12-23",
+  "sources": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/captions-live.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription",
+    "https://docs.retellai.com/deploy/web-call"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · INCLUSIVE VOICE SERVICE",
+      "headline": "字幕输出，不等于独立文本业务入口",
+      "subtitle": "用户选择的模式，需要独立输入、输出与业务连续性。",
+      "columns": [
+        {
+          "title": "不同能力",
+          "lines": [
+            "Audio conversation",
+            "Read-only captions",
+            "Typed interaction",
+            "Independent text workflow"
+          ]
+        },
+        {
+          "title": "合成评审",
+          "code": "{\n  \"microphone\": \"denied\",\n  \"playback\": \"blocked\",\n  \"text_path\": \"independent\",\n  \"user_trials\": 0\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Caption accuracy: null",
+            "Assistive trials: 0",
+            "WCAG conformance: null",
+            "No health inference"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 未启动麦克风、用户研究或供应商调用。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: MICROPHONE DENIED",
+      "headline": "音频无法启动时，文本路径也要独立验收",
+      "subtitle": "只读转写栏不能代替用户下一条输入。",
+      "quote": "我不想使用麦克风，能否通过键盘完成同一项客服任务？",
+      "decisions": [
+        {
+          "field": "Transcript pane",
+          "answer": "仅是输出，不是文本输入契约",
+          "evidence": "do not invent unsupported SDK methods",
+          "action": "Confirm"
+        },
+        {
+          "field": "Independent text",
+          "answer": "核验键盘流程与后台业务范围",
+          "evidence": "microphone/autoplay cannot be a hidden prerequisite",
+          "action": "Confirm"
+        },
+        {
+          "field": "Mode choice",
+          "answer": "提供替代选择，不静默切换",
+          "evidence": "no inference of age, diagnosis or disability",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "就绪标志是样例输入，不是实际无障碍审计。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "逐句结果与边说边出，不是同一能力",
+      "subtitle": "核验精确模型和API入口，不只看“流式”标签。",
+      "headers": [
+        "PATH",
+        "TEXT OUTPUT",
+        "TYPED INPUT",
+        "BOUNDARY"
+      ],
+      "rows": [
+        [
+          "Voice Live mai-transcribe-2",
+          "after audio turn submission",
+          "not a chat model",
+          "exact transcription surface"
+        ],
+        [
+          "Voice Live streaming candidates",
+          "specified interim text",
+          "not automatically chat",
+          "preview/region vary"
+        ],
+        [
+          "Retell live transcript",
+          "can revise",
+          "separate capability",
+          "not exact speaking boundaries"
+        ],
+        [
+          "Independent text service",
+          "qualified app response",
+          "explicitly supported",
+          "keyboard/business acceptance"
+        ]
+      ],
+      "notes": [
+        "存在中间文本，不证明字幕同步、身份或合规。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "显示文本、用户确认、业务结果分成3条流",
+      "subtitle": "自动转写更新不能静默授权账户修改。",
+      "input": "{\n  \"requested_mode\": \"voice-with-captions\",\n  \"required_text\": \"interim\",\n  \"available_text\": \"turn-final\",\n  \"independent_text\": \"fixture-ready\"\n}",
+      "transition": "deterministic modality review, not a conformance checker",
+      "verifier": "Turn-final output cannot satisfy interim requirement\nOffer independent text choice if qualified\nPreserve current business context and authorization\nKeep captions separate from confirmed task/result\n<answer> no automatic modality switch or transaction",
+      "notes": [
+        "不根据声音自动推断健康状况或残障。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "只点文本，不会把语音账本自动归零",
+      "subtitle": "全部费率是假设，须使用实际核对的计费范围。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "VOICE RETAINED",
+        "LOWER USAGE CONFIRMED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Declared voice minutes",
+          "10000",
+          "8000",
+          "not inferred from UI"
+        ],
+        [
+          "Text turns",
+          "2000",
+          "2000",
+          "not minutes"
+        ],
+        [
+          "Specified plan",
+          "USD 1334",
+          "USD 1134",
+          "hypothetical"
+        ],
+        [
+          "Unconfirmed voice usage",
+          "final plan null",
+          "only settled scope usable",
+          "never zero"
+        ]
+      ],
+      "notes": [
+        "本地采集、播放与服务端会话分别控制。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "字幕延迟、准确率与辅助技术体验均未测",
+      "subtitle": "自动路由测试不能证明无障碍合格。",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "FIRST CAPTION",
+        "FINAL TEXT",
+        "TASK USABILITY"
+      ],
+      "rows": [
+        [
+          "Quiet input",
+          "not measured",
+          "not measured",
+          "not studied"
+        ],
+        [
+          "Corrections / numbers",
+          "not measured",
+          "not measured",
+          "not studied"
+        ],
+        [
+          "Keyboard / screen reader",
+          "not applicable timing claim",
+          "not studied",
+          "not studied"
+        ]
+      ],
+      "notes": [
+        "WCAG条款范围取决于实际内容/交互，不作笼统法律认证。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1,134是合成计划，不是无障碍合格报价",
+      "subtitle": "供应商字幕契约与完整任务可用性仍需验收。",
+      "good": [
+        "用户控制模式",
+        "独立键盘文本流程",
+        "中间、最终与状态变化明确",
+        "计费与数据边界独立核验"
+      ],
+      "bad": [
+        "字幕当文本办理",
+        "流式接口当必有中间字幕",
+        "单元测试当WCAG认证",
+        "自动推断残障并打标签"
+      ],
+      "readiness": "SYNTHETIC DEMO · all rates hypothetical\nVoice+captions 1300; text with retained voice 1334\nConfirmed reduced voice fixture 1134 USD\nUsers/assistive trials/provider calls: 0\nSource: caption-access.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "独立文本仍需适当业务权限与用户明确确认。"
+      ]
+    }
+  ]
+}

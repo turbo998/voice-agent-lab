@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>字幕输出，不等于独立文本业务入口</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · INCLUSIVE VOICE SERVICE</small><h1>字幕输出，不等于独立文本业务入口</h1><p>用户选择的模式，需要独立输入、输出与业务连续性。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>不同能力</h3>
+<p>Audio conversation</p><p>Read-only captions</p><p>Typed interaction</p><p>Independent text workflow</p></section><section><h3>合成评审</h3>
+<pre>{
+  &quot;microphone&quot;: &quot;denied&quot;,
+  &quot;playback&quot;: &quot;blocked&quot;,
+  &quot;text_path&quot;: &quot;independent&quot;,
+  &quot;user_trials&quot;: 0
+}</pre></section><section><h3>证据</h3>
+<p>Caption accuracy: null</p><p>Assistive trials: 0</p><p>WCAG conformance: null</p><p>No health inference</p></section></div><aside>SYNTHETIC DEMO · 未启动麦克风、用户研究或供应商调用。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: MICROPHONE DENIED</small><h1>音频无法启动时，文本路径也要独立验收</h1><p>只读转写栏不能代替用户下一条输入。</p></header>
+<div class="evidence"><blockquote>我不想使用麦克风，能否通过键盘完成同一项客服任务？</blockquote><section class="decision">
+<b>Transcript pane</b> <span class="pill">choice</span><p>仅是输出，不是文本输入契约</p>
+<small>do not invent unsupported SDK methods · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Independent text</b> <span class="pill">choice</span><p>核验键盘流程与后台业务范围</p>
+<small>microphone/autoplay cannot be a hidden prerequisite · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Mode choice</b> <span class="pill">choice</span><p>提供替代选择，不静默切换</p>
+<small>no inference of age, diagnosis or disability · Confidence: not measured · Confirm</small></section><aside>就绪标志是样例输入，不是实际无障碍审计。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>逐句结果与边说边出，不是同一能力</h1><p>核验精确模型和API入口，不只看“流式”标签。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>TEXT OUTPUT</th><th>TYPED INPUT</th><th>BOUNDARY</th></tr></thead><tbody><tr><td>Voice Live mai-transcribe-2</td><td>after audio turn submission</td><td>not a chat model</td><td>exact transcription surface</td></tr><tr><td>Voice Live streaming candidates</td><td>specified interim text</td><td>not automatically chat</td><td>preview/region vary</td></tr><tr><td>Retell live transcript</td><td>can revise</td><td>separate capability</td><td>not exact speaking boundaries</td></tr><tr><td>Independent text service</td><td>qualified app response</td><td>explicitly supported</td><td>keyboard/business acceptance</td></tr></tbody></table><aside>存在中间文本，不证明字幕同步、身份或合规。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>显示文本、用户确认、业务结果分成3条流</h1><p>自动转写更新不能静默授权账户修改。</p></header>
+<div class="evidence"><pre>{
+  &quot;requested_mode&quot;: &quot;voice-with-captions&quot;,
+  &quot;required_text&quot;: &quot;interim&quot;,
+  &quot;available_text&quot;: &quot;turn-final&quot;,
+  &quot;independent_text&quot;: &quot;fixture-ready&quot;
+}</pre><p class="arrow">↓ deterministic modality review, not a conformance checker</p><pre>Turn-final output cannot satisfy interim requirement
+Offer independent text choice if qualified
+Preserve current business context and authorization
+Keep captions separate from confirmed task/result
+&lt;answer&gt; no automatic modality switch or transaction</pre><aside>不根据声音自动推断健康状况或残障。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>只点文本，不会把语音账本自动归零</h1><p>全部费率是假设，须使用实际核对的计费范围。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>VOICE RETAINED</th><th>LOWER USAGE CONFIRMED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Declared voice minutes</td><td>10000</td><td>8000</td><td>not inferred from UI</td></tr><tr><td>Text turns</td><td>2000</td><td>2000</td><td>not minutes</td></tr><tr><td>Specified plan</td><td>USD 1334</td><td>USD 1134</td><td>hypothetical</td></tr><tr><td>Unconfirmed voice usage</td><td>final plan null</td><td>only settled scope usable</td><td>never zero</td></tr></tbody></table><aside>本地采集、播放与服务端会话分别控制。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>字幕延迟、准确率与辅助技术体验均未测</h1><p>自动路由测试不能证明无障碍合格。</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>FIRST CAPTION</th><th>FINAL TEXT</th><th>TASK USABILITY</th></tr></thead><tbody><tr><td>Quiet input</td><td>not measured</td><td>not measured</td><td>not studied</td></tr><tr><td>Corrections / numbers</td><td>not measured</td><td>not measured</td><td>not studied</td></tr><tr><td>Keyboard / screen reader</td><td>not applicable timing claim</td><td>not studied</td><td>not studied</td></tr></tbody></table><aside>WCAG条款范围取决于实际内容/交互，不作笼统法律认证。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1,134是合成计划，不是无障碍合格报价</h1><p>供应商字幕契约与完整任务可用性仍需验收。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>用户控制模式</p><p>独立键盘文本流程</p><p>中间、最终与状态变化明确</p><p>计费与数据边界独立核验</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>字幕当文本办理</p><p>流式接口当必有中间字幕</p><p>单元测试当WCAG认证</p><p>自动推断残障并打标签</p></section></div><pre>SYNTHETIC DEMO · all rates hypothetical
+Voice+captions 1300; text with retained voice 1334
+Confirmed reduced voice fixture 1134 USD
+Users/assistive trials/provider calls: 0
+Source: caption-access.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 5eb7b74db45dc3344bd4db776337a387136da7a2e4fd536096077e10237869be</pre><aside>独立文本仍需适当业务权限与用户明确确认。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-captions-text-access</span><span>7 / 7</span></footer></article></main></body></html>
