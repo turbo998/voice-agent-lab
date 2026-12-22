@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Buy interpretation or build a meeting service?</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>A meeting feature is not a reusable speech API</h1><p>Buy/build decisions start with delivery and licensing boundaries.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Teams meeting or custom app?</p><p>Simultaneous or consecutive?</p><p>Exact languages / clients?</p></section><section><h3>Workload</h3>
+<pre>{
+  &quot;meeting_min&quot;: 10000,
+  &quot;target_languages&quot;: 3,
+  &quot;listener_min&quot;: 80000
+}</pre></section><section><h3>Evidence</h3>
+<p>Model calls: 0</p><p>Quality / latency: null</p><p>Budget inputs: synthetic</p></section></div><aside>SYNTHETIC DEMO · Local budgeting, no inference hardware. No vendor prices asserted.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LICENSE CAPACITY</small><h1>600 minutes exceed one user's allowance</h1><p>An aggregate spare allowance does not prove individual coverage.</p></header>
+<div class="evidence"><blockquote>80 licenses include 96,000 minutes, so do 80,000 listener-minutes fit?</blockquote><section class="decision">
+<b>Per-user usage</b> <span class="pill">choice</span><p>One user plans 1,800 minutes</p>
+<small>input usage vector · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Allowance</b> <span class="pill">choice</span><p>1,200 minutes per user, not a pooled contract</p>
+<small>20 hours in official documentation · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Extra capacity</b> <span class="pill">choice</span><p>Availability and cost remain unresolved</p>
+<small>do not invent an overage rate · Confidence: not measured · Send to a human</small></section><aside>No measured confidence. Consecutive interpretation has separate credit billing.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>USD 3,400 is only a known planning subtotal</h1><p>Every dollar rate is hypothetical; these are not comparable quotes.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Teams simultaneous</td><td>seats + operations</td><td>3400; total null</td><td>Resolve capacity</td></tr><tr><td>Teams consecutive</td><td>Copilot Credits</td><td>null</td><td>Obtain quote</td></tr><tr><td>Independent cascade</td><td>STT + translation + TTS + delivery + review</td><td>USD 2038</td><td>Validate full design</td></tr><tr><td>Native custom service</td><td>3 sessions + delivery + review</td><td>USD 3660</td><td>Validate full design</td></tr></tbody></table><aside>No score thresholds or hit rate exist in this planning study.</aside><aside>✕ A pooled allowance or a subtotal-as-total claim is an accounting error.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>3 targets generate 18,000 active speech minutes</h1><p>Generation fan-out is separate from listening distribution.</p></header>
+<div class="evidence"><pre>{
+  &quot;meeting_min&quot;: 10000,
+  &quot;activity_share&quot;: 0.6,
+  &quot;targets&quot;: 3,
+  &quot;chars_per_active_min&quot;: 600
+}</pre><p class="arrow">↓ deterministic unit accounting</p><pre>Generated = 10000 * 0.6 * 3 = 18000
+Translated chars = 18000 * 600 = 10800000
+Native session-min = 10000 * 3 = 30000
+Listener-min = sum(per-user usage) = 80000
+&lt;answer&gt; check exact service meters</pre><aside>This cascade uses separate components; do not duplicate bundled translation charges.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>One extra listener changes delivery, not generated language work</h1><p>Synthetic sensitivity; model translation robustness is unmeasured.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Listener usage</td><td>80,000 min</td><td>81,000 min</td><td>+1,000 min</td></tr><tr><td>Cascade delivery</td><td>USD 160</td><td>USD 162</td><td>+USD 2</td></tr><tr><td>Terminology / negation / numbers</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>No invented translation quality, error rate or human replacement percentage.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>No speech latency is measured for any route</h1><p>Test interpretation lag and correction behavior, not only first bytes.</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>PRIMARY PATH</th><th>BASELINE</th><th>TIMING</th></tr></thead><tbody><tr><td>1 room / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr><tr><td>10 rooms / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr><tr><td>50 rooms / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr></tbody></table><aside>No timing bars, repeat count or P95 claim without audio evidence.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Choose a supported meeting experience before building a service</h1><p>Custom APIs are justified by requirements, not a license-price shortcut.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Known meeting/client eligibility</p><p>Per-user allowance review</p><p>Custom channels need a full service design</p><p>Human review for high-stakes material</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Meeting feature treated as an API</p><p>Simultaneous and consecutive billing merged</p><p>Speech output as approved minutes</p><p>Synthetic prices as procurement quotes</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+Latency / translation quality: not measured
+Eligibility and production approval: pending
+Source: meeting-procurement.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 389fd3135b642001dcc05dbb32e0f331dbc681ac057dde1883358c508e1fcaa2</pre><aside>Official pages checked 2026-12-22; verification is not a launch announcement.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>7 / 7</span></footer></article></main></body></html>

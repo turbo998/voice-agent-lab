@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>采购会议同传还是自建会议服务？</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>会议功能不是可复用的语音API</h1><p>先比较交付与许可边界，再决定采购或自建。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Teams meeting or custom app?</p><p>Simultaneous or consecutive?</p><p>Exact languages / clients?</p></section><section><h3>负载</h3>
+<pre>{
+  &quot;meeting_min&quot;: 10000,
+  &quot;target_languages&quot;: 3,
+  &quot;listener_min&quot;: 80000
+}</pre></section><section><h3>证据</h3>
+<p>Model calls: 0</p><p>Quality / latency: null</p><p>Budget inputs: synthetic</p></section></div><aside>SYNTHETIC DEMO · 本地预算，无推理硬件。不主张供应商价格。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: LICENSE CAPACITY</small><h1>有1位用户超出600分钟额度</h1><p>总额度有余量不代表个人额度足够。</p></header>
+<div class="evidence"><blockquote>80席共有96,000分钟，80,000听译分钟就一定够吗？</blockquote><section class="decision">
+<b>Per-user usage</b> <span class="pill">choice</span><p>一人计划使用1,800分钟</p>
+<small>input usage vector · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Allowance</b> <span class="pill">choice</span><p>每人1,200分钟，不是已确认共享池</p>
+<small>20 hours in official documentation · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Extra capacity</b> <span class="pill">choice</span><p>可用性和价格仍未解决</p>
+<small>do not invent an overage rate · Confidence: not measured · Send to a human</small></section><aside>无实测置信度。交替传译采用独立Credits计费。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>USD 3,400只是已知预算小计</h1><p>美元费率全部是假设，不是可比厂商报价。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL ANSWER / BUDGET</th><th>ACTION</th></tr></thead><tbody><tr><td>Teams simultaneous</td><td>seats + operations</td><td>3400; total null</td><td>Resolve capacity</td></tr><tr><td>Teams consecutive</td><td>Copilot Credits</td><td>null</td><td>Obtain quote</td></tr><tr><td>Independent cascade</td><td>STT + translation + TTS + delivery + review</td><td>USD 2038</td><td>Validate full design</td></tr><tr><td>Native custom service</td><td>3 sessions + delivery + review</td><td>USD 3660</td><td>Validate full design</td></tr></tbody></table><aside>本研究没有模型得分阈值或命中率。</aside><aside>✕ 共享额度假设、小计冒充总价均属账务错误。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>3个目标语种生成18,000分钟有效语音</h1><p>生成扇出与听众分发分别计量。</p></header>
+<div class="evidence"><pre>{
+  &quot;meeting_min&quot;: 10000,
+  &quot;activity_share&quot;: 0.6,
+  &quot;targets&quot;: 3,
+  &quot;chars_per_active_min&quot;: 600
+}</pre><p class="arrow">↓ deterministic unit accounting</p><pre>Generated = 10000 * 0.6 * 3 = 18000
+Translated chars = 18000 * 600 = 10800000
+Native session-min = 10000 * 3 = 30000
+Listener-min = sum(per-user usage) = 80000
+&lt;answer&gt; check exact service meters</pre><aside>本例级联为独立组件，不能再叠加已含能力的捆绑翻译费。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>多1位听众改变分发，不自动增加语种生成</h1><p>合成敏感性；翻译模型鲁棒性未测。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Listener usage</td><td>80,000 min</td><td>81,000 min</td><td>+1,000 min</td></tr><tr><td>Cascade delivery</td><td>USD 160</td><td>USD 162</td><td>+USD 2</td></tr><tr><td>Terminology / negation / numbers</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>不编造翻译质量、错误率或人工替代百分比。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>所有路线的语音时延均未实测</h1><p>验收听译滞后和纠正行为，不只看首字节。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>PRIMARY PATH</th><th>BASELINE</th><th>TIMING</th></tr></thead><tbody><tr><td>1 room / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr><tr><td>10 rooms / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr><tr><td>50 rooms / 3 targets</td><td>custom service</td><td>integrated meeting</td><td>not measured</td></tr></tbody></table><aside>没有音频证据就没有时延柱、重复数或P95结论。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>先选受支持的会议体验，再决定是否自建</h1><p>需求而非许可单价捷径，才是自建API的理由。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>已确认会议与客户端资格</p><p>逐人额度检查</p><p>自有渠道做完整服务设计</p><p>重要内容保留人工审校</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>会议功能当API</p><p>同传与交传混算</p><p>译音当获批纪要</p><p>合成价格当采购报价</p></section></div><pre>SYNTHETIC DEMO · provider calls 0
+Latency / translation quality: not measured
+Eligibility and production approval: pending
+Source: meeting-procurement.mjs + bilingual FAQ
+License: repository LICENSE
+Report SHA256: 43649e44814e15ea145f9f0dd0562cf5b534ed8230bf2a214b874d551eddbb75</pre><aside>2026-12-22核验官方页，不代表当天宣布。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-interpretation-buy-versus-build</span><span>7 / 7</span></footer></article></main></body></html>

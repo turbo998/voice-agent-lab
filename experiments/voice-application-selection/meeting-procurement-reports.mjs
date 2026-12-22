@@ -1,0 +1,78 @@
+import { writeFile } from "node:fs/promises";
+import { meetingProcurementBudget, meetingProcurementInput } from "./meeting-procurement.mjs";
+
+const result = meetingProcurementBudget(meetingProcurementInput);
+for (const locale of ["zh-CN", "en"]) {
+  const zh = locale === "zh-CN";
+  const t = (en, cn) => zh ? cn : en;
+  const report = {
+    topic: "meeting-interpretation-buy-versus-build", title: t("Buy interpretation or build a meeting service?", "采购会议同传还是自建会议服务？"),
+    locale, provenance: "synthetic", independently_reproduced: false,
+    provider_calls: 0, first_audio_latency_ms: null, input: meetingProcurementInput, result,
+    sources_verified: "2026-12-22",
+    sources: ["https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
+      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation",
+      "https://aistudio.google.com/docs/live-api/capabilities"],
+    cards: [
+      { eyebrow: "HANDS-ON · MEETING INTERPRETATION", headline: t("A meeting feature is not a reusable speech API", "会议功能不是可复用的语音API"),
+        subtitle: t("Buy/build decisions start with delivery and licensing boundaries.", "先比较交付与许可边界，再决定采购或自建。"),
+        columns: [
+          { title: t("Gates", "门控"), lines: ["Teams meeting or custom app?", "Simultaneous or consecutive?", "Exact languages / clients?"] },
+          { title: t("Workload", "负载"), code: '{\n  "meeting_min": 10000,\n  "target_languages": 3,\n  "listener_min": 80000\n}' },
+          { title: t("Evidence", "证据"), lines: ["Model calls: 0", "Quality / latency: null", "Budget inputs: synthetic"] },
+        ], notes: [t("SYNTHETIC DEMO · Local budgeting, no inference hardware. No vendor prices asserted.",
+          "SYNTHETIC DEMO · 本地预算，无推理硬件。不主张供应商价格。")] },
+      { eyebrow: "SCENARIO: LICENSE CAPACITY", headline: t("600 minutes exceed one user's allowance", "有1位用户超出600分钟额度"),
+        subtitle: t("An aggregate spare allowance does not prove individual coverage.", "总额度有余量不代表个人额度足够。"),
+        quote: t("80 licenses include 96,000 minutes, so do 80,000 listener-minutes fit?", "80席共有96,000分钟，80,000听译分钟就一定够吗？"),
+        decisions: [
+          { field: "Per-user usage", answer: t("One user plans 1,800 minutes", "一人计划使用1,800分钟"), evidence: "input usage vector", action: "Confirm" },
+          { field: "Allowance", answer: t("1,200 minutes per user, not a pooled contract", "每人1,200分钟，不是已确认共享池"), evidence: "20 hours in official documentation", action: "Confirm" },
+          { field: "Extra capacity", answer: t("Availability and cost remain unresolved", "可用性和价格仍未解决"), evidence: "do not invent an overage rate", action: "Send to a human" },
+        ], notes: [t("No measured confidence. Consecutive interpretation has separate credit billing.",
+          "无实测置信度。交替传译采用独立Credits计费。")] },
+      { eyebrow: "WHAT I TESTED", headline: t("USD 3,400 is only a known planning subtotal", "USD 3,400只是已知预算小计"),
+        subtitle: t("Every dollar rate is hypothetical; these are not comparable quotes.", "美元费率全部是假设，不是可比厂商报价。"),
+        headers: ["SCENARIO", "QUESTION / TASK", "MODEL ANSWER / BUDGET", "ACTION"],
+        rows: [["Teams simultaneous", "seats + operations", `${result.teamsSimultaneous.knownSubtotal}; total null`, "Resolve capacity"],
+          ["Teams consecutive", "Copilot Credits", "null", "Obtain quote"],
+          ["Independent cascade", "STT + translation + TTS + delivery + review", `USD ${result.cascade.total}`, "Validate full design"],
+          ["Native custom service", "3 sessions + delivery + review", `USD ${result.native.total}`, "Validate full design"]],
+        notes: [t("No score thresholds or hit rate exist in this planning study.", "本研究没有模型得分阈值或命中率。"),
+          t("✕ A pooled allowance or a subtotal-as-total claim is an accounting error.", "✕ 共享额度假设、小计冒充总价均属账务错误。")] },
+      { eyebrow: "UNDER THE HOOD", headline: t("3 targets generate 18,000 active speech minutes", "3个目标语种生成18,000分钟有效语音"),
+        subtitle: t("Generation fan-out is separate from listening distribution.", "生成扇出与听众分发分别计量。"),
+        input: JSON.stringify({ meeting_min: 10000, activity_share: 0.6, targets: 3, chars_per_active_min: 600 }, null, 2),
+        transition: "deterministic unit accounting",
+        verifier: `Generated = 10000 * 0.6 * 3 = ${result.generatedTargetMinutes}\nTranslated chars = 18000 * 600 = ${result.translatedCharacters}\nNative session-min = 10000 * 3 = ${result.nativeSessionMinutes}\nListener-min = sum(per-user usage) = ${result.listenerMinutes}\n<answer> check exact service meters`,
+        notes: [t("This cascade uses separate components; do not duplicate bundled translation charges.",
+          "本例级联为独立组件，不能再叠加已含能力的捆绑翻译费。")] },
+      { eyebrow: "ROBUSTNESS CHECK", headline: t("One extra listener changes delivery, not generated language work", "多1位听众改变分发，不自动增加语种生成"),
+        subtitle: t("Synthetic sensitivity; model translation robustness is unmeasured.", "合成敏感性；翻译模型鲁棒性未测。"),
+        headers: ["QUESTION / ANSWER", "ORIGINAL", "PERTURBED", "CHANGE (PTS)"],
+        rows: [["Listener usage", "80,000 min", "81,000 min", "+1,000 min"],
+          ["Cascade delivery", "USD 160", "USD 162", "+USD 2"],
+          ["Terminology / negation / numbers", "not measured", "not measured", "not measured"]],
+        notes: [t("No invented translation quality, error rate or human replacement percentage.",
+          "不编造翻译质量、错误率或人工替代百分比。")] },
+      { eyebrow: "LATENCY", headline: t("No speech latency is measured for any route", "所有路线的语音时延均未实测"),
+        subtitle: t("Test interpretation lag and correction behavior, not only first bytes.", "验收听译滞后和纠正行为，不只看首字节。"),
+        unmeasured: true, headers: ["LOAD", "PRIMARY PATH", "BASELINE", "TIMING"],
+        rows: [["1 room / 3 targets", "custom service", "integrated meeting", "not measured"],
+          ["10 rooms / 3 targets", "custom service", "integrated meeting", "not measured"],
+          ["50 rooms / 3 targets", "custom service", "integrated meeting", "not measured"]],
+        notes: [t("No timing bars, repeat count or P95 claim without audio evidence.",
+          "没有音频证据就没有时延柱、重复数或P95结论。")] },
+      { eyebrow: "MY TAKE", headline: t("Choose a supported meeting experience before building a service", "先选受支持的会议体验，再决定是否自建"),
+        subtitle: t("Custom APIs are justified by requirements, not a license-price shortcut.", "需求而非许可单价捷径，才是自建API的理由。"),
+        good: [t("Known meeting/client eligibility", "已确认会议与客户端资格"), t("Per-user allowance review", "逐人额度检查"),
+          t("Custom channels need a full service design", "自有渠道做完整服务设计"), t("Human review for high-stakes material", "重要内容保留人工审校")],
+        bad: [t("Meeting feature treated as an API", "会议功能当API"), t("Simultaneous and consecutive billing merged", "同传与交传混算"),
+          t("Speech output as approved minutes", "译音当获批纪要"), t("Synthetic prices as procurement quotes", "合成价格当采购报价")],
+        readiness: "SYNTHETIC DEMO · provider calls 0\nLatency / translation quality: not measured\nEligibility and production approval: pending\nSource: meeting-procurement.mjs + bilingual FAQ\nLicense: repository LICENSE",
+        notes: [t("Official pages checked 2026-12-22; verification is not a launch announcement.",
+          "2026-12-22核验官方页，不代表当天宣布。")] },
+    ],
+  };
+  await writeFile(new URL(`./meeting-procurement${zh ? "" : ".en"}.report.json`, import.meta.url), JSON.stringify(report, null, 2) + "\n");
+}

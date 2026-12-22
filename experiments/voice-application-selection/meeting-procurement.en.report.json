@@ -1,0 +1,357 @@
+{
+  "topic": "meeting-interpretation-buy-versus-build",
+  "title": "Buy interpretation or build a meeting service?",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "meetingMinutes": 10000,
+    "targetLanguages": 3,
+    "speechActivityShare": 0.6,
+    "charactersPerActiveMinute": 600,
+    "userInterpretationMinutes": [
+      1800,
+      200,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "allowancePerUser": 1200,
+    "incrementalLicensePerUser": 40,
+    "teamsOperations": 200,
+    "sttPerMinute": 0.02,
+    "translationPerMillionCharacters": 15,
+    "ttsPerMillionCharacters": 20,
+    "deliveryPerListenerMinute": 0.002,
+    "cascadeOperations": 800,
+    "nativeSessionPerMinute": 0.08,
+    "nativeOperations": 600,
+    "reviewMinutes": 1000,
+    "reviewPerMinute": 0.5
+  },
+  "result": {
+    "provenance": "synthetic",
+    "providerCalls": 0,
+    "speechLatencyMs": null,
+    "translationQuality": null,
+    "listenerMinutes": 80000,
+    "aboveAllowanceMinutes": 600,
+    "activeSourceMinutes": 6000,
+    "generatedTargetMinutes": 18000,
+    "translatedCharacters": 10800000,
+    "nativeSessionMinutes": 30000,
+    "teamsSimultaneous": {
+      "knownSubtotal": 3400,
+      "total": null,
+      "eligibilityVerified": false,
+      "extraCapacityGuaranteed": false
+    },
+    "teamsConsecutive": {
+      "total": null,
+      "creditConsumption": null,
+      "reason": "Separate usage-based Copilot Credits quote required"
+    },
+    "cascade": {
+      "sttCost": 200,
+      "translationCost": 162,
+      "ttsCost": 216,
+      "deliveryCost": 160,
+      "reviewCost": 500,
+      "operations": 800,
+      "total": 2038
+    },
+    "native": {
+      "speechCost": 2400,
+      "deliveryCost": 160,
+      "reviewCost": 500,
+      "operations": 600,
+      "total": 3660
+    }
+  },
+  "sources_verified": "2026-12-22",
+  "sources": [
+    "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation",
+    "https://aistudio.google.com/docs/live-api/capabilities"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MEETING INTERPRETATION",
+      "headline": "A meeting feature is not a reusable speech API",
+      "subtitle": "Buy/build decisions start with delivery and licensing boundaries.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Teams meeting or custom app?",
+            "Simultaneous or consecutive?",
+            "Exact languages / clients?"
+          ]
+        },
+        {
+          "title": "Workload",
+          "code": "{\n  \"meeting_min\": 10000,\n  \"target_languages\": 3,\n  \"listener_min\": 80000\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Model calls: 0",
+            "Quality / latency: null",
+            "Budget inputs: synthetic"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local budgeting, no inference hardware. No vendor prices asserted."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: LICENSE CAPACITY",
+      "headline": "600 minutes exceed one user's allowance",
+      "subtitle": "An aggregate spare allowance does not prove individual coverage.",
+      "quote": "80 licenses include 96,000 minutes, so do 80,000 listener-minutes fit?",
+      "decisions": [
+        {
+          "field": "Per-user usage",
+          "answer": "One user plans 1,800 minutes",
+          "evidence": "input usage vector",
+          "action": "Confirm"
+        },
+        {
+          "field": "Allowance",
+          "answer": "1,200 minutes per user, not a pooled contract",
+          "evidence": "20 hours in official documentation",
+          "action": "Confirm"
+        },
+        {
+          "field": "Extra capacity",
+          "answer": "Availability and cost remain unresolved",
+          "evidence": "do not invent an overage rate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No measured confidence. Consecutive interpretation has separate credit billing."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "USD 3,400 is only a known planning subtotal",
+      "subtitle": "Every dollar rate is hypothetical; these are not comparable quotes.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL ANSWER / BUDGET",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Teams simultaneous",
+          "seats + operations",
+          "3400; total null",
+          "Resolve capacity"
+        ],
+        [
+          "Teams consecutive",
+          "Copilot Credits",
+          "null",
+          "Obtain quote"
+        ],
+        [
+          "Independent cascade",
+          "STT + translation + TTS + delivery + review",
+          "USD 2038",
+          "Validate full design"
+        ],
+        [
+          "Native custom service",
+          "3 sessions + delivery + review",
+          "USD 3660",
+          "Validate full design"
+        ]
+      ],
+      "notes": [
+        "No score thresholds or hit rate exist in this planning study.",
+        "✕ A pooled allowance or a subtotal-as-total claim is an accounting error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "3 targets generate 18,000 active speech minutes",
+      "subtitle": "Generation fan-out is separate from listening distribution.",
+      "input": "{\n  \"meeting_min\": 10000,\n  \"activity_share\": 0.6,\n  \"targets\": 3,\n  \"chars_per_active_min\": 600\n}",
+      "transition": "deterministic unit accounting",
+      "verifier": "Generated = 10000 * 0.6 * 3 = 18000\nTranslated chars = 18000 * 600 = 10800000\nNative session-min = 10000 * 3 = 30000\nListener-min = sum(per-user usage) = 80000\n<answer> check exact service meters",
+      "notes": [
+        "This cascade uses separate components; do not duplicate bundled translation charges."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "One extra listener changes delivery, not generated language work",
+      "subtitle": "Synthetic sensitivity; model translation robustness is unmeasured.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Listener usage",
+          "80,000 min",
+          "81,000 min",
+          "+1,000 min"
+        ],
+        [
+          "Cascade delivery",
+          "USD 160",
+          "USD 162",
+          "+USD 2"
+        ],
+        [
+          "Terminology / negation / numbers",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "No invented translation quality, error rate or human replacement percentage."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "No speech latency is measured for any route",
+      "subtitle": "Test interpretation lag and correction behavior, not only first bytes.",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "PRIMARY PATH",
+        "BASELINE",
+        "TIMING"
+      ],
+      "rows": [
+        [
+          "1 room / 3 targets",
+          "custom service",
+          "integrated meeting",
+          "not measured"
+        ],
+        [
+          "10 rooms / 3 targets",
+          "custom service",
+          "integrated meeting",
+          "not measured"
+        ],
+        [
+          "50 rooms / 3 targets",
+          "custom service",
+          "integrated meeting",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "No timing bars, repeat count or P95 claim without audio evidence."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Choose a supported meeting experience before building a service",
+      "subtitle": "Custom APIs are justified by requirements, not a license-price shortcut.",
+      "good": [
+        "Known meeting/client eligibility",
+        "Per-user allowance review",
+        "Custom channels need a full service design",
+        "Human review for high-stakes material"
+      ],
+      "bad": [
+        "Meeting feature treated as an API",
+        "Simultaneous and consecutive billing merged",
+        "Speech output as approved minutes",
+        "Synthetic prices as procurement quotes"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider calls 0\nLatency / translation quality: not measured\nEligibility and production approval: pending\nSource: meeting-procurement.mjs + bilingual FAQ\nLicense: repository LICENSE",
+      "notes": [
+        "Official pages checked 2026-12-22; verification is not a launch announcement."
+      ]
+    }
+  ]
+}
