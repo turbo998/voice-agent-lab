@@ -1,0 +1,324 @@
+{
+  "topic": "sales-voice-training-transfer-evidence",
+  "title": "练习投入不等于已证明的任务迁移",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_learners_studied": 0,
+  "first_audio_latency_ms": null,
+  "input": {
+    "practice": {
+      "assigned": 100,
+      "preObserved": 100,
+      "preSucceeded": 40,
+      "postObserved": 80,
+      "postSucceeded": 56
+    },
+    "comparison": {
+      "assigned": 100,
+      "preObserved": 100,
+      "preSucceeded": 45,
+      "postObserved": 90,
+      "postSucceeded": 54
+    },
+    "numericalTarget": 0.1
+  },
+  "evidence": {
+    "provenance": "synthetic",
+    "practice": {
+      "assigned": 100,
+      "pre": {
+        "observedRate": 0.4,
+        "knownSucceededShare": 0.4,
+        "possibleSucceededShare": 0.4,
+        "unknown": 0,
+        "coverage": 1
+      },
+      "post": {
+        "observedRate": 0.7,
+        "knownSucceededShare": 0.56,
+        "possibleSucceededShare": 0.76,
+        "unknown": 20,
+        "coverage": 0.8
+      }
+    },
+    "comparison": {
+      "assigned": 100,
+      "pre": {
+        "observedRate": 0.45,
+        "knownSucceededShare": 0.45,
+        "possibleSucceededShare": 0.45,
+        "unknown": 0,
+        "coverage": 1
+      },
+      "post": {
+        "observedRate": 0.6,
+        "knownSucceededShare": 0.54,
+        "possibleSucceededShare": 0.64,
+        "unknown": 10,
+        "coverage": 0.9
+      }
+    },
+    "completerOnlyContrast": 0.14999999999999997,
+    "descriptiveBounds": {
+      "lower": -0.02999999999999997,
+      "upper": 0.26999999999999996
+    },
+    "numericalTargetForHumanReview": 0.1,
+    "causalEffectEstablished": false,
+    "actualLearningImpact": null,
+    "confidenceInterval": null,
+    "pValue": null,
+    "actualLearnersStudied": 0,
+    "providerCalls": 0
+  },
+  "budgetInput": {
+    "practiceLearners": 100,
+    "comparisonLearners": 100,
+    "practiceMinutesPerLearner": 100,
+    "comparisonStudyMinutesPerLearner": 100,
+    "assessmentsPerLearner": 2,
+    "learnerMinutesPerAssessment": 5,
+    "reviewMinutesPerAssessment": 5,
+    "voicePerMinute": 0.08,
+    "reviewerPerMinute": 0.5,
+    "learnerOpportunityPerMinute": 0.4,
+    "curriculum": 1200,
+    "integration": 600,
+    "operations": 300,
+    "comparisonMaterials": 200,
+    "mentorMinutes": 1000,
+    "mentorPerMinute": 0.5
+  },
+  "budget": {
+    "provenance": "synthetic",
+    "assigned": 200,
+    "practiceMinutes": 10000,
+    "assessments": 400,
+    "learnerMinutes": 22000,
+    "voice": 800,
+    "independentReview": 1000,
+    "mentor": 500,
+    "plannedCash": 4600,
+    "learnerOpportunity": 8800,
+    "plannedEconomicTotal": 13400,
+    "perAssignedLearner": 67,
+    "actualContractTco": null,
+    "actualCostPerLearningGain": null
+  },
+  "extraAutomaticScoringEnabled": false,
+  "interpretation": "All cohorts/outcomes are synthetic. Missing-outcome extremes are descriptive arithmetic, not confidence intervals, causal bounds, WWC ratings or evidence of real learning.",
+  "sources_verified": "2026-12-23",
+  "sources": [
+    "https://airc.nist.gov/airmf-resources/playbook/measure/",
+    "https://ies.ed.gov/ncee/wwc/Handbooks",
+    "https://ies.ed.gov/ncee/wwc/Document/243",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-pronunciation-assessment"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE VOICE TRAINING",
+      "headline": "10,000练习分钟，不能证明学习提升",
+      "subtitle": "选择能支持独立任务验收的方案。",
+      "columns": [
+        {
+          "title": "门控",
+          "lines": [
+            "Fixed business skill",
+            "Unpractised transfer task",
+            "Independent review",
+            "Missing outcomes + full cost"
+          ]
+        },
+        {
+          "title": "合成试点",
+          "code": "{\n  \"practice_assigned\": 100,\n  \"comparison_assigned\": 100,\n  \"ai_practice_min\": 10000\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Actual learners: 0",
+            "Provider calls: 0",
+            "Learning impact: null",
+            "Employment decisions: none"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 未开展真实教学实验或模型benchmark。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: COMPLETER REPORT",
+      "headline": "后测已观察者70%成功，不等于全体70%",
+      "subtitle": "分配100个样例，后测观察80个，成功56个。",
+      "quote": "看板写70%通过，采购就能说试点有效吗？",
+      "decisions": [
+        {
+          "field": "Denominator",
+          "answer": "并列分配数与观察数",
+          "evidence": "100 assigned / 80 observed",
+          "action": "Confirm"
+        },
+        {
+          "field": "Missingness",
+          "answer": "20个结果未知，不是失败",
+          "evidence": "no imputation in fixture",
+          "action": "Confirm"
+        },
+        {
+          "field": "Effect",
+          "answer": "仍须独立研究/业务评审",
+          "evidence": "synthetic counts are not causal evidence",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "没有模型置信度、个人能力分或人事判断。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "分配200个样例，30个后测结果未知",
+      "subtitle": "合成数据中的对照组也有进步。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "SYNTHETIC RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Practice / pre",
+          "fixed task criterion",
+          "40 / 100 observed",
+          "Baseline only"
+        ],
+        [
+          "Practice / post",
+          "unpractised task",
+          "56 / 80; 100 assigned",
+          "20 unknown"
+        ],
+        [
+          "Comparison / pre",
+          "same construct",
+          "45 / 100 observed",
+          "Baseline only"
+        ],
+        [
+          "Comparison / post",
+          "same construct",
+          "54 / 90; 100 assigned",
+          "10 unknown"
+        ]
+      ],
+      "notes": [
+        "不能用只看完成者的15 pp差分，自动宣称达到假设10 pp目标。",
+        "✕ 前后提升不自动归因给AI。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "缺失结果极端假设下，描述差分跨-3至27个百分点",
+      "subtitle": "不是置信区间或因果效应区间。",
+      "input": "{\n  \"practice\": {\n    \"assigned\": 100,\n    \"observedPost\": 80,\n    \"succeededPost\": 56\n  },\n  \"comparison\": {\n    \"assigned\": 100,\n    \"observedPost\": 90,\n    \"succeededPost\": 54\n  }\n}",
+      "transition": "descriptive arithmetic only",
+      "verifier": "Practice post share may be 56%..76%\nComparison post share may be 54%..64%\nPre shares are 40% and 45%\nLowest contrast = (56-40)-(64-45) = -3 pp\nHighest contrast = (76-40)-(54-45) = 27 pp\n<answer> learning gain remains unverified",
+      "notes": [
+        "总数不能证明随机、组间可比、同人变化或测量有效性。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "单个15 pp标题，隐藏了30点描述性范围",
+      "subtitle": "全部来自封存合成计数，不是真实学习结果。",
+      "headers": [
+        "METRIC",
+        "OBSERVED ONLY",
+        "POSSIBLE RANGE",
+        "INTERPRETATION"
+      ],
+      "rows": [
+        [
+          "Practice post",
+          "70.0%",
+          "56.0% .. 76.0%",
+          "20 unknown"
+        ],
+        [
+          "Comparison post",
+          "60.0%",
+          "54.0% .. 64.0%",
+          "10 unknown"
+        ],
+        [
+          "Pre/post contrast",
+          "15.0 pp",
+          "-3.0 pp .. 27.0 pp",
+          "No causal claim"
+        ]
+      ],
+      "notes": [
+        "这不是WWC失访阈值或统计不确定性估计。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "反馈快，不等于延后任务迁移有效",
+      "subtitle": "对话、反馈就绪与学习结果使用不同时间口径。",
+      "unmeasured": true,
+      "headers": [
+        "LOAD",
+        "ROLEPLAY AUDIO",
+        "COACH FEEDBACK",
+        "LEARNING"
+      ],
+      "rows": [
+        [
+          "1 session",
+          "not measured",
+          "not measured",
+          "not studied"
+        ],
+        [
+          "10 sessions",
+          "not measured",
+          "not measured",
+          "not studied"
+        ],
+        [
+          "40 sessions",
+          "not measured",
+          "not measured",
+          "not studied"
+        ]
+      ],
+      "notes": [
+        "不编造研究随访周期或语音P95。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "试点计划USD 13,400，不只USD 800语音费",
+      "subtitle": "包含对照、独立审查与学员机会成本。",
+      "good": [
+        "固定目标与未练过场景",
+        "独立人工复核",
+        "报告缺失结果",
+        "完整项目投入核算"
+      ],
+      "bad": [
+        "练得久当学会",
+        "发音分当任职适配",
+        "只报结课者",
+        "自动招聘或处分"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual learners 0\nPlanned cash 4600 + opportunity 8800 = USD 13400\nUSD 67 per assigned learner, not per improvement\nActual learning effect and contract TCO: null\nLicense: repository LICENSE",
+      "notes": [
+        "真实试点前需要独立学习发展、隐私与采购评审。"
+      ]
+    }
+  ]
+}

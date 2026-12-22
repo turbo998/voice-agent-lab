@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>练习投入不等于已证明的任务迁移</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE VOICE TRAINING</small><h1>10,000练习分钟，不能证明学习提升</h1><p>选择能支持独立任务验收的方案。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Fixed business skill</p><p>Unpractised transfer task</p><p>Independent review</p><p>Missing outcomes + full cost</p></section><section><h3>合成试点</h3>
+<pre>{
+  &quot;practice_assigned&quot;: 100,
+  &quot;comparison_assigned&quot;: 100,
+  &quot;ai_practice_min&quot;: 10000
+}</pre></section><section><h3>证据</h3>
+<p>Actual learners: 0</p><p>Provider calls: 0</p><p>Learning impact: null</p><p>Employment decisions: none</p></section></div><aside>SYNTHETIC DEMO · 未开展真实教学实验或模型benchmark。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: COMPLETER REPORT</small><h1>后测已观察者70%成功，不等于全体70%</h1><p>分配100个样例，后测观察80个，成功56个。</p></header>
+<div class="evidence"><blockquote>看板写70%通过，采购就能说试点有效吗？</blockquote><section class="decision">
+<b>Denominator</b> <span class="pill">choice</span><p>并列分配数与观察数</p>
+<small>100 assigned / 80 observed · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Missingness</b> <span class="pill">choice</span><p>20个结果未知，不是失败</p>
+<small>no imputation in fixture · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Effect</b> <span class="pill">choice</span><p>仍须独立研究/业务评审</p>
+<small>synthetic counts are not causal evidence · Confidence: not measured · Send to a human</small></section><aside>没有模型置信度、个人能力分或人事判断。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>分配200个样例，30个后测结果未知</h1><p>合成数据中的对照组也有进步。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>SYNTHETIC RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>Practice / pre</td><td>fixed task criterion</td><td>40 / 100 observed</td><td>Baseline only</td></tr><tr><td>Practice / post</td><td>unpractised task</td><td>56 / 80; 100 assigned</td><td>20 unknown</td></tr><tr><td>Comparison / pre</td><td>same construct</td><td>45 / 100 observed</td><td>Baseline only</td></tr><tr><td>Comparison / post</td><td>same construct</td><td>54 / 90; 100 assigned</td><td>10 unknown</td></tr></tbody></table><aside>不能用只看完成者的15 pp差分，自动宣称达到假设10 pp目标。</aside><aside>✕ 前后提升不自动归因给AI。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>缺失结果极端假设下，描述差分跨-3至27个百分点</h1><p>不是置信区间或因果效应区间。</p></header>
+<div class="evidence"><pre>{
+  &quot;practice&quot;: {
+    &quot;assigned&quot;: 100,
+    &quot;observedPost&quot;: 80,
+    &quot;succeededPost&quot;: 56
+  },
+  &quot;comparison&quot;: {
+    &quot;assigned&quot;: 100,
+    &quot;observedPost&quot;: 90,
+    &quot;succeededPost&quot;: 54
+  }
+}</pre><p class="arrow">↓ descriptive arithmetic only</p><pre>Practice post share may be 56%..76%
+Comparison post share may be 54%..64%
+Pre shares are 40% and 45%
+Lowest contrast = (56-40)-(64-45) = -3 pp
+Highest contrast = (76-40)-(54-45) = 27 pp
+&lt;answer&gt; learning gain remains unverified</pre><aside>总数不能证明随机、组间可比、同人变化或测量有效性。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>单个15 pp标题，隐藏了30点描述性范围</h1><p>全部来自封存合成计数，不是真实学习结果。</p></header>
+<div class="evidence"><table><thead><tr><th>METRIC</th><th>OBSERVED ONLY</th><th>POSSIBLE RANGE</th><th>INTERPRETATION</th></tr></thead><tbody><tr><td>Practice post</td><td>70.0%</td><td>56.0% .. 76.0%</td><td>20 unknown</td></tr><tr><td>Comparison post</td><td>60.0%</td><td>54.0% .. 64.0%</td><td>10 unknown</td></tr><tr><td>Pre/post contrast</td><td>15.0 pp</td><td>-3.0 pp .. 27.0 pp</td><td>No causal claim</td></tr></tbody></table><aside>这不是WWC失访阈值或统计不确定性估计。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>反馈快，不等于延后任务迁移有效</h1><p>对话、反馈就绪与学习结果使用不同时间口径。</p></header>
+<div class="evidence"><table><thead><tr><th>LOAD</th><th>ROLEPLAY AUDIO</th><th>COACH FEEDBACK</th><th>LEARNING</th></tr></thead><tbody><tr><td>1 session</td><td>not measured</td><td>not measured</td><td>not studied</td></tr><tr><td>10 sessions</td><td>not measured</td><td>not measured</td><td>not studied</td></tr><tr><td>40 sessions</td><td>not measured</td><td>not measured</td><td>not studied</td></tr></tbody></table><aside>不编造研究随访周期或语音P95。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>试点计划USD 13,400，不只USD 800语音费</h1><p>包含对照、独立审查与学员机会成本。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>固定目标与未练过场景</p><p>独立人工复核</p><p>报告缺失结果</p><p>完整项目投入核算</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>练得久当学会</p><p>发音分当任职适配</p><p>只报结课者</p><p>自动招聘或处分</p></section></div><pre>SYNTHETIC DEMO · actual learners 0
+Planned cash 4600 + opportunity 8800 = USD 13400
+USD 67 per assigned learner, not per improvement
+Actual learning effect and contract TCO: null
+License: repository LICENSE
+Report SHA256: a7f22bbaab1dfb4a145a60090b0783f8332549aaf00c1d32f959c02212095499</pre><aside>真实试点前需要独立学习发展、隐私与采购评审。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-voice-training-transfer-evidence</span><span>7 / 7</span></footer></article></main></body></html>
