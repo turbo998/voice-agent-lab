@@ -8,6 +8,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ## Evidence-first enterprise voice topics
 
+[Five-topic decision workbench, synthetic budgets and presentation fallback](../site/enterprise-voice-decision-hub.html) · [中文](../site/enterprise-voice-decision-hub.zh-CN.html). Missing measurements are not zero; budgets are not vendor measurements.
+
 [Appointment leases and confirmation](./voice-appointment-slot-lease-selection-faq.en.md) · [中文](./voice-appointment-slot-lease-selection-faq.md) · [Workbench](../site/workflows/appointment.html) · [Official-icon architecture](../site/workflows/appointment-architecture.svg).
 
 [Visual voice evidence scope](./visual-voice-support-evidence-selection-faq.en.md) · [中文](./visual-voice-support-evidence-selection-faq.md) · [Workbench](../site/workflows/visual.html) · [Official-icon architecture](../site/workflows/visual-architecture.svg).

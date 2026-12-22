@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Enterprise voice decision workbench</title>
+<script>(()=>{const param=new URLSearchParams(window.location.search).get("scoutTheme");const theme=param||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",theme);})();</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.65 "Segoe UI",Aptos,Calibri,-apple-system,BlinkMacSystemFont,sans-serif}
+main{max-width:1120px;padding:32px 24px 64px;margin:auto}header{padding:24px 0 32px;border-bottom:1px solid var(--cp-border)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--cp-accent)}h1{font-size:clamp(30px,5vw,52px);line-height:1.2;max-width:980px;margin:12px 0 24px}
+h1,h2,h3{text-wrap:balance}h2{font-size:28px;line-height:1.3;margin:40px 0 20px}h3{font-size:22px;line-height:1.4;margin:8px 0 16px}p{margin:12px 0}
+a{color:var(--cp-link);text-underline-offset:4px}a:hover{color:var(--cp-accent-hover)}a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--cp-accent);outline-offset:4px}
+.lead{font-size:20px;max-width:880px}.warning{border-left:4px solid var(--cp-accent);background:var(--cp-accent-soft);padding:16px 20px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.topic,.panel{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;min-width:0}
+.topic p{color:var(--cp-text-muted)}.topic .eyebrow{color:var(--cp-accent)}nav{display:flex;flex-wrap:wrap;gap:12px 20px}
+details{margin-top:20px;border-top:1px solid var(--cp-border);padding-top:12px;font-size:14px}summary{cursor:pointer;font-weight:600}.seal{display:block;overflow-wrap:anywhere;font:12px/1.7 Consolas,"Courier New",monospace}
+.inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:flex;flex-direction:column;gap:8px;font-size:15px}
+input[type="number"],select{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--cp-border-strong);border-radius:10px;background:var(--cp-bg-elevated);color:var(--cp-text)}
+.check{display:flex;flex-direction:row;align-items:center;gap:12px}.check input{width:20px;height:20px;accent-color:var(--cp-accent)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:24px}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--cp-border);overflow-wrap:anywhere}caption{text-align:left;font-weight:700}
+.result{font-size:22px;font-weight:700;color:var(--cp-accent);padding:20px 0}.muted{color:var(--cp-text-muted);font-size:14px}.error{color:var(--cp-danger);font-weight:600}
+footer{margin-top:40px;padding-top:24px;border-top:1px solid var(--cp-border);font-size:14px;color:var(--cp-text-muted)}
+@media(max-width:720px){main{padding:20px 16px 40px}.grid,.inputs{grid-template-columns:1fr}.topic,.panel{padding:20px}h2{font-size:24px}table{font-size:14px}}
+</style></head><body><main>
+<header><nav aria-label="Language"><a href="enterprise-voice-decision-hub.zh-CN.html" lang="zh-CN">简体中文</a><a href="enterprise-voice-decision-hub.html" lang="en">English</a></nav>
+<p class="eyebrow">ENTERPRISE VOICE · APPLICATION ARCHITECTURE · 2026-12-22 NIGHT</p>
+<h1>Five voice decisions start with the business boundary, not a model leaderboard.</h1>
+<p class="lead">Contact-center augmentation, meeting interpretation, showroom avatars, long calls and speech hosting. Each topic includes a bilingual six-part FAQ, application diagrams and sealed teaching evidence.</p>
+<p class="warning"><strong>SYNTHETIC · No provider calls or measured speech SLA.</strong><br>Every dollar rate is a planning assumption, not a quote. Missing prices, quality and latency remain null/not measured. No model confidence or sales uplift is invented.</p></header>
+<section aria-labelledby="topics"><h2 id="topics">Choose the decision you need to make</h2><div class="grid"><article class="topic"><p class="eyebrow">01 · 3 routes, not a vendor ranking</p>
+<h3>Augment or replace the contact center?</h3><p>Verify queues, operator acceptance and context receipt before complete cost.</p><nav aria-label="Augment or replace the contact center?">
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/contact-center-brownfield-augmentation-selection-faq.en.md">Read the FAQ ↗</a>
+<a href="brownfield-selection-cards.html">7-card teaching deck</a>
+</nav><details><summary>Evidence boundary and report seal</summary>
+<p>synthetic · independently_reproduced=false · provider_calls=0</p>
+<p>Prices and outcomes are not vendor measurements. The FAQ states sources and unverified gates.</p>
+<code class="seal">SHA256 aa443d0abbbe91f333213418e1987a05a27e0eaf6dace81827ec0d034aae9c6c</code></details></article><article class="topic"><p class="eyebrow">02 · Unresolved extra access: total null</p>
+<h3>Buy a meeting experience or build a service?</h3><p>Separate simultaneous/consecutive modes; do not pool individual allowances.</p><nav aria-label="Buy a meeting experience or build a service?">
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-meeting-interpretation-buy-build-selection-faq.en.md">Read the FAQ ↗</a>
+<a href="meeting-procurement-selection-cards.html">7-card teaching deck</a>
+</nav><details><summary>Evidence boundary and report seal</summary>
+<p>synthetic · independently_reproduced=false · provider_calls=0</p>
+<p>Prices and outcomes are not vendor measurements. The FAQ states sources and unverified gates.</p>
+<code class="seal">SHA256 43649e44814e15ea145f9f0dd0562cf5b534ed8230bf2a214b874d551eddbb75</code></details></article><article class="topic"><p class="eyebrow">03 · 60 conversations need not mean 60 avatars</p>
+<h3>Degrade video without losing business progress</h3><p>Keep quotes and baskets independent; hiding video is not closing billing.</p><nav aria-label="Degrade video without losing business progress">
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-voice-avatar-degradation-selection-faq.en.md">Read the FAQ ↗</a>
+<a href="showroom-degradation-selection-cards.html">7-card teaching deck</a>
+</nav><details><summary>Evidence boundary and report seal</summary>
+<p>synthetic · independently_reproduced=false · provider_calls=0</p>
+<p>Prices and outcomes are not vendor measurements. The FAQ states sources and unverified gates.</p>
+<code class="seal">SHA256 8fe57d4ef76d16c01d67f684ee552f9dd349aa7b6f1952e920a42ebb4077e5a4</code></details></article><article class="topic"><p class="eyebrow">04 · Native speech does not imply quadratic costs</p>
+<h3>Separate long-call billing contracts</h3><p>Meter history, caching, audio duration and delegated work separately.</p><nav aria-label="Separate long-call billing contracts">
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/native-voice-long-session-economics-selection-faq.en.md">Read the FAQ ↗</a>
+<a href="long-session-selection-cards.html">7-card teaching deck</a>
+</nav><details><summary>Evidence boundary and report seal</summary>
+<p>synthetic · independently_reproduced=false · provider_calls=0</p>
+<p>Prices and outcomes are not vendor measurements. The FAQ states sources and unverified gates.</p>
+<code class="seal">SHA256 4705673e8f13d97402fda5df035bc7488ca8459e312c7c7c6c80b80faba1c1e9</code></details></article><article class="topic"><p class="eyebrow">05 · Admissible worker concurrency is unmeasured</p>
+<h3>Downloadable weights are not a free service</h3><p>Verify exact artifact rights, voice rights and joint workloads before GPU economics.</p><nav aria-label="Downloadable weights are not a free service">
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-speech-api-self-hosted-break-even-selection-faq.en.md">Read the FAQ ↗</a>
+<a href="speech-hosting-selection-cards.html">7-card teaching deck</a>
+</nav><details><summary>Evidence boundary and report seal</summary>
+<p>synthetic · independently_reproduced=false · provider_calls=0</p>
+<p>Prices and outcomes are not vendor measurements. The FAQ states sources and unverified gates.</p>
+<code class="seal">SHA256 ddcccc9b515dc32e77fde1dc81a46b6310d1186919173ef54369defb81343c82</code></details></article></div></section>
+<section aria-labelledby="budget"><h2 id="budget">Change the contact-center workload, not the evidence label</h2>
+<div class="panel"><p>Uses the same tested accounting function as the archived contact-center report. Consultation meters two AI sessions and two phone legs; operator time includes consultation.</p>
+<div class="inputs"><label>Cases<input id="cases" type="number" value="2500" min="1" step="1"></label>
+<label>Handoff share (%)<input id="handoff" type="number" value="35" min="0" max="100" step="1"></label>
+<label>Self-operated AI session USD/min<input id="self-rate" type="number" value="0.10" min="0" step="0.01"></label>
+<label>Managed AI session USD/min<input id="managed-rate" type="number" value="0.16" min="0" step="0.01"></label></div>
+<p id="budget-error" class="error" role="alert"></p>
+<table><caption>Synthetic budget · same declared workload</caption><thead><tr><th>Path</th><th>Cohort total, USD</th></tr></thead><tbody id="budget-results"></tbody></table>
+<p id="budget-units" class="muted" aria-live="polite"></p><p class="muted">Other rates and allocations remain the explicit archived assumptions. These are architecture scenarios, not provider quotes or equivalent-quality claims.</p></div></section>
+<section aria-labelledby="presentation"><h2 id="presentation">Try an avatar outage without changing the order</h2>
+<div class="panel"><p>This offline fixture selects a presentation route only. It never creates a session, calls a vendor or changes business state.</p>
+<div class="inputs"><label class="check"><input id="wants-avatar" type="checkbox" checked>Customer requests avatar</label>
+<label class="check"><input id="video-ready" type="checkbox" checked>Simulated video ready</label>
+<label class="check"><input id="audio-ready" type="checkbox" checked>Simulated audio ready</label>
+<label class="check"><input id="text-ready" type="checkbox" checked>Simulated text ready</label>
+<label>Avatar admission<select id="admission"><option value="granted">Granted</option><option value="denied">Denied</option><option value="unknown">Unknown</option></select></label></div>
+<p id="presentation-result" class="result" aria-live="polite"></p><p class="muted">Stop stale playback and reconcile remote closure separately. Presentation fallback is not permission to retry a purchase.</p></div></section>
+<footer><p>Official sources were checked on 2026-12-22/23. Verification dates are not product launch dates. Exact source revisions and limitations are in each FAQ/report. AI-assisted research requires human approval.</p>
+<p>Local static page, no analytics or network API requests. Seven-card decks use their stricter script-free CSP. Code is under the repository LICENSE; upstream services and model assets retain their own terms.</p>
+<a href="https://github.com/turbo998/voice-agent-lab">Source repository ↗</a></footer>
+</main><script type="module">
+function nonnegative(value, name) {
+  if (!Number.isFinite(value) || value < 0) throw new RangeError(`${name} must be finite and nonnegative`);
+  return value;
+}
+
+function augmentationBudget(input) {
+  const { cases, initialAiMinutesPerCase, handoffShare, consultationMinutes, humanMinutesPerHandoff,
+    aiStreamsDuringConsultation, phoneLegsDuringConsultation, phoneLegsAfterHandoff,
+    phoneLegRate, humanMinuteRate, arrivalsPerHour, planningUtilization, paths } = input;
+  for (const [name, value] of Object.entries({ cases, initialAiMinutesPerCase, handoffShare,
+    consultationMinutes, humanMinutesPerHandoff, aiStreamsDuringConsultation,
+    phoneLegsDuringConsultation, phoneLegsAfterHandoff, phoneLegRate, humanMinuteRate, arrivalsPerHour })) {
+    nonnegative(value, name);
+  }
+  if (!Number.isInteger(cases) || cases === 0) throw new RangeError("cases must be a positive integer");
+  if (handoffShare > 1) throw new RangeError("handoffShare must be at most one");
+  if (!Number.isFinite(planningUtilization) || planningUtilization <= 0 || planningUtilization > 1) {
+    throw new RangeError("planningUtilization must be in (0, 1]");
+  }
+  if (!Array.isArray(paths) || paths.length === 0) throw new RangeError("at least one cost path is required");
+  const ids = new Set();
+  for (const path of paths) {
+    if (typeof path.id !== "string" || !path.id || ids.has(path.id)) throw new TypeError("cost path IDs must be unique");
+    ids.add(path.id);
+    for (const key of ["aiSessionMinuteRate", "operations", "migrationAllocation", "licenseOverlap"]) {
+      nonnegative(path[key], `${path.id}.${key}`);
+    }
+  }
+  const initialAiMinutes = cases * initialAiMinutesPerCase;
+  const handoffs = cases * handoffShare;
+  const consultationWallMinutes = handoffs * consultationMinutes;
+  const aiSessionMinutes = initialAiMinutes + consultationWallMinutes * aiStreamsDuringConsultation;
+  const humanTalkMinutes = handoffs * humanMinutesPerHandoff;
+  const humanMinutes = humanTalkMinutes + consultationWallMinutes;
+  const phoneLegMinutes = initialAiMinutes
+    + consultationWallMinutes * phoneLegsDuringConsultation + humanTalkMinutes * phoneLegsAfterHandoff;
+  const phoneCost = phoneLegMinutes * phoneLegRate;
+  const humanCost = humanMinutes * humanMinuteRate;
+  const meanAiSessions = arrivalsPerHour / 60 * aiSessionMinutes / cases;
+  const meanBusyHumans = arrivalsPerHour / 60 * humanMinutes / cases;
+  return {
+    provenance: "synthetic", providerCalls: 0, firstMeaningfulAudioMs: null,
+    initialAiMinutes, handoffs, consultationWallMinutes, aiSessionMinutes, humanTalkMinutes, humanMinutes,
+    phoneLegMinutes, phoneCost, humanCost, meanAiSessions, meanBusyHumans,
+    planningAiSlots: Math.ceil(meanAiSessions / planningUtilization),
+    planningHumanSlots: Math.ceil(meanBusyHumans / planningUtilization),
+    paths: paths.map(path => {
+      const aiCost = aiSessionMinutes * path.aiSessionMinuteRate;
+      const total = aiCost + phoneCost + humanCost + path.operations
+        + path.migrationAllocation + path.licenseOverlap;
+      return { id: path.id, aiCost, operations: path.operations, migrationAllocation: path.migrationAllocation,
+        licenseOverlap: path.licenseOverlap, total,
+        perInitialAiMinute: initialAiMinutes === 0 ? null : total / initialAiMinutes };
+    }),
+  };
+}
+
+const brownfieldInput = {
+  cases: 2500, initialAiMinutesPerCase: 4, handoffShare: 0.35,
+  consultationMinutes: 0.75, humanMinutesPerHandoff: 6,
+  aiStreamsDuringConsultation: 2, phoneLegsDuringConsultation: 2, phoneLegsAfterHandoff: 2,
+  phoneLegRate: 0.015, humanMinuteRate: 0.5, arrivalsPerHour: 120, planningUtilization: 0.7,
+  paths: [
+    { id: "self-operated-overlay", aiSessionMinuteRate: 0.10, operations: 1500, migrationAllocation: 0, licenseOverlap: 0 },
+    { id: "managed-overlay", aiSessionMinuteRate: 0.16, operations: 500, migrationAllocation: 0, licenseOverlap: 0 },
+    { id: "replacement-transition", aiSessionMinuteRate: 0.14, operations: 800, migrationAllocation: 1800, licenseOverlap: 400 },
+  ],
+};
+
+function count(value, name) {
+  if (!Number.isInteger(value) || value < 0) throw new RangeError(`${name} must be a nonnegative integer`);
+}
+
+function showroomBudget(input) {
+  const { sessions, minutesPerSession, requestedAvatarSessions, admittedAvatarSessions,
+    setupBillableMinutes, voiceMinuteRate, voiceDeliveryRate, avatarMinuteRate, videoDeliveryRate,
+    operations, avatarIntegration, humanFallbackSessions, humanMinutesPerFallback, humanMinuteRate,
+    peakConversations, peakAvatarRequests, readyAvatarSlots } = input;
+  for (const [name, value] of Object.entries({ sessions, requestedAvatarSessions, admittedAvatarSessions,
+    humanFallbackSessions, peakConversations, peakAvatarRequests, readyAvatarSlots })) count(value, name);
+  for (const [name, value] of Object.entries({ minutesPerSession, setupBillableMinutes, voiceMinuteRate,
+    voiceDeliveryRate, avatarMinuteRate, videoDeliveryRate, operations, avatarIntegration,
+    humanMinutesPerFallback, humanMinuteRate })) {
+    if (!Number.isFinite(value) || value < 0) throw new RangeError(`${name} must be finite and nonnegative`);
+  }
+  if (sessions === 0 || minutesPerSession === 0) throw new RangeError("a nonempty conversation workload is required");
+  if (admittedAvatarSessions > requestedAvatarSessions || requestedAvatarSessions > sessions
+    || humanFallbackSessions > sessions || peakAvatarRequests > peakConversations) {
+    throw new RangeError("admissions and fallbacks must be within their parent workloads");
+  }
+  const conversationMinutes = sessions * minutesPerSession;
+  const selectedAvatarMinutes = admittedAvatarSessions * (minutesPerSession + setupBillableMinutes);
+  const alwaysAvatarMinutes = sessions * (minutesPerSession + setupBillableMinutes);
+  const voiceCost = conversationMinutes * voiceMinuteRate;
+  const voiceDeliveryCost = conversationMinutes * voiceDeliveryRate;
+  const humanCost = humanFallbackSessions * humanMinutesPerFallback * humanMinuteRate;
+  const voiceOnlyTotal = voiceCost + voiceDeliveryCost + humanCost + operations;
+  const avatarIncrement = minutes => minutes * (avatarMinuteRate + videoDeliveryRate) + avatarIntegration;
+  return {
+    provenance: "synthetic", providerCalls: 0, measuredAudioLatencyMs: null, measuredVideoLatencyMs: null,
+    conversationMinutes, selectedAvatarMinutes, alwaysAvatarMinutes, voiceCost, voiceDeliveryCost, humanCost,
+    nonAvatarSessions: sessions - admittedAvatarSessions,
+    deniedAvatarRequests: requestedAvatarSessions - admittedAvatarSessions,
+    peakAvatarAdmissions: Math.min(peakAvatarRequests, readyAvatarSlots),
+    peakAudioFallbacks: Math.max(0, peakAvatarRequests - readyAvatarSlots),
+    voiceOnlyTotal, selectiveAvatarTotal: voiceOnlyTotal + avatarIncrement(selectedAvatarMinutes),
+    alwaysAvatarTotal: voiceOnlyTotal + avatarIncrement(alwaysAvatarMinutes),
+  };
+}
+
+function selectPresentation({ avatarRequested, avatarAdmission, videoReady, audioReady, textReady }) {
+  for (const [name, value] of Object.entries({ avatarRequested, videoReady, audioReady, textReady })) {
+    if (typeof value !== "boolean") throw new TypeError(`${name} must be boolean`);
+  }
+  if (!["granted", "denied", "unknown"].includes(avatarAdmission)) throw new TypeError("explicit avatar admission is required");
+  if (avatarRequested && avatarAdmission === "granted" && videoReady && audioReady) return "avatar";
+  if (audioReady) return "voice";
+  if (textReady) return "text";
+  return "assistance-required";
+}
+
+const showroomInput = {
+  sessions: 2500, minutesPerSession: 4, requestedAvatarSessions: 1000, admittedAvatarSessions: 800,
+  setupBillableMinutes: 0.25, voiceMinuteRate: 0.08, voiceDeliveryRate: 0.005,
+  avatarMinuteRate: 0.20, videoDeliveryRate: 0.01, operations: 600, avatarIntegration: 200,
+  humanFallbackSessions: 125, humanMinutesPerFallback: 6, humanMinuteRate: 0.5,
+  peakConversations: 60, peakAvatarRequests: 30, readyAvatarSlots: 12,
+};
+
+const zh=false;
+const t=(en,cn)=>zh?cn:en;
+const money=new Intl.NumberFormat(zh?"zh-CN":"en-US",{style:"currency",currency:"USD"});
+const byId=id=>document.getElementById(id);
+function updateBudget(){
+  const results=byId("budget-results"), error=byId("budget-error");
+  try {
+    const input={...brownfieldInput,cases:byId("cases").valueAsNumber,handoffShare:byId("handoff").valueAsNumber/100,
+      paths:brownfieldInput.paths.map(path=>({...path,aiSessionMinuteRate:path.id==="self-operated-overlay"?byId("self-rate").valueAsNumber:
+        path.id==="managed-overlay"?byId("managed-rate").valueAsNumber:path.aiSessionMinuteRate}))};
+    const r=augmentationBudget(input); results.replaceChildren();
+    const names=zh?["自营增补","托管增补","替换过渡"]:["Self-operated overlay","Managed overlay","Replacement transition"];
+    r.paths.forEach((path,index)=>{const row=document.createElement("tr");for(const value of [names[index],money.format(path.total)]){
+      const cell=document.createElement("td");cell.textContent=value;row.append(cell);}results.append(row);});
+    byId("budget-units").textContent=t("Billed AI session-minutes: ","计费AI会话分钟：")+r.aiSessionMinutes+
+      t(" · human work minutes: "," · 人工工作分钟：")+r.humanMinutes+t(" · phone-leg minutes: "," · 电话腿分钟：")+r.phoneLegMinutes;
+    error.textContent="";
+  } catch(e) {
+    if(!(e instanceof RangeError||e instanceof TypeError))throw e;
+    results.replaceChildren();byId("budget-units").textContent=t("Budget unavailable; correct the inputs.","预算不可用，请修正输入。");
+    error.textContent=t("Enter finite nonnegative rates, a positive whole case count and a handoff share from 0 to 100%.","请输入有限非负费率、正整数案件数和0–100%的转人工比例。");
+  }
+}
+function updatePresentation(){
+  const mode=selectPresentation({avatarRequested:byId("wants-avatar").checked,avatarAdmission:byId("admission").value,
+    videoReady:byId("video-ready").checked,audioReady:byId("audio-ready").checked,textReady:byId("text-ready").checked});
+  const names=zh?{avatar:"数字人",voice:"语音",text:"文字","assistance-required":"需要其他协助"}:
+    {avatar:"Avatar",voice:"Voice",text:"Text","assistance-required":"Assistance required"};
+  byId("presentation-result").textContent=t("Presentation: ","展示路线：")+names[mode];
+}
+for(const id of ["cases","handoff","self-rate","managed-rate"])byId(id).addEventListener("input",updateBudget);
+for(const id of ["wants-avatar","video-ready","audio-ready","text-ready","admission"])byId(id).addEventListener("change",updatePresentation);
+updateBudget();updatePresentation();
+</script></body></html>

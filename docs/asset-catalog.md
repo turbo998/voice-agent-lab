@@ -8,6 +8,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[五题应用选型工作台、合成预算与展示降级](../site/enterprise-voice-decision-hub.zh-CN.html) · [English](../site/enterprise-voice-decision-hub.html)。缺测不填零，不把预算当厂商实测。
+
 [企业预约占位与确认](./voice-appointment-slot-lease-selection-faq.md) · [English](./voice-appointment-slot-lease-selection-faq.en.md) · [交互工作台](../site/workflows/appointment.html) · [官方图标架构](../site/workflows/appointment-architecture.svg)。
 
 [视觉语音证据范围](./visual-voice-support-evidence-selection-faq.md) · [English](./visual-voice-support-evidence-selection-faq.en.md) · [工作台](../site/workflows/visual.html) · [官方图标架构](../site/workflows/visual-architecture.svg)。

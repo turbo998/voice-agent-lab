@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[企业语音应用选型工作台：5题导读、预算计算与数字人降级](./site/enterprise-voice-decision-hub.zh-CN.html) · [English](./site/enterprise-voice-decision-hub.html)。金额为合成预算，非供应商报价；模型质量与真实语音时延未测。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。
@@ -87,6 +89,8 @@
 ---
 
 ## 🎯 企业级实时语音架构一页纸选型矩阵
+
+> 以下历史矩阵保留用于学习导航；未经当前封存证据支持的延迟、价格或零误差陈述，不作为采购、生产SLA或合规保证。当前选型先看上方新增双语FAQ与工作台的精确来源和未验证边界。
 
 在客户架构评审中，首要决策是选择 **级联管道（Cascaded）**、**原生端到端语音大模型（Native S2S）** 还是 **混合合规双轨架构（Hybrid Dual-Track）**：
 

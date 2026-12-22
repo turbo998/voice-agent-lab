@@ -2,6 +2,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Enterprise voice decision workbench: five guides, budgeting and avatar fallback](./site/enterprise-voice-decision-hub.html) · [中文](./site/enterprise-voice-decision-hub.zh-CN.html). Prices are synthetic budgets, not quotes; model quality and actual speech latency are unmeasured.
+
 [Enterprise Workflow Lab / new-topic index](./site/workflows/index.html): bilingual FAQs, official-icon architectures and offline interactive state models.
 
 [Appointment conflict/lease/confirmation workbench](./site/workflows/appointment.html) · [English design FAQ](./docs/voice-appointment-slot-lease-selection-faq.en.md) · [中文](./docs/voice-appointment-slot-lease-selection-faq.md): new enterprise workflow design, not a model benchmark.
@@ -87,6 +89,8 @@ These new evidence topics are maintained separately from the preserved 820-guide
 ---
 
 ## 🎯 Executive One-Page Voice Architecture Selection Matrix
+
+> The historical matrix below is preserved as learning navigation. Latency, price or zero-error statements without current archived evidence are not procurement, production SLA or compliance guarantees. Start with the new bilingual FAQs/workbench above for exact sources and unverified boundaries.
 
 Every enterprise voice engagement starts by choosing between an **Enterprise Cascaded Pipeline**, **Native Speech-to-Speech (S2S)**, or a **Hybrid Compliance Dual-Track Architecture**:
 
