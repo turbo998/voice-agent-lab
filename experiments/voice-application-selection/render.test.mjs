@@ -47,18 +47,17 @@ test("an explicitly unmeasured latency card renders pending evidence without bar
     assert.ok(html.includes("customer path</td><td>not measured"));
     assert.ok(!html.includes('<div class="barrow">'));
   });
-
-  test("long synthetic waits use readable seconds without changing their bar coordinates", async () => {
-    await withTemporaryFiles(async dir => {
-      const report = JSON.parse(await readFile(resolve("experiments", "voice-application-selection", "device.report.json")));
-      report.cards[5].rows = [{ label: "queue model only", primaryMs: 2701230, baselineMs: 357 }];
-      const input = resolve(dir, "long-wait.json"), output = resolve(dir, "long-wait.html");
-      await writeFile(input, JSON.stringify(report));
-      await run(process.execPath, [renderer, input, output]);
-      const html = await readFile(output, "utf8");
-      assert.ok(html.includes("<b>2,701.23 s</b>"));
-      assert.ok(html.includes("<b>357 ms</b>"));
-      assert.ok(html.includes('style="width:100%"'));
-    });
+});
+test("long synthetic waits use readable seconds without changing their bar coordinates", async () => {
+  await withTemporaryFiles(async dir => {
+    const report = JSON.parse(await readFile(resolve("experiments", "voice-application-selection", "device.report.json")));
+    report.cards[5].rows = [{ label: "queue model only", primaryMs: 2701230, baselineMs: 357 }];
+    const input = resolve(dir, "long-wait.json"), output = resolve(dir, "long-wait.html");
+    await writeFile(input, JSON.stringify(report));
+    await run(process.execPath, [renderer, input, output]);
+    const html = await readFile(output, "utf8");
+    assert.ok(html.includes("<b>2,701.23 s</b>"));
+    assert.ok(html.includes("<b>357 ms</b>"));
+    assert.ok(html.includes('style="width:100%"'));
   });
 });
