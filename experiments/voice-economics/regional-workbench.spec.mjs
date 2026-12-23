@@ -1,14 +1,10 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import test from "node:test";
-import { chromium } from "@playwright/test";
+import { test } from "@playwright/test";
 
-test("offline regional workbench distinguishes new routes, recovery, policy and unknown writes", async () => {
-  const browser = await chromium.launch({ headless: true });
-  let page;
-  try {
-    page = await browser.newPage({ viewport: { width: 1200, height: 1000 } });
+test("offline regional workbench distinguishes new routes, recovery, policy and unknown writes", async ({ page }) => {
+    await page.setViewportSize({ width: 1200, height: 1000 });
     const requests = [];
     page.on("request", r => requests.push(r.url()));
     await page.setContent(await readFile(resolve("site", "economics", "regional-workbench.html"), "utf8"));
@@ -36,8 +32,4 @@ test("offline regional workbench distinguishes new routes, recovery, policy and 
     }
     assert.deepEqual(requests, []);
     assert.equal(await page.locator("form,iframe").count(), 0);
-  } finally {
-    if (page) await page.close();
-    await browser.close();
-  }
 });
