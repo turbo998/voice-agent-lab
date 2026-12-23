@@ -18,6 +18,8 @@
 
 [Regional voice routing and active-session recovery](./docs/voice-regional-routing-active-session-recovery-selection-faq.en.md) · [中文](./docs/voice-regional-routing-active-session-recovery-selection-faq.md) · [Offline workbench](./site/economics/regional-workbench.html) · [English seven cards](./site/economics/regional-cards.html): routing is not migration; separate permission, complete capacity and original-business reconciliation.
 
+[Custom/Realtime mode migration and transfer graphs](./docs/voice-realtime-mode-settings-transfer-selection-faq.en.md) · [中文](./docs/voice-realtime-mode-settings-transfer-selection-faq.md) · [English seven cards](./site/economics/realtime-mode-cards.html): retained settings can reactivate; review both transfer directions, eligibility, platform time and tokens.
+
 ## Evidence-first enterprise voice topics
 
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.

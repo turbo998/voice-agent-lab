@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Realtime模式是配置和账单契约，不是改个名字</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE PLATFORM MODE</small><h1>被忽略的设置，切回Custom时会重新生效</h1><p>依据当前ElevenAgents模式契约；本地样例，不是厂商迁移实测。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>评审</h3>
+<p>Workspace eligibility</p><p>Managed settings</p><p>Both transfer directions</p><p>Platform + token meters</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;target&quot;: &quot;realtime&quot;,
+  &quot;model&quot;: &quot;mini&quot;,
+  &quot;stored_tts&quot;: &quot;retained&quot;,
+  &quot;graph&quot;: &quot;prospective&quot;
+}</pre></section><section><h3>证据</h3>
+<p>6 synthetic plans</p><p>0 provider publications</p><p>Latency / actual price: null</p><p>USD 1228 budget</p></section></div><aside>SYNTHETIC DEMO · 按文档做子集检查，不是完整厂商校验。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: CUSTOM TO REALTIME</small><h1>只改一个Agent，其他Agent转入仍可能失败</h1><p>检查计划中的完整转接图，不只看正在编辑者。</p></header>
+<div class="evidence"><blockquote>接待Agent切Realtime，上游入口仍为Custom。</blockquote><section class="decision">
+<b>managed settings</b> <span class="pill">choice</span><p>Stored values ignored, not deleted</p>
+<small>current official mode documentation · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>incoming transfer</b> <span class="pill">choice</span><p>Cross-mode edge blocks local plan</p>
+<small>whole planned graph check · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>publication</b> <span class="pill">choice</span><p>Provider validation still required</p>
+<small>workspace/region/governance not tested · Confidence: not measured · Send to a human</small></section><aside>未测confidence、迁移成功或fallback效果。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>六个样例中五个需修正或补准入证据</h1><p>唯一通过本地检查的计划仍未发布或认证。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>LOCAL RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>local clean plan</td><td>Mode contract subset</td><td>checks pass</td><td>Provider validation</td></tr><tr><td>rollout unknown</td><td>Mode contract subset</td><td>blocked ✕</td><td>Correct / verify</td></tr><tr><td>custom LLM binding</td><td>Mode contract subset</td><td>blocked ✕</td><td>Correct / verify</td></tr><tr><td>TTS override</td><td>Mode contract subset</td><td>blocked ✕</td><td>Correct / verify</td></tr><tr><td>Max token limit 512</td><td>Mode contract subset</td><td>blocked ✕</td><td>Correct / verify</td></tr><tr><td>incoming Custom transfer</td><td>Mode contract subset</td><td>blocked ✕</td><td>Correct / verify</td></tr></tbody></table><aside>✕为刻意无效的样例，不是供应商实测失败。</aside><aside>合规、地域可用性和完整厂商schema规则不在此子集中。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>转接图和费用计量定义都要验</h1><p>本地契约不是ElevenLabs API请求格式。</p></header>
+<div class="evidence"><pre>{
+  &quot;model&quot;: &quot;max&quot;,
+  &quot;maxTokens&quot;: 512,
+  &quot;workflowOverrides&quot;: [
+    &quot;tts.model_id&quot;
+  ],
+  &quot;incoming&quot;: &quot;Custom -&gt; Realtime&quot;
+}</pre><p class="arrow">↓ local documentation-driven review</p><pre>check workspace availability is verified
+check managed overrides and Max token floor
+check incoming and outgoing mode compatibility
+retain stored settings for explicit rollback review
+&lt;answer&gt; local_checks_passed is not provider publication</pre><aside>兼容Realtime事件API不证明模型、配置、转接图或计费相同。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>1,023改到1,024，只跨过一个本地条件</h1><p>一个阈值通过不等于整个迁移通过。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Max output limit</td><td>1,023 blocked</td><td>1,024 local pass</td><td>not a score</td></tr><tr><td>Transfer review</td><td>outgoing only</td><td>incoming also checked</td><td>extra invalid edge found</td></tr><tr><td>Mode rollback</td><td>Realtime ignores values</td><td>Custom reactivates values</td><td>review stored config</td></tr></tbody></table><aside>此阈值来自所述Max模式，不是所有模型通用要求。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Realtime这个词，不是实测时延保证</h1><p>按目标语种、工具与实际发布配置量测。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>TASK COMPLETE</th><th>STATUS</th></tr></thead><tbody><tr><td>Custom mode</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Realtime Mini</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Realtime Max</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>不由模式名称推断内部计算图。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1228同时计算平台时长与token用量</h1><p>平台USD900 + 未缓存输入USD160 + 缓存输入USD8 + 输出USD160。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确模式/版本评审</p><p>完整转接图</p><p>受控回退配置</p><p>实际usage与合同</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>忽略等于删除</p><p>草稿保存等于可发布</p><p>Realtime等于原生音频计算图</p><p>缓存输入重复计费</p></section></div><pre>SYNTHETIC DEMO · no API updates, agent publication or model calls
+All rates/counters assumed, not ElevenLabs or Azure prices
+Code: realtime-mode.mjs; tests: realtime-mode.test.mjs
+Provider workspace/region/governance still require verification
+License: repository LICENSE
+Report SHA256: 7f224a4dcd57eff73f857ef7052105f83028eb0b68b6c85cdcf50c6070300956</pre><aside>先核对架构和迁移语义，再谈实测供应商对比。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-realtime-mode-contract</span><span>7 / 7</span></footer></article></main></body></html>

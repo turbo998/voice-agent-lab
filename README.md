@@ -41,6 +41,8 @@
 
 [区域语音容灾与活跃会话恢复](./docs/voice-regional-routing-active-session-recovery-selection-faq.md) · [English](./docs/voice-regional-routing-active-session-recovery-selection-faq.en.md) · [离线工作台](./site/economics/regional-workbench.html) · [中文7-Card](./site/economics/regional-cards.zh-CN.html)：新呼叫路由不等于会话迁移，地域许可、完整容量与原业务核对分开。
 
+[Custom/Realtime模式迁移与转接图](./docs/voice-realtime-mode-settings-transfer-selection-faq.md) · [English](./docs/voice-realtime-mode-settings-transfer-selection-faq.en.md) · [中文7-Card](./site/economics/realtime-mode-cards.zh-CN.html)：旧设置可能恢复生效；检查转入/转出、准入、平台费与token，不把保存草稿当发布成功。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

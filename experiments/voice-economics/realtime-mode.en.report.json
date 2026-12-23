@@ -1,0 +1,484 @@
+{
+  "topic": "voice-realtime-mode-contract",
+  "title": "Realtime mode is a configuration and billing contract, not a name change",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "provider_publications": 0,
+  "first_audio_latency_ms": null,
+  "actual_vendor_cost": null,
+  "fixtures": [
+    {
+      "name": "local clean plan",
+      "plan": {
+        "focusId": "reception",
+        "model": "mini",
+        "workspaceEnabled": true,
+        "llmBinding": "builtin",
+        "maxTokens": null,
+        "workflowOverrides": [],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "specialist",
+            "mode": "realtime"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "reception",
+            "to": "specialist"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": true,
+        "publishingPerformed": false,
+        "blockers": [],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    },
+    {
+      "name": "rollout unknown",
+      "plan": {
+        "focusId": "reception",
+        "model": "mini",
+        "workspaceEnabled": null,
+        "llmBinding": "builtin",
+        "maxTokens": null,
+        "workflowOverrides": [],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "specialist",
+            "mode": "realtime"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "reception",
+            "to": "specialist"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": false,
+        "publishingPerformed": false,
+        "blockers": [
+          "workspace_eligibility_unverified"
+        ],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    },
+    {
+      "name": "custom LLM binding",
+      "plan": {
+        "focusId": "reception",
+        "model": "mini",
+        "workspaceEnabled": true,
+        "llmBinding": "custom",
+        "maxTokens": null,
+        "workflowOverrides": [],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "specialist",
+            "mode": "realtime"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "reception",
+            "to": "specialist"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": false,
+        "publishingPerformed": false,
+        "blockers": [
+          "custom_or_bedrock_binding_requires_change"
+        ],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    },
+    {
+      "name": "TTS override",
+      "plan": {
+        "focusId": "reception",
+        "model": "mini",
+        "workspaceEnabled": true,
+        "llmBinding": "builtin",
+        "maxTokens": null,
+        "workflowOverrides": [
+          "tts.model_id"
+        ],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "specialist",
+            "mode": "realtime"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "reception",
+            "to": "specialist"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": false,
+        "publishingPerformed": false,
+        "blockers": [
+          "managed_override:tts.model_id"
+        ],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    },
+    {
+      "name": "Max token limit 512",
+      "plan": {
+        "focusId": "reception",
+        "model": "max",
+        "workspaceEnabled": true,
+        "llmBinding": "builtin",
+        "maxTokens": 512,
+        "workflowOverrides": [],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "specialist",
+            "mode": "realtime"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "reception",
+            "to": "specialist"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": false,
+        "publishingPerformed": false,
+        "blockers": [
+          "max_requires_1024_or_unlimited"
+        ],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    },
+    {
+      "name": "incoming Custom transfer",
+      "plan": {
+        "focusId": "reception",
+        "model": "mini",
+        "workspaceEnabled": true,
+        "llmBinding": "builtin",
+        "maxTokens": null,
+        "workflowOverrides": [],
+        "agents": [
+          {
+            "id": "reception",
+            "mode": "realtime"
+          },
+          {
+            "id": "entry",
+            "mode": "custom"
+          }
+        ],
+        "transfers": [
+          {
+            "from": "entry",
+            "to": "reception"
+          }
+        ]
+      },
+      "result": {
+        "localChecksPassed": false,
+        "publishingPerformed": false,
+        "blockers": [
+          "cross_mode_transfer:entry->reception"
+        ],
+        "providerValidationRequired": true,
+        "governanceAndRegionVerified": false,
+        "storedManagedSettings": "ignored_not_deleted",
+        "returnToCustom": "stored_settings_reactivate"
+      }
+    }
+  ],
+  "budgetInput": {
+    "minutes": 10000,
+    "platformRate": 0.09,
+    "inputTokens": 20000000,
+    "cachedInputTokens": 4000000,
+    "outputTokens": 4000000,
+    "inputPerMillion": 10,
+    "cachedPerMillion": 2,
+    "outputPerMillion": 40
+  },
+  "budget": {
+    "costs": {
+      "platform": 900,
+      "uncachedInput": 160,
+      "cachedInput": 8,
+      "output": 160
+    },
+    "total": 1228,
+    "per10000Minutes": 1228
+  },
+  "sources": [
+    "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models",
+    "https://elevenlabs.io/docs/eleven-agents/overview",
+    "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/migrate-from-voice-live"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE PLATFORM MODE",
+      "headline": "Ignored settings can return when switching back to Custom",
+      "subtitle": "Current ElevenAgents mode contract; local fixtures, not a vendor migration test.",
+      "columns": [
+        {
+          "title": "Review",
+          "lines": [
+            "Workspace eligibility",
+            "Managed settings",
+            "Both transfer directions",
+            "Platform + token meters"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"target\": \"realtime\",\n  \"model\": \"mini\",\n  \"stored_tts\": \"retained\",\n  \"graph\": \"prospective\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "6 synthetic plans",
+            "0 provider publications",
+            "Latency / actual price: null",
+            "USD 1228 budget"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Documentation-driven subset checks, not complete vendor validation."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: CUSTOM TO REALTIME",
+      "headline": "Changing one agent can break an incoming transfer from another",
+      "subtitle": "Inspect the prospective transfer graph, not just the edited agent.",
+      "quote": "Reception switches to Realtime, but the upstream entry agent remains Custom.",
+      "decisions": [
+        {
+          "field": "managed settings",
+          "answer": "Stored values ignored, not deleted",
+          "evidence": "current official mode documentation",
+          "action": "Confirm"
+        },
+        {
+          "field": "incoming transfer",
+          "answer": "Cross-mode edge blocks local plan",
+          "evidence": "whole planned graph check",
+          "action": "Confirm"
+        },
+        {
+          "field": "publication",
+          "answer": "Provider validation still required",
+          "evidence": "workspace/region/governance not tested",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No model confidence, migration success or fallback behavior was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Five of six fixtures require correction or eligibility evidence",
+      "subtitle": "The one clean plan is still not published or certified.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "LOCAL RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "local clean plan",
+          "Mode contract subset",
+          "checks pass",
+          "Provider validation"
+        ],
+        [
+          "rollout unknown",
+          "Mode contract subset",
+          "blocked ✕",
+          "Correct / verify"
+        ],
+        [
+          "custom LLM binding",
+          "Mode contract subset",
+          "blocked ✕",
+          "Correct / verify"
+        ],
+        [
+          "TTS override",
+          "Mode contract subset",
+          "blocked ✕",
+          "Correct / verify"
+        ],
+        [
+          "Max token limit 512",
+          "Mode contract subset",
+          "blocked ✕",
+          "Correct / verify"
+        ],
+        [
+          "incoming Custom transfer",
+          "Mode contract subset",
+          "blocked ✕",
+          "Correct / verify"
+        ]
+      ],
+      "notes": [
+        "✕ Indicates intentionally invalid fixtures, not observed provider failures.",
+        "Compliance, regional availability and all provider schema rules remain outside this subset."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Validate both graph edges and cost-meter definitions",
+      "subtitle": "This local contract is not an ElevenLabs API payload.",
+      "input": "{\n  \"model\": \"max\",\n  \"maxTokens\": 512,\n  \"workflowOverrides\": [\n    \"tts.model_id\"\n  ],\n  \"incoming\": \"Custom -> Realtime\"\n}",
+      "transition": "local documentation-driven review",
+      "verifier": "check workspace availability is verified\ncheck managed overrides and Max token floor\ncheck incoming and outgoing mode compatibility\nretain stored settings for explicit rollback review\n<answer> local_checks_passed is not provider publication",
+      "notes": [
+        "A compatible realtime event API does not prove identical models, configuration, graph or billing."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "A 1,023-to-1,024 limit change crosses only one local requirement",
+      "subtitle": "Passing a single threshold does not prove the full migration.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Max output limit",
+          "1,023 blocked",
+          "1,024 local pass",
+          "not a score"
+        ],
+        [
+          "Transfer review",
+          "outgoing only",
+          "incoming also checked",
+          "extra invalid edge found"
+        ],
+        [
+          "Mode rollback",
+          "Realtime ignores values",
+          "Custom reactivates values",
+          "review stored config"
+        ]
+      ],
+      "notes": [
+        "The threshold is sourced for the documented Max mode, not a universal model requirement."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "The word Realtime is not a measured latency guarantee",
+      "subtitle": "Measure target language, tools and actual published configurations.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "TASK COMPLETE",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Custom mode",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Realtime Mini",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Realtime Max",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "No inference about the internal computational graph is made from the mode name."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1228 combines platform time and assumed token usage",
+      "subtitle": "USD900 platform + USD160 uncached + USD8 cached + USD160 output.",
+      "good": [
+        "Explicit mode/version review",
+        "Whole transfer graph",
+        "Controlled rollback configuration",
+        "Actual usage and contracts"
+      ],
+      "bad": [
+        "Ignored means erased",
+        "Draft save means publishable",
+        "Realtime means native audio graph",
+        "Cached input counted twice"
+      ],
+      "readiness": "SYNTHETIC DEMO · no API updates, agent publication or model calls\nAll rates/counters assumed, not ElevenLabs or Azure prices\nCode: realtime-mode.mjs; tests: realtime-mode.test.mjs\nProvider workspace/region/governance still require verification\nLicense: repository LICENSE",
+      "notes": [
+        "Architecture and migration semantics precede any empirical vendor comparison."
+      ]
+    }
+  ]
+}
