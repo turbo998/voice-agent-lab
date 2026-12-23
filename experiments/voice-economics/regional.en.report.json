@@ -1,0 +1,654 @@
+{
+  "topic": "regional-voice-session-recovery",
+  "title": "Routing new calls is not moving active voice sessions",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "actual_reservations": 0,
+  "first_audio_latency_ms": null,
+  "measured_rto_seconds": null,
+  "measured_rpo_seconds": null,
+  "request": {
+    "kind": "new_call",
+    "allowedRegions": [
+      "region-a",
+      "region-b"
+    ],
+    "expectedProfile": "support-v1",
+    "businessOutcome": "none",
+    "recoveryIdentityReady": false
+  },
+  "regions": [
+    {
+      "id": "region-a",
+      "priority": 1,
+      "healthy": true,
+      "profile": "support-v1",
+      "freeMediaSessions": 100,
+      "freeAgentSessions": 60,
+      "freeModelSessions": 50,
+      "newStartsAvailable": 45
+    },
+    {
+      "id": "region-b",
+      "priority": 2,
+      "healthy": true,
+      "profile": "support-v1",
+      "freeMediaSessions": 80,
+      "freeAgentSessions": 60,
+      "freeModelSessions": 40,
+      "newStartsAvailable": 50
+    }
+  ],
+  "cases": [
+    {
+      "name": "normal new call",
+      "request": {
+        "kind": "new_call",
+        "allowedRegions": [
+          "region-a",
+          "region-b"
+        ],
+        "expectedProfile": "support-v1",
+        "businessOutcome": "none",
+        "recoveryIdentityReady": false
+      },
+      "regions": [
+        {
+          "id": "region-a",
+          "priority": 1,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 100,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 50,
+          "newStartsAvailable": 45
+        },
+        {
+          "id": "region-b",
+          "priority": 2,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 80,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 40,
+          "newStartsAvailable": 50
+        }
+      ],
+      "result": {
+        "reservation": "not_reserved",
+        "seamlessMigration": false,
+        "businessWrites": "separate_authorization_required",
+        "evaluated": [
+          {
+            "id": "region-a",
+            "priority": 1,
+            "planningSlots": 45,
+            "eligible": true,
+            "reasons": []
+          },
+          {
+            "id": "region-b",
+            "priority": 2,
+            "planningSlots": 40,
+            "eligible": true,
+            "reasons": []
+          }
+        ],
+        "action": "plan_new_session",
+        "candidate": "region-a",
+        "planningSlots": 45
+      }
+    },
+    {
+      "name": "primary region down",
+      "request": {
+        "kind": "new_call",
+        "allowedRegions": [
+          "region-a",
+          "region-b"
+        ],
+        "expectedProfile": "support-v1",
+        "businessOutcome": "none",
+        "recoveryIdentityReady": false
+      },
+      "regions": [
+        {
+          "id": "region-a",
+          "priority": 1,
+          "healthy": false,
+          "profile": "support-v1",
+          "freeMediaSessions": 100,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 50,
+          "newStartsAvailable": 45
+        },
+        {
+          "id": "region-b",
+          "priority": 2,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 80,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 40,
+          "newStartsAvailable": 50
+        }
+      ],
+      "result": {
+        "reservation": "not_reserved",
+        "seamlessMigration": false,
+        "businessWrites": "separate_authorization_required",
+        "evaluated": [
+          {
+            "id": "region-a",
+            "priority": 1,
+            "planningSlots": 45,
+            "eligible": false,
+            "reasons": [
+              "regional_path_unhealthy"
+            ]
+          },
+          {
+            "id": "region-b",
+            "priority": 2,
+            "planningSlots": 40,
+            "eligible": true,
+            "reasons": []
+          }
+        ],
+        "action": "plan_new_session",
+        "candidate": "region-b",
+        "planningSlots": 40
+      }
+    },
+    {
+      "name": "primary-only policy",
+      "request": {
+        "kind": "new_call",
+        "allowedRegions": [
+          "region-a"
+        ],
+        "expectedProfile": "support-v1",
+        "businessOutcome": "none",
+        "recoveryIdentityReady": false
+      },
+      "regions": [
+        {
+          "id": "region-a",
+          "priority": 1,
+          "healthy": false,
+          "profile": "support-v1",
+          "freeMediaSessions": 100,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 50,
+          "newStartsAvailable": 45
+        },
+        {
+          "id": "region-b",
+          "priority": 2,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 80,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 40,
+          "newStartsAvailable": 50
+        }
+      ],
+      "result": {
+        "reservation": "not_reserved",
+        "seamlessMigration": false,
+        "businessWrites": "separate_authorization_required",
+        "evaluated": [
+          {
+            "id": "region-a",
+            "priority": 1,
+            "planningSlots": 45,
+            "eligible": false,
+            "reasons": [
+              "regional_path_unhealthy"
+            ]
+          },
+          {
+            "id": "region-b",
+            "priority": 2,
+            "planningSlots": 40,
+            "eligible": false,
+            "reasons": [
+              "processing_region_not_allowed"
+            ]
+          }
+        ],
+        "action": "no_permitted_candidate",
+        "candidate": null,
+        "planningSlots": 0
+      }
+    },
+    {
+      "name": "active session, identity pending",
+      "request": {
+        "kind": "active_recovery",
+        "allowedRegions": [
+          "region-a",
+          "region-b"
+        ],
+        "expectedProfile": "support-v1",
+        "businessOutcome": "unknown",
+        "recoveryIdentityReady": false
+      },
+      "regions": [
+        {
+          "id": "region-a",
+          "priority": 1,
+          "healthy": false,
+          "profile": "support-v1",
+          "freeMediaSessions": 100,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 50,
+          "newStartsAvailable": 45
+        },
+        {
+          "id": "region-b",
+          "priority": 2,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 80,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 40,
+          "newStartsAvailable": 50
+        }
+      ],
+      "result": {
+        "reservation": "not_reserved",
+        "seamlessMigration": false,
+        "businessWrites": "hold_and_reconcile_original_operation",
+        "evaluated": [
+          {
+            "id": "region-a",
+            "priority": 1,
+            "planningSlots": 45,
+            "eligible": false,
+            "reasons": [
+              "regional_path_unhealthy"
+            ]
+          },
+          {
+            "id": "region-b",
+            "priority": 2,
+            "planningSlots": 40,
+            "eligible": true,
+            "reasons": []
+          }
+        ],
+        "action": "trusted_recovery_required",
+        "candidate": null,
+        "planningSlots": 0
+      }
+    },
+    {
+      "name": "active session, recovery prepared",
+      "request": {
+        "kind": "active_recovery",
+        "allowedRegions": [
+          "region-a",
+          "region-b"
+        ],
+        "expectedProfile": "support-v1",
+        "businessOutcome": "unknown",
+        "recoveryIdentityReady": true
+      },
+      "regions": [
+        {
+          "id": "region-a",
+          "priority": 1,
+          "healthy": false,
+          "profile": "support-v1",
+          "freeMediaSessions": 100,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 50,
+          "newStartsAvailable": 45
+        },
+        {
+          "id": "region-b",
+          "priority": 2,
+          "healthy": true,
+          "profile": "support-v1",
+          "freeMediaSessions": 80,
+          "freeAgentSessions": 60,
+          "freeModelSessions": 40,
+          "newStartsAvailable": 50
+        }
+      ],
+      "result": {
+        "reservation": "not_reserved",
+        "seamlessMigration": false,
+        "businessWrites": "hold_and_reconcile_original_operation",
+        "evaluated": [
+          {
+            "id": "region-a",
+            "priority": 1,
+            "planningSlots": 45,
+            "eligible": false,
+            "reasons": [
+              "regional_path_unhealthy"
+            ]
+          },
+          {
+            "id": "region-b",
+            "priority": 2,
+            "planningSlots": 40,
+            "eligible": true,
+            "reasons": []
+          }
+        ],
+        "action": "plan_session_reestablishment",
+        "candidate": "region-b",
+        "planningSlots": 40
+      }
+    }
+  ],
+  "budgetInput": {
+    "minutes": 10000,
+    "rate": 0.08,
+    "primaryFixed": 200,
+    "standbyFixed": 200,
+    "replicatedState": 100,
+    "exercises": 150
+  },
+  "budget": {
+    "productionVoice": 800,
+    "primaryFixed": 200,
+    "standbyFixed": 200,
+    "replicatedState": 100,
+    "exercises": 150,
+    "total": 1450,
+    "per10000Minutes": 1450
+  },
+  "alternatives": [
+    {
+      "name": "single region",
+      "input": {
+        "minutes": 10000,
+        "rate": 0.08,
+        "primaryFixed": 200,
+        "standbyFixed": 0,
+        "replicatedState": 0,
+        "exercises": 100
+      },
+      "budget": {
+        "productionVoice": 800,
+        "primaryFixed": 200,
+        "standbyFixed": 0,
+        "replicatedState": 0,
+        "exercises": 100,
+        "total": 1100,
+        "per10000Minutes": 1100
+      }
+    },
+    {
+      "name": "warm standby",
+      "input": {
+        "minutes": 10000,
+        "rate": 0.08,
+        "primaryFixed": 200,
+        "standbyFixed": 200,
+        "replicatedState": 100,
+        "exercises": 150
+      },
+      "budget": {
+        "productionVoice": 800,
+        "primaryFixed": 200,
+        "standbyFixed": 200,
+        "replicatedState": 100,
+        "exercises": 150,
+        "total": 1450,
+        "per10000Minutes": 1450
+      }
+    },
+    {
+      "name": "active-active",
+      "input": {
+        "minutes": 10000,
+        "rate": 0.08,
+        "primaryFixed": 200,
+        "standbyFixed": 200,
+        "replicatedState": 150,
+        "exercises": 200
+      },
+      "budget": {
+        "productionVoice": 800,
+        "primaryFixed": 200,
+        "standbyFixed": 200,
+        "replicatedState": 150,
+        "exercises": 200,
+        "total": 1550,
+        "per10000Minutes": 1550
+      }
+    }
+  ],
+  "sources": [
+    "https://docs.livekit.io/deploy/admin/regions/region-pinning/",
+    "https://docs.livekit.io/deploy/admin/regions/agent-deployment/",
+    "https://docs.pipecat.ai/pipecat-cloud/guides/regions",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/resiliency-and-recovery-plan",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/realtime-audio-websockets"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · REGIONAL RESILIENCE",
+      "headline": "New-call routing and active-session recovery need separate runbooks",
+      "subtitle": "Same reviewed model profile; this study does not switch model or voice components.",
+      "columns": [
+        {
+          "title": "Gates",
+          "lines": [
+            "Permitted processing region",
+            "Whole-path health and capacity",
+            "Trusted identity/context recovery",
+            "Original business outcome reconciliation"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"primary\": \"down\",\n  \"backup\": \"region-b\",\n  \"model_slots\": 40,\n  \"mode\": \"new_call\"\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "Backup planning budget: 40",
+            "Actual connected calls: 0",
+            "RTO / RPO: null",
+            "USD 1450 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Candidate planning only, no atomic reservation, traffic, outage or provider tests."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PRIMARY OUTAGE",
+      "headline": "An available backup is still ineligible if processing policy forbids it",
+      "subtitle": "Regional permission is a hard constraint, not a latency preference.",
+      "quote": "A contact center loses its primary region while new calls and unfinished business operations coexist.",
+      "decisions": [
+        {
+          "field": "new call",
+          "answer": "region-b candidate; 40 planning slots",
+          "evidence": "synthetic min of media/agent/model/start budgets",
+          "action": "Confirm"
+        },
+        {
+          "field": "primary-only policy",
+          "answer": "no permitted candidate",
+          "evidence": "cannot bypass processing policy",
+          "action": "Send to a human"
+        },
+        {
+          "field": "existing active call",
+          "answer": "explicit reestablishment plan, not migration",
+          "evidence": "identity/context/business gates remain",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No confidence or customer-visible recovery time was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Five fixtures keep admission, recovery and business writes distinct",
+      "subtitle": "Local deterministic planning, not platform failover certification.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "OUTPUT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "normal new call",
+          "new_call",
+          "region-a",
+          "plan_new_session"
+        ],
+        [
+          "primary region down",
+          "new_call",
+          "region-b",
+          "plan_new_session"
+        ],
+        [
+          "primary-only policy",
+          "new_call",
+          "none",
+          "no_permitted_candidate"
+        ],
+        [
+          "active session, identity pending",
+          "active_recovery",
+          "none",
+          "trusted_recovery_required"
+        ],
+        [
+          "active session, recovery prepared",
+          "active_recovery",
+          "region-b",
+          "plan_session_reestablishment"
+        ]
+      ],
+      "notes": [
+        "✕ A forbidden inference is 'gateway failover means no lost active audio or duplicate business action'.",
+        "Every candidate remains not_reserved until a real admission mechanism commits capacity."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Preserve the original operation ledger across a new media session",
+      "subtitle": "A new connection is not permission to replay an unknown write.",
+      "input": "{\n  \"kind\": \"active_recovery\",\n  \"businessOutcome\": \"unknown\",\n  \"recoveryIdentityReady\": true,\n  \"allowedRegions\": [\n    \"region-a\",\n    \"region-b\"\n  ]\n}",
+      "transition": "regional policy and recovery planner",
+      "verifier": "filter permitted region + reviewed profile + health\ncheck media/agent/model/start budgets separately\nreestablish trusted media/model context explicitly\nfence old writer and reconcile original operation\n<answer> no seamless-migration or business-replay claim",
+      "notes": [
+        "The planner does not implement leases, checkpoints, live SDK recovery or external write reconciliation."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Removing backup quota or permission correctly removes the candidate",
+      "subtitle": "Policy/capacity perturbation, not an outage experiment.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Region allowed",
+          "A+B",
+          "A only; A down",
+          "candidate → none"
+        ],
+        [
+          "Backup model slots",
+          "40",
+          "0",
+          "candidate → none"
+        ],
+        [
+          "Input region order",
+          "A,B",
+          "B,A",
+          "0 candidate change"
+        ],
+        [
+          "Business write unknown",
+          "pending reconciliation",
+          "new media session",
+          "still held"
+        ]
+      ],
+      "notes": [
+        "A region label alone does not establish media, inference, storage and business-data residency."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Real recovery and data-loss objectives remain unmeasured",
+      "subtitle": "No fabricated RTO, RPO or interrupted-audio bars.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "NEW-CALL RTO",
+        "ACTIVE RECOVERY",
+        "RPO"
+      ],
+      "rows": [
+        [
+          "Single region",
+          "null",
+          "null",
+          "null"
+        ],
+        [
+          "Warm standby",
+          "null",
+          "null",
+          "null"
+        ],
+        [
+          "Active-active",
+          "null",
+          "null",
+          "null"
+        ]
+      ],
+      "notes": [
+        "Exercise failure detection, routing, quota, identity, context and business receipts under actual conditions."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Standby capacity costs money before it proves recovery",
+      "subtitle": "Synthetic monthly budgets: USD1,100 single, USD1,450 warm, USD1,550 active-active.",
+      "good": [
+        "Permitted-region runbooks",
+        "Prequalified complete paths",
+        "Explicit active-call recovery",
+        "Original business ledger"
+      ],
+      "bad": [
+        "Pinning means automatic failover",
+        "DNS switch means active migration",
+        "Backup models imply quota",
+        "Replay unknown writes"
+      ],
+      "readiness": "SYNTHETIC DEMO · no traffic, regional failure or SLA measurements\nAll regions/quotas/costs are fixtures, not actual tenant capacity\nCode: regional.mjs; tests: regional.test.mjs\nOffline workbench has no cloud calls or real policy authority\nLicense: repository LICENSE",
+      "notes": [
+        "This is regional routing/recovery, not the separate component/model fallback decision."
+      ]
+    }
+  ]
+}

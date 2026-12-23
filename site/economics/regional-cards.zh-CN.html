@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>区域语音容灾：新呼叫可改道，不代表活跃会话已迁移</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · REGIONAL RESILIENCE</small><h1>新呼叫路由与活跃会话恢复，需要两份运行手册</h1><p>保持同一已审配置，本题不切换模型或语音组件。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>门控</h3>
+<p>Permitted processing region</p><p>Whole-path health and capacity</p><p>Trusted identity/context recovery</p><p>Original business outcome reconciliation</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;primary&quot;: &quot;down&quot;,
+  &quot;backup&quot;: &quot;region-b&quot;,
+  &quot;model_slots&quot;: 40,
+  &quot;mode&quot;: &quot;new_call&quot;
+}</pre></section><section><h3>结果</h3>
+<p>Backup planning budget: 40</p><p>Actual connected calls: 0</p><p>RTO / RPO: null</p><p>USD 1450 scenario</p></section></div><aside>SYNTHETIC DEMO · 仅候选规划，无原子预留、真实流量、故障或供应商测试。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRIMARY OUTAGE</small><h1>备区可用，处理地域策略不允许也不能接</h1><p>地域许可是硬约束，不是时延偏好。</p></header>
+<div class="evidence"><blockquote>联络中心主区故障，新来电与未完成业务操作同时存在。</blockquote><section class="decision">
+<b>new call</b> <span class="pill">choice</span><p>region-b candidate; 40 planning slots</p>
+<small>synthetic min of media/agent/model/start budgets · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>primary-only policy</b> <span class="pill">choice</span><p>no permitted candidate</p>
+<small>cannot bypass processing policy · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>existing active call</b> <span class="pill">choice</span><p>explicit reestablishment plan, not migration</p>
+<small>identity/context/business gates remain · Confidence: not measured · Confirm</small></section><aside>未测confidence或客户可见恢复时间。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>五个样例分开候选准入、会话恢复与业务写入</h1><p>本地确定性规划，不是平台容灾认证。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>OUTPUT</th><th>ACTION</th></tr></thead><tbody><tr><td>normal new call</td><td>new_call</td><td>region-a</td><td>plan_new_session</td></tr><tr><td>primary region down</td><td>new_call</td><td>region-b</td><td>plan_new_session</td></tr><tr><td>primary-only policy</td><td>new_call</td><td>none</td><td>no_permitted_candidate</td></tr><tr><td>active session, identity pending</td><td>active_recovery</td><td>none</td><td>trusted_recovery_required</td></tr><tr><td>active session, recovery prepared</td><td>active_recovery</td><td>region-b</td><td>plan_session_reestablishment</td></tr></tbody></table><aside>✕禁止推论：网关改道就代表活跃音频无损且业务不重复。</aside><aside>实际准入机制提交容量前，候选始终not_reserved。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>媒体可重建，原业务操作台账不能重开</h1><p>新连接不是重放未知写入的许可。</p></header>
+<div class="evidence"><pre>{
+  &quot;kind&quot;: &quot;active_recovery&quot;,
+  &quot;businessOutcome&quot;: &quot;unknown&quot;,
+  &quot;recoveryIdentityReady&quot;: true,
+  &quot;allowedRegions&quot;: [
+    &quot;region-a&quot;,
+    &quot;region-b&quot;
+  ]
+}</pre><p class="arrow">↓ regional policy and recovery planner</p><pre>filter permitted region + reviewed profile + health
+check media/agent/model/start budgets separately
+reestablish trusted media/model context explicitly
+fence old writer and reconcile original operation
+&lt;answer&gt; no seamless-migration or business-replay claim</pre><aside>规划器不实现租约、checkpoint、SDK恢复或外部写对账。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>撤去备区额度或许可，候选随之消失</h1><p>策略/容量扰动，不是真实故障实验。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Region allowed</td><td>A+B</td><td>A only; A down</td><td>candidate → none</td></tr><tr><td>Backup model slots</td><td>40</td><td>0</td><td>candidate → none</td></tr><tr><td>Input region order</td><td>A,B</td><td>B,A</td><td>0 candidate change</td></tr><tr><td>Business write unknown</td><td>pending reconciliation</td><td>new media session</td><td>still held</td></tr></tbody></table><aside>单一region标签不证明媒体、推理、存储和业务数据全部驻留。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>真实恢复与数据丢失目标尚未量测</h1><p>不编造RTO、RPO或中断音频条形图。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>NEW-CALL RTO</th><th>ACTIVE RECOVERY</th><th>RPO</th></tr></thead><tbody><tr><td>Single region</td><td>null</td><td>null</td><td>null</td></tr><tr><td>Warm standby</td><td>null</td><td>null</td><td>null</td></tr><tr><td>Active-active</td><td>null</td><td>null</td><td>null</td></tr></tbody></table><aside>按真实条件演练检测、路由、额度、身份、上下文与业务收据。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>备用容量先产生成本，演练后才有恢复证据</h1><p>合成月预算：单区USD1,100、温备USD1,450、双活USD1,550。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>获准地域运行手册</p><p>预验完整备区路径</p><p>显式活跃会话恢复</p><p>原业务台账</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>pinning等于自动容灾</p><p>DNS切换等于活跃迁移</p><p>备模型等于有额度</p><p>重放未知写入</p></section></div><pre>SYNTHETIC DEMO · no traffic, regional failure or SLA measurements
+All regions/quotas/costs are fixtures, not actual tenant capacity
+Code: regional.mjs; tests: regional.test.mjs
+Offline workbench has no cloud calls or real policy authority
+License: repository LICENSE
+Report SHA256: 12a113808b8330bc76e4fa27e6e81e12248d6e33d58ab213039bdcf7ad88a6ec</pre><aside>本题为地域路由/恢复，不替代组件或模型fallback选型。</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>7 / 7</span></footer></article></main></body></html>

@@ -16,6 +16,8 @@
 
 [Smart-device voice support evidence](./docs/smart-device-voice-reported-state-evidence-selection-faq.en.md) · [中文](./docs/smart-device-voice-reported-state-evidence-selection-faq.md) · [English seven cards](./site/economics/device-evidence-cards.html): separate desired, reported and observation time; a new receipt cannot refresh an old device observation.
 
+[Regional voice routing and active-session recovery](./docs/voice-regional-routing-active-session-recovery-selection-faq.en.md) · [中文](./docs/voice-regional-routing-active-session-recovery-selection-faq.md) · [Offline workbench](./site/economics/regional-workbench.html) · [English seven cards](./site/economics/regional-cards.html): routing is not migration; separate permission, complete capacity and original-business reconciliation.
+
 ## Evidence-first enterprise voice topics
 
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.

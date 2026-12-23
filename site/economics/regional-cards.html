@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Routing new calls is not moving active voice sessions</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · REGIONAL RESILIENCE</small><h1>New-call routing and active-session recovery need separate runbooks</h1><p>Same reviewed model profile; this study does not switch model or voice components.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Gates</h3>
+<p>Permitted processing region</p><p>Whole-path health and capacity</p><p>Trusted identity/context recovery</p><p>Original business outcome reconciliation</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;primary&quot;: &quot;down&quot;,
+  &quot;backup&quot;: &quot;region-b&quot;,
+  &quot;model_slots&quot;: 40,
+  &quot;mode&quot;: &quot;new_call&quot;
+}</pre></section><section><h3>Output</h3>
+<p>Backup planning budget: 40</p><p>Actual connected calls: 0</p><p>RTO / RPO: null</p><p>USD 1450 scenario</p></section></div><aside>SYNTHETIC DEMO · Candidate planning only, no atomic reservation, traffic, outage or provider tests.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRIMARY OUTAGE</small><h1>An available backup is still ineligible if processing policy forbids it</h1><p>Regional permission is a hard constraint, not a latency preference.</p></header>
+<div class="evidence"><blockquote>A contact center loses its primary region while new calls and unfinished business operations coexist.</blockquote><section class="decision">
+<b>new call</b> <span class="pill">choice</span><p>region-b candidate; 40 planning slots</p>
+<small>synthetic min of media/agent/model/start budgets · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>primary-only policy</b> <span class="pill">choice</span><p>no permitted candidate</p>
+<small>cannot bypass processing policy · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>existing active call</b> <span class="pill">choice</span><p>explicit reestablishment plan, not migration</p>
+<small>identity/context/business gates remain · Confidence: not measured · Confirm</small></section><aside>No confidence or customer-visible recovery time was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Five fixtures keep admission, recovery and business writes distinct</h1><p>Local deterministic planning, not platform failover certification.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>OUTPUT</th><th>ACTION</th></tr></thead><tbody><tr><td>normal new call</td><td>new_call</td><td>region-a</td><td>plan_new_session</td></tr><tr><td>primary region down</td><td>new_call</td><td>region-b</td><td>plan_new_session</td></tr><tr><td>primary-only policy</td><td>new_call</td><td>none</td><td>no_permitted_candidate</td></tr><tr><td>active session, identity pending</td><td>active_recovery</td><td>none</td><td>trusted_recovery_required</td></tr><tr><td>active session, recovery prepared</td><td>active_recovery</td><td>region-b</td><td>plan_session_reestablishment</td></tr></tbody></table><aside>✕ A forbidden inference is 'gateway failover means no lost active audio or duplicate business action'.</aside><aside>Every candidate remains not_reserved until a real admission mechanism commits capacity.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Preserve the original operation ledger across a new media session</h1><p>A new connection is not permission to replay an unknown write.</p></header>
+<div class="evidence"><pre>{
+  &quot;kind&quot;: &quot;active_recovery&quot;,
+  &quot;businessOutcome&quot;: &quot;unknown&quot;,
+  &quot;recoveryIdentityReady&quot;: true,
+  &quot;allowedRegions&quot;: [
+    &quot;region-a&quot;,
+    &quot;region-b&quot;
+  ]
+}</pre><p class="arrow">↓ regional policy and recovery planner</p><pre>filter permitted region + reviewed profile + health
+check media/agent/model/start budgets separately
+reestablish trusted media/model context explicitly
+fence old writer and reconcile original operation
+&lt;answer&gt; no seamless-migration or business-replay claim</pre><aside>The planner does not implement leases, checkpoints, live SDK recovery or external write reconciliation.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Removing backup quota or permission correctly removes the candidate</h1><p>Policy/capacity perturbation, not an outage experiment.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Region allowed</td><td>A+B</td><td>A only; A down</td><td>candidate → none</td></tr><tr><td>Backup model slots</td><td>40</td><td>0</td><td>candidate → none</td></tr><tr><td>Input region order</td><td>A,B</td><td>B,A</td><td>0 candidate change</td></tr><tr><td>Business write unknown</td><td>pending reconciliation</td><td>new media session</td><td>still held</td></tr></tbody></table><aside>A region label alone does not establish media, inference, storage and business-data residency.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Real recovery and data-loss objectives remain unmeasured</h1><p>No fabricated RTO, RPO or interrupted-audio bars.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>NEW-CALL RTO</th><th>ACTIVE RECOVERY</th><th>RPO</th></tr></thead><tbody><tr><td>Single region</td><td>null</td><td>null</td><td>null</td></tr><tr><td>Warm standby</td><td>null</td><td>null</td><td>null</td></tr><tr><td>Active-active</td><td>null</td><td>null</td><td>null</td></tr></tbody></table><aside>Exercise failure detection, routing, quota, identity, context and business receipts under actual conditions.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Standby capacity costs money before it proves recovery</h1><p>Synthetic monthly budgets: USD1,100 single, USD1,450 warm, USD1,550 active-active.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Permitted-region runbooks</p><p>Prequalified complete paths</p><p>Explicit active-call recovery</p><p>Original business ledger</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Pinning means automatic failover</p><p>DNS switch means active migration</p><p>Backup models imply quota</p><p>Replay unknown writes</p></section></div><pre>SYNTHETIC DEMO · no traffic, regional failure or SLA measurements
+All regions/quotas/costs are fixtures, not actual tenant capacity
+Code: regional.mjs; tests: regional.test.mjs
+Offline workbench has no cloud calls or real policy authority
+License: repository LICENSE
+Report SHA256: e493b3cab300f467a0bd8a9a546e1d9a035356544ad43046fd9fe7d98e338ffc</pre><aside>This is regional routing/recovery, not the separate component/model fallback decision.</aside></div>
+<footer><span>SYNTHETIC DEMO · regional-voice-session-recovery</span><span>7 / 7</span></footer></article></main></body></html>

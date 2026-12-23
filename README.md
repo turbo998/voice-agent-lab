@@ -39,6 +39,8 @@
 
 [智能硬件语音客服状态证据](./docs/smart-device-voice-reported-state-evidence-selection-faq.md) · [English](./docs/smart-device-voice-reported-state-evidence-selection-faq.en.md) · [中文7-Card](./site/economics/device-evidence-cards.zh-CN.html)：desired、reported与观察时间分开；近期云接收不能把旧设备观察变新。
 
+[区域语音容灾与活跃会话恢复](./docs/voice-regional-routing-active-session-recovery-selection-faq.md) · [English](./docs/voice-regional-routing-active-session-recovery-selection-faq.en.md) · [离线工作台](./site/economics/regional-workbench.html) · [中文7-Card](./site/economics/regional-cards.zh-CN.html)：新呼叫路由不等于会话迁移，地域许可、完整容量与原业务核对分开。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。
