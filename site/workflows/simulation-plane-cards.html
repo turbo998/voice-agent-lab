@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Test plans do not establish measured voice behavior</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE ACCEPTANCE</small><h1>Fixtures, text, audio and client pilots are 4 evidence planes</h1><p>Choose a test plane that can answer the actual deployment question.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Planes</h3>
+<p>Offline business assertions</p><p>Text dialogue simulation</p><p>Real audio simulation</p><p>Actual client acceptance</p></section><section><h3>Planned workload</h3>
+<pre>{&quot;scenarios&quot;:20,
+&quot;samples_each&quot;:3,
+&quot;audio_min&quot;:90,
+&quot;actual_runs&quot;:0}</pre></section><section><h3>Unknown</h3>
+<p>Actual pass rate: null</p><p>Caller-heard P95: null</p><p>Tool effects: none</p><p>Source upload: none</p></section></div><aside>SYNTHETIC DEMO · No simulator CLI, model, customer call or source upload.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: TEXT TESTS ARE GREEN</small><h1>Text mode disables STT, TTS, VAD and audio</h1><p>A text verdict cannot demonstrate audible interruption.</p></header>
+<div class="evidence"><blockquote>The conversation passed in text. Can we advertise our full-duplex interruption and mobile P95?</blockquote><section class="decision">
+<b>Model profile</b> <span class="pill">choice</span><p>Checked full-duplex has no text simulation path</p>
+<small>exact framework/API scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Interruption</b> <span class="pill">choice</span><p>Use a persona/scenario that actually interrupts</p>
+<small>usim-v1 audio does not interrupt · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Client latency</b> <span class="pill">choice</span><p>Measure the actual authorized client path</p>
+<small>simulation is not every network/device · Confidence: not measured · Send to a human</small></section><aside>No real latency, quality or readiness claim is produced by these fixtures.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>6 planning cases preserve unsupported coverage and unsafe setup as blockers</h1><p>Local plan review, not six actual model evaluations.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>PLANE</th><th>PLANE FIT</th><th>PLAN REVIEW</th></tr></thead><tbody><tr><td>audio-plan</td><td>audio-simulation</td><td>true</td><td>Review only</td></tr><tr><td>text</td><td>text-simulation</td><td>false</td><td>Hold</td></tr><tr><td>persona</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>upload</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>tools</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>client-slo</td><td>audio-simulation</td><td>false</td><td>Hold</td></tr></tbody></table><aside>✕ A reviewed configuration still executes zero tools and uploads zero source here.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>A simulator can run real tools unless the backend is isolated</h1><p>Simulation labels are not automatic side-effect protection.</p></header>
+<div class="evidence"><pre>{
+  &quot;deployment&quot;: &quot;isolated-test&quot;,
+  &quot;test_backend&quot;: &quot;explicitly isolated&quot;,
+  &quot;scenarios&quot;: &quot;reviewed file&quot;,
+  &quot;source_upload&quot;: &quot;not performed&quot;
+}</pre><p class="arrow">↓ documented setup review, not an actual cloud run</p><pre>Review explicit test data, tools and startup context
+Do not infer auth identity from scenario userdata
+Avoid automatic private-source generation/upload
+Check final business state separately from LLM judge
+&lt;answer&gt; reviewed plan only; actual results remain null</pre><aside>Some framework unit tests also call actual agent/judge LLMs; offline must be verified explicitly.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Changing persona can remove interruption coverage without changing the scenario</h1><p>Checked usim-v1: English-only, no audio interruptions or brief acknowledgments.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>GENERAL PLAN</th><th>USIM-V1 PLAN</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>English</td><td>qualify scenario</td><td>English-only</td><td>not a score</td></tr><tr><td>Scripted interruption coverage</td><td>available to plan</td><td>not exercised</td><td>coverage lost</td></tr><tr><td>Plan needing interruption</td><td>Review only</td><td>Hold</td><td>hold</td></tr><tr><td>Actual pass rate</td><td>null</td><td>null</td><td>not executed</td></tr></tbody></table><aside>No claim about which persona is empirically better is made.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Requesting 40 slots does not override a declared 15-slot run cap</h1><p>90 hypothetical audio minutes; balanced workload only, not speech latency.</p></header>
+<div class="evidence"><table><thead><tr><th>REQUESTED</th><th>EFFECTIVE</th><th>IDEAL LOAD MIN</th><th>OBSERVED P95</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>90</td><td>not measured</td></tr><tr><td>10</td><td>10</td><td>9</td><td>not measured</td></tr><tr><td>40</td><td>15</td><td>6</td><td>not measured</td></tr></tbody></table><aside>Caller-heard and agent-output clocks are both unmeasured. Account quotas and actual wall time are unverified.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 272 plans 60 conversations, not 60 passing tests</h1><p>All rates are hypothetical internal allocations.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Question-matched test planes</p><p>Isolated tools and test data</p><p>Persona/language coverage review</p><p>Independent final-state checks</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Unit test name proves offline</p><p>Text pass proves audio SLA</p><p>Private source auto-upload</p><p>Simulation label makes tools safe</p></section></div><pre>SYNTHETIC PLAN · actual model/simulation calls 0
+20 scenarios * 3 samples = 60 planned conversations
+Model allocation3 + audio9 + review60 + curation200 =272
+Actual quality, P95 and full TCO: null
+Source: simulation-plane.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: e8cd207567e6ea12785039ed5261a9febf0756cfab82b725c146cacaa98a184f</pre><aside>This source-only late round is not mirrored into the frozen fourteen-topic homepage payload.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>7 / 7</span></footer></article></main></body></html>

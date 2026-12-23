@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>测试计划，不证明实测语音行为</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE ACCEPTANCE</small><h1>fixture、文本、音频与客户端试点是4种证据</h1><p>按实际部署问题选择测试平面。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>平面</h3>
+<p>Offline business assertions</p><p>Text dialogue simulation</p><p>Real audio simulation</p><p>Actual client acceptance</p></section><section><h3>计划工作量</h3>
+<pre>{&quot;scenarios&quot;:20,
+&quot;samples_each&quot;:3,
+&quot;audio_min&quot;:90,
+&quot;actual_runs&quot;:0}</pre></section><section><h3>未测</h3>
+<p>Actual pass rate: null</p><p>Caller-heard P95: null</p><p>Tool effects: none</p><p>Source upload: none</p></section></div><aside>SYNTHETIC DEMO · 未运行模拟CLI、模型、客户呼叫或源码上传。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: TEXT TESTS ARE GREEN</small><h1>文本模式关闭STT、TTS、VAD与音频</h1><p>文本裁决不能证明可听打断。</p></header>
+<div class="evidence"><blockquote>文本对话通过了，是否能宣传full-duplex打断与手机P95？</blockquote><section class="decision">
+<b>Model profile</b> <span class="pill">choice</span><p>核验的full-duplex不支持文本模拟</p>
+<small>exact framework/API scope · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Interruption</b> <span class="pill">choice</span><p>选择实际会打断的persona/情形</p>
+<small>usim-v1 audio does not interrupt · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Client latency</b> <span class="pill">choice</span><p>测实际获授权客户端路径</p>
+<small>simulation is not every network/device · Confidence: not measured · Send to a human</small></section><aside>样例不产出真实时延、质量或就绪结论。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>6个计划样例保留覆盖与配置门禁</h1><p>本地计划评审，不是六次模型评测。</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>PLANE</th><th>PLANE FIT</th><th>PLAN REVIEW</th></tr></thead><tbody><tr><td>audio-plan</td><td>audio-simulation</td><td>true</td><td>Review only</td></tr><tr><td>text</td><td>text-simulation</td><td>false</td><td>Hold</td></tr><tr><td>persona</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>upload</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>tools</td><td>audio-simulation</td><td>true</td><td>Hold</td></tr><tr><td>client-slo</td><td>audio-simulation</td><td>false</td><td>Hold</td></tr></tbody></table><aside>✕ 即使配置可评审，本研究仍不执行工具、不上传源码。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>后端没隔离，模拟也可能执行真实工具</h1><p>模拟标签不会自动阻止副作用。</p></header>
+<div class="evidence"><pre>{
+  &quot;deployment&quot;: &quot;isolated-test&quot;,
+  &quot;test_backend&quot;: &quot;explicitly isolated&quot;,
+  &quot;scenarios&quot;: &quot;reviewed file&quot;,
+  &quot;source_upload&quot;: &quot;not performed&quot;
+}</pre><p class="arrow">↓ documented setup review, not an actual cloud run</p><pre>Review explicit test data, tools and startup context
+Do not infer auth identity from scenario userdata
+Avoid automatic private-source generation/upload
+Check final business state separately from LLM judge
+&lt;answer&gt; reviewed plan only; actual results remain null</pre><aside>框架unit test也可能调用真实agent/judge LLM；离线必须明确核验。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>只换persona，就可能失去同情形的打断覆盖</h1><p>核验的usim-v1仅英语，音频不打断也不加应答声。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>GENERAL PLAN</th><th>USIM-V1 PLAN</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>English</td><td>qualify scenario</td><td>English-only</td><td>not a score</td></tr><tr><td>Scripted interruption coverage</td><td>available to plan</td><td>not exercised</td><td>coverage lost</td></tr><tr><td>Plan needing interruption</td><td>Review only</td><td>Hold</td><td>hold</td></tr><tr><td>Actual pass rate</td><td>null</td><td>null</td><td>not executed</td></tr></tbody></table><aside>不宣称哪种persona实测更优。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>请求40并发，不会越过声明的15个run槽位</h1><p>假设90音频分钟；仅均衡工作量下界，不是语音时延。</p></header>
+<div class="evidence"><table><thead><tr><th>REQUESTED</th><th>EFFECTIVE</th><th>IDEAL LOAD MIN</th><th>OBSERVED P95</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>90</td><td>not measured</td></tr><tr><td>10</td><td>10</td><td>9</td><td>not measured</td></tr><tr><td>40</td><td>15</td><td>6</td><td>not measured</td></tr></tbody></table><aside>用户听到与Agent出音均未测。账号实际额度、真实耗时另验。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 272规划60段对话，不是60次通过</h1><p>全部费率是内部假设分摊。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>测试平面对应问题</p><p>隔离工具与测试数据</p><p>persona/语言覆盖审查</p><p>最终状态独立核验</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>unit test名字当离线</p><p>文本通过当语音SLA</p><p>私有源码自动外发</p><p>模拟标签当工具隔离</p></section></div><pre>SYNTHETIC PLAN · actual model/simulation calls 0
+20 scenarios * 3 samples = 60 planned conversations
+Model allocation3 + audio9 + review60 + curation200 =272
+Actual quality, P95 and full TCO: null
+Source: simulation-plane.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: d08a0d7509257d45a33c2003c29209f2a7bdb8d7fa04ebccc3d6354e513ca5dc</pre><aside>该晚轮次仅归档源仓，不镜像到已冻结的十四题主页payload。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-simulation-test-plane</span><span>7 / 7</span></footer></article></main></body></html>

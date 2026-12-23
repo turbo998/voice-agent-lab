@@ -1,0 +1,44 @@
+{
+  "title": "Voice acceptance needs distinct evidence planes",
+  "description": "Optional application test reference separates deterministic business fixtures, model dialogue/audio tests and actual client measurements. Test data and isolated business endpoints are required before execution.",
+  "subtitle": "No real simulation, source upload or provider calls are performed by this teaching planner",
+  "nodes": [
+    {"x": 40, "y": 170, "width": 370, "height": 150, "lines": ["Reviewed test scenarios", "Purpose / language / model", "No private source upload"]},
+    {"x": 535, "y": 170, "width": 370, "height": 150, "lines": ["Explicit test plane", "Fixture / text / audio", "Persona coverage reviewed"]},
+    {"x": 1030, "y": 170, "width": 370, "height": 150, "icon": "10042-icon-service-API-Management-Services.svg", "lines": ["API Management + app", "Isolated test endpoints", "Not production authority"]},
+    {"x": 1030, "y": 455, "width": 370, "height": 160, "icon": "10121-icon-service-Azure-Cosmos-DB.svg", "lines": ["Cosmos DB: test state", "Expected business result", "No real customer records"]},
+    {"x": 535, "y": 455, "width": 370, "height": 160, "lines": ["Actual client pilot", "Separate authorized stage", "Measure heard audio"]},
+    {"x": 40, "y": 455, "width": 370, "height": 160, "icon": "00012-icon-service-Application-Insights.svg", "lines": ["Application Insights", "Plane / version / clocks", "Unknown stays unmeasured"]}
+  ],
+  "edges": [
+    {"path": "M410 240 H530", "x": 425, "y": 220, "label": "test plan"},
+    {"path": "M905 240 H1025", "x": 918, "y": 220, "label": "test tools"},
+    {"path": "M1215 320 V450", "x": 1232, "y": 390, "label": "final state"},
+    {"path": "M720 320 V450", "x": 737, "y": 390, "label": "different stage"},
+    {"path": "M535 535 H415", "x": 425, "y": 514, "label": "measurements"}
+  ],
+  "notes": [
+    "Azure application reference only; tool mocks and test identities must be explicitly isolated.",
+    "A text pass is not audio evidence; an audio simulation is not every real client/network.",
+    "Record actual scope and final business state without promoting a plan into a performance claim."
+  ],
+  "zh": {
+    "title": "语音验收，需要不同证据平面",
+    "description": "应用测试参考：离线业务状态、模型对话/音频和真实客户端测量分开；执行前需明确隔离测试数据与业务端点。",
+    "subtitle": "本教学规划器不运行真实模拟、不上传源码、不调用供应商",
+    "nodeLines": [
+      ["经审查的测试情形", "目的、语言与模型", "不上传私有源码"],
+      ["明确测试平面", "fixture / 文本 / 音频", "persona覆盖已审查"],
+      ["API Management + 应用", "隔离的测试端点", "不是生产权限"],
+      ["Cosmos DB测试状态", "预期业务最终结果", "无真实客户记录"],
+      ["真实客户端试点", "独立获授权阶段", "测用户实际听到的音频"],
+      ["Application Insights", "平面、版本与时钟", "未知仍未测"]
+    ],
+    "edgeLabels": ["测试计划", "测试工具", "最终状态", "不同阶段", "测量"],
+    "notes": [
+      "Azure只是应用参考；工具mock、测试身份与真实生产必须明确隔离。",
+      "文本通过不是音频证据；音频模拟也不代表每种真实客户端与网络。",
+      "记录实际范围和业务最终状态，不把计划升格成性能证明。"
+    ]
+  }
+}

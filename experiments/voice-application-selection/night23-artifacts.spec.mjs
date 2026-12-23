@@ -7,6 +7,8 @@ import { test } from "@playwright/test";
 
 test.setTimeout(180000);
 const workbenches = [
+  { id: "simulation-plane", budget: "272.00", scenario: "text", input: "audioMinutes", changed: "0", total: "263.00",
+    check: value => { assert.equal(value.decision.status, "hold-test-plan-review"); assert.equal(value.decision.actualProviderCalls, 0); } },
   { id: "mobile-lifecycle", budget: "1,960.00", scenario: "end-unknown", input: "cloudMinutes", changed: "10000", total: "1,800.00",
     check: value => { assert.equal(value.decision.localCaptureRecommendation, "stop-local-capture"); assert.equal(value.decision.cloudClosureConfirmed, false); } },
   { id: "qa-coverage", budget: "635.00", scenario: "less-complete", input: "qaMinutes", changed: "1000", total: "645.00",
@@ -28,6 +30,9 @@ for (const item of workbenches) {
       await page.goto(url.href);
       assert.ok((await page.locator("#budget").innerText()).includes(item.budget));
       await page.locator("img").evaluateAll(images => Promise.all(images.map(image => image.decode())));
+      if (item.id === "simulation-plane" && width === 390 && theme === "light") {
+        await page.screenshot({ path: test.info().outputPath("simulation-plane-mobile.png"), fullPage: true });
+      }
       await page.locator("#scenario").selectOption(item.scenario);
       item.check(JSON.parse(await page.locator("#result").innerText()));
       await page.locator("#language").click();
@@ -43,6 +48,7 @@ for (const item of workbenches) {
 }
 
 test("curated portal, official artwork and actual seven-card exports retain their contracts", async ({ page }) => {
+  test.setTimeout(360000);
   for (const suffix of ["", ".zh-CN"]) for (const width of [1200, 390, 320]) {
     await page.setViewportSize({ width, height: 1100 });
     await page.goto(pathToFileURL(resolve("site", `voice-night-2026-12-23${suffix}.html`)).href);
@@ -82,16 +88,19 @@ test("curated portal, official artwork and actual seven-card exports retain thei
       await page.goto(pathToFileURL(deck).href);
       assert.equal(await page.locator(".card").count(), 7);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
-      assert.deepEqual(await page.locator(".card").evaluateAll((cards, viewportWidth) => cards.flatMap((card, index) => {
+      const issues = await page.locator(".card").evaluateAll((cards, viewportWidth) => cards.flatMap((card, index) => {
         const box = card.getBoundingClientRect(), footer = card.querySelector("footer").getBoundingClientRect();
         const issues = [];
         if (viewportWidth > 960 && (box.width !== 900 || box.height !== 1125)) issues.push(`${index}: geometry`);
-        if (card.scrollWidth > card.clientWidth || card.scrollHeight > card.clientHeight) issues.push(`${index}: clipping`);
+        if (card.scrollWidth > card.clientWidth || card.scrollHeight > card.clientHeight) issues.push(
+          `${index}: clipping ${card.scrollWidth}/${card.clientWidth}w ${card.scrollHeight}/${card.clientHeight}h`);
         for (const child of card.querySelectorAll(".evidence > *")) {
           if (child.getBoundingClientRect().bottom > footer.top) issues.push(`${index}: footer overlap`);
         }
         return issues;
-      }), width), []);
+      }), width);
+      if (issues.length) await page.screenshot({ path: test.info().outputPath(`${id}${suffix}-${width}.png`), fullPage: true });
+      assert.deepEqual(issues, [], `${id}${suffix}@${width}`);
     }
   }
 });

@@ -24,6 +24,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Voice acceptance test-plane workbench](./site/workflows/simulation-plane.html) · [中文FAQ](./docs/voice-simulation-test-plane-selection-faq.md) · [English](./docs/voice-simulation-test-plane-selection-faq.en.md): distinguish offline business assertions, text/audio simulation and real-client acceptance; local planning only, with no simulator execution or source upload.
+
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.
 
 [Voice fallback responsibility workbench](./site/workflows/fallback-scope.html) · [中文FAQ](./docs/voice-failover-scope-selection-faq.md) · [English](./docs/voice-failover-scope-selection-faq.en.md): distinguish service TTS, plugin and Python realtime adapters; component fallback is not seamless business recovery.

@@ -1,0 +1,218 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>文本测试通过，不等于语音打断或真实客户端SLO通过 / Passing text tests does not qualify audio interruption or client SLOs</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="文本测试通过，不等于语音打断或真实客户端SLO通过" data-en="Passing text tests does not qualify audio interruption or client SLOs" >文本测试通过，不等于语音打断或真实客户端SLO通过</h1><p data-zh="区分离线业务fixture、文本/音频模拟与真实客户端验收；检查persona、语言、源码外发与工具副作用，规划不等于已执行。" data-en="Separate offline fixtures, text/audio simulation and real-client acceptance. Review persona, language, source egress and tool effects; plans are not executed tests." >区分离线业务fixture、文本/音频模拟与真实客户端验收；检查persona、语言、源码外发与工具副作用，规划不等于已执行。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-simulation-test-plane-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-simulation-test-plane-selection-faq.en.md">English FAQ</a><a href="simulation-plane-cards.zh-CN.html">中文 7-Card</a><a href="simulation-plane-cards.html">English 7-Card</a><a href="https://turbo998.github.io/voice-agent-lab/">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="audio-plan" data-zh="受隔离的音频测试计划，仍不是实测" data-en="Isolated audio test plan, still not a measurement">受隔离的音频测试计划，仍不是实测</option><option value="text" data-zh="全文双工/语音打断不能拿文本模拟代替" data-en="Text does not substitute for full-duplex/interruption testing">全文双工/语音打断不能拿文本模拟代替</option><option value="persona" data-zh="不打断的persona不能覆盖打断" data-en="Noninterrupting persona cannot cover interruption">不打断的persona不能覆盖打断</option><option value="upload" data-zh="未批准的源码上传不能进入计划" data-en="Unapproved source egress stays blocked">未批准的源码上传不能进入计划</option><option value="tools" data-zh="真实工具未隔离，不能当安全模拟" data-en="Unisolated tools are not safe simulation">真实工具未隔离，不能当安全模拟</option><option value="client-slo" data-zh="模拟端点不代表真实手机网络" data-en="Simulated endpoint is not a real mobile network">模拟端点不代表真实手机网络</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="纯本地规划，不运行LiveKit模拟CLI、不上传源码、不调用模型/工具，不提供任何实际通过率或语音指标。" data-en="Local planning only: no LiveKit simulation CLI, source upload, model/tool call, actual pass rate or speech measurements." class="muted">纯本地规划，不运行LiveKit模拟CLI、不上传源码、不调用模型/工具，不提供任何实际通过率或语音指标。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="计划情形数" data-en="Planned scenarios" >计划情形数</span><input id="scenarios" type="number" value="20" min="0" step="1"></label><label><span data-zh="每情形计划样本数" data-en="Planned samples per scenario" >每情形计划样本数</span><input id="samples" type="number" value="3" min="0" step="1"></label><label><span data-zh="独立声明的计划音频计费分钟" data-en="Explicit planned billable audio minutes" >独立声明的计划音频计费分钟</span><input id="audioMinutes" type="number" value="90" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="全为内部假设：每对话模型分摊$0.05、音频$0.10/min、复核120min×$0.50、情形维护$200。默认60个计划对话/$272；不是供应商价格或实际跑分。" data-en="Internal assumptions only: model allocation $0.05/conversation, audio $0.10/minute, review120min×$0.50, curation$200. Default60 planned conversations/$272, not vendor pricing or measured results." class="muted">全为内部假设：每对话模型分摊$0.05、音频$0.10/min、复核120min×$0.50、情形维护$200。默认60个计划对话/$272；不是供应商价格或实际跑分。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="simulation-plane-architecture.zh-CN.svg" data-image-zh="simulation-plane-architecture.zh-CN.svg" data-image-en="simulation-plane-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：文本测试通过，不等于语音打断或真实客户端SLO通过" data-alt-en="Optional enterprise test reference separates offline business assertions, text dialogue, actual audio pipelines and real-client measurements with isolated business backends."
+alt="官方Azure图标参考架构：文本测试通过，不等于语音打断或真实客户端SLO通过"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="测试平面" data-en="Test plane" >测试平面</th><th data-zh="适用问题" data-en="Question" >适用问题</th><th data-zh="不证明" data-en="Does not establish" >不证明</th></tr></thead><tbody><tr><td data-zh="明确离线业务fixture" data-en="Explicit offline business fixture" >明确离线业务fixture</td><td data-zh="本地状态不变量" data-en="Local state invariants" >本地状态不变量</td><td data-zh="LLM或语音效果" data-en="LLM or speech quality" >LLM或语音效果</td></tr><tr><td data-zh="文本模拟" data-en="Text simulation" >文本模拟</td><td data-zh="对话/工具逻辑" data-en="Dialogue/tool logic" >对话/工具逻辑</td><td data-zh="STT/TTS/VAD、真实音频或full-duplex支持" data-en="STT/TTS/VAD, actual audio or full-duplex text support" >STT/TTS/VAD、真实音频或full-duplex支持</td></tr><tr><td data-zh="音频模拟" data-en="Audio simulation" >音频模拟</td><td data-zh="所选persona与情形真实覆盖的音频行为" data-en="Audio behavior actually exercised by persona/scenario" >所选persona与情形真实覆盖的音频行为</td><td data-zh="每个真实客户端/网络、真实业务权限" data-en="Every real client/network or business authority" >每个真实客户端/网络、真实业务权限</td></tr><tr><td data-zh="真实客户端试点" data-en="Real-client pilot" >真实客户端试点</td><td data-zh="已授权、实际测量的端到端问题" data-en="Authorized actual end-to-end measurements" >已授权、实际测量的端到端问题</td><td data-zh="未采样环境或自动生产就绪" data-en="Unsampled environments or automatic readiness" >未采样环境或自动生产就绪</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="带unit test名字的框架示例也可能调用真实agent/judge LLM；离线必须靠实际隔离证明。" data-en="Framework unit tests may call actual agent/judge LLMs; offline status needs explicit isolation." >带unit test名字的框架示例也可能调用真实agent/judge LLM；离线必须靠实际隔离证明。</li><li data-zh="模拟可运行真实entrypoint/工具；未隔离时可能产生真实业务/电话副作用，本研究不运行。" data-en="Simulation can execute real entrypoints/tools and cause real effects when unisolated. None are run here." >模拟可运行真实entrypoint/工具；未隔离时可能产生真实业务/电话副作用，本研究不运行。</li><li data-zh="LLM裁判与业务最终状态检查分开，模拟userdata不作为已认证用户身份。" data-en="Separate LLM judgment from final business state; scenario userdata is not authenticated identity." >LLM裁判与业务最终状态检查分开，模拟userdata不作为已认证用户身份。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-24 · no production-readiness claim</p></section>
+</main><script>function reviewSimulationPlane(input) {
+  const states = {
+    plane: ["offline-fixture", "text-simulation", "audio-simulation", "client-pilot"],
+    modelType: ["turn-based", "full-duplex"],
+    persona: ["general", "usim-v1"],
+    language: ["en", "other"],
+    scenarioSource: ["reviewed-file", "generate-from-source"],
+    deployment: ["isolated-test", "production", "local-fixture"],
+    question: ["business-state", "dialogue", "audible-interruption", "real-client-latency"],
+  };
+  for (const [field, values] of Object.entries(states)) {
+    if (!values.includes(input[field])) throw new TypeError(`explicit ${field} required`);
+  }
+  for (const field of ["sourceUploadApproved", "testBackendIsolated", "startupContextReviewed", "interruptionRequired"]) {
+    if (typeof input[field] !== "boolean") throw new TypeError(`explicit ${field} required`);
+  }
+  const blockers = [];
+  if (input.plane !== "offline-fixture" && input.deployment !== "isolated-test") blockers.push("use-isolated-test-deployment");
+  if (!input.testBackendIsolated) blockers.push("real-tool-side-effects-not-isolated");
+  if (!input.startupContextReviewed) blockers.push("simulation-context-not-reviewed");
+  if (input.scenarioSource === "generate-from-source" && !input.sourceUploadApproved) blockers.push("source-upload-not-approved");
+  if (input.plane === "text-simulation" && input.modelType === "full-duplex") blockers.push("checked-full-duplex-profile-has-no-text-simulations");
+  if (input.persona === "usim-v1" && input.language !== "en") blockers.push("checked-persona-is-english-only");
+  if (input.persona === "usim-v1" && (input.interruptionRequired || input.question === "audible-interruption")) {
+    blockers.push("checked-persona-does-not-exercise-interruptions");
+  }
+  const planeCoversQuestion = input.question === "business-state"
+    || input.question === "dialogue" && input.plane !== "offline-fixture"
+    || input.question === "audible-interruption" && ["audio-simulation", "client-pilot"].includes(input.plane)
+    || input.question === "real-client-latency" && input.plane === "client-pilot";
+  if (!planeCoversQuestion) blockers.push("test-plane-does-not-cover-requested-question");
+  return {
+    status: blockers.length ? "hold-test-plan-review" : "eligible-for-human-test-plan-review",
+    blockers, planeCoversQuestion,
+    actualProviderCalls: 0, actualTestConversations: 0,
+    actualPassRate: null, actualCallerHeardLatencyMs: null, actualProductionReadiness: null,
+    toolExecutionPerformed: false, sourceUploaded: false,
+    note: "A reviewed plan is not an executed test, approved source transfer or real measurement.",
+  };
+}
+
+function simulationPlanBudget(input) {
+  for (const field of ["scenarioCount", "samplesPerScenario"]) {
+    if (!Number.isSafeInteger(input[field]) || input[field] < 0) throw new RangeError(`whole nonnegative ${field} required`);
+  }
+  if (input.samplesPerScenario < 1) throw new RangeError("at least one declared sample required");
+  const plannedConversations = input.scenarioCount * input.samplesPerScenario;
+  if (!Number.isSafeInteger(plannedConversations)) throw new RangeError("planned conversation count exceeds supported range");
+  for (const field of ["billableAudioMinutes", "modelAllocationPerConversation", "audioMinuteAllocation",
+    "humanReviewMinutes", "humanMinuteAllocation", "curationAllocation"]) {
+    if (input[field] !== null && (!Number.isFinite(input[field]) || input[field] < 0)) throw new RangeError(`explicit ${field} or null required`);
+  }
+  const components = {
+    modelActors: input.modelAllocationPerConversation === null ? null : plannedConversations * input.modelAllocationPerConversation,
+    audio: input.billableAudioMinutes === null || input.audioMinuteAllocation === null ? null : input.billableAudioMinutes * input.audioMinuteAllocation,
+    review: input.humanReviewMinutes === null || input.humanMinuteAllocation === null ? null : input.humanReviewMinutes * input.humanMinuteAllocation,
+    curation: input.curationAllocation,
+  };
+  const specified = Object.values(components).some(value => value === null) ? null
+    : Object.values(components).reduce((sum, value) => sum + value, 0);
+  for (const value of [...Object.values(components), specified]) {
+    if (value !== null && !Number.isFinite(value)) throw new RangeError("simulation plan exceeds supported numeric range");
+  }
+  return {
+    provenance: "synthetic", allRatesHypothetical: true, plannedConversations, components, specified,
+    actualContractTco: null, actualProviderCalls: 0, actualPassRate: null,
+    note: "Audio minutes are explicit planned billing scope, not inferred completed calls or a vendor quote.",
+  };
+}
+
+function simulationConcurrencyPlan(input) {
+  for (const field of ["requested", "runLimit", "projectLimit", "occupiedProjectSlots"]) {
+    if (!Number.isSafeInteger(input[field]) || input[field] < 0) throw new RangeError(`whole nonnegative ${field} required`);
+  }
+  if (input.requested < 1 || input.occupiedProjectSlots > input.projectLimit) throw new RangeError("invalid requested or occupied capacity");
+  if (input.audioMinutes !== null && (!Number.isFinite(input.audioMinutes) || input.audioMinutes < 0)) throw new RangeError("explicit nonnegative audioMinutes or null required");
+  const effective = Math.min(input.requested, input.runLimit, input.projectLimit - input.occupiedProjectSlots);
+  return {
+    effective,
+    idealWorkloadLowerBoundMinutes: effective > 0 && input.audioMinutes !== null ? input.audioMinutes / effective : null,
+    actualWallTimeMinutes: null, actualCallerHeardLatencyMs: null, actualProviderCalls: 0,
+    note: "Synthetic balanced-workload bound; excludes startup, unequal durations, grading and retries. Limits are declared inputs, not an account quota lookup.",
+  };
+}
+
+const simulationPlaneInput = {
+  plane: "audio-simulation", modelType: "full-duplex", persona: "general", language: "en",
+  scenarioSource: "reviewed-file", deployment: "isolated-test", question: "audible-interruption",
+  sourceUploadApproved: false, testBackendIsolated: true, startupContextReviewed: true, interruptionRequired: true,
+};
+const simulationBudgetInput = {
+  scenarioCount: 20, samplesPerScenario: 3, billableAudioMinutes: 90,
+  modelAllocationPerConversation: 0.05, audioMinuteAllocation: 0.1,
+  humanReviewMinutes: 120, humanMinuteAllocation: 0.5, curationAllocation: 200,
+};
+const simulationPlaneCases = [
+  { id: "audio-plan", input: simulationPlaneInput },
+  { id: "text", input: { ...simulationPlaneInput, plane: "text-simulation" } },
+  { id: "persona", input: { ...simulationPlaneInput, persona: "usim-v1" } },
+  { id: "upload", input: { ...simulationPlaneInput, scenarioSource: "generate-from-source" } },
+  { id: "tools", input: { ...simulationPlaneInput, testBackendIsolated: false } },
+  { id: "client-slo", input: { ...simulationPlaneInput, question: "real-client-latency" } },
+];
+
+function runScenario(id) {
+  const scenario = simulationPlaneCases.find(item => item.id === id);
+  if (!scenario) throw new Error("Unknown synthetic test-plane case");
+  return { input: scenario.input, decision: reviewSimulationPlane(scenario.input), actualSimulationRun: false };
+}
+function calculateCost(input) {
+  return simulationPlanBudget({ ...simulationBudgetInput, scenarioCount: input.scenarios,
+    samplesPerScenario: input.samples, billableAudioMinutes: input.audioMinutes }).specified;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

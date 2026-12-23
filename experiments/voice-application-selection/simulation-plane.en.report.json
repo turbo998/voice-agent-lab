@@ -1,0 +1,543 @@
+{
+  "topic": "voice-simulation-test-plane",
+  "title": "Test plans do not establish measured voice behavior",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_simulations": 0,
+  "actual_pass_rate": null,
+  "first_audio_latency_ms": null,
+  "sourceInputSha256": {
+    "simulation-plane.mjs": "9582aa429c4e52d5fed155eb44ef6726e051347f9952901014ea0a0f79be9871",
+    "simulation-plane-controller.mjs": "4e426ad3c793b05f7951748e0b132c4a19ad5031392b1d4c06c5e75fc2982131",
+    "simulation-plane-page.json": "c22c602531d044649f17d17a7b3b7a81122bdb3fe6a6fab7e9c872ba17394ce3",
+    "simulation-plane-architecture.json": "54177e6ea917c6a46be07c8ac6174b673fed050b523e91937d9fa2c512c12bf9"
+  },
+  "cases": [
+    {
+      "id": "audio-plan",
+      "input": {
+        "plane": "audio-simulation",
+        "modelType": "full-duplex",
+        "persona": "general",
+        "language": "en",
+        "scenarioSource": "reviewed-file",
+        "deployment": "isolated-test",
+        "question": "audible-interruption",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": true,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "eligible-for-human-test-plan-review",
+        "blockers": [],
+        "planeCoversQuestion": true,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    },
+    {
+      "id": "text",
+      "input": {
+        "plane": "text-simulation",
+        "modelType": "full-duplex",
+        "persona": "general",
+        "language": "en",
+        "scenarioSource": "reviewed-file",
+        "deployment": "isolated-test",
+        "question": "audible-interruption",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": true,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "hold-test-plan-review",
+        "blockers": [
+          "checked-full-duplex-profile-has-no-text-simulations",
+          "test-plane-does-not-cover-requested-question"
+        ],
+        "planeCoversQuestion": false,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    },
+    {
+      "id": "persona",
+      "input": {
+        "plane": "audio-simulation",
+        "modelType": "full-duplex",
+        "persona": "usim-v1",
+        "language": "en",
+        "scenarioSource": "reviewed-file",
+        "deployment": "isolated-test",
+        "question": "audible-interruption",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": true,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "hold-test-plan-review",
+        "blockers": [
+          "checked-persona-does-not-exercise-interruptions"
+        ],
+        "planeCoversQuestion": true,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    },
+    {
+      "id": "upload",
+      "input": {
+        "plane": "audio-simulation",
+        "modelType": "full-duplex",
+        "persona": "general",
+        "language": "en",
+        "scenarioSource": "generate-from-source",
+        "deployment": "isolated-test",
+        "question": "audible-interruption",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": true,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "hold-test-plan-review",
+        "blockers": [
+          "source-upload-not-approved"
+        ],
+        "planeCoversQuestion": true,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    },
+    {
+      "id": "tools",
+      "input": {
+        "plane": "audio-simulation",
+        "modelType": "full-duplex",
+        "persona": "general",
+        "language": "en",
+        "scenarioSource": "reviewed-file",
+        "deployment": "isolated-test",
+        "question": "audible-interruption",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": false,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "hold-test-plan-review",
+        "blockers": [
+          "real-tool-side-effects-not-isolated"
+        ],
+        "planeCoversQuestion": true,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    },
+    {
+      "id": "client-slo",
+      "input": {
+        "plane": "audio-simulation",
+        "modelType": "full-duplex",
+        "persona": "general",
+        "language": "en",
+        "scenarioSource": "reviewed-file",
+        "deployment": "isolated-test",
+        "question": "real-client-latency",
+        "sourceUploadApproved": false,
+        "testBackendIsolated": true,
+        "startupContextReviewed": true,
+        "interruptionRequired": true
+      },
+      "result": {
+        "status": "hold-test-plan-review",
+        "blockers": [
+          "test-plane-does-not-cover-requested-question"
+        ],
+        "planeCoversQuestion": false,
+        "actualProviderCalls": 0,
+        "actualTestConversations": 0,
+        "actualPassRate": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProductionReadiness": null,
+        "toolExecutionPerformed": false,
+        "sourceUploaded": false,
+        "note": "A reviewed plan is not an executed test, approved source transfer or real measurement."
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "scenarioCount": 20,
+        "samplesPerScenario": 3,
+        "billableAudioMinutes": 90,
+        "modelAllocationPerConversation": 0.05,
+        "audioMinuteAllocation": 0.1,
+        "humanReviewMinutes": 120,
+        "humanMinuteAllocation": 0.5,
+        "curationAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "plannedConversations": 60,
+        "components": {
+          "modelActors": 3,
+          "audio": 9,
+          "review": 60,
+          "curation": 200
+        },
+        "specified": 272,
+        "actualContractTco": null,
+        "actualProviderCalls": 0,
+        "actualPassRate": null,
+        "note": "Audio minutes are explicit planned billing scope, not inferred completed calls or a vendor quote."
+      }
+    },
+    {
+      "input": {
+        "scenarioCount": 20,
+        "samplesPerScenario": 3,
+        "billableAudioMinutes": null,
+        "modelAllocationPerConversation": 0.05,
+        "audioMinuteAllocation": 0.1,
+        "humanReviewMinutes": 120,
+        "humanMinuteAllocation": 0.5,
+        "curationAllocation": 200
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "plannedConversations": 60,
+        "components": {
+          "modelActors": 3,
+          "audio": null,
+          "review": 60,
+          "curation": 200
+        },
+        "specified": null,
+        "actualContractTco": null,
+        "actualProviderCalls": 0,
+        "actualPassRate": null,
+        "note": "Audio minutes are explicit planned billing scope, not inferred completed calls or a vendor quote."
+      }
+    }
+  ],
+  "concurrency": [
+    {
+      "input": {
+        "requested": 1,
+        "runLimit": 15,
+        "projectLimit": 30,
+        "occupiedProjectSlots": 0,
+        "audioMinutes": 90
+      },
+      "result": {
+        "effective": 1,
+        "idealWorkloadLowerBoundMinutes": 90,
+        "actualWallTimeMinutes": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProviderCalls": 0,
+        "note": "Synthetic balanced-workload bound; excludes startup, unequal durations, grading and retries. Limits are declared inputs, not an account quota lookup."
+      }
+    },
+    {
+      "input": {
+        "requested": 10,
+        "runLimit": 15,
+        "projectLimit": 30,
+        "occupiedProjectSlots": 0,
+        "audioMinutes": 90
+      },
+      "result": {
+        "effective": 10,
+        "idealWorkloadLowerBoundMinutes": 9,
+        "actualWallTimeMinutes": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProviderCalls": 0,
+        "note": "Synthetic balanced-workload bound; excludes startup, unequal durations, grading and retries. Limits are declared inputs, not an account quota lookup."
+      }
+    },
+    {
+      "input": {
+        "requested": 40,
+        "runLimit": 15,
+        "projectLimit": 30,
+        "occupiedProjectSlots": 0,
+        "audioMinutes": 90
+      },
+      "result": {
+        "effective": 15,
+        "idealWorkloadLowerBoundMinutes": 6,
+        "actualWallTimeMinutes": null,
+        "actualCallerHeardLatencyMs": null,
+        "actualProviderCalls": 0,
+        "note": "Synthetic balanced-workload bound; excludes startup, unequal durations, grading and retries. Limits are declared inputs, not an account quota lookup."
+      }
+    }
+  ],
+  "verified_date": "2026-12-24",
+  "sources": [
+    "https://docs.livekit.io/testing/simulations/",
+    "https://docs.livekit.io/testing/unit-tests/",
+    "https://docs.livekit.io/agents/models/realtime/"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE ACCEPTANCE",
+      "headline": "Fixtures, text, audio and client pilots are 4 evidence planes",
+      "subtitle": "Choose a test plane that can answer the actual deployment question.",
+      "columns": [
+        {
+          "title": "Planes",
+          "lines": [
+            "Offline business assertions",
+            "Text dialogue simulation",
+            "Real audio simulation",
+            "Actual client acceptance"
+          ]
+        },
+        {
+          "title": "Planned workload",
+          "code": "{\"scenarios\":20,\n\"samples_each\":3,\n\"audio_min\":90,\n\"actual_runs\":0}"
+        },
+        {
+          "title": "Unknown",
+          "lines": [
+            "Actual pass rate: null",
+            "Caller-heard P95: null",
+            "Tool effects: none",
+            "Source upload: none"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No simulator CLI, model, customer call or source upload."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: TEXT TESTS ARE GREEN",
+      "headline": "Text mode disables STT, TTS, VAD and audio",
+      "subtitle": "A text verdict cannot demonstrate audible interruption.",
+      "quote": "The conversation passed in text. Can we advertise our full-duplex interruption and mobile P95?",
+      "decisions": [
+        {
+          "field": "Model profile",
+          "answer": "Checked full-duplex has no text simulation path",
+          "evidence": "exact framework/API scope",
+          "action": "Confirm"
+        },
+        {
+          "field": "Interruption",
+          "answer": "Use a persona/scenario that actually interrupts",
+          "evidence": "usim-v1 audio does not interrupt",
+          "action": "Confirm"
+        },
+        {
+          "field": "Client latency",
+          "answer": "Measure the actual authorized client path",
+          "evidence": "simulation is not every network/device",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No real latency, quality or readiness claim is produced by these fixtures."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "6 planning cases preserve unsupported coverage and unsafe setup as blockers",
+      "subtitle": "Local plan review, not six actual model evaluations.",
+      "headers": [
+        "CASE",
+        "PLANE",
+        "PLANE FIT",
+        "PLAN REVIEW"
+      ],
+      "rows": [
+        [
+          "audio-plan",
+          "audio-simulation",
+          "true",
+          "Review only"
+        ],
+        [
+          "text",
+          "text-simulation",
+          "false",
+          "Hold"
+        ],
+        [
+          "persona",
+          "audio-simulation",
+          "true",
+          "Hold"
+        ],
+        [
+          "upload",
+          "audio-simulation",
+          "true",
+          "Hold"
+        ],
+        [
+          "tools",
+          "audio-simulation",
+          "true",
+          "Hold"
+        ],
+        [
+          "client-slo",
+          "audio-simulation",
+          "false",
+          "Hold"
+        ]
+      ],
+      "notes": [
+        "✕ A reviewed configuration still executes zero tools and uploads zero source here."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "A simulator can run real tools unless the backend is isolated",
+      "subtitle": "Simulation labels are not automatic side-effect protection.",
+      "input": "{\n  \"deployment\": \"isolated-test\",\n  \"test_backend\": \"explicitly isolated\",\n  \"scenarios\": \"reviewed file\",\n  \"source_upload\": \"not performed\"\n}",
+      "transition": "documented setup review, not an actual cloud run",
+      "verifier": "Review explicit test data, tools and startup context\nDo not infer auth identity from scenario userdata\nAvoid automatic private-source generation/upload\nCheck final business state separately from LLM judge\n<answer> reviewed plan only; actual results remain null",
+      "notes": [
+        "Some framework unit tests also call actual agent/judge LLMs; offline must be verified explicitly."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Changing persona can remove interruption coverage without changing the scenario",
+      "subtitle": "Checked usim-v1: English-only, no audio interruptions or brief acknowledgments.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "GENERAL PLAN",
+        "USIM-V1 PLAN",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "English",
+          "qualify scenario",
+          "English-only",
+          "not a score"
+        ],
+        [
+          "Scripted interruption coverage",
+          "available to plan",
+          "not exercised",
+          "coverage lost"
+        ],
+        [
+          "Plan needing interruption",
+          "Review only",
+          "Hold",
+          "hold"
+        ],
+        [
+          "Actual pass rate",
+          "null",
+          "null",
+          "not executed"
+        ]
+      ],
+      "notes": [
+        "No claim about which persona is empirically better is made."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Requesting 40 slots does not override a declared 15-slot run cap",
+      "subtitle": "90 hypothetical audio minutes; balanced workload only, not speech latency.",
+      "unmeasured": true,
+      "headers": [
+        "REQUESTED",
+        "EFFECTIVE",
+        "IDEAL LOAD MIN",
+        "OBSERVED P95"
+      ],
+      "rows": [
+        [
+          "1",
+          "1",
+          "90",
+          "not measured"
+        ],
+        [
+          "10",
+          "10",
+          "9",
+          "not measured"
+        ],
+        [
+          "40",
+          "15",
+          "6",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Caller-heard and agent-output clocks are both unmeasured. Account quotas and actual wall time are unverified."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 272 plans 60 conversations, not 60 passing tests",
+      "subtitle": "All rates are hypothetical internal allocations.",
+      "good": [
+        "Question-matched test planes",
+        "Isolated tools and test data",
+        "Persona/language coverage review",
+        "Independent final-state checks"
+      ],
+      "bad": [
+        "Unit test name proves offline",
+        "Text pass proves audio SLA",
+        "Private source auto-upload",
+        "Simulation label makes tools safe"
+      ],
+      "readiness": "SYNTHETIC PLAN · actual model/simulation calls 0\n20 scenarios * 3 samples = 60 planned conversations\nModel allocation3 + audio9 + review60 + curation200 =272\nActual quality, P95 and full TCO: null\nSource: simulation-plane.mjs + bilingual FAQ\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "This source-only late round is not mirrored into the frozen fourteen-topic homepage payload."
+      ]
+    }
+  ]
+}
