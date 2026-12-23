@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>智能硬件语音客服：云端请求不等于设备已完成</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SMART DEVICE SUPPORT</small><h1>期望、上报与此刻真实状态，是不同事实</h1><p>只读语音客服契约，示例仅通知偏好。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>检查</h3>
+<p>Authorized device</p><p>Exact model/firmware profile</p><p>Reported versus desired</p><p>Observation versus receipt clock</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;device&quot;: &quot;demo-display&quot;,
+  &quot;configuration&quot;: &quot;display-fw2&quot;,
+  &quot;property&quot;: &quot;notificationsEnabled&quot;,
+  &quot;max_age_s&quot;: 120
+}</pre></section><section><h3>证据</h3>
+<p>5 local fixtures</p><p>1 recent reported snapshot</p><p>Device/provider calls: 0</p><p>USD 1300 scenario</p></section></div><aside>SYNTHETIC DEMO · 120秒仅为假设策略，不是IoT或语音SLA。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: NOTIFICATION PREFERENCE</small><h1>近期上报只能带观察时间引用</h1><p>不把最后已知快照说成此刻物理保证。</p></header>
+<div class="evidence"><blockquote>我的显示终端通知偏好实际改了吗？</blockquote><section class="decision">
+<b>desired</b> <span class="pill">choice</span><p>Requested, not reported</p>
+<small>backend requested state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recent reported</b> <span class="pill">choice</span><p>Quote last reported value and observation time</p>
+<small>scoped configuration + age check · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>stale / unknown</b> <span class="pill">choice</span><p>Cannot verify current state</p>
+<small>explicit missing/stale reason · Confidence: not measured · Send to a human</small></section><aside>未测模型confidence、实际设备结果，不执行物理动作。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>五个样例只有一个具备近期上报证据</h1><p>契约分类，不是设备可用性统计。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>recent reported</td><td>Can quote recent reported value?</td><td>recent_report</td><td>Quote with caveat</td></tr><tr><td>desired accepted</td><td>Can quote recent reported value?</td><td>requested_not_reported</td><td>Do not claim now ✕</td></tr><tr><td>late upload</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr><tr><td>no observation clock</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr><tr><td>different firmware</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr></tbody></table><aside>✕为禁止的此刻状态承诺，不是实测云故障。</aside><aside>本地代码依赖上游设备授权与来源核验，不认证硬件。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>新上传不能把旧观察变新</h1><p>属性更新元数据不自动等于观察时间。</p></header>
+<div class="evidence"><pre>{
+  &quot;source&quot;: &quot;reported&quot;,
+  &quot;observed_age_s&quot;: 3600,
+  &quot;receipt_age_s&quot;: 0,
+  &quot;freshness_policy_s&quot;: 120,
+  &quot;configuration&quot;: &quot;display-fw2&quot;
+}</pre><p class="arrow">↓ deterministic reported-evidence assessment</p><pre>bind authorized device and requested property
+verify current model/firmware capability profile
+desired =&gt; requested_not_reported
+missing/untrusted/stale observation =&gt; unverified
+&lt;answer&gt; recent_report is a last-known snapshot only</pre><aside>Azure desired/reported计数与AWS shadow版本作用域不同，不能当通用回执互比。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>较新接收时间与不同固件不继承可信结论</h1><p>扰动样例，不是硬件或云benchmark。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Observation age</td><td>60s → recent</td><td>3,600s → unverified</td><td>not a score</td></tr><tr><td>Cloud receipt age</td><td>1s</td><td>0s with old observation</td><td>still unverified</td></tr><tr><td>Firmware</td><td>fw2 supported</td><td>fw1 unverified</td><td>not a score</td></tr></tbody></table><aside>时钟可信度与新鲜度阈值须按真实产品设计。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>语音再快，也不能证明设备证据新鲜</h1><p>证据年龄与可听答复分别量测。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>STATE OBSERVATION</th><th>STATUS</th></tr></thead><tbody><tr><td>Native speech + state tool</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded evidence readback</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed support agent</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>云读取200不等于设备命令回执。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1300包含未知状态人工核对</h1><p>10,000客服分钟、2,000案件；假设10%未知需核对。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>优先只读</p><p>绑定设备与固件</p><p>带时间限定的上报事实</p><p>未知如实转人工</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>期望等于完成</p><p>connected等于当前真相</p><p>接收时钟当观察时钟</p><p>无范围物理控制</p></section></div><pre>SYNTHETIC DEMO · no device/cloud calls or commands
+Read-only notification preference, not safety-critical control
+Rates and freshness policy assumed; production clocks unverified
+Code: device-evidence.mjs; tests: device-evidence.test.mjs
+License: repository LICENSE
+Report SHA256: 63e6fb98608ba8a888d8b12f0ee53a804cea64ba0ed8eb8b06a18a4ad8dce4ea</pre><aside>不由此证据模型诊断安全关键设备或提供物理维修指导。</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>7 / 7</span></footer></article></main></body></html>

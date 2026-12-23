@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>A cloud request is not a confirmed device state</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SMART DEVICE SUPPORT</small><h1>Desired, reported and observed now are different facts</h1><p>A read-only voice support contract for a harmless notification preference.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Checks</h3>
+<p>Authorized device</p><p>Exact model/firmware profile</p><p>Reported versus desired</p><p>Observation versus receipt clock</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;device&quot;: &quot;demo-display&quot;,
+  &quot;configuration&quot;: &quot;display-fw2&quot;,
+  &quot;property&quot;: &quot;notificationsEnabled&quot;,
+  &quot;max_age_s&quot;: 120
+}</pre></section><section><h3>Evidence</h3>
+<p>5 local fixtures</p><p>1 recent reported snapshot</p><p>Device/provider calls: 0</p><p>USD 1300 scenario</p></section></div><aside>SYNTHETIC DEMO · 120 seconds is an assumed policy, not an IoT or speech SLA.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: NOTIFICATION PREFERENCE</small><h1>A recent report may be quoted with its observation time</h1><p>Never turn a last-known snapshot into a guarantee of physical now.</p></header>
+<div class="evidence"><blockquote>Has the notification preference actually changed on my display?</blockquote><section class="decision">
+<b>desired</b> <span class="pill">choice</span><p>Requested, not reported</p>
+<small>backend requested state · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recent reported</b> <span class="pill">choice</span><p>Quote last reported value and observation time</p>
+<small>scoped configuration + age check · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>stale / unknown</b> <span class="pill">choice</span><p>Cannot verify current state</p>
+<small>explicit missing/stale reason · Confidence: not measured · Send to a human</small></section><aside>No model confidence, actual device result or physical action was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Only one of five fixtures qualifies as a recent reported snapshot</h1><p>These are contract categories, not device-availability statistics.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>recent reported</td><td>Can quote recent reported value?</td><td>recent_report</td><td>Quote with caveat</td></tr><tr><td>desired accepted</td><td>Can quote recent reported value?</td><td>requested_not_reported</td><td>Do not claim now ✕</td></tr><tr><td>late upload</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr><tr><td>no observation clock</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr><tr><td>different firmware</td><td>Can quote recent reported value?</td><td>unverified</td><td>Do not claim now ✕</td></tr></tbody></table><aside>✕ Marks a forbidden current-state claim, not an observed cloud failure.</aside><aside>The local code trusts upstream device authorization and report provenance; it does not authenticate hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>A fresh upload cannot make an old observation fresh</h1><p>Property update metadata is not automatically a sensor observation timestamp.</p></header>
+<div class="evidence"><pre>{
+  &quot;source&quot;: &quot;reported&quot;,
+  &quot;observed_age_s&quot;: 3600,
+  &quot;receipt_age_s&quot;: 0,
+  &quot;freshness_policy_s&quot;: 120,
+  &quot;configuration&quot;: &quot;display-fw2&quot;
+}</pre><p class="arrow">↓ deterministic reported-evidence assessment</p><pre>bind authorized device and requested property
+verify current model/firmware capability profile
+desired =&gt; requested_not_reported
+missing/untrusted/stale observation =&gt; unverified
+&lt;answer&gt; recent_report is a last-known snapshot only</pre><aside>Azure desired/reported version counters and AWS shadow versions have different scopes; never compare them as one universal acknowledgment.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Later receipt and different firmware do not inherit approval</h1><p>Perturbed fixtures, not a hardware or cloud benchmark.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Observation age</td><td>60s → recent</td><td>3,600s → unverified</td><td>not a score</td></tr><tr><td>Cloud receipt age</td><td>1s</td><td>0s with old observation</td><td>still unverified</td></tr><tr><td>Firmware</td><td>fw2 supported</td><td>fw1 unverified</td><td>not a score</td></tr></tbody></table><aside>Clock trust and freshness thresholds must be designed for the actual product.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Fast speech cannot prove fresh device evidence</h1><p>Measure evidence age and audible answer separately.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>STATE OBSERVATION</th><th>STATUS</th></tr></thead><tbody><tr><td>Native speech + state tool</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded evidence readback</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed support agent</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>A cloud read returning 200 is not a device command acknowledgment.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1300 includes assumed unknown-state human review</h1><p>10,000 support minutes; 2,000 cases; 10% unknown-state review assumed.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Read-only first</p><p>Scoped device and firmware</p><p>Time-qualified reported facts</p><p>Honest unknown-state escalation</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Desired equals completed</p><p>Connected means current truth</p><p>Receipt clock as observation</p><p>Unscoped physical control</p></section></div><pre>SYNTHETIC DEMO · no device/cloud calls or commands
+Read-only notification preference, not safety-critical control
+Rates and freshness policy assumed; production clocks unverified
+Code: device-evidence.mjs; tests: device-evidence.test.mjs
+License: repository LICENSE
+Report SHA256: ae7401bef9762de1906977e21842209a2e7ae1aaab16e778be64e9c72eb3c279</pre><aside>Do not diagnose safety-critical equipment or recommend physical repair from this evidence model.</aside></div>
+<footer><span>SYNTHETIC DEMO · smart-device-reported-evidence</span><span>7 / 7</span></footer></article></main></body></html>

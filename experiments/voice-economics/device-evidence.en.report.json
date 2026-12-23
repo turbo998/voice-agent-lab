@@ -1,0 +1,351 @@
+{
+  "topic": "smart-device-reported-evidence",
+  "title": "A cloud request is not a confirmed device state",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "device_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_device_freshness": null,
+  "nowMs": 1798050000000,
+  "maxAgeSeconds": 120,
+  "scope": {
+    "deviceId": "demo-display",
+    "configurationId": "display-fw2",
+    "approvedConfigurations": [
+      "display-fw2"
+    ]
+  },
+  "results": [
+    {
+      "name": "recent reported",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "recent_report",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "ageSeconds": 60,
+        "reason": "last_reported_snapshot_not_physical_now_guarantee"
+      }
+    },
+    {
+      "name": "desired accepted",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "desired",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "requested_not_reported",
+        "value": null,
+        "reason": "desired_is_not_device_confirmation"
+      }
+    },
+    {
+      "name": "late upload",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798046400000,
+        "receivedAtMs": 1798050000000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "observation_stale"
+      }
+    },
+    {
+      "name": "no observation clock",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": null,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "observation_time_missing"
+      }
+    },
+    {
+      "name": "different firmware",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw1",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "configuration_not_verified"
+      }
+    }
+  ],
+  "budgetInput": {
+    "supportMinutes": 10000,
+    "minutesPerCase": 5,
+    "voiceRate": 0.08,
+    "stateQueryRatePerCase": 0.02,
+    "compatibilityRatePerCase": 0.005,
+    "unknownFraction": 0.1,
+    "humanMinutesPerUnknown": 3,
+    "humanRate": 0.5,
+    "fixed": 150
+  },
+  "budget": {
+    "voice": 800,
+    "state": 40,
+    "compatibility": 10,
+    "review": 300,
+    "fixed": 150,
+    "total": 1300
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins",
+    "https://learn.microsoft.com/en-us/azure/iot-hub/manage-device-twins",
+    "https://learn.microsoft.com/en-us/azure/iot-hub/monitor-device-connection-state",
+    "https://docs.aws.amazon.com/iot/latest/developerguide/iot-device-shadows.html"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SMART DEVICE SUPPORT",
+      "headline": "Desired, reported and observed now are different facts",
+      "subtitle": "A read-only voice support contract for a harmless notification preference.",
+      "columns": [
+        {
+          "title": "Checks",
+          "lines": [
+            "Authorized device",
+            "Exact model/firmware profile",
+            "Reported versus desired",
+            "Observation versus receipt clock"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"device\": \"demo-display\",\n  \"configuration\": \"display-fw2\",\n  \"property\": \"notificationsEnabled\",\n  \"max_age_s\": 120\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "5 local fixtures",
+            "1 recent reported snapshot",
+            "Device/provider calls: 0",
+            "USD 1300 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 120 seconds is an assumed policy, not an IoT or speech SLA."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: NOTIFICATION PREFERENCE",
+      "headline": "A recent report may be quoted with its observation time",
+      "subtitle": "Never turn a last-known snapshot into a guarantee of physical now.",
+      "quote": "Has the notification preference actually changed on my display?",
+      "decisions": [
+        {
+          "field": "desired",
+          "answer": "Requested, not reported",
+          "evidence": "backend requested state",
+          "action": "Confirm"
+        },
+        {
+          "field": "recent reported",
+          "answer": "Quote last reported value and observation time",
+          "evidence": "scoped configuration + age check",
+          "action": "Confirm"
+        },
+        {
+          "field": "stale / unknown",
+          "answer": "Cannot verify current state",
+          "evidence": "explicit missing/stale reason",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No model confidence, actual device result or physical action was measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Only one of five fixtures qualifies as a recent reported snapshot",
+      "subtitle": "These are contract categories, not device-availability statistics.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "recent reported",
+          "Can quote recent reported value?",
+          "recent_report",
+          "Quote with caveat"
+        ],
+        [
+          "desired accepted",
+          "Can quote recent reported value?",
+          "requested_not_reported",
+          "Do not claim now ✕"
+        ],
+        [
+          "late upload",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ],
+        [
+          "no observation clock",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ],
+        [
+          "different firmware",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ]
+      ],
+      "notes": [
+        "✕ Marks a forbidden current-state claim, not an observed cloud failure.",
+        "The local code trusts upstream device authorization and report provenance; it does not authenticate hardware."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "A fresh upload cannot make an old observation fresh",
+      "subtitle": "Property update metadata is not automatically a sensor observation timestamp.",
+      "input": "{\n  \"source\": \"reported\",\n  \"observed_age_s\": 3600,\n  \"receipt_age_s\": 0,\n  \"freshness_policy_s\": 120,\n  \"configuration\": \"display-fw2\"\n}",
+      "transition": "deterministic reported-evidence assessment",
+      "verifier": "bind authorized device and requested property\nverify current model/firmware capability profile\ndesired => requested_not_reported\nmissing/untrusted/stale observation => unverified\n<answer> recent_report is a last-known snapshot only",
+      "notes": [
+        "Azure desired/reported version counters and AWS shadow versions have different scopes; never compare them as one universal acknowledgment."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Later receipt and different firmware do not inherit approval",
+      "subtitle": "Perturbed fixtures, not a hardware or cloud benchmark.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Observation age",
+          "60s → recent",
+          "3,600s → unverified",
+          "not a score"
+        ],
+        [
+          "Cloud receipt age",
+          "1s",
+          "0s with old observation",
+          "still unverified"
+        ],
+        [
+          "Firmware",
+          "fw2 supported",
+          "fw1 unverified",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "Clock trust and freshness thresholds must be designed for the actual product."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Fast speech cannot prove fresh device evidence",
+      "subtitle": "Measure evidence age and audible answer separately.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "STATE OBSERVATION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native speech + state tool",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Cascaded evidence readback",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed support agent",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "A cloud read returning 200 is not a device command acknowledgment."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1300 includes assumed unknown-state human review",
+      "subtitle": "10,000 support minutes; 2,000 cases; 10% unknown-state review assumed.",
+      "good": [
+        "Read-only first",
+        "Scoped device and firmware",
+        "Time-qualified reported facts",
+        "Honest unknown-state escalation"
+      ],
+      "bad": [
+        "Desired equals completed",
+        "Connected means current truth",
+        "Receipt clock as observation",
+        "Unscoped physical control"
+      ],
+      "readiness": "SYNTHETIC DEMO · no device/cloud calls or commands\nRead-only notification preference, not safety-critical control\nRates and freshness policy assumed; production clocks unverified\nCode: device-evidence.mjs; tests: device-evidence.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "Do not diagnose safety-critical equipment or recommend physical repair from this evidence model."
+      ]
+    }
+  ]
+}

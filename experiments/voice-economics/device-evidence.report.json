@@ -1,0 +1,351 @@
+{
+  "topic": "smart-device-reported-evidence",
+  "title": "智能硬件语音客服：云端请求不等于设备已完成",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "device_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_device_freshness": null,
+  "nowMs": 1798050000000,
+  "maxAgeSeconds": 120,
+  "scope": {
+    "deviceId": "demo-display",
+    "configurationId": "display-fw2",
+    "approvedConfigurations": [
+      "display-fw2"
+    ]
+  },
+  "results": [
+    {
+      "name": "recent reported",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "recent_report",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "ageSeconds": 60,
+        "reason": "last_reported_snapshot_not_physical_now_guarantee"
+      }
+    },
+    {
+      "name": "desired accepted",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "desired",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "requested_not_reported",
+        "value": null,
+        "reason": "desired_is_not_device_confirmation"
+      }
+    },
+    {
+      "name": "late upload",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798046400000,
+        "receivedAtMs": 1798050000000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "observation_stale"
+      }
+    },
+    {
+      "name": "no observation clock",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw2",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": null,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "observation_time_missing"
+      }
+    },
+    {
+      "name": "different firmware",
+      "evidence": {
+        "deviceId": "demo-display",
+        "configurationId": "display-fw1",
+        "property": "notificationsEnabled",
+        "source": "reported",
+        "value": true,
+        "observedAtMs": 1798049940000,
+        "receivedAtMs": 1798049999000,
+        "observationClockTrusted": true
+      },
+      "result": {
+        "status": "unverified",
+        "value": null,
+        "reason": "configuration_not_verified"
+      }
+    }
+  ],
+  "budgetInput": {
+    "supportMinutes": 10000,
+    "minutesPerCase": 5,
+    "voiceRate": 0.08,
+    "stateQueryRatePerCase": 0.02,
+    "compatibilityRatePerCase": 0.005,
+    "unknownFraction": 0.1,
+    "humanMinutesPerUnknown": 3,
+    "humanRate": 0.5,
+    "fixed": 150
+  },
+  "budget": {
+    "voice": 800,
+    "state": 40,
+    "compatibility": 10,
+    "review": 300,
+    "fixed": 150,
+    "total": 1300
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins",
+    "https://learn.microsoft.com/en-us/azure/iot-hub/manage-device-twins",
+    "https://learn.microsoft.com/en-us/azure/iot-hub/monitor-device-connection-state",
+    "https://docs.aws.amazon.com/iot/latest/developerguide/iot-device-shadows.html"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SMART DEVICE SUPPORT",
+      "headline": "期望、上报与此刻真实状态，是不同事实",
+      "subtitle": "只读语音客服契约，示例仅通知偏好。",
+      "columns": [
+        {
+          "title": "检查",
+          "lines": [
+            "Authorized device",
+            "Exact model/firmware profile",
+            "Reported versus desired",
+            "Observation versus receipt clock"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"device\": \"demo-display\",\n  \"configuration\": \"display-fw2\",\n  \"property\": \"notificationsEnabled\",\n  \"max_age_s\": 120\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "5 local fixtures",
+            "1 recent reported snapshot",
+            "Device/provider calls: 0",
+            "USD 1300 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 120秒仅为假设策略，不是IoT或语音SLA。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: NOTIFICATION PREFERENCE",
+      "headline": "近期上报只能带观察时间引用",
+      "subtitle": "不把最后已知快照说成此刻物理保证。",
+      "quote": "我的显示终端通知偏好实际改了吗？",
+      "decisions": [
+        {
+          "field": "desired",
+          "answer": "Requested, not reported",
+          "evidence": "backend requested state",
+          "action": "Confirm"
+        },
+        {
+          "field": "recent reported",
+          "answer": "Quote last reported value and observation time",
+          "evidence": "scoped configuration + age check",
+          "action": "Confirm"
+        },
+        {
+          "field": "stale / unknown",
+          "answer": "Cannot verify current state",
+          "evidence": "explicit missing/stale reason",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测模型confidence、实际设备结果，不执行物理动作。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "五个样例只有一个具备近期上报证据",
+      "subtitle": "契约分类，不是设备可用性统计。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "recent reported",
+          "Can quote recent reported value?",
+          "recent_report",
+          "Quote with caveat"
+        ],
+        [
+          "desired accepted",
+          "Can quote recent reported value?",
+          "requested_not_reported",
+          "Do not claim now ✕"
+        ],
+        [
+          "late upload",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ],
+        [
+          "no observation clock",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ],
+        [
+          "different firmware",
+          "Can quote recent reported value?",
+          "unverified",
+          "Do not claim now ✕"
+        ]
+      ],
+      "notes": [
+        "✕为禁止的此刻状态承诺，不是实测云故障。",
+        "本地代码依赖上游设备授权与来源核验，不认证硬件。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "新上传不能把旧观察变新",
+      "subtitle": "属性更新元数据不自动等于观察时间。",
+      "input": "{\n  \"source\": \"reported\",\n  \"observed_age_s\": 3600,\n  \"receipt_age_s\": 0,\n  \"freshness_policy_s\": 120,\n  \"configuration\": \"display-fw2\"\n}",
+      "transition": "deterministic reported-evidence assessment",
+      "verifier": "bind authorized device and requested property\nverify current model/firmware capability profile\ndesired => requested_not_reported\nmissing/untrusted/stale observation => unverified\n<answer> recent_report is a last-known snapshot only",
+      "notes": [
+        "Azure desired/reported计数与AWS shadow版本作用域不同，不能当通用回执互比。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "较新接收时间与不同固件不继承可信结论",
+      "subtitle": "扰动样例，不是硬件或云benchmark。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Observation age",
+          "60s → recent",
+          "3,600s → unverified",
+          "not a score"
+        ],
+        [
+          "Cloud receipt age",
+          "1s",
+          "0s with old observation",
+          "still unverified"
+        ],
+        [
+          "Firmware",
+          "fw2 supported",
+          "fw1 unverified",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "时钟可信度与新鲜度阈值须按真实产品设计。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "语音再快，也不能证明设备证据新鲜",
+      "subtitle": "证据年龄与可听答复分别量测。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "STATE OBSERVATION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native speech + state tool",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Cascaded evidence readback",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed support agent",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "云读取200不等于设备命令回执。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "合成USD1300包含未知状态人工核对",
+      "subtitle": "10,000客服分钟、2,000案件；假设10%未知需核对。",
+      "good": [
+        "优先只读",
+        "绑定设备与固件",
+        "带时间限定的上报事实",
+        "未知如实转人工"
+      ],
+      "bad": [
+        "期望等于完成",
+        "connected等于当前真相",
+        "接收时钟当观察时钟",
+        "无范围物理控制"
+      ],
+      "readiness": "SYNTHETIC DEMO · no device/cloud calls or commands\nRead-only notification preference, not safety-critical control\nRates and freshness policy assumed; production clocks unverified\nCode: device-evidence.mjs; tests: device-evidence.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "不由此证据模型诊断安全关键设备或提供物理维修指导。"
+      ]
+    }
+  ]
+}

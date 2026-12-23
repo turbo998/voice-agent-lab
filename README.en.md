@@ -14,6 +14,8 @@
 
 [Employee voice-to-trusted-screen approval](./docs/employee-voice-secure-screen-approval-selection-faq.en.md) · [中文](./docs/employee-voice-secure-screen-approval-selection-faq.md) · [English seven cards](./site/economics/approval-cards.html): separate conversation identity, step-up and exact-draft approval; reuse the synthetic Business gate without claiming IdP measurements.
 
+[Smart-device voice support evidence](./docs/smart-device-voice-reported-state-evidence-selection-faq.en.md) · [中文](./docs/smart-device-voice-reported-state-evidence-selection-faq.md) · [English seven cards](./site/economics/device-evidence-cards.html): separate desired, reported and observation time; a new receipt cannot refresh an old device observation.
+
 ## Evidence-first enterprise voice topics
 
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.
