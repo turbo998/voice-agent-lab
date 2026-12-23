@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[语音staging与项目隔离工作台](./site/workflows/staging-boundary.html) · [中文FAQ](./docs/voice-staging-project-isolation-selection-faq.md) · [English](./docs/voice-staging-project-isolation-selection-faq.en.md)：命名部署不等于凭据隔离、常暖或生产drain；不操作云与真实凭据。
+
 [语音验收测试平面工作台](./site/workflows/simulation-plane.html) · [中文FAQ](./docs/voice-simulation-test-plane-selection-faq.md) · [English](./docs/voice-simulation-test-plane-selection-faq.en.md)：区分离线业务断言、文本/音频模拟和真实客户端验收；只做本地规划，不运行模拟器或上传源码。
 
 [跨通话记忆与CRM事实工作台](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md)：区分联系人关联、续聊上下文、读写生命周期与业务权威；无真实客户操作。

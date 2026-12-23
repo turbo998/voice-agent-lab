@@ -1,0 +1,44 @@
+{
+  "title": "Voice staging needs more than a deployment name",
+  "description": "Optional enterprise test reference: routing, credential/IAM scope, synthetic business state and custom telemetry need independent evidence. No cloud changes or credential access occur.",
+  "subtitle": "A named deployment is not a hard secret boundary or a measured production SLO",
+  "nodes": [
+    {"x":40,"y":170,"width":370,"height":150,"lines":["Reviewed test target","Project / agent / deployment","SDK registration verified"]},
+    {"x":535,"y":170,"width":370,"height":150,"lines":["Chosen trust boundary","Shared / separate project","IAM and keys reviewed"]},
+    {"x":1030,"y":170,"width":370,"height":150,"icon":"10042-icon-service-API-Management-Services.svg","lines":["API Management + app","Synthetic test tools","No production writes"]},
+    {"x":1030,"y":455,"width":370,"height":160,"icon":"10121-icon-service-Azure-Cosmos-DB.svg","lines":["Cosmos DB: test data","Separate business state","No customer records"]},
+    {"x":535,"y":455,"width":370,"height":160,"lines":["Lifecycle qualification","Sleep / warm / redeploy","Active-session policy"]},
+    {"x":40,"y":455,"width":370,"height":160,"icon":"00012-icon-service-Application-Insights.svg","lines":["Application Insights","Custom environment logs","Not built-in coverage"]}
+  ],
+  "edges": [
+    {"path":"M410 240 H530","x":425,"y":220,"label":"scope"},
+    {"path":"M905 240 H1025","x":918,"y":220,"label":"test tools"},
+    {"path":"M1215 320 V450","x":1232,"y":390,"label":"test state"},
+    {"path":"M720 320 V450","x":737,"y":390,"label":"lifecycle"},
+    {"path":"M535 535 H415","x":425,"y":514,"label":"evidence"}
+  ],
+  "notes": [
+    "Azure application reference only; this does not describe LiveKit Cloud internals.",
+    "Same-agent named deployments share secrets; project names do not prove external tool isolation.",
+    "Review real routes, accounts, lifecycle and telemetry before any separately authorized deployment."
+  ],
+  "zh": {
+    "title":"语音预生产，不只需要一个部署名称",
+    "description":"企业测试参考：路由、身份/凭据范围、合成业务状态与自有遥测分别举证；不执行云变更或读取凭据。",
+    "subtitle":"命名部署不等于硬凭据隔离，更不是已测生产SLO",
+    "nodeLines":[
+      ["经审查的测试目标","项目、Agent与部署","SDK注册路径已核验"],
+      ["选择信任边界","共享或独立测试项目","IAM与凭据分别审查"],
+      ["API Management + 应用","合成测试工具","不写生产业务"],
+      ["Cosmos DB测试数据","独立业务状态","无客户记录"],
+      ["生命周期核验","休眠、常暖与重部署","活跃会话处置策略"],
+      ["Application Insights","自有环境维度日志","非内置指标覆盖"]
+    ],
+    "edgeLabels":["范围","测试工具","测试状态","生命周期","证据"],
+    "notes":[
+      "Azure只是应用参考，不表示LiveKit Cloud内部部署。",
+      "同Agent命名部署共享secret；项目名称也不证明外部业务工具已隔离。",
+      "实际路由、账号、生命周期与遥测评审通过后，仍需独立批准部署。"
+    ]
+  }
+}

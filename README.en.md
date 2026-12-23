@@ -24,6 +24,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Voice staging and project-isolation workbench](./site/workflows/staging-boundary.html) · [中文FAQ](./docs/voice-staging-project-isolation-selection-faq.md) · [English](./docs/voice-staging-project-isolation-selection-faq.en.md): named deployment does not establish credential isolation, warmth or production drain; no cloud/credential operations.
+
 [Voice acceptance test-plane workbench](./site/workflows/simulation-plane.html) · [中文FAQ](./docs/voice-simulation-test-plane-selection-faq.md) · [English](./docs/voice-simulation-test-plane-selection-faq.en.md): distinguish offline business assertions, text/audio simulation and real-client acceptance; local planning only, with no simulator execution or source upload.
 
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.

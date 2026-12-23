@@ -8,6 +8,8 @@ This catalog indexes all curated **Enterprise Voice & Multimodal AI Solution Arc
 
 ## Evidence-first enterprise voice topics
 
+[Voice UAT environment boundaries](./voice-staging-project-isolation-selection-faq.en.md) · [中文](./voice-staging-project-isolation-selection-faq.md) · [Offline workbench](../site/workflows/staging-boundary.html) · [Architecture](../site/workflows/staging-boundary-architecture.svg): qualify credentials, lifecycle and telemetry across named deployments, separate projects and self-hosting.
+
 [Voice acceptance test planes](./voice-simulation-test-plane-selection-faq.en.md) · [中文](./voice-simulation-test-plane-selection-faq.md) · [Offline workbench](../site/workflows/simulation-plane.html) · [Official-icon architecture](../site/workflows/simulation-plane-architecture.svg): distinguish fixtures, text/audio simulation and real clients; no external simulations or source uploads.
 
 [Five-topic decision workbench, synthetic budgets and presentation fallback](../site/enterprise-voice-decision-hub.html) · [中文](../site/enterprise-voice-decision-hub.zh-CN.html). Missing measurements are not zero; budgets are not vendor measurements.

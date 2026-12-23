@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Staging names do not establish isolation</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE UAT</small><h1>1 staging name does not isolate routing, credentials and lifecycle</h1><p>Choose a trust boundary before choosing a convenient deployment command.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Options</h3>
+<p>Same-agent deployment</p><p>Separate test project</p><p>Self-hosted test</p></section><section><h3>Review contract</h3>
+<pre>{&quot;route&quot;:&quot;verified&quot;,
+&quot;data&quot;:&quot;synthetic&quot;,
+&quot;secrets&quot;:&quot;reviewed&quot;,
+&quot;operations&quot;:0}</pre></section><section><h3>Unknown</h3>
+<p>Actual isolation: null</p><p>Session survival: null</p><p>First audio: null</p><p>Cloud changes: 0</p></section></div><aside>SYNTHETIC DEMO · No deployment, source upload, key listing or credential access.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: STAGING IS READY</small><h1>Named deployments currently share an agent's secrets</h1><p>Traffic separation is not a hard credential boundary.</p></header>
+<div class="evidence"><blockquote>Can UAT safely use a staging deployment merely because production traffic goes elsewhere?</blockquote><section class="decision">
+<b>Credentials</b> <span class="pill">choice</span><p>Review the actual shared trust boundary</p>
+<small>a key prefix does not deny other keys · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Routing</b> <span class="pill">choice</span><p>Verify the namespace-capable SDK</p>
+<small>older workers can register as production · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Live calls</b> <span class="pill">choice</span><p>Non-production redeploy disconnects them</p>
+<small>production drain is not inherited · Confidence: not measured · Send to a human</small></section><aside>These facts are documented capabilities, not a penetration test or actual tenant inspection.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>7 local plans keep routing and missing evidence as review gates</h1><p>A true fixture flag is not independent operational proof.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>OPTION</th><th>BLOCKERS</th><th>ACTION</th></tr></thead><tbody><tr><td>shared-review</td><td>shared-named-deployment</td><td>0</td><td>Human review</td></tr><tr><td>hard-isolation</td><td>shared-named-deployment</td><td>1</td><td>Hold</td></tr><tr><td>routing</td><td>shared-named-deployment</td><td>1</td><td>Hold</td></tr><tr><td>active-sessions</td><td>shared-named-deployment</td><td>1</td><td>Hold</td></tr><tr><td>always-warm</td><td>shared-named-deployment</td><td>1</td><td>Hold</td></tr><tr><td>project-unverified</td><td>separate-test-project</td><td>1</td><td>Hold</td></tr><tr><td>self-hosted-unverified</td><td>self-hosted-test</td><td>1</td><td>Hold</td></tr></tbody></table><aside>No actual cloud operation or secret access occurs, including in the reviewable case.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Missing deployment metrics are not zero errors</h1><p>Built-in Agent Insights currently emits production metrics only.</p></header>
+<div class="evidence"><pre>{
+  &quot;target&quot;: &quot;explicit test scope&quot;,
+  &quot;backend&quot;: &quot;synthetic&quot;,
+  &quot;telemetry&quot;: &quot;review per environment&quot;,
+  &quot;operations&quot;: 0
+}</pre><p class="arrow">↓ local checklist, not a deployment controller</p><pre>Verify project / agent / deployment routing
+Review operator and credential scopes
+Isolate tool backends and test data
+Qualify warm / sleep / redeploy / drain behavior
+Capture explicit per-environment evidence
+&lt;answer&gt; human review only; actual proof null</pre><aside>Separate projects and self-hosting still need real IAM, data, model-key and lifecycle verification.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Changing a shared-trust requirement to hard isolation must hold the plan</h1><p>The deployment name did not change; the acceptance requirement did.</p></header>
+<div class="evidence"><table><thead><tr><th>REQUIREMENT</th><th>ORIGINAL PLAN</th><th>PERTURBED PLAN</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Secret boundary</td><td>shared trust review</td><td>hard isolation: hold</td><td>not a score</td></tr><tr><td>Session survival</td><td>interruptible</td><td>must survive: hold</td><td>not a score</td></tr><tr><td>Idle behavior</td><td>sleep acceptable</td><td>always warm: hold</td><td>not a score</td></tr><tr><td>Actual isolation</td><td>null</td><td>null</td><td>not executed</td></tr></tbody></table><aside>No empirical isolation strength ranking is inferred.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>A declared 20-slot pool minus 18 reserved leaves 2 test slots</h1><p>Hypothetical session pool, not discovered quota or measured latency.</p></header>
+<div class="evidence"><table><thead><tr><th>TEST REQUEST</th><th>AVAILABLE</th><th>PLAN</th><th>OBSERVED P95</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>Review</td><td>not measured</td></tr><tr><td>10</td><td>2</td><td>Hold</td><td>not measured</td></tr><tr><td>40</td><td>2</td><td>Hold</td><td>not measured</td></tr></tbody></table><aside>Deployment count, model concurrency and RPM/TPM are different limits. No capacity is reserved here.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 320.96 is a specified test subtotal, not an isolated environment</h1><p>All rates are hypothetical; plan fees remain unpriced.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Shared-trust synthetic tests</p><p>Separately verified project controls</p><p>Explicit lifecycle acceptance</p><p>Environment-specific telemetry</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Prefix means credential isolation</p><p>Paid staging stays warm</p><p>Non-prod inherits drain</p><p>Missing metrics mean no errors</p></section></div><pre>SYNTHETIC PLAN · cloud changes / key reads / model calls:0
+Test audio200min *0.10 + awake12h *0.08 + upkeep300
+Specified subtotal320.96; plan fees and full TCO:null
+Actual isolation / P95 / session survival:null
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: 1f288d8396f1af5041ae5bf5304d9b29bc15f36e9f4fcc1cef99afc715d4f5f3</pre><aside>Late source-only round; frozen fourteen-topic homepage payload is unchanged.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-staging-boundary</span><span>7 / 7</span></footer></article></main></body></html>

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "title": {"zh": "语音staging部署，不等于凭据隔离或生产生命周期", "en": "Voice staging deployments do not imply credential isolation or production lifecycle"},
+  "summary": {"zh": "比较同Agent命名部署、独立测试项目与自托管环境；路由SDK、共享密钥、冷启动、重部署断连与遥测逐项核验。", "en": "Compare named deployments, separate test projects and self-hosted environments. Review routing SDK, shared secrets, cold starts, redeploy disconnects and telemetry."},
+  "model": "staging-boundary.mjs", "controller": "staging-boundary-controller.mjs",
+  "parentWorkbenchUrl": "https://turbo998.github.io/voice-agent-lab/",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-staging-project-isolation-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-staging-project-isolation-selection-faq.en.md",
+  "diagram": "staging-boundary-architecture.svg",
+  "diagramAlt": "Optional enterprise test reference separates deployment routing, project/operator credentials, synthetic business backends and environment-specific telemetry. No actual deployment or secret access occurs.",
+  "scenarios": [
+    {"id": "shared-review", "zh": "共享信任边界，只能进入人工评审", "en": "Shared-trust plan, human review only"},
+    {"id": "hard-isolation", "zh": "命名部署不能满足硬凭据隔离", "en": "Named deployment cannot satisfy hard credential isolation"},
+    {"id": "routing", "zh": "SDK/路由未核验，目标名称不够", "en": "Unverified SDK/routing, name alone is insufficient"},
+    {"id": "active-sessions", "zh": "非生产重部署不提供活跃会话drain", "en": "Non-production redeploy does not drain active sessions"},
+    {"id": "always-warm", "zh": "付费非生产部署仍会休眠", "en": "Paid non-production deployments still sleep"},
+    {"id": "project-unverified", "zh": "独立项目不自动证明凭据/业务隔离", "en": "Separate project still needs credential/business evidence"},
+    {"id": "self-hosted-unverified", "zh": "自托管生命周期也要核验", "en": "Self-hosted lifecycle also needs review"}
+  ],
+  "limitations": {"zh": "只评审本地合成计划；不部署、不列密钥、不读取凭据、不发模型请求，也不证明真实隔离、会话存续或时延。", "en": "Local synthetic planning only: no deployment, key listing, credential access, model requests or actual isolation/session-survival/latency proof."},
+  "inputs": [
+    {"id": "audioMinutes", "value": 200, "zh": "独立声明的计划测试音频分钟", "en": "Explicit planned test audio minutes"},
+    {"id": "awakeHours", "value": 12, "zh": "计划唤醒计算小时", "en": "Planned awake compute hours"},
+    {"id": "maintenance", "value": 300, "zh": "假设维护分摊USD", "en": "Hypothetical maintenance allocation USD"}
+  ],
+  "costNote": {"zh": "内部假设：测试音频$0.10/min、唤醒计算$0.08/h、维护$300。默认已列明小计$320.96；套餐、生产语音等未报价，完整TCO仍未知。", "en": "Internal assumptions: test audio $0.10/min, awake compute $0.08/hour, maintenance $300. Specified subtotal $320.96; plan fees and production voice are unpriced, complete TCO remains unknown."},
+  "headers": [{"zh": "路径", "en": "Path"}, {"zh": "适合", "en": "Good fit"}, {"zh": "不自动建立", "en": "Does not establish"}],
+  "rows": [
+    [{"zh": "同Agent命名部署", "en": "Same-agent named deployment"}, {"zh": "接受共享信任与可中断的合成测试", "en": "Shared-trust, interruptible synthetic testing"}, {"zh": "独立密钥、常暖、drain或生产级指标", "en": "Separate secrets, always-warm, drain or production metrics"}],
+    [{"zh": "独立测试项目", "en": "Separate test project"}, {"zh": "需要分开IAM/凭据/业务后端的设计", "en": "Design requiring separated IAM/keys/backends"}, {"zh": "仅项目名就有合格隔离或更多共享配额", "en": "Validated isolation or extra shared quotas from the name alone"}],
+    [{"zh": "自托管测试环境", "en": "Self-hosted test environment"}, {"zh": "需要自有部署、网络与运维控制", "en": "Owned deployment/network/operations controls"}, {"zh": "免模型费用、免治理或自动达到SLO", "en": "Free models/governance or automatic SLO compliance"}]
+  ],
+  "notes": [
+    {"zh": "当前同Agent各部署收到相同secret集合；前缀选择是应用约定，不是拒绝访问其他凭据。", "en": "Deployments of an agent receive the same secrets. Prefix selection is a convention, not denial of access to other credentials."},
+    {"zh": "非生产部署重启/重发即断活跃会话；不能套用生产最多一小时的drain。", "en": "Non-production restart/redeploy immediately disconnects sessions; production's up-to-one-hour drain does not apply."},
+    {"zh": "当前内置Insights仅生产发指标；没有staging指标不是0错误。", "en": "Built-in Insights currently emits production metrics only; absent staging metrics do not mean zero errors."}
+  ]
+}

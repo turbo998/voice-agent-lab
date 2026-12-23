@@ -1,0 +1,546 @@
+{
+  "topic": "voice-staging-boundary",
+  "title": "Staging names do not establish isolation",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_deployments": 0,
+  "actual_secrets_read": 0,
+  "actual_isolation_proof": null,
+  "first_audio_latency_ms": null,
+  "sourceInputSha256": {
+    "staging-boundary.mjs": "1dc4feec803e8161ea8f9153a21e2556ab433b4f7012883607ebab2cff5e9c28",
+    "staging-boundary-controller.mjs": "ce4c5e960d05500fce00a5682822b034b3618f0fa7e01fe3ed1c5e08b95c6067",
+    "staging-boundary-page.json": "f7a8468848f41104bf5683952050beee547a0fa4411b5048c62cfb2bb9533946",
+    "staging-boundary-architecture.json": "4dd26bc4cc392a730a0177370c37958cb9bd293428e7455fee50829b5d0d3f04"
+  },
+  "cases": [
+    {
+      "id": "shared-review",
+      "input": {
+        "mode": "shared-named-deployment",
+        "routeVerified": true,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "eligible-for-human-environment-review",
+        "blockers": [],
+        "documentedSharedSecretScope": true,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "hard-isolation",
+      "input": {
+        "mode": "shared-named-deployment",
+        "routeVerified": true,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": true,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "same-agent-deployments-share-secret-material"
+        ],
+        "documentedSharedSecretScope": true,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "routing",
+      "input": {
+        "mode": "shared-named-deployment",
+        "routeVerified": false,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "review-required:routeVerified"
+        ],
+        "documentedSharedSecretScope": true,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "active-sessions",
+      "input": {
+        "mode": "shared-named-deployment",
+        "routeVerified": true,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": true,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "nonproduction-redeploy-has-no-drain"
+        ],
+        "documentedSharedSecretScope": true,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "always-warm",
+      "input": {
+        "mode": "shared-named-deployment",
+        "routeVerified": true,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": true
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "nonproduction-scales-to-zero-on-all-plans"
+        ],
+        "documentedSharedSecretScope": true,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "project-unverified",
+      "input": {
+        "mode": "separate-test-project",
+        "routeVerified": true,
+        "credentialsReviewed": false,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": true,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "review-required:credentialsReviewed"
+        ],
+        "documentedSharedSecretScope": false,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    },
+    {
+      "id": "self-hosted-unverified",
+      "input": {
+        "mode": "self-hosted-test",
+        "routeVerified": true,
+        "credentialsReviewed": true,
+        "testDataAndToolsIsolated": true,
+        "telemetryReviewed": true,
+        "lifecycleReviewed": false,
+        "hardIsolationRequired": false,
+        "sessionsMustSurviveRedeploy": false,
+        "alwaysWarmRequired": false
+      },
+      "result": {
+        "status": "hold-environment-review",
+        "blockers": [
+          "review-required:lifecycleReviewed"
+        ],
+        "documentedSharedSecretScope": false,
+        "actualDeploymentChanges": 0,
+        "actualSecretsRead": 0,
+        "actualProviderCalls": 0,
+        "actualIsolationProof": null,
+        "actualSessionSurvival": null,
+        "actualCallerHeardLatencyMs": null,
+        "note": "Synthetic evidence checklist only. A project name, prefix or true input flag is not an implemented control or independent verification."
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "audioMinutes": 200,
+        "audioMinuteAllocation": 0.1,
+        "awakeHours": 12,
+        "computeHourAllocation": 0.08,
+        "maintenance": 300
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "testAudio": 20,
+          "awakeCompute": 0.96,
+          "maintenance": 300
+        },
+        "specified": 320.96,
+        "platformSubscription": null,
+        "completeContractTco": null,
+        "actualProviderCalls": 0,
+        "note": "Specified subtotal excludes unpriced plan fees, production voice, transport, storage, egress and tax. Nothing is provisioned."
+      }
+    },
+    {
+      "input": {
+        "audioMinutes": null,
+        "audioMinuteAllocation": 0.1,
+        "awakeHours": 12,
+        "computeHourAllocation": 0.08,
+        "maintenance": 300
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "testAudio": null,
+          "awakeCompute": 0.96,
+          "maintenance": 300
+        },
+        "specified": null,
+        "platformSubscription": null,
+        "completeContractTco": null,
+        "actualProviderCalls": 0,
+        "note": "Specified subtotal excludes unpriced plan fees, production voice, transport, storage, egress and tax. Nothing is provisioned."
+      }
+    }
+  ],
+  "concurrency": [
+    {
+      "input": {
+        "limit": 20,
+        "productionReserved": 18,
+        "otherTestsActive": 0,
+        "requested": 1
+      },
+      "result": {
+        "available": 2,
+        "status": "review-test-load",
+        "actualCapacityReserved": false,
+        "actualLoadTrials": 0,
+        "actualLatencyMs": null,
+        "note": "Hypothetical concurrent-session pool, not quota discovery/reservation. RPM/TPM constraints require different models."
+      }
+    },
+    {
+      "input": {
+        "limit": 20,
+        "productionReserved": 18,
+        "otherTestsActive": 0,
+        "requested": 10
+      },
+      "result": {
+        "available": 2,
+        "status": "hold-requested-load",
+        "actualCapacityReserved": false,
+        "actualLoadTrials": 0,
+        "actualLatencyMs": null,
+        "note": "Hypothetical concurrent-session pool, not quota discovery/reservation. RPM/TPM constraints require different models."
+      }
+    },
+    {
+      "input": {
+        "limit": 20,
+        "productionReserved": 18,
+        "otherTestsActive": 0,
+        "requested": 40
+      },
+      "result": {
+        "available": 2,
+        "status": "hold-requested-load",
+        "actualCapacityReserved": false,
+        "actualLoadTrials": 0,
+        "actualLatencyMs": null,
+        "note": "Hypothetical concurrent-session pool, not quota discovery/reservation. RPM/TPM constraints require different models."
+      }
+    }
+  ],
+  "verified_date": "2026-12-24",
+  "sources": [
+    "https://docs.livekit.io/deploy/agents/deployments.md",
+    "https://docs.livekit.io/deploy/agents/managing-deployments.md",
+    "https://docs.livekit.io/deploy/admin/quotas-and-limits.md",
+    "https://docs.livekit.io/reference/api/projects/keys/"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE UAT",
+      "headline": "1 staging name does not isolate routing, credentials and lifecycle",
+      "subtitle": "Choose a trust boundary before choosing a convenient deployment command.",
+      "columns": [
+        {
+          "title": "Options",
+          "lines": [
+            "Same-agent deployment",
+            "Separate test project",
+            "Self-hosted test"
+          ]
+        },
+        {
+          "title": "Review contract",
+          "code": "{\"route\":\"verified\",\n\"data\":\"synthetic\",\n\"secrets\":\"reviewed\",\n\"operations\":0}"
+        },
+        {
+          "title": "Unknown",
+          "lines": [
+            "Actual isolation: null",
+            "Session survival: null",
+            "First audio: null",
+            "Cloud changes: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No deployment, source upload, key listing or credential access."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: STAGING IS READY",
+      "headline": "Named deployments currently share an agent's secrets",
+      "subtitle": "Traffic separation is not a hard credential boundary.",
+      "quote": "Can UAT safely use a staging deployment merely because production traffic goes elsewhere?",
+      "decisions": [
+        {
+          "field": "Credentials",
+          "answer": "Review the actual shared trust boundary",
+          "evidence": "a key prefix does not deny other keys",
+          "action": "Confirm"
+        },
+        {
+          "field": "Routing",
+          "answer": "Verify the namespace-capable SDK",
+          "evidence": "older workers can register as production",
+          "action": "Confirm"
+        },
+        {
+          "field": "Live calls",
+          "answer": "Non-production redeploy disconnects them",
+          "evidence": "production drain is not inherited",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "These facts are documented capabilities, not a penetration test or actual tenant inspection."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "7 local plans keep routing and missing evidence as review gates",
+      "subtitle": "A true fixture flag is not independent operational proof.",
+      "headers": [
+        "CASE",
+        "OPTION",
+        "BLOCKERS",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "shared-review",
+          "shared-named-deployment",
+          "0",
+          "Human review"
+        ],
+        [
+          "hard-isolation",
+          "shared-named-deployment",
+          "1",
+          "Hold"
+        ],
+        [
+          "routing",
+          "shared-named-deployment",
+          "1",
+          "Hold"
+        ],
+        [
+          "active-sessions",
+          "shared-named-deployment",
+          "1",
+          "Hold"
+        ],
+        [
+          "always-warm",
+          "shared-named-deployment",
+          "1",
+          "Hold"
+        ],
+        [
+          "project-unverified",
+          "separate-test-project",
+          "1",
+          "Hold"
+        ],
+        [
+          "self-hosted-unverified",
+          "self-hosted-test",
+          "1",
+          "Hold"
+        ]
+      ],
+      "notes": [
+        "No actual cloud operation or secret access occurs, including in the reviewable case."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Missing deployment metrics are not zero errors",
+      "subtitle": "Built-in Agent Insights currently emits production metrics only.",
+      "input": "{\n  \"target\": \"explicit test scope\",\n  \"backend\": \"synthetic\",\n  \"telemetry\": \"review per environment\",\n  \"operations\": 0\n}",
+      "transition": "local checklist, not a deployment controller",
+      "verifier": "Verify project / agent / deployment routing\nReview operator and credential scopes\nIsolate tool backends and test data\nQualify warm / sleep / redeploy / drain behavior\nCapture explicit per-environment evidence\n<answer> human review only; actual proof null",
+      "notes": [
+        "Separate projects and self-hosting still need real IAM, data, model-key and lifecycle verification."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Changing a shared-trust requirement to hard isolation must hold the plan",
+      "subtitle": "The deployment name did not change; the acceptance requirement did.",
+      "headers": [
+        "REQUIREMENT",
+        "ORIGINAL PLAN",
+        "PERTURBED PLAN",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Secret boundary",
+          "shared trust review",
+          "hard isolation: hold",
+          "not a score"
+        ],
+        [
+          "Session survival",
+          "interruptible",
+          "must survive: hold",
+          "not a score"
+        ],
+        [
+          "Idle behavior",
+          "sleep acceptable",
+          "always warm: hold",
+          "not a score"
+        ],
+        [
+          "Actual isolation",
+          "null",
+          "null",
+          "not executed"
+        ]
+      ],
+      "notes": [
+        "No empirical isolation strength ranking is inferred."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "A declared 20-slot pool minus 18 reserved leaves 2 test slots",
+      "subtitle": "Hypothetical session pool, not discovered quota or measured latency.",
+      "unmeasured": true,
+      "headers": [
+        "TEST REQUEST",
+        "AVAILABLE",
+        "PLAN",
+        "OBSERVED P95"
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "Review",
+          "not measured"
+        ],
+        [
+          "10",
+          "2",
+          "Hold",
+          "not measured"
+        ],
+        [
+          "40",
+          "2",
+          "Hold",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "Deployment count, model concurrency and RPM/TPM are different limits. No capacity is reserved here."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 320.96 is a specified test subtotal, not an isolated environment",
+      "subtitle": "All rates are hypothetical; plan fees remain unpriced.",
+      "good": [
+        "Shared-trust synthetic tests",
+        "Separately verified project controls",
+        "Explicit lifecycle acceptance",
+        "Environment-specific telemetry"
+      ],
+      "bad": [
+        "Prefix means credential isolation",
+        "Paid staging stays warm",
+        "Non-prod inherits drain",
+        "Missing metrics mean no errors"
+      ],
+      "readiness": "SYNTHETIC PLAN · cloud changes / key reads / model calls:0\nTest audio200min *0.10 + awake12h *0.08 + upkeep300\nSpecified subtotal320.96; plan fees and full TCO:null\nActual isolation / P95 / session survival:null\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "Late source-only round; frozen fourteen-topic homepage payload is unchanged."
+      ]
+    }
+  ]
+}

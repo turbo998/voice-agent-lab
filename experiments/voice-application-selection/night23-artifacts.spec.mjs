@@ -7,6 +7,8 @@ import { test } from "@playwright/test";
 
 test.setTimeout(180000);
 const workbenches = [
+  { id: "staging-boundary", budget: "320.96", scenario: "hard-isolation", input: "audioMinutes", changed: "0", total: "300.96",
+    check: value => { assert.equal(value.decision.status, "hold-environment-review"); assert.equal(value.decision.actualSecretsRead, 0); } },
   { id: "simulation-plane", budget: "272.00", scenario: "text", input: "audioMinutes", changed: "0", total: "263.00",
     check: value => { assert.equal(value.decision.status, "hold-test-plan-review"); assert.equal(value.decision.actualProviderCalls, 0); } },
   { id: "mobile-lifecycle", budget: "1,960.00", scenario: "end-unknown", input: "cloudMinutes", changed: "10000", total: "1,800.00",
@@ -30,8 +32,8 @@ for (const item of workbenches) {
       await page.goto(url.href);
       assert.ok((await page.locator("#budget").innerText()).includes(item.budget));
       await page.locator("img").evaluateAll(images => Promise.all(images.map(image => image.decode())));
-      if (item.id === "simulation-plane" && width === 390 && theme === "light") {
-        await page.screenshot({ path: test.info().outputPath("simulation-plane-mobile.png"), fullPage: true });
+      if (["simulation-plane", "staging-boundary"].includes(item.id) && width === 390 && theme === "light") {
+        await page.screenshot({ path: test.info().outputPath(`${item.id}-mobile.png`), fullPage: true });
       }
       await page.locator("#scenario").selectOption(item.scenario);
       item.check(JSON.parse(await page.locator("#result").innerText()));

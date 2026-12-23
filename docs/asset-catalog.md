@@ -8,6 +8,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[语音UAT环境边界](./voice-staging-project-isolation-selection-faq.md) · [English](./voice-staging-project-isolation-selection-faq.en.md) · [离线工作台](../site/workflows/staging-boundary.html) · [架构](../site/workflows/staging-boundary-architecture.zh-CN.svg)：命名部署、独立项目与自托管的凭据、生命周期和观测责任分别核验。
+
 [语音验收测试平面](./voice-simulation-test-plane-selection-faq.md) · [English](./voice-simulation-test-plane-selection-faq.en.md) · [离线工作台](../site/workflows/simulation-plane.html) · [官方图标架构](../site/workflows/simulation-plane-architecture.zh-CN.svg)：区分本地fixture、文本/音频模拟与真实客户端；未运行外部模拟或上传源码。
 
 [五题应用选型工作台、合成预算与展示降级](../site/enterprise-voice-decision-hub.zh-CN.html) · [English](../site/enterprise-voice-decision-hub.html)。缺测不填零，不把预算当厂商实测。
