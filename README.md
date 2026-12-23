@@ -33,6 +33,8 @@
 
 [语音调查的明确评分与未回应](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.md) · [English](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.en.md) · [中文7-Card](./site/economics/survey-cards.zh-CN.html)：客户评分、推断情绪与业务解决分开；分数并列邀请、回应与完整分母。
 
+[员工语音转可信界面批准](./docs/employee-voice-secure-screen-approval-selection-faq.md) · [English](./docs/employee-voice-secure-screen-approval-selection-faq.en.md) · [中文7-Card](./site/economics/approval-cards.zh-CN.html)：会话身份、增强认证与具体草稿批准分开；复用既有合成Business门控，不伪造IdP实测。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

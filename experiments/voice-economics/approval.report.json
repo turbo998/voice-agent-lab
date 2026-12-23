@@ -1,0 +1,280 @@
+{
+  "topic": "voice-to-secure-screen-approval",
+  "title": "员工语音助手：说出请求不等于批准敏感动作",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "real_identity_provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_mfa_success": null,
+  "checks": [
+    {
+      "case": "spoken request without operator approval",
+      "result": "APPROVAL_REQUIRED"
+    },
+    {
+      "case": "different operator",
+      "result": "SESSION_NOT_FOUND"
+    },
+    {
+      "case": "wrong draft revision",
+      "result": "VERSION_CONFLICT"
+    },
+    {
+      "case": "three approved retries",
+      "result": "one synthetic ticket"
+    },
+    {
+      "case": "approval withdrawn",
+      "result": "APPROVAL_REQUIRED"
+    }
+  ],
+  "ticketsAfterRetries": 1,
+  "budgetInput": {
+    "assistantMinutes": 10000,
+    "minutesPerTask": 5,
+    "sensitiveFraction": 0.15,
+    "approvalWaitMinutes": 0.75,
+    "voiceRate": 0.08,
+    "approvalEventRate": 0.01,
+    "identityPolicyAllocation": 250,
+    "integrationAllocation": 300
+  },
+  "approvals": 300,
+  "budget": {
+    "baseVoice": 800,
+    "waitVoice": 18,
+    "approvalEvents": 3,
+    "identityPolicy": 250,
+    "integration": 300,
+    "total": 1371
+  },
+  "reused_code": [
+    "apps/retell-demo/server/business.ts",
+    "apps/retell-demo/server/store.ts"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/entra/identity-platform/developer-guide-conditional-access-authentication-context",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication",
+    "https://docs.livekit.io/frontends/build/authentication/"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · EMPLOYEE ASSISTANT",
+      "headline": "会话身份、增强认证与交易批准，是三道不同门",
+      "subtitle": "复用仓库合成Business模型，不实现身份服务。",
+      "columns": [
+        {
+          "title": "边界",
+          "lines": [
+            "Room access ≠ business authority",
+            "MFA ≠ approval of this draft",
+            "Server owns sensitive action",
+            "Business receipt ≠ spoken yes"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"draft\": \"synthetic\",\n  \"version\": 1,\n  \"approval\": \"separate operator surface\"\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "5 local checks",
+            "3 retries → 1 ticket",
+            "Real IdP calls: 0",
+            "USD 1371 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 仅MemoryStore工单流程；无员工系统、MFA或生产身份验证。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SENSITIVE REQUEST",
+      "headline": "语音助手准备草稿，可信业务界面批准",
+      "subtitle": "先核验人，再授权具体动作与草稿。",
+      "quote": "请准备这个请求，我会在已认证界面核对具体内容。",
+      "decisions": [
+        {
+          "field": "voice request",
+          "answer": "Draft only",
+          "evidence": "local APPROVAL_REQUIRED before approval",
+          "action": "Confirm"
+        },
+        {
+          "field": "step-up",
+          "answer": "Identity policy, not transaction consent",
+          "evidence": "requires actual configured IdP policy",
+          "action": "Confirm"
+        },
+        {
+          "field": "execution",
+          "answer": "Exact draft + authorized principal + current approval",
+          "evidence": "server-side business gate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测模型confidence、MFA可靠性或真实审批UX。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "五个本地检查复用既有审批与重试行为",
+      "subtitle": "合成工单演示，不覆盖报销或付款连接器。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "LOCAL RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "spoken request without operator approval",
+          "Existing Business gate",
+          "APPROVAL_REQUIRED",
+          "Denied ✕"
+        ],
+        [
+          "different operator",
+          "Existing Business gate",
+          "SESSION_NOT_FOUND",
+          "Denied ✕"
+        ],
+        [
+          "wrong draft revision",
+          "Existing Business gate",
+          "VERSION_CONFLICT",
+          "Denied ✕"
+        ],
+        [
+          "three approved retries",
+          "Existing Business gate",
+          "one synthetic ticket",
+          "Keep receipt"
+        ],
+        [
+          "approval withdrawn",
+          "Existing Business gate",
+          "APPROVAL_REQUIRED",
+          "Denied ✕"
+        ]
+      ],
+      "notes": [
+        "✕为预期拒绝样例，不是发现的漏洞。",
+        "HTTP认证、CSRF、租户隔离、真实IdP与外部原子写另行验证。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "LLM不获得给自己授权的工具",
+      "subtitle": "复用既有Business.execute与Business.approve分离。",
+      "input": "{\n  \"voice_tool\": \"draft_support_ticket\",\n  \"commit_args\": [\n    \"draft_id\",\n    \"version\"\n  ],\n  \"approval_surface\": \"authenticated operator\",\n  \"tokens_in_prompt\": false\n}",
+      "transition": "trusted identity + business authorization + receipt",
+      "verifier": "validate identity with established libraries outside the model\ncheck resource/action/policy and required step-up\nshow exact draft on trusted business UI\napprove current draft, not arbitrary future requests\n<answer> commit once; reconcile unknown external outcome",
+      "notes": [
+        "演示不实现claims验证、token签发或未知外部写恢复。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "批准不能跨主体、版本或撤回状态使用",
+      "subtitle": "仅本地应用行为，不是密码学或渗透评估。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Current approved draft",
+          "allowed",
+          "other operator denied",
+          "not a score"
+        ],
+        [
+          "Version 1",
+          "reviewable",
+          "version 2 denied",
+          "not a score"
+        ],
+        [
+          "Approved",
+          "current",
+          "revoked denied",
+          "not a score"
+        ],
+        [
+          "Retry",
+          "one attempt",
+          "three → one ticket",
+          "0 extra tickets"
+        ]
+      ],
+      "notes": [
+        "房间或Agent handoff本身不转移业务权限。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "人工批准等待，不是语音模型时延退化",
+      "subtitle": "可听响应、安全界面就绪与业务完成分别量测。",
+      "unmeasured": true,
+      "headers": [
+        "EVENT",
+        "OBSERVED TIME",
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Meaningful audio",
+          "null",
+          "client",
+          "not_measured"
+        ],
+        [
+          "Step-up / review",
+          "null",
+          "trusted UI",
+          "not_measured"
+        ],
+        [
+          "Verified business receipt",
+          "null",
+          "business backend",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "不能删掉用户审阅时间来宣传端到端业务SLA。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "合成USD1371计入审批等待与身份分摊",
+      "subtitle": "10,000助手分钟；假设300次审批、225分钟等待。",
+      "good": [
+        "已知可信业务界面",
+        "动作范围批准",
+        "最小模型上下文",
+        "当前政策与收据"
+      ],
+      "bad": [
+        "口头yes当MFA",
+        "房间token当CRM权限",
+        "所有用户共用作者高权限",
+        "把token/验证码读给模型"
+      ],
+      "readiness": "SYNTHETIC DEMO · no IdP, employee, payment or external write\nReuse existing Business + MemoryStore; no new auth protocol\nRates and wait times assumed; licenses/contracts not quoted\nRun: node --import tsx experiments/voice-economics/approval-report.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "身份可信度、授权与交易意图必须分别满足。"
+      ]
+    }
+  ]
+}

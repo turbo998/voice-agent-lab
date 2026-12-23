@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>员工语音助手：说出请求不等于批准敏感动作</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · EMPLOYEE ASSISTANT</small><h1>会话身份、增强认证与交易批准，是三道不同门</h1><p>复用仓库合成Business模型，不实现身份服务。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>边界</h3>
+<p>Room access ≠ business authority</p><p>MFA ≠ approval of this draft</p><p>Server owns sensitive action</p><p>Business receipt ≠ spoken yes</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;draft&quot;: &quot;synthetic&quot;,
+  &quot;version&quot;: 1,
+  &quot;approval&quot;: &quot;separate operator surface&quot;
+}</pre></section><section><h3>证据</h3>
+<p>5 local checks</p><p>3 retries → 1 ticket</p><p>Real IdP calls: 0</p><p>USD 1371 scenario</p></section></div><aside>SYNTHETIC DEMO · 仅MemoryStore工单流程；无员工系统、MFA或生产身份验证。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SENSITIVE REQUEST</small><h1>语音助手准备草稿，可信业务界面批准</h1><p>先核验人，再授权具体动作与草稿。</p></header>
+<div class="evidence"><blockquote>请准备这个请求，我会在已认证界面核对具体内容。</blockquote><section class="decision">
+<b>voice request</b> <span class="pill">choice</span><p>Draft only</p>
+<small>local APPROVAL_REQUIRED before approval · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>step-up</b> <span class="pill">choice</span><p>Identity policy, not transaction consent</p>
+<small>requires actual configured IdP policy · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>execution</b> <span class="pill">choice</span><p>Exact draft + authorized principal + current approval</p>
+<small>server-side business gate · Confidence: not measured · Send to a human</small></section><aside>未测模型confidence、MFA可靠性或真实审批UX。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>五个本地检查复用既有审批与重试行为</h1><p>合成工单演示，不覆盖报销或付款连接器。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>LOCAL RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>spoken request without operator approval</td><td>Existing Business gate</td><td>APPROVAL_REQUIRED</td><td>Denied ✕</td></tr><tr><td>different operator</td><td>Existing Business gate</td><td>SESSION_NOT_FOUND</td><td>Denied ✕</td></tr><tr><td>wrong draft revision</td><td>Existing Business gate</td><td>VERSION_CONFLICT</td><td>Denied ✕</td></tr><tr><td>three approved retries</td><td>Existing Business gate</td><td>one synthetic ticket</td><td>Keep receipt</td></tr><tr><td>approval withdrawn</td><td>Existing Business gate</td><td>APPROVAL_REQUIRED</td><td>Denied ✕</td></tr></tbody></table><aside>✕为预期拒绝样例，不是发现的漏洞。</aside><aside>HTTP认证、CSRF、租户隔离、真实IdP与外部原子写另行验证。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>LLM不获得给自己授权的工具</h1><p>复用既有Business.execute与Business.approve分离。</p></header>
+<div class="evidence"><pre>{
+  &quot;voice_tool&quot;: &quot;draft_support_ticket&quot;,
+  &quot;commit_args&quot;: [
+    &quot;draft_id&quot;,
+    &quot;version&quot;
+  ],
+  &quot;approval_surface&quot;: &quot;authenticated operator&quot;,
+  &quot;tokens_in_prompt&quot;: false
+}</pre><p class="arrow">↓ trusted identity + business authorization + receipt</p><pre>validate identity with established libraries outside the model
+check resource/action/policy and required step-up
+show exact draft on trusted business UI
+approve current draft, not arbitrary future requests
+&lt;answer&gt; commit once; reconcile unknown external outcome</pre><aside>演示不实现claims验证、token签发或未知外部写恢复。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>批准不能跨主体、版本或撤回状态使用</h1><p>仅本地应用行为，不是密码学或渗透评估。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Current approved draft</td><td>allowed</td><td>other operator denied</td><td>not a score</td></tr><tr><td>Version 1</td><td>reviewable</td><td>version 2 denied</td><td>not a score</td></tr><tr><td>Approved</td><td>current</td><td>revoked denied</td><td>not a score</td></tr><tr><td>Retry</td><td>one attempt</td><td>three → one ticket</td><td>0 extra tickets</td></tr></tbody></table><aside>房间或Agent handoff本身不转移业务权限。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>人工批准等待，不是语音模型时延退化</h1><p>可听响应、安全界面就绪与业务完成分别量测。</p></header>
+<div class="evidence"><table><thead><tr><th>EVENT</th><th>OBSERVED TIME</th><th>CLOCK</th><th>STATUS</th></tr></thead><tbody><tr><td>Meaningful audio</td><td>null</td><td>client</td><td>not_measured</td></tr><tr><td>Step-up / review</td><td>null</td><td>trusted UI</td><td>not_measured</td></tr><tr><td>Verified business receipt</td><td>null</td><td>business backend</td><td>not_measured</td></tr></tbody></table><aside>不能删掉用户审阅时间来宣传端到端业务SLA。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1371计入审批等待与身份分摊</h1><p>10,000助手分钟；假设300次审批、225分钟等待。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>已知可信业务界面</p><p>动作范围批准</p><p>最小模型上下文</p><p>当前政策与收据</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>口头yes当MFA</p><p>房间token当CRM权限</p><p>所有用户共用作者高权限</p><p>把token/验证码读给模型</p></section></div><pre>SYNTHETIC DEMO · no IdP, employee, payment or external write
+Reuse existing Business + MemoryStore; no new auth protocol
+Rates and wait times assumed; licenses/contracts not quoted
+Run: node --import tsx experiments/voice-economics/approval-report.mjs
+License: repository LICENSE
+Report SHA256: 03cc604d23a0a1f8657f0ad945932d08e803e83b374eab49157b18778ef37f11</pre><aside>身份可信度、授权与交易意图必须分别满足。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>7 / 7</span></footer></article></main></body></html>

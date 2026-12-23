@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice requests are not sensitive-action approvals</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · EMPLOYEE ASSISTANT</small><h1>Conversation identity, step-up and transaction approval are separate gates</h1><p>Reuse the repository's synthetic Business model; no identity service is implemented.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Boundaries</h3>
+<p>Room access ≠ business authority</p><p>MFA ≠ approval of this draft</p><p>Server owns sensitive action</p><p>Business receipt ≠ spoken yes</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;draft&quot;: &quot;synthetic&quot;,
+  &quot;version&quot;: 1,
+  &quot;approval&quot;: &quot;separate operator surface&quot;
+}</pre></section><section><h3>Evidence</h3>
+<p>5 local checks</p><p>3 retries → 1 ticket</p><p>Real IdP calls: 0</p><p>USD 1371 scenario</p></section></div><aside>SYNTHETIC DEMO · MemoryStore ticket workflow only; no employee system, MFA or production identity claim.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SENSITIVE REQUEST</small><h1>A voice assistant prepares; a verified business surface approves</h1><p>Authenticate the person, then authorize the exact action and draft.</p></header>
+<div class="evidence"><blockquote>Please prepare this request. I will review the exact details on the authenticated screen.</blockquote><section class="decision">
+<b>voice request</b> <span class="pill">choice</span><p>Draft only</p>
+<small>local APPROVAL_REQUIRED before approval · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>step-up</b> <span class="pill">choice</span><p>Identity policy, not transaction consent</p>
+<small>requires actual configured IdP policy · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>execution</b> <span class="pill">choice</span><p>Exact draft + authorized principal + current approval</p>
+<small>server-side business gate · Confidence: not measured · Send to a human</small></section><aside>No model confidence, MFA reliability or real approval UX has been measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Five local checks reuse existing approval and retry behavior</h1><p>A synthetic ticket demonstration, not coverage of an expense/payment connector.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>LOCAL RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>spoken request without operator approval</td><td>Existing Business gate</td><td>APPROVAL_REQUIRED</td><td>Denied ✕</td></tr><tr><td>different operator</td><td>Existing Business gate</td><td>SESSION_NOT_FOUND</td><td>Denied ✕</td></tr><tr><td>wrong draft revision</td><td>Existing Business gate</td><td>VERSION_CONFLICT</td><td>Denied ✕</td></tr><tr><td>three approved retries</td><td>Existing Business gate</td><td>one synthetic ticket</td><td>Keep receipt</td></tr><tr><td>approval withdrawn</td><td>Existing Business gate</td><td>APPROVAL_REQUIRED</td><td>Denied ✕</td></tr></tbody></table><aside>✕ Marks expected denied fixtures, not a discovered vulnerability.</aside><aside>HTTP authentication, CSRF, tenant isolation, real IdP and atomic external writes require their own verification.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>The LLM never receives a tool that grants itself approval</h1><p>Business.execute and Business.approve are separate existing operations.</p></header>
+<div class="evidence"><pre>{
+  &quot;voice_tool&quot;: &quot;draft_support_ticket&quot;,
+  &quot;commit_args&quot;: [
+    &quot;draft_id&quot;,
+    &quot;version&quot;
+  ],
+  &quot;approval_surface&quot;: &quot;authenticated operator&quot;,
+  &quot;tokens_in_prompt&quot;: false
+}</pre><p class="arrow">↓ trusted identity + business authorization + receipt</p><pre>validate identity with established libraries outside the model
+check resource/action/policy and required step-up
+show exact draft on trusted business UI
+approve current draft, not arbitrary future requests
+&lt;answer&gt; commit once; reconcile unknown external outcome</pre><aside>The demonstration does not implement claims validation, token issuance or unknown external-write recovery.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Approval does not survive owner, revision or revocation changes</h1><p>Local application behavior only, not a cryptographic or penetration assessment.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Current approved draft</td><td>allowed</td><td>other operator denied</td><td>not a score</td></tr><tr><td>Version 1</td><td>reviewable</td><td>version 2 denied</td><td>not a score</td></tr><tr><td>Approved</td><td>current</td><td>revoked denied</td><td>not a score</td></tr><tr><td>Retry</td><td>one attempt</td><td>three → one ticket</td><td>0 extra tickets</td></tr></tbody></table><aside>A room/agent handoff cannot transfer business authority by itself.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Human approval time is not a speech-model latency regression</h1><p>Measure audible response, secure-screen readiness and business completion separately.</p></header>
+<div class="evidence"><table><thead><tr><th>EVENT</th><th>OBSERVED TIME</th><th>CLOCK</th><th>STATUS</th></tr></thead><tbody><tr><td>Meaningful audio</td><td>null</td><td>client</td><td>not_measured</td></tr><tr><td>Step-up / review</td><td>null</td><td>trusted UI</td><td>not_measured</td></tr><tr><td>Verified business receipt</td><td>null</td><td>business backend</td><td>not_measured</td></tr></tbody></table><aside>Do not subtract a user's review time to advertise an end-to-end business SLA.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1371 includes assumed approval wait and identity allocation</h1><p>10,000 assistant minutes; 300 assumed approvals and 225 wait minutes.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Known authenticated business surface</p><p>Action-scoped approval</p><p>Minimal model context</p><p>Current policy and receipts</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Spoken yes as MFA</p><p>Room token as CRM permission</p><p>Maker credentials for all users</p><p>Token/OTP read aloud to the model</p></section></div><pre>SYNTHETIC DEMO · no IdP, employee, payment or external write
+Reuse existing Business + MemoryStore; no new auth protocol
+Rates and wait times assumed; licenses/contracts not quoted
+Run: node --import tsx experiments/voice-economics/approval-report.mjs
+License: repository LICENSE
+Report SHA256: c900acf1d653bb7073cc0505c09b9619b66817b05c306dc8a75e8ebe50a98ee9</pre><aside>Identity assurance, authorization and transaction intent must all be independently satisfied.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-to-secure-screen-approval</span><span>7 / 7</span></footer></article></main></body></html>

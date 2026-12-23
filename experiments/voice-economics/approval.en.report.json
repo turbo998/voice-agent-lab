@@ -1,0 +1,280 @@
+{
+  "topic": "voice-to-secure-screen-approval",
+  "title": "Voice requests are not sensitive-action approvals",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "real_identity_provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_mfa_success": null,
+  "checks": [
+    {
+      "case": "spoken request without operator approval",
+      "result": "APPROVAL_REQUIRED"
+    },
+    {
+      "case": "different operator",
+      "result": "SESSION_NOT_FOUND"
+    },
+    {
+      "case": "wrong draft revision",
+      "result": "VERSION_CONFLICT"
+    },
+    {
+      "case": "three approved retries",
+      "result": "one synthetic ticket"
+    },
+    {
+      "case": "approval withdrawn",
+      "result": "APPROVAL_REQUIRED"
+    }
+  ],
+  "ticketsAfterRetries": 1,
+  "budgetInput": {
+    "assistantMinutes": 10000,
+    "minutesPerTask": 5,
+    "sensitiveFraction": 0.15,
+    "approvalWaitMinutes": 0.75,
+    "voiceRate": 0.08,
+    "approvalEventRate": 0.01,
+    "identityPolicyAllocation": 250,
+    "integrationAllocation": 300
+  },
+  "approvals": 300,
+  "budget": {
+    "baseVoice": 800,
+    "waitVoice": 18,
+    "approvalEvents": 3,
+    "identityPolicy": 250,
+    "integration": 300,
+    "total": 1371
+  },
+  "reused_code": [
+    "apps/retell-demo/server/business.ts",
+    "apps/retell-demo/server/store.ts"
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/entra/identity-platform/developer-guide-conditional-access-authentication-context",
+    "https://learn.microsoft.com/en-us/microsoft-copilot-studio/configure-enduser-authentication",
+    "https://docs.livekit.io/frontends/build/authentication/"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · EMPLOYEE ASSISTANT",
+      "headline": "Conversation identity, step-up and transaction approval are separate gates",
+      "subtitle": "Reuse the repository's synthetic Business model; no identity service is implemented.",
+      "columns": [
+        {
+          "title": "Boundaries",
+          "lines": [
+            "Room access ≠ business authority",
+            "MFA ≠ approval of this draft",
+            "Server owns sensitive action",
+            "Business receipt ≠ spoken yes"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"draft\": \"synthetic\",\n  \"version\": 1,\n  \"approval\": \"separate operator surface\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "5 local checks",
+            "3 retries → 1 ticket",
+            "Real IdP calls: 0",
+            "USD 1371 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · MemoryStore ticket workflow only; no employee system, MFA or production identity claim."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SENSITIVE REQUEST",
+      "headline": "A voice assistant prepares; a verified business surface approves",
+      "subtitle": "Authenticate the person, then authorize the exact action and draft.",
+      "quote": "Please prepare this request. I will review the exact details on the authenticated screen.",
+      "decisions": [
+        {
+          "field": "voice request",
+          "answer": "Draft only",
+          "evidence": "local APPROVAL_REQUIRED before approval",
+          "action": "Confirm"
+        },
+        {
+          "field": "step-up",
+          "answer": "Identity policy, not transaction consent",
+          "evidence": "requires actual configured IdP policy",
+          "action": "Confirm"
+        },
+        {
+          "field": "execution",
+          "answer": "Exact draft + authorized principal + current approval",
+          "evidence": "server-side business gate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "No model confidence, MFA reliability or real approval UX has been measured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Five local checks reuse existing approval and retry behavior",
+      "subtitle": "A synthetic ticket demonstration, not coverage of an expense/payment connector.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "LOCAL RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "spoken request without operator approval",
+          "Existing Business gate",
+          "APPROVAL_REQUIRED",
+          "Denied ✕"
+        ],
+        [
+          "different operator",
+          "Existing Business gate",
+          "SESSION_NOT_FOUND",
+          "Denied ✕"
+        ],
+        [
+          "wrong draft revision",
+          "Existing Business gate",
+          "VERSION_CONFLICT",
+          "Denied ✕"
+        ],
+        [
+          "three approved retries",
+          "Existing Business gate",
+          "one synthetic ticket",
+          "Keep receipt"
+        ],
+        [
+          "approval withdrawn",
+          "Existing Business gate",
+          "APPROVAL_REQUIRED",
+          "Denied ✕"
+        ]
+      ],
+      "notes": [
+        "✕ Marks expected denied fixtures, not a discovered vulnerability.",
+        "HTTP authentication, CSRF, tenant isolation, real IdP and atomic external writes require their own verification."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "The LLM never receives a tool that grants itself approval",
+      "subtitle": "Business.execute and Business.approve are separate existing operations.",
+      "input": "{\n  \"voice_tool\": \"draft_support_ticket\",\n  \"commit_args\": [\n    \"draft_id\",\n    \"version\"\n  ],\n  \"approval_surface\": \"authenticated operator\",\n  \"tokens_in_prompt\": false\n}",
+      "transition": "trusted identity + business authorization + receipt",
+      "verifier": "validate identity with established libraries outside the model\ncheck resource/action/policy and required step-up\nshow exact draft on trusted business UI\napprove current draft, not arbitrary future requests\n<answer> commit once; reconcile unknown external outcome",
+      "notes": [
+        "The demonstration does not implement claims validation, token issuance or unknown external-write recovery."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Approval does not survive owner, revision or revocation changes",
+      "subtitle": "Local application behavior only, not a cryptographic or penetration assessment.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Current approved draft",
+          "allowed",
+          "other operator denied",
+          "not a score"
+        ],
+        [
+          "Version 1",
+          "reviewable",
+          "version 2 denied",
+          "not a score"
+        ],
+        [
+          "Approved",
+          "current",
+          "revoked denied",
+          "not a score"
+        ],
+        [
+          "Retry",
+          "one attempt",
+          "three → one ticket",
+          "0 extra tickets"
+        ]
+      ],
+      "notes": [
+        "A room/agent handoff cannot transfer business authority by itself."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Human approval time is not a speech-model latency regression",
+      "subtitle": "Measure audible response, secure-screen readiness and business completion separately.",
+      "unmeasured": true,
+      "headers": [
+        "EVENT",
+        "OBSERVED TIME",
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Meaningful audio",
+          "null",
+          "client",
+          "not_measured"
+        ],
+        [
+          "Step-up / review",
+          "null",
+          "trusted UI",
+          "not_measured"
+        ],
+        [
+          "Verified business receipt",
+          "null",
+          "business backend",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Do not subtract a user's review time to advertise an end-to-end business SLA."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1371 includes assumed approval wait and identity allocation",
+      "subtitle": "10,000 assistant minutes; 300 assumed approvals and 225 wait minutes.",
+      "good": [
+        "Known authenticated business surface",
+        "Action-scoped approval",
+        "Minimal model context",
+        "Current policy and receipts"
+      ],
+      "bad": [
+        "Spoken yes as MFA",
+        "Room token as CRM permission",
+        "Maker credentials for all users",
+        "Token/OTP read aloud to the model"
+      ],
+      "readiness": "SYNTHETIC DEMO · no IdP, employee, payment or external write\nReuse existing Business + MemoryStore; no new auth protocol\nRates and wait times assumed; licenses/contracts not quoted\nRun: node --import tsx experiments/voice-economics/approval-report.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "Identity assurance, authorization and transaction intent must all be independently satisfied."
+      ]
+    }
+  ]
+}

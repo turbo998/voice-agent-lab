@@ -12,6 +12,8 @@
 
 [Explicit voice-survey ratings and nonresponse](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.en.md) · [中文](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.md) · [English seven cards](./site/economics/survey-cards.html): separate customer ratings, inferred sentiment and business resolution; retain invitation, response and eligible denominators.
 
+[Employee voice-to-trusted-screen approval](./docs/employee-voice-secure-screen-approval-selection-faq.en.md) · [中文](./docs/employee-voice-secure-screen-approval-selection-faq.md) · [English seven cards](./site/economics/approval-cards.html): separate conversation identity, step-up and exact-draft approval; reuse the synthetic Business gate without claiming IdP measurements.
+
 ## Evidence-first enterprise voice topics
 
 [Voice fallback responsibility workbench](./site/workflows/fallback-scope.html) · [中文FAQ](./docs/voice-failover-scope-selection-faq.md) · [English](./docs/voice-failover-scope-selection-faq.en.md): distinguish service TTS, plugin and Python realtime adapters; component fallback is not seamless business recovery.
