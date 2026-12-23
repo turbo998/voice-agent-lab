@@ -66,7 +66,7 @@ footer{margin-top:32px;border-top:1px solid var(--cp-border);padding-top:20px}@m
 </style></head><body><main><header><nav><strong class="kicker">ENTERPRISE VOICE · APPLICATION DECISIONS</strong>
 <a href="voice-night-2026-12-23.html">English</a></nav>
 <h1>选完整语音服务，不只选一段好听的演示</h1>
-<p>本班企业应用研究：移动端生命周期、整通电话计量与对练角色可见性。</p>
+<p>本班10个独立应用专题：客服、员工助手、会议、对练与零售。</p>
 <div class="notice"><strong>合成架构教学，不是模型benchmark</strong>
 <p>无真实通话、真机试验或语音质量/时延实测；预算使用明确假设，不是完整报价。历史未发布成果不计作本班新研究。</p></div></header>
 <section class="grid" aria-label="独立应用专题"><article data-topic="mobile">
@@ -87,7 +87,49 @@ footer{margin-top:32px;border-top:1px solid var(--cp-border);padding-top:20px}@m
 <a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/sales-practice-role-coach-visibility-selection-faq.md">阅读选型FAQ</a>
 <a href="economics/practice-cards.zh-CN.html">七卡证据</a>
 </nav>
-<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/practice.report.json">封存合成输入与限制</a></p></article></section>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/practice.report.json">封存合成输入与限制</a></p></article><article data-topic="qa-coverage">
+<p class="kicker">应用 / 架构 / 选型</p><h2>先看覆盖率，再看QA通过率</h2>
+<p>提取、抽样质检、独立复核与业务事实分开；未知不补成成功。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-qa-coverage-review-selection-faq.md">阅读选型FAQ</a>
+<a href="workflows/qa-coverage-cards.zh-CN.html">七卡证据</a>
+<a href="workflows/qa-coverage.html">离线计算器与状态评审</a></nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-application-selection/qa-coverage.report.json">封存合成输入与限制</a></p></article><article data-topic="fallback-scope">
+<p class="kicker">应用 / 架构 / 选型</p><h2>模型fallback，不等于完整服务恢复</h2>
+<p>区分Inference、插件与Python逐轮Realtime；部分输出、音频缺口与业务重试分别核验。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-failover-scope-selection-faq.md">阅读选型FAQ</a>
+<a href="workflows/fallback-scope-cards.zh-CN.html">七卡证据</a>
+<a href="workflows/fallback-scope.html">离线计算器与状态评审</a></nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-application-selection/fallback-scope.report.json">封存合成输入与限制</a></p></article><article data-topic="terminology">
+<p class="kicker">应用 / 架构 / 选型</p><h2>术语发布要过识别、翻译与发音三段</h2>
+<p>固定版本、方向与实际路径；词表命中不证明完整同传质量。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/meeting-terminology-release-acceptance-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/terminology-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/terminology.report.json">封存合成输入与限制</a></p></article><article data-topic="avatar-funnel">
+<p class="kicker">应用 / 架构 / 选型</p><h2>数字人看完整访客漏斗与增量贡献</h2>
+<p>保留未启动、失败与回退访客；活动视频分钟不等于语音分钟或收入。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/retail-avatar-funnel-unit-economics-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/avatar-funnel-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/avatar-funnel.report.json">封存合成输入与限制</a></p></article><article data-topic="ownership">
+<p class="kicker">应用 / 架构 / 选型</p><h2>原生/级联与自建/托管，是两条选型轴</h2>
+<p>比较六平台运行责任与保留工程成本，不把假设交点当市场价格。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-orchestration-ownership-tco-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/ownership-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/ownership.report.json">封存合成输入与限制</a></p></article><article data-topic="survey">
+<p class="kicker">应用 / 架构 / 选型</p><h2>明确评分才进CSAT，没答也留在分母</h2>
+<p>回应者top-two不外推所有客户，情绪、拒答与含糊不伪造为评分。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-survey-explicit-rating-nonresponse-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/survey-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/survey.report.json">封存合成输入与限制</a></p></article><article data-topic="approval">
+<p class="kicker">应用 / 架构 / 选型</p><h2>语音转安全屏，仍需精确业务批准</h2>
+<p>会话身份、step-up与当前动作授权分别核验；离线断言不是IdP实测。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/employee-voice-secure-screen-approval-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/approval-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/approval.report.json">封存合成输入与限制</a></p></article></section>
 <footer><p>官方资料及发布元数据于2026-12-23核验；核验日不是功能首发日。精确来源与未决资格见各双语FAQ。</p>
 <nav><a href="https://github.com/turbo998/voice-agent-lab">来源仓库</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/LICENSE">仓库许可</a><a href="workflows/azure-icons-NOTICE.txt">官方图标来源与条款</a></nav>
 <p class="muted">AI-assisted research · provider inference calls 0 · independently_reproduced=false</p></footer></main></body></html>

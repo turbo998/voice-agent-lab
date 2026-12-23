@@ -13,6 +13,34 @@ const topics = [
     report: "voice-economics/practice",
     zh: ["私有教练反馈，不自动进入角色对话", "区分演员、教练和已批准学员反馈；本地投影只消费已验证的授权。"],
     en: ["Private coaching is not actor conversation", "Separate actor, coach and approved learner feedback. Local projection consumes already verified grants."] },
+  { id: "qa-coverage", faq: "voice-qa-coverage-review-selection-faq", cards: "workflows/qa-coverage-cards",
+    workbench: "workflows/qa-coverage.html", report: "voice-application-selection/qa-coverage",
+    zh: ["先看覆盖率，再看QA通过率", "提取、抽样质检、独立复核与业务事实分开；未知不补成成功。"],
+    en: ["Inspect coverage before QA pass rates", "Separate extraction, sampled evaluation, human review and business facts; unknown is not success."] },
+  { id: "fallback-scope", faq: "voice-failover-scope-selection-faq", cards: "workflows/fallback-scope-cards",
+    workbench: "workflows/fallback-scope.html", report: "voice-application-selection/fallback-scope",
+    zh: ["模型fallback，不等于完整服务恢复", "区分Inference、插件与Python逐轮Realtime；部分输出、音频缺口与业务重试分别核验。"],
+    en: ["Model fallback is not complete service recovery", "Separate Inference, plugins and Python turn-based realtime; qualify partial output, audio gaps and business retries."] },
+  { id: "terminology", faq: "meeting-terminology-release-acceptance-selection-faq", cards: "economics/terminology-cards",
+    report: "voice-economics/terminology",
+    zh: ["术语发布要过识别、翻译与发音三段", "固定版本、方向与实际路径；词表命中不证明完整同传质量。"],
+    en: ["Terminology needs recognition, translation and pronunciation", "Freeze revision, direction and route; vocabulary recognition alone does not establish interpretation quality."] },
+  { id: "avatar-funnel", faq: "retail-avatar-funnel-unit-economics-selection-faq", cards: "economics/avatar-funnel-cards",
+    report: "voice-economics/avatar-funnel",
+    zh: ["数字人看完整访客漏斗与增量贡献", "保留未启动、失败与回退访客；活动视频分钟不等于语音分钟或收入。"],
+    en: ["Evaluate the full avatar visitor funnel and contribution", "Retain nonstarts, failures and fallback visitors; active video minutes are not speech minutes or revenue."] },
+  { id: "ownership", faq: "voice-orchestration-ownership-tco-selection-faq", cards: "economics/ownership-cards",
+    report: "voice-economics/ownership",
+    zh: ["原生/级联与自建/托管，是两条选型轴", "比较六平台运行责任与保留工程成本，不把假设交点当市场价格。"],
+    en: ["Native/cascade and build/buy are separate axes", "Compare six-platform responsibilities and retained engineering; hypothetical crossover is not market pricing."] },
+  { id: "survey", faq: "voice-survey-explicit-rating-nonresponse-selection-faq", cards: "economics/survey-cards",
+    report: "voice-economics/survey",
+    zh: ["明确评分才进CSAT，没答也留在分母", "回应者top-two不外推所有客户，情绪、拒答与含糊不伪造为评分。"],
+    en: ["Only explicit ratings enter respondent CSAT", "Retain nonresponse denominators; sentiment, refusal and ambiguity are not invented ratings."] },
+  { id: "approval", faq: "employee-voice-secure-screen-approval-selection-faq", cards: "economics/approval-cards",
+    report: "voice-economics/approval",
+    zh: ["语音转安全屏，仍需精确业务批准", "会话身份、step-up与当前动作授权分别核验；离线断言不是IdP实测。"],
+    en: ["Voice-to-screen still needs exact-action approval", "Separate session identity, step-up and business authority; offline assertions are not live IdP evidence."] },
 ];
 const esc = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const template = await readFile(new URL("../../site/enterprise-voice-selection.html", import.meta.url), "utf8");
@@ -38,7 +66,7 @@ footer{margin-top:32px;border-top:1px solid var(--cp-border);padding-top:20px}@m
 </style></head><body><main><header><nav><strong class="kicker">ENTERPRISE VOICE · APPLICATION DECISIONS</strong>
 <a href="voice-night-2026-12-23${zh ? "" : ".zh-CN"}.html">${zh ? "English" : "中文"}</a></nav>
 <h1>${t("Design the complete voice service, not just a convincing demo", "选完整语音服务，不只选一段好听的演示")}</h1>
-<p>${t("Current-shift application research · mobile lifecycle, full-call meters and role-specific practice visibility.", "本班企业应用研究：移动端生命周期、整通电话计量与对练角色可见性。")}</p>
+<p>${t(`${topics.length} current-shift application topics · customer service, employee assistants, meetings, practice and retail.`, `本班${topics.length}个独立应用专题：客服、员工助手、会议、对练与零售。`)}</p>
 <div class="notice"><strong>${t("Synthetic architecture teaching, not a model benchmark", "合成架构教学，不是模型benchmark")}</strong>
 <p>${t("No real calls, mobile-device trials or measured speech quality/latency. Budgets use declared assumptions, not complete vendor quotes. Historical unpublished work is not counted as new research.", "无真实通话、真机试验或语音质量/时延实测；预算使用明确假设，不是完整报价。历史未发布成果不计作本班新研究。")}</p></div></header>
 <section class="grid" aria-label="${t("Independent application topics", "独立应用专题")}">${topics.map(topic => `<article data-topic="${topic.id}">
