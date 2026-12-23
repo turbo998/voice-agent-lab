@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "title": {"zh": "语音客服质检：先看覆盖率，再看漂亮的通过率", "en": "Voice QA: inspect coverage before the pass rate"},
+  "summary": {"zh": "通话结束、结构化提取、抽样质检、独立复核与真实业务结果分别建账；缺失不是通过，也不自动算失败。", "en": "Separate call ending, extraction, sampled QA, independent review and business outcomes. Missing evidence is neither a pass nor automatically a failure."},
+  "model": "qa-coverage.mjs",
+  "controller": "qa-coverage-controller.mjs",
+  "parentWorkbenchUrl": "https://turbo998.github.io/voice-agent-lab/",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-qa-coverage-review-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-qa-coverage-review-selection-faq.en.md",
+  "diagram": "qa-coverage-architecture.svg",
+  "diagramAlt": "Optional Azure post-call evaluation pipeline separates authorized evidence, queued evaluations, model labels, human adjudication and population coverage.",
+  "scenarios": [
+    {"id": "base", "zh": "180/200输出，不能代表全部2,000通", "en": "180/200 outputs do not represent all 2,000 calls"},
+    {"id": "missing-labels", "zh": "已处理也可能没有pass/fail标签", "en": "Completed evaluation can still lack a pass/fail label"},
+    {"id": "less-complete", "zh": "通过率变高，覆盖却下降", "en": "Higher pass rate with lower coverage"},
+    {"id": "no-review", "zh": "无人复核，不补成模型准确率", "en": "No human review does not establish evaluator accuracy"}
+  ],
+  "limitations": {"zh": "所有计数与标签均为合成输入；不评分真实客户/员工，不认证合规，也不估计全体通话真实质量。", "en": "All counts/labels are synthetic; no real customer/employee scoring, compliance certification or population-quality estimation."},
+  "inputs": [
+    {"id": "qaMinutes", "value": 900, "zh": "显式声明的QA计费分钟", "en": "Explicit QA-billable minutes"},
+    {"id": "reviewMinutes", "value": 250, "zh": "假设人工复核工作分钟", "en": "Hypothetical human-review work minutes"},
+    {"id": "operations", "value": 300, "zh": "假设质检运营分摊 USD", "en": "Hypothetical QA operations USD"}
+  ],
+  "costNote": {"zh": "QA公开组件$0.10/min；示例剩余额度显式假设0，人工$0.50/min与校准$120均为假设。默认$635只含列明QA/复核范围，非完整语音TCO；未知实际额度不当0。", "en": "Published QA component $0.10/minute; fixture explicitly assumes zero remaining credit. Review $0.50/minute and calibration $120 are hypothetical. Default $635 covers declared QA/review only, not full voice TCO."},
+  "headers": [{"zh": "路线", "en": "Route"}, {"zh": "用途", "en": "Purpose"}, {"zh": "不自动证明", "en": "Does not establish"}],
+  "rows": [
+    [{"zh": "通话后提取", "en": "Post-call extraction"}, {"zh": "把转写整理为结构化字段", "en": "Structure transcript-derived fields"}, {"zh": "后台业务真的成功或完整语音质量", "en": "Actual business success or complete audio quality"}],
+    [{"zh": "托管AI QA", "en": "Managed AI QA"}, {"zh": "按规则/阈值评估抽样群体", "en": "Evaluate configured sampled cohorts"}, {"zh": "全体覆盖、真实金标准或自动合规", "en": "Whole-population coverage, gold labels or compliance"}],
+    [{"zh": "共享质检流水线 + 独立人工", "en": "Shared pipeline + independent human review"}, {"zh": "跨平台证据、固定标准与复核申诉", "en": "Cross-platform evidence, fixed criteria and review/appeal"}, {"zh": "自建即更准、低成本或无需治理", "en": "Automatically better accuracy, lower cost or no governance"}]
+  ],
+  "notes": [
+    {"zh": "Retell call_ended不含最终call_analysis；应读取call_analyzed或Get Call，缺字段不当通过。", "en": "Retell call_ended excludes final call_analysis; use call_analyzed or Get Call, never impute a missing field as pass."},
+    {"zh": "Retell QA的重转写参考仍可能出错；逐通话手动校准不改变未来评估逻辑。", "en": "Retell's retranscribed QA reference can contain errors; per-call calibration does not alter future evaluator logic."},
+    {"zh": "各页对指标可能使用不同粒度，必须固定call/turn/检索轮次分母；本例只计算显式通话计数。", "en": "Fix call/turn/retrieval-turn denominators explicitly; this fixture only uses declared call counts."}
+  ]
+}

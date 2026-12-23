@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[语音质检覆盖与复核工作台](./site/workflows/qa-coverage.html) · [中文FAQ](./docs/voice-qa-coverage-review-selection-faq.md) · [English](./docs/voice-qa-coverage-review-selection-faq.en.md)：提取、QA、复核与业务事实分开；样本通过率不外推总体质量。
+
 [移动端前后台语音工作台](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md)：区分页面、许可、媒体、云会话和业务结果；设备/恢复性能未测，预算全为假设。
 
 [企业语音应用选型工作台：5题导读、预算计算与数字人降级](./site/enterprise-voice-decision-hub.zh-CN.html) · [English](./site/enterprise-voice-decision-hub.html)。金额为合成预算，非供应商报价；模型质量与真实语音时延未测。

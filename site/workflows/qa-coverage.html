@@ -1,0 +1,191 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>语音客服质检：先看覆盖率，再看漂亮的通过率 / Voice QA: inspect coverage before the pass rate</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="语音客服质检：先看覆盖率，再看漂亮的通过率" data-en="Voice QA: inspect coverage before the pass rate" >语音客服质检：先看覆盖率，再看漂亮的通过率</h1><p data-zh="通话结束、结构化提取、抽样质检、独立复核与真实业务结果分别建账；缺失不是通过，也不自动算失败。" data-en="Separate call ending, extraction, sampled QA, independent review and business outcomes. Missing evidence is neither a pass nor automatically a failure." >通话结束、结构化提取、抽样质检、独立复核与真实业务结果分别建账；缺失不是通过，也不自动算失败。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-qa-coverage-review-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-qa-coverage-review-selection-faq.en.md">English FAQ</a><a href="qa-coverage-cards.zh-CN.html">中文 7-Card</a><a href="qa-coverage-cards.html">English 7-Card</a><a href="https://turbo998.github.io/voice-agent-lab/">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="base" data-zh="180/200输出，不能代表全部2,000通" data-en="180/200 outputs do not represent all 2,000 calls">180/200输出，不能代表全部2,000通</option><option value="missing-labels" data-zh="已处理也可能没有pass/fail标签" data-en="Completed evaluation can still lack a pass/fail label">已处理也可能没有pass/fail标签</option><option value="less-complete" data-zh="通过率变高，覆盖却下降" data-en="Higher pass rate with lower coverage">通过率变高，覆盖却下降</option><option value="no-review" data-zh="无人复核，不补成模型准确率" data-en="No human review does not establish evaluator accuracy">无人复核，不补成模型准确率</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="所有计数与标签均为合成输入；不评分真实客户/员工，不认证合规，也不估计全体通话真实质量。" data-en="All counts/labels are synthetic; no real customer/employee scoring, compliance certification or population-quality estimation." class="muted">所有计数与标签均为合成输入；不评分真实客户/员工，不认证合规，也不估计全体通话真实质量。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="显式声明的QA计费分钟" data-en="Explicit QA-billable minutes" >显式声明的QA计费分钟</span><input id="qaMinutes" type="number" value="900" min="0" step="1"></label><label><span data-zh="假设人工复核工作分钟" data-en="Hypothetical human-review work minutes" >假设人工复核工作分钟</span><input id="reviewMinutes" type="number" value="250" min="0" step="1"></label><label><span data-zh="假设质检运营分摊 USD" data-en="Hypothetical QA operations USD" >假设质检运营分摊 USD</span><input id="operations" type="number" value="300" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="QA公开组件$0.10/min；示例剩余额度显式假设0，人工$0.50/min与校准$120均为假设。默认$635只含列明QA/复核范围，非完整语音TCO；未知实际额度不当0。" data-en="Published QA component $0.10/minute; fixture explicitly assumes zero remaining credit. Review $0.50/minute and calibration $120 are hypothetical. Default $635 covers declared QA/review only, not full voice TCO." class="muted">QA公开组件$0.10/min；示例剩余额度显式假设0，人工$0.50/min与校准$120均为假设。默认$635只含列明QA/复核范围，非完整语音TCO；未知实际额度不当0。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="qa-coverage-architecture.zh-CN.svg" data-image-zh="qa-coverage-architecture.zh-CN.svg" data-image-en="qa-coverage-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：语音客服质检：先看覆盖率，再看漂亮的通过率" data-alt-en="Optional Azure post-call evaluation pipeline separates authorized evidence, queued evaluations, model labels, human adjudication and population coverage."
+alt="官方Azure图标参考架构：语音客服质检：先看覆盖率，再看漂亮的通过率"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="路线" data-en="Route" >路线</th><th data-zh="用途" data-en="Purpose" >用途</th><th data-zh="不自动证明" data-en="Does not establish" >不自动证明</th></tr></thead><tbody><tr><td data-zh="通话后提取" data-en="Post-call extraction" >通话后提取</td><td data-zh="把转写整理为结构化字段" data-en="Structure transcript-derived fields" >把转写整理为结构化字段</td><td data-zh="后台业务真的成功或完整语音质量" data-en="Actual business success or complete audio quality" >后台业务真的成功或完整语音质量</td></tr><tr><td data-zh="托管AI QA" data-en="Managed AI QA" >托管AI QA</td><td data-zh="按规则/阈值评估抽样群体" data-en="Evaluate configured sampled cohorts" >按规则/阈值评估抽样群体</td><td data-zh="全体覆盖、真实金标准或自动合规" data-en="Whole-population coverage, gold labels or compliance" >全体覆盖、真实金标准或自动合规</td></tr><tr><td data-zh="共享质检流水线 + 独立人工" data-en="Shared pipeline + independent human review" >共享质检流水线 + 独立人工</td><td data-zh="跨平台证据、固定标准与复核申诉" data-en="Cross-platform evidence, fixed criteria and review/appeal" >跨平台证据、固定标准与复核申诉</td><td data-zh="自建即更准、低成本或无需治理" data-en="Automatically better accuracy, lower cost or no governance" >自建即更准、低成本或无需治理</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="Retell call_ended不含最终call_analysis；应读取call_analyzed或Get Call，缺字段不当通过。" data-en="Retell call_ended excludes final call_analysis; use call_analyzed or Get Call, never impute a missing field as pass." >Retell call_ended不含最终call_analysis；应读取call_analyzed或Get Call，缺字段不当通过。</li><li data-zh="Retell QA的重转写参考仍可能出错；逐通话手动校准不改变未来评估逻辑。" data-en="Retell's retranscribed QA reference can contain errors; per-call calibration does not alter future evaluator logic." >Retell QA的重转写参考仍可能出错；逐通话手动校准不改变未来评估逻辑。</li><li data-zh="各页对指标可能使用不同粒度，必须固定call/turn/检索轮次分母；本例只计算显式通话计数。" data-en="Fix call/turn/retrieval-turn denominators explicitly; this fixture only uses declared call counts." >各页对指标可能使用不同粒度，必须固定call/turn/检索轮次分母；本例只计算显式通话计数。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-24 · no production-readiness claim</p></section>
+</main><script>function qaCoverage(input) {
+  const fields = ["populationCalls", "eligibleCalls", "selectedCalls", "completedCalls",
+    "modelPassCalls", "modelFailCalls", "humanReviewedCalls", "humanDisagreements"];
+  for (const name of fields) {
+    if (!Number.isSafeInteger(input[name]) || input[name] < 0) throw new RangeError(`nonnegative whole ${name} required`);
+  }
+  if (input.eligibleCalls > input.populationCalls || input.selectedCalls > input.eligibleCalls
+    || input.completedCalls > input.selectedCalls
+    || input.modelPassCalls + input.modelFailCalls > input.completedCalls
+    || input.humanReviewedCalls > input.completedCalls || input.humanDisagreements > input.humanReviewedCalls) {
+    throw new RangeError("QA cohorts, labels and review counts must be nested consistently");
+  }
+  const scored = input.modelPassCalls + input.modelFailCalls;
+  const ratio = (numerator, denominator) => denominator ? numerator / denominator : null;
+  return {
+    provenance: "synthetic",
+    excludedByCohort: input.populationCalls - input.eligibleCalls,
+    selectedWithoutCompletedOutput: input.selectedCalls - input.completedCalls,
+    completedWithoutPassFailLabel: input.completedCalls - scored,
+    populationWithoutCompletedEvaluation: input.populationCalls - input.completedCalls,
+    selectedCompletionShare: ratio(input.completedCalls, input.selectedCalls),
+    populationCompletedCoverage: ratio(input.completedCalls, input.populationCalls),
+    passShareAmongScored: ratio(input.modelPassCalls, scored),
+    humanReviewedShareOfCompleted: ratio(input.humanReviewedCalls, input.completedCalls),
+    disagreementShareAmongReviewed: ratio(input.humanDisagreements, input.humanReviewedCalls),
+    populationTruePassRate: null,
+    realEvaluatorAccuracy: null,
+    complianceCertified: false,
+    automaticBusinessAction: false,
+    actualCallsEvaluated: 0,
+    providerCalls: 0,
+    warning: "Synthetic observed-label fractions are not global quality, random-sampling guarantees or evaluator accuracy.",
+  };
+}
+
+function qaReviewPlan(input) {
+  for (const name of ["billableQaMinutes", "humanReviewMinutes", "humanMinuteAllocation",
+    "operationsAllocation", "calibrationAllocation"]) {
+    if (!Number.isFinite(input[name]) || input[name] < 0) throw new RangeError(`finite nonnegative ${name} required`);
+  }
+  if (input.explicitRemainingCreditMinutes !== null
+    && (!Number.isFinite(input.explicitRemainingCreditMinutes) || input.explicitRemainingCreditMinutes < 0)) {
+    throw new RangeError("explicit remaining workspace credit minutes or null required");
+  }
+  if (typeof input.usageFinal !== "boolean") throw new TypeError("explicit usage finality required");
+  const knownHumanAndOperations = input.humanReviewMinutes * input.humanMinuteAllocation
+    + input.operationsAllocation + input.calibrationAllocation;
+  const qaMinuteFee = input.explicitRemainingCreditMinutes === null ? null
+    : Math.max(0, input.billableQaMinutes - input.explicitRemainingCreditMinutes) * 0.1;
+  const specifiedQaPlan = qaMinuteFee === null ? null : qaMinuteFee + knownHumanAndOperations;
+  for (const value of [knownHumanAndOperations, qaMinuteFee, specifiedQaPlan]) {
+    if (value !== null && !Number.isFinite(value)) throw new RangeError("QA plan exceeds supported numeric range");
+  }
+  return {
+    provenance: "synthetic", qaMinuteFee, knownHumanAndOperations, specifiedQaPlan,
+    finalSpecifiedQaPlan: input.usageFinal ? specifiedQaPlan : null,
+    actualContractTco: null, actualWorkspaceCreditBalance: null, realQaAccuracy: null, providerCalls: 0,
+    listedQaMinuteRate: { usd: 0.1, verified: "2026-12-24",
+      source: "https://docs.retellai.com/ai-qa/overview",
+      scope: "Published analyzed-minute component only; remaining credit is an explicit fixture, not automatically renewed allowance" },
+    note: "Human/operations/calibration allocations are hypothetical. Voice runtime, extraction and other unquoted scope are not zero.",
+  };
+}
+
+const qaCoverageInput = {
+  populationCalls: 2000, eligibleCalls: 1200, selectedCalls: 200, completedCalls: 180,
+  modelPassCalls: 150, modelFailCalls: 30, humanReviewedCalls: 50, humanDisagreements: 20,
+};
+const qaReviewInput = {
+  billableQaMinutes: 900, explicitRemainingCreditMinutes: 0,
+  humanReviewMinutes: 250, humanMinuteAllocation: 0.5,
+  operationsAllocation: 300, calibrationAllocation: 120, usageFinal: true,
+};
+
+function runScenario(id) {
+  const input = { ...qaCoverageInput };
+  if (id === "missing-labels") Object.assign(input, { modelPassCalls: 140, modelFailCalls: 20 });
+  else if (id === "less-complete") Object.assign(input, { completedCalls: 100, modelPassCalls: 90, modelFailCalls: 10 });
+  else if (id === "no-review") Object.assign(input, { humanReviewedCalls: 0, humanDisagreements: 0 });
+  else if (id !== "base") throw new Error("Unknown synthetic QA scenario");
+  return { input, decision: qaCoverage(input), actualCallEvaluation: false };
+}
+function calculateCost(input) {
+  return qaReviewPlan({ ...qaReviewInput, billableQaMinutes: input.qaMinutes,
+    humanReviewMinutes: input.reviewMinutes, operationsAllocation: input.operations }).specifiedQaPlan;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

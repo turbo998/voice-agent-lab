@@ -1,0 +1,481 @@
+{
+  "topic": "voice-qa-coverage-review",
+  "title": "A sampled pass rate is not population quality",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_calls_evaluated": 0,
+  "first_audio_latency_ms": null,
+  "real_evaluator_accuracy": null,
+  "sourceInputSha256": {
+    "qa-coverage.mjs": "7275d7cfdebe05d9fe005fd1a5706b2e8f580468fc5a49bd832a887a10a1e641",
+    "qa-coverage-controller.mjs": "ddee97edf62f44e76be5987da6ed2ba217a732f6267de4a5064e7e53a7a0bd6a",
+    "qa-coverage-page.json": "e462b2cdf9e5193c66dc94bb4a0dbf3965eab237bc57e849e265213e5be8b323",
+    "qa-coverage-architecture.json": "6a748acdd0d640e641b47b21a603eac98557997569c08f562d75eff1f9b6453c"
+  },
+  "cases": [
+    {
+      "input": {
+        "populationCalls": 2000,
+        "eligibleCalls": 1200,
+        "selectedCalls": 200,
+        "completedCalls": 180,
+        "modelPassCalls": 150,
+        "modelFailCalls": 30,
+        "humanReviewedCalls": 50,
+        "humanDisagreements": 20
+      },
+      "result": {
+        "provenance": "synthetic",
+        "excludedByCohort": 800,
+        "selectedWithoutCompletedOutput": 20,
+        "completedWithoutPassFailLabel": 0,
+        "populationWithoutCompletedEvaluation": 1820,
+        "selectedCompletionShare": 0.9,
+        "populationCompletedCoverage": 0.09,
+        "passShareAmongScored": 0.8333333333333334,
+        "humanReviewedShareOfCompleted": 0.2777777777777778,
+        "disagreementShareAmongReviewed": 0.4,
+        "populationTruePassRate": null,
+        "realEvaluatorAccuracy": null,
+        "complianceCertified": false,
+        "automaticBusinessAction": false,
+        "actualCallsEvaluated": 0,
+        "providerCalls": 0,
+        "warning": "Synthetic observed-label fractions are not global quality, random-sampling guarantees or evaluator accuracy."
+      }
+    },
+    {
+      "input": {
+        "populationCalls": 2000,
+        "eligibleCalls": 1200,
+        "selectedCalls": 200,
+        "completedCalls": 180,
+        "modelPassCalls": 140,
+        "modelFailCalls": 20,
+        "humanReviewedCalls": 50,
+        "humanDisagreements": 20
+      },
+      "result": {
+        "provenance": "synthetic",
+        "excludedByCohort": 800,
+        "selectedWithoutCompletedOutput": 20,
+        "completedWithoutPassFailLabel": 20,
+        "populationWithoutCompletedEvaluation": 1820,
+        "selectedCompletionShare": 0.9,
+        "populationCompletedCoverage": 0.09,
+        "passShareAmongScored": 0.875,
+        "humanReviewedShareOfCompleted": 0.2777777777777778,
+        "disagreementShareAmongReviewed": 0.4,
+        "populationTruePassRate": null,
+        "realEvaluatorAccuracy": null,
+        "complianceCertified": false,
+        "automaticBusinessAction": false,
+        "actualCallsEvaluated": 0,
+        "providerCalls": 0,
+        "warning": "Synthetic observed-label fractions are not global quality, random-sampling guarantees or evaluator accuracy."
+      }
+    },
+    {
+      "input": {
+        "populationCalls": 2000,
+        "eligibleCalls": 1200,
+        "selectedCalls": 200,
+        "completedCalls": 100,
+        "modelPassCalls": 90,
+        "modelFailCalls": 10,
+        "humanReviewedCalls": 50,
+        "humanDisagreements": 20
+      },
+      "result": {
+        "provenance": "synthetic",
+        "excludedByCohort": 800,
+        "selectedWithoutCompletedOutput": 100,
+        "completedWithoutPassFailLabel": 0,
+        "populationWithoutCompletedEvaluation": 1900,
+        "selectedCompletionShare": 0.5,
+        "populationCompletedCoverage": 0.05,
+        "passShareAmongScored": 0.9,
+        "humanReviewedShareOfCompleted": 0.5,
+        "disagreementShareAmongReviewed": 0.4,
+        "populationTruePassRate": null,
+        "realEvaluatorAccuracy": null,
+        "complianceCertified": false,
+        "automaticBusinessAction": false,
+        "actualCallsEvaluated": 0,
+        "providerCalls": 0,
+        "warning": "Synthetic observed-label fractions are not global quality, random-sampling guarantees or evaluator accuracy."
+      }
+    },
+    {
+      "input": {
+        "populationCalls": 2000,
+        "eligibleCalls": 1200,
+        "selectedCalls": 200,
+        "completedCalls": 180,
+        "modelPassCalls": 150,
+        "modelFailCalls": 30,
+        "humanReviewedCalls": 0,
+        "humanDisagreements": 0
+      },
+      "result": {
+        "provenance": "synthetic",
+        "excludedByCohort": 800,
+        "selectedWithoutCompletedOutput": 20,
+        "completedWithoutPassFailLabel": 0,
+        "populationWithoutCompletedEvaluation": 1820,
+        "selectedCompletionShare": 0.9,
+        "populationCompletedCoverage": 0.09,
+        "passShareAmongScored": 0.8333333333333334,
+        "humanReviewedShareOfCompleted": 0,
+        "disagreementShareAmongReviewed": null,
+        "populationTruePassRate": null,
+        "realEvaluatorAccuracy": null,
+        "complianceCertified": false,
+        "automaticBusinessAction": false,
+        "actualCallsEvaluated": 0,
+        "providerCalls": 0,
+        "warning": "Synthetic observed-label fractions are not global quality, random-sampling guarantees or evaluator accuracy."
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "billableQaMinutes": 900,
+        "explicitRemainingCreditMinutes": 0,
+        "humanReviewMinutes": 250,
+        "humanMinuteAllocation": 0.5,
+        "operationsAllocation": 300,
+        "calibrationAllocation": 120,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "qaMinuteFee": 90,
+        "knownHumanAndOperations": 545,
+        "specifiedQaPlan": 635,
+        "finalSpecifiedQaPlan": 635,
+        "actualContractTco": null,
+        "actualWorkspaceCreditBalance": null,
+        "realQaAccuracy": null,
+        "providerCalls": 0,
+        "listedQaMinuteRate": {
+          "usd": 0.1,
+          "verified": "2026-12-24",
+          "source": "https://docs.retellai.com/ai-qa/overview",
+          "scope": "Published analyzed-minute component only; remaining credit is an explicit fixture, not automatically renewed allowance"
+        },
+        "note": "Human/operations/calibration allocations are hypothetical. Voice runtime, extraction and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "billableQaMinutes": 900,
+        "explicitRemainingCreditMinutes": 100,
+        "humanReviewMinutes": 250,
+        "humanMinuteAllocation": 0.5,
+        "operationsAllocation": 300,
+        "calibrationAllocation": 120,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "qaMinuteFee": 80,
+        "knownHumanAndOperations": 545,
+        "specifiedQaPlan": 625,
+        "finalSpecifiedQaPlan": 625,
+        "actualContractTco": null,
+        "actualWorkspaceCreditBalance": null,
+        "realQaAccuracy": null,
+        "providerCalls": 0,
+        "listedQaMinuteRate": {
+          "usd": 0.1,
+          "verified": "2026-12-24",
+          "source": "https://docs.retellai.com/ai-qa/overview",
+          "scope": "Published analyzed-minute component only; remaining credit is an explicit fixture, not automatically renewed allowance"
+        },
+        "note": "Human/operations/calibration allocations are hypothetical. Voice runtime, extraction and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "billableQaMinutes": 900,
+        "explicitRemainingCreditMinutes": null,
+        "humanReviewMinutes": 250,
+        "humanMinuteAllocation": 0.5,
+        "operationsAllocation": 300,
+        "calibrationAllocation": 120,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "qaMinuteFee": null,
+        "knownHumanAndOperations": 545,
+        "specifiedQaPlan": null,
+        "finalSpecifiedQaPlan": null,
+        "actualContractTco": null,
+        "actualWorkspaceCreditBalance": null,
+        "realQaAccuracy": null,
+        "providerCalls": 0,
+        "listedQaMinuteRate": {
+          "usd": 0.1,
+          "verified": "2026-12-24",
+          "source": "https://docs.retellai.com/ai-qa/overview",
+          "scope": "Published analyzed-minute component only; remaining credit is an explicit fixture, not automatically renewed allowance"
+        },
+        "note": "Human/operations/calibration allocations are hypothetical. Voice runtime, extraction and other unquoted scope are not zero."
+      }
+    },
+    {
+      "input": {
+        "billableQaMinutes": 900,
+        "explicitRemainingCreditMinutes": 0,
+        "humanReviewMinutes": 250,
+        "humanMinuteAllocation": 0.5,
+        "operationsAllocation": 300,
+        "calibrationAllocation": 120,
+        "usageFinal": false
+      },
+      "result": {
+        "provenance": "synthetic",
+        "qaMinuteFee": 90,
+        "knownHumanAndOperations": 545,
+        "specifiedQaPlan": 635,
+        "finalSpecifiedQaPlan": null,
+        "actualContractTco": null,
+        "actualWorkspaceCreditBalance": null,
+        "realQaAccuracy": null,
+        "providerCalls": 0,
+        "listedQaMinuteRate": {
+          "usd": 0.1,
+          "verified": "2026-12-24",
+          "source": "https://docs.retellai.com/ai-qa/overview",
+          "scope": "Published analyzed-minute component only; remaining credit is an explicit fixture, not automatically renewed allowance"
+        },
+        "note": "Human/operations/calibration allocations are hypothetical. Voice runtime, extraction and other unquoted scope are not zero."
+      }
+    }
+  ],
+  "verified_date": "2026-12-24",
+  "sources": [
+    "https://docs.retellai.com/features/post-call-analysis-overview",
+    "https://docs.retellai.com/features/post-call-analysis-consumption",
+    "https://docs.retellai.com/ai-qa/overview",
+    "https://docs.retellai.com/ai-qa/create-cohort",
+    "https://docs.retellai.com/ai-qa/terminologies",
+    "https://www.retellai.com/pricing"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT-CENTER QA",
+      "headline": "Extraction, sampled QA and independent review are 3 different layers",
+      "subtitle": "Compare responsibilities before equating dashboard scores with business success.",
+      "columns": [
+        {
+          "title": "Choices",
+          "lines": [
+            "Transcript extraction",
+            "Managed sampled AI QA",
+            "Shared review pipeline",
+            "Independent adjudication"
+          ]
+        },
+        {
+          "title": "Synthetic cohort",
+          "code": "{\"population\":2000,\n\"eligible\":1200,\n\"selected\":200,\n\"outputs\":180}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Real calls: 0",
+            "Evaluator accuracy: null",
+            "True quality: null",
+            "Compliance: not certified"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Arithmetic over supplied labels, not model inference or real employee/customer scoring."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: A HEALTHY-LOOKING DASHBOARD",
+      "headline": "83.3% sample passes coexist with only 9% completed coverage",
+      "subtitle": "Keep every denominator visible.",
+      "quote": "150 of 180 scored calls passed. Are all 2,000 customer calls now qualified?",
+      "decisions": [
+        {
+          "field": "Selected",
+          "answer": "20 selected calls still lack output",
+          "evidence": "200 selected, 180 completed",
+          "action": "Confirm"
+        },
+        {
+          "field": "Population",
+          "answer": "1,820 have no completed evaluation",
+          "evidence": "not imputed as pass or failure",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Business result",
+          "answer": "Read the system-of-record receipt separately",
+          "evidence": "model pass is not a transaction receipt",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No random-sampling guarantee, causal conclusion or true global pass rate is inferred."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Missing output and missing labels remain separate",
+      "subtitle": "All rows are synthetic bookkeeping cases.",
+      "headers": [
+        "CASE",
+        "COMPLETED / SELECTED",
+        "PASS / SCORED",
+        "POPULATION COVERAGE"
+      ],
+      "rows": [
+        [
+          "1",
+          "180/200",
+          "150/180",
+          "9.0%"
+        ],
+        [
+          "2",
+          "180/200",
+          "140/160",
+          "9.0%"
+        ],
+        [
+          "3",
+          "100/200",
+          "90/100",
+          "5.0%"
+        ],
+        [
+          "4",
+          "180/200",
+          "150/180",
+          "9.0%"
+        ]
+      ],
+      "notes": [
+        "✕ Fewer completed calls can make the displayed pass fraction rise without improving service.",
+        "Human-disagreement arithmetic is not real evaluator accuracy."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Call ended is not call analyzed",
+      "subtitle": "Extraction events and business receipts serve different contracts.",
+      "input": "{\n  \"event\": \"call_ended\",\n  \"final_call_analysis\": null,\n  \"original_business_result\": \"pending\"\n}",
+      "transition": "documented workflow boundary; no webhook was received here",
+      "verifier": "Wait for analyzed output / query the exact call\nCheck field presence; absent is not success\nKeep selected/completed/scored denominators\nRead business outcome from its own ledger\n<answer> no automatic case closure or compliance label",
+      "notes": [
+        "Retell documents per-call calibration as an override, not future evaluator retraining."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "A 90% displayed pass fraction can accompany only 5% coverage",
+      "subtitle": "This perturbation changes missingness, not real provider quality.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "LESS COMPLETE",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Completed outputs",
+          "180",
+          "100",
+          "-80 outputs"
+        ],
+        [
+          "Pass among scored",
+          "83.3%",
+          "90.0%",
+          "selection changes"
+        ],
+        [
+          "Population coverage",
+          "9.0%",
+          "5.0%",
+          "-4 coverage pts"
+        ],
+        [
+          "True population quality",
+          "null",
+          "null",
+          "not estimated"
+        ]
+      ],
+      "notes": [
+        "Do not certify a call population from a filtered, capped cohort without an appropriate study design."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Post-call evaluation timing is not realtime first-audio latency",
+      "subtitle": "No real speech, evaluation throughput or accuracy was measured.",
+      "unmeasured": true,
+      "headers": [
+        "SCOPE",
+        "MANAGED QA",
+        "OWN PIPELINE",
+        "REALTIME AUDIO"
+      ],
+      "rows": [
+        [
+          "1 / 10 / 40 active calls",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Analysis completion",
+          "not measured",
+          "not measured",
+          "different clock"
+        ],
+        [
+          "Human adjudication",
+          "not studied",
+          "not studied",
+          "not first audio"
+        ]
+      ],
+      "notes": [
+        "Separate post-call queue objectives and interactive voice SLOs."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 635 covers declared QA/review components, not complete voice TCO",
+      "subtitle": "Published QA minute fee plus hypothetical review/operations.",
+      "good": [
+        "Explicit sampled/complete denominators",
+        "Independent business receipts",
+        "Human review and appeal",
+        "Known credit balance scope"
+      ],
+      "bad": [
+        "Missing output becomes pass",
+        "Automated reference called gold",
+        "Single-call calibration called retraining",
+        "Sample QA certifies compliance"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual calls/provider calls 0\nQA 900 * published 0.10 = 90 USD\nHypothetical review/operations/calibration 545\nDeclared QA plan 635; actual full TCO null\nSource: qa-coverage.mjs + bilingual FAQ\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "Unknown remaining credit or final usage keeps the relevant total null."
+      ]
+    }
+  ]
+}

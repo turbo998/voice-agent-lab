@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>抽样通过率，不等于全体通话质量</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT-CENTER QA</small><h1>提取、抽样质检、独立复核是3层能力</h1><p>先比较责任，再讨论仪表盘分数与业务成功。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>选择</h3>
+<p>Transcript extraction</p><p>Managed sampled AI QA</p><p>Shared review pipeline</p><p>Independent adjudication</p></section><section><h3>合成群体</h3>
+<pre>{&quot;population&quot;:2000,
+&quot;eligible&quot;:1200,
+&quot;selected&quot;:200,
+&quot;outputs&quot;:180}</pre></section><section><h3>证据</h3>
+<p>Real calls: 0</p><p>Evaluator accuracy: null</p><p>True quality: null</p><p>Compliance: not certified</p></section></div><aside>SYNTHETIC DEMO · 只计算输入标签，不推理或评分真实员工/客户。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: A HEALTHY-LOOKING DASHBOARD</small><h1>样本83.3%通过，但总体完成覆盖仅9%</h1><p>把每个分母写清楚。</p></header>
+<div class="evidence"><blockquote>180个有标签的通话中150通过，能否说2,000通都合格？</blockquote><section class="decision">
+<b>Selected</b> <span class="pill">choice</span><p>20个选中通话仍无完成输出</p>
+<small>200 selected, 180 completed · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Population</b> <span class="pill">choice</span><p>1,820通没有完成评估</p>
+<small>not imputed as pass or failure · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Business result</b> <span class="pill">choice</span><p>另查业务系统原始回执</p>
+<small>model pass is not a transaction receipt · Confidence: not measured · Confirm</small></section><aside>不推导随机抽样保证、因果结论或真实全局通过率。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>缺输出与缺标签，不能混成失败或通过</h1><p>全部行均为合成台账样例。</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>COMPLETED / SELECTED</th><th>PASS / SCORED</th><th>POPULATION COVERAGE</th></tr></thead><tbody><tr><td>1</td><td>180/200</td><td>150/180</td><td>9.0%</td></tr><tr><td>2</td><td>180/200</td><td>140/160</td><td>9.0%</td></tr><tr><td>3</td><td>100/200</td><td>90/100</td><td>5.0%</td></tr><tr><td>4</td><td>180/200</td><td>150/180</td><td>9.0%</td></tr></tbody></table><aside>✕ 完成样本变少，显示通过率也可能升高，不证明服务改善。</aside><aside>人工分歧算术不是实际评估器准确率。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>通话结束，不等于分析完成</h1><p>提取事件与业务回执承担不同契约。</p></header>
+<div class="evidence"><pre>{
+  &quot;event&quot;: &quot;call_ended&quot;,
+  &quot;final_call_analysis&quot;: null,
+  &quot;original_business_result&quot;: &quot;pending&quot;
+}</pre><p class="arrow">↓ documented workflow boundary; no webhook was received here</p><pre>Wait for analyzed output / query the exact call
+Check field presence; absent is not success
+Keep selected/completed/scored denominators
+Read business outcome from its own ledger
+&lt;answer&gt; no automatic case closure or compliance label</pre><aside>Retell逐通话校准是该通话覆盖，不是未来评估器重训。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>显示90%通过时，总体覆盖也可能只有5%</h1><p>扰动的是缺失结构，不是供应商真实质量。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>LESS COMPLETE</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Completed outputs</td><td>180</td><td>100</td><td>-80 outputs</td></tr><tr><td>Pass among scored</td><td>83.3%</td><td>90.0%</td><td>selection changes</td></tr><tr><td>Population coverage</td><td>9.0%</td><td>5.0%</td><td>-4 coverage pts</td></tr><tr><td>True population quality</td><td>null</td><td>null</td><td>not estimated</td></tr></tbody></table><aside>没有合适设计，不用经过过滤/封顶的群体认证全部通话。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>通话后评估时长，不是实时首音延迟</h1><p>未测真实语音、质检吞吐或准确率。</p></header>
+<div class="evidence"><table><thead><tr><th>SCOPE</th><th>MANAGED QA</th><th>OWN PIPELINE</th><th>REALTIME AUDIO</th></tr></thead><tbody><tr><td>1 / 10 / 40 active calls</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Analysis completion</td><td>not measured</td><td>not measured</td><td>different clock</td></tr><tr><td>Human adjudication</td><td>not studied</td><td>not studied</td><td>not first audio</td></tr></tbody></table><aside>异步质检队列目标与交互语音SLO分别验收。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 635只含已声明质检/复核，不是整条语音TCO</h1><p>公开QA分钟组件，加假设人工/运营。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>抽样/完成分母明确</p><p>业务回执独立</p><p>人工复核与申诉</p><p>额度范围明确</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>缺输出当通过</p><p>自动参考当人工金标准</p><p>单通校准当重训</p><p>抽样QA当合规认证</p></section></div><pre>SYNTHETIC DEMO · actual calls/provider calls 0
+QA 900 * published 0.10 = 90 USD
+Hypothetical review/operations/calibration 545
+Declared QA plan 635; actual full TCO null
+Source: qa-coverage.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: 35d317eb0f07decf4d0a91c9489aedf7d0f16d88f5d78aaf668b037d6e047108</pre><aside>剩余额度或最终用量未知，相关合计保持null。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>7 / 7</span></footer></article></main></body></html>

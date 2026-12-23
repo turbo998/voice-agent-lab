@@ -1,0 +1,45 @@
+{
+  "title": "Post-call QA separates labels, review and business facts",
+  "description": "Optional Azure reference: authorized call evidence enters a queued post-call analysis pipeline; evaluator outputs and human adjudication are stored separately from operational business facts and population coverage.",
+  "subtitle": "Call ended is not analysis completed; a model pass is not a confirmed business outcome",
+  "nodes": [
+    {"x": 40, "y": 170, "width": 370, "height": 150, "lines": ["Authorized call evidence", "Transcript / allowed audio", "Original business results"]},
+    {"x": 535, "y": 170, "width": 370, "height": 150, "icon": "10836-icon-service-Azure-Service-Bus.svg", "lines": ["Azure Service Bus", "Queued evaluation work", "Missing / retry visible"]},
+    {"x": 1030, "y": 170, "width": 370, "height": 150, "icon": "03438-icon-service-Azure-OpenAI.svg", "lines": ["Azure OpenAI option", "Qualified text evaluation", "Not human gold labels"]},
+    {"x": 1030, "y": 455, "width": 370, "height": 160, "lines": ["Independent human review", "Fixed task criteria", "Disagreement and appeal"]},
+    {"x": 535, "y": 455, "width": 370, "height": 160, "icon": "10121-icon-service-Azure-Cosmos-DB.svg", "lines": ["Cosmos DB: evidence", "Labels / review separate", "Business facts distinct"]},
+    {"x": 40, "y": 455, "width": 370, "height": 160, "icon": "00012-icon-service-Application-Insights.svg", "lines": ["Application Insights", "Coverage / missingness", "Explicit metric units"]}
+  ],
+  "edges": [
+    {"path": "M410 240 H530", "x": 425, "y": 220, "label": "approved input"},
+    {"path": "M905 240 H1025", "x": 918, "y": 220, "label": "fixed criteria"},
+    {"path": "M1215 320 V450", "x": 1232, "y": 390, "label": "review"},
+    {"path": "M1030 535 H910", "x": 925, "y": 514, "label": "adjudication"},
+    {"path": "M535 535 H415", "x": 430, "y": 514, "label": "coverage"},
+    {"path": "M720 320 V450", "x": 737, "y": 390, "label": "status"}
+  ],
+  "notes": [
+    "Azure reference option only; no deployed evaluator, actual calls or audio-quality benchmark.",
+    "Preserve the complete population, filtered cohort, selected calls, completed outputs and reviewed subset.",
+    "QA labels do not execute transactions, certify compliance or establish employee performance."
+  ],
+  "zh": {
+    "title": "通话后质检：模型标签、人工复核与业务事实分开",
+    "description": "Azure可选参考：获准通话证据进入异步评估队列，模型标签、人工复核与原业务事实分别保存，并保留全分母与缺失状态。",
+    "subtitle": "通话结束不是分析完成；模型通过不是业务实际成功",
+    "nodeLines": [
+      ["获准通话证据", "转写 / 获准音频", "原始业务结果"],
+      ["Azure Service Bus", "质检任务队列", "缺失与重试明确"],
+      ["Azure OpenAI参考", "已合格文本评估", "不是人工金标准"],
+      ["独立人工复核", "固定业务标准", "分歧与申诉"],
+      ["Cosmos DB证据台账", "模型标签与复核分开", "不改写业务事实"],
+      ["Application Insights", "覆盖率与缺失状态", "指标单位明确"]
+    ],
+    "edgeLabels": ["获准输入", "固定标准", "复核", "人工裁定", "覆盖", "状态"],
+    "notes": [
+      "Azure只是可选参考；未部署评估器、处理真实通话或进行音质benchmark。",
+      "保留总体、过滤群体、选中样本、完成输出与人工复核分母。",
+      "QA标签不执行交易、不认证合规，也不作为员工绩效结论。"
+    ]
+  }
+}

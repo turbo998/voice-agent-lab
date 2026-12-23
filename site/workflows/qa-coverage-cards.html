@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>A sampled pass rate is not population quality</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT-CENTER QA</small><h1>Extraction, sampled QA and independent review are 3 different layers</h1><p>Compare responsibilities before equating dashboard scores with business success.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Choices</h3>
+<p>Transcript extraction</p><p>Managed sampled AI QA</p><p>Shared review pipeline</p><p>Independent adjudication</p></section><section><h3>Synthetic cohort</h3>
+<pre>{&quot;population&quot;:2000,
+&quot;eligible&quot;:1200,
+&quot;selected&quot;:200,
+&quot;outputs&quot;:180}</pre></section><section><h3>Evidence</h3>
+<p>Real calls: 0</p><p>Evaluator accuracy: null</p><p>True quality: null</p><p>Compliance: not certified</p></section></div><aside>SYNTHETIC DEMO · Arithmetic over supplied labels, not model inference or real employee/customer scoring.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: A HEALTHY-LOOKING DASHBOARD</small><h1>83.3% sample passes coexist with only 9% completed coverage</h1><p>Keep every denominator visible.</p></header>
+<div class="evidence"><blockquote>150 of 180 scored calls passed. Are all 2,000 customer calls now qualified?</blockquote><section class="decision">
+<b>Selected</b> <span class="pill">choice</span><p>20 selected calls still lack output</p>
+<small>200 selected, 180 completed · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Population</b> <span class="pill">choice</span><p>1,820 have no completed evaluation</p>
+<small>not imputed as pass or failure · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Business result</b> <span class="pill">choice</span><p>Read the system-of-record receipt separately</p>
+<small>model pass is not a transaction receipt · Confidence: not measured · Confirm</small></section><aside>No random-sampling guarantee, causal conclusion or true global pass rate is inferred.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Missing output and missing labels remain separate</h1><p>All rows are synthetic bookkeeping cases.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>COMPLETED / SELECTED</th><th>PASS / SCORED</th><th>POPULATION COVERAGE</th></tr></thead><tbody><tr><td>1</td><td>180/200</td><td>150/180</td><td>9.0%</td></tr><tr><td>2</td><td>180/200</td><td>140/160</td><td>9.0%</td></tr><tr><td>3</td><td>100/200</td><td>90/100</td><td>5.0%</td></tr><tr><td>4</td><td>180/200</td><td>150/180</td><td>9.0%</td></tr></tbody></table><aside>✕ Fewer completed calls can make the displayed pass fraction rise without improving service.</aside><aside>Human-disagreement arithmetic is not real evaluator accuracy.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Call ended is not call analyzed</h1><p>Extraction events and business receipts serve different contracts.</p></header>
+<div class="evidence"><pre>{
+  &quot;event&quot;: &quot;call_ended&quot;,
+  &quot;final_call_analysis&quot;: null,
+  &quot;original_business_result&quot;: &quot;pending&quot;
+}</pre><p class="arrow">↓ documented workflow boundary; no webhook was received here</p><pre>Wait for analyzed output / query the exact call
+Check field presence; absent is not success
+Keep selected/completed/scored denominators
+Read business outcome from its own ledger
+&lt;answer&gt; no automatic case closure or compliance label</pre><aside>Retell documents per-call calibration as an override, not future evaluator retraining.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>A 90% displayed pass fraction can accompany only 5% coverage</h1><p>This perturbation changes missingness, not real provider quality.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>LESS COMPLETE</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Completed outputs</td><td>180</td><td>100</td><td>-80 outputs</td></tr><tr><td>Pass among scored</td><td>83.3%</td><td>90.0%</td><td>selection changes</td></tr><tr><td>Population coverage</td><td>9.0%</td><td>5.0%</td><td>-4 coverage pts</td></tr><tr><td>True population quality</td><td>null</td><td>null</td><td>not estimated</td></tr></tbody></table><aside>Do not certify a call population from a filtered, capped cohort without an appropriate study design.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Post-call evaluation timing is not realtime first-audio latency</h1><p>No real speech, evaluation throughput or accuracy was measured.</p></header>
+<div class="evidence"><table><thead><tr><th>SCOPE</th><th>MANAGED QA</th><th>OWN PIPELINE</th><th>REALTIME AUDIO</th></tr></thead><tbody><tr><td>1 / 10 / 40 active calls</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Analysis completion</td><td>not measured</td><td>not measured</td><td>different clock</td></tr><tr><td>Human adjudication</td><td>not studied</td><td>not studied</td><td>not first audio</td></tr></tbody></table><aside>Separate post-call queue objectives and interactive voice SLOs.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 635 covers declared QA/review components, not complete voice TCO</h1><p>Published QA minute fee plus hypothetical review/operations.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Explicit sampled/complete denominators</p><p>Independent business receipts</p><p>Human review and appeal</p><p>Known credit balance scope</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Missing output becomes pass</p><p>Automated reference called gold</p><p>Single-call calibration called retraining</p><p>Sample QA certifies compliance</p></section></div><pre>SYNTHETIC DEMO · actual calls/provider calls 0
+QA 900 * published 0.10 = 90 USD
+Hypothetical review/operations/calibration 545
+Declared QA plan 635; actual full TCO null
+Source: qa-coverage.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: 719be307fbf5384382288aea4ae436f5bad40a5b85cf55cdd3f312d2477cd2fb</pre><aside>Unknown remaining credit or final usage keeps the relevant total null.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-qa-coverage-review</span><span>7 / 7</span></footer></article></main></body></html>
