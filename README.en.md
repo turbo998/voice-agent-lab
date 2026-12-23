@@ -10,6 +10,8 @@
 
 [Voice orchestration ownership and TCO](./docs/voice-orchestration-ownership-tco-selection-faq.en.md) · [中文](./docs/voice-orchestration-ownership-tco-selection-faq.md) · [English seven cards](./site/economics/ownership-cards.html): compare LiveKit, Pipecat, ACS, Twilio, Vapi and Retell across model path, platform responsibility and retained engineering.
 
+[Explicit voice-survey ratings and nonresponse](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.en.md) · [中文](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.md) · [English seven cards](./site/economics/survey-cards.html): separate customer ratings, inferred sentiment and business resolution; retain invitation, response and eligible denominators.
+
 ## Evidence-first enterprise voice topics
 
 [Voice QA coverage and review workbench](./site/workflows/qa-coverage.html) · [中文FAQ](./docs/voice-qa-coverage-review-selection-faq.md) · [English](./docs/voice-qa-coverage-review-selection-faq.en.md): distinguish extraction, QA, adjudication and business facts; a sample pass rate is not population quality.

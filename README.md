@@ -29,6 +29,8 @@
 
 [语音编排所有权与TCO选型](./docs/voice-orchestration-ownership-tco-selection-faq.md) · [English](./docs/voice-orchestration-ownership-tco-selection-faq.en.md) · [中文7-Card](./site/economics/ownership-cards.zh-CN.html)：横比LiveKit、Pipecat、ACS、Twilio、Vapi、Retell，区分模型路线、平台职责与保留工程。
 
+[语音调查的明确评分与未回应](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.md) · [English](./docs/voice-survey-explicit-rating-nonresponse-selection-faq.en.md) · [中文7-Card](./site/economics/survey-cards.zh-CN.html)：客户评分、推断情绪与业务解决分开；分数并列邀请、回应与完整分母。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

@@ -1,0 +1,1071 @@
+{
+  "topic": "voice-survey-explicit-rating",
+  "title": "客户情绪Positive，不等于亲口打了满意分",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "measured_customer_satisfaction": null,
+  "first_audio_latency_ms": null,
+  "contract": {
+    "questionRevision": "service-rating-v1",
+    "scale": "1-5"
+  },
+  "plannedIds": [
+    "synthetic-0",
+    "synthetic-1",
+    "synthetic-2",
+    "synthetic-3",
+    "synthetic-4",
+    "synthetic-5",
+    "synthetic-6",
+    "synthetic-7",
+    "synthetic-8",
+    "synthetic-9",
+    "synthetic-10",
+    "synthetic-11",
+    "synthetic-12",
+    "synthetic-13",
+    "synthetic-14",
+    "synthetic-15",
+    "synthetic-16",
+    "synthetic-17",
+    "synthetic-18",
+    "synthetic-19",
+    "synthetic-20",
+    "synthetic-21",
+    "synthetic-22",
+    "synthetic-23",
+    "synthetic-24",
+    "synthetic-25",
+    "synthetic-26",
+    "synthetic-27",
+    "synthetic-28",
+    "synthetic-29",
+    "synthetic-30",
+    "synthetic-31",
+    "synthetic-32",
+    "synthetic-33",
+    "synthetic-34",
+    "synthetic-35",
+    "synthetic-36",
+    "synthetic-37",
+    "synthetic-38",
+    "synthetic-39",
+    "synthetic-40",
+    "synthetic-41",
+    "synthetic-42",
+    "synthetic-43",
+    "synthetic-44",
+    "synthetic-45",
+    "synthetic-46",
+    "synthetic-47",
+    "synthetic-48",
+    "synthetic-49",
+    "synthetic-50",
+    "synthetic-51",
+    "synthetic-52",
+    "synthetic-53",
+    "synthetic-54",
+    "synthetic-55",
+    "synthetic-56",
+    "synthetic-57",
+    "synthetic-58",
+    "synthetic-59",
+    "synthetic-60",
+    "synthetic-61",
+    "synthetic-62",
+    "synthetic-63",
+    "synthetic-64",
+    "synthetic-65",
+    "synthetic-66",
+    "synthetic-67",
+    "synthetic-68",
+    "synthetic-69",
+    "synthetic-70",
+    "synthetic-71",
+    "synthetic-72",
+    "synthetic-73",
+    "synthetic-74",
+    "synthetic-75",
+    "synthetic-76",
+    "synthetic-77",
+    "synthetic-78",
+    "synthetic-79",
+    "synthetic-80",
+    "synthetic-81",
+    "synthetic-82",
+    "synthetic-83",
+    "synthetic-84",
+    "synthetic-85",
+    "synthetic-86",
+    "synthetic-87",
+    "synthetic-88",
+    "synthetic-89",
+    "synthetic-90",
+    "synthetic-91",
+    "synthetic-92",
+    "synthetic-93",
+    "synthetic-94",
+    "synthetic-95",
+    "synthetic-96",
+    "synthetic-97",
+    "synthetic-98",
+    "synthetic-99"
+  ],
+  "rows": [
+    {
+      "id": "synthetic-0",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-1",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-2",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-3",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-4",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-5",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-6",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-7",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-8",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-9",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-10",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-11",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-12",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-13",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-14",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-15",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-16",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-17",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 5,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-18",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-19",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-20",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-21",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-22",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-23",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 4,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-24",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 3,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-25",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 3,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-26",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 3,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-27",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 2,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-28",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 2,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-29",
+      "questionRevision": "service-rating-v1",
+      "state": "answered",
+      "rating": 1,
+      "customerConfirmed": true
+    },
+    {
+      "id": "synthetic-30",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-31",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-32",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-33",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-34",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-35",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-36",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-37",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-38",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-39",
+      "questionRevision": "service-rating-v1",
+      "state": "ambiguous",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-40",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-41",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-42",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-43",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-44",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-45",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-46",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-47",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-48",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-49",
+      "questionRevision": "service-rating-v1",
+      "state": "abandoned",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-50",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-51",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-52",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-53",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-54",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-55",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-56",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-57",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-58",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-59",
+      "questionRevision": "service-rating-v1",
+      "state": "declined",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-60",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-61",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-62",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-63",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-64",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-65",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-66",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-67",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-68",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-69",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-70",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-71",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-72",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-73",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-74",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-75",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-76",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-77",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-78",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-79",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-80",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-81",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-82",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-83",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-84",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-85",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-86",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-87",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-88",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-89",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-90",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-91",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-92",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-93",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-94",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-95",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-96",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-97",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-98",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    },
+    {
+      "id": "synthetic-99",
+      "questionRevision": "service-rating-v1",
+      "state": "not_invited",
+      "rating": null,
+      "customerConfirmed": false
+    }
+  ],
+  "summary": {
+    "eligible": 100,
+    "counts": {
+      "not_invited": 40,
+      "declined": 10,
+      "abandoned": 10,
+      "ambiguous": 10,
+      "answered": 30
+    },
+    "unobserved": 0,
+    "invitedKnown": 60,
+    "answered": 30,
+    "topTwo": 24,
+    "invitationRate": 0.6,
+    "responseAmongInvited": 0.5,
+    "responseAmongEligible": 0.3,
+    "respondentMean": 4.266666666666667,
+    "respondentTopTwoShare": 0.8,
+    "hypotheticalEligibleTopTwoBounds": {
+      "lower": 0.24,
+      "upper": 0.94
+    }
+  },
+  "budgetInput": {
+    "serviceMinutes": 10000,
+    "serviceMinutesPerCase": 5,
+    "invitationFraction": 0.6,
+    "extraMinutesPerInvitation": 0.5,
+    "surveyVoiceRate": 0.1,
+    "analysisRatePerCase": 0.005,
+    "ambiguousFractionOfInvitations": 0.1,
+    "humanMinutesPerReview": 0.5,
+    "humanRate": 0.5,
+    "fixed": 100
+  },
+  "budget": {
+    "voice": 60,
+    "analysis": 10,
+    "review": 30,
+    "fixed": 100,
+    "total": 200
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/dynamics365/customer-voice/satisfaction-metrics",
+    "https://docs.retellai.com/features/post-call-analysis-overview",
+    "https://docs.retellai.com/features/post-call-analysis-consumption"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE SURVEY",
+      "headline": "30名答卷者80%选高分，不代表100个合格案件都满意",
+      "subtitle": "邀请、回应、明确评分与推断情绪分别记录。",
+      "columns": [
+        {
+          "title": "队列",
+          "lines": [
+            "100 eligible",
+            "60 invited",
+            "30 confirmed ratings",
+            "70 ratings unknown"
+          ]
+        },
+        {
+          "title": "问题",
+          "code": "{\n  \"questionRevision\": \"service-rating-v1\",\n  \"scale\": \"1-5\"\n}"
+        },
+        {
+          "title": "结果",
+          "lines": [
+            "Top-two: 24/30",
+            "Mean: 4.267/5",
+            "Real CSAT: null",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 全部为构造样例，不是真实客户调查。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: POST-SERVICE QUESTION",
+      "headline": "只有经确认的回答进入明确评分",
+      "subtitle": "中性提问，允许拒绝且不影响服务。",
+      "quote": "请为本次服务打1到5分；您也可以跳过。",
+      "decisions": [
+        {
+          "field": "Clear confirmed five",
+          "answer": "rating=5",
+          "evidence": "synthetic customer confirmation",
+          "action": "Confirm"
+        },
+        {
+          "field": "Fine / ambiguous audio",
+          "answer": "rating=null",
+          "evidence": "not an explicit numeric rating",
+          "action": "Confirm"
+        },
+        {
+          "field": "Positive sentiment",
+          "answer": "Separate inferred field, not CSAT",
+          "evidence": "post-call model interpretation",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测模型confidence或语音识别准确率。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "四类非有效评分保留在完整分母中",
+      "subtitle": "合格队列与评分分母不能互换。",
+      "headers": [
+        "SCENARIO",
+        "COUNT",
+        "RATING",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Confirmed",
+          "30",
+          "1-5",
+          "Score"
+        ],
+        [
+          "Ambiguous",
+          "10",
+          "null",
+          "Clarify or missing"
+        ],
+        [
+          "Abandoned / declined",
+          "20",
+          "null",
+          "Keep outcome"
+        ],
+        [
+          "Not invited",
+          "40",
+          "null",
+          "Keep denominator"
+        ]
+      ],
+      "notes": [
+        "✕在1-5量表中把未回应记0是无效编码。",
+        "答卷者top-two比例是明确自定义指标，不自动等于Customer Voice仪表盘分数。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "通话结束、分析就绪与客户作答是不同事件",
+      "subtitle": "话后抽取不能创造客户没给过的回答。",
+      "input": "{\n  \"questionRevision\": \"service-rating-v1\",\n  \"state\": \"ambiguous\",\n  \"rating\": null,\n  \"inferred_sentiment\": \"Positive\"\n}",
+      "transition": "deterministic survey ledger",
+      "verifier": "bind exact question and scale\nrequire confirmed integer 1..5 for answered\nkeep declined/abandoned/ambiguous/not_invited\nmissing records => unknown invitation metrics\n<answer> null is not zero; sentiment is not rating",
+      "notes": [
+        "本地代码消费独立核验后的确认字段，不实现客户认证或音频真伪判断。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "未知评分使完整队列的假设范围宽达24%–94%",
+      "subtitle": "缺失结果边界，不是置信区间或估计CSAT。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "KNOWN TOP-TWO",
+        "UNKNOWN",
+        "POSSIBLE SHARE"
+      ],
+      "rows": [
+        [
+          "All missing low",
+          "24",
+          "70",
+          "24/100 = 24%"
+        ],
+        [
+          "All missing high",
+          "24",
+          "70",
+          "94/100 = 94%"
+        ],
+        [
+          "Respondents only",
+          "24",
+          "not included",
+          "24/30 = 80%"
+        ]
+      ],
+      "notes": [
+        "边界假定每个合格案件都可回答同一量表，不声称答卷具有代表性。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "评分澄清与话后分析分别计时",
+      "subtitle": "未测真实语音或分析时延。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "NEXT AUDIO",
+        "ANALYSIS READY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native spoken survey",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Cascaded / keypad-confirmed",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed post-call extraction",
+          "not applicable",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "分析字段缺失保留待定，不把通话结束当调查完成。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "每万服务分钟的调查增量成本假设USD200",
+      "subtitle": "语音USD60 + 分析USD10 + 人审USD30 + 固定USD100。",
+      "good": [
+        "中性明确问题",
+        "尊重当前拒绝",
+        "固定问题与量表",
+        "分数并列完整分母"
+      ],
+      "bad": [
+        "情绪推断当客户评分",
+        "未答记0",
+        "诱导五星",
+        "无许可外呼追分"
+      ],
+      "readiness": "SYNTHETIC DEMO · no survey calls or customer records\nExplicit rating, inferred sentiment and task success are separate\nAdditional survey cost, not total contact-center TCO\nCode: survey.mjs; tests: survey.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "真实代表性、语音准确率和客户满意度均未测。"
+      ]
+    }
+  ]
+}

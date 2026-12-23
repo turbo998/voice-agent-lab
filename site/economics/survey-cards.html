@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>An inferred positive sentiment is not a customer rating</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE SURVEY</small><h1>80% top-two among 30 respondents does not describe 100 eligible cases</h1><p>Keep invitation, response, explicit rating and inferred sentiment separate.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Cohort</h3>
+<p>100 eligible</p><p>60 invited</p><p>30 confirmed ratings</p><p>70 ratings unknown</p></section><section><h3>Question</h3>
+<pre>{
+  &quot;questionRevision&quot;: &quot;service-rating-v1&quot;,
+  &quot;scale&quot;: &quot;1-5&quot;
+}</pre></section><section><h3>Output</h3>
+<p>Top-two: 24/30</p><p>Mean: 4.267/5</p><p>Real CSAT: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · All responses are constructed fixtures, not real survey results.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: POST-SERVICE QUESTION</small><h1>Only a confirmed answer enters the explicit rating</h1><p>Use neutral wording and allow refusal without affecting service.</p></header>
+<div class="evidence"><blockquote>Please rate this service from 1 to 5; you may skip the question.</blockquote><section class="decision">
+<b>Clear confirmed five</b> <span class="pill">choice</span><p>rating=5</p>
+<small>synthetic customer confirmation · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Fine / ambiguous audio</b> <span class="pill">choice</span><p>rating=null</p>
+<small>not an explicit numeric rating · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Positive sentiment</b> <span class="pill">choice</span><p>Separate inferred field, not CSAT</p>
+<small>post-call model interpretation · Confidence: not measured · Send to a human</small></section><aside>No model confidence or speech-recognition accuracy was measured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four nonresponse states remain outside the respondent mean</h1><p>Eligible counts and score denominators are not interchangeable.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>COUNT</th><th>RATING</th><th>ACTION</th></tr></thead><tbody><tr><td>Confirmed</td><td>30</td><td>1-5</td><td>Score</td></tr><tr><td>Ambiguous</td><td>10</td><td>null</td><td>Clarify or missing</td></tr><tr><td>Abandoned / declined</td><td>20</td><td>null</td><td>Keep outcome</td></tr><tr><td>Not invited</td><td>40</td><td>null</td><td>Keep denominator</td></tr></tbody></table><aside>✕ Coding nonresponse as zero is invalid on this 1-5 scale.</aside><aside>The respondent top-two fraction is an explicit custom metric, not automatically the Customer Voice dashboard score.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Call ended, analysis ready and customer answered are different events</h1><p>Post-call extraction cannot create an answer that was never given.</p></header>
+<div class="evidence"><pre>{
+  &quot;questionRevision&quot;: &quot;service-rating-v1&quot;,
+  &quot;state&quot;: &quot;ambiguous&quot;,
+  &quot;rating&quot;: null,
+  &quot;inferred_sentiment&quot;: &quot;Positive&quot;
+}</pre><p class="arrow">↓ deterministic survey ledger</p><pre>bind exact question and scale
+require confirmed integer 1..5 for answered
+keep declined/abandoned/ambiguous/not_invited
+missing records =&gt; unknown invitation metrics
+&lt;answer&gt; null is not zero; sentiment is not rating</pre><aside>The local code trusts an independently verified confirmation field; it does not authenticate a customer or infer audio truth.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Unknown ratings allow a wide 24%–94% hypothetical range</h1><p>A missing-outcome bound, not a confidence interval or estimated CSAT.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>KNOWN TOP-TWO</th><th>UNKNOWN</th><th>POSSIBLE SHARE</th></tr></thead><tbody><tr><td>All missing low</td><td>24</td><td>70</td><td>24/100 = 24%</td></tr><tr><td>All missing high</td><td>24</td><td>70</td><td>94/100 = 94%</td></tr><tr><td>Respondents only</td><td>24</td><td>not included</td><td>24/30 = 80%</td></tr></tbody></table><aside>These bounds assume every eligible case could receive the same question/scale; no representativeness claim is made.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Survey clarification and post-call analysis need separate clocks</h1><p>No real voice or analysis latency has been measured.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>NEXT AUDIO</th><th>ANALYSIS READY</th><th>STATUS</th></tr></thead><tbody><tr><td>Native spoken survey</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded / keypad-confirmed</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed post-call extraction</td><td>not applicable</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Keep missing analysis fields pending; do not turn an ended call into a completed survey.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 200 is an assumed survey add-on per 10,000 service minutes</h1><p>Voice USD60 + analysis USD10 + review USD30 + fixed USD100.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Neutral explicit questions</p><p>Current opt-out respected</p><p>Versioned question and scale</p><p>Full denominators alongside scores</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Sentiment presented as customer rating</p><p>Nonresponse coded zero</p><p>Pressure for five stars</p><p>Unpermitted outbound retries</p></section></div><pre>SYNTHETIC DEMO · no survey calls or customer records
+Explicit rating, inferred sentiment and task success are separate
+Additional survey cost, not total contact-center TCO
+Code: survey.mjs; tests: survey.test.mjs
+License: repository LICENSE
+Report SHA256: f3c08b6bb2a4c5c79d1df31dfec97206b5aa11d2a7cbad800ea0e910023d7fda</pre><aside>Real survey representativeness, speech accuracy and customer satisfaction remain unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>7 / 7</span></footer></article></main></body></html>

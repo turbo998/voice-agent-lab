@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>客户情绪Positive，不等于亲口打了满意分</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE SURVEY</small><h1>30名答卷者80%选高分，不代表100个合格案件都满意</h1><p>邀请、回应、明确评分与推断情绪分别记录。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>队列</h3>
+<p>100 eligible</p><p>60 invited</p><p>30 confirmed ratings</p><p>70 ratings unknown</p></section><section><h3>问题</h3>
+<pre>{
+  &quot;questionRevision&quot;: &quot;service-rating-v1&quot;,
+  &quot;scale&quot;: &quot;1-5&quot;
+}</pre></section><section><h3>结果</h3>
+<p>Top-two: 24/30</p><p>Mean: 4.267/5</p><p>Real CSAT: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 全部为构造样例，不是真实客户调查。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: POST-SERVICE QUESTION</small><h1>只有经确认的回答进入明确评分</h1><p>中性提问，允许拒绝且不影响服务。</p></header>
+<div class="evidence"><blockquote>请为本次服务打1到5分；您也可以跳过。</blockquote><section class="decision">
+<b>Clear confirmed five</b> <span class="pill">choice</span><p>rating=5</p>
+<small>synthetic customer confirmation · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Fine / ambiguous audio</b> <span class="pill">choice</span><p>rating=null</p>
+<small>not an explicit numeric rating · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Positive sentiment</b> <span class="pill">choice</span><p>Separate inferred field, not CSAT</p>
+<small>post-call model interpretation · Confidence: not measured · Send to a human</small></section><aside>未测模型confidence或语音识别准确率。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四类非有效评分保留在完整分母中</h1><p>合格队列与评分分母不能互换。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>COUNT</th><th>RATING</th><th>ACTION</th></tr></thead><tbody><tr><td>Confirmed</td><td>30</td><td>1-5</td><td>Score</td></tr><tr><td>Ambiguous</td><td>10</td><td>null</td><td>Clarify or missing</td></tr><tr><td>Abandoned / declined</td><td>20</td><td>null</td><td>Keep outcome</td></tr><tr><td>Not invited</td><td>40</td><td>null</td><td>Keep denominator</td></tr></tbody></table><aside>✕在1-5量表中把未回应记0是无效编码。</aside><aside>答卷者top-two比例是明确自定义指标，不自动等于Customer Voice仪表盘分数。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>通话结束、分析就绪与客户作答是不同事件</h1><p>话后抽取不能创造客户没给过的回答。</p></header>
+<div class="evidence"><pre>{
+  &quot;questionRevision&quot;: &quot;service-rating-v1&quot;,
+  &quot;state&quot;: &quot;ambiguous&quot;,
+  &quot;rating&quot;: null,
+  &quot;inferred_sentiment&quot;: &quot;Positive&quot;
+}</pre><p class="arrow">↓ deterministic survey ledger</p><pre>bind exact question and scale
+require confirmed integer 1..5 for answered
+keep declined/abandoned/ambiguous/not_invited
+missing records =&gt; unknown invitation metrics
+&lt;answer&gt; null is not zero; sentiment is not rating</pre><aside>本地代码消费独立核验后的确认字段，不实现客户认证或音频真伪判断。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>未知评分使完整队列的假设范围宽达24%–94%</h1><p>缺失结果边界，不是置信区间或估计CSAT。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>KNOWN TOP-TWO</th><th>UNKNOWN</th><th>POSSIBLE SHARE</th></tr></thead><tbody><tr><td>All missing low</td><td>24</td><td>70</td><td>24/100 = 24%</td></tr><tr><td>All missing high</td><td>24</td><td>70</td><td>94/100 = 94%</td></tr><tr><td>Respondents only</td><td>24</td><td>not included</td><td>24/30 = 80%</td></tr></tbody></table><aside>边界假定每个合格案件都可回答同一量表，不声称答卷具有代表性。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>评分澄清与话后分析分别计时</h1><p>未测真实语音或分析时延。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>NEXT AUDIO</th><th>ANALYSIS READY</th><th>STATUS</th></tr></thead><tbody><tr><td>Native spoken survey</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded / keypad-confirmed</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed post-call extraction</td><td>not applicable</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>分析字段缺失保留待定，不把通话结束当调查完成。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>每万服务分钟的调查增量成本假设USD200</h1><p>语音USD60 + 分析USD10 + 人审USD30 + 固定USD100。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>中性明确问题</p><p>尊重当前拒绝</p><p>固定问题与量表</p><p>分数并列完整分母</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>情绪推断当客户评分</p><p>未答记0</p><p>诱导五星</p><p>无许可外呼追分</p></section></div><pre>SYNTHETIC DEMO · no survey calls or customer records
+Explicit rating, inferred sentiment and task success are separate
+Additional survey cost, not total contact-center TCO
+Code: survey.mjs; tests: survey.test.mjs
+License: repository LICENSE
+Report SHA256: 9ee8a286017172c9876f29dd35744e6fd185e8d0ba85a926f3ed4761aca08f64</pre><aside>真实代表性、语音准确率和客户满意度均未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-survey-explicit-rating</span><span>7 / 7</span></footer></article></main></body></html>
