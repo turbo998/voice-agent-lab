@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Release recognition, translation and pronunciation together</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>One term needs three independent acceptance stages</h1><p>Recognition hints, translation dictionaries and spoken pronunciation are not interchangeable.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Checks</h3>
+<p>Source recognition</p><p>Target translation</p><p>Audible pronunciation</p><p>Exact release + language direction</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;id&quot;: &quot;terms-v2&quot;,
+  &quot;languagePair&quot;: &quot;en-&gt;zh-CN&quot;,
+  &quot;pathRevision&quot;: &quot;cascade-v3&quot;,
+  &quot;caseIds&quot;: [
+    &quot;brand&quot;,
+    &quot;ambiguous&quot;,
+    &quot;negation&quot;
+  ]
+}</pre></section><section><h3>Output</h3>
+<p>1 pass / 1 fail / 1 pending</p><p>Release: HOLD</p><p>Speech latency: null</p><p>USD 1480 scenario</p></section></div><aside>SYNTHETIC DEMO · Explicit stage labels are fixtures, not measured provider judgments.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRODUCT LAUNCH</small><h1>A correctly recognized brand can still be mistranslated</h1><p>Gate every required stage instead of reporting only ASR accuracy.</p></header>
+<div class="evidence"><blockquote>A multilingual product briefing introduces brand names, ambiguous terms and a negated instruction.</blockquote><section class="decision">
+<b>brand</b> <span class="pill">choice</span><p>recognition / translation / pronunciation: pass</p>
+<small>synthetic stage labels · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>ambiguous</b> <span class="pill">choice</span><p>recognition pass; translation fail</p>
+<small>synthetic semantic review · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>negation</b> <span class="pill">choice</span><p>pronunciation pending</p>
+<small>missing spoken review · Confidence: not measured · Confirm</small></section><aside>No model confidence or actual audio was collected.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>One pass, one failure and one pending case keep release on hold</h1><p>The denominator is all three planned cases.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>STAGE RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>brand</td><td>All required stages?</td><td>pass</td><td>Keep evidence</td></tr><tr><td>ambiguous</td><td>All required stages?</td><td>fail ✕</td><td>Hold</td></tr><tr><td>negation</td><td>All required stages?</td><td>pending</td><td>Hold</td></tr></tbody></table><aside>No automatic threshold bypass for critical terminology.</aside><aside>✕ Is a deliberate fixture failure, not an observed cloud/model error.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Approval binds the exact term release and language direction</h1><p>An old review does not certify a new path or glossary.</p></header>
+<div class="evidence"><pre>{
+  &quot;release&quot;: &quot;terms-v2&quot;,
+  &quot;pair&quot;: &quot;en-&gt;zh-CN&quot;,
+  &quot;path&quot;: &quot;cascade-v3&quot;,
+  &quot;required&quot;: [
+    &quot;recognition&quot;,
+    &quot;translation&quot;,
+    &quot;pronunciation&quot;
+  ]
+}</pre><p class="arrow">↓ deterministic release evidence gate</p><pre>match release + pair + path for every case
+reject duplicate/unplanned evidence
+missing case or explicit pending =&gt; hold
+any failed stage =&gt; hold
+&lt;answer&gt; release only with complete all-pass evidence</pre><aside>Text glossary support in one API does not establish support in a speech-to-speech API.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Reordering evidence preserves the release decision</h1><p>Actual local contract checks, not model semantic stability.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Reverse case order</td><td>false</td><td>false</td><td>0 decision change</td></tr><tr><td>Old release / new path</td><td>matching</td><td>rejected</td><td>not a score</td></tr><tr><td>Missing case</td><td>3 planned</td><td>pending retained</td><td>not a score</td></tr></tbody></table><aside>Real audio testing must include homophones, accents, case changes, negation and context.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Fluent translated audio still needs measured interpretation lag</h1><p>No latency bars are drawn without speech measurements.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>INTERPRETATION LAG</th><th>STATUS</th></tr></thead><tbody><tr><td>Native interpreter</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded glossary path</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Human-assisted</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Measure translated completeness and correction cost alongside lag.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1480 includes review, not just translated audio</h1><p>10,000 source minutes, two targets and 60% synthesized output.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Scoped terminology releases</p><p>Separate ASR/MT/TTS acceptance</p><p>Human-owned term meaning</p><p>Pinned configuration evidence</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Phrase list as guaranteed translation</p><p>Glossary support inferred across APIs</p><p>Missing pronunciation treated as pass</p><p>All-target quality averaged away</p></section></div><pre>SYNTHETIC DEMO · no real speech or translation evaluation
+Budget rates are assumptions, not Azure/Google quotes
+Code: terminology.mjs; tests: terminology.test.mjs
+Review labels require independent human/audio evidence in production
+License: repository LICENSE
+Report SHA256: c4f73fe6b0f394dce0ae2a9fb5138927c5b7521084443e603af475665e94cc76</pre><aside>Source/target minutes are not listener-minutes. Streaming revisions and distribution add separate costs.</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>7 / 7</span></footer></article></main></body></html>

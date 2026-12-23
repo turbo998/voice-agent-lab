@@ -1,0 +1,84 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>会议术语发布：识别、翻译与发音一起验</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MEETING INTERPRETATION</small><h1>一个术语需要三段独立验收</h1><p>识别提示、翻译词典与实际发音不能互相替代。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>检查</h3>
+<p>Source recognition</p><p>Target translation</p><p>Audible pronunciation</p><p>Exact release + language direction</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;id&quot;: &quot;terms-v2&quot;,
+  &quot;languagePair&quot;: &quot;en-&gt;zh-CN&quot;,
+  &quot;pathRevision&quot;: &quot;cascade-v3&quot;,
+  &quot;caseIds&quot;: [
+    &quot;brand&quot;,
+    &quot;ambiguous&quot;,
+    &quot;negation&quot;
+  ]
+}</pre></section><section><h3>结果</h3>
+<p>1 pass / 1 fail / 1 pending</p><p>Release: HOLD</p><p>Speech latency: null</p><p>USD 1480 scenario</p></section></div><aside>SYNTHETIC DEMO · 分段标签是固定样例，不是供应商实测判分。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PRODUCT LAUNCH</small><h1>品牌名识别正确，翻译仍可能错</h1><p>每个必需阶段都验，不只报ASR正确率。</p></header>
+<div class="evidence"><blockquote>跨国产品说明会含品牌名、多义词与否定指令。</blockquote><section class="decision">
+<b>brand</b> <span class="pill">choice</span><p>recognition / translation / pronunciation: pass</p>
+<small>synthetic stage labels · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>ambiguous</b> <span class="pill">choice</span><p>recognition pass; translation fail</p>
+<small>synthetic semantic review · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>negation</b> <span class="pill">choice</span><p>pronunciation pending</p>
+<small>missing spoken review · Confidence: not measured · Confirm</small></section><aside>未采集模型confidence或真实音频。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>一通过、一失败、一待验，发布仍HOLD</h1><p>分母为全部三个计划样例。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>STAGE RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>brand</td><td>All required stages?</td><td>pass</td><td>Keep evidence</td></tr><tr><td>ambiguous</td><td>All required stages?</td><td>fail ✕</td><td>Hold</td></tr><tr><td>negation</td><td>All required stages?</td><td>pending</td><td>Hold</td></tr></tbody></table><aside>关键术语不以平均分绕过失败。</aside><aside>✕是刻意构造的失败，不是云模型实测错误。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>批准绑定术语版本与语言方向</h1><p>旧评审不替新路径或词表背书。</p></header>
+<div class="evidence"><pre>{
+  &quot;release&quot;: &quot;terms-v2&quot;,
+  &quot;pair&quot;: &quot;en-&gt;zh-CN&quot;,
+  &quot;path&quot;: &quot;cascade-v3&quot;,
+  &quot;required&quot;: [
+    &quot;recognition&quot;,
+    &quot;translation&quot;,
+    &quot;pronunciation&quot;
+  ]
+}</pre><p class="arrow">↓ deterministic release evidence gate</p><pre>match release + pair + path for every case
+reject duplicate/unplanned evidence
+missing case or explicit pending =&gt; hold
+any failed stage =&gt; hold
+&lt;answer&gt; release only with complete all-pass evidence</pre><aside>一个文本API支持词典，不证明语音到语音API支持。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>重排证据不改变发布决定</h1><p>实际本地契约检查，不是模型语义稳定性。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Reverse case order</td><td>false</td><td>false</td><td>0 decision change</td></tr><tr><td>Old release / new path</td><td>matching</td><td>rejected</td><td>not a score</td></tr><tr><td>Missing case</td><td>3 planned</td><td>pending retained</td><td>not a score</td></tr></tbody></table><aside>真实音频另测同音、口音、大小写、否定与上下文。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>译音流畅，仍须实测同传滞后</h1><p>没有语音实测，不画时延条形图。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>INTERPRETATION LAG</th><th>STATUS</th></tr></thead><tbody><tr><td>Native interpreter</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Cascaded glossary path</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Human-assisted</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>同时测译义完整性与修订成本，不只测滞后。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1480包含人审，不只算译音</h1><p>10,000源分钟、两个目标语种、60%合成输出。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>有范围的术语发布</p><p>ASR/MT/TTS独立验收</p><p>人工负责术语语义</p><p>固定配置证据</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>词表当翻译保证</p><p>跨API外推词典支持</p><p>缺发音验收算通过</p><p>平均分掩盖某语种失败</p></section></div><pre>SYNTHETIC DEMO · no real speech or translation evaluation
+Budget rates are assumptions, not Azure/Google quotes
+Code: terminology.mjs; tests: terminology.test.mjs
+Review labels require independent human/audio evidence in production
+License: repository LICENSE
+Report SHA256: cdb470431db756e975349fda9cc71e4af17e32c13a5de80f459a0ec831df8451</pre><aside>源/目标分钟不等于听众分钟；流式修订与分发另计。</aside></div>
+<footer><span>SYNTHETIC DEMO · meeting-terminology-release</span><span>7 / 7</span></footer></article></main></body></html>

@@ -21,6 +21,8 @@
 
 [销售对练的角色与私有教练可见性](./docs/sales-practice-role-coach-visibility-selection-faq.md) · [English](./docs/sales-practice-role-coach-visibility-selection-faq.en.md) · [中文7-Card](./site/economics/practice-cards.zh-CN.html)：角色演员、复盘草稿和已批准学员反馈分开，不用提示词充当权限边界。
 
+[会议同传术语发布验收](./docs/meeting-terminology-release-acceptance-selection-faq.md) · [English](./docs/meeting-terminology-release-acceptance-selection-faq.en.md) · [中文7-Card](./site/economics/terminology-cards.zh-CN.html)：识别提示、翻译词典与实际发音三段核验，旧语对/旧路径不继承批准。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

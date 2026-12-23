@@ -1,0 +1,295 @@
+{
+  "topic": "meeting-terminology-release",
+  "title": "Release recognition, translation and pronunciation together",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_terminology_accuracy": null,
+  "release": {
+    "id": "terms-v2",
+    "languagePair": "en->zh-CN",
+    "pathRevision": "cascade-v3",
+    "caseIds": [
+      "brand",
+      "ambiguous",
+      "negation"
+    ]
+  },
+  "results": [
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "brand",
+      "recognition": "pass",
+      "translation": "pass",
+      "pronunciation": "pass"
+    },
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "ambiguous",
+      "recognition": "pass",
+      "translation": "fail",
+      "pronunciation": "pass"
+    },
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "negation",
+      "recognition": "pass",
+      "translation": "pass",
+      "pronunciation": "pending"
+    }
+  ],
+  "gate": {
+    "releaseId": "terms-v2",
+    "planned": 3,
+    "passed": 1,
+    "failed": 1,
+    "pending": 1,
+    "ready": false,
+    "cases": [
+      {
+        "caseId": "brand",
+        "status": "pass"
+      },
+      {
+        "caseId": "ambiguous",
+        "status": "fail"
+      },
+      {
+        "caseId": "negation",
+        "status": "pending"
+      }
+    ]
+  },
+  "budgetInput": {
+    "sourceMinutes": 10000,
+    "targetLanguages": 2,
+    "sourceRate": 0.02,
+    "translationRatePerTargetMinute": 0.015,
+    "synthesizedFraction": 0.6,
+    "ttsRate": 0.025,
+    "terminologyReviewHours": 8,
+    "reviewHourlyRate": 60,
+    "fixedCost": 200
+  },
+  "budget": {
+    "source": 200,
+    "translation": 300,
+    "synthesis": 300,
+    "review": 480,
+    "fixed": 200,
+    "total": 1480
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list",
+    "https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/concepts/dictionaries",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MEETING INTERPRETATION",
+      "headline": "One term needs three independent acceptance stages",
+      "subtitle": "Recognition hints, translation dictionaries and spoken pronunciation are not interchangeable.",
+      "columns": [
+        {
+          "title": "Checks",
+          "lines": [
+            "Source recognition",
+            "Target translation",
+            "Audible pronunciation",
+            "Exact release + language direction"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"id\": \"terms-v2\",\n  \"languagePair\": \"en->zh-CN\",\n  \"pathRevision\": \"cascade-v3\",\n  \"caseIds\": [\n    \"brand\",\n    \"ambiguous\",\n    \"negation\"\n  ]\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "1 pass / 1 fail / 1 pending",
+            "Release: HOLD",
+            "Speech latency: null",
+            "USD 1480 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Explicit stage labels are fixtures, not measured provider judgments."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PRODUCT LAUNCH",
+      "headline": "A correctly recognized brand can still be mistranslated",
+      "subtitle": "Gate every required stage instead of reporting only ASR accuracy.",
+      "quote": "A multilingual product briefing introduces brand names, ambiguous terms and a negated instruction.",
+      "decisions": [
+        {
+          "field": "brand",
+          "answer": "recognition / translation / pronunciation: pass",
+          "evidence": "synthetic stage labels",
+          "action": "Confirm"
+        },
+        {
+          "field": "ambiguous",
+          "answer": "recognition pass; translation fail",
+          "evidence": "synthetic semantic review",
+          "action": "Send to a human"
+        },
+        {
+          "field": "negation",
+          "answer": "pronunciation pending",
+          "evidence": "missing spoken review",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No model confidence or actual audio was collected."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "One pass, one failure and one pending case keep release on hold",
+      "subtitle": "The denominator is all three planned cases.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "STAGE RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "brand",
+          "All required stages?",
+          "pass",
+          "Keep evidence"
+        ],
+        [
+          "ambiguous",
+          "All required stages?",
+          "fail ✕",
+          "Hold"
+        ],
+        [
+          "negation",
+          "All required stages?",
+          "pending",
+          "Hold"
+        ]
+      ],
+      "notes": [
+        "No automatic threshold bypass for critical terminology.",
+        "✕ Is a deliberate fixture failure, not an observed cloud/model error."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Approval binds the exact term release and language direction",
+      "subtitle": "An old review does not certify a new path or glossary.",
+      "input": "{\n  \"release\": \"terms-v2\",\n  \"pair\": \"en->zh-CN\",\n  \"path\": \"cascade-v3\",\n  \"required\": [\n    \"recognition\",\n    \"translation\",\n    \"pronunciation\"\n  ]\n}",
+      "transition": "deterministic release evidence gate",
+      "verifier": "match release + pair + path for every case\nreject duplicate/unplanned evidence\nmissing case or explicit pending => hold\nany failed stage => hold\n<answer> release only with complete all-pass evidence",
+      "notes": [
+        "Text glossary support in one API does not establish support in a speech-to-speech API."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Reordering evidence preserves the release decision",
+      "subtitle": "Actual local contract checks, not model semantic stability.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Reverse case order",
+          "false",
+          "false",
+          "0 decision change"
+        ],
+        [
+          "Old release / new path",
+          "matching",
+          "rejected",
+          "not a score"
+        ],
+        [
+          "Missing case",
+          "3 planned",
+          "pending retained",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "Real audio testing must include homophones, accents, case changes, negation and context."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Fluent translated audio still needs measured interpretation lag",
+      "subtitle": "No latency bars are drawn without speech measurements.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "INTERPRETATION LAG",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native interpreter",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Cascaded glossary path",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Human-assisted",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Measure translated completeness and correction cost alongside lag."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1480 includes review, not just translated audio",
+      "subtitle": "10,000 source minutes, two targets and 60% synthesized output.",
+      "good": [
+        "Scoped terminology releases",
+        "Separate ASR/MT/TTS acceptance",
+        "Human-owned term meaning",
+        "Pinned configuration evidence"
+      ],
+      "bad": [
+        "Phrase list as guaranteed translation",
+        "Glossary support inferred across APIs",
+        "Missing pronunciation treated as pass",
+        "All-target quality averaged away"
+      ],
+      "readiness": "SYNTHETIC DEMO · no real speech or translation evaluation\nBudget rates are assumptions, not Azure/Google quotes\nCode: terminology.mjs; tests: terminology.test.mjs\nReview labels require independent human/audio evidence in production\nLicense: repository LICENSE",
+      "notes": [
+        "Source/target minutes are not listener-minutes. Streaming revisions and distribution add separate costs."
+      ]
+    }
+  ]
+}

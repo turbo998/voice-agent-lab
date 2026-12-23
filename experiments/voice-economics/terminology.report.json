@@ -1,0 +1,295 @@
+{
+  "topic": "meeting-terminology-release",
+  "title": "会议术语发布：识别、翻译与发音一起验",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_terminology_accuracy": null,
+  "release": {
+    "id": "terms-v2",
+    "languagePair": "en->zh-CN",
+    "pathRevision": "cascade-v3",
+    "caseIds": [
+      "brand",
+      "ambiguous",
+      "negation"
+    ]
+  },
+  "results": [
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "brand",
+      "recognition": "pass",
+      "translation": "pass",
+      "pronunciation": "pass"
+    },
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "ambiguous",
+      "recognition": "pass",
+      "translation": "fail",
+      "pronunciation": "pass"
+    },
+    {
+      "releaseId": "terms-v2",
+      "languagePair": "en->zh-CN",
+      "pathRevision": "cascade-v3",
+      "caseId": "negation",
+      "recognition": "pass",
+      "translation": "pass",
+      "pronunciation": "pending"
+    }
+  ],
+  "gate": {
+    "releaseId": "terms-v2",
+    "planned": 3,
+    "passed": 1,
+    "failed": 1,
+    "pending": 1,
+    "ready": false,
+    "cases": [
+      {
+        "caseId": "brand",
+        "status": "pass"
+      },
+      {
+        "caseId": "ambiguous",
+        "status": "fail"
+      },
+      {
+        "caseId": "negation",
+        "status": "pending"
+      }
+    ]
+  },
+  "budgetInput": {
+    "sourceMinutes": 10000,
+    "targetLanguages": 2,
+    "sourceRate": 0.02,
+    "translationRatePerTargetMinute": 0.015,
+    "synthesizedFraction": 0.6,
+    "ttsRate": 0.025,
+    "terminologyReviewHours": 8,
+    "reviewHourlyRate": 60,
+    "fixedCost": 200
+  },
+  "budget": {
+    "source": 200,
+    "translation": 300,
+    "synthesis": 300,
+    "review": 480,
+    "fixed": 200,
+    "total": 1480
+  },
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list",
+    "https://learn.microsoft.com/en-us/azure/ai-services/translator/custom-translator/concepts/dictionaries",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MEETING INTERPRETATION",
+      "headline": "一个术语需要三段独立验收",
+      "subtitle": "识别提示、翻译词典与实际发音不能互相替代。",
+      "columns": [
+        {
+          "title": "检查",
+          "lines": [
+            "Source recognition",
+            "Target translation",
+            "Audible pronunciation",
+            "Exact release + language direction"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"id\": \"terms-v2\",\n  \"languagePair\": \"en->zh-CN\",\n  \"pathRevision\": \"cascade-v3\",\n  \"caseIds\": [\n    \"brand\",\n    \"ambiguous\",\n    \"negation\"\n  ]\n}"
+        },
+        {
+          "title": "结果",
+          "lines": [
+            "1 pass / 1 fail / 1 pending",
+            "Release: HOLD",
+            "Speech latency: null",
+            "USD 1480 scenario"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 分段标签是固定样例，不是供应商实测判分。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PRODUCT LAUNCH",
+      "headline": "品牌名识别正确，翻译仍可能错",
+      "subtitle": "每个必需阶段都验，不只报ASR正确率。",
+      "quote": "跨国产品说明会含品牌名、多义词与否定指令。",
+      "decisions": [
+        {
+          "field": "brand",
+          "answer": "recognition / translation / pronunciation: pass",
+          "evidence": "synthetic stage labels",
+          "action": "Confirm"
+        },
+        {
+          "field": "ambiguous",
+          "answer": "recognition pass; translation fail",
+          "evidence": "synthetic semantic review",
+          "action": "Send to a human"
+        },
+        {
+          "field": "negation",
+          "answer": "pronunciation pending",
+          "evidence": "missing spoken review",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "未采集模型confidence或真实音频。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "一通过、一失败、一待验，发布仍HOLD",
+      "subtitle": "分母为全部三个计划样例。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "STAGE RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "brand",
+          "All required stages?",
+          "pass",
+          "Keep evidence"
+        ],
+        [
+          "ambiguous",
+          "All required stages?",
+          "fail ✕",
+          "Hold"
+        ],
+        [
+          "negation",
+          "All required stages?",
+          "pending",
+          "Hold"
+        ]
+      ],
+      "notes": [
+        "关键术语不以平均分绕过失败。",
+        "✕是刻意构造的失败，不是云模型实测错误。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "批准绑定术语版本与语言方向",
+      "subtitle": "旧评审不替新路径或词表背书。",
+      "input": "{\n  \"release\": \"terms-v2\",\n  \"pair\": \"en->zh-CN\",\n  \"path\": \"cascade-v3\",\n  \"required\": [\n    \"recognition\",\n    \"translation\",\n    \"pronunciation\"\n  ]\n}",
+      "transition": "deterministic release evidence gate",
+      "verifier": "match release + pair + path for every case\nreject duplicate/unplanned evidence\nmissing case or explicit pending => hold\nany failed stage => hold\n<answer> release only with complete all-pass evidence",
+      "notes": [
+        "一个文本API支持词典，不证明语音到语音API支持。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "重排证据不改变发布决定",
+      "subtitle": "实际本地契约检查，不是模型语义稳定性。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Reverse case order",
+          "false",
+          "false",
+          "0 decision change"
+        ],
+        [
+          "Old release / new path",
+          "matching",
+          "rejected",
+          "not a score"
+        ],
+        [
+          "Missing case",
+          "3 planned",
+          "pending retained",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "真实音频另测同音、口音、大小写、否定与上下文。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "译音流畅，仍须实测同传滞后",
+      "subtitle": "没有语音实测，不画时延条形图。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "INTERPRETATION LAG",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native interpreter",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Cascaded glossary path",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Human-assisted",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "同时测译义完整性与修订成本，不只测滞后。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "合成USD1480包含人审，不只算译音",
+      "subtitle": "10,000源分钟、两个目标语种、60%合成输出。",
+      "good": [
+        "有范围的术语发布",
+        "ASR/MT/TTS独立验收",
+        "人工负责术语语义",
+        "固定配置证据"
+      ],
+      "bad": [
+        "词表当翻译保证",
+        "跨API外推词典支持",
+        "缺发音验收算通过",
+        "平均分掩盖某语种失败"
+      ],
+      "readiness": "SYNTHETIC DEMO · no real speech or translation evaluation\nBudget rates are assumptions, not Azure/Google quotes\nCode: terminology.mjs; tests: terminology.test.mjs\nReview labels require independent human/audio evidence in production\nLicense: repository LICENSE",
+      "notes": [
+        "源/目标分钟不等于听众分钟；流式修订与分发另计。"
+      ]
+    }
+  ]
+}
