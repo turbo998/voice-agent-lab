@@ -43,6 +43,8 @@
 
 [Custom/Realtime模式迁移与转接图](./docs/voice-realtime-mode-settings-transfer-selection-faq.md) · [English](./docs/voice-realtime-mode-settings-transfer-selection-faq.en.md) · [中文7-Card](./site/economics/realtime-mode-cards.zh-CN.html)：旧设置可能恢复生效；检查转入/转出、准入、平台费与token，不把保存草稿当发布成功。
 
+[本夜能力发布线索与客户PoC](./docs/voice-release-capability-evidence-selection-faq.md) · [English](./docs/voice-release-capability-evidence-selection-faq.en.md) · [中文7-Card](./site/economics/release-radar-cards.zh-CN.html)：固定四个公开源的真实发布日期；视觉客服、人工介绍转接、录音落库优先验证，不伪造热度或性能排名。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

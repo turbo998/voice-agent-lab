@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "shiftDate": "2026-12-23",
+  "observedAt": "2026-12-23T18:59:57.056Z",
+  "observationBjtDay": "2026-12-24",
+  "retrievalScope": "Four selected public repositories; latest three non-draft records requested, first returned release shown.",
+  "exclusions": "No authors, raw release bodies, private URLs, popularity/velocity metrics, vendor prices or product-performance measurements.",
+  "records": [
+    {
+      "repository": "livekit/agents",
+      "firstReturnedRelease": {
+        "id": 493536296,
+        "tag": "livekit-agents@1.9.7",
+        "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+        "publishedAt": "2026-12-22T21:06:19Z",
+        "publishedBjtDay": "2026-12-23",
+        "prerelease": false,
+        "releaseBodySha256": "4acd0f6c5244e0667ca51bd9ef42a4fea19c694c509a4e53dcf6a35a6b227acf"
+      },
+      "within24Hours": true
+    },
+    {
+      "repository": "pipecat-ai/pipecat",
+      "firstReturnedRelease": {
+        "id": 487378237,
+        "tag": "v1.19.0",
+        "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+        "publishedAt": "2026-12-18T04:07:17Z",
+        "publishedBjtDay": "2026-12-18",
+        "prerelease": false,
+        "releaseBodySha256": "47a7fbadbec3c70241a83e434bbc2b18c7b87f39d5bb146a7dc9b6b23e1e61b0"
+      },
+      "within24Hours": false
+    },
+    {
+      "repository": "openai/openai-agents-python",
+      "firstReturnedRelease": {
+        "id": 491866448,
+        "tag": "v0.29.0",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+        "publishedAt": "2026-12-21T21:11:58Z",
+        "publishedBjtDay": "2026-12-22",
+        "prerelease": false,
+        "releaseBodySha256": "aae8dc248f6617f9698436a41449cedca72f861d710b3de83bcff8f6f4a0bbaa"
+      },
+      "within24Hours": false
+    },
+    {
+      "repository": "googleapis/python-genai",
+      "firstReturnedRelease": {
+        "id": 488171499,
+        "tag": "v3.12.0",
+        "url": "https://github.com/googleapis/python-genai/releases/tag/v3.12.0",
+        "publishedAt": "2026-12-18T16:29:31Z",
+        "publishedBjtDay": "2026-12-19",
+        "prerelease": false,
+        "releaseBodySha256": "6c925564e3c9a252b584d74e53960144497f18cc5acdd9e37cc6e7481d727c54"
+      },
+      "within24Hours": false
+    }
+  ],
+  "within24HourCount": 1,
+  "repositoryCount": 4,
+  "performanceIndependentlyReproduced": false
+}

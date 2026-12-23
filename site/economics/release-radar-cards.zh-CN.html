@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>把上游发布线索转成企业PoC问题</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE CAPABILITY RADAR</small><h1>4个项目的首条release，仅1个落在24小时内</h1><p>选定来源快照，不是全行业热度榜。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>范围</h3>
+<p>LiveKit Agents</p><p>Pipecat</p><p>OpenAI Agents Python</p><p>Google GenAI Python</p></section><section><h3>证据</h3>
+<pre>{
+  &quot;observed_at&quot;: &quot;2026-12-23T18:59:57.056Z&quot;,
+  &quot;releases&quot;: 4,
+  &quot;velocity&quot;: null
+}</pre></section><section><h3>边界</h3>
+<p>Release metadata observed</p><p>Capabilities not reproduced</p><p>Prices / latency: null</p><p>Budget: synthetic</p></section></div><aside>SYNTHETIC SCENARIO BUDGET · release元数据为真实公开观察；不转存个人署名或整篇发布说明。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE VOICE BACKLOG</small><h1>SDK新能力先变成验收问题，不自动变生产就绪</h1><p>优先考虑视觉客服、带上下文转接和录音证据。</p></header>
+<div class="evidence"><blockquote>哪些已发布变化能改进这个客户流程，而不降低现有验收？</blockquote><section class="decision">
+<b>visual support</b> <span class="pill">choice</span><p>Check new API and consented frame provenance</p>
+<small>LiveKit release signal · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>human handoff</b> <span class="pill">choice</span><p>Check briefing separation and context receipt</p>
+<small>Pipecat release signal · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recording</b> <span class="pill">choice</span><p>Require final stored receipt, not just ended audio</p>
+<small>storage lifecycle release signal · Confidence: not measured · Confirm</small></section><aside>没有模型confidence、时延或业务效果证据。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>四个项目保留真实发布日期，不统一贴今日首发</h1><p>日期是元数据，不是采用率或模型质量。</p></header>
+<div class="evidence"><table><thead><tr><th>SOURCE</th><th>FIRST RETURNED TAG</th><th>PUBLISHED BJT DAY</th><th>ACTION</th></tr></thead><tbody><tr><td>livekit/agents</td><td>livekit-agents@1.9.7</td><td>2026-12-23</td><td>Review current signal</td></tr><tr><td>pipecat-ai/pipecat</td><td>v1.19.0</td><td>2026-12-18</td><td>Prior release, still review</td></tr><tr><td>openai/openai-agents-python</td><td>v0.29.0</td><td>2026-12-22</td><td>Prior release, still review</td></tr><tr><td>googleapis/python-genai</td><td>v3.12.0</td><td>2026-12-19</td><td>Prior release, still review</td></tr></tbody></table><aside>✕禁止推论：SDK模型枚举更新，所以此租户已有新GA语音模型。</aside><aside>只覆盖选定feed与返回记录，不证明其他来源没有更新。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>先固定元数据，再分开能力报道与已验结果</h1><p>不执行发布说明中的指令或命令。</p></header>
+<div class="evidence"><pre>{
+  &quot;fields&quot;: [
+    &quot;repository&quot;,
+    &quot;tag&quot;,
+    &quot;publishedAt&quot;,
+    &quot;url&quot;,
+    &quot;bodyHash&quot;
+  ],
+  &quot;raw_bylines&quot;: &quot;excluded&quot;,
+  &quot;provider_tests&quot;: 0
+}</pre><p class="arrow">↓ public release evidence to application acceptance</p><pre>read selected first-party release metadata
+check dates, prerelease and exact release URL
+write an original application-oriented summary
+map each signal to a bounded PoC and missing evidence
+&lt;answer&gt; no price, SLA, popularity or GA inference</pre><aside>持续本地观察日志与本份固定首快照出版物分开。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>release记录变化，不自动等于新特性或模型更好</h1><p>后续观察需要人工解释。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>CHANGED RECORD</th><th>CONCLUSION</th></tr></thead><tbody><tr><td>Edited release body</td><td>known hash</td><td>different hash</td><td>review edit</td></tr><tr><td>New tag</td><td>known record</td><td>new record</td><td>inspect scope</td></tr><tr><td>No feed change</td><td>selected records</td><td>same records</td><td>not industry-wide absence</td></tr></tbody></table><aside>不声称模型多次稳定性或24小时star增速。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>发布说明不能提供同口径语音性能</h1><p>不编造时延图或供应商排名。</p></header>
+<div class="evidence"><table><thead><tr><th>WORKFLOW</th><th>FIRST AUDIO</th><th>TASK OUTCOME</th><th>STATUS</th></tr></thead><tbody><tr><td>Visual support</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Attended handoff</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Recording finalization</td><td>not applicable</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>框架发布仍需租户、依赖、语种与业务验收。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1760规划一次验证期，不把升级当免费</h1><p>生产USD800 + 测试USD100 + 工程USD640 + 人审USD120 + 证据USD100。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>一手有范围的线索</p><p>应用优先PoC</p><p>版本化证据与回退</p><p>实测生产验收</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>只堆commit清单</p><p>发布日期当效果</p><p>示例当企业授权</p><p>未测就称最热/最好</p></section></div><pre>SYNTHETIC BUDGET + OBSERVED PUBLIC RELEASE METADATA
+Capabilities first-party reported, not independently reproduced
+No model/telephony calls, GA verification or popularity measurement
+Snapshot: upstream-2026-12-23.snapshot.json
+License: repository LICENSE; external release links retained
+Report SHA256: d7d806dc9292436b3a597beba78a60101bc48f1fb99ff5b8d58ca41d6b6b2ba9</pre><aside>复用时保留准确观察时间与范围。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>7 / 7</span></footer></article></main></body></html>

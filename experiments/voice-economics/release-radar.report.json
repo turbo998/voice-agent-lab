@@ -1,0 +1,328 @@
+{
+  "topic": "voice-upstream-capability-radar",
+  "title": "把上游发布线索转成企业PoC问题",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "evidenceTypes": {
+    "releaseMetadata": "observed_public_metadata",
+    "capabilities": "first_party_reported_not_reproduced",
+    "budget": "synthetic",
+    "providerPerformance": "not_measured"
+  },
+  "provider_calls": 0,
+  "public_metadata_requests_per_observation": 4,
+  "first_audio_latency_ms": null,
+  "popularity_velocity": null,
+  "snapshot": {
+    "schema": 1,
+    "shiftDate": "2026-12-23",
+    "observedAt": "2026-12-23T18:59:57.056Z",
+    "observationBjtDay": "2026-12-24",
+    "retrievalScope": "Four selected public repositories; latest three non-draft records requested, first returned release shown.",
+    "exclusions": "No authors, raw release bodies, private URLs, popularity/velocity metrics, vendor prices or product-performance measurements.",
+    "records": [
+      {
+        "repository": "livekit/agents",
+        "firstReturnedRelease": {
+          "id": 493536296,
+          "tag": "livekit-agents@1.9.7",
+          "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+          "publishedAt": "2026-12-22T21:06:19Z",
+          "publishedBjtDay": "2026-12-23",
+          "prerelease": false,
+          "releaseBodySha256": "4acd0f6c5244e0667ca51bd9ef42a4fea19c694c509a4e53dcf6a35a6b227acf"
+        },
+        "within24Hours": true
+      },
+      {
+        "repository": "pipecat-ai/pipecat",
+        "firstReturnedRelease": {
+          "id": 487378237,
+          "tag": "v1.19.0",
+          "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+          "publishedAt": "2026-12-18T04:07:17Z",
+          "publishedBjtDay": "2026-12-18",
+          "prerelease": false,
+          "releaseBodySha256": "47a7fbadbec3c70241a83e434bbc2b18c7b87f39d5bb146a7dc9b6b23e1e61b0"
+        },
+        "within24Hours": false
+      },
+      {
+        "repository": "openai/openai-agents-python",
+        "firstReturnedRelease": {
+          "id": 491866448,
+          "tag": "v0.29.0",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+          "publishedAt": "2026-12-21T21:11:58Z",
+          "publishedBjtDay": "2026-12-22",
+          "prerelease": false,
+          "releaseBodySha256": "aae8dc248f6617f9698436a41449cedca72f861d710b3de83bcff8f6f4a0bbaa"
+        },
+        "within24Hours": false
+      },
+      {
+        "repository": "googleapis/python-genai",
+        "firstReturnedRelease": {
+          "id": 488171499,
+          "tag": "v3.12.0",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.12.0",
+          "publishedAt": "2026-12-18T16:29:31Z",
+          "publishedBjtDay": "2026-12-19",
+          "prerelease": false,
+          "releaseBodySha256": "6c925564e3c9a252b584d74e53960144497f18cc5acdd9e37cc6e7481d727c54"
+        },
+        "within24Hours": false
+      }
+    ],
+    "within24HourCount": 1,
+    "repositoryCount": 4,
+    "performanceIndependentlyReproduced": false
+  },
+  "applications": [
+    {
+      "repo": "livekit/agents",
+      "signal": "Realtime visual toolchain and new provider options",
+      "action": "Test consented visual support against the pinned API; do not infer price, accuracy or business authority."
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "signal": "Attended transfer and recording storage lifecycle",
+      "action": "Test separate caller/agent briefing and final storage receipts; ongoing voice is not archived recording."
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "signal": "Camera-assisted retail example and task cancellation handling",
+      "action": "Treat examples as integration patterns; independently verify inventory and in-flight business results."
+    },
+    {
+      "repo": "googleapis/python-genai",
+      "signal": "Model enum and authenticated-download SDK updates",
+      "action": "No new voice-model availability, GA or voice SLA is established by this latest release note."
+    }
+  ],
+  "budgetInput": {
+    "productionMinutes": 10000,
+    "productionRate": 0.08,
+    "verificationMinutes": 1000,
+    "verificationRate": 0.1,
+    "engineeringHours": 8,
+    "engineeringRate": 80,
+    "reviewHours": 2,
+    "reviewRate": 60,
+    "fixedEvidence": 100
+  },
+  "budget": {
+    "production": 800,
+    "verification": 100,
+    "engineering": 640,
+    "review": 120,
+    "fixed": 100,
+    "total": 1760
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE CAPABILITY RADAR",
+      "headline": "4个项目的首条release，仅1个落在24小时内",
+      "subtitle": "选定来源快照，不是全行业热度榜。",
+      "columns": [
+        {
+          "title": "范围",
+          "lines": [
+            "LiveKit Agents",
+            "Pipecat",
+            "OpenAI Agents Python",
+            "Google GenAI Python"
+          ]
+        },
+        {
+          "title": "证据",
+          "code": "{\n  \"observed_at\": \"2026-12-23T18:59:57.056Z\",\n  \"releases\": 4,\n  \"velocity\": null\n}"
+        },
+        {
+          "title": "边界",
+          "lines": [
+            "Release metadata observed",
+            "Capabilities not reproduced",
+            "Prices / latency: null",
+            "Budget: synthetic"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC SCENARIO BUDGET · release元数据为真实公开观察；不转存个人署名或整篇发布说明。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE VOICE BACKLOG",
+      "headline": "SDK新能力先变成验收问题，不自动变生产就绪",
+      "subtitle": "优先考虑视觉客服、带上下文转接和录音证据。",
+      "quote": "哪些已发布变化能改进这个客户流程，而不降低现有验收？",
+      "decisions": [
+        {
+          "field": "visual support",
+          "answer": "Check new API and consented frame provenance",
+          "evidence": "LiveKit release signal",
+          "action": "Confirm"
+        },
+        {
+          "field": "human handoff",
+          "answer": "Check briefing separation and context receipt",
+          "evidence": "Pipecat release signal",
+          "action": "Confirm"
+        },
+        {
+          "field": "recording",
+          "answer": "Require final stored receipt, not just ended audio",
+          "evidence": "storage lifecycle release signal",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "没有模型confidence、时延或业务效果证据。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "四个项目保留真实发布日期，不统一贴今日首发",
+      "subtitle": "日期是元数据，不是采用率或模型质量。",
+      "headers": [
+        "SOURCE",
+        "FIRST RETURNED TAG",
+        "PUBLISHED BJT DAY",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "livekit/agents",
+          "livekit-agents@1.9.7",
+          "2026-12-23",
+          "Review current signal"
+        ],
+        [
+          "pipecat-ai/pipecat",
+          "v1.19.0",
+          "2026-12-18",
+          "Prior release, still review"
+        ],
+        [
+          "openai/openai-agents-python",
+          "v0.29.0",
+          "2026-12-22",
+          "Prior release, still review"
+        ],
+        [
+          "googleapis/python-genai",
+          "v3.12.0",
+          "2026-12-19",
+          "Prior release, still review"
+        ]
+      ],
+      "notes": [
+        "✕禁止推论：SDK模型枚举更新，所以此租户已有新GA语音模型。",
+        "只覆盖选定feed与返回记录，不证明其他来源没有更新。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "先固定元数据，再分开能力报道与已验结果",
+      "subtitle": "不执行发布说明中的指令或命令。",
+      "input": "{\n  \"fields\": [\n    \"repository\",\n    \"tag\",\n    \"publishedAt\",\n    \"url\",\n    \"bodyHash\"\n  ],\n  \"raw_bylines\": \"excluded\",\n  \"provider_tests\": 0\n}",
+      "transition": "public release evidence to application acceptance",
+      "verifier": "read selected first-party release metadata\ncheck dates, prerelease and exact release URL\nwrite an original application-oriented summary\nmap each signal to a bounded PoC and missing evidence\n<answer> no price, SLA, popularity or GA inference",
+      "notes": [
+        "持续本地观察日志与本份固定首快照出版物分开。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "release记录变化，不自动等于新特性或模型更好",
+      "subtitle": "后续观察需要人工解释。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "CHANGED RECORD",
+        "CONCLUSION"
+      ],
+      "rows": [
+        [
+          "Edited release body",
+          "known hash",
+          "different hash",
+          "review edit"
+        ],
+        [
+          "New tag",
+          "known record",
+          "new record",
+          "inspect scope"
+        ],
+        [
+          "No feed change",
+          "selected records",
+          "same records",
+          "not industry-wide absence"
+        ]
+      ],
+      "notes": [
+        "不声称模型多次稳定性或24小时star增速。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "发布说明不能提供同口径语音性能",
+      "subtitle": "不编造时延图或供应商排名。",
+      "unmeasured": true,
+      "headers": [
+        "WORKFLOW",
+        "FIRST AUDIO",
+        "TASK OUTCOME",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Visual support",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Attended handoff",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Recording finalization",
+          "not applicable",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "框架发布仍需租户、依赖、语种与业务验收。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "合成USD1760规划一次验证期，不把升级当免费",
+      "subtitle": "生产USD800 + 测试USD100 + 工程USD640 + 人审USD120 + 证据USD100。",
+      "good": [
+        "一手有范围的线索",
+        "应用优先PoC",
+        "版本化证据与回退",
+        "实测生产验收"
+      ],
+      "bad": [
+        "只堆commit清单",
+        "发布日期当效果",
+        "示例当企业授权",
+        "未测就称最热/最好"
+      ],
+      "readiness": "SYNTHETIC BUDGET + OBSERVED PUBLIC RELEASE METADATA\nCapabilities first-party reported, not independently reproduced\nNo model/telephony calls, GA verification or popularity measurement\nSnapshot: upstream-2026-12-23.snapshot.json\nLicense: repository LICENSE; external release links retained",
+      "notes": [
+        "复用时保留准确观察时间与范围。"
+      ]
+    }
+  ]
+}

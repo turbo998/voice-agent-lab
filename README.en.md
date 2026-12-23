@@ -20,6 +20,8 @@
 
 [Custom/Realtime mode migration and transfer graphs](./docs/voice-realtime-mode-settings-transfer-selection-faq.en.md) · [中文](./docs/voice-realtime-mode-settings-transfer-selection-faq.md) · [English seven cards](./site/economics/realtime-mode-cards.html): retained settings can reactivate; review both transfer directions, eligibility, platform time and tokens.
 
+[Nightly capability-release signals and customer PoCs](./docs/voice-release-capability-evidence-selection-faq.en.md) · [中文](./docs/voice-release-capability-evidence-selection-faq.md) · [English seven cards](./site/economics/release-radar-cards.html): dated observations of four public sources; prioritize visual support, contextual handoff and recording receipts without fabricated popularity or performance rankings.
+
 ## Evidence-first enterprise voice topics
 
 [Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.

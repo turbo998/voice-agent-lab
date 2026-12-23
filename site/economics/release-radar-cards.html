@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Translate release evidence into enterprise PoC questions</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · VOICE CAPABILITY RADAR</small><h1>1 of 4 first-returned releases is within 24 hours</h1><p>A selected-source snapshot, not an industry-wide hottest ranking.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Scope</h3>
+<p>LiveKit Agents</p><p>Pipecat</p><p>OpenAI Agents Python</p><p>Google GenAI Python</p></section><section><h3>Evidence</h3>
+<pre>{
+  &quot;observed_at&quot;: &quot;2026-12-23T18:59:57.056Z&quot;,
+  &quot;releases&quot;: 4,
+  &quot;velocity&quot;: null
+}</pre></section><section><h3>Limits</h3>
+<p>Release metadata observed</p><p>Capabilities not reproduced</p><p>Prices / latency: null</p><p>Budget: synthetic</p></section></div><aside>SYNTHETIC SCENARIO BUDGET · Release metadata is real public observation; no raw bylines or full release text is republished.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE VOICE BACKLOG</small><h1>A new SDK feature becomes a test question, not automatic production readiness</h1><p>Prioritize visual support, contextual handoff and recording evidence.</p></header>
+<div class="evidence"><blockquote>Which published changes can improve this customer's workflow without weakening current acceptance?</blockquote><section class="decision">
+<b>visual support</b> <span class="pill">choice</span><p>Check new API and consented frame provenance</p>
+<small>LiveKit release signal · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>human handoff</b> <span class="pill">choice</span><p>Check briefing separation and context receipt</p>
+<small>Pipecat release signal · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recording</b> <span class="pill">choice</span><p>Require final stored receipt, not just ended audio</p>
+<small>storage lifecycle release signal · Confidence: not measured · Confirm</small></section><aside>No model confidence, latency or business-effect evidence is available.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Four repositories retain their actual release dates</h1><p>Dates are metadata, not adoption or model-quality evidence.</p></header>
+<div class="evidence"><table><thead><tr><th>SOURCE</th><th>FIRST RETURNED TAG</th><th>PUBLISHED BJT DAY</th><th>ACTION</th></tr></thead><tbody><tr><td>livekit/agents</td><td>livekit-agents@1.9.7</td><td>2026-12-23</td><td>Review current signal</td></tr><tr><td>pipecat-ai/pipecat</td><td>v1.19.0</td><td>2026-12-18</td><td>Prior release, still review</td></tr><tr><td>openai/openai-agents-python</td><td>v0.29.0</td><td>2026-12-22</td><td>Prior release, still review</td></tr><tr><td>googleapis/python-genai</td><td>v3.12.0</td><td>2026-12-19</td><td>Prior release, still review</td></tr></tbody></table><aside>✕ A forbidden claim is 'SDK model enum changed, therefore this tenant has a new GA voice model'.</aside><aside>The scan covers only selected feeds and their returned release records.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Pin metadata, then separate a reported capability from a verified outcome</h1><p>No release-note instruction or command is executed.</p></header>
+<div class="evidence"><pre>{
+  &quot;fields&quot;: [
+    &quot;repository&quot;,
+    &quot;tag&quot;,
+    &quot;publishedAt&quot;,
+    &quot;url&quot;,
+    &quot;bodyHash&quot;
+  ],
+  &quot;raw_bylines&quot;: &quot;excluded&quot;,
+  &quot;provider_tests&quot;: 0
+}</pre><p class="arrow">↓ public release evidence to application acceptance</p><pre>read selected first-party release metadata
+check dates, prerelease and exact release URL
+write an original application-oriented summary
+map each signal to a bounded PoC and missing evidence
+&lt;answer&gt; no price, SLA, popularity or GA inference</pre><aside>The ongoing local observation journal is separate from this immutable first-snapshot publication.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>A release change flag does not prove a new feature or better model</h1><p>Later observations require human interpretation.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>CHANGED RECORD</th><th>CONCLUSION</th></tr></thead><tbody><tr><td>Edited release body</td><td>known hash</td><td>different hash</td><td>review edit</td></tr><tr><td>New tag</td><td>known record</td><td>new record</td><td>inspect scope</td></tr><tr><td>No feed change</td><td>selected records</td><td>same records</td><td>not industry-wide absence</td></tr></tbody></table><aside>No repeated-run model stability or 24-hour star velocity is claimed.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Release notes do not supply comparable voice performance</h1><p>No fabricated latency bars or provider ranking.</p></header>
+<div class="evidence"><table><thead><tr><th>WORKFLOW</th><th>FIRST AUDIO</th><th>TASK OUTCOME</th><th>STATUS</th></tr></thead><tbody><tr><td>Visual support</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Attended handoff</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Recording finalization</td><td>not applicable</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Framework release features still need tenant, dependency, language and business validation.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1760 plans one verification period, not a free upgrade</h1><p>USD800 production + USD100 tests + USD640 engineering + USD120 review + USD100 evidence.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>First-party scoped signals</p><p>Application-first PoC</p><p>Versioned evidence and rollback</p><p>Measured production acceptance</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Commit-list narration</p><p>Release date as product efficacy</p><p>Examples as enterprise authorization</p><p>Unmeasured hottest/best claims</p></section></div><pre>SYNTHETIC BUDGET + OBSERVED PUBLIC RELEASE METADATA
+Capabilities first-party reported, not independently reproduced
+No model/telephony calls, GA verification or popularity measurement
+Snapshot: upstream-2026-12-23.snapshot.json
+License: repository LICENSE; external release links retained
+Report SHA256: 5862f0be1b2a817c3599b9d1c4a34b3d997d28ac782a80251d6ad135ed4441df</pre><aside>Use the exact observation time and scope when reusing this report.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-upstream-capability-radar</span><span>7 / 7</span></footer></article></main></body></html>

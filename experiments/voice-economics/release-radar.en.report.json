@@ -1,0 +1,328 @@
+{
+  "topic": "voice-upstream-capability-radar",
+  "title": "Translate release evidence into enterprise PoC questions",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "evidenceTypes": {
+    "releaseMetadata": "observed_public_metadata",
+    "capabilities": "first_party_reported_not_reproduced",
+    "budget": "synthetic",
+    "providerPerformance": "not_measured"
+  },
+  "provider_calls": 0,
+  "public_metadata_requests_per_observation": 4,
+  "first_audio_latency_ms": null,
+  "popularity_velocity": null,
+  "snapshot": {
+    "schema": 1,
+    "shiftDate": "2026-12-23",
+    "observedAt": "2026-12-23T18:59:57.056Z",
+    "observationBjtDay": "2026-12-24",
+    "retrievalScope": "Four selected public repositories; latest three non-draft records requested, first returned release shown.",
+    "exclusions": "No authors, raw release bodies, private URLs, popularity/velocity metrics, vendor prices or product-performance measurements.",
+    "records": [
+      {
+        "repository": "livekit/agents",
+        "firstReturnedRelease": {
+          "id": 493536296,
+          "tag": "livekit-agents@1.9.7",
+          "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+          "publishedAt": "2026-12-22T21:06:19Z",
+          "publishedBjtDay": "2026-12-23",
+          "prerelease": false,
+          "releaseBodySha256": "4acd0f6c5244e0667ca51bd9ef42a4fea19c694c509a4e53dcf6a35a6b227acf"
+        },
+        "within24Hours": true
+      },
+      {
+        "repository": "pipecat-ai/pipecat",
+        "firstReturnedRelease": {
+          "id": 487378237,
+          "tag": "v1.19.0",
+          "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+          "publishedAt": "2026-12-18T04:07:17Z",
+          "publishedBjtDay": "2026-12-18",
+          "prerelease": false,
+          "releaseBodySha256": "47a7fbadbec3c70241a83e434bbc2b18c7b87f39d5bb146a7dc9b6b23e1e61b0"
+        },
+        "within24Hours": false
+      },
+      {
+        "repository": "openai/openai-agents-python",
+        "firstReturnedRelease": {
+          "id": 491866448,
+          "tag": "v0.29.0",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+          "publishedAt": "2026-12-21T21:11:58Z",
+          "publishedBjtDay": "2026-12-22",
+          "prerelease": false,
+          "releaseBodySha256": "aae8dc248f6617f9698436a41449cedca72f861d710b3de83bcff8f6f4a0bbaa"
+        },
+        "within24Hours": false
+      },
+      {
+        "repository": "googleapis/python-genai",
+        "firstReturnedRelease": {
+          "id": 488171499,
+          "tag": "v3.12.0",
+          "url": "https://github.com/googleapis/python-genai/releases/tag/v3.12.0",
+          "publishedAt": "2026-12-18T16:29:31Z",
+          "publishedBjtDay": "2026-12-19",
+          "prerelease": false,
+          "releaseBodySha256": "6c925564e3c9a252b584d74e53960144497f18cc5acdd9e37cc6e7481d727c54"
+        },
+        "within24Hours": false
+      }
+    ],
+    "within24HourCount": 1,
+    "repositoryCount": 4,
+    "performanceIndependentlyReproduced": false
+  },
+  "applications": [
+    {
+      "repo": "livekit/agents",
+      "signal": "Realtime visual toolchain and new provider options",
+      "action": "Test consented visual support against the pinned API; do not infer price, accuracy or business authority."
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "signal": "Attended transfer and recording storage lifecycle",
+      "action": "Test separate caller/agent briefing and final storage receipts; ongoing voice is not archived recording."
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "signal": "Camera-assisted retail example and task cancellation handling",
+      "action": "Treat examples as integration patterns; independently verify inventory and in-flight business results."
+    },
+    {
+      "repo": "googleapis/python-genai",
+      "signal": "Model enum and authenticated-download SDK updates",
+      "action": "No new voice-model availability, GA or voice SLA is established by this latest release note."
+    }
+  ],
+  "budgetInput": {
+    "productionMinutes": 10000,
+    "productionRate": 0.08,
+    "verificationMinutes": 1000,
+    "verificationRate": 0.1,
+    "engineeringHours": 8,
+    "engineeringRate": 80,
+    "reviewHours": 2,
+    "reviewRate": 60,
+    "fixedEvidence": 100
+  },
+  "budget": {
+    "production": 800,
+    "verification": 100,
+    "engineering": 640,
+    "review": 120,
+    "fixed": 100,
+    "total": 1760
+  },
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · VOICE CAPABILITY RADAR",
+      "headline": "1 of 4 first-returned releases is within 24 hours",
+      "subtitle": "A selected-source snapshot, not an industry-wide hottest ranking.",
+      "columns": [
+        {
+          "title": "Scope",
+          "lines": [
+            "LiveKit Agents",
+            "Pipecat",
+            "OpenAI Agents Python",
+            "Google GenAI Python"
+          ]
+        },
+        {
+          "title": "Evidence",
+          "code": "{\n  \"observed_at\": \"2026-12-23T18:59:57.056Z\",\n  \"releases\": 4,\n  \"velocity\": null\n}"
+        },
+        {
+          "title": "Limits",
+          "lines": [
+            "Release metadata observed",
+            "Capabilities not reproduced",
+            "Prices / latency: null",
+            "Budget: synthetic"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC SCENARIO BUDGET · Release metadata is real public observation; no raw bylines or full release text is republished."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE VOICE BACKLOG",
+      "headline": "A new SDK feature becomes a test question, not automatic production readiness",
+      "subtitle": "Prioritize visual support, contextual handoff and recording evidence.",
+      "quote": "Which published changes can improve this customer's workflow without weakening current acceptance?",
+      "decisions": [
+        {
+          "field": "visual support",
+          "answer": "Check new API and consented frame provenance",
+          "evidence": "LiveKit release signal",
+          "action": "Confirm"
+        },
+        {
+          "field": "human handoff",
+          "answer": "Check briefing separation and context receipt",
+          "evidence": "Pipecat release signal",
+          "action": "Confirm"
+        },
+        {
+          "field": "recording",
+          "answer": "Require final stored receipt, not just ended audio",
+          "evidence": "storage lifecycle release signal",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No model confidence, latency or business-effect evidence is available."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Four repositories retain their actual release dates",
+      "subtitle": "Dates are metadata, not adoption or model-quality evidence.",
+      "headers": [
+        "SOURCE",
+        "FIRST RETURNED TAG",
+        "PUBLISHED BJT DAY",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "livekit/agents",
+          "livekit-agents@1.9.7",
+          "2026-12-23",
+          "Review current signal"
+        ],
+        [
+          "pipecat-ai/pipecat",
+          "v1.19.0",
+          "2026-12-18",
+          "Prior release, still review"
+        ],
+        [
+          "openai/openai-agents-python",
+          "v0.29.0",
+          "2026-12-22",
+          "Prior release, still review"
+        ],
+        [
+          "googleapis/python-genai",
+          "v3.12.0",
+          "2026-12-19",
+          "Prior release, still review"
+        ]
+      ],
+      "notes": [
+        "✕ A forbidden claim is 'SDK model enum changed, therefore this tenant has a new GA voice model'.",
+        "The scan covers only selected feeds and their returned release records."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Pin metadata, then separate a reported capability from a verified outcome",
+      "subtitle": "No release-note instruction or command is executed.",
+      "input": "{\n  \"fields\": [\n    \"repository\",\n    \"tag\",\n    \"publishedAt\",\n    \"url\",\n    \"bodyHash\"\n  ],\n  \"raw_bylines\": \"excluded\",\n  \"provider_tests\": 0\n}",
+      "transition": "public release evidence to application acceptance",
+      "verifier": "read selected first-party release metadata\ncheck dates, prerelease and exact release URL\nwrite an original application-oriented summary\nmap each signal to a bounded PoC and missing evidence\n<answer> no price, SLA, popularity or GA inference",
+      "notes": [
+        "The ongoing local observation journal is separate from this immutable first-snapshot publication."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "A release change flag does not prove a new feature or better model",
+      "subtitle": "Later observations require human interpretation.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "CHANGED RECORD",
+        "CONCLUSION"
+      ],
+      "rows": [
+        [
+          "Edited release body",
+          "known hash",
+          "different hash",
+          "review edit"
+        ],
+        [
+          "New tag",
+          "known record",
+          "new record",
+          "inspect scope"
+        ],
+        [
+          "No feed change",
+          "selected records",
+          "same records",
+          "not industry-wide absence"
+        ]
+      ],
+      "notes": [
+        "No repeated-run model stability or 24-hour star velocity is claimed."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Release notes do not supply comparable voice performance",
+      "subtitle": "No fabricated latency bars or provider ranking.",
+      "unmeasured": true,
+      "headers": [
+        "WORKFLOW",
+        "FIRST AUDIO",
+        "TASK OUTCOME",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Visual support",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Attended handoff",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Recording finalization",
+          "not applicable",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Framework release features still need tenant, dependency, language and business validation."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1760 plans one verification period, not a free upgrade",
+      "subtitle": "USD800 production + USD100 tests + USD640 engineering + USD120 review + USD100 evidence.",
+      "good": [
+        "First-party scoped signals",
+        "Application-first PoC",
+        "Versioned evidence and rollback",
+        "Measured production acceptance"
+      ],
+      "bad": [
+        "Commit-list narration",
+        "Release date as product efficacy",
+        "Examples as enterprise authorization",
+        "Unmeasured hottest/best claims"
+      ],
+      "readiness": "SYNTHETIC BUDGET + OBSERVED PUBLIC RELEASE METADATA\nCapabilities first-party reported, not independently reproduced\nNo model/telephony calls, GA verification or popularity measurement\nSnapshot: upstream-2026-12-23.snapshot.json\nLicense: repository LICENSE; external release links retained",
+      "notes": [
+        "Use the exact observation time and scope when reusing this report."
+      ]
+    }
+  ]
+}
