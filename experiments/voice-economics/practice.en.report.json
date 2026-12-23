@@ -1,0 +1,249 @@
+{
+  "topic": "sales-practice-context-boundaries",
+  "title": "Separate the roleplayer from the private coach",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "learning_gain": null,
+  "security_assurance": "projection example only, not a penetration test or complete authorization service",
+  "input": {
+    "trainingMinutes": 10000,
+    "minutesPerSession": 10,
+    "voiceRate": 0.1,
+    "reviewsPerSession": 1,
+    "reviewRate": 0.04,
+    "humanReviewFraction": 0.2,
+    "humanMinutesPerReview": 3,
+    "humanRate": 0.6,
+    "fixedCost": 250
+  },
+  "sessions": 1000,
+  "cost": {
+    "voice": 1000,
+    "coach": 40,
+    "human": 360,
+    "fixed": 250,
+    "total": 1650
+  },
+  "projection": {
+    "sessionId": "practice",
+    "brief": "Synthetic renewal roleplay",
+    "turns": [],
+    "tools": [
+      "record_simulated_intent"
+    ]
+  },
+  "sources": [
+    "https://docs.livekit.io/agents/logic/agents-handoffs.md",
+    "https://docs.pipecat.ai/pipecat/learn/multiple-llm-agents",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-agent-integration"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SALES PRACTICE",
+      "headline": "Three contexts, not one model pretending to forget",
+      "subtitle": "Roleplay, private coaching and published learner feedback have different readers.",
+      "columns": [
+        {
+          "title": "Boundaries",
+          "lines": [
+            "Roleplayer: public turns",
+            "Coach: authorized review",
+            "Learner: approved feedback",
+            "No live CRM writes"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"phase\": \"practice\",\n  \"purpose\": \"roleplay\",\n  \"scope\": \"practice:simulate\"\n}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Provider calls: 0",
+            "Latency / gain: null",
+            "1000 synthetic sessions",
+            "USD 1650 budget"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local field projection and scenario economics, not provider security or teaching efficacy."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: RENEWAL ROLEPLAY",
+      "headline": "The simulated customer receives no private coach notes",
+      "subtitle": "Construct a new permitted context before invoking a model.",
+      "quote": "A learner practices renewal discovery while private feedback remains in a separate review workflow.",
+      "decisions": [
+        {
+          "field": "roleplayer",
+          "answer": "sessionId, brief, turns, tools",
+          "evidence": "local projection output",
+          "action": "Confirm"
+        },
+        {
+          "field": "coach",
+          "answer": "Submitted phase + review permission + rubric",
+          "evidence": "server-verified scope contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "learner",
+          "answer": "Own session + approved published feedback",
+          "evidence": "ownership and publication gate",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured. These are deterministic contract rules, not model probabilities."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Visibility gates reject scope, ownership and phase mismatches",
+      "subtitle": "Local projection checks; no hosted integration or adversarial model evaluation.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Practice actor",
+          "Receive rubric?",
+          "No",
+          "Exclude"
+        ],
+        [
+          "Simulation grant",
+          "Switch purpose to coach?",
+          "Denied ✕",
+          "Reject"
+        ],
+        [
+          "Other learner/tenant",
+          "Read feedback?",
+          "Denied",
+          "Reject"
+        ],
+        [
+          "Published feedback",
+          "Read approved own feedback?",
+          "Allowed",
+          "Display"
+        ]
+      ],
+      "notes": [
+        "✕ Indicates an intentionally denied fixture, not an observed model leak.",
+        "Authentication, room subscriptions, logs, storage and tool backends need independent enforcement."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "A handoff changes control; it does not mint authorization",
+      "subtitle": "A new agent gets an explicitly projected context and minimal tool set.",
+      "input": "{\n  \"trusted_grant\": \"server verified\",\n  \"purpose\": \"roleplay\",\n  \"phase\": \"practice\",\n  \"projected\": [\n    \"sessionId\",\n    \"brief\",\n    \"turns\",\n    \"tools\"\n  ]\n}",
+      "transition": "server-side context projection",
+      "verifier": "verify tenant + session + subject + exact scope\nbind permitted purpose and session phase\nconstruct allowlisted fields, do not redact a whole object\nroute only intended audio to the learner\n<answer> approved feedback after publication",
+      "notes": [
+        "A model-supplied role string is never an access grant."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Changing labels does not expand the granted purpose",
+      "subtitle": "Contract perturbations, not measured jailbreak resistance.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Same grant / roleplay → coach",
+          "allowed actor",
+          "denied review",
+          "not a score"
+        ],
+        [
+          "Same learner / other tenant",
+          "own view",
+          "denied",
+          "not a score"
+        ],
+        [
+          "Submitted / published",
+          "feedback null",
+          "approved only",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "Separate model contexts reduce accidental sharing; they do not prove full data isolation."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Private review can leave the live audio critical path",
+      "subtitle": "This architectural separation is not a measured latency improvement.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "LIVE AUDIO",
+        "REVIEW READY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Single-context roles",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Separate roleplayer + coach",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed training platform",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Measure live playback and post-session review separately, with failures and coverage."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1650 supports 1,000 assumed ten-minute sessions",
+      "subtitle": "Voice USD1,000 + model review USD40 + human review USD360 + fixed USD250.",
+      "good": [
+        "Practice-only tools",
+        "Explicit feedback readers",
+        "Approved learner feedback",
+        "Independent efficacy evaluation"
+      ],
+      "bad": [
+        "One prompt as privacy boundary",
+        "Coach audio in learner room",
+        "Real CRM writes during simulation",
+        "Scores as employment decisions"
+      ],
+      "readiness": "SYNTHETIC DEMO · projection code, not an auth server\nNo provider calls, privacy certification or measured learning gain\nRates are assumptions; telephony/storage/support excluded\nCode: practice-context.mjs; tests: practice-context.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "Training feedback is not a validated hiring or performance-management instrument."
+      ]
+    }
+  ]
+}

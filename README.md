@@ -19,6 +19,8 @@
 
 [整通电话成本与转接重叠计量](./docs/contact-center-queue-full-call-economics-selection-faq.md) · [English](./docs/contact-center-queue-full-call-economics-selection-faq.en.md) · [中文7-Card](./site/economics/capacity-cards.zh-CN.html)：客户分钟、Agent分钟与人工费用分开；队列与TCO均为明确假设，不是供应商实测。
 
+[销售对练的角色与私有教练可见性](./docs/sales-practice-role-coach-visibility-selection-faq.md) · [English](./docs/sales-practice-role-coach-visibility-selection-faq.en.md) · [中文7-Card](./site/economics/practice-cards.zh-CN.html)：角色演员、复盘草稿和已批准学员反馈分开，不用提示词充当权限边界。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

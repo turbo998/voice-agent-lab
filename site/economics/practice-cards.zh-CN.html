@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>销售对练：角色演员与私有教练分离</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · SALES PRACTICE</small><h1>三个上下文，而非让一个模型假装忘记</h1><p>角色对练、私有教练与学员反馈有不同读者。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>边界</h3>
+<p>Roleplayer: public turns</p><p>Coach: authorized review</p><p>Learner: approved feedback</p><p>No live CRM writes</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;phase&quot;: &quot;practice&quot;,
+  &quot;purpose&quot;: &quot;roleplay&quot;,
+  &quot;scope&quot;: &quot;practice:simulate&quot;
+}</pre></section><section><h3>证据</h3>
+<p>Provider calls: 0</p><p>Latency / gain: null</p><p>1000 synthetic sessions</p><p>USD 1650 budget</p></section></div><aside>SYNTHETIC DEMO · 本地字段投影与经济假设，不是供应商安全或教学效果实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: RENEWAL ROLEPLAY</small><h1>模拟客户不接收私有教练笔记</h1><p>调用模型前构造获准上下文。</p></header>
+<div class="evidence"><blockquote>学员练续约需求发现，私有反馈留在独立审阅流程。</blockquote><section class="decision">
+<b>roleplayer</b> <span class="pill">choice</span><p>sessionId, brief, turns, tools</p>
+<small>local projection output · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>coach</b> <span class="pill">choice</span><p>Submitted phase + review permission + rubric</p>
+<small>server-verified scope contract · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>learner</b> <span class="pill">choice</span><p>Own session + approved published feedback</p>
+<small>ownership and publication gate · Confidence: not measured · Confirm</small></section><aside>未测confidence；这些是确定性契约规则，不是模型概率。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>可见性门控拒绝scope、归属与阶段不匹配</h1><p>本地投影检查，无托管集成或模型对抗评测。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>EXPECTED RESULT</th><th>ACTION</th></tr></thead><tbody><tr><td>Practice actor</td><td>Receive rubric?</td><td>No</td><td>Exclude</td></tr><tr><td>Simulation grant</td><td>Switch purpose to coach?</td><td>Denied ✕</td><td>Reject</td></tr><tr><td>Other learner/tenant</td><td>Read feedback?</td><td>Denied</td><td>Reject</td></tr><tr><td>Published feedback</td><td>Read approved own feedback?</td><td>Allowed</td><td>Display</td></tr></tbody></table><aside>✕表示刻意拒绝的样例，不是实测模型泄露。</aside><aside>认证、房间订阅、日志、存储与工具后端仍须独立执行权限。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Handoff改变控制权，不签发授权</h1><p>新Agent只接收明确投影的上下文与最小工具集。</p></header>
+<div class="evidence"><pre>{
+  &quot;trusted_grant&quot;: &quot;server verified&quot;,
+  &quot;purpose&quot;: &quot;roleplay&quot;,
+  &quot;phase&quot;: &quot;practice&quot;,
+  &quot;projected&quot;: [
+    &quot;sessionId&quot;,
+    &quot;brief&quot;,
+    &quot;turns&quot;,
+    &quot;tools&quot;
+  ]
+}</pre><p class="arrow">↓ server-side context projection</p><pre>verify tenant + session + subject + exact scope
+bind permitted purpose and session phase
+construct allowlisted fields, do not redact a whole object
+route only intended audio to the learner
+&lt;answer&gt; approved feedback after publication</pre><aside>模型传入的role字符串绝不是授权凭据。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>改标签不能扩大已授权用途</h1><p>契约扰动，不是实测越狱抵抗力。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Same grant / roleplay → coach</td><td>allowed actor</td><td>denied review</td><td>not a score</td></tr><tr><td>Same learner / other tenant</td><td>own view</td><td>denied</td><td>not a score</td></tr><tr><td>Submitted / published</td><td>feedback null</td><td>approved only</td><td>not a score</td></tr></tbody></table><aside>独立模型上下文减少误共享，不证明完整数据隔离。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>私有复盘可以离开实时语音关键路径</h1><p>这是架构分离，不是时延改善实测。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>LIVE AUDIO</th><th>REVIEW READY</th><th>STATUS</th></tr></thead><tbody><tr><td>Single-context roles</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Separate roleplayer + coach</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed training platform</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>分别测实时播放与话后复盘，保留失败与覆盖率。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>合成USD1650覆盖1,000次十分钟练习</h1><p>语音USD1,000 + 模型复盘USD40 + 人审USD360 + 固定USD250。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>仅练习工具</p><p>明确反馈读者</p><p>已批准学员反馈</p><p>独立效果评估</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>用一段prompt当隐私边界</p><p>教练音频误进学员房间</p><p>练习直写真CRM</p><p>模型评分直接作人事决定</p></section></div><pre>SYNTHETIC DEMO · projection code, not an auth server
+No provider calls, privacy certification or measured learning gain
+Rates are assumptions; telephony/storage/support excluded
+Code: practice-context.mjs; tests: practice-context.test.mjs
+License: repository LICENSE
+Report SHA256: 224cb3d216081b5124befd9c509a07d3a85750f172c552e286327fa091a112f8</pre><aside>练习反馈不是经过验证的招聘或绩效管理量表。</aside></div>
+<footer><span>SYNTHETIC DEMO · sales-practice-context-boundaries</span><span>7 / 7</span></footer></article></main></body></html>

@@ -2,6 +2,8 @@
 
 [Full-call economics and overlapping handoff meters](./docs/contact-center-queue-full-call-economics-selection-faq.en.md) · [中文](./docs/contact-center-queue-full-call-economics-selection-faq.md) · [English seven cards](./site/economics/capacity-cards.html): caller time, agent time and human costs use separate meters. Queue and TCO outputs are explicitly synthetic, not provider measurements.
 
+[Sales-practice role and private-coach visibility](./docs/sales-practice-role-coach-visibility-selection-faq.en.md) · [中文](./docs/sales-practice-role-coach-visibility-selection-faq.md) · [English seven cards](./site/economics/practice-cards.html): separate the roleplayer, review drafts and approved learner feedback; a prompt is not an authorization boundary.
+
 ## Evidence-first enterprise voice topics
 
 [Mobile voice lifecycle workbench](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md): separate visibility, permissions, media, cloud sessions and business outcomes; device/resume performance is unmeasured and all budgets hypothetical.

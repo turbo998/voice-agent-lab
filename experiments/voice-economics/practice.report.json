@@ -1,0 +1,249 @@
+{
+  "topic": "sales-practice-context-boundaries",
+  "title": "销售对练：角色演员与私有教练分离",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "learning_gain": null,
+  "security_assurance": "projection example only, not a penetration test or complete authorization service",
+  "input": {
+    "trainingMinutes": 10000,
+    "minutesPerSession": 10,
+    "voiceRate": 0.1,
+    "reviewsPerSession": 1,
+    "reviewRate": 0.04,
+    "humanReviewFraction": 0.2,
+    "humanMinutesPerReview": 3,
+    "humanRate": 0.6,
+    "fixedCost": 250
+  },
+  "sessions": 1000,
+  "cost": {
+    "voice": 1000,
+    "coach": 40,
+    "human": 360,
+    "fixed": 250,
+    "total": 1650
+  },
+  "projection": {
+    "sessionId": "practice",
+    "brief": "Synthetic renewal roleplay",
+    "turns": [],
+    "tools": [
+      "record_simulated_intent"
+    ]
+  },
+  "sources": [
+    "https://docs.livekit.io/agents/logic/agents-handoffs.md",
+    "https://docs.pipecat.ai/pipecat/learn/multiple-llm-agents",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-agent-integration"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · SALES PRACTICE",
+      "headline": "三个上下文，而非让一个模型假装忘记",
+      "subtitle": "角色对练、私有教练与学员反馈有不同读者。",
+      "columns": [
+        {
+          "title": "边界",
+          "lines": [
+            "Roleplayer: public turns",
+            "Coach: authorized review",
+            "Learner: approved feedback",
+            "No live CRM writes"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"phase\": \"practice\",\n  \"purpose\": \"roleplay\",\n  \"scope\": \"practice:simulate\"\n}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Provider calls: 0",
+            "Latency / gain: null",
+            "1000 synthetic sessions",
+            "USD 1650 budget"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 本地字段投影与经济假设，不是供应商安全或教学效果实测。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: RENEWAL ROLEPLAY",
+      "headline": "模拟客户不接收私有教练笔记",
+      "subtitle": "调用模型前构造获准上下文。",
+      "quote": "学员练续约需求发现，私有反馈留在独立审阅流程。",
+      "decisions": [
+        {
+          "field": "roleplayer",
+          "answer": "sessionId, brief, turns, tools",
+          "evidence": "local projection output",
+          "action": "Confirm"
+        },
+        {
+          "field": "coach",
+          "answer": "Submitted phase + review permission + rubric",
+          "evidence": "server-verified scope contract",
+          "action": "Confirm"
+        },
+        {
+          "field": "learner",
+          "answer": "Own session + approved published feedback",
+          "evidence": "ownership and publication gate",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "未测confidence；这些是确定性契约规则，不是模型概率。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "可见性门控拒绝scope、归属与阶段不匹配",
+      "subtitle": "本地投影检查，无托管集成或模型对抗评测。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "EXPECTED RESULT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Practice actor",
+          "Receive rubric?",
+          "No",
+          "Exclude"
+        ],
+        [
+          "Simulation grant",
+          "Switch purpose to coach?",
+          "Denied ✕",
+          "Reject"
+        ],
+        [
+          "Other learner/tenant",
+          "Read feedback?",
+          "Denied",
+          "Reject"
+        ],
+        [
+          "Published feedback",
+          "Read approved own feedback?",
+          "Allowed",
+          "Display"
+        ]
+      ],
+      "notes": [
+        "✕表示刻意拒绝的样例，不是实测模型泄露。",
+        "认证、房间订阅、日志、存储与工具后端仍须独立执行权限。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Handoff改变控制权，不签发授权",
+      "subtitle": "新Agent只接收明确投影的上下文与最小工具集。",
+      "input": "{\n  \"trusted_grant\": \"server verified\",\n  \"purpose\": \"roleplay\",\n  \"phase\": \"practice\",\n  \"projected\": [\n    \"sessionId\",\n    \"brief\",\n    \"turns\",\n    \"tools\"\n  ]\n}",
+      "transition": "server-side context projection",
+      "verifier": "verify tenant + session + subject + exact scope\nbind permitted purpose and session phase\nconstruct allowlisted fields, do not redact a whole object\nroute only intended audio to the learner\n<answer> approved feedback after publication",
+      "notes": [
+        "模型传入的role字符串绝不是授权凭据。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "改标签不能扩大已授权用途",
+      "subtitle": "契约扰动，不是实测越狱抵抗力。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Same grant / roleplay → coach",
+          "allowed actor",
+          "denied review",
+          "not a score"
+        ],
+        [
+          "Same learner / other tenant",
+          "own view",
+          "denied",
+          "not a score"
+        ],
+        [
+          "Submitted / published",
+          "feedback null",
+          "approved only",
+          "not a score"
+        ]
+      ],
+      "notes": [
+        "独立模型上下文减少误共享，不证明完整数据隔离。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "私有复盘可以离开实时语音关键路径",
+      "subtitle": "这是架构分离，不是时延改善实测。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "LIVE AUDIO",
+        "REVIEW READY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Single-context roles",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Separate roleplayer + coach",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed training platform",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "分别测实时播放与话后复盘，保留失败与覆盖率。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "合成USD1650覆盖1,000次十分钟练习",
+      "subtitle": "语音USD1,000 + 模型复盘USD40 + 人审USD360 + 固定USD250。",
+      "good": [
+        "仅练习工具",
+        "明确反馈读者",
+        "已批准学员反馈",
+        "独立效果评估"
+      ],
+      "bad": [
+        "用一段prompt当隐私边界",
+        "教练音频误进学员房间",
+        "练习直写真CRM",
+        "模型评分直接作人事决定"
+      ],
+      "readiness": "SYNTHETIC DEMO · projection code, not an auth server\nNo provider calls, privacy certification or measured learning gain\nRates are assumptions; telephony/storage/support excluded\nCode: practice-context.mjs; tests: practice-context.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "练习反馈不是经过验证的招聘或绩效管理量表。"
+      ]
+    }
+  ]
+}
