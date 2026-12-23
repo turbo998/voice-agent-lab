@@ -45,6 +45,18 @@ const topics = [
     workbench: "workflows/contact-memory.html", report: "voice-application-selection/contact-memory",
     zh: ["跨通话记忆，不等于身份或CRM事实", "读写、清空、未来保存与操作计费分开；历史摘要不授权业务。"],
     en: ["Cross-call memory is not identity or CRM fact", "Separate read/save/clear, future updates and operation billing; a brief grants no business authority."] },
+  { id: "device-evidence", faq: "smart-device-voice-reported-state-evidence-selection-faq", cards: "economics/device-evidence-cards",
+    report: "voice-economics/device-evidence",
+    zh: ["设备已报告，不等于此刻物理状态已确认", "型号、固件、desired/reported与观察时间分开；旧观察不能因新接收而变新鲜。"],
+    en: ["Reported device state is not guaranteed physical state now", "Separate model, firmware, desired/reported and observation time; newly received old observations stay old."] },
+  { id: "regional", faq: "voice-regional-routing-active-session-recovery-selection-faq", cards: "economics/regional-cards",
+    workbench: "economics/regional-workbench.html", report: "voice-economics/regional",
+    zh: ["新呼叫可改路由，不代表活跃会话已恢复", "地域、额度、身份、业务与配置分别验收；候选不等于已预留。"],
+    en: ["New-call routing does not restore an active session", "Qualify region, quota, identity, business and configuration; a candidate is not a reservation."] },
+  { id: "realtime-mode", faq: "voice-realtime-mode-settings-transfer-selection-faq", cards: "economics/realtime-mode-cards",
+    report: "voice-economics/realtime-mode",
+    zh: ["切换语音模式，要审查设置回潮与转接图", "被忽略的设置不等于已删除；双向兼容与平台/token账单各自核对。"],
+    en: ["Mode changes require settings and transfer-graph review", "Ignored settings are not deleted; qualify both transfer directions and platform/token units."] },
 ];
 const esc = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const template = await readFile(new URL("../../site/enterprise-voice-selection.html", import.meta.url), "utf8");
