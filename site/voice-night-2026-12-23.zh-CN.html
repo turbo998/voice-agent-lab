@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>企业语音应用选型 · 2026-12-23</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.65 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1160px;margin:auto;padding:32px 24px 64px}h1{font-size:clamp(30px,5vw,50px);line-height:1.2}h2{font-size:24px;line-height:1.35}
+.kicker{color:var(--cp-accent);font-weight:700}.notice,article{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px}
+.notice{background:var(--cp-accent-soft);margin:24px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+article{min-width:0}a{color:var(--cp-link);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:12px 20px}.muted{color:var(--cp-text-muted)}code{overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+footer{margin-top:32px;border-top:1px solid var(--cp-border);padding-top:20px}@media(max-width:740px){main{padding:16px}.grid{grid-template-columns:1fr}article{padding:18px}}
+</style></head><body><main><header><nav><strong class="kicker">ENTERPRISE VOICE · APPLICATION DECISIONS</strong>
+<a href="voice-night-2026-12-23.html">English</a></nav>
+<h1>选完整语音服务，不只选一段好听的演示</h1>
+<p>本班企业应用研究：移动端生命周期、整通电话计量与对练角色可见性。</p>
+<div class="notice"><strong>合成架构教学，不是模型benchmark</strong>
+<p>无真实通话、真机试验或语音质量/时延实测；预算使用明确假设，不是完整报价。历史未发布成果不计作本班新研究。</p></div></header>
+<section class="grid" aria-label="独立应用专题"><article data-topic="mobile">
+<p class="kicker">应用 / 架构 / 选型</p><h2>切换App，不等于云语音结束</h2>
+<p>浏览器/PWA与原生按生命周期选。页面、许可、媒体、业务和用量分别核对。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.md">阅读选型FAQ</a>
+<a href="workflows/mobile-lifecycle-cards.zh-CN.html">七卡证据</a>
+<a href="workflows/mobile-lifecycle.html">离线计算器与状态评审</a></nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-application-selection/mobile-lifecycle.report.json">封存合成输入与限制</a></p></article><article data-topic="call-economics">
+<p class="kicker">应用 / 架构 / 选型</p><h2>客户分钟，不等于重叠Agent分钟</h2>
+<p>整通电话和转接重叠分别计量；队列只是辅助假设，不是新吞吐实测。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/contact-center-queue-full-call-economics-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/capacity-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/capacity.report.json">封存合成输入与限制</a></p></article><article data-topic="practice-visibility">
+<p class="kicker">应用 / 架构 / 选型</p><h2>私有教练反馈，不自动进入角色对话</h2>
+<p>区分演员、教练和已批准学员反馈；本地投影只消费已验证的授权。</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/sales-practice-role-coach-visibility-selection-faq.md">阅读选型FAQ</a>
+<a href="economics/practice-cards.zh-CN.html">七卡证据</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/practice.report.json">封存合成输入与限制</a></p></article></section>
+<footer><p>官方资料及发布元数据于2026-12-23核验；核验日不是功能首发日。精确来源与未决资格见各双语FAQ。</p>
+<nav><a href="https://github.com/turbo998/voice-agent-lab">来源仓库</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/LICENSE">仓库许可</a><a href="workflows/azure-icons-NOTICE.txt">官方图标来源与条款</a></nav>
+<p class="muted">AI-assisted research · provider inference calls 0 · independently_reproduced=false</p></footer></main></body></html>

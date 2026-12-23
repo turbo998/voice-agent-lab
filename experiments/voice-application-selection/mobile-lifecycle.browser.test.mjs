@@ -12,7 +12,9 @@ before(async () => {
   server = await chromium.launchServer({ headless: true });
   browser = await chromium.connect(server.wsEndpoint());
 });
-after(async () => { await server?.kill(); });
+after(async () => {
+  await Promise.all([browser?.close(), server?.kill()]);
+});
 
 test("mobile lifecycle workbench preserves bilingual review states, explicit cost inputs and offline SVGs", async () => {
   for (const width of [1200, 390, 320]) for (const theme of ["light", "dark"]) {
@@ -41,6 +43,11 @@ test("mobile lifecycle workbench preserves bilingual review states, explicit cos
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
       assert.deepEqual(network, []);
       assert.deepEqual(errors, []);
+      for (const suffix of ["", ".zh-CN"]) {
+        await page.goto(pathToFileURL(resolve("site", `voice-night-2026-12-23${suffix}.html`)).href);
+        assert.equal(await page.locator("[data-topic]").count(), 3);
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+      }
     } finally { await page.close(); }
   }
 });

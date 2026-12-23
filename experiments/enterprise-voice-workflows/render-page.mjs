@@ -41,7 +41,7 @@ output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scro
 ${i18n("h1", spec.title)}${i18n("p", spec.summary)}
 <div class="notice">${i18n("strong", {zh:"合成本地工作台，不是供应商测评。",en:"Synthetic local workbench, not a provider benchmark."})}
 ${i18n("p", {zh:"不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。",en:"No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured."})}</div>
-<div class="links"><a href="${esc(spec.docZh)}">中文 FAQ</a><a href="${esc(spec.docEn)}">English FAQ</a><a href="${esc(cardStem)}-cards.zh-CN.html">中文 7-Card</a><a href="${esc(cardStem)}-cards.html">English 7-Card</a><a href="../enterprise-voice-selection.html">Voice workbench</a></div>
+<div class="links"><a href="${esc(spec.docZh)}">中文 FAQ</a><a href="${esc(spec.docEn)}">English FAQ</a><a href="${esc(cardStem)}-cards.zh-CN.html">中文 7-Card</a><a href="${esc(cardStem)}-cards.html">English 7-Card</a><a href="${esc(spec.parentWorkbenchUrl ?? "../enterprise-voice-selection.html")}">Voice workbench</a></div>
 </header>
 <div class="grid"><section class="panel">${i18n("h2",{zh:"业务状态沙盒",en:"Business-state sandbox"})}
 <label>${i18n("span",{zh:"选择可复现情形",en:"Choose a reproducible case"})}<select id="scenario">

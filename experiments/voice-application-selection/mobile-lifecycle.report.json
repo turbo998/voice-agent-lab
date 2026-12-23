@@ -11,7 +11,7 @@
   "sourceInputSha256": {
     "mobile-lifecycle.mjs": "a088b078c0a1829ccdd25328881057203c8812abd2cf18762594882b09cfe198",
     "mobile-lifecycle-controller.mjs": "e38dbb37e9056678cb1d26d4791f1bdd2a246d412fb1e81a80e68771d4f39f4e",
-    "mobile-lifecycle-page.json": "262adec0b5fd7d22e1a65a23d9bc3e90a1c8247592e50f3d356cfcbb323c6d0f",
+    "mobile-lifecycle-page.json": "3a13c25be85888f52469acb3725aeda13f9c77d47f518ef5a837ff74ff8143a9",
     "mobile-lifecycle-architecture.json": "47299e864fd762221f5e85ef73334e53c4eb9545b6fcaffb39d83e13ffe07e36"
   },
   "cases": [

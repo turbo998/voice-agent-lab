@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Enterprise voice application decisions · 2026-12-23</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.65 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1160px;margin:auto;padding:32px 24px 64px}h1{font-size:clamp(30px,5vw,50px);line-height:1.2}h2{font-size:24px;line-height:1.35}
+.kicker{color:var(--cp-accent);font-weight:700}.notice,article{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px}
+.notice{background:var(--cp-accent-soft);margin:24px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+article{min-width:0}a{color:var(--cp-link);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:12px 20px}.muted{color:var(--cp-text-muted)}code{overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}
+footer{margin-top:32px;border-top:1px solid var(--cp-border);padding-top:20px}@media(max-width:740px){main{padding:16px}.grid{grid-template-columns:1fr}article{padding:18px}}
+</style></head><body><main><header><nav><strong class="kicker">ENTERPRISE VOICE · APPLICATION DECISIONS</strong>
+<a href="voice-night-2026-12-23.zh-CN.html">中文</a></nav>
+<h1>Design the complete voice service, not just a convincing demo</h1>
+<p>Current-shift application research · mobile lifecycle, full-call meters and role-specific practice visibility.</p>
+<div class="notice"><strong>Synthetic architecture teaching, not a model benchmark</strong>
+<p>No real calls, mobile-device trials or measured speech quality/latency. Budgets use declared assumptions, not complete vendor quotes. Historical unpublished work is not counted as new research.</p></div></header>
+<section class="grid" aria-label="Independent application topics"><article data-topic="mobile">
+<p class="kicker">APPLICATION / ARCHITECTURE / SELECTION</p><h2>Switching apps is not ending cloud voice</h2>
+<p>Choose browser/PWA or native by lifecycle. Separate visibility, grants, media, business and usage.</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.en.md">Read the decision FAQ</a>
+<a href="workflows/mobile-lifecycle-cards.html">Seven-card evidence</a>
+<a href="workflows/mobile-lifecycle.html">Offline calculator and state review</a></nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-application-selection/mobile-lifecycle.en.report.json">Sealed synthetic inputs and limits</a></p></article><article data-topic="call-economics">
+<p class="kicker">APPLICATION / ARCHITECTURE / SELECTION</p><h2>Caller minutes differ from overlapping agent minutes</h2>
+<p>Meter full-call and overlapping handoff work separately; queue arithmetic is not measured throughput.</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/contact-center-queue-full-call-economics-selection-faq.en.md">Read the decision FAQ</a>
+<a href="economics/capacity-cards.html">Seven-card evidence</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/capacity.en.report.json">Sealed synthetic inputs and limits</a></p></article><article data-topic="practice-visibility">
+<p class="kicker">APPLICATION / ARCHITECTURE / SELECTION</p><h2>Private coaching is not actor conversation</h2>
+<p>Separate actor, coach and approved learner feedback. Local projection consumes already verified grants.</p><nav>
+<a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/sales-practice-role-coach-visibility-selection-faq.en.md">Read the decision FAQ</a>
+<a href="economics/practice-cards.html">Seven-card evidence</a>
+</nav>
+<p class="muted"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/experiments/voice-economics/practice.en.report.json">Sealed synthetic inputs and limits</a></p></article></section>
+<footer><p>Official documentation and release metadata were checked on 2026-12-23; verification dates are not launch dates. Exact sources and unresolved qualifications are in each bilingual FAQ.</p>
+<nav><a href="https://github.com/turbo998/voice-agent-lab">Source repository</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/LICENSE">Repository license</a><a href="workflows/azure-icons-NOTICE.txt">Official icon provenance / terms</a></nav>
+<p class="muted">AI-assisted research · provider inference calls 0 · independently_reproduced=false</p></footer></main></body></html>

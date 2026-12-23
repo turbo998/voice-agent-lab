@@ -4,6 +4,7 @@
   "summary": {"zh": "页面、麦克风、媒体、云会话和业务结果分别核对；浏览器与原生SDK按实际前后台需求选，不承诺通用后台保活。", "en": "Review visibility, capture, media, cloud session and business outcomes separately. Select web or native by actual lifecycle needs, not a universal background guarantee."},
   "model": "mobile-lifecycle.mjs",
   "controller": "mobile-lifecycle-controller.mjs",
+  "parentWorkbenchUrl": "https://turbo998.github.io/voice-agent-lab/",
   "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.md",
   "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.en.md",
   "diagram": "mobile-lifecycle-architecture.svg",
