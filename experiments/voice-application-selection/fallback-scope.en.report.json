@@ -1,0 +1,491 @@
+{
+  "topic": "voice-fallback-scope",
+  "title": "Model fallback is not complete service recovery",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_failover_trials": 0,
+  "first_audio_latency_ms": null,
+  "measured_availability": null,
+  "sourceInputSha256": {
+    "fallback-scope.mjs": "2f282fbaf826143ba5bf669e0755e961625856f04774e0676d6e779134c739c7",
+    "fallback-scope-controller.mjs": "a8db77a838d20312e4b7abb835ae8529966bab45556be11501c92f45dbd89eb3",
+    "fallback-scope-page.json": "1612a89c62a6d65e27425f5c5e86092d24a5a626ec8eaea26a62b2b7888a7e91",
+    "fallback-scope-architecture.json": "33888be0488f5b8046eb77b11b6def9d3413312fdad45718bd34f52e7fd278db"
+  },
+  "cases": [
+    {
+      "id": "base",
+      "input": {
+        "mechanism": "realtime-adapter",
+        "runtime": "python",
+        "realtimeMode": "turn-based",
+        "output": "audio-started",
+        "failure": "unrecoverable",
+        "businessResult": "pending",
+        "candidate": {
+          "language": "pass",
+          "processingScope": "pass",
+          "voiceRights": "pass",
+          "toolContract": "pass",
+          "capacity": "pass"
+        }
+      },
+      "result": {
+        "status": "eligible-for-human-backup-route-review",
+        "blockers": [],
+        "documentedBehavior": "interrupt-transfer-chat-context-regenerate-reply-drop-user-audio-during-swap",
+        "businessAction": "reconcile-original-before-business-retry",
+        "originalToolResubmitted": false,
+        "providerSwitchExecuted": false,
+        "seamlessAudioGuaranteed": false,
+        "fullServiceContinuityQualified": false,
+        "providerCalls": 0,
+        "note": "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement."
+      }
+    },
+    {
+      "id": "duplex",
+      "input": {
+        "mechanism": "realtime-adapter",
+        "runtime": "python",
+        "realtimeMode": "full-duplex",
+        "output": "audio-started",
+        "failure": "unrecoverable",
+        "businessResult": "pending",
+        "candidate": {
+          "language": "pass",
+          "processingScope": "pass",
+          "voiceRights": "pass",
+          "toolContract": "pass",
+          "capacity": "pass"
+        }
+      },
+      "result": {
+        "status": "hold-backup-route-review",
+        "blockers": [
+          "full-duplex-or-unspecified-mode-not-supported"
+        ],
+        "documentedBehavior": "interrupt-transfer-chat-context-regenerate-reply-drop-user-audio-during-swap",
+        "businessAction": "reconcile-original-before-business-retry",
+        "originalToolResubmitted": false,
+        "providerSwitchExecuted": false,
+        "seamlessAudioGuaranteed": false,
+        "fullServiceContinuityQualified": false,
+        "providerCalls": 0,
+        "note": "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement."
+      }
+    },
+    {
+      "id": "node",
+      "input": {
+        "mechanism": "realtime-adapter",
+        "runtime": "nodejs",
+        "realtimeMode": "turn-based",
+        "output": "audio-started",
+        "failure": "unrecoverable",
+        "businessResult": "pending",
+        "candidate": {
+          "language": "pass",
+          "processingScope": "pass",
+          "voiceRights": "pass",
+          "toolContract": "pass",
+          "capacity": "pass"
+        }
+      },
+      "result": {
+        "status": "hold-backup-route-review",
+        "blockers": [
+          "documented-realtime-adapter-is-python-only"
+        ],
+        "documentedBehavior": "interrupt-transfer-chat-context-regenerate-reply-drop-user-audio-during-swap",
+        "businessAction": "reconcile-original-before-business-retry",
+        "originalToolResubmitted": false,
+        "providerSwitchExecuted": false,
+        "seamlessAudioGuaranteed": false,
+        "fullServiceContinuityQualified": false,
+        "providerCalls": 0,
+        "note": "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement."
+      }
+    },
+    {
+      "id": "scope",
+      "input": {
+        "mechanism": "realtime-adapter",
+        "runtime": "python",
+        "realtimeMode": "turn-based",
+        "output": "audio-started",
+        "failure": "unrecoverable",
+        "businessResult": "pending",
+        "candidate": {
+          "language": "pass",
+          "processingScope": "unknown",
+          "voiceRights": "pass",
+          "toolContract": "pass",
+          "capacity": "pass"
+        }
+      },
+      "result": {
+        "status": "hold-backup-route-review",
+        "blockers": [
+          "processingScope-not-qualified"
+        ],
+        "documentedBehavior": "interrupt-transfer-chat-context-regenerate-reply-drop-user-audio-during-swap",
+        "businessAction": "reconcile-original-before-business-retry",
+        "originalToolResubmitted": false,
+        "providerSwitchExecuted": false,
+        "seamlessAudioGuaranteed": false,
+        "fullServiceContinuityQualified": false,
+        "providerCalls": 0,
+        "note": "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement."
+      }
+    },
+    {
+      "id": "partial-llm",
+      "input": {
+        "mechanism": "plugin-llm",
+        "runtime": "python",
+        "realtimeMode": "turn-based",
+        "output": "text-or-tools-started",
+        "failure": "unrecoverable",
+        "businessResult": "pending",
+        "candidate": {
+          "language": "pass",
+          "processingScope": "pass",
+          "voiceRights": "pass",
+          "toolContract": "pass",
+          "capacity": "pass"
+        }
+      },
+      "result": {
+        "status": "hold-backup-route-review",
+        "blockers": [
+          "default-partial-output-guard"
+        ],
+        "documentedBehavior": "default-raises-error-instead-of-restarting-partial-response",
+        "businessAction": "reconcile-original-before-business-retry",
+        "originalToolResubmitted": false,
+        "providerSwitchExecuted": false,
+        "seamlessAudioGuaranteed": false,
+        "fullServiceContinuityQualified": false,
+        "providerCalls": 0,
+        "note": "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement."
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "primaryBilledMinutes": 9500,
+        "fallbackBilledMinutes": 500,
+        "primaryMinuteRate": 0.08,
+        "fallbackMinuteRate": 0.12,
+        "recoveryProbeRequests": 2000,
+        "probeRequestAllocation": 0.001,
+        "reserveAllocation": 600,
+        "operationsAllocation": 300,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "primary": 760,
+          "fallback": 60,
+          "recoveryProbes": 2,
+          "reserve": 600,
+          "operations": 300
+        },
+        "specified": 1722,
+        "finalSpecifiedPlan": 1722,
+        "actualContractTco": null,
+        "measuredFailoverLatencyMs": null,
+        "measuredAvailability": null,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "primaryBilledMinutes": 10000,
+        "fallbackBilledMinutes": 0,
+        "primaryMinuteRate": 0.08,
+        "fallbackMinuteRate": 0.12,
+        "recoveryProbeRequests": 0,
+        "probeRequestAllocation": 0.001,
+        "reserveAllocation": 600,
+        "operationsAllocation": 300,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "primary": 800,
+          "fallback": 0,
+          "recoveryProbes": 0,
+          "reserve": 600,
+          "operations": 300
+        },
+        "specified": 1700,
+        "finalSpecifiedPlan": 1700,
+        "actualContractTco": null,
+        "measuredFailoverLatencyMs": null,
+        "measuredAvailability": null,
+        "providerCalls": 0
+      }
+    },
+    {
+      "input": {
+        "primaryBilledMinutes": 9500,
+        "fallbackBilledMinutes": 500,
+        "primaryMinuteRate": 0.08,
+        "fallbackMinuteRate": null,
+        "recoveryProbeRequests": 2000,
+        "probeRequestAllocation": 0.001,
+        "reserveAllocation": 600,
+        "operationsAllocation": 300,
+        "usageFinal": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "components": {
+          "primary": 760,
+          "fallback": null,
+          "recoveryProbes": 2,
+          "reserve": 600,
+          "operations": 300
+        },
+        "specified": null,
+        "finalSpecifiedPlan": null,
+        "actualContractTco": null,
+        "measuredFailoverLatencyMs": null,
+        "measuredAvailability": null,
+        "providerCalls": 0
+      }
+    }
+  ],
+  "verified_date": "2026-12-24",
+  "sources": [
+    "https://docs.livekit.io/agents/logic/fallback-strategies/",
+    "https://docs.livekit.io/agents/models/realtime/",
+    "https://docs.retellai.com/build/tts-fallback"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE VOICE CONTINUITY",
+      "headline": "TTS fallback, realtime swap and business recovery are 3 different scopes",
+      "subtitle": "Qualify the mechanism, runtime and full enterprise route.",
+      "columns": [
+        {
+          "title": "Mechanisms",
+          "lines": [
+            "LiveKit Inference TTS",
+            "Plugin adapters",
+            "Python realtime adapter",
+            "Retell TTS fallback"
+          ]
+        },
+        {
+          "title": "Fixture",
+          "code": "{\"runtime\":\"python\",\n\"mode\":\"turn-based\",\n\"business\":\"pending\",\n\"actual_swaps\":0}"
+        },
+        {
+          "title": "Unmeasured",
+          "lines": [
+            "Recovery latency: null",
+            "Availability: null",
+            "Audio loss: untested",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No SDK switch, call, recovery probe or business retry executed."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: A REALTIME MODEL FAILS",
+      "headline": "The checked realtime adapter is Python-only and excludes full-duplex",
+      "subtitle": "Do not inherit an API capability merely from a shared framework name.",
+      "quote": "Can the same fallback plan serve GPT Realtime and every full-duplex API in Node.js?",
+      "decisions": [
+        {
+          "field": "Runtime",
+          "answer": "Qualify exact Python support",
+          "evidence": "Node.js is not documented for this adapter",
+          "action": "Confirm"
+        },
+        {
+          "field": "Model type",
+          "answer": "Turn-based is not full-duplex",
+          "evidence": "the checked adapter excludes full-duplex",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business",
+          "answer": "Reconcile pending original operations",
+          "evidence": "context transfer grants no retry authority",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "These describe the checked adapter, not a universal prohibition on building other qualified designs."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "5 review fixtures preserve unsupported routes and unknown scope as blockers",
+      "subtitle": "Application planning, not provider interoperability tests.",
+      "headers": [
+        "CASE",
+        "RUNTIME / MODE",
+        "REVIEW",
+        "EXTERNAL ACTION"
+      ],
+      "rows": [
+        [
+          "base",
+          "python / turn-based",
+          "eligible-for-human-backup-route-review",
+          "none"
+        ],
+        [
+          "duplex",
+          "python / full-duplex",
+          "hold-backup-route-review",
+          "none"
+        ],
+        [
+          "node",
+          "nodejs / turn-based",
+          "hold-backup-route-review",
+          "none"
+        ],
+        [
+          "scope",
+          "python / turn-based",
+          "hold-backup-route-review",
+          "none"
+        ],
+        [
+          "partial-llm",
+          "python / turn-based",
+          "hold-backup-route-review",
+          "none"
+        ]
+      ],
+      "notes": [
+        "✕ A technically available model does not qualify language, data scope, voice rights, tools or reserved capacity."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Partial speech can replay in one TTS path and end early in another",
+      "subtitle": "LiveKit Inference and plugin adapters have different contracts.",
+      "input": "{\n  \"output\": \"audio-started\",\n  \"inference_tts\": \"whole turn may replay\",\n  \"plugin_tts\": \"no mid-utterance switch\",\n  \"pending_business\": \"not replayed\"\n}",
+      "transition": "documented mechanism distinction, not a live failure injection",
+      "verifier": "Already played audio cannot be recalled\nBackup voice/options/language need qualification\nLLM partial text/tool output has a default guard\n<answer> no seamless-audio or transaction-retry guarantee",
+      "notes": [
+        "Python/Node plugin TTS after-audio error handling also differs."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Unknown backup processing scope blocks review even when the SDK can swap",
+      "subtitle": "Additional enterprise gates are not automatically enforced by the SDK.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "DECLARED PASS",
+        "UNKNOWN SCOPE",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "SDK mechanism",
+          "supported fixture",
+          "same fixture",
+          "not a score"
+        ],
+        [
+          "Processing scope",
+          "pass fixture",
+          "unknown",
+          "eligibility changes"
+        ],
+        [
+          "Enterprise review",
+          "eligible-for-human-backup-route-review",
+          "hold-backup-route-review",
+          "hold"
+        ],
+        [
+          "Original tool replay",
+          "false",
+          "false",
+          "never automatic"
+        ]
+      ],
+      "notes": [
+        "Realtime context transfer can drop user audio during the switch; no lossless promise is made."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "A cooldown or recovery event is not a measured recovery SLO",
+      "subtitle": "No real availability, audio continuity or recovery time was measured.",
+      "unmeasured": true,
+      "headers": [
+        "FAILURE",
+        "MODEL FALLBACK",
+        "COMPLETE SERVICE",
+        "BUSINESS"
+      ],
+      "rows": [
+        [
+          "TTS API error",
+          "not tested",
+          "not tested",
+          "reconcile separately"
+        ],
+        [
+          "Realtime model error",
+          "not tested",
+          "not tested",
+          "not replayed"
+        ],
+        [
+          "1 / 10 / 40 calls",
+          "not measured",
+          "not measured",
+          "not inferred"
+        ]
+      ],
+      "notes": [
+        "Ingress, identity, agent runtime, knowledge, tools and human exits remain separate availability concerns."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1,722 includes hypothetical recovery probes and reserve allocation",
+      "subtitle": "No-incident fixture still costs USD 1,700 under the declared reserve.",
+      "good": [
+        "Exact supported mechanism",
+        "Prequalified backup list",
+        "Partial-output awareness",
+        "Separate business/usage receipts"
+      ],
+      "bad": [
+        "All Realtime APIs treated alike",
+        "TTS fallback called whole-service HA",
+        "Probes priced free",
+        "Cloud retry replays business writes"
+      ],
+      "readiness": "SYNTHETIC DEMO · all rates hypothetical\nPrimary 760 + backup 60 + probes 2 USD\nReserve 600 + operations 300 = 1722\nActual recovery/availability/full TCO: null\nSource: fallback-scope.mjs + bilingual FAQ\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "Unknown prices/final usage keep the corresponding final plan null."
+      ]
+    }
+  ]
+}

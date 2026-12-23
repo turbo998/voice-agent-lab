@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[语音fallback责任工作台](./site/workflows/fallback-scope.html) · [中文FAQ](./docs/voice-failover-scope-selection-faq.md) · [English](./docs/voice-failover-scope-selection-faq.en.md)：服务端TTS、插件与Python Realtime adapter分开；不把组件备用当无缝业务恢复。
+
 [语音质检覆盖与复核工作台](./site/workflows/qa-coverage.html) · [中文FAQ](./docs/voice-qa-coverage-review-selection-faq.md) · [English](./docs/voice-qa-coverage-review-selection-faq.en.md)：提取、QA、复核与业务事实分开；样本通过率不外推总体质量。
 
 [移动端前后台语音工作台](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md)：区分页面、许可、媒体、云会话和业务结果；设备/恢复性能未测，预算全为假设。

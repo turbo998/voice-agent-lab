@@ -1,0 +1,45 @@
+{
+  "title": "Model fallback is not complete service recovery",
+  "description": "Optional Azure application-control reference: orchestration observes qualified model paths, independently checks backup eligibility, reconciles original business operations and preserves usage/availability evidence.",
+  "subtitle": "Transfer context only within supported contracts; never infer lossless audio or replay authority",
+  "nodes": [
+    {"x": 40, "y": 170, "width": 370, "height": 150, "lines": ["Agent orchestration", "Exact runtime / mechanism", "Partial-output state"]},
+    {"x": 535, "y": 170, "width": 370, "height": 150, "lines": ["Primary / backup models", "Distinct voices and scopes", "Actual failure behavior"]},
+    {"x": 1030, "y": 170, "width": 370, "height": 150, "icon": "10042-icon-service-API-Management-Services.svg", "lines": ["API Management + app", "Backup admission control", "Not a media guarantee"]},
+    {"x": 1030, "y": 455, "width": 370, "height": 160, "icon": "10121-icon-service-Azure-Cosmos-DB.svg", "lines": ["Cosmos DB: business", "Original operation/result", "No automatic tool replay"]},
+    {"x": 535, "y": 455, "width": 370, "height": 160, "lines": ["Usage / closure receipts", "Primary, backup, probes", "Finality separate"]},
+    {"x": 40, "y": 455, "width": 370, "height": 160, "icon": "00012-icon-service-Application-Insights.svg", "lines": ["Application Insights", "Route / output / unknown", "Measure actual recovery"]}
+  ],
+  "edges": [
+    {"path": "M410 240 H530", "x": 425, "y": 220, "label": "model work"},
+    {"path": "M905 240 H1025", "x": 918, "y": 220, "label": "route review"},
+    {"path": "M1215 320 V450", "x": 1232, "y": 390, "label": "reconcile"},
+    {"path": "M720 320 V450", "x": 737, "y": 390, "label": "usage"},
+    {"path": "M535 535 H415", "x": 425, "y": 514, "label": "observations"},
+    {"path": "M225 320 V450", "x": 240, "y": 390, "label": "state"}
+  ],
+  "notes": [
+    "Azure application-control reference, not a media-network diagram or deployed failover system.",
+    "Every preconfigured backup still needs language, processing scope, voice rights, tools and capacity review.",
+    "Partial speech cannot be recalled; cloud recovery does not repeat an original business action."
+  ],
+  "zh": {
+    "title": "模型fallback，不等于完整服务恢复",
+    "description": "Azure应用控制参考：编排观察精确模型机制，备用资格独立审查，原业务结果与用量/可用性证据分别核对。",
+    "subtitle": "只在受支持契约内转移上下文，不推导无丢音或工具重放权",
+    "nodeLines": [
+      ["Agent编排应用", "精确运行时 / 机制", "部分输出状态"],
+      ["主 / 备用模型路径", "音色与数据范围不同", "核验实际故障行为"],
+      ["API Management + 应用", "备用路线准入控制", "不是媒体连续保证"],
+      ["Cosmos DB业务台账", "原始操作与结果", "不自动重放工具"],
+      ["用量 / 关闭回执", "主路线、备用与探测", "最终核对另行完成"],
+      ["Application Insights", "路线、输出与未知状态", "测量真实恢复结果"]
+    ],
+    "edgeLabels": ["模型工作", "路线审查", "核对", "用量", "观测", "状态"],
+    "notes": [
+      "Azure应用控制参考，不是媒体网络图，也不是已部署切换系统。",
+      "预配置备用仍须逐项核验语言、数据范围、声音权利、工具与容量。",
+      "已播出的声音无法收回；云恢复不重放原业务动作。"
+    ]
+  }
+}

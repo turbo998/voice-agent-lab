@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>模型fallback，不等于完整服务恢复</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE VOICE CONTINUITY</small><h1>TTS备用、Realtime切换与业务恢复是3种范围</h1><p>核验机制、运行时与完整企业路线。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>机制</h3>
+<p>LiveKit Inference TTS</p><p>Plugin adapters</p><p>Python realtime adapter</p><p>Retell TTS fallback</p></section><section><h3>样例</h3>
+<pre>{&quot;runtime&quot;:&quot;python&quot;,
+&quot;mode&quot;:&quot;turn-based&quot;,
+&quot;business&quot;:&quot;pending&quot;,
+&quot;actual_swaps&quot;:0}</pre></section><section><h3>缺测</h3>
+<p>Recovery latency: null</p><p>Availability: null</p><p>Audio loss: untested</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 未执行SDK切换、呼叫、恢复探测或业务重试。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: A REALTIME MODEL FAILS</small><h1>当前Realtime adapter仅Python，且不支持full-duplex</h1><p>不因框架同名就继承API能力。</p></header>
+<div class="evidence"><blockquote>同一fallback方案能否在Node.js覆盖GPT Realtime与所有全双工API？</blockquote><section class="decision">
+<b>Runtime</b> <span class="pill">choice</span><p>核验精确Python支持</p>
+<small>Node.js is not documented for this adapter · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Model type</b> <span class="pill">choice</span><p>逐轮不等于full-duplex</p>
+<small>the checked adapter excludes full-duplex · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>核对原在途业务</p>
+<small>context transfer grants no retry authority · Confidence: not measured · Send to a human</small></section><aside>这是本轮所核adapter边界，不代表禁止另行设计合格方案。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>5个评审样例保留不支持路线与未知范围门禁</h1><p>应用规划，不是供应商互操作测试。</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>RUNTIME / MODE</th><th>REVIEW</th><th>EXTERNAL ACTION</th></tr></thead><tbody><tr><td>base</td><td>python / turn-based</td><td>eligible-for-human-backup-route-review</td><td>none</td></tr><tr><td>duplex</td><td>python / full-duplex</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>node</td><td>nodejs / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>scope</td><td>python / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>partial-llm</td><td>python / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr></tbody></table><aside>✕ 模型可用，不代表语言、数据范围、音色权利、工具或预留容量已合格。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>部分语音在一条TTS路径可能重播，在另一条提前结束</h1><p>LiveKit Inference与插件adapter契约不同。</p></header>
+<div class="evidence"><pre>{
+  &quot;output&quot;: &quot;audio-started&quot;,
+  &quot;inference_tts&quot;: &quot;whole turn may replay&quot;,
+  &quot;plugin_tts&quot;: &quot;no mid-utterance switch&quot;,
+  &quot;pending_business&quot;: &quot;not replayed&quot;
+}</pre><p class="arrow">↓ documented mechanism distinction, not a live failure injection</p><pre>Already played audio cannot be recalled
+Backup voice/options/language need qualification
+LLM partial text/tool output has a default guard
+&lt;answer&gt; no seamless-audio or transaction-retry guarantee</pre><aside>Python/Node插件TTS的已出音错误处理也不同。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>即使SDK能切，备用处理范围未知仍阻断评审</h1><p>额外企业门禁不会被SDK自动实现。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>DECLARED PASS</th><th>UNKNOWN SCOPE</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>SDK mechanism</td><td>supported fixture</td><td>same fixture</td><td>not a score</td></tr><tr><td>Processing scope</td><td>pass fixture</td><td>unknown</td><td>eligibility changes</td></tr><tr><td>Enterprise review</td><td>eligible-for-human-backup-route-review</td><td>hold-backup-route-review</td><td>hold</td></tr><tr><td>Original tool replay</td><td>false</td><td>false</td><td>never automatic</td></tr></tbody></table><aside>Realtime切换期间用户音频可能丢弃；不承诺无损。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>冷却参数或恢复事件，不是实测恢复SLO</h1><p>未测真实可用率、音频连续性或恢复时间。</p></header>
+<div class="evidence"><table><thead><tr><th>FAILURE</th><th>MODEL FALLBACK</th><th>COMPLETE SERVICE</th><th>BUSINESS</th></tr></thead><tbody><tr><td>TTS API error</td><td>not tested</td><td>not tested</td><td>reconcile separately</td></tr><tr><td>Realtime model error</td><td>not tested</td><td>not tested</td><td>not replayed</td></tr><tr><td>1 / 10 / 40 calls</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr></tbody></table><aside>接入、身份、Agent运行、知识、工具与人工出口仍是独立可用性责任。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1,722包含假设探测与预留分摊</h1><p>声明预留不变时，无故障样例也为USD 1,700。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>精确受支持机制</p><p>预先合格的备用清单</p><p>明确部分输出</p><p>业务/用量分别核对</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>所有Realtime API混用</p><p>TTS备用当整服务高可用</p><p>探测当免费</p><p>云重试重放业务写入</p></section></div><pre>SYNTHETIC DEMO · all rates hypothetical
+Primary 760 + backup 60 + probes 2 USD
+Reserve 600 + operations 300 = 1722
+Actual recovery/availability/full TCO: null
+Source: fallback-scope.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: c5704a239df39585544ac8af5e11c5fdbf419f41ee0c1fceedf917c2e2512b68</pre><aside>价格或最终用量未知，相关最终计划保持null。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>7 / 7</span></footer></article></main></body></html>

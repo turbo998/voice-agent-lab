@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "title": {"zh": "语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事", "en": "Voice fallback: TTS, realtime models and business recovery differ"},
+  "summary": {"zh": "核验精确SDK、模型类型、部分输出与备用路线资格；上下文能转移，也不证明切换无丢音或原工具可重放。", "en": "Qualify exact SDK, model type, partial output and backup eligibility. Context transfer does not prove lossless audio or safe tool replay."},
+  "model": "fallback-scope.mjs", "controller": "fallback-scope-controller.mjs",
+  "parentWorkbenchUrl": "https://turbo998.github.io/voice-agent-lab/",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-failover-scope-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-failover-scope-selection-faq.en.md",
+  "diagram": "fallback-scope-architecture.svg",
+  "diagramAlt": "Optional Azure application reference separates model paths, backup eligibility, original business operations and usage/availability observations.",
+  "scenarios": [
+    {"id": "base", "zh": "Python逐轮Realtime：只进入企业评审", "en": "Python turn-based realtime: enterprise review only"},
+    {"id": "duplex", "zh": "Full-duplex不能套用此Realtime adapter", "en": "Full-duplex cannot use this realtime adapter"},
+    {"id": "node", "zh": "Node.js不继承Python专有能力", "en": "Node.js does not inherit Python-only capability"},
+    {"id": "scope", "zh": "备用推理范围未知，不自动放行", "en": "Unknown backup processing scope stays blocked"},
+    {"id": "partial-llm", "zh": "已流出文本/工具：保留默认partial-output保护", "en": "Text/tools already streamed: preserve default partial-output guard"}
+  ],
+  "limitations": {"zh": "这是当前文档默认行为与额外企业审查模型，不是SDK实现；未切换供应商、验证音频/容量或执行任何工具。", "en": "Documented defaults plus additional enterprise review gates, not an SDK implementation. No provider switch, audio/capacity test or tool execution."},
+  "inputs": [
+    {"id": "primaryMinutes", "value": 9500, "zh": "假设主路线计费分钟", "en": "Hypothetical primary billed minutes"},
+    {"id": "backupMinutes", "value": 500, "zh": "假设备用路线计费分钟", "en": "Hypothetical backup billed minutes"},
+    {"id": "reserve", "value": 600, "zh": "假设容量/资格预留分摊 USD", "en": "Hypothetical capacity/qualification reserve USD"}
+  ],
+  "costNote": {"zh": "全为假设：主$0.08/min、备$0.12/min、2,000探测请求各分摊$0.001、运营$300。默认$1,722；不是LiveKit或Retell报价，真实TCO/可用率未定。", "en": "All hypothetical: primary $0.08/minute, backup $0.12/minute, 2,000 probes at $0.001 allocated/request, operations $300. Default $1,722; not LiveKit/Retell pricing or measured availability."},
+  "headers": [{"zh": "机制", "en": "Mechanism"}, {"zh": "核验范围", "en": "Checked scope"}, {"zh": "关键边界", "en": "Boundary"}],
+  "rows": [
+    [{"zh": "LiveKit Inference TTS", "en": "LiveKit Inference TTS"}, {"zh": "服务端TTS备用链", "en": "Service-side TTS chain"}, {"zh": "部分音频后可能整轮重播；备用音色/风格另验", "en": "Partial audio can trigger whole-turn replay; qualify backup voice/style"}],
+    [{"zh": "插件fallback adapters", "en": "Plugin fallback adapters"}, {"zh": "Python/Node的STT、LLM、TTS", "en": "Python/Node STT, LLM and TTS"}, {"zh": "LLM/TTS部分输出保护与恢复探测计费", "en": "LLM/TTS partial-output guards and billable recovery probes"}],
+    [{"zh": "Realtime adapter", "en": "Realtime adapter"}, {"zh": "文档仅Python、逐轮模型", "en": "Documented Python-only turn-based models"}, {"zh": "不支持full-duplex；切换期用户音频丢弃", "en": "No full-duplex; user audio during swap is dropped"}],
+    [{"zh": "Retell TTS fallback", "en": "Retell TTS fallback"}, {"zh": "语音提供商/音色层", "en": "TTS provider/voice layer"}, {"zh": "不等于换LLM、知识、电话或整个Agent平台", "en": "Not LLM, knowledge, carrier or whole-platform migration"}]
+  ],
+  "notes": [
+    {"zh": "模型能fallback，不代表备用语言、数据范围、品牌声音、工具与容量已合格。", "en": "Fallback support does not qualify backup language, data scope, brand voice, tools or capacity."},
+    {"zh": "LiveKit Inference TTS与插件TTS的部分音频策略不同，不能合成一句“自动无缝切换”。", "en": "LiveKit Inference and plugin TTS handle partial audio differently; neither implies universal seamless service."},
+    {"zh": "恢复探测是实际合成请求的机制；规划中单独分摊，不把无故障月的预留运营删成0。", "en": "Recovery probes can be real synthesis requests; budget separately and retain reserved operations in incident-free months."}
+  ]
+}

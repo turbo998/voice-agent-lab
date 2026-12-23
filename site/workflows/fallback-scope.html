@@ -1,0 +1,214 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事 / Voice fallback: TTS, realtime models and business recovery differ</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事" data-en="Voice fallback: TTS, realtime models and business recovery differ" >语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事</h1><p data-zh="核验精确SDK、模型类型、部分输出与备用路线资格；上下文能转移，也不证明切换无丢音或原工具可重放。" data-en="Qualify exact SDK, model type, partial output and backup eligibility. Context transfer does not prove lossless audio or safe tool replay." >核验精确SDK、模型类型、部分输出与备用路线资格；上下文能转移，也不证明切换无丢音或原工具可重放。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-failover-scope-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-failover-scope-selection-faq.en.md">English FAQ</a><a href="fallback-scope-cards.zh-CN.html">中文 7-Card</a><a href="fallback-scope-cards.html">English 7-Card</a><a href="https://turbo998.github.io/voice-agent-lab/">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="base" data-zh="Python逐轮Realtime：只进入企业评审" data-en="Python turn-based realtime: enterprise review only">Python逐轮Realtime：只进入企业评审</option><option value="duplex" data-zh="Full-duplex不能套用此Realtime adapter" data-en="Full-duplex cannot use this realtime adapter">Full-duplex不能套用此Realtime adapter</option><option value="node" data-zh="Node.js不继承Python专有能力" data-en="Node.js does not inherit Python-only capability">Node.js不继承Python专有能力</option><option value="scope" data-zh="备用推理范围未知，不自动放行" data-en="Unknown backup processing scope stays blocked">备用推理范围未知，不自动放行</option><option value="partial-llm" data-zh="已流出文本/工具：保留默认partial-output保护" data-en="Text/tools already streamed: preserve default partial-output guard">已流出文本/工具：保留默认partial-output保护</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="这是当前文档默认行为与额外企业审查模型，不是SDK实现；未切换供应商、验证音频/容量或执行任何工具。" data-en="Documented defaults plus additional enterprise review gates, not an SDK implementation. No provider switch, audio/capacity test or tool execution." class="muted">这是当前文档默认行为与额外企业审查模型，不是SDK实现；未切换供应商、验证音频/容量或执行任何工具。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="假设主路线计费分钟" data-en="Hypothetical primary billed minutes" >假设主路线计费分钟</span><input id="primaryMinutes" type="number" value="9500" min="0" step="1"></label><label><span data-zh="假设备用路线计费分钟" data-en="Hypothetical backup billed minutes" >假设备用路线计费分钟</span><input id="backupMinutes" type="number" value="500" min="0" step="1"></label><label><span data-zh="假设容量/资格预留分摊 USD" data-en="Hypothetical capacity/qualification reserve USD" >假设容量/资格预留分摊 USD</span><input id="reserve" type="number" value="600" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="全为假设：主$0.08/min、备$0.12/min、2,000探测请求各分摊$0.001、运营$300。默认$1,722；不是LiveKit或Retell报价，真实TCO/可用率未定。" data-en="All hypothetical: primary $0.08/minute, backup $0.12/minute, 2,000 probes at $0.001 allocated/request, operations $300. Default $1,722; not LiveKit/Retell pricing or measured availability." class="muted">全为假设：主$0.08/min、备$0.12/min、2,000探测请求各分摊$0.001、运营$300。默认$1,722；不是LiveKit或Retell报价，真实TCO/可用率未定。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="fallback-scope-architecture.zh-CN.svg" data-image-zh="fallback-scope-architecture.zh-CN.svg" data-image-en="fallback-scope-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事" data-alt-en="Optional Azure application reference separates model paths, backup eligibility, original business operations and usage/availability observations."
+alt="官方Azure图标参考架构：语音故障切换：换TTS、换Realtime模型与业务恢复不是一回事"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="机制" data-en="Mechanism" >机制</th><th data-zh="核验范围" data-en="Checked scope" >核验范围</th><th data-zh="关键边界" data-en="Boundary" >关键边界</th></tr></thead><tbody><tr><td data-zh="LiveKit Inference TTS" data-en="LiveKit Inference TTS" >LiveKit Inference TTS</td><td data-zh="服务端TTS备用链" data-en="Service-side TTS chain" >服务端TTS备用链</td><td data-zh="部分音频后可能整轮重播；备用音色/风格另验" data-en="Partial audio can trigger whole-turn replay; qualify backup voice/style" >部分音频后可能整轮重播；备用音色/风格另验</td></tr><tr><td data-zh="插件fallback adapters" data-en="Plugin fallback adapters" >插件fallback adapters</td><td data-zh="Python/Node的STT、LLM、TTS" data-en="Python/Node STT, LLM and TTS" >Python/Node的STT、LLM、TTS</td><td data-zh="LLM/TTS部分输出保护与恢复探测计费" data-en="LLM/TTS partial-output guards and billable recovery probes" >LLM/TTS部分输出保护与恢复探测计费</td></tr><tr><td data-zh="Realtime adapter" data-en="Realtime adapter" >Realtime adapter</td><td data-zh="文档仅Python、逐轮模型" data-en="Documented Python-only turn-based models" >文档仅Python、逐轮模型</td><td data-zh="不支持full-duplex；切换期用户音频丢弃" data-en="No full-duplex; user audio during swap is dropped" >不支持full-duplex；切换期用户音频丢弃</td></tr><tr><td data-zh="Retell TTS fallback" data-en="Retell TTS fallback" >Retell TTS fallback</td><td data-zh="语音提供商/音色层" data-en="TTS provider/voice layer" >语音提供商/音色层</td><td data-zh="不等于换LLM、知识、电话或整个Agent平台" data-en="Not LLM, knowledge, carrier or whole-platform migration" >不等于换LLM、知识、电话或整个Agent平台</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="模型能fallback，不代表备用语言、数据范围、品牌声音、工具与容量已合格。" data-en="Fallback support does not qualify backup language, data scope, brand voice, tools or capacity." >模型能fallback，不代表备用语言、数据范围、品牌声音、工具与容量已合格。</li><li data-zh="LiveKit Inference TTS与插件TTS的部分音频策略不同，不能合成一句“自动无缝切换”。" data-en="LiveKit Inference and plugin TTS handle partial audio differently; neither implies universal seamless service." >LiveKit Inference TTS与插件TTS的部分音频策略不同，不能合成一句“自动无缝切换”。</li><li data-zh="恢复探测是实际合成请求的机制；规划中单独分摊，不把无故障月的预留运营删成0。" data-en="Recovery probes can be real synthesis requests; budget separately and retain reserved operations in incident-free months." >恢复探测是实际合成请求的机制；规划中单独分摊，不把无故障月的预留运营删成0。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-24 · no production-readiness claim</p></section>
+</main><script>function reviewVoiceFallback(input) {
+  const enums = {
+    mechanism: ["inference-tts", "plugin-tts", "plugin-llm", "realtime-adapter", "retell-tts"],
+    runtime: ["python", "nodejs", "managed"],
+    realtimeMode: ["turn-based", "full-duplex", "not-applicable"],
+    output: ["none", "audio-started", "text-or-tools-started"],
+    failure: ["recoverable", "unrecoverable"],
+    businessResult: ["not-started", "pending", "confirmed", "unknown"],
+  };
+  for (const [field, values] of Object.entries(enums)) {
+    if (!values.includes(input[field])) throw new TypeError(`explicit ${field} required`);
+  }
+  const checks = ["language", "processingScope", "voiceRights", "toolContract", "capacity"];
+  for (const name of checks) {
+    if (!["pass", "fail", "unknown"].includes(input.candidate?.[name])) throw new TypeError(`explicit candidate ${name} required`);
+  }
+  const blockers = checks.filter(name => input.candidate[name] !== "pass").map(name => `${name}-not-qualified`);
+  let documentedBehavior;
+  if (input.mechanism === "realtime-adapter") {
+    if (input.runtime !== "python") blockers.push("documented-realtime-adapter-is-python-only");
+    if (input.realtimeMode !== "turn-based") blockers.push("full-duplex-or-unspecified-mode-not-supported");
+    documentedBehavior = input.failure === "recoverable"
+      ? "plugin-reconnects-recoverable-error-not-adapter-swap"
+      : "interrupt-transfer-chat-context-regenerate-reply-drop-user-audio-during-swap";
+  } else if (input.mechanism === "plugin-llm") {
+    documentedBehavior = input.output === "text-or-tools-started"
+      ? "default-raises-error-instead-of-restarting-partial-response" : "try-ordered-plugin-llms-after-retries";
+    if (input.output === "text-or-tools-started") blockers.push("default-partial-output-guard");
+  } else if (input.mechanism === "plugin-tts") {
+    if (input.output === "audio-started") {
+      blockers.push("no-mid-utterance-adapter-switch-after-audio");
+      documentedBehavior = input.runtime === "python"
+        ? "warning-and-early-utterance-end" : "non-retryable-error-event";
+    } else documentedBehavior = "try-next-plugin-tts-after-retries";
+  } else if (input.mechanism === "inference-tts") {
+    documentedBehavior = input.output === "audio-started"
+      ? "service-may-replay-whole-turn-with-backup-voice" : "service-managed-tts-chain";
+  } else documentedBehavior = "managed-tts-fallback-not-whole-agent-or-carrier-migration";
+  if (["plugin-tts", "plugin-llm"].includes(input.mechanism) && input.runtime === "managed") {
+    blockers.push("plugin-adapter-needs-agent-runtime");
+    documentedBehavior = "unsupported-agent-runtime";
+  }
+  if (input.mechanism === "retell-tts" && input.runtime !== "managed") {
+    blockers.push("retell-tts-profile-is-service-managed");
+  }
+  return {
+    status: blockers.length ? "hold-backup-route-review" : "eligible-for-human-backup-route-review",
+    blockers, documentedBehavior,
+    businessAction: ["pending", "unknown"].includes(input.businessResult)
+      ? "reconcile-original-before-business-retry" : "no-original-business-replay",
+    originalToolResubmitted: false, providerSwitchExecuted: false,
+    seamlessAudioGuaranteed: false, fullServiceContinuityQualified: false, providerCalls: 0,
+    note: "Published default behavior plus additional enterprise review gates, not an SDK implementation or automatic enforcement.",
+  };
+}
+
+function fallbackReservePlan(input) {
+  for (const field of ["primaryBilledMinutes", "fallbackBilledMinutes", "recoveryProbeRequests",
+    "reserveAllocation", "operationsAllocation"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new RangeError(`finite nonnegative ${field} required`);
+  }
+  for (const field of ["primaryMinuteRate", "fallbackMinuteRate", "probeRequestAllocation"]) {
+    if (input[field] !== null && (!Number.isFinite(input[field]) || input[field] < 0)) throw new RangeError(`explicit ${field} or null required`);
+  }
+  if (typeof input.usageFinal !== "boolean") throw new TypeError("explicit usage finality required");
+  if (!Number.isSafeInteger(input.recoveryProbeRequests)) throw new RangeError("whole recovery probe requests required");
+  const components = {
+    primary: input.primaryMinuteRate === null ? null : input.primaryBilledMinutes * input.primaryMinuteRate,
+    fallback: input.fallbackMinuteRate === null ? null : input.fallbackBilledMinutes * input.fallbackMinuteRate,
+    recoveryProbes: input.probeRequestAllocation === null ? null : input.recoveryProbeRequests * input.probeRequestAllocation,
+    reserve: input.reserveAllocation, operations: input.operationsAllocation,
+  };
+  const specified = Object.values(components).some(value => value === null) ? null
+    : Object.values(components).reduce((sum, value) => sum + value, 0);
+  for (const value of [...Object.values(components), specified]) {
+    if (value !== null && !Number.isFinite(value)) throw new RangeError("reserve plan exceeds supported numeric range");
+  }
+  return { provenance: "synthetic", allRatesHypothetical: true, components, specified,
+    finalSpecifiedPlan: input.usageFinal ? specified : null,
+    actualContractTco: null, measuredFailoverLatencyMs: null, measuredAvailability: null, providerCalls: 0 };
+}
+
+const fallbackReviewInput = {
+  mechanism: "realtime-adapter", runtime: "python", realtimeMode: "turn-based", output: "audio-started",
+  failure: "unrecoverable", businessResult: "pending",
+  candidate: { language: "pass", processingScope: "pass", voiceRights: "pass", toolContract: "pass", capacity: "pass" },
+};
+const fallbackBudgetInput = {
+  primaryBilledMinutes: 9500, fallbackBilledMinutes: 500, primaryMinuteRate: 0.08, fallbackMinuteRate: 0.12,
+  recoveryProbeRequests: 2000, probeRequestAllocation: 0.001, reserveAllocation: 600, operationsAllocation: 300, usageFinal: true,
+};
+const fallbackCases = [
+  { id: "base", input: fallbackReviewInput },
+  { id: "duplex", input: { ...fallbackReviewInput, realtimeMode: "full-duplex" } },
+  { id: "node", input: { ...fallbackReviewInput, runtime: "nodejs" } },
+  { id: "scope", input: { ...fallbackReviewInput, candidate: { ...fallbackReviewInput.candidate, processingScope: "unknown" } } },
+  { id: "partial-llm", input: { ...fallbackReviewInput, mechanism: "plugin-llm", output: "text-or-tools-started" } },
+];
+
+function runScenario(id) {
+  const scenario = fallbackCases.find(item => item.id === id);
+  if (!scenario) throw new Error("Unknown synthetic fallback case");
+  const input = { ...scenario.input, candidate: { ...scenario.input.candidate } };
+  return { input, decision: reviewVoiceFallback(input), actualProviderSwitch: false };
+}
+function calculateCost(input) {
+  return fallbackReservePlan({ ...fallbackBudgetInput, primaryBilledMinutes: input.primaryMinutes,
+    fallbackBilledMinutes: input.backupMinutes, reserveAllocation: input.reserve }).specified;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

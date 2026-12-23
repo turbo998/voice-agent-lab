@@ -14,6 +14,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Voice fallback responsibility workbench](./site/workflows/fallback-scope.html) · [中文FAQ](./docs/voice-failover-scope-selection-faq.md) · [English](./docs/voice-failover-scope-selection-faq.en.md): distinguish service TTS, plugin and Python realtime adapters; component fallback is not seamless business recovery.
+
 [Voice QA coverage and review workbench](./site/workflows/qa-coverage.html) · [中文FAQ](./docs/voice-qa-coverage-review-selection-faq.md) · [English](./docs/voice-qa-coverage-review-selection-faq.en.md): distinguish extraction, QA, adjudication and business facts; a sample pass rate is not population quality.
 
 [Mobile voice lifecycle workbench](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md): separate visibility, permissions, media, cloud sessions and business outcomes; device/resume performance is unmeasured and all budgets hypothetical.

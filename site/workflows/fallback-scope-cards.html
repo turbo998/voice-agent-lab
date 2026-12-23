@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Model fallback is not complete service recovery</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE VOICE CONTINUITY</small><h1>TTS fallback, realtime swap and business recovery are 3 different scopes</h1><p>Qualify the mechanism, runtime and full enterprise route.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Mechanisms</h3>
+<p>LiveKit Inference TTS</p><p>Plugin adapters</p><p>Python realtime adapter</p><p>Retell TTS fallback</p></section><section><h3>Fixture</h3>
+<pre>{&quot;runtime&quot;:&quot;python&quot;,
+&quot;mode&quot;:&quot;turn-based&quot;,
+&quot;business&quot;:&quot;pending&quot;,
+&quot;actual_swaps&quot;:0}</pre></section><section><h3>Unmeasured</h3>
+<p>Recovery latency: null</p><p>Availability: null</p><p>Audio loss: untested</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · No SDK switch, call, recovery probe or business retry executed.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: A REALTIME MODEL FAILS</small><h1>The checked realtime adapter is Python-only and excludes full-duplex</h1><p>Do not inherit an API capability merely from a shared framework name.</p></header>
+<div class="evidence"><blockquote>Can the same fallback plan serve GPT Realtime and every full-duplex API in Node.js?</blockquote><section class="decision">
+<b>Runtime</b> <span class="pill">choice</span><p>Qualify exact Python support</p>
+<small>Node.js is not documented for this adapter · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Model type</b> <span class="pill">choice</span><p>Turn-based is not full-duplex</p>
+<small>the checked adapter excludes full-duplex · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>Reconcile pending original operations</p>
+<small>context transfer grants no retry authority · Confidence: not measured · Send to a human</small></section><aside>These describe the checked adapter, not a universal prohibition on building other qualified designs.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>5 review fixtures preserve unsupported routes and unknown scope as blockers</h1><p>Application planning, not provider interoperability tests.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>RUNTIME / MODE</th><th>REVIEW</th><th>EXTERNAL ACTION</th></tr></thead><tbody><tr><td>base</td><td>python / turn-based</td><td>eligible-for-human-backup-route-review</td><td>none</td></tr><tr><td>duplex</td><td>python / full-duplex</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>node</td><td>nodejs / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>scope</td><td>python / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr><tr><td>partial-llm</td><td>python / turn-based</td><td>hold-backup-route-review</td><td>none</td></tr></tbody></table><aside>✕ A technically available model does not qualify language, data scope, voice rights, tools or reserved capacity.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Partial speech can replay in one TTS path and end early in another</h1><p>LiveKit Inference and plugin adapters have different contracts.</p></header>
+<div class="evidence"><pre>{
+  &quot;output&quot;: &quot;audio-started&quot;,
+  &quot;inference_tts&quot;: &quot;whole turn may replay&quot;,
+  &quot;plugin_tts&quot;: &quot;no mid-utterance switch&quot;,
+  &quot;pending_business&quot;: &quot;not replayed&quot;
+}</pre><p class="arrow">↓ documented mechanism distinction, not a live failure injection</p><pre>Already played audio cannot be recalled
+Backup voice/options/language need qualification
+LLM partial text/tool output has a default guard
+&lt;answer&gt; no seamless-audio or transaction-retry guarantee</pre><aside>Python/Node plugin TTS after-audio error handling also differs.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Unknown backup processing scope blocks review even when the SDK can swap</h1><p>Additional enterprise gates are not automatically enforced by the SDK.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>DECLARED PASS</th><th>UNKNOWN SCOPE</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>SDK mechanism</td><td>supported fixture</td><td>same fixture</td><td>not a score</td></tr><tr><td>Processing scope</td><td>pass fixture</td><td>unknown</td><td>eligibility changes</td></tr><tr><td>Enterprise review</td><td>eligible-for-human-backup-route-review</td><td>hold-backup-route-review</td><td>hold</td></tr><tr><td>Original tool replay</td><td>false</td><td>false</td><td>never automatic</td></tr></tbody></table><aside>Realtime context transfer can drop user audio during the switch; no lossless promise is made.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>A cooldown or recovery event is not a measured recovery SLO</h1><p>No real availability, audio continuity or recovery time was measured.</p></header>
+<div class="evidence"><table><thead><tr><th>FAILURE</th><th>MODEL FALLBACK</th><th>COMPLETE SERVICE</th><th>BUSINESS</th></tr></thead><tbody><tr><td>TTS API error</td><td>not tested</td><td>not tested</td><td>reconcile separately</td></tr><tr><td>Realtime model error</td><td>not tested</td><td>not tested</td><td>not replayed</td></tr><tr><td>1 / 10 / 40 calls</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr></tbody></table><aside>Ingress, identity, agent runtime, knowledge, tools and human exits remain separate availability concerns.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1,722 includes hypothetical recovery probes and reserve allocation</h1><p>No-incident fixture still costs USD 1,700 under the declared reserve.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Exact supported mechanism</p><p>Prequalified backup list</p><p>Partial-output awareness</p><p>Separate business/usage receipts</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>All Realtime APIs treated alike</p><p>TTS fallback called whole-service HA</p><p>Probes priced free</p><p>Cloud retry replays business writes</p></section></div><pre>SYNTHETIC DEMO · all rates hypothetical
+Primary 760 + backup 60 + probes 2 USD
+Reserve 600 + operations 300 = 1722
+Actual recovery/availability/full TCO: null
+Source: fallback-scope.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: 38a1b2360af5945396a2b058981c1d4774e3d60fc145b30ae6c9eab864e0df21</pre><aside>Unknown prices/final usage keep the corresponding final plan null.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-fallback-scope</span><span>7 / 7</span></footer></article></main></body></html>
