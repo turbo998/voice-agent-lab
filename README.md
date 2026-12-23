@@ -23,6 +23,8 @@
 
 [会议同传术语发布验收](./docs/meeting-terminology-release-acceptance-selection-faq.md) · [English](./docs/meeting-terminology-release-acceptance-selection-faq.en.md) · [中文7-Card](./site/economics/terminology-cards.zh-CN.html)：识别提示、翻译词典与实际发音三段核验，旧语对/旧路径不继承批准。
 
+[零售数字人漏斗与单位经济性](./docs/retail-avatar-funnel-unit-economics-selection-faq.md) · [English](./docs/retail-avatar-funnel-unit-economics-selection-faq.en.md) · [中文7-Card](./site/economics/avatar-funnel-cards.zh-CN.html)：用全部分配访客与结算后增量贡献判断回本，不以停留时长代替转化。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

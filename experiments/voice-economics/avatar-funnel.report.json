@@ -1,0 +1,292 @@
+{
+  "topic": "retail-avatar-funnel-economics",
+  "title": "零售数字人：用增量贡献而非热闹衡量回本",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "measured_conversion_lift": null,
+  "first_audio_latency_ms": null,
+  "input": {
+    "visits": 10000,
+    "engagement": 0.25,
+    "conversationMinutes": 3,
+    "extraActiveMinutes": 0.5,
+    "voiceRate": 0.08,
+    "avatarRate": 0.25,
+    "voiceFixed": 150,
+    "avatarFixed": 350,
+    "baselineConversion": 0.04,
+    "avatarConversion": 0.05,
+    "contributionPerOrder": 40
+  },
+  "budget": {
+    "sessions": 2500,
+    "customerMinutes": 7500,
+    "avatarActiveMinutes": 8750,
+    "voiceCost": 750,
+    "avatarCost": 3137.5,
+    "additionalCost": 2387.5,
+    "additionalContribution": 4000.0000000000005,
+    "netAdditionalContribution": 1612.5000000000005,
+    "breakEvenAbsoluteUplift": 0.00596875,
+    "voicePer10000CustomerMinutes": 1000,
+    "avatarPer10000CustomerMinutes": 4183.333333333333
+  },
+  "sensitivity": [
+    {
+      "extraActiveMinutes": 0.5,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 8750,
+      "voiceCost": 750,
+      "avatarCost": 3137.5,
+      "additionalCost": 2387.5,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 1612.5000000000005,
+      "breakEvenAbsoluteUplift": 0.00596875,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 4183.333333333333
+    },
+    {
+      "extraActiveMinutes": 1,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 10000,
+      "voiceCost": 750,
+      "avatarCost": 3450,
+      "additionalCost": 2700,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 1300.0000000000005,
+      "breakEvenAbsoluteUplift": 0.00675,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 4600
+    },
+    {
+      "extraActiveMinutes": 1.5,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 11250,
+      "voiceCost": 750,
+      "avatarCost": 3762.5,
+      "additionalCost": 3012.5,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 987.5000000000005,
+      "breakEvenAbsoluteUplift": 0.00753125,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 5016.666666666667
+    }
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar",
+    "https://docs.liveavatar.com/docs/faq/credits",
+    "https://docs.tavus.io/sections/conversational-video-interface/conversation/overview"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · RETAIL AVATAR",
+      "headline": "本假设数字人需增加0.5969个百分点转化才回本",
+      "subtitle": "合成回本门槛，不是实测转化改善。",
+      "columns": [
+        {
+          "title": "队列",
+          "lines": [
+            "10,000 assigned visits per arm",
+            "25% engagement assumed",
+            "40 USD contribution/order",
+            "All assigned visitors remain"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"talk_min\": 3,\n  \"extra_active_min\": 0.5,\n  \"video_rate\": 0.25\n}"
+        },
+        {
+          "title": "结果",
+          "lines": [
+            "Extra cost USD 2387.5",
+            "Conversion lift: not measured",
+            "Audio / video latency: null",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 稳定比较人群；费率与转化率均为假设。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SHOWROOM GUIDE",
+      "headline": "7,500交互分钟可对应8,750数字人活跃分钟",
+      "subtitle": "等待与收尾开销必须入账。",
+      "quote": "顾客每次交流三分钟，数字人每会话另活跃半分钟。",
+      "decisions": [
+        {
+          "field": "customer",
+          "answer": "7500 minutes",
+          "evidence": "2,500 × 3 assumed",
+          "action": "Confirm"
+        },
+        {
+          "field": "avatar",
+          "answer": "8750 active minutes",
+          "evidence": "includes 1,250 extra minutes",
+          "action": "Confirm"
+        },
+        {
+          "field": "purchase effect",
+          "answer": "not measured",
+          "evidence": "needs randomized assignment and settled outcomes",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "不要由此抽象费率外推供应商active/standby政策。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "额外视频成本要靠贡献回收，不靠停留时长",
+      "subtitle": "只算预算，未开展零售实验。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "OUTPUT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Voice only",
+          "Cost / cohort",
+          "USD 750",
+          "Baseline"
+        ],
+        [
+          "Voice + avatar",
+          "Cost / cohort",
+          "USD 3137.5",
+          "Candidate"
+        ],
+        [
+          "No conversion lift",
+          "Extra contribution",
+          "USD 0",
+          "Loss ✕"
+        ],
+        [
+          "Assumed 4% → 5%",
+          "Net after extra cost",
+          "USD 1612.50",
+          "Hypothesis only"
+        ]
+      ],
+      "notes": [
+        "✕是刻意构造的不回本场景，不是实测业务失败。",
+        "未启动、失败、放弃的分配访客仍在分母，不只留完成会话。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "业务结果不能由数字人自报",
+      "subtitle": "用获准订单结果与最小化、经同意的关联。",
+      "input": "{\n  \"assigned_visits\": 10000,\n  \"voice_conversion\": 0.04,\n  \"avatar_conversion\": 0.05,\n  \"contribution_per_order\": 40,\n  \"all_values\": \"synthetic\"\n}",
+      "transition": "deterministic incremental economics",
+      "verifier": "extra_cost = avatar_cost - voice_cost\nextra_contribution = visits × absolute_lift × contribution\nbreak_even_lift = extra_cost / (visits × contribution)\ninclude failed/abandoned assignments and returns\n<answer> no measured lift without an experiment",
+      "notes": [
+        "不为归因创建生物特征顾客标识；优先使用明确获准实验ID。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "每会话多活跃一分钟，回本门槛也上升",
+      "subtitle": "会话开销敏感度，不是产品性能测试。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "EXTRA ACTIVE",
+        "EXTRA COST",
+        "REQUIRED LIFT (PP)"
+      ],
+      "rows": [
+        [
+          "Per session",
+          "0.5 min",
+          "USD 2387.50",
+          "0.5969"
+        ],
+        [
+          "Per session",
+          "1 min",
+          "USD 2700.00",
+          "0.6750"
+        ],
+        [
+          "Per session",
+          "1.5 min",
+          "USD 3012.50",
+          "0.7531"
+        ]
+      ],
+      "notes": [
+        "费率、访客量与订单贡献也须独立做敏感度。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "视频就绪与首个可听答复是两种时钟",
+      "subtitle": "未测真实媒体时延或转化效果。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "VIDEO READY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Voice-only guide",
+          "null",
+          "not applicable",
+          "not_measured"
+        ],
+        [
+          "Voice + video avatar",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Photo avatar",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "加载失败及回退纯语音的分配访客仍留在业务对照中。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "数字人可选，商品事实与订单状态不可省",
+      "subtitle": "视觉存在感没有可验证业务假设时，先从纯语音开始。",
+      "good": [
+        "明确视觉收益假设",
+        "同一合格人群",
+        "结算后贡献结果",
+        "可访问的语音/文字回退"
+      ],
+      "bad": [
+        "停留时长等于成交",
+        "只算完成会话",
+        "静音数字人当免费",
+        "人脸识别当实验ID"
+      ],
+      "readiness": "SYNTHETIC DEMO · no live customer or provider calls\nNo measured conversion, voice quality or media performance\nRates are not supplier quotes; full contract costs remain to quote\nCode: avatar-funnel.mjs; tests: avatar-funnel.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "形象/声音权利、AI披露与端点准入分别核验。"
+      ]
+    }
+  ]
+}

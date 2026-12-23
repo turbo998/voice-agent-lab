@@ -1,0 +1,72 @@
+import { writeFile } from "node:fs/promises";
+import { avatarScenario } from "./avatar-funnel.mjs";
+
+const input = { visits: 10000, engagement: 0.25, conversationMinutes: 3, extraActiveMinutes: 0.5,
+  voiceRate: 0.08, avatarRate: 0.25, voiceFixed: 150, avatarFixed: 350,
+  baselineConversion: 0.04, avatarConversion: 0.05, contributionPerOrder: 40 };
+const budget = avatarScenario(input);
+const sensitivity = [0.5, 1, 1.5].map(extraActiveMinutes => ({ extraActiveMinutes,
+  ...avatarScenario({ ...input, extraActiveMinutes }) }));
+for (const locale of ["en", "zh-CN"]) {
+  const zh = locale === "zh-CN", t = (en, cn) => zh ? cn : en;
+  const uplift = (budget.breakEvenAbsoluteUplift * 100).toFixed(4);
+  const r = { topic: "retail-avatar-funnel-economics", title: t("Retail avatar break-even requires incremental contribution", "零售数字人：用增量贡献而非热闹衡量回本"),
+    locale, provenance: "synthetic", independently_reproduced: false,
+    verified_on: "2026-12-24", provider_calls: 0, measured_conversion_lift: null,
+    first_audio_latency_ms: null, input, budget, sensitivity,
+    sources: ["https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar",
+      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar",
+      "https://docs.liveavatar.com/docs/faq/credits",
+      "https://docs.tavus.io/sections/conversational-video-interface/conversation/overview"],
+    cards: [
+      { eyebrow: "HANDS-ON · RETAIL AVATAR", headline: t(`This assumed avatar needs ${uplift} percentage points of lift`, `本假设数字人需增加${uplift}个百分点转化才回本`),
+        subtitle: t("A synthetic break-even threshold, not a measured conversion improvement.", "合成回本门槛，不是实测转化改善。"),
+        columns: [{ title: t("Cohort", "队列"), lines: ["10,000 assigned visits per arm", "25% engagement assumed", "40 USD contribution/order", "All assigned visitors remain"] },
+          { title: t("Input", "输入"), code: JSON.stringify({ talk_min: 3, extra_active_min: 0.5, video_rate: 0.25 }, null, 2) },
+          { title: t("Output", "结果"), lines: [`Extra cost USD ${budget.additionalCost}`, "Conversion lift: not measured", "Audio / video latency: null", "Provider calls: 0"] }],
+        notes: [t("SYNTHETIC DEMO · One stable comparison population; all rates and conversions are assumptions.", "SYNTHETIC DEMO · 稳定比较人群；费率与转化率均为假设。")] },
+      { eyebrow: "SCENARIO: SHOWROOM GUIDE", headline: t("7,500 conversation minutes can create 8,750 active avatar minutes", "7,500交互分钟可对应8,750数字人活跃分钟"),
+        subtitle: t("Waiting/closing overhead belongs in the cost model.", "等待与收尾开销必须入账。"),
+        quote: t("A shopper speaks for three minutes; the avatar also remains active for half a minute per session.", "顾客每次交流三分钟，数字人每会话另活跃半分钟。"),
+        decisions: [{ field: "customer", answer: `${budget.customerMinutes} minutes`, evidence: "2,500 × 3 assumed", action: "Confirm" },
+          { field: "avatar", answer: `${budget.avatarActiveMinutes} active minutes`, evidence: "includes 1,250 extra minutes", action: "Confirm" },
+          { field: "purchase effect", answer: "not measured", evidence: "needs randomized assignment and settled outcomes", action: "Send to a human" }],
+        notes: [t("Do not infer a provider's active/standby policy from this abstract rate.", "不要由此抽象费率外推供应商active/standby政策。")] },
+      { eyebrow: "WHAT I TESTED", headline: t("Extra video cost must be recovered by contribution, not dwell time", "额外视频成本要靠贡献回收，不靠停留时长"),
+        subtitle: t("Budget arithmetic only; no retail experiment was run.", "只算预算，未开展零售实验。"),
+        headers: ["SCENARIO", "QUESTION / TASK", "OUTPUT", "ACTION"],
+        rows: [["Voice only", "Cost / cohort", `USD ${budget.voiceCost}`, "Baseline"],
+          ["Voice + avatar", "Cost / cohort", `USD ${budget.avatarCost}`, "Candidate"],
+          ["No conversion lift", "Extra contribution", "USD 0", "Loss ✕"],
+          ["Assumed 4% → 5%", "Net after extra cost", `USD ${budget.netAdditionalContribution.toFixed(2)}`, "Hypothesis only"]],
+        notes: [t("✕ Is a deliberately unprofitable scenario, not an observed business failure.", "✕是刻意构造的不回本场景，不是实测业务失败。"),
+          t("Include assigned visitors who never start, fail or abandon; do not retain only completed sessions.", "未启动、失败、放弃的分配访客仍在分母，不只留完成会话。")] },
+      { eyebrow: "UNDER THE HOOD", headline: t("Measure business outcomes outside the avatar's self-report", "业务结果不能由数字人自报"),
+        subtitle: t("Use authorized order outcomes and minimal, consented linkage.", "用获准订单结果与最小化、经同意的关联。"),
+        input: JSON.stringify({ assigned_visits: 10000, voice_conversion: 0.04,
+          avatar_conversion: 0.05, contribution_per_order: 40, all_values: "synthetic" }, null, 2),
+        transition: "deterministic incremental economics",
+        verifier: "extra_cost = avatar_cost - voice_cost\nextra_contribution = visits × absolute_lift × contribution\nbreak_even_lift = extra_cost / (visits × contribution)\ninclude failed/abandoned assignments and returns\n<answer> no measured lift without an experiment",
+        notes: [t("Do not create biometric customer identifiers for attribution. Prefer explicit authorized experiment IDs.", "不为归因创建生物特征顾客标识；优先使用明确获准实验ID。")] },
+      { eyebrow: "ROBUSTNESS CHECK", headline: t("One extra active minute raises the required lift", "每会话多活跃一分钟，回本门槛也上升"),
+        subtitle: t("Sensitivity of session overhead, not a product-performance test.", "会话开销敏感度，不是产品性能测试。"),
+        headers: ["QUESTION / ANSWER", "EXTRA ACTIVE", "EXTRA COST", "REQUIRED LIFT (PP)"],
+        rows: sensitivity.map(s => ["Per session", `${s.extraActiveMinutes} min`, `USD ${s.additionalCost.toFixed(2)}`,
+          (s.breakEvenAbsoluteUplift * 100).toFixed(4)]),
+        notes: [t("Rates and visitor/order contribution should receive independent sensitivity analysis too.", "费率、访客量与订单贡献也须独立做敏感度。")] },
+      { eyebrow: "LATENCY", headline: t("Video readiness and first audible answer are different clocks", "视频就绪与首个可听答复是两种时钟"),
+        subtitle: t("No real media latency or conversion effect has been measured.", "未测真实媒体时延或转化效果。"),
+        unmeasured: true, headers: ["PATH", "FIRST AUDIO", "VIDEO READY", "STATUS"],
+        rows: [["Voice-only guide", "null", "not applicable", "not_measured"],
+          ["Voice + video avatar", "null", "null", "not_measured"],
+          ["Photo avatar", "null", "null", "not_measured"]],
+        notes: [t("Keep loading failures and voice-only fallback assignments in the business comparison.", "加载失败及回退纯语音的分配访客仍留在业务对照中。")] },
+      { eyebrow: "MY TAKE", headline: t("A digital person is optional; truthful product and order state are not", "数字人可选，商品事实与订单状态不可省"),
+        subtitle: t("Start with voice-only unless visual presence has a testable business hypothesis.", "视觉存在感没有可验证业务假设时，先从纯语音开始。"),
+        good: [t("Explicit visual-benefit hypothesis", "明确视觉收益假设"), t("Same eligible cohort", "同一合格人群"), t("Settled contribution outcomes", "结算后贡献结果"), t("Accessible voice/text fallback", "可访问的语音/文字回退")],
+        bad: [t("Dwell time equals sales", "停留时长等于成交"), t("Only completed-session denominator", "只算完成会话"), t("Silent avatar assumed free", "静音数字人当免费"), t("Face recognition as experiment ID", "人脸识别当实验ID")],
+        readiness: "SYNTHETIC DEMO · no live customer or provider calls\nNo measured conversion, voice quality or media performance\nRates are not supplier quotes; full contract costs remain to quote\nCode: avatar-funnel.mjs; tests: avatar-funnel.test.mjs\nLicense: repository LICENSE",
+        notes: [t("Verify image/voice rights, AI disclosure and exact endpoint eligibility independently.", "形象/声音权利、AI披露与端点准入分别核验。")] },
+    ] };
+  await writeFile(new URL(`./avatar-funnel${zh ? "" : ".en"}.report.json`, import.meta.url), JSON.stringify(r, null, 2) + "\n");
+}

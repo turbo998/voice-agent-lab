@@ -1,0 +1,76 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>零售数字人：用增量贡献而非热闹衡量回本</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · RETAIL AVATAR</small><h1>本假设数字人需增加0.5969个百分点转化才回本</h1><p>合成回本门槛，不是实测转化改善。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>队列</h3>
+<p>10,000 assigned visits per arm</p><p>25% engagement assumed</p><p>40 USD contribution/order</p><p>All assigned visitors remain</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;talk_min&quot;: 3,
+  &quot;extra_active_min&quot;: 0.5,
+  &quot;video_rate&quot;: 0.25
+}</pre></section><section><h3>结果</h3>
+<p>Extra cost USD 2387.5</p><p>Conversion lift: not measured</p><p>Audio / video latency: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 稳定比较人群；费率与转化率均为假设。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SHOWROOM GUIDE</small><h1>7,500交互分钟可对应8,750数字人活跃分钟</h1><p>等待与收尾开销必须入账。</p></header>
+<div class="evidence"><blockquote>顾客每次交流三分钟，数字人每会话另活跃半分钟。</blockquote><section class="decision">
+<b>customer</b> <span class="pill">choice</span><p>7500 minutes</p>
+<small>2,500 × 3 assumed · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>avatar</b> <span class="pill">choice</span><p>8750 active minutes</p>
+<small>includes 1,250 extra minutes · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>purchase effect</b> <span class="pill">choice</span><p>not measured</p>
+<small>needs randomized assignment and settled outcomes · Confidence: not measured · Send to a human</small></section><aside>不要由此抽象费率外推供应商active/standby政策。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>额外视频成本要靠贡献回收，不靠停留时长</h1><p>只算预算，未开展零售实验。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>OUTPUT</th><th>ACTION</th></tr></thead><tbody><tr><td>Voice only</td><td>Cost / cohort</td><td>USD 750</td><td>Baseline</td></tr><tr><td>Voice + avatar</td><td>Cost / cohort</td><td>USD 3137.5</td><td>Candidate</td></tr><tr><td>No conversion lift</td><td>Extra contribution</td><td>USD 0</td><td>Loss ✕</td></tr><tr><td>Assumed 4% → 5%</td><td>Net after extra cost</td><td>USD 1612.50</td><td>Hypothesis only</td></tr></tbody></table><aside>✕是刻意构造的不回本场景，不是实测业务失败。</aside><aside>未启动、失败、放弃的分配访客仍在分母，不只留完成会话。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>业务结果不能由数字人自报</h1><p>用获准订单结果与最小化、经同意的关联。</p></header>
+<div class="evidence"><pre>{
+  &quot;assigned_visits&quot;: 10000,
+  &quot;voice_conversion&quot;: 0.04,
+  &quot;avatar_conversion&quot;: 0.05,
+  &quot;contribution_per_order&quot;: 40,
+  &quot;all_values&quot;: &quot;synthetic&quot;
+}</pre><p class="arrow">↓ deterministic incremental economics</p><pre>extra_cost = avatar_cost - voice_cost
+extra_contribution = visits × absolute_lift × contribution
+break_even_lift = extra_cost / (visits × contribution)
+include failed/abandoned assignments and returns
+&lt;answer&gt; no measured lift without an experiment</pre><aside>不为归因创建生物特征顾客标识；优先使用明确获准实验ID。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>每会话多活跃一分钟，回本门槛也上升</h1><p>会话开销敏感度，不是产品性能测试。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>EXTRA ACTIVE</th><th>EXTRA COST</th><th>REQUIRED LIFT (PP)</th></tr></thead><tbody><tr><td>Per session</td><td>0.5 min</td><td>USD 2387.50</td><td>0.5969</td></tr><tr><td>Per session</td><td>1 min</td><td>USD 2700.00</td><td>0.6750</td></tr><tr><td>Per session</td><td>1.5 min</td><td>USD 3012.50</td><td>0.7531</td></tr></tbody></table><aside>费率、访客量与订单贡献也须独立做敏感度。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>视频就绪与首个可听答复是两种时钟</h1><p>未测真实媒体时延或转化效果。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>VIDEO READY</th><th>STATUS</th></tr></thead><tbody><tr><td>Voice-only guide</td><td>null</td><td>not applicable</td><td>not_measured</td></tr><tr><td>Voice + video avatar</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Photo avatar</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>加载失败及回退纯语音的分配访客仍留在业务对照中。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>数字人可选，商品事实与订单状态不可省</h1><p>视觉存在感没有可验证业务假设时，先从纯语音开始。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确视觉收益假设</p><p>同一合格人群</p><p>结算后贡献结果</p><p>可访问的语音/文字回退</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>停留时长等于成交</p><p>只算完成会话</p><p>静音数字人当免费</p><p>人脸识别当实验ID</p></section></div><pre>SYNTHETIC DEMO · no live customer or provider calls
+No measured conversion, voice quality or media performance
+Rates are not supplier quotes; full contract costs remain to quote
+Code: avatar-funnel.mjs; tests: avatar-funnel.test.mjs
+License: repository LICENSE
+Report SHA256: 19cbe4ec34ac96adba55c40ec2a9ae60a04bdb5b2363676e2843b371d1eece38</pre><aside>形象/声音权利、AI披露与端点准入分别核验。</aside></div>
+<footer><span>SYNTHETIC DEMO · retail-avatar-funnel-economics</span><span>7 / 7</span></footer></article></main></body></html>

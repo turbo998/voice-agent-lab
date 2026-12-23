@@ -1,0 +1,292 @@
+{
+  "topic": "retail-avatar-funnel-economics",
+  "title": "Retail avatar break-even requires incremental contribution",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "measured_conversion_lift": null,
+  "first_audio_latency_ms": null,
+  "input": {
+    "visits": 10000,
+    "engagement": 0.25,
+    "conversationMinutes": 3,
+    "extraActiveMinutes": 0.5,
+    "voiceRate": 0.08,
+    "avatarRate": 0.25,
+    "voiceFixed": 150,
+    "avatarFixed": 350,
+    "baselineConversion": 0.04,
+    "avatarConversion": 0.05,
+    "contributionPerOrder": 40
+  },
+  "budget": {
+    "sessions": 2500,
+    "customerMinutes": 7500,
+    "avatarActiveMinutes": 8750,
+    "voiceCost": 750,
+    "avatarCost": 3137.5,
+    "additionalCost": 2387.5,
+    "additionalContribution": 4000.0000000000005,
+    "netAdditionalContribution": 1612.5000000000005,
+    "breakEvenAbsoluteUplift": 0.00596875,
+    "voicePer10000CustomerMinutes": 1000,
+    "avatarPer10000CustomerMinutes": 4183.333333333333
+  },
+  "sensitivity": [
+    {
+      "extraActiveMinutes": 0.5,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 8750,
+      "voiceCost": 750,
+      "avatarCost": 3137.5,
+      "additionalCost": 2387.5,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 1612.5000000000005,
+      "breakEvenAbsoluteUplift": 0.00596875,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 4183.333333333333
+    },
+    {
+      "extraActiveMinutes": 1,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 10000,
+      "voiceCost": 750,
+      "avatarCost": 3450,
+      "additionalCost": 2700,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 1300.0000000000005,
+      "breakEvenAbsoluteUplift": 0.00675,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 4600
+    },
+    {
+      "extraActiveMinutes": 1.5,
+      "sessions": 2500,
+      "customerMinutes": 7500,
+      "avatarActiveMinutes": 11250,
+      "voiceCost": 750,
+      "avatarCost": 3762.5,
+      "additionalCost": 3012.5,
+      "additionalContribution": 4000.0000000000005,
+      "netAdditionalContribution": 987.5000000000005,
+      "breakEvenAbsoluteUplift": 0.00753125,
+      "voicePer10000CustomerMinutes": 1000,
+      "avatarPer10000CustomerMinutes": 5016.666666666667
+    }
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/what-is-text-to-speech-avatar",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/text-to-speech-avatar/real-time-synthesis-avatar",
+    "https://docs.liveavatar.com/docs/faq/credits",
+    "https://docs.tavus.io/sections/conversational-video-interface/conversation/overview"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · RETAIL AVATAR",
+      "headline": "This assumed avatar needs 0.5969 percentage points of lift",
+      "subtitle": "A synthetic break-even threshold, not a measured conversion improvement.",
+      "columns": [
+        {
+          "title": "Cohort",
+          "lines": [
+            "10,000 assigned visits per arm",
+            "25% engagement assumed",
+            "40 USD contribution/order",
+            "All assigned visitors remain"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"talk_min\": 3,\n  \"extra_active_min\": 0.5,\n  \"video_rate\": 0.25\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "Extra cost USD 2387.5",
+            "Conversion lift: not measured",
+            "Audio / video latency: null",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · One stable comparison population; all rates and conversions are assumptions."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SHOWROOM GUIDE",
+      "headline": "7,500 conversation minutes can create 8,750 active avatar minutes",
+      "subtitle": "Waiting/closing overhead belongs in the cost model.",
+      "quote": "A shopper speaks for three minutes; the avatar also remains active for half a minute per session.",
+      "decisions": [
+        {
+          "field": "customer",
+          "answer": "7500 minutes",
+          "evidence": "2,500 × 3 assumed",
+          "action": "Confirm"
+        },
+        {
+          "field": "avatar",
+          "answer": "8750 active minutes",
+          "evidence": "includes 1,250 extra minutes",
+          "action": "Confirm"
+        },
+        {
+          "field": "purchase effect",
+          "answer": "not measured",
+          "evidence": "needs randomized assignment and settled outcomes",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Do not infer a provider's active/standby policy from this abstract rate."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Extra video cost must be recovered by contribution, not dwell time",
+      "subtitle": "Budget arithmetic only; no retail experiment was run.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "OUTPUT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "Voice only",
+          "Cost / cohort",
+          "USD 750",
+          "Baseline"
+        ],
+        [
+          "Voice + avatar",
+          "Cost / cohort",
+          "USD 3137.5",
+          "Candidate"
+        ],
+        [
+          "No conversion lift",
+          "Extra contribution",
+          "USD 0",
+          "Loss ✕"
+        ],
+        [
+          "Assumed 4% → 5%",
+          "Net after extra cost",
+          "USD 1612.50",
+          "Hypothesis only"
+        ]
+      ],
+      "notes": [
+        "✕ Is a deliberately unprofitable scenario, not an observed business failure.",
+        "Include assigned visitors who never start, fail or abandon; do not retain only completed sessions."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Measure business outcomes outside the avatar's self-report",
+      "subtitle": "Use authorized order outcomes and minimal, consented linkage.",
+      "input": "{\n  \"assigned_visits\": 10000,\n  \"voice_conversion\": 0.04,\n  \"avatar_conversion\": 0.05,\n  \"contribution_per_order\": 40,\n  \"all_values\": \"synthetic\"\n}",
+      "transition": "deterministic incremental economics",
+      "verifier": "extra_cost = avatar_cost - voice_cost\nextra_contribution = visits × absolute_lift × contribution\nbreak_even_lift = extra_cost / (visits × contribution)\ninclude failed/abandoned assignments and returns\n<answer> no measured lift without an experiment",
+      "notes": [
+        "Do not create biometric customer identifiers for attribution. Prefer explicit authorized experiment IDs."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "One extra active minute raises the required lift",
+      "subtitle": "Sensitivity of session overhead, not a product-performance test.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "EXTRA ACTIVE",
+        "EXTRA COST",
+        "REQUIRED LIFT (PP)"
+      ],
+      "rows": [
+        [
+          "Per session",
+          "0.5 min",
+          "USD 2387.50",
+          "0.5969"
+        ],
+        [
+          "Per session",
+          "1 min",
+          "USD 2700.00",
+          "0.6750"
+        ],
+        [
+          "Per session",
+          "1.5 min",
+          "USD 3012.50",
+          "0.7531"
+        ]
+      ],
+      "notes": [
+        "Rates and visitor/order contribution should receive independent sensitivity analysis too."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Video readiness and first audible answer are different clocks",
+      "subtitle": "No real media latency or conversion effect has been measured.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "VIDEO READY",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Voice-only guide",
+          "null",
+          "not applicable",
+          "not_measured"
+        ],
+        [
+          "Voice + video avatar",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Photo avatar",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Keep loading failures and voice-only fallback assignments in the business comparison."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "A digital person is optional; truthful product and order state are not",
+      "subtitle": "Start with voice-only unless visual presence has a testable business hypothesis.",
+      "good": [
+        "Explicit visual-benefit hypothesis",
+        "Same eligible cohort",
+        "Settled contribution outcomes",
+        "Accessible voice/text fallback"
+      ],
+      "bad": [
+        "Dwell time equals sales",
+        "Only completed-session denominator",
+        "Silent avatar assumed free",
+        "Face recognition as experiment ID"
+      ],
+      "readiness": "SYNTHETIC DEMO · no live customer or provider calls\nNo measured conversion, voice quality or media performance\nRates are not supplier quotes; full contract costs remain to quote\nCode: avatar-funnel.mjs; tests: avatar-funnel.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "Verify image/voice rights, AI disclosure and exact endpoint eligibility independently."
+      ]
+    }
+  ]
+}

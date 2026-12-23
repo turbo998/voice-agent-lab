@@ -6,6 +6,8 @@
 
 [Meeting terminology release acceptance](./docs/meeting-terminology-release-acceptance-selection-faq.en.md) · [中文](./docs/meeting-terminology-release-acceptance-selection-faq.md) · [English seven cards](./site/economics/terminology-cards.html): verify recognition, translation and spoken pronunciation separately; old language/path evidence does not inherit approval.
 
+[Retail avatar funnel and unit economics](./docs/retail-avatar-funnel-unit-economics-selection-faq.en.md) · [中文](./docs/retail-avatar-funnel-unit-economics-selection-faq.md) · [English seven cards](./site/economics/avatar-funnel-cards.html): use all assigned visitors and settled incremental contribution, not dwell time, to evaluate payback.
+
 ## Evidence-first enterprise voice topics
 
 [Mobile voice lifecycle workbench](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md): separate visibility, permissions, media, cloud sessions and business outcomes; device/resume performance is unmeasured and all budgets hypothetical.
