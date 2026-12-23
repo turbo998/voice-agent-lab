@@ -15,6 +15,8 @@
 
 [企业语音应用选型工作台：5题导读、预算计算与数字人降级](./site/enterprise-voice-decision-hub.zh-CN.html) · [English](./site/enterprise-voice-decision-hub.html)。金额为合成预算，非供应商报价；模型质量与真实语音时延未测。
 
+[整通电话成本与转接重叠计量](./docs/contact-center-queue-full-call-economics-selection-faq.md) · [English](./docs/contact-center-queue-full-call-economics-selection-faq.en.md) · [中文7-Card](./site/economics/capacity-cards.zh-CN.html)：客户分钟、Agent分钟与人工费用分开；队列与TCO均为明确假设，不是供应商实测。
+
 [企业工作流实验室 / 新专题索引](./site/workflows/index.html)：双语FAQ、官方图标架构和离线可交互状态模型。
 
 [预约Agent抢位、占位与确认工作台](./site/workflows/appointment.html) · [中文设计FAQ](./docs/voice-appointment-slot-lease-selection-faq.md) · [English](./docs/voice-appointment-slot-lease-selection-faq.en.md)：新增企业工作流设计，不计作模型benchmark。

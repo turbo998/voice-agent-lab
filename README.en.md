@@ -1,5 +1,7 @@
 # 🎙️ Enterprise Voice & Multimodal AI Lab (`voice-agent-lab`)
 
+[Full-call economics and overlapping handoff meters](./docs/contact-center-queue-full-call-economics-selection-faq.en.md) · [中文](./docs/contact-center-queue-full-call-economics-selection-faq.md) · [English seven cards](./site/economics/capacity-cards.html): caller time, agent time and human costs use separate meters. Queue and TCO outputs are explicitly synthetic, not provider measurements.
+
 ## Evidence-first enterprise voice topics
 
 [Enterprise voice decision workbench: five guides, budgeting and avatar fallback](./site/enterprise-voice-decision-hub.html) · [中文](./site/enterprise-voice-decision-hub.zh-CN.html). Prices are synthetic budgets, not quotes; model quality and actual speech latency are unmeasured.

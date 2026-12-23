@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Contact-center capacity and full-call economics</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · CONTACT CENTER</small><h1>10,000 caller minutes cost USD 2,176 in this scenario</h1><p>Queue sizing and complete costs, not a provider benchmark.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Scenario</h3>
+<p>2,000 contacts</p><p>20% human handoff</p><p>80% answered in 20s target</p><p>M/M/c, no abandonment</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;ai_min&quot;: 4,
+  &quot;human_min&quot;: 5,
+  &quot;overlap_min&quot;: 0.5,
+  &quot;arrivals_h&quot;: 180
+}</pre></section><section><h3>Output</h3>
+<p>USD 2176</p><p>6 human agents</p><p>Audio latency: null</p><p>API calls / tokens: 0 / 0</p></section></div><aside>SYNTHETIC DEMO · Local Node.js arithmetic. All rates and traffic are assumptions; no customer or cloud calls.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: PEAK HOUR</small><h1>12 mean AI sessions do not replace six staffed human seats</h1><p>Six is an Erlang-C planning output, not a production guarantee.</p></header>
+<div class="evidence"><blockquote>180 calls/h; AI 4 min; 20% handoff; human 5 min; target 80% in 20s.</blockquote><section class="decision">
+<b>AI occupancy</b> <span class="pill">choice</span><p>180 × 4 / 60 = 12 mean sessions</p>
+<small>Little's law; stationary input · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Human pool</b> <span class="pill">choice</span><p>6 agents; 91.88% modeled service level</p>
+<small>M/M/c; homogeneous agents; no abandonment · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>SLA approval</b> <span class="pill">choice</span><p>Replay burst and language-specific traffic first</p>
+<small>production result not measured · Confidence: not measured · Send to a human</small></section><aside>Confidence is not measured. Staffing excludes breaks/shrinkage and multi-skill fragmentation.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Three load tiers expose separate AI and human budgets</h1><p>Deterministic model outputs, no actual load generation.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>MODEL OUTPUT</th><th>ACTION</th></tr></thead><tbody><tr><td>1x</td><td>180 calls/h</td><td>12 mean AI; 6 human</td><td>Plan + replay</td></tr><tr><td>2x</td><td>360 calls/h</td><td>24 mean AI; 9 human</td><td>Plan + replay</td></tr><tr><td>3x</td><td>540 calls/h</td><td>36 mean AI; 13 human</td><td>Plan + replay</td></tr></tbody></table><aside>✕ A forbidden inference is 'average concurrency guarantees P95 or queue SLA'. It was not an observed model error.</aside><aside>The 80%/20s target is a scenario assumption, not a provider SLA.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Overlap adds agent time, not another caller minute</h1><p>Each meter keeps its own denominator.</p></header>
+<div class="evidence"><pre>{
+  &quot;contacts&quot;: 2000,
+  &quot;aiMinutesPerContact&quot;: 4,
+  &quot;transferFraction&quot;: 0.2,
+  &quot;humanMinutesPerTransfer&quot;: 5,
+  &quot;overlapMinutesPerTransfer&quot;: 0.5,
+  &quot;aiRate&quot;: 0.08,
+  &quot;mediaRate&quot;: 0.01,
+  &quot;humanRate&quot;: 0.5,
+  &quot;fixedCost&quot;: 300,
+  &quot;warmReserveCost&quot;: 120
+}</pre><p class="arrow">↓ deterministic capacity + budget verifier</p><pre>caller = initial_AI + human_interval
+AI_session = initial_AI + overlap
+cost = AI + media + human + fixed + warm
+Erlang_C requires offered_load &lt; agents
+&lt;answer&gt; null real audio latency; synthetic budget only</pre><aside>A caller waiting for a human may consume more media/AI time; that extra queue duration is excluded here and must be added from real data.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>A 3x arrival burst requires more than the baseline human pool</h1><p>Sensitivity of the declared queue assumptions, not model robustness.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>ORIGINAL</th><th>PERTURBED</th><th>CHANGE</th></tr></thead><tbody><tr><td>2x arrivals / human seats</td><td>6</td><td>9</td><td>+3 seats</td></tr><tr><td>3x arrivals / human seats</td><td>6</td><td>13</td><td>+7 seats</td></tr></tbody></table><aside>Revisit abandonment, skill groups, redials and correlated bursts before production.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>No real speech latency is measured in this capacity study</h1><p>Do not turn predicted wait time into first-audio evidence.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>P95</th><th>STATUS</th></tr></thead><tbody><tr><td>Native speech</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>STT + LLM + TTS</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed agent</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Load-test accepted/failed/abandoned calls and meaningful client playback with the same clock.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 640 of initial AI is only part of USD 2,176 total</h1><p>Complete customer-minute economics change procurement decisions.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Bounded AI reception</p><p>Human-ready overflow</p><p>Explicit overlap meters</p><p>Scenario capacity review</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Average concurrency as SLA</p><p>Model price as whole-call cost</p><p>Unlimited human fallback</p><p>Synthetic results as provider rank</p></section></div><pre>SYNTHETIC DEMO · provider_calls=0
+No production SLA, pricing quote or staffing guarantee
+Input + output: experiments/voice-economics/capacity*.json
+Code: capacity.mjs; tests: capacity.test.mjs
+License: repository LICENSE
+Report SHA256: 3f21b685b349d31248fec310d6c97d0278c63219f4243943084325f2d754a8e2</pre><aside>Official documentation supports meter/capacity definitions, not these assumed rates or measured outcomes.</aside></div>
+<footer><span>SYNTHETIC DEMO · contact-center-capacity-economics</span><span>7 / 7</span></footer></article></main></body></html>

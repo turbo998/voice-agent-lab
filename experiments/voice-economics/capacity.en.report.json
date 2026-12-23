@@ -1,0 +1,306 @@
+{
+  "topic": "contact-center-capacity-economics",
+  "title": "Contact-center capacity and full-call economics",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-23",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_queue_service_level": null,
+  "budgetInput": {
+    "contacts": 2000,
+    "aiMinutesPerContact": 4,
+    "transferFraction": 0.2,
+    "humanMinutesPerTransfer": 5,
+    "overlapMinutesPerTransfer": 0.5,
+    "aiRate": 0.08,
+    "mediaRate": 0.01,
+    "humanRate": 0.5,
+    "fixedCost": 300,
+    "warmReserveCost": 120
+  },
+  "budget": {
+    "contacts": 2000,
+    "transfers": 400,
+    "initialAiMinutes": 8000,
+    "humanMinutes": 2000,
+    "overlapMinutes": 200,
+    "customerMinutes": 10000,
+    "aiSessionMinutes": 8200,
+    "items": {
+      "ai": 656,
+      "media": 100,
+      "human": 1000,
+      "fixed": 300,
+      "warmReserve": 120
+    },
+    "total": 2176,
+    "perCustomerMinute": 0.2176,
+    "per10000CustomerMinutes": 2176
+  },
+  "staffingInput": {
+    "arrivalsPerHour": 180,
+    "aiMinutes": 4,
+    "transferFraction": 0.2,
+    "handlingMinutes": 5,
+    "targetSeconds": 20,
+    "targetServiceLevel": 0.8,
+    "maxOccupancy": 0.85
+  },
+  "tiers": [
+    {
+      "multiplier": 1,
+      "callsPerHour": 180,
+      "meanAiSessions": 12,
+      "human": {
+        "agents": 6,
+        "stable": true,
+        "offeredLoad": 3,
+        "occupancy": 0.5,
+        "probabilityWait": 0.09914320685434516,
+        "serviceLevel": 0.9188284075895758,
+        "meanWaitSeconds": 9.914320685434516
+      }
+    },
+    {
+      "multiplier": 2,
+      "callsPerHour": 360,
+      "meanAiSessions": 24,
+      "human": {
+        "agents": 9,
+        "stable": true,
+        "offeredLoad": 6,
+        "occupancy": 0.6666666666666666,
+        "probabilityWait": 0.19598091269574566,
+        "serviceLevel": 0.839544399759702,
+        "meanWaitSeconds": 19.598091269574567
+      }
+    },
+    {
+      "multiplier": 3,
+      "callsPerHour": 540,
+      "meanAiSessions": 36,
+      "human": {
+        "agents": 13,
+        "stable": true,
+        "offeredLoad": 9,
+        "occupancy": 0.6923076923076923,
+        "probabilityWait": 0.1575008912460296,
+        "serviceLevel": 0.8793656040769773,
+        "meanWaitSeconds": 11.81256684345222
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits",
+      "claim": "Voice Live connection rate is not a standalone concurrency cap; underlying model quotas still apply."
+    },
+    {
+      "url": "https://docs.livekit.io/deploy/admin/billing/",
+      "claim": "Agent, media, model, and observability metering are separate resources."
+    },
+    {
+      "url": "https://docs.livekit.io/deploy/admin/quotas-and-limits/",
+      "claim": "Session concurrency, per-model limits and cold starts require separate checks."
+    },
+    {
+      "url": "https://docs.pipecat.ai/pipecat-cloud/fundamentals/scaling",
+      "claim": "One active session per Cloud instance; pool cap and warm instances are explicit."
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · CONTACT CENTER",
+      "headline": "10,000 caller minutes cost USD 2,176 in this scenario",
+      "subtitle": "Queue sizing and complete costs, not a provider benchmark.",
+      "columns": [
+        {
+          "title": "Scenario",
+          "lines": [
+            "2,000 contacts",
+            "20% human handoff",
+            "80% answered in 20s target",
+            "M/M/c, no abandonment"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"ai_min\": 4,\n  \"human_min\": 5,\n  \"overlap_min\": 0.5,\n  \"arrivals_h\": 180\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "USD 2176",
+            "6 human agents",
+            "Audio latency: null",
+            "API calls / tokens: 0 / 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · Local Node.js arithmetic. All rates and traffic are assumptions; no customer or cloud calls."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: PEAK HOUR",
+      "headline": "12 mean AI sessions do not replace six staffed human seats",
+      "subtitle": "Six is an Erlang-C planning output, not a production guarantee.",
+      "quote": "180 calls/h; AI 4 min; 20% handoff; human 5 min; target 80% in 20s.",
+      "decisions": [
+        {
+          "field": "AI occupancy",
+          "answer": "180 × 4 / 60 = 12 mean sessions",
+          "evidence": "Little's law; stationary input",
+          "action": "Confirm"
+        },
+        {
+          "field": "Human pool",
+          "answer": "6 agents; 91.88% modeled service level",
+          "evidence": "M/M/c; homogeneous agents; no abandonment",
+          "action": "Confirm"
+        },
+        {
+          "field": "SLA approval",
+          "answer": "Replay burst and language-specific traffic first",
+          "evidence": "production result not measured",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured. Staffing excludes breaks/shrinkage and multi-skill fragmentation."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Three load tiers expose separate AI and human budgets",
+      "subtitle": "Deterministic model outputs, no actual load generation.",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "MODEL OUTPUT",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "1x",
+          "180 calls/h",
+          "12 mean AI; 6 human",
+          "Plan + replay"
+        ],
+        [
+          "2x",
+          "360 calls/h",
+          "24 mean AI; 9 human",
+          "Plan + replay"
+        ],
+        [
+          "3x",
+          "540 calls/h",
+          "36 mean AI; 13 human",
+          "Plan + replay"
+        ]
+      ],
+      "notes": [
+        "✕ A forbidden inference is 'average concurrency guarantees P95 or queue SLA'. It was not an observed model error.",
+        "The 80%/20s target is a scenario assumption, not a provider SLA."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Overlap adds agent time, not another caller minute",
+      "subtitle": "Each meter keeps its own denominator.",
+      "input": "{\n  \"contacts\": 2000,\n  \"aiMinutesPerContact\": 4,\n  \"transferFraction\": 0.2,\n  \"humanMinutesPerTransfer\": 5,\n  \"overlapMinutesPerTransfer\": 0.5,\n  \"aiRate\": 0.08,\n  \"mediaRate\": 0.01,\n  \"humanRate\": 0.5,\n  \"fixedCost\": 300,\n  \"warmReserveCost\": 120\n}",
+      "transition": "deterministic capacity + budget verifier",
+      "verifier": "caller = initial_AI + human_interval\nAI_session = initial_AI + overlap\ncost = AI + media + human + fixed + warm\nErlang_C requires offered_load < agents\n<answer> null real audio latency; synthetic budget only",
+      "notes": [
+        "A caller waiting for a human may consume more media/AI time; that extra queue duration is excluded here and must be added from real data."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "A 3x arrival burst requires more than the baseline human pool",
+      "subtitle": "Sensitivity of the declared queue assumptions, not model robustness.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "ORIGINAL",
+        "PERTURBED",
+        "CHANGE"
+      ],
+      "rows": [
+        [
+          "2x arrivals / human seats",
+          "6",
+          "9",
+          "+3 seats"
+        ],
+        [
+          "3x arrivals / human seats",
+          "6",
+          "13",
+          "+7 seats"
+        ]
+      ],
+      "notes": [
+        "Revisit abandonment, skill groups, redials and correlated bursts before production."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "No real speech latency is measured in this capacity study",
+      "subtitle": "Do not turn predicted wait time into first-audio evidence.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "P95",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native speech",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "STT + LLM + TTS",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed agent",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Load-test accepted/failed/abandoned calls and meaningful client playback with the same clock."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 640 of initial AI is only part of USD 2,176 total",
+      "subtitle": "Complete customer-minute economics change procurement decisions.",
+      "good": [
+        "Bounded AI reception",
+        "Human-ready overflow",
+        "Explicit overlap meters",
+        "Scenario capacity review"
+      ],
+      "bad": [
+        "Average concurrency as SLA",
+        "Model price as whole-call cost",
+        "Unlimited human fallback",
+        "Synthetic results as provider rank"
+      ],
+      "readiness": "SYNTHETIC DEMO · provider_calls=0\nNo production SLA, pricing quote or staffing guarantee\nInput + output: experiments/voice-economics/capacity*.json\nCode: capacity.mjs; tests: capacity.test.mjs\nLicense: repository LICENSE",
+      "notes": [
+        "Official documentation supports meter/capacity definitions, not these assumed rates or measured outcomes."
+      ]
+    }
+  ]
+}
