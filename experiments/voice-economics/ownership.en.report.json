@@ -1,0 +1,407 @@
+{
+  "topic": "voice-orchestration-ownership",
+  "title": "Build versus buy depends on retained engineering work",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_operations_hours": null,
+  "input": {
+    "minutesPerMonth": 10000,
+    "months": 12,
+    "hourlyRate": 80,
+    "commonRate": 0.06,
+    "build": {
+      "setupHours": 200,
+      "operationsHoursPerMonth": 40,
+      "fixedPerMonth": 500,
+      "platformRate": 0.02
+    },
+    "managed": {
+      "setupHours": 40,
+      "operationsHoursPerMonth": 8,
+      "fixedPerMonth": 200,
+      "platformRate": 0.05
+    }
+  },
+  "budget": {
+    "build": {
+      "setup": 16000,
+      "fixedPerMonth": 3700,
+      "variablePerMonth": 800,
+      "horizonTotal": 70000,
+      "averagePerMonth": 5833.333333333333,
+      "per10000Minutes": 5833.333333333333
+    },
+    "managed": {
+      "setup": 3200,
+      "fixedPerMonth": 840,
+      "variablePerMonth": 1100,
+      "horizonTotal": 26480,
+      "averagePerMonth": 2206.6666666666665,
+      "per10000Minutes": 2206.6666666666665
+    },
+    "fixedPremiumPerMonth": 3926.666666666667,
+    "buildVariableAdvantage": 0.030000000000000002,
+    "buildMinusManaged": 43520,
+    "higherFixedLowerVariableCrossover": 130888.88888888889,
+    "crossoverStatus": "modeled_threshold_not_vendor_fact"
+  },
+  "volumeTiers": [
+    {
+      "minutesPerMonth": 10000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 800,
+        "horizonTotal": 70000,
+        "averagePerMonth": 5833.333333333333,
+        "per10000Minutes": 5833.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 43520,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "minutesPerMonth": 100000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 8000,
+        "horizonTotal": 156400,
+        "averagePerMonth": 13033.333333333334,
+        "per10000Minutes": 1303.3333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 11000,
+        "horizonTotal": 145280,
+        "averagePerMonth": 12106.666666666666,
+        "per10000Minutes": 1210.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 11120,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "minutesPerMonth": 250000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 20000,
+        "horizonTotal": 300400,
+        "averagePerMonth": 25033.333333333332,
+        "per10000Minutes": 1001.3333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 27500,
+        "horizonTotal": 343280,
+        "averagePerMonth": 28606.666666666668,
+        "per10000Minutes": 1144.2666666666669
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": -42880,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    }
+  ],
+  "operationsTiers": [
+    {
+      "operationsHoursPerMonth": 20,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 2100,
+        "variablePerMonth": 800,
+        "horizonTotal": 50800,
+        "averagePerMonth": 4233.333333333333,
+        "per10000Minutes": 4233.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 2326.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 24320,
+      "higherFixedLowerVariableCrossover": 77555.55555555556,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "operationsHoursPerMonth": 40,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 800,
+        "horizonTotal": 70000,
+        "averagePerMonth": 5833.333333333333,
+        "per10000Minutes": 5833.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 43520,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "operationsHoursPerMonth": 60,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 5300,
+        "variablePerMonth": 800,
+        "horizonTotal": 89200,
+        "averagePerMonth": 7433.333333333333,
+        "per10000Minutes": 7433.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 5526.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 62720,
+      "higherFixedLowerVariableCrossover": 184222.22222222222,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    }
+  ],
+  "sources": [
+    "https://docs.livekit.io/deploy/admin/billing/",
+    "https://docs.pipecat.ai/pipecat-cloud/fundamentals/scaling",
+    "https://docs.vapi.ai/billing/pricing-and-success-packages",
+    "https://docs.retellai.com/accounts/usage",
+    "https://www.twilio.com/docs/voice/conversationrelay",
+    "https://learn.microsoft.com/en-us/azure/communication-services/acs-retirement-and-breaking-changes-guide"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ORCHESTRATION",
+      "headline": "This scenario crosses over near 130,889 minutes per month",
+      "subtitle": "A 12-month ownership model, not a platform price ranking.",
+      "columns": [
+        {
+          "title": "Ownership",
+          "lines": [
+            "Business integration remains",
+            "On-call and upgrades count",
+            "Support/region terms verified",
+            "Same acceptance contract"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"horizon_months\": 12,\n  \"build_ops_h\": 40,\n  \"managed_ops_h\": 8,\n  \"labor_USD_h\": 80\n}"
+        },
+        {
+          "title": "Output",
+          "lines": [
+            "Build USD 70000",
+            "Managed USD 26480",
+            "Rates/hours: assumed",
+            "Speech latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No provider calls, measured labor or supplier quotation."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE SUPPORT",
+      "headline": "A cheaper platform minute can still have higher first-year cost",
+      "subtitle": "Use the same business outcome and planning horizon.",
+      "quote": "10,000 minutes/month; build owns more setup and operations, managed still retains business engineering.",
+      "decisions": [
+        {
+          "field": "build",
+          "answer": "USD 5833.33 average/month",
+          "evidence": "setup + recurring labor + runtime + common inference",
+          "action": "Confirm"
+        },
+        {
+          "field": "managed",
+          "answer": "USD 2206.67 average/month",
+          "evidence": "setup and retained business labor included",
+          "action": "Confirm"
+        },
+        {
+          "field": "procurement",
+          "answer": "Verify SLA, region, export and lifecycle before cost",
+          "evidence": "eligibility is a hard gate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "Confidence is not measured; this arithmetic cannot certify a vendor."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "Volume changes the winner only under declared fixed/variable assumptions",
+      "subtitle": "No claim that these profiles represent LiveKit, Pipecat or any managed vendor.",
+      "headers": [
+        "SCENARIO",
+        "MONTHLY MINUTES",
+        "BUILD / MANAGED AVG USD",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "12-month horizon",
+          "10000",
+          "5833.33 / 2206.67",
+          "Managed lower, conditional"
+        ],
+        [
+          "12-month horizon",
+          "100000",
+          "13033.33 / 12106.67",
+          "Managed lower, conditional"
+        ],
+        [
+          "12-month horizon",
+          "250000",
+          "25033.33 / 28606.67",
+          "Build lower, conditional"
+        ]
+      ],
+      "notes": [
+        "✕ A forbidden inference is 'open source means no paid runtime or operations'.",
+        "The comparison excludes taxes, business-loss risk and unquoted contract items."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Separate common inference from platform and retained labor",
+      "subtitle": "Do not charge included components twice.",
+      "input": "{\n  \"build\": {\n    \"setupHours\": 200,\n    \"operationsHoursPerMonth\": 40,\n    \"fixedPerMonth\": 500,\n    \"platformRate\": 0.02\n  },\n  \"managed\": {\n    \"setupHours\": 40,\n    \"operationsHoursPerMonth\": 8,\n    \"fixedPerMonth\": 200,\n    \"platformRate\": 0.05\n  }\n}",
+      "transition": "deterministic ownership model",
+      "verifier": "horizon = setup + months × (variable + labor + fixed)\ncommon inference counted once on each path\ncrossover = monthly fixed premium / variable advantage\nno such positive crossover => null + explicit status\n<answer> lower cost is not eligibility or production readiness",
+      "notes": [
+        "For real bundles, remove common charges already included before comparing."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Operations labor moves the volume threshold substantially",
+      "subtitle": "Sensitivity of assumed engineering ownership, not actual productivity.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "BUILD OPS H/MO",
+        "CROSSOVER MIN/MO",
+        "CHANGE"
+      ],
+      "rows": [
+        [
+          "Same rates/horizon",
+          "20",
+          "77556",
+          "-53333"
+        ],
+        [
+          "Same rates/horizon",
+          "40",
+          "130889",
+          "0"
+        ],
+        [
+          "Same rates/horizon",
+          "60",
+          "184222",
+          "53333"
+        ]
+      ],
+      "notes": [
+        "Measure upgrades, incidents, tests, provider changes and business connector maintenance."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "No architecture label guarantees the lowest audible-answer latency",
+      "subtitle": "Use equal tasks, clients, regions, languages and load.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "P95",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Self-operated framework",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed framework runtime",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed voice platform",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Native/cascaded model choice is independent of the ownership decision."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Buy runtime operations, not an exemption from business responsibility",
+      "subtitle": "Business authority, customer evidence and acceptance remain owned.",
+      "good": [
+        "Explicit responsibility matrix",
+        "Quoted support and region scope",
+        "Measured engineering baseline",
+        "Tested export and rollback"
+      ],
+      "bad": [
+        "License as hosting price",
+        "Headline minute as full TCO",
+        "Managed means no engineering",
+        "Old ACS diagram as eligibility"
+      ],
+      "readiness": "SYNTHETIC DEMO · no vendor ranking or operational measurement\nPlanning horizon 12 months; setup allocation is not invoice timing\nCode: ownership.mjs; tests: ownership.test.mjs\nAll real performance and tenant eligibility remain unverified\nLicense: repository LICENSE",
+      "notes": [
+        "Verify all products' actual lifecycle and contract terms at procurement time."
+      ]
+    }
+  ]
+}

@@ -8,6 +8,8 @@
 
 [Retail avatar funnel and unit economics](./docs/retail-avatar-funnel-unit-economics-selection-faq.en.md) · [中文](./docs/retail-avatar-funnel-unit-economics-selection-faq.md) · [English seven cards](./site/economics/avatar-funnel-cards.html): use all assigned visitors and settled incremental contribution, not dwell time, to evaluate payback.
 
+[Voice orchestration ownership and TCO](./docs/voice-orchestration-ownership-tco-selection-faq.en.md) · [中文](./docs/voice-orchestration-ownership-tco-selection-faq.md) · [English seven cards](./site/economics/ownership-cards.html): compare LiveKit, Pipecat, ACS, Twilio, Vapi and Retell across model path, platform responsibility and retained engineering.
+
 ## Evidence-first enterprise voice topics
 
 [Mobile voice lifecycle workbench](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md): separate visibility, permissions, media, cloud sessions and business outcomes; device/resume performance is unmeasured and all budgets hypothetical.

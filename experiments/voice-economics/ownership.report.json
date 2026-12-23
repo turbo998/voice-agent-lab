@@ -1,0 +1,407 @@
+{
+  "topic": "voice-orchestration-ownership",
+  "title": "语音编排自建或采购：别漏掉仍由企业承担的工程",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-24",
+  "provider_calls": 0,
+  "first_audio_latency_ms": null,
+  "measured_operations_hours": null,
+  "input": {
+    "minutesPerMonth": 10000,
+    "months": 12,
+    "hourlyRate": 80,
+    "commonRate": 0.06,
+    "build": {
+      "setupHours": 200,
+      "operationsHoursPerMonth": 40,
+      "fixedPerMonth": 500,
+      "platformRate": 0.02
+    },
+    "managed": {
+      "setupHours": 40,
+      "operationsHoursPerMonth": 8,
+      "fixedPerMonth": 200,
+      "platformRate": 0.05
+    }
+  },
+  "budget": {
+    "build": {
+      "setup": 16000,
+      "fixedPerMonth": 3700,
+      "variablePerMonth": 800,
+      "horizonTotal": 70000,
+      "averagePerMonth": 5833.333333333333,
+      "per10000Minutes": 5833.333333333333
+    },
+    "managed": {
+      "setup": 3200,
+      "fixedPerMonth": 840,
+      "variablePerMonth": 1100,
+      "horizonTotal": 26480,
+      "averagePerMonth": 2206.6666666666665,
+      "per10000Minutes": 2206.6666666666665
+    },
+    "fixedPremiumPerMonth": 3926.666666666667,
+    "buildVariableAdvantage": 0.030000000000000002,
+    "buildMinusManaged": 43520,
+    "higherFixedLowerVariableCrossover": 130888.88888888889,
+    "crossoverStatus": "modeled_threshold_not_vendor_fact"
+  },
+  "volumeTiers": [
+    {
+      "minutesPerMonth": 10000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 800,
+        "horizonTotal": 70000,
+        "averagePerMonth": 5833.333333333333,
+        "per10000Minutes": 5833.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 43520,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "minutesPerMonth": 100000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 8000,
+        "horizonTotal": 156400,
+        "averagePerMonth": 13033.333333333334,
+        "per10000Minutes": 1303.3333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 11000,
+        "horizonTotal": 145280,
+        "averagePerMonth": 12106.666666666666,
+        "per10000Minutes": 1210.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 11120,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "minutesPerMonth": 250000,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 20000,
+        "horizonTotal": 300400,
+        "averagePerMonth": 25033.333333333332,
+        "per10000Minutes": 1001.3333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 27500,
+        "horizonTotal": 343280,
+        "averagePerMonth": 28606.666666666668,
+        "per10000Minutes": 1144.2666666666669
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": -42880,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    }
+  ],
+  "operationsTiers": [
+    {
+      "operationsHoursPerMonth": 20,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 2100,
+        "variablePerMonth": 800,
+        "horizonTotal": 50800,
+        "averagePerMonth": 4233.333333333333,
+        "per10000Minutes": 4233.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 2326.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 24320,
+      "higherFixedLowerVariableCrossover": 77555.55555555556,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "operationsHoursPerMonth": 40,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 3700,
+        "variablePerMonth": 800,
+        "horizonTotal": 70000,
+        "averagePerMonth": 5833.333333333333,
+        "per10000Minutes": 5833.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 3926.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 43520,
+      "higherFixedLowerVariableCrossover": 130888.88888888889,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    },
+    {
+      "operationsHoursPerMonth": 60,
+      "build": {
+        "setup": 16000,
+        "fixedPerMonth": 5300,
+        "variablePerMonth": 800,
+        "horizonTotal": 89200,
+        "averagePerMonth": 7433.333333333333,
+        "per10000Minutes": 7433.333333333333
+      },
+      "managed": {
+        "setup": 3200,
+        "fixedPerMonth": 840,
+        "variablePerMonth": 1100,
+        "horizonTotal": 26480,
+        "averagePerMonth": 2206.6666666666665,
+        "per10000Minutes": 2206.6666666666665
+      },
+      "fixedPremiumPerMonth": 5526.666666666667,
+      "buildVariableAdvantage": 0.030000000000000002,
+      "buildMinusManaged": 62720,
+      "higherFixedLowerVariableCrossover": 184222.22222222222,
+      "crossoverStatus": "modeled_threshold_not_vendor_fact"
+    }
+  ],
+  "sources": [
+    "https://docs.livekit.io/deploy/admin/billing/",
+    "https://docs.pipecat.ai/pipecat-cloud/fundamentals/scaling",
+    "https://docs.vapi.ai/billing/pricing-and-success-packages",
+    "https://docs.retellai.com/accounts/usage",
+    "https://www.twilio.com/docs/voice/conversationrelay",
+    "https://learn.microsoft.com/en-us/azure/communication-services/acs-retirement-and-breaking-changes-guide"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ORCHESTRATION",
+      "headline": "本假设约到每月130,889分钟才出现成本交点",
+      "subtitle": "12个月所有权模型，不是平台价格排名。",
+      "columns": [
+        {
+          "title": "责任",
+          "lines": [
+            "Business integration remains",
+            "On-call and upgrades count",
+            "Support/region terms verified",
+            "Same acceptance contract"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"horizon_months\": 12,\n  \"build_ops_h\": 40,\n  \"managed_ops_h\": 8,\n  \"labor_USD_h\": 80\n}"
+        },
+        {
+          "title": "结果",
+          "lines": [
+            "Build USD 70000",
+            "Managed USD 26480",
+            "Rates/hours: assumed",
+            "Speech latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 无供应商调用、工时实测或报价。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: ENTERPRISE SUPPORT",
+      "headline": "平台分钟更便宜，首年总成本仍可能更高",
+      "subtitle": "比较相同业务结果与计划期。",
+      "quote": "每月10,000分钟；自建承担更多建设运维，托管仍保留业务工程。",
+      "decisions": [
+        {
+          "field": "build",
+          "answer": "USD 5833.33 average/month",
+          "evidence": "setup + recurring labor + runtime + common inference",
+          "action": "Confirm"
+        },
+        {
+          "field": "managed",
+          "answer": "USD 2206.67 average/month",
+          "evidence": "setup and retained business labor included",
+          "action": "Confirm"
+        },
+        {
+          "field": "procurement",
+          "answer": "Verify SLA, region, export and lifecycle before cost",
+          "evidence": "eligibility is a hard gate",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测confidence；这些算术不能认证供应商。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "流量只在明确固定/变动假设下改变成本优劣",
+      "subtitle": "不把假设profile映射成LiveKit、Pipecat或某家托管平台。",
+      "headers": [
+        "SCENARIO",
+        "MONTHLY MINUTES",
+        "BUILD / MANAGED AVG USD",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "12-month horizon",
+          "10000",
+          "5833.33 / 2206.67",
+          "Managed lower, conditional"
+        ],
+        [
+          "12-month horizon",
+          "100000",
+          "13033.33 / 12106.67",
+          "Managed lower, conditional"
+        ],
+        [
+          "12-month horizon",
+          "250000",
+          "25033.33 / 28606.67",
+          "Build lower, conditional"
+        ]
+      ],
+      "notes": [
+        "✕禁止推论：开源意味着运行与运维不收费。",
+        "对比未含税、业务损失风险与尚未报价的合同项。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "共同推理、平台与保留工时分开",
+      "subtitle": "不重复收取已包含组件。",
+      "input": "{\n  \"build\": {\n    \"setupHours\": 200,\n    \"operationsHoursPerMonth\": 40,\n    \"fixedPerMonth\": 500,\n    \"platformRate\": 0.02\n  },\n  \"managed\": {\n    \"setupHours\": 40,\n    \"operationsHoursPerMonth\": 8,\n    \"fixedPerMonth\": 200,\n    \"platformRate\": 0.05\n  }\n}",
+      "transition": "deterministic ownership model",
+      "verifier": "horizon = setup + months × (variable + labor + fixed)\ncommon inference counted once on each path\ncrossover = monthly fixed premium / variable advantage\nno such positive crossover => null + explicit status\n<answer> lower cost is not eligibility or production readiness",
+      "notes": [
+        "真实套餐已包含的共同费用须先移除再比较。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "运维工时会明显移动流量阈值",
+      "subtitle": "工程责任假设的敏感度，不是实测生产率。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "BUILD OPS H/MO",
+        "CROSSOVER MIN/MO",
+        "CHANGE"
+      ],
+      "rows": [
+        [
+          "Same rates/horizon",
+          "20",
+          "77556",
+          "-53333"
+        ],
+        [
+          "Same rates/horizon",
+          "40",
+          "130889",
+          "0"
+        ],
+        [
+          "Same rates/horizon",
+          "60",
+          "184222",
+          "53333"
+        ]
+      ],
+      "notes": [
+        "实际记录升级、事故、测试、供应商变化和业务连接器维护。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "架构标签不能保证最低可听答复时延",
+      "subtitle": "统一任务、客户端、地域、语种与负载。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "P95",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Self-operated framework",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed framework runtime",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Managed voice platform",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "原生/级联模型路线与运维责任选型是两个维度。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "采购运行运维，不是免除业务责任",
+      "subtitle": "业务授权、客户证据与验收仍需有人负责。",
+      "good": [
+        "明确责任矩阵",
+        "核验支持与地域",
+        "实测工程基线",
+        "已验证导出回退"
+      ],
+      "bad": [
+        "许可证当托管价格",
+        "标题分钟价当TCO",
+        "托管等于零工程",
+        "旧ACS图当准入证明"
+      ],
+      "readiness": "SYNTHETIC DEMO · no vendor ranking or operational measurement\nPlanning horizon 12 months; setup allocation is not invoice timing\nCode: ownership.mjs; tests: ownership.test.mjs\nAll real performance and tenant eligibility remain unverified\nLicense: repository LICENSE",
+      "notes": [
+        "采购时核验各产品真实生命周期与合同。"
+      ]
+    }
+  ]
+}

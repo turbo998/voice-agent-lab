@@ -1,0 +1,84 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>语音编排自建或采购：别漏掉仍由企业承担的工程</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ORCHESTRATION</small><h1>本假设约到每月130,889分钟才出现成本交点</h1><p>12个月所有权模型，不是平台价格排名。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>责任</h3>
+<p>Business integration remains</p><p>On-call and upgrades count</p><p>Support/region terms verified</p><p>Same acceptance contract</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;horizon_months&quot;: 12,
+  &quot;build_ops_h&quot;: 40,
+  &quot;managed_ops_h&quot;: 8,
+  &quot;labor_USD_h&quot;: 80
+}</pre></section><section><h3>结果</h3>
+<p>Build USD 70000</p><p>Managed USD 26480</p><p>Rates/hours: assumed</p><p>Speech latency: null</p></section></div><aside>SYNTHETIC DEMO · 无供应商调用、工时实测或报价。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: ENTERPRISE SUPPORT</small><h1>平台分钟更便宜，首年总成本仍可能更高</h1><p>比较相同业务结果与计划期。</p></header>
+<div class="evidence"><blockquote>每月10,000分钟；自建承担更多建设运维，托管仍保留业务工程。</blockquote><section class="decision">
+<b>build</b> <span class="pill">choice</span><p>USD 5833.33 average/month</p>
+<small>setup + recurring labor + runtime + common inference · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>managed</b> <span class="pill">choice</span><p>USD 2206.67 average/month</p>
+<small>setup and retained business labor included · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>procurement</b> <span class="pill">choice</span><p>Verify SLA, region, export and lifecycle before cost</p>
+<small>eligibility is a hard gate · Confidence: not measured · Send to a human</small></section><aside>未测confidence；这些算术不能认证供应商。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>流量只在明确固定/变动假设下改变成本优劣</h1><p>不把假设profile映射成LiveKit、Pipecat或某家托管平台。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>MONTHLY MINUTES</th><th>BUILD / MANAGED AVG USD</th><th>ACTION</th></tr></thead><tbody><tr><td>12-month horizon</td><td>10000</td><td>5833.33 / 2206.67</td><td>Managed lower, conditional</td></tr><tr><td>12-month horizon</td><td>100000</td><td>13033.33 / 12106.67</td><td>Managed lower, conditional</td></tr><tr><td>12-month horizon</td><td>250000</td><td>25033.33 / 28606.67</td><td>Build lower, conditional</td></tr></tbody></table><aside>✕禁止推论：开源意味着运行与运维不收费。</aside><aside>对比未含税、业务损失风险与尚未报价的合同项。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>共同推理、平台与保留工时分开</h1><p>不重复收取已包含组件。</p></header>
+<div class="evidence"><pre>{
+  &quot;build&quot;: {
+    &quot;setupHours&quot;: 200,
+    &quot;operationsHoursPerMonth&quot;: 40,
+    &quot;fixedPerMonth&quot;: 500,
+    &quot;platformRate&quot;: 0.02
+  },
+  &quot;managed&quot;: {
+    &quot;setupHours&quot;: 40,
+    &quot;operationsHoursPerMonth&quot;: 8,
+    &quot;fixedPerMonth&quot;: 200,
+    &quot;platformRate&quot;: 0.05
+  }
+}</pre><p class="arrow">↓ deterministic ownership model</p><pre>horizon = setup + months × (variable + labor + fixed)
+common inference counted once on each path
+crossover = monthly fixed premium / variable advantage
+no such positive crossover =&gt; null + explicit status
+&lt;answer&gt; lower cost is not eligibility or production readiness</pre><aside>真实套餐已包含的共同费用须先移除再比较。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>运维工时会明显移动流量阈值</h1><p>工程责任假设的敏感度，不是实测生产率。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>BUILD OPS H/MO</th><th>CROSSOVER MIN/MO</th><th>CHANGE</th></tr></thead><tbody><tr><td>Same rates/horizon</td><td>20</td><td>77556</td><td>-53333</td></tr><tr><td>Same rates/horizon</td><td>40</td><td>130889</td><td>0</td></tr><tr><td>Same rates/horizon</td><td>60</td><td>184222</td><td>53333</td></tr></tbody></table><aside>实际记录升级、事故、测试、供应商变化和业务连接器维护。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>架构标签不能保证最低可听答复时延</h1><p>统一任务、客户端、地域、语种与负载。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>P95</th><th>STATUS</th></tr></thead><tbody><tr><td>Self-operated framework</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed framework runtime</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Managed voice platform</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>原生/级联模型路线与运维责任选型是两个维度。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>采购运行运维，不是免除业务责任</h1><p>业务授权、客户证据与验收仍需有人负责。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确责任矩阵</p><p>核验支持与地域</p><p>实测工程基线</p><p>已验证导出回退</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>许可证当托管价格</p><p>标题分钟价当TCO</p><p>托管等于零工程</p><p>旧ACS图当准入证明</p></section></div><pre>SYNTHETIC DEMO · no vendor ranking or operational measurement
+Planning horizon 12 months; setup allocation is not invoice timing
+Code: ownership.mjs; tests: ownership.test.mjs
+All real performance and tenant eligibility remain unverified
+License: repository LICENSE
+Report SHA256: e6a47ff64e211c85427bc735e18683ff0a3c7013b32a7413e2b0a8347e317e2a</pre><aside>采购时核验各产品真实生命周期与合同。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-orchestration-ownership</span><span>7 / 7</span></footer></article></main></body></html>
