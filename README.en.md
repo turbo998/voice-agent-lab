@@ -16,6 +16,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Cross-call memory and CRM authority workbench](./site/workflows/contact-memory.html) · [中文FAQ](./docs/voice-contact-memory-crm-authority-selection-faq.md) · [English](./docs/voice-contact-memory-crm-authority-selection-faq.en.md): distinguish contact association, continuity, read/save lifecycles and business authority; no real customer operations.
+
 [Voice fallback responsibility workbench](./site/workflows/fallback-scope.html) · [中文FAQ](./docs/voice-failover-scope-selection-faq.md) · [English](./docs/voice-failover-scope-selection-faq.en.md): distinguish service TTS, plugin and Python realtime adapters; component fallback is not seamless business recovery.
 
 [Voice QA coverage and review workbench](./site/workflows/qa-coverage.html) · [中文FAQ](./docs/voice-qa-coverage-review-selection-faq.md) · [English](./docs/voice-qa-coverage-review-selection-faq.en.md): distinguish extraction, QA, adjudication and business facts; a sample pass rate is not population quality.

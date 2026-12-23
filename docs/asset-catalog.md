@@ -44,6 +44,7 @@
 
 | 专题 | 中文 | English | 证据与图解 |
 | --- | --- | --- | --- |
+| 跨通话记忆与CRM权威事实 | [FAQ](voice-contact-memory-crm-authority-selection-faq.md) | [FAQ](voice-contact-memory-crm-authority-selection-faq.en.md) | [工作台](../site/workflows/contact-memory.html) · [架构](../site/workflows/contact-memory-architecture.zh-CN.svg) · [中文7-Card](../site/workflows/contact-memory-cards.zh-CN.html) · [EN](../site/workflows/contact-memory-cards.html) |
 | 组件与Realtime故障切换边界 | [FAQ](voice-failover-scope-selection-faq.md) | [FAQ](voice-failover-scope-selection-faq.en.md) | [工作台](../site/workflows/fallback-scope.html) · [架构](../site/workflows/fallback-scope-architecture.zh-CN.svg) · [中文7-Card](../site/workflows/fallback-scope-cards.zh-CN.html) · [EN](../site/workflows/fallback-scope-cards.html) |
 | 语音质检覆盖与独立复核 | [FAQ](voice-qa-coverage-review-selection-faq.md) | [FAQ](voice-qa-coverage-review-selection-faq.en.md) | [工作台](../site/workflows/qa-coverage.html) · [官方图标架构](../site/workflows/qa-coverage-architecture.zh-CN.svg) · [中文7-Card](../site/workflows/qa-coverage-cards.zh-CN.html) · [EN](../site/workflows/qa-coverage-cards.html) |
 | 移动端前后台语音生命周期 | [FAQ](mobile-voice-app-lifecycle-selection-faq.md) | [FAQ](mobile-voice-app-lifecycle-selection-faq.en.md) | [工作台](../site/workflows/mobile-lifecycle.html) · [官方图标架构](../site/workflows/mobile-lifecycle-architecture.zh-CN.svg) · [中文7-Card](../site/workflows/mobile-lifecycle-cards.zh-CN.html) · [EN](../site/workflows/mobile-lifecycle-cards.html) |

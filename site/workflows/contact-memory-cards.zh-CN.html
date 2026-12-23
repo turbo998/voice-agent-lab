@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>续聊记忆，不等于业务权威</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · RETURNING-CUSTOMER SERVICE</small><h1>记忆、联系字段与业务事实是3层数据</h1><p>减少重复询问，不虚构身份或已完成动作。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>选择</h3>
+<p>Managed contact brief</p><p>App-owned context</p><p>Current CRM / ERP facts</p><p>Independent authority</p></section><section><h3>合成单位</h3>
+<pre>{&quot;save_runs&quot;:1400,
+&quot;backfill_chats&quot;:600,
+&quot;field_merges&quot;:800,
+&quot;real_contacts&quot;:0}</pre></section><section><h3>证据</h3>
+<p>Actual records: 0</p><p>Retention test: none</p><p>Personalization gain: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 未查客户、保存记忆、拨号或同步CRM。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: THE CUSTOMER RETURNS</small><h1>号码键匹配，不建立可信业务身份</h1><p>熟悉的摘要，不是披露账户事实的许可。</p></header>
+<div class="evidence"><blockquote>摘要写着客户申请退款，是否已退款且可跳过授权？</blockquote><section class="decision">
+<b>Continuity</b> <span class="pill">choice</span><p>只在资格核验后用范围内已批准上下文</p>
+<small>additional enterprise gate, not a platform guarantee · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Account fact</b> <span class="pill">choice</span><p>读取当前获授权业务结果</p>
+<small>memory is not a transaction receipt · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Authorization</b> <span class="pill">choice</span><p>记忆从不授予权限</p>
+<small>phone match is not authentication · Confidence: not measured · Confirm</small></section><aside>产品时序若无法在受限读取前落实门禁，应限制内容或关闭该路径。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>6个样例分开读取、保存和清空</h1><p>不冒称真实保留或身份控制已验证。</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>REQUESTED USE</th><th>REVIEW</th><th>SAVE PREREQUISITES</th></tr></thead><tbody><tr><td>base</td><td>continuity</td><td>review-approved-continuity-context</td><td>true</td></tr><tr><td>phone-only</td><td>continuity</td><td>hold-context-review</td><td>true</td></tr><tr><td>account</td><td>account-fact</td><td>read-current-authoritative-business-system</td><td>true</td></tr><tr><td>clear</td><td>continuity</td><td>no-stored-context-to-use</td><td>true</td></tr><tr><td>web</td><td>continuity</td><td>hold-context-review</td><td>false</td></tr><tr><td>zdr</td><td>continuity</td><td>review-approved-continuity-context</td><td>false</td></tr></tbody></table><aside>✕ 网页/ZDR不继承样例中的电话自动保存路径。</aside><aside>记忆已清空不证明其他存储已删除。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>读取与保存，是两个不同开关</h1><p>改工作区记忆提示词，不会立即重写所有旧记录。</p></header>
+<div class="evidence"><pre>{
+  &quot;reading_enabled&quot;: true,
+  &quot;saving_enabled&quot;: false,
+  &quot;stored_memory&quot;: &quot;approved-current&quot;,
+  &quot;account_fact&quot;: &quot;requires business lookup&quot;
+}</pre><p class="arrow">↓ documented lifecycle distinction, no actual platform API</p><pre>Saving off -&gt; no future automatic save, not deletion
+Clearing -&gt; empty current brief, not saving off
+Prompt edit -&gt; future update scope, not instant rewrite
+&lt;answer&gt; explicit lifecycle / correction / business receipts</pre><aside>内置记忆与自定义字段merge映射是独立操作。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>清空摘要后，未来保存条件仍可能满足</h1><p>不能用一个生命周期动作宣称所有存储已擦除。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>APPROVED BRIEF</th><th>CLEARED BRIEF</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Stored context use</td><td>review-approved-continuity-context</td><td>no-stored-context-to-use</td><td>not a score</td></tr><tr><td>Future save review</td><td>true fixture</td><td>true</td><td>settings independent</td></tr><tr><td>Other stores deletion confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Actual write</td><td>false</td><td>false</td><td>no external action</td></tr></tbody></table><aside>当前更正先用于当前任务，不自动改写权威CRM事实。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>跨通话读取与个性化收益，均未实测</h1><p>读取、写入时序与真实来电体验分别验收。</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>MEMORY READ</th><th>CURRENT CRM</th><th>VOICE EXPERIENCE</th></tr></thead><tbody><tr><td>Returning phone caller</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Web / mobile integration</td><td>not qualified</td><td>not measured</td><td>not measured</td></tr><tr><td>1 / 10 / 40 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>摘要简短，不保证时延或任务完成。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 14只是已声明记忆写入组件</h1><p>再加假设治理/集成USD 600，列明分项USD 614。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>目的范围内续聊</p><p>可信身份独立</p><p>读写清空生命周期明确</p><p>按实际操作单位计量</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>来电匹配当认证</p><p>摘要申请当执行完成</p><p>关保存当已擦除</p><p>按联系人算回填</p></section></div><pre>SYNTHETIC DEMO · actual customer records 0
+Save 7 + backfill 3 + custom merges 4 = 14 USD
+Hypothetical governance/integration 600; plan 614
+Actual full TCO, retention and outcomes: null
+Source: contact-memory.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: 21686ac78fc6b96e00c6a2336f171cff98fee46cbfc40e542006368e432e8901</pre><aside>运行次数未知时相关总额保持null；不编造读取或分钟费率。</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>7 / 7</span></footer></article></main></body></html>

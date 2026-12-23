@@ -13,6 +13,8 @@ const workbenches = [
     check: value => { assert.equal(value.decision.populationCompletedCoverage, 0.05); assert.equal(value.decision.populationTruePassRate, null); } },
   { id: "fallback-scope", budget: "1,722.00", scenario: "duplex", input: "reserve", changed: "0", total: "1,122.00",
     check: value => { assert.equal(value.decision.status, "hold-backup-route-review"); assert.equal(value.decision.providerSwitchExecuted, false); } },
+  { id: "contact-memory", budget: "614.00", scenario: "phone-only", input: "saveRuns", changed: "0", total: "607.00",
+    check: value => { assert.equal(value.decision.status, "hold-context-review"); assert.equal(value.decision.contextReadExecuted, false); } },
 ];
 for (const item of workbenches) {
   test(`${item.id}: actual offline bilingual states, costs and responsive viewports`, async ({ page }) => {
@@ -63,6 +65,13 @@ test("curated portal, official artwork and actual seven-card exports retain thei
       const box = node.getBBox();
       return box.x < 0 || box.x + box.width > 1440 || box.y < 0 || box.y + box.height > 960;
     }).map(node => node.textContent)), []);
+    assert.deepEqual(await page.locator("svg > g > g").evaluateAll(groups => groups.flatMap(group => {
+      const box = group.querySelector("rect").getBBox();
+      return [...group.querySelectorAll("text")].filter(node => {
+        const bounds = node.getBBox();
+        return bounds.x < box.x || bounds.x + bounds.width > box.x + box.width - 8;
+      }).map(node => node.textContent);
+    })), []);
     const deck = resolve("site", "workflows", `${id}-cards${suffix}.html`);
     const html = await readFile(deck, "utf8");
     const report = (await readFile(resolve("experiments", "voice-application-selection",

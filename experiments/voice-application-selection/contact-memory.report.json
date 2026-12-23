@@ -1,0 +1,529 @@
+{
+  "topic": "voice-contact-memory-crm-authority",
+  "title": "续聊记忆，不等于业务权威",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_customer_records": 0,
+  "first_audio_latency_ms": null,
+  "real_personalization_gain": null,
+  "sourceInputSha256": {
+    "contact-memory.mjs": "af6aa898c71b78c66fdea87e4c7bd5e08ff128aa198ba13debd24407a2dafb94",
+    "contact-memory-controller.mjs": "ef7f5c1ad442694c5a288f31e70d6c50ae7a32ce3ea7476ba0655dac0c2ce88c",
+    "contact-memory-page.json": "a8547d3cb1ab2fb73a7e31ce4df86e8c2d1e54daf570ac65bc72d758f558fac9",
+    "contact-memory-architecture.json": "24ba9983982006b9b21f203c98fbcada21c67ba4d92923ae9c24d12b547d9754"
+  },
+  "cases": [
+    {
+      "id": "base",
+      "input": {
+        "channel": "phone",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "redacted",
+        "transcript": "usable",
+        "memory": "approved-current",
+        "readPath": "qualified",
+        "requestedUse": "continuity",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": true,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "review-approved-continuity-context",
+        "providerProfileSavePrerequisitesMet": true,
+        "enterpriseSaveReviewReady": true,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    },
+    {
+      "id": "phone-only",
+      "input": {
+        "channel": "phone",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "redacted",
+        "transcript": "usable",
+        "memory": "approved-current",
+        "readPath": "qualified",
+        "requestedUse": "continuity",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": false,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "hold-context-review",
+        "providerProfileSavePrerequisitesMet": true,
+        "enterpriseSaveReviewReady": false,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    },
+    {
+      "id": "account",
+      "input": {
+        "channel": "phone",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "redacted",
+        "transcript": "usable",
+        "memory": "approved-current",
+        "readPath": "qualified",
+        "requestedUse": "account-fact",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": true,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "read-current-authoritative-business-system",
+        "providerProfileSavePrerequisitesMet": true,
+        "enterpriseSaveReviewReady": true,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    },
+    {
+      "id": "clear",
+      "input": {
+        "channel": "phone",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "redacted",
+        "transcript": "usable",
+        "memory": "cleared",
+        "readPath": "qualified",
+        "requestedUse": "continuity",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": true,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "no-stored-context-to-use",
+        "providerProfileSavePrerequisitesMet": true,
+        "enterpriseSaveReviewReady": true,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    },
+    {
+      "id": "web",
+      "input": {
+        "channel": "web",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "redacted",
+        "transcript": "usable",
+        "memory": "approved-current",
+        "readPath": "unknown",
+        "requestedUse": "continuity",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": true,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "hold-context-review",
+        "providerProfileSavePrerequisitesMet": false,
+        "enterpriseSaveReviewReady": false,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    },
+    {
+      "id": "zdr",
+      "input": {
+        "channel": "phone",
+        "conversationState": "ended",
+        "smsAutoCloseConfigured": true,
+        "storagePolicy": "zdr",
+        "transcript": "usable",
+        "memory": "approved-current",
+        "readPath": "qualified",
+        "requestedUse": "continuity",
+        "readingEnabled": true,
+        "savingEnabled": true,
+        "policyApproved": true,
+        "trustedSubjectBound": true,
+        "currentCorrection": false
+      },
+      "result": {
+        "status": "review-approved-continuity-context",
+        "providerProfileSavePrerequisitesMet": false,
+        "enterpriseSaveReviewReady": false,
+        "contextReadExecuted": false,
+        "memoryWriteExecuted": false,
+        "identityEstablishedByMemory": false,
+        "otherCopiesDeletionConfirmed": false,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "note": "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement."
+      }
+    }
+  ],
+  "budgets": [
+    {
+      "input": {
+        "billableSaveRuns": 1400,
+        "backfillConversations": 600,
+        "customFieldMerges": 800,
+        "governanceIntegrationAllocation": 600
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "billableSaveRuns": 7,
+          "backfillConversations": 3,
+          "customFieldMerges": 4
+        },
+        "writeComponents": 14,
+        "specified": 614,
+        "governanceIntegrationAllocation": 600,
+        "actualContractTco": null,
+        "actualCustomerRetentionOutcome": null,
+        "actualPersonalizationGain": null,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "rates": {
+          "usdPerRunOrProcessedConversationOrMerge": 0.005,
+          "verified": "2026-12-24",
+          "sources": [
+            "https://docs.retellai.com/features/contact-memory",
+            "https://docs.retellai.com/integrations/crm-overview"
+          ]
+        },
+        "note": "Published write components only; governance allocation is hypothetical. No per-call/minute/read price is inferred."
+      }
+    },
+    {
+      "input": {
+        "billableSaveRuns": 0,
+        "backfillConversations": 0,
+        "customFieldMerges": 0,
+        "governanceIntegrationAllocation": 600
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "billableSaveRuns": 0,
+          "backfillConversations": 0,
+          "customFieldMerges": 0
+        },
+        "writeComponents": 0,
+        "specified": 600,
+        "governanceIntegrationAllocation": 600,
+        "actualContractTco": null,
+        "actualCustomerRetentionOutcome": null,
+        "actualPersonalizationGain": null,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "rates": {
+          "usdPerRunOrProcessedConversationOrMerge": 0.005,
+          "verified": "2026-12-24",
+          "sources": [
+            "https://docs.retellai.com/features/contact-memory",
+            "https://docs.retellai.com/integrations/crm-overview"
+          ]
+        },
+        "note": "Published write components only; governance allocation is hypothetical. No per-call/minute/read price is inferred."
+      }
+    },
+    {
+      "input": {
+        "billableSaveRuns": 1400,
+        "backfillConversations": null,
+        "customFieldMerges": 800,
+        "governanceIntegrationAllocation": 600
+      },
+      "result": {
+        "provenance": "synthetic",
+        "components": {
+          "billableSaveRuns": 7,
+          "backfillConversations": null,
+          "customFieldMerges": 4
+        },
+        "writeComponents": null,
+        "specified": null,
+        "governanceIntegrationAllocation": 600,
+        "actualContractTco": null,
+        "actualCustomerRetentionOutcome": null,
+        "actualPersonalizationGain": null,
+        "actualCustomerRecords": 0,
+        "providerCalls": 0,
+        "rates": {
+          "usdPerRunOrProcessedConversationOrMerge": 0.005,
+          "verified": "2026-12-24",
+          "sources": [
+            "https://docs.retellai.com/features/contact-memory",
+            "https://docs.retellai.com/integrations/crm-overview"
+          ]
+        },
+        "note": "Published write components only; governance allocation is hypothetical. No per-call/minute/read price is inferred."
+      }
+    }
+  ],
+  "verified_date": "2026-12-24",
+  "sources": [
+    "https://docs.retellai.com/features/contact-memory",
+    "https://docs.retellai.com/features/contacts",
+    "https://docs.retellai.com/integrations/crm-overview"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · RETURNING-CUSTOMER SERVICE",
+      "headline": "记忆、联系字段与业务事实是3层数据",
+      "subtitle": "减少重复询问，不虚构身份或已完成动作。",
+      "columns": [
+        {
+          "title": "选择",
+          "lines": [
+            "Managed contact brief",
+            "App-owned context",
+            "Current CRM / ERP facts",
+            "Independent authority"
+          ]
+        },
+        {
+          "title": "合成单位",
+          "code": "{\"save_runs\":1400,\n\"backfill_chats\":600,\n\"field_merges\":800,\n\"real_contacts\":0}"
+        },
+        {
+          "title": "证据",
+          "lines": [
+            "Actual records: 0",
+            "Retention test: none",
+            "Personalization gain: null",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 未查客户、保存记忆、拨号或同步CRM。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: THE CUSTOMER RETURNS",
+      "headline": "号码键匹配，不建立可信业务身份",
+      "subtitle": "熟悉的摘要，不是披露账户事实的许可。",
+      "quote": "摘要写着客户申请退款，是否已退款且可跳过授权？",
+      "decisions": [
+        {
+          "field": "Continuity",
+          "answer": "只在资格核验后用范围内已批准上下文",
+          "evidence": "additional enterprise gate, not a platform guarantee",
+          "action": "Confirm"
+        },
+        {
+          "field": "Account fact",
+          "answer": "读取当前获授权业务结果",
+          "evidence": "memory is not a transaction receipt",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Authorization",
+          "answer": "记忆从不授予权限",
+          "evidence": "phone match is not authentication",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "产品时序若无法在受限读取前落实门禁，应限制内容或关闭该路径。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "6个样例分开读取、保存和清空",
+      "subtitle": "不冒称真实保留或身份控制已验证。",
+      "headers": [
+        "CASE",
+        "REQUESTED USE",
+        "REVIEW",
+        "SAVE PREREQUISITES"
+      ],
+      "rows": [
+        [
+          "base",
+          "continuity",
+          "review-approved-continuity-context",
+          "true"
+        ],
+        [
+          "phone-only",
+          "continuity",
+          "hold-context-review",
+          "true"
+        ],
+        [
+          "account",
+          "account-fact",
+          "read-current-authoritative-business-system",
+          "true"
+        ],
+        [
+          "clear",
+          "continuity",
+          "no-stored-context-to-use",
+          "true"
+        ],
+        [
+          "web",
+          "continuity",
+          "hold-context-review",
+          "false"
+        ],
+        [
+          "zdr",
+          "continuity",
+          "review-approved-continuity-context",
+          "false"
+        ]
+      ],
+      "notes": [
+        "✕ 网页/ZDR不继承样例中的电话自动保存路径。",
+        "记忆已清空不证明其他存储已删除。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "读取与保存，是两个不同开关",
+      "subtitle": "改工作区记忆提示词，不会立即重写所有旧记录。",
+      "input": "{\n  \"reading_enabled\": true,\n  \"saving_enabled\": false,\n  \"stored_memory\": \"approved-current\",\n  \"account_fact\": \"requires business lookup\"\n}",
+      "transition": "documented lifecycle distinction, no actual platform API",
+      "verifier": "Saving off -> no future automatic save, not deletion\nClearing -> empty current brief, not saving off\nPrompt edit -> future update scope, not instant rewrite\n<answer> explicit lifecycle / correction / business receipts",
+      "notes": [
+        "内置记忆与自定义字段merge映射是独立操作。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "清空摘要后，未来保存条件仍可能满足",
+      "subtitle": "不能用一个生命周期动作宣称所有存储已擦除。",
+      "headers": [
+        "QUESTION / ANSWER",
+        "APPROVED BRIEF",
+        "CLEARED BRIEF",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Stored context use",
+          "review-approved-continuity-context",
+          "no-stored-context-to-use",
+          "not a score"
+        ],
+        [
+          "Future save review",
+          "true fixture",
+          "true",
+          "settings independent"
+        ],
+        [
+          "Other stores deletion confirmed",
+          "false",
+          "false",
+          "not inferred"
+        ],
+        [
+          "Actual write",
+          "false",
+          "false",
+          "no external action"
+        ]
+      ],
+      "notes": [
+        "当前更正先用于当前任务，不自动改写权威CRM事实。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "跨通话读取与个性化收益，均未实测",
+      "subtitle": "读取、写入时序与真实来电体验分别验收。",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "MEMORY READ",
+        "CURRENT CRM",
+        "VOICE EXPERIENCE"
+      ],
+      "rows": [
+        [
+          "Returning phone caller",
+          "not measured",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "Web / mobile integration",
+          "not qualified",
+          "not measured",
+          "not measured"
+        ],
+        [
+          "1 / 10 / 40 sessions",
+          "not measured",
+          "not measured",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "摘要简短，不保证时延或任务完成。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 14只是已声明记忆写入组件",
+      "subtitle": "再加假设治理/集成USD 600，列明分项USD 614。",
+      "good": [
+        "目的范围内续聊",
+        "可信身份独立",
+        "读写清空生命周期明确",
+        "按实际操作单位计量"
+      ],
+      "bad": [
+        "来电匹配当认证",
+        "摘要申请当执行完成",
+        "关保存当已擦除",
+        "按联系人算回填"
+      ],
+      "readiness": "SYNTHETIC DEMO · actual customer records 0\nSave 7 + backfill 3 + custom merges 4 = 14 USD\nHypothetical governance/integration 600; plan 614\nActual full TCO, retention and outcomes: null\nSource: contact-memory.mjs + bilingual FAQ\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "运行次数未知时相关总额保持null；不编造读取或分钟费率。"
+      ]
+    }
+  ]
+}

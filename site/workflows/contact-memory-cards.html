@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Memory continuity is not business authority</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · RETURNING-CUSTOMER SERVICE</small><h1>Memory, contact fields and business facts are 3 different layers</h1><p>Reduce repeated intake without inventing identity or completed actions.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Choices</h3>
+<p>Managed contact brief</p><p>App-owned context</p><p>Current CRM / ERP facts</p><p>Independent authority</p></section><section><h3>Synthetic units</h3>
+<pre>{&quot;save_runs&quot;:1400,
+&quot;backfill_chats&quot;:600,
+&quot;field_merges&quot;:800,
+&quot;real_contacts&quot;:0}</pre></section><section><h3>Evidence</h3>
+<p>Actual records: 0</p><p>Retention test: none</p><p>Personalization gain: null</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · No customer lookup, saved memory, phone call or CRM synchronization.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: THE CUSTOMER RETURNS</small><h1>A phone-keyed match does not establish trusted business identity</h1><p>A familiar brief is not permission to disclose account facts.</p></header>
+<div class="evidence"><blockquote>The brief says the customer requested a refund. Is the refund complete and may we skip authorization?</blockquote><section class="decision">
+<b>Continuity</b> <span class="pill">choice</span><p>Use approved scoped context only after qualification</p>
+<small>additional enterprise gate, not a platform guarantee · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Account fact</b> <span class="pill">choice</span><p>Read the current authorized business result</p>
+<small>memory is not a transaction receipt · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Authorization</b> <span class="pill">choice</span><p>Never granted by memory</p>
+<small>phone match is not authentication · Confidence: not measured · Confirm</small></section><aside>If product timing cannot enforce the gate before restricted reads, constrain content or disable that path.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>6 fixtures separate reading, saving and clearing</h1><p>No real retention or identity enforcement is claimed.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>REQUESTED USE</th><th>REVIEW</th><th>SAVE PREREQUISITES</th></tr></thead><tbody><tr><td>base</td><td>continuity</td><td>review-approved-continuity-context</td><td>true</td></tr><tr><td>phone-only</td><td>continuity</td><td>hold-context-review</td><td>true</td></tr><tr><td>account</td><td>account-fact</td><td>read-current-authoritative-business-system</td><td>true</td></tr><tr><td>clear</td><td>continuity</td><td>no-stored-context-to-use</td><td>true</td></tr><tr><td>web</td><td>continuity</td><td>hold-context-review</td><td>false</td></tr><tr><td>zdr</td><td>continuity</td><td>review-approved-continuity-context</td><td>false</td></tr></tbody></table><aside>✕ Web/ZDR cannot inherit the illustrated phone automatic-save path.</aside><aside>Cleared memory does not demonstrate deletion of other stores.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>A read switch and a save switch control different operations</h1><p>Updating a workspace memory prompt does not rewrite every old record immediately.</p></header>
+<div class="evidence"><pre>{
+  &quot;reading_enabled&quot;: true,
+  &quot;saving_enabled&quot;: false,
+  &quot;stored_memory&quot;: &quot;approved-current&quot;,
+  &quot;account_fact&quot;: &quot;requires business lookup&quot;
+}</pre><p class="arrow">↓ documented lifecycle distinction, no actual platform API</p><pre>Saving off -&gt; no future automatic save, not deletion
+Clearing -&gt; empty current brief, not saving off
+Prompt edit -&gt; future update scope, not instant rewrite
+&lt;answer&gt; explicit lifecycle / correction / business receipts</pre><aside>Built-in memory and custom-field merge mappings are separate operations.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Clearing the brief can coexist with eligible future saves</h1><p>Do not report one lifecycle action as every-store erasure.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>APPROVED BRIEF</th><th>CLEARED BRIEF</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Stored context use</td><td>review-approved-continuity-context</td><td>no-stored-context-to-use</td><td>not a score</td></tr><tr><td>Future save review</td><td>true fixture</td><td>true</td><td>settings independent</td></tr><tr><td>Other stores deletion confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Actual write</td><td>false</td><td>false</td><td>no external action</td></tr></tbody></table><aside>Fresh corrections belong to the current task; they do not automatically update authoritative CRM facts.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Cross-call recall and personalization benefit remain unmeasured</h1><p>Read/save timing and actual caller experience need separate acceptance.</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>MEMORY READ</th><th>CURRENT CRM</th><th>VOICE EXPERIENCE</th></tr></thead><tbody><tr><td>Returning phone caller</td><td>not measured</td><td>not measured</td><td>not measured</td></tr><tr><td>Web / mobile integration</td><td>not qualified</td><td>not measured</td><td>not measured</td></tr><tr><td>1 / 10 / 40 sessions</td><td>not measured</td><td>not measured</td><td>not measured</td></tr></tbody></table><aside>A concise saved brief is not a latency or task-completion guarantee.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 14 is only the declared memory-write component</h1><p>Hypothetical governance/integration adds USD 600; enumerated plan USD 614.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Purpose-scoped continuity</p><p>Trusted identity separate</p><p>Explicit read/save/clear lifecycle</p><p>Per-operation billing units</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Caller match is authentication</p><p>Brief says requested means completed</p><p>Saving off means erased</p><p>Backfill priced per contact</p></section></div><pre>SYNTHETIC DEMO · actual customer records 0
+Save 7 + backfill 3 + custom merges 4 = 14 USD
+Hypothetical governance/integration 600; plan 614
+Actual full TCO, retention and outcomes: null
+Source: contact-memory.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: cf1989c02fcee370f7e90c185e20b1e2a57815189ff700d630d736e9bd1ccac7</pre><aside>Unknown run counts keep the corresponding total null; no read/minute rate is invented.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-contact-memory-crm-authority</span><span>7 / 7</span></footer></article></main></body></html>

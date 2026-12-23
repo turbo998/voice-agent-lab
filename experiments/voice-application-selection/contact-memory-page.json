@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "title": {"zh": "跨通话记忆不是CRM事实，也不是用户身份", "en": "Cross-call memory is neither CRM fact nor user identity"},
+  "summary": {"zh": "分开读、写、清空、未来更新和业务权威；按保存运行、回填对话与字段merge计量，不按客户数或语音分钟瞎算。", "en": "Separate read, save, clear, future updates and business authority. Meter save runs, processed backfill conversations and field merges, not assumed contacts/minutes."},
+  "model": "contact-memory.mjs", "controller": "contact-memory-controller.mjs",
+  "parentWorkbenchUrl": "https://turbo998.github.io/voice-agent-lab/",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-contact-memory-crm-authority-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-contact-memory-crm-authority-selection-faq.en.md",
+  "diagram": "contact-memory-architecture.svg",
+  "diagramAlt": "Optional Azure application reference puts trusted identity and purpose review before context use, keeping managed memory, app lifecycle evidence and authoritative business facts separate.",
+  "scenarios": [
+    {"id": "base", "zh": "假设已核验主体与用途，只评审续聊上下文", "en": "Fixture trusted subject/purpose: continuity review only"},
+    {"id": "phone-only", "zh": "只按号码匹配，不建立可信业务身份", "en": "Phone matching alone is not trusted business identity"},
+    {"id": "account", "zh": "账户事实另查权威业务系统", "en": "Account facts need authoritative business lookup"},
+    {"id": "clear", "zh": "清空当前记忆，不等于关掉未来保存", "en": "Clear current memory without assuming future saves disabled"},
+    {"id": "web", "zh": "网页通话不能套用电话自动保存能力", "en": "Web calls do not inherit phone automatic-save capability"},
+    {"id": "zdr", "zh": "ZDR不满足该保存路径的转写条件", "en": "ZDR does not satisfy this save path's transcript prerequisites"}
+  ],
+  "limitations": {"zh": "演示产品条件与额外企业审查分开；不读取、保存或删除客户资料，不实现真实账号匹配、鉴权或完整保留治理。", "en": "Product conditions and extra enterprise gates are separate. No customer lookup/save/deletion, actual matching/authentication or complete retention service."},
+  "inputs": [
+    {"id": "saveRuns", "value": 1400, "zh": "显式计费保存运行数", "en": "Explicit billable memory-save runs"},
+    {"id": "backfill", "value": 600, "zh": "回填处理的对话数，不是联系人数量", "en": "Processed backfill conversations, not contact count"},
+    {"id": "merges", "value": 800, "zh": "独立自定义字段merge次数", "en": "Separate custom-field merge count"}
+  ],
+  "costNote": {"zh": "三个公开写入组件均按对应单位$0.005；示例写入分项$14，加假设治理/集成$600=$614。不是完整语音/CRM账单，不推定读取价或遗漏项免费。", "en": "The three published write components are $0.005 per respective unit: $14 plus hypothetical governance/integration $600 = $614. Not complete voice/CRM TCO; read/unquoted costs are not assumed free."},
+  "headers": [{"zh": "选择", "en": "Option"}, {"zh": "适用", "en": "Fit"}, {"zh": "独立核验", "en": "Qualify independently"}],
+  "rows": [
+    [{"zh": "托管Contact Memory", "en": "Managed Contact Memory"}, {"zh": "已批准的续聊摘要与偏好", "en": "Approved continuity brief/preferences"}, {"zh": "号码键、跨Agent作用域、读写开关和保留条件", "en": "Phone key, cross-agent scope, read/save and retention conditions"}],
+    [{"zh": "应用自管上下文", "en": "Application-owned context"}, {"zh": "网页/移动端、精确身份和业务对象范围", "en": "Web/mobile with exact identity and object scope"}, {"zh": "可信绑定、目的、版本、更正/删除与运营", "en": "Trusted binding, purpose, versions, correction/deletion and operation"}],
+    [{"zh": "权威CRM/业务API", "en": "Authoritative CRM/business API"}, {"zh": "当前订单、账户或实际执行结果", "en": "Current orders, account facts and executed outcomes"}, {"zh": "当前身份、权限、实际新鲜度和业务回执", "en": "Current identity/authority, actual freshness and business receipts"}]
+  ],
+  "notes": [
+    {"zh": "Retell保存与读取为独立设置；关保存不清旧记忆，清记忆不关未来保存。", "en": "Retell save/read are separate: disabling saves does not erase memory; clearing memory does not disable future saves."},
+    {"zh": "电话/SMS自动保存与web能力不同；失败或空生成保留原记忆，不能当已刷新。", "en": "Phone/SMS automatic saves differ from web; failed/empty generations retain prior memory, not proof of freshness."},
+    {"zh": "如果产品时序不能在受限内容读取前建立可信绑定，就限制内容或关闭该托管读路径，不声称本地标志已强制执行。", "en": "If trusted binding cannot precede restricted reads, constrain content or disable that managed read path; local flags do not enforce it."}
+  ]
+}

@@ -41,6 +41,10 @@ const topics = [
     report: "voice-economics/approval",
     zh: ["语音转安全屏，仍需精确业务批准", "会话身份、step-up与当前动作授权分别核验；离线断言不是IdP实测。"],
     en: ["Voice-to-screen still needs exact-action approval", "Separate session identity, step-up and business authority; offline assertions are not live IdP evidence."] },
+  { id: "contact-memory", faq: "voice-contact-memory-crm-authority-selection-faq", cards: "workflows/contact-memory-cards",
+    workbench: "workflows/contact-memory.html", report: "voice-application-selection/contact-memory",
+    zh: ["跨通话记忆，不等于身份或CRM事实", "读写、清空、未来保存与操作计费分开；历史摘要不授权业务。"],
+    en: ["Cross-call memory is not identity or CRM fact", "Separate read/save/clear, future updates and operation billing; a brief grants no business authority."] },
 ];
 const esc = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const template = await readFile(new URL("../../site/enterprise-voice-selection.html", import.meta.url), "utf8");

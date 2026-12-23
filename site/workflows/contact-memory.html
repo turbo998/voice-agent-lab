@@ -1,0 +1,195 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>跨通话记忆不是CRM事实，也不是用户身份 / Cross-call memory is neither CRM fact nor user identity</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="跨通话记忆不是CRM事实，也不是用户身份" data-en="Cross-call memory is neither CRM fact nor user identity" >跨通话记忆不是CRM事实，也不是用户身份</h1><p data-zh="分开读、写、清空、未来更新和业务权威；按保存运行、回填对话与字段merge计量，不按客户数或语音分钟瞎算。" data-en="Separate read, save, clear, future updates and business authority. Meter save runs, processed backfill conversations and field merges, not assumed contacts/minutes." >分开读、写、清空、未来更新和业务权威；按保存运行、回填对话与字段merge计量，不按客户数或语音分钟瞎算。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-contact-memory-crm-authority-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/voice-contact-memory-crm-authority-selection-faq.en.md">English FAQ</a><a href="contact-memory-cards.zh-CN.html">中文 7-Card</a><a href="contact-memory-cards.html">English 7-Card</a><a href="https://turbo998.github.io/voice-agent-lab/">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="base" data-zh="假设已核验主体与用途，只评审续聊上下文" data-en="Fixture trusted subject/purpose: continuity review only">假设已核验主体与用途，只评审续聊上下文</option><option value="phone-only" data-zh="只按号码匹配，不建立可信业务身份" data-en="Phone matching alone is not trusted business identity">只按号码匹配，不建立可信业务身份</option><option value="account" data-zh="账户事实另查权威业务系统" data-en="Account facts need authoritative business lookup">账户事实另查权威业务系统</option><option value="clear" data-zh="清空当前记忆，不等于关掉未来保存" data-en="Clear current memory without assuming future saves disabled">清空当前记忆，不等于关掉未来保存</option><option value="web" data-zh="网页通话不能套用电话自动保存能力" data-en="Web calls do not inherit phone automatic-save capability">网页通话不能套用电话自动保存能力</option><option value="zdr" data-zh="ZDR不满足该保存路径的转写条件" data-en="ZDR does not satisfy this save path's transcript prerequisites">ZDR不满足该保存路径的转写条件</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="演示产品条件与额外企业审查分开；不读取、保存或删除客户资料，不实现真实账号匹配、鉴权或完整保留治理。" data-en="Product conditions and extra enterprise gates are separate. No customer lookup/save/deletion, actual matching/authentication or complete retention service." class="muted">演示产品条件与额外企业审查分开；不读取、保存或删除客户资料，不实现真实账号匹配、鉴权或完整保留治理。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="显式计费保存运行数" data-en="Explicit billable memory-save runs" >显式计费保存运行数</span><input id="saveRuns" type="number" value="1400" min="0" step="1"></label><label><span data-zh="回填处理的对话数，不是联系人数量" data-en="Processed backfill conversations, not contact count" >回填处理的对话数，不是联系人数量</span><input id="backfill" type="number" value="600" min="0" step="1"></label><label><span data-zh="独立自定义字段merge次数" data-en="Separate custom-field merge count" >独立自定义字段merge次数</span><input id="merges" type="number" value="800" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="三个公开写入组件均按对应单位$0.005；示例写入分项$14，加假设治理/集成$600=$614。不是完整语音/CRM账单，不推定读取价或遗漏项免费。" data-en="The three published write components are $0.005 per respective unit: $14 plus hypothetical governance/integration $600 = $614. Not complete voice/CRM TCO; read/unquoted costs are not assumed free." class="muted">三个公开写入组件均按对应单位$0.005；示例写入分项$14，加假设治理/集成$600=$614。不是完整语音/CRM账单，不推定读取价或遗漏项免费。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="contact-memory-architecture.zh-CN.svg" data-image-zh="contact-memory-architecture.zh-CN.svg" data-image-en="contact-memory-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：跨通话记忆不是CRM事实，也不是用户身份" data-alt-en="Optional Azure application reference puts trusted identity and purpose review before context use, keeping managed memory, app lifecycle evidence and authoritative business facts separate."
+alt="官方Azure图标参考架构：跨通话记忆不是CRM事实，也不是用户身份"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="选择" data-en="Option" >选择</th><th data-zh="适用" data-en="Fit" >适用</th><th data-zh="独立核验" data-en="Qualify independently" >独立核验</th></tr></thead><tbody><tr><td data-zh="托管Contact Memory" data-en="Managed Contact Memory" >托管Contact Memory</td><td data-zh="已批准的续聊摘要与偏好" data-en="Approved continuity brief/preferences" >已批准的续聊摘要与偏好</td><td data-zh="号码键、跨Agent作用域、读写开关和保留条件" data-en="Phone key, cross-agent scope, read/save and retention conditions" >号码键、跨Agent作用域、读写开关和保留条件</td></tr><tr><td data-zh="应用自管上下文" data-en="Application-owned context" >应用自管上下文</td><td data-zh="网页/移动端、精确身份和业务对象范围" data-en="Web/mobile with exact identity and object scope" >网页/移动端、精确身份和业务对象范围</td><td data-zh="可信绑定、目的、版本、更正/删除与运营" data-en="Trusted binding, purpose, versions, correction/deletion and operation" >可信绑定、目的、版本、更正/删除与运营</td></tr><tr><td data-zh="权威CRM/业务API" data-en="Authoritative CRM/business API" >权威CRM/业务API</td><td data-zh="当前订单、账户或实际执行结果" data-en="Current orders, account facts and executed outcomes" >当前订单、账户或实际执行结果</td><td data-zh="当前身份、权限、实际新鲜度和业务回执" data-en="Current identity/authority, actual freshness and business receipts" >当前身份、权限、实际新鲜度和业务回执</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="Retell保存与读取为独立设置；关保存不清旧记忆，清记忆不关未来保存。" data-en="Retell save/read are separate: disabling saves does not erase memory; clearing memory does not disable future saves." >Retell保存与读取为独立设置；关保存不清旧记忆，清记忆不关未来保存。</li><li data-zh="电话/SMS自动保存与web能力不同；失败或空生成保留原记忆，不能当已刷新。" data-en="Phone/SMS automatic saves differ from web; failed/empty generations retain prior memory, not proof of freshness." >电话/SMS自动保存与web能力不同；失败或空生成保留原记忆，不能当已刷新。</li><li data-zh="如果产品时序不能在受限内容读取前建立可信绑定，就限制内容或关闭该托管读路径，不声称本地标志已强制执行。" data-en="If trusted binding cannot precede restricted reads, constrain content or disable that managed read path; local flags do not enforce it." >如果产品时序不能在受限内容读取前建立可信绑定，就限制内容或关闭该托管读路径，不声称本地标志已强制执行。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-24 · no production-readiness claim</p></section>
+</main><script>function reviewContactMemory(input) {
+  const states = {
+    channel: ["phone", "sms", "web"],
+    conversationState: ["active", "ended", "unknown"],
+    storagePolicy: ["standard", "redacted", "zdr"],
+    transcript: ["usable", "missing", "redaction-failed", "unknown"],
+    memory: ["approved-current", "stale", "cleared", "unreviewed", "unknown"],
+    readPath: ["qualified", "unknown", "unsupported"],
+    requestedUse: ["continuity", "account-fact", "authorization"],
+  };
+  for (const [field, values] of Object.entries(states)) {
+    if (!values.includes(input[field])) throw new TypeError(`explicit ${field} state required`);
+  }
+  for (const field of ["readingEnabled", "savingEnabled", "policyApproved", "trustedSubjectBound", "currentCorrection", "smsAutoCloseConfigured"]) {
+    if (typeof input[field] !== "boolean") throw new TypeError(`explicit ${field} required`);
+  }
+  const providerSavePrerequisites = input.savingEnabled && input.channel !== "web"
+    && input.conversationState === "ended" && (input.channel !== "sms" || input.smsAutoCloseConfigured)
+    && input.storagePolicy !== "zdr" && input.transcript === "usable";
+  let status;
+  if (!input.readingEnabled) status = "memory-reading-disabled";
+  else if (!input.policyApproved || !input.trustedSubjectBound || input.readPath !== "qualified") status = "hold-context-review";
+  else if (input.requestedUse === "authorization") status = "memory-never-grants-authorization";
+  else if (input.requestedUse === "account-fact") status = "read-current-authoritative-business-system";
+  else if (input.memory === "cleared") status = "no-stored-context-to-use";
+  else if (input.memory !== "approved-current") status = "hold-stale-or-unreviewed-memory";
+  else status = input.currentCorrection ? "prefer-current-correction-for-this-task" : "review-approved-continuity-context";
+  return {
+    status, providerProfileSavePrerequisitesMet: providerSavePrerequisites,
+    enterpriseSaveReviewReady: providerSavePrerequisites && input.policyApproved && input.trustedSubjectBound,
+    contextReadExecuted: false, memoryWriteExecuted: false, identityEstablishedByMemory: false,
+    otherCopiesDeletionConfirmed: false, actualCustomerRecords: 0, providerCalls: 0,
+    note: "Product prerequisites and extra enterprise review gates are separate; this fixture performs neither lookup nor enforcement.",
+  };
+}
+
+function contactMemoryPlan(input) {
+  const counts = ["billableSaveRuns", "backfillConversations", "customFieldMerges"];
+  for (const field of counts) {
+    if (input[field] !== null && (!Number.isSafeInteger(input[field]) || input[field] < 0)) {
+      throw new RangeError(`whole ${field} or explicit null required`);
+    }
+  }
+  if (!Number.isFinite(input.governanceIntegrationAllocation) || input.governanceIntegrationAllocation < 0) {
+    throw new RangeError("finite nonnegative governance/integration allocation required");
+  }
+  const components = Object.fromEntries(counts.map(field => [field, input[field] === null ? null : input[field] * 0.005]));
+  const writeComponents = Object.values(components).some(value => value === null) ? null
+    : Object.values(components).reduce((sum, value) => sum + value, 0);
+  const specified = writeComponents === null ? null : writeComponents + input.governanceIntegrationAllocation;
+  if (specified !== null && !Number.isFinite(specified)) throw new RangeError("memory plan exceeds supported numeric range");
+  return {
+    provenance: "synthetic", components, writeComponents, specified,
+    governanceIntegrationAllocation: input.governanceIntegrationAllocation,
+    actualContractTco: null, actualCustomerRetentionOutcome: null, actualPersonalizationGain: null,
+    actualCustomerRecords: 0, providerCalls: 0,
+    rates: { usdPerRunOrProcessedConversationOrMerge: 0.005, verified: "2026-12-24",
+      sources: ["https://docs.retellai.com/features/contact-memory", "https://docs.retellai.com/integrations/crm-overview"] },
+    note: "Published write components only; governance allocation is hypothetical. No per-call/minute/read price is inferred.",
+  };
+}
+
+const contactMemoryInput = {
+  channel: "phone", conversationState: "ended", smsAutoCloseConfigured: true,
+  storagePolicy: "redacted", transcript: "usable", memory: "approved-current",
+  readPath: "qualified",
+  requestedUse: "continuity", readingEnabled: true, savingEnabled: true,
+  policyApproved: true, trustedSubjectBound: true, currentCorrection: false,
+};
+const contactMemoryBudgetInput = {
+  billableSaveRuns: 1400, backfillConversations: 600, customFieldMerges: 800, governanceIntegrationAllocation: 600,
+};
+const contactMemoryCases = [
+  { id: "base", input: contactMemoryInput },
+  { id: "phone-only", input: { ...contactMemoryInput, trustedSubjectBound: false } },
+  { id: "account", input: { ...contactMemoryInput, requestedUse: "account-fact" } },
+  { id: "clear", input: { ...contactMemoryInput, memory: "cleared" } },
+  { id: "web", input: { ...contactMemoryInput, channel: "web", readPath: "unknown" } },
+  { id: "zdr", input: { ...contactMemoryInput, storagePolicy: "zdr" } },
+];
+
+function runScenario(id) {
+  const scenario = contactMemoryCases.find(item => item.id === id);
+  if (!scenario) throw new Error("Unknown synthetic memory case");
+  return { input: scenario.input, decision: reviewContactMemory(scenario.input), actualReadOrWrite: false };
+}
+function calculateCost(input) {
+  return contactMemoryPlan({ ...contactMemoryBudgetInput, billableSaveRuns: input.saveRuns,
+    backfillConversations: input.backfill, customFieldMerges: input.merges }).specified;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

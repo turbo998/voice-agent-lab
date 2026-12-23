@@ -1,0 +1,44 @@
+{
+  "title": "Continuity memory is not business authority",
+  "description": "Optional Azure application-control reference: trusted subject/purpose review precedes memory use; authoritative business lookup, app context lifecycle and minimal observations stay separate from a managed contact brief.",
+  "subtitle": "A phone-keyed match, a remembered preference and a current account fact are different evidence",
+  "nodes": [
+    {"x": 40, "y": 170, "width": 370, "height": 150, "lines": ["Phone / SMS / web app", "Current user and purpose", "No identity from memory"]},
+    {"x": 535, "y": 170, "width": 370, "height": 150, "icon": "10042-icon-service-API-Management-Services.svg", "lines": ["API Management + app", "Trusted context admission", "Product timing qualified"]},
+    {"x": 1030, "y": 170, "width": 370, "height": 150, "lines": ["Managed memory option", "Approved continuity brief", "Not account authority"]},
+    {"x": 1030, "y": 455, "width": 370, "height": 160, "lines": ["Authoritative CRM / ERP", "Current permitted facts", "Actual business results"]},
+    {"x": 535, "y": 455, "width": 370, "height": 160, "icon": "10121-icon-service-Azure-Cosmos-DB.svg", "lines": ["Cosmos DB: app context", "Purpose / version / edits", "Separate clear receipts"]},
+    {"x": 40, "y": 455, "width": 370, "height": 160, "icon": "00012-icon-service-Application-Insights.svg", "lines": ["Application Insights", "Minimal lifecycle evidence", "No raw brief by default"]}
+  ],
+  "edges": [
+    {"path": "M410 240 H530", "x": 425, "y": 220, "label": "context request"},
+    {"path": "M905 240 H1025", "x": 918, "y": 220, "label": "scoped use"},
+    {"path": "M905 270 H960 V535 H1025", "x": 975, "y": 400, "label": "authorized read"},
+    {"path": "M720 320 V450", "x": 737, "y": 390, "label": "lifecycle"},
+    {"path": "M535 535 H415", "x": 425, "y": 514, "label": "observations"}
+  ],
+  "notes": [
+    "Azure application option, not a claim about a managed vendor's hosting or an actual deployment.",
+    "Memory read/save, source retention, current corrections and business authority remain separate.",
+    "Clear is not proof of deleting transcripts, contact fields, CRM copies or future updates."
+  ],
+  "zh": {
+    "title": "续聊记忆，不等于业务权威",
+    "description": "Azure应用控制参考：在受限记忆使用前核验可信主体与用途，权威业务查询、应用上下文生命周期和最少观测分别处理。",
+    "subtitle": "号码匹配、历史偏好与当前账户事实，是不同证据",
+    "nodeLines": [
+      ["电话 / SMS / web应用", "当前用户与用途", "不从记忆推导身份"],
+      ["API Management + 应用", "可信上下文准入", "实际产品时序另验"],
+      ["托管记忆选项", "已批准的续聊摘要", "不是账户权限"],
+      ["权威CRM / ERP", "当前获准业务事实", "真实执行结果"],
+      ["Cosmos DB应用上下文", "用途、版本与更正", "清空回执另行记录"],
+      ["Application Insights", "最少必要生命周期证据", "不默认记录完整摘要"]
+    ],
+    "edgeLabels": ["上下文请求", "范围内使用", "授权查询", "生命周期", "观测"],
+    "notes": [
+      "Azure应用参考，不声称托管平台实际部署于此，也不是已上线系统。",
+      "记忆读写、源保留、当前更正与业务授权分别核验。",
+      "清空不证明转写、联系字段、CRM副本或未来更新已删除/禁用。"
+    ]
+  }
+}
