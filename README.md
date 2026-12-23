@@ -13,6 +13,8 @@
 
 ## 企业语音应用证据驱动专题
 
+[移动端前后台语音工作台](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md)：区分页面、许可、媒体、云会话和业务结果；设备/恢复性能未测，预算全为假设。
+
 [企业语音应用选型工作台：5题导读、预算计算与数字人降级](./site/enterprise-voice-decision-hub.zh-CN.html) · [English](./site/enterprise-voice-decision-hub.html)。金额为合成预算，非供应商报价；模型质量与真实语音时延未测。
 
 [整通电话成本与转接重叠计量](./docs/contact-center-queue-full-call-economics-selection-faq.md) · [English](./docs/contact-center-queue-full-call-economics-selection-faq.en.md) · [中文7-Card](./site/economics/capacity-cards.zh-CN.html)：客户分钟、Agent分钟与人工费用分开；队列与TCO均为明确假设，不是供应商实测。

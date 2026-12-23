@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-23",
+  "title": {"zh": "手机切到业务App后，语音服务真的还在继续吗？", "en": "Does voice service really continue after switching apps?"},
+  "summary": {"zh": "页面、麦克风、媒体、云会话和业务结果分别核对；浏览器与原生SDK按实际前后台需求选，不承诺通用后台保活。", "en": "Review visibility, capture, media, cloud session and business outcomes separately. Select web or native by actual lifecycle needs, not a universal background guarantee."},
+  "model": "mobile-lifecycle.mjs",
+  "controller": "mobile-lifecycle-controller.mjs",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/mobile-voice-app-lifecycle-selection-faq.en.md",
+  "diagram": "mobile-lifecycle-architecture.svg",
+  "diagramAlt": "Azure reference separates the mobile client lifecycle, speech service, application admission, business ledger and minimized operational evidence.",
+  "scenarios": [
+    {"id": "foreground", "zh": "前台交互：保留在途业务，不重放", "en": "Foreground: retain pending business, no replay"},
+    {"id": "hidden", "zh": "前台模式的页面隐藏，不当作已关闭", "en": "Hidden foreground-only app is not a closed cloud session"},
+    {"id": "native-background", "zh": "假设已合格原生后台路径，仍只供评审", "en": "Hypothetically qualified native background path, review only"},
+    {"id": "end-unknown", "zh": "用户结束：本地停采集，云关闭仍未知", "en": "User ends: stop capture while cloud closure stays unknown"},
+    {"id": "return-expired", "zh": "返回前台：身份过期，业务结果未知", "en": "Return to foreground: expired identity and unknown business result"}
+  ],
+  "limitations": {"zh": "状态是合成输入，不是操作系统许可、设备实测或执行授权。未测试真实后台延续、恢复时延、功耗或云账单。", "en": "States are synthetic inputs, not OS permissions, device tests or authority. Real background continuity, resume latency, power and cloud invoices are untested."},
+  "inputs": [
+    {"id": "cloudMinutes", "value": 12000, "zh": "独立声明的云计费分钟", "en": "Independently declared cloud-billed minutes"},
+    {"id": "maintenance", "value": 300, "zh": "假设应用维护分摊 USD", "en": "Hypothetical application maintenance USD"},
+    {"id": "qa", "value": 500, "zh": "假设设备/OS验收分摊 USD", "en": "Hypothetical device/OS qualification allocation USD"}
+  ],
+  "costNote": {"zh": "全为假设：云$0.08/min、支持$200，加可修改维护/验收。默认$1,960；不是供应商报价或原生/网页成本排名。输入的分钟是假设已核对值，不从hidden或静音计算。", "en": "All hypothetical: cloud $0.08/minute and support $200 plus editable maintenance/QA. Default $1,960, not a vendor quote or native/web ranking. Minutes are explicitly assumed reconciled, not inferred from hidden/mute."},
+  "headers": [{"zh": "路线", "en": "Route"}, {"zh": "适用", "en": "Fit"}, {"zh": "必须独立核验", "en": "Qualify independently"}],
+  "rows": [
+    [{"zh": "浏览器/PWA", "en": "Browser/PWA"}, {"zh": "以可见前台为主、用户明确开始的服务", "en": "Primarily visible foreground, explicit user-started service"}, {"zh": "实际浏览器/OS、权限、切App、锁屏与服务端结果", "en": "Actual browser/OS, permissions, app switch, lock and server outcomes"}],
+    [{"zh": "原生SDK", "en": "Native SDK"}, {"zh": "真实需要后台音频，愿意承担系统集成和验收", "en": "Genuine background-audio need with platform integration ownership"}, {"zh": "用户许可、合法生命周期、音频中断、设备策略与实际续行", "en": "User grants, supported lifecycle, audio interruptions, device policy and continuity"}],
+    [{"zh": "跨平台原生", "en": "Cross-platform native"}, {"zh": "共享UI但仍分别满足iOS/Android要求", "en": "Shared UI with independent iOS/Android qualification"}, {"zh": "框架/插件/SDK组合；不把一个平台通过当另一个通过", "en": "Framework/plugin/SDK combinations; one platform passing proves nothing for another"}]
+  ],
+  "notes": [
+    {"zh": "LiveKit Swift指南分别要求隐私用途声明与音频后台能力；Retell原生路线要求后端建会话。核验日不是功能首发日。", "en": "LiveKit Swift distinguishes privacy declarations/background audio; Retell native calls require backend setup. Verification dates are not launch dates."},
+    {"zh": "Android运行时permission-check成功不能代替while-in-use与前台服务启动资格；尊重限制，不提供绕过。", "en": "Android permission-check success does not replace while-in-use or service-start eligibility. Respect restrictions; no workaround is supplied."},
+    {"zh": "本地结束、云关闭、最终用量和在途业务各有回执；返回页面不续期身份、不重放订单。", "en": "Local end, cloud closure, final usage and pending business have separate receipts. Returning to the page renews neither identity nor orders."}
+  ]
+}

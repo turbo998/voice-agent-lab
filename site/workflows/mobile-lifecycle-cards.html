@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Switching apps is not ending a cloud voice session</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MOBILE ENTERPRISE VOICE</small><h1>App visibility, media and business results are 3 different facts</h1><p>Select browser or native by the required complete lifecycle.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Choices</h3>
+<p>Browser / PWA</p><p>iOS / Android native</p><p>Cross-platform native</p><p>Qualified bounded sessions</p></section><section><h3>Synthetic inputs</h3>
+<pre>{&quot;visibility&quot;:&quot;hidden&quot;,
+&quot;media&quot;:&quot;live&quot;,
+&quot;cloudSession&quot;:&quot;open&quot;,
+&quot;business&quot;:&quot;pending&quot;}</pre></section><section><h3>Evidence</h3>
+<p>Actual devices: 0</p><p>Resume latency: null</p><p>Power: unmeasured</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · No background microphone, permission change or real cloud session.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SWITCH TO BUSINESS APP</small><h1>A live connection does not qualify a hidden foreground-only app</h1><p>User intent, OS lifecycle and product paths need independent review.</p></header>
+<div class="evidence"><blockquote>The technician switches to the parts app. Can the assistant keep listening and place the order?</blockquote><section class="decision">
+<b>Capture</b> <span class="pill">choice</span><p>Review the actual approved app/OS path</p>
+<small>a granted flag alone is insufficient · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>Reconcile pending operations, never replay automatically</p>
+<small>page return is not renewed identity · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Billing</b> <span class="pill">choice</span><p>Read final provider usage independently</p>
+<small>hidden/mute is not closure · Confidence: not measured · Confirm</small></section><aside>No actual device authorization or business action is performed by this planner.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>5 fixtures keep local stop, cloud closure and identity separate</h1><p>Deterministic application review, not speech-model scoring.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>DECLARED CHANGE</th><th>LOCAL REVIEW</th><th>EXTERNAL ACTION</th></tr></thead><tbody><tr><td>foreground</td><td>visible / continue</td><td>eligible-for-human-experience-review</td><td>none</td></tr><tr><td>hidden</td><td>hidden / continue</td><td>hold-current-voice-experience</td><td>none</td></tr><tr><td>native-background</td><td>hidden / continue</td><td>eligible-for-human-experience-review</td><td>none</td></tr><tr><td>end-unknown</td><td>visible / end</td><td>hold-current-voice-experience</td><td>none</td></tr><tr><td>return-expired</td><td>visible / continue</td><td>hold-current-voice-experience</td><td>none</td></tr></tbody></table><aside>✕ A hidden foreground-only route, unknown closure or expired identity never becomes automatic success.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Current identity is required again when the task resumes</h1><p>Keep the original business attempt, not a new order replay.</p></header>
+<div class="evidence"><pre>{
+  &quot;surface&quot;: &quot;android-native&quot;,
+  &quot;visibility&quot;: &quot;visible&quot;,
+  &quot;requestedMode&quot;: &quot;foreground-only&quot;,
+  &quot;userIntent&quot;: &quot;continue&quot;,
+  &quot;microphone&quot;: &quot;granted&quot;,
+  &quot;backgroundPath&quot;: &quot;unknown&quot;,
+  &quot;media&quot;: &quot;live&quot;,
+  &quot;cloudSession&quot;: &quot;open&quot;,
+  &quot;identity&quot;: &quot;expired&quot;,
+  &quot;businessResult&quot;: &quot;unknown&quot;,
+  &quot;usage&quot;: &quot;pending&quot;
+}</pre><p class="arrow">↓ deterministic review, no OS or model calls</p><pre>Visible app != renewed business identity
+Live media != completed original operation
+Pending/unknown -&gt; reconcile original result
+&lt;answer&gt; no capture start, business replay or cloud closure inferred</pre><aside>A native SDK and a permission declaration do not certify every device/OS combination.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>User stop halts the local plan while cloud closure stays unknown</h1><p>Changing one UI state cannot settle the other ledgers.</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>CONTINUE</th><th>END REQUESTED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Local capture</td><td>review only</td><td>stop-local-capture</td><td>not a score</td></tr><tr><td>Cloud closure confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Final usage confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Business replay</td><td>false</td><td>false</td><td>never automatic</td></tr></tbody></table><aside>These states are fixtures; actual device and service receipts are still required.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Background continuity and resume latency remain unmeasured</h1><p>Browser checks are not mobile hardware tests.</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>BROWSER/PWA</th><th>NATIVE</th><th>BUSINESS RESULT</th></tr></thead><tbody><tr><td>App switch</td><td>not measured</td><td>not measured</td><td>reconcile separately</td></tr><tr><td>Screen lock / permission change</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr><tr><td>1 / 10 / 40 sessions</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr></tbody></table><aside>No battery, reconnection-time or always-on guarantee is claimed.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1,960 is a hypothetical partial plan, not a mobile-platform winner</h1><p>12,000 declared billed minutes; UI visibility never supplies that number.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>User-visible start/end</p><p>Exact OS/SDK qualification</p><p>Separate business reconciliation</p><p>Explicit billed minutes</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Hidden means disconnected/free</p><p>Permission flag bypasses OS rules</p><p>Return means authorized replay</p><p>Static UI passed means device qualified</p></section></div><pre>SYNTHETIC DEMO · all rates hypothetical
+Cloud 12000 * 0.08 = 960; app allocations 1000
+Specified 1960 USD; actual TCO null
+No devices, microphone or provider calls
+Source: mobile-lifecycle.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: b92033eb1d531a4dbd7b49385ea06886c9be54adaa9ad018d49fa58c764b8872</pre><aside>Unknown usage keeps the final plan null, even when some components are known.</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>7 / 7</span></footer></article></main></body></html>

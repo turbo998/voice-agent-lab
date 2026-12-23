@@ -1,0 +1,45 @@
+{
+  "title": "Mobile lifecycle is not cloud or business lifecycle",
+  "description": "Azure reference option: a mobile client has separate capture and visibility states; application admission and current identity govern speech sessions and business access. Business outcomes and cloud usage are reconciled independently.",
+  "subtitle": "A visible app, active microphone, live media and completed business task are different facts",
+  "nodes": [
+    {"x": 40, "y": 170, "width": 370, "height": 150, "lines": ["Mobile client", "Visibility / user controls", "Permission and capture"]},
+    {"x": 535, "y": 170, "width": 370, "height": 150, "icon": "00797-icon-service-Speech-Services.svg", "lines": ["Azure Speech", "Voice Live / cascade option", "Qualified media session"]},
+    {"x": 1030, "y": 170, "width": 370, "height": 150, "plane": "business", "icon": "10042-icon-service-API-Management-Services.svg", "lines": ["API Management + app", "Current user and scope", "No automatic task replay"]},
+    {"x": 1030, "y": 455, "width": 370, "height": 160, "plane": "business", "icon": "10121-icon-service-Azure-Cosmos-DB.svg", "lines": ["Cosmos DB: task ledger", "Original operation/result", "Unknown stays pending"]},
+    {"x": 535, "y": 455, "width": 370, "height": 160, "lines": ["Session usage receipts", "Open / closing / closed", "Final usage != UI hidden"]},
+    {"x": 40, "y": 455, "width": 370, "height": 160, "icon": "00012-icon-service-Application-Insights.svg", "lines": ["Application Insights", "Minimal lifecycle evidence", "No raw audio by default"]}
+  ],
+  "edges": [
+    {"path": "M410 240 H530", "x": 425, "y": 220, "label": "media"},
+    {"path": "M905 240 H1025", "x": 916, "y": 220, "label": "business access"},
+    {"path": "M1215 320 V450", "x": 1232, "y": 390, "label": "authorized task"},
+    {"path": "M720 320 V450", "x": 737, "y": 390, "label": "usage"},
+    {"path": "M535 535 H415", "x": 425, "y": 514, "label": "reconcile"},
+    {"path": "M225 320 V450", "x": 240, "y": 390, "label": "state events"}
+  ],
+  "notes": [
+    "Azure reference, not a deployed product or universal mobile background guarantee.",
+    "Native and browser routes still require exact device/OS/SDK tests and user-visible permission controls.",
+    "Separate cloud-session closure, final billed usage and the original business operation."
+  ],
+  "zh": {
+    "title": "手机生命周期，不等于云会话或业务生命周期",
+    "description": "Azure参考选项：移动端的可见性、许可和采集各自独立，当前身份和应用准入控制语音及业务；业务结果与云用量分别核对。",
+    "subtitle": "页面可见、麦克风启用、媒体正常、业务完成，是不同事实",
+    "nodeLines": [
+      ["移动端", "页面状态 / 用户控制", "许可与采集分别核验"],
+      ["Azure Speech", "Voice Live / 级联参考", "已合格媒体会话"],
+      ["API Management + 应用", "当前用户与范围", "不自动重放业务"],
+      ["Cosmos DB业务台账", "原始操作与结果", "未知仍待核对"],
+      ["会话用量回执", "开启 / 关闭中 / 已关闭", "最终用量不靠页面推断"],
+      ["Application Insights", "最少必要生命周期证据", "不默认保存原始音频"]
+    ],
+    "edgeLabels": ["媒体", "业务访问", "获授权任务", "用量", "核对", "状态事件"],
+    "notes": [
+      "Azure参考架构，非真实部署，也不承诺所有手机后台持续。",
+      "原生与网页路线都要验收精确设备、OS与SDK，保留用户可见许可控制。",
+      "云会话关闭、最终计费范围与原业务操作分别核对。"
+    ]
+  }
+}

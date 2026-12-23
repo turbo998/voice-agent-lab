@@ -4,6 +4,8 @@
 
 ## Evidence-first enterprise voice topics
 
+[Mobile voice lifecycle workbench](./site/workflows/mobile-lifecycle.html) · [中文FAQ](./docs/mobile-voice-app-lifecycle-selection-faq.md) · [English](./docs/mobile-voice-app-lifecycle-selection-faq.en.md): separate visibility, permissions, media, cloud sessions and business outcomes; device/resume performance is unmeasured and all budgets hypothetical.
+
 [Enterprise voice decision workbench: five guides, budgeting and avatar fallback](./site/enterprise-voice-decision-hub.html) · [中文](./site/enterprise-voice-decision-hub.zh-CN.html). Prices are synthetic budgets, not quotes; model quality and actual speech latency are unmeasured.
 
 [Enterprise Workflow Lab / new-topic index](./site/workflows/index.html): bilingual FAQs, official-icon architectures and offline interactive state models.

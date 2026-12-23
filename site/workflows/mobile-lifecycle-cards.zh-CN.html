@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>切换App，不等于结束云语音会话</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MOBILE ENTERPRISE VOICE</small><h1>页面、媒体与业务结果，是3种不同事实</h1><p>按完整生命周期需求选网页或原生，不只看对话演示。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>选择</h3>
+<p>Browser / PWA</p><p>iOS / Android native</p><p>Cross-platform native</p><p>Qualified bounded sessions</p></section><section><h3>合成输入</h3>
+<pre>{&quot;visibility&quot;:&quot;hidden&quot;,
+&quot;media&quot;:&quot;live&quot;,
+&quot;cloudSession&quot;:&quot;open&quot;,
+&quot;business&quot;:&quot;pending&quot;}</pre></section><section><h3>证据</h3>
+<p>Actual devices: 0</p><p>Resume latency: null</p><p>Power: unmeasured</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC DEMO · 未开启后台麦克风、修改许可或创建真实云会话。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SWITCH TO BUSINESS APP</small><h1>连接仍live，也不让前台模式自动具备后台资格</h1><p>用户意图、系统生命周期与产品路径分别核验。</p></header>
+<div class="evidence"><blockquote>工程师切到订件App后，助手能继续听并自动下单吗？</blockquote><section class="decision">
+<b>Capture</b> <span class="pill">choice</span><p>核验实际获准App/OS路径</p>
+<small>a granted flag alone is insufficient · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>Business</b> <span class="pill">choice</span><p>在途业务先核对，不自动重放</p>
+<small>page return is not renewed identity · Confidence: not measured · Send to a human</small></section><section class="decision">
+<b>Billing</b> <span class="pill">choice</span><p>独立核对服务端最终用量</p>
+<small>hidden/mute is not closure · Confidence: not measured · Confirm</small></section><aside>规划器不授予设备权限，也不执行业务。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>5个样例分开本地停止、云关闭与身份</h1><p>确定性应用评审，不是语音模型得分。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>DECLARED CHANGE</th><th>LOCAL REVIEW</th><th>EXTERNAL ACTION</th></tr></thead><tbody><tr><td>foreground</td><td>visible / continue</td><td>eligible-for-human-experience-review</td><td>none</td></tr><tr><td>hidden</td><td>hidden / continue</td><td>hold-current-voice-experience</td><td>none</td></tr><tr><td>native-background</td><td>hidden / continue</td><td>eligible-for-human-experience-review</td><td>none</td></tr><tr><td>end-unknown</td><td>visible / end</td><td>hold-current-voice-experience</td><td>none</td></tr><tr><td>return-expired</td><td>visible / continue</td><td>hold-current-voice-experience</td><td>none</td></tr></tbody></table><aside>✕ 前台模式隐藏、关闭未知或身份过期，都不变成自动成功。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>业务恢复仍需当前身份，不靠页面返回续期</h1><p>保留原业务尝试，不把恢复连接变成重下单。</p></header>
+<div class="evidence"><pre>{
+  &quot;surface&quot;: &quot;android-native&quot;,
+  &quot;visibility&quot;: &quot;visible&quot;,
+  &quot;requestedMode&quot;: &quot;foreground-only&quot;,
+  &quot;userIntent&quot;: &quot;continue&quot;,
+  &quot;microphone&quot;: &quot;granted&quot;,
+  &quot;backgroundPath&quot;: &quot;unknown&quot;,
+  &quot;media&quot;: &quot;live&quot;,
+  &quot;cloudSession&quot;: &quot;open&quot;,
+  &quot;identity&quot;: &quot;expired&quot;,
+  &quot;businessResult&quot;: &quot;unknown&quot;,
+  &quot;usage&quot;: &quot;pending&quot;
+}</pre><p class="arrow">↓ deterministic review, no OS or model calls</p><pre>Visible app != renewed business identity
+Live media != completed original operation
+Pending/unknown -&gt; reconcile original result
+&lt;answer&gt; no capture start, business replay or cloud closure inferred</pre><aside>原生SDK与许可声明，不认证所有设备/OS组合。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>用户结束就停本地计划，云关闭仍可未知</h1><p>改变一个界面状态，不能结清其他账本。</p></header>
+<div class="evidence"><table><thead><tr><th>QUESTION / ANSWER</th><th>CONTINUE</th><th>END REQUESTED</th><th>CHANGE (PTS)</th></tr></thead><tbody><tr><td>Local capture</td><td>review only</td><td>stop-local-capture</td><td>not a score</td></tr><tr><td>Cloud closure confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Final usage confirmed</td><td>false</td><td>false</td><td>not inferred</td></tr><tr><td>Business replay</td><td>false</td><td>false</td><td>never automatic</td></tr></tbody></table><aside>这些是样例状态；真实设备和服务回执仍待验收。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>后台延续与恢复时延，均未实测</h1><p>浏览器静态检查，不是手机硬件验收。</p></header>
+<div class="evidence"><table><thead><tr><th>CONDITION</th><th>BROWSER/PWA</th><th>NATIVE</th><th>BUSINESS RESULT</th></tr></thead><tbody><tr><td>App switch</td><td>not measured</td><td>not measured</td><td>reconcile separately</td></tr><tr><td>Screen lock / permission change</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr><tr><td>1 / 10 / 40 sessions</td><td>not measured</td><td>not measured</td><td>not inferred</td></tr></tbody></table><aside>不承诺电池、固定恢复时间或always-on。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>USD 1,960是合成分项，不是手机平台排名</h1><p>显式声明12,000计费分钟；该数字不来自页面可见性。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>用户可见开始/结束</p><p>精确OS/SDK验收</p><p>业务结果独立核对</p><p>计费分钟显式输入</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>hidden当断开/免费</p><p>permission标志代替系统规则</p><p>返回即授权重放</p><p>静态UI通过当设备合格</p></section></div><pre>SYNTHETIC DEMO · all rates hypothetical
+Cloud 12000 * 0.08 = 960; app allocations 1000
+Specified 1960 USD; actual TCO null
+No devices, microphone or provider calls
+Source: mobile-lifecycle.mjs + bilingual FAQ
+License: repository LICENSE; Azure art retains its terms
+Report SHA256: bf79d7c792a7c20a2867152a06026a0dbe98e18026a30f903c54fd19ec18f457</pre><aside>用量未知时，即使部分费用可列，最终计划仍为null。</aside></div>
+<footer><span>SYNTHETIC DEMO · mobile-voice-app-lifecycle</span><span>7 / 7</span></footer></article></main></body></html>

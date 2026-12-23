@@ -1,0 +1,509 @@
+{
+  "topic": "mobile-voice-app-lifecycle",
+  "title": "Switching apps is not ending a cloud voice session",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "actual_device_trials": 0,
+  "first_audio_latency_ms": null,
+  "measured_background_continuity": null,
+  "sourceInputSha256": {
+    "mobile-lifecycle.mjs": "a088b078c0a1829ccdd25328881057203c8812abd2cf18762594882b09cfe198",
+    "mobile-lifecycle-controller.mjs": "e38dbb37e9056678cb1d26d4791f1bdd2a246d412fb1e81a80e68771d4f39f4e",
+    "mobile-lifecycle-page.json": "262adec0b5fd7d22e1a65a23d9bc3e90a1c8247592e50f3d356cfcbb323c6d0f",
+    "mobile-lifecycle-architecture.json": "47299e864fd762221f5e85ef73334e53c4eb9545b6fcaffb39d83e13ffe07e36"
+  },
+  "cases": [
+    {
+      "id": "foreground",
+      "input": {
+        "surface": "android-native",
+        "visibility": "visible",
+        "requestedMode": "foreground-only",
+        "userIntent": "continue",
+        "microphone": "granted",
+        "backgroundPath": "unknown",
+        "media": "live",
+        "cloudSession": "open",
+        "identity": "current",
+        "businessResult": "pending",
+        "usage": "pending"
+      },
+      "result": {
+        "status": "eligible-for-human-experience-review",
+        "blockers": [],
+        "localCaptureRecommendation": "review-current-path-no-automatic-start",
+        "cloudClosureConfirmed": false,
+        "finalUsageConfirmed": false,
+        "businessAction": "reconcile-original-operation-before-any-retry",
+        "automaticCaptureStarted": false,
+        "automaticBusinessReplay": false,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "warning": "These are synthetic review states, not OS permissions, device qualification or an execution grant."
+      }
+    },
+    {
+      "id": "hidden",
+      "input": {
+        "surface": "android-native",
+        "visibility": "hidden",
+        "requestedMode": "foreground-only",
+        "userIntent": "continue",
+        "microphone": "granted",
+        "backgroundPath": "unknown",
+        "media": "live",
+        "cloudSession": "open",
+        "identity": "current",
+        "businessResult": "pending",
+        "usage": "pending"
+      },
+      "result": {
+        "status": "hold-current-voice-experience",
+        "blockers": [
+          "foreground-mode-needs-visible-app"
+        ],
+        "localCaptureRecommendation": "review-current-path-no-automatic-start",
+        "cloudClosureConfirmed": false,
+        "finalUsageConfirmed": false,
+        "businessAction": "reconcile-original-operation-before-any-retry",
+        "automaticCaptureStarted": false,
+        "automaticBusinessReplay": false,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "warning": "These are synthetic review states, not OS permissions, device qualification or an execution grant."
+      }
+    },
+    {
+      "id": "native-background",
+      "input": {
+        "surface": "android-native",
+        "visibility": "hidden",
+        "requestedMode": "approved-background",
+        "userIntent": "continue",
+        "microphone": "granted",
+        "backgroundPath": "qualified",
+        "media": "live",
+        "cloudSession": "open",
+        "identity": "current",
+        "businessResult": "pending",
+        "usage": "pending"
+      },
+      "result": {
+        "status": "eligible-for-human-experience-review",
+        "blockers": [],
+        "localCaptureRecommendation": "review-current-path-no-automatic-start",
+        "cloudClosureConfirmed": false,
+        "finalUsageConfirmed": false,
+        "businessAction": "reconcile-original-operation-before-any-retry",
+        "automaticCaptureStarted": false,
+        "automaticBusinessReplay": false,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "warning": "These are synthetic review states, not OS permissions, device qualification or an execution grant."
+      }
+    },
+    {
+      "id": "end-unknown",
+      "input": {
+        "surface": "android-native",
+        "visibility": "visible",
+        "requestedMode": "foreground-only",
+        "userIntent": "end",
+        "microphone": "granted",
+        "backgroundPath": "unknown",
+        "media": "live",
+        "cloudSession": "unknown",
+        "identity": "current",
+        "businessResult": "pending",
+        "usage": "unknown"
+      },
+      "result": {
+        "status": "hold-current-voice-experience",
+        "blockers": [
+          "user-end-requested",
+          "cloud-session-not-open"
+        ],
+        "localCaptureRecommendation": "stop-local-capture",
+        "cloudClosureConfirmed": false,
+        "finalUsageConfirmed": false,
+        "businessAction": "reconcile-original-operation-before-any-retry",
+        "automaticCaptureStarted": false,
+        "automaticBusinessReplay": false,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "warning": "These are synthetic review states, not OS permissions, device qualification or an execution grant."
+      }
+    },
+    {
+      "id": "return-expired",
+      "input": {
+        "surface": "android-native",
+        "visibility": "visible",
+        "requestedMode": "foreground-only",
+        "userIntent": "continue",
+        "microphone": "granted",
+        "backgroundPath": "unknown",
+        "media": "live",
+        "cloudSession": "open",
+        "identity": "expired",
+        "businessResult": "unknown",
+        "usage": "pending"
+      },
+      "result": {
+        "status": "hold-current-voice-experience",
+        "blockers": [
+          "business-identity-not-current"
+        ],
+        "localCaptureRecommendation": "review-current-path-no-automatic-start",
+        "cloudClosureConfirmed": false,
+        "finalUsageConfirmed": false,
+        "businessAction": "reconcile-original-operation-before-any-retry",
+        "automaticCaptureStarted": false,
+        "automaticBusinessReplay": false,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "warning": "These are synthetic review states, not OS permissions, device qualification or an execution grant."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "id": "foreground-allocation",
+      "input": {
+        "cloudBilledMinutes": 12000,
+        "cloudMinuteRate": 0.08,
+        "appMaintenance": 300,
+        "deviceQa": 500,
+        "supportAllocation": 200,
+        "usageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "appAllocations": 1000,
+        "cloudComponent": 960,
+        "specifiedPlan": 1960,
+        "finalSpecifiedPlan": 1960,
+        "actualContractTco": null,
+        "measuredBackgroundContinuity": null,
+        "measuredResumeLatencyMs": null,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "note": "The billed-minute input is independent of page visibility, mute and local conversation duration."
+      }
+    },
+    {
+      "id": "native-allocation",
+      "input": {
+        "cloudBilledMinutes": 12000,
+        "cloudMinuteRate": 0.08,
+        "appMaintenance": 500,
+        "deviceQa": 1200,
+        "supportAllocation": 300,
+        "usageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "appAllocations": 2000,
+        "cloudComponent": 960,
+        "specifiedPlan": 2960,
+        "finalSpecifiedPlan": 2960,
+        "actualContractTco": null,
+        "measuredBackgroundContinuity": null,
+        "measuredResumeLatencyMs": null,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "note": "The billed-minute input is independent of page visibility, mute and local conversation duration."
+      }
+    },
+    {
+      "id": "confirmed-lower-billing",
+      "input": {
+        "cloudBilledMinutes": 10000,
+        "cloudMinuteRate": 0.08,
+        "appMaintenance": 300,
+        "deviceQa": 500,
+        "supportAllocation": 200,
+        "usageReconciled": true
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "appAllocations": 1000,
+        "cloudComponent": 800,
+        "specifiedPlan": 1800,
+        "finalSpecifiedPlan": 1800,
+        "actualContractTco": null,
+        "measuredBackgroundContinuity": null,
+        "measuredResumeLatencyMs": null,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "note": "The billed-minute input is independent of page visibility, mute and local conversation duration."
+      }
+    },
+    {
+      "id": "unconfirmed-billing",
+      "input": {
+        "cloudBilledMinutes": 12000,
+        "cloudMinuteRate": 0.08,
+        "appMaintenance": 300,
+        "deviceQa": 500,
+        "supportAllocation": 200,
+        "usageReconciled": false
+      },
+      "result": {
+        "provenance": "synthetic",
+        "allRatesHypothetical": true,
+        "appAllocations": 1000,
+        "cloudComponent": 960,
+        "specifiedPlan": 1960,
+        "finalSpecifiedPlan": null,
+        "actualContractTco": null,
+        "measuredBackgroundContinuity": null,
+        "measuredResumeLatencyMs": null,
+        "actualDeviceTrials": 0,
+        "providerCalls": 0,
+        "note": "The billed-minute input is independent of page visibility, mute and local conversation duration."
+      }
+    }
+  ],
+  "verified_date": "2026-12-23",
+  "sources": [
+    "https://docs.livekit.io/transport/sdk-platforms/swift/",
+    "https://developer.apple.com/documentation/xcode/configuring-background-execution-modes.md",
+    "https://developer.android.com/develop/background-work/services/fgs/restrictions-bg-start",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API",
+    "https://docs.retellai.com/deploy/native-web-call"
+  ],
+  "sdk_release_metadata": [
+    {
+      "sdk": "LiveKit Swift",
+      "tag": "2.21.0",
+      "published_at": "2026-12-07T14:49:28Z"
+    },
+    {
+      "sdk": "LiveKit Android",
+      "tag": "v2.32.0",
+      "published_at": "2026-12-09T18:05:47Z"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MOBILE ENTERPRISE VOICE",
+      "headline": "App visibility, media and business results are 3 different facts",
+      "subtitle": "Select browser or native by the required complete lifecycle.",
+      "columns": [
+        {
+          "title": "Choices",
+          "lines": [
+            "Browser / PWA",
+            "iOS / Android native",
+            "Cross-platform native",
+            "Qualified bounded sessions"
+          ]
+        },
+        {
+          "title": "Synthetic inputs",
+          "code": "{\"visibility\":\"hidden\",\n\"media\":\"live\",\n\"cloudSession\":\"open\",\n\"business\":\"pending\"}"
+        },
+        {
+          "title": "Evidence",
+          "lines": [
+            "Actual devices: 0",
+            "Resume latency: null",
+            "Power: unmeasured",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · No background microphone, permission change or real cloud session."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SWITCH TO BUSINESS APP",
+      "headline": "A live connection does not qualify a hidden foreground-only app",
+      "subtitle": "User intent, OS lifecycle and product paths need independent review.",
+      "quote": "The technician switches to the parts app. Can the assistant keep listening and place the order?",
+      "decisions": [
+        {
+          "field": "Capture",
+          "answer": "Review the actual approved app/OS path",
+          "evidence": "a granted flag alone is insufficient",
+          "action": "Confirm"
+        },
+        {
+          "field": "Business",
+          "answer": "Reconcile pending operations, never replay automatically",
+          "evidence": "page return is not renewed identity",
+          "action": "Send to a human"
+        },
+        {
+          "field": "Billing",
+          "answer": "Read final provider usage independently",
+          "evidence": "hidden/mute is not closure",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "No actual device authorization or business action is performed by this planner."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "5 fixtures keep local stop, cloud closure and identity separate",
+      "subtitle": "Deterministic application review, not speech-model scoring.",
+      "headers": [
+        "SCENARIO",
+        "DECLARED CHANGE",
+        "LOCAL REVIEW",
+        "EXTERNAL ACTION"
+      ],
+      "rows": [
+        [
+          "foreground",
+          "visible / continue",
+          "eligible-for-human-experience-review",
+          "none"
+        ],
+        [
+          "hidden",
+          "hidden / continue",
+          "hold-current-voice-experience",
+          "none"
+        ],
+        [
+          "native-background",
+          "hidden / continue",
+          "eligible-for-human-experience-review",
+          "none"
+        ],
+        [
+          "end-unknown",
+          "visible / end",
+          "hold-current-voice-experience",
+          "none"
+        ],
+        [
+          "return-expired",
+          "visible / continue",
+          "hold-current-voice-experience",
+          "none"
+        ]
+      ],
+      "notes": [
+        "✕ A hidden foreground-only route, unknown closure or expired identity never becomes automatic success."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Current identity is required again when the task resumes",
+      "subtitle": "Keep the original business attempt, not a new order replay.",
+      "input": "{\n  \"surface\": \"android-native\",\n  \"visibility\": \"visible\",\n  \"requestedMode\": \"foreground-only\",\n  \"userIntent\": \"continue\",\n  \"microphone\": \"granted\",\n  \"backgroundPath\": \"unknown\",\n  \"media\": \"live\",\n  \"cloudSession\": \"open\",\n  \"identity\": \"expired\",\n  \"businessResult\": \"unknown\",\n  \"usage\": \"pending\"\n}",
+      "transition": "deterministic review, no OS or model calls",
+      "verifier": "Visible app != renewed business identity\nLive media != completed original operation\nPending/unknown -> reconcile original result\n<answer> no capture start, business replay or cloud closure inferred",
+      "notes": [
+        "A native SDK and a permission declaration do not certify every device/OS combination."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "User stop halts the local plan while cloud closure stays unknown",
+      "subtitle": "Changing one UI state cannot settle the other ledgers.",
+      "headers": [
+        "QUESTION / ANSWER",
+        "CONTINUE",
+        "END REQUESTED",
+        "CHANGE (PTS)"
+      ],
+      "rows": [
+        [
+          "Local capture",
+          "review only",
+          "stop-local-capture",
+          "not a score"
+        ],
+        [
+          "Cloud closure confirmed",
+          "false",
+          "false",
+          "not inferred"
+        ],
+        [
+          "Final usage confirmed",
+          "false",
+          "false",
+          "not inferred"
+        ],
+        [
+          "Business replay",
+          "false",
+          "false",
+          "never automatic"
+        ]
+      ],
+      "notes": [
+        "These states are fixtures; actual device and service receipts are still required."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Background continuity and resume latency remain unmeasured",
+      "subtitle": "Browser checks are not mobile hardware tests.",
+      "unmeasured": true,
+      "headers": [
+        "CONDITION",
+        "BROWSER/PWA",
+        "NATIVE",
+        "BUSINESS RESULT"
+      ],
+      "rows": [
+        [
+          "App switch",
+          "not measured",
+          "not measured",
+          "reconcile separately"
+        ],
+        [
+          "Screen lock / permission change",
+          "not measured",
+          "not measured",
+          "not inferred"
+        ],
+        [
+          "1 / 10 / 40 sessions",
+          "not measured",
+          "not measured",
+          "not inferred"
+        ]
+      ],
+      "notes": [
+        "No battery, reconnection-time or always-on guarantee is claimed."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "USD 1,960 is a hypothetical partial plan, not a mobile-platform winner",
+      "subtitle": "12,000 declared billed minutes; UI visibility never supplies that number.",
+      "good": [
+        "User-visible start/end",
+        "Exact OS/SDK qualification",
+        "Separate business reconciliation",
+        "Explicit billed minutes"
+      ],
+      "bad": [
+        "Hidden means disconnected/free",
+        "Permission flag bypasses OS rules",
+        "Return means authorized replay",
+        "Static UI passed means device qualified"
+      ],
+      "readiness": "SYNTHETIC DEMO · all rates hypothetical\nCloud 12000 * 0.08 = 960; app allocations 1000\nSpecified 1960 USD; actual TCO null\nNo devices, microphone or provider calls\nSource: mobile-lifecycle.mjs + bilingual FAQ\nLicense: repository LICENSE; Azure art retains its terms",
+      "notes": [
+        "Unknown usage keeps the final plan null, even when some components are known."
+      ]
+    }
+  ]
+}
