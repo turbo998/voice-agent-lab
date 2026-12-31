@@ -1,0 +1,355 @@
+{
+  "schema": "voice-outcome-study/1",
+  "shift_date": "2026-12-31",
+  "topic": "voice-durable-resolution",
+  "generatedAt": "2026-12-31T15:18:56.449Z",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "realFirstAudioMs": null,
+  "realP95Ms": null,
+  "realQuality": null,
+  "realTokens": null,
+  "fixtureCount": 6,
+  "fixtures": [
+    {
+      "id": "no-receipt",
+      "input": {
+        "authoritativeReceipt": false,
+        "observationComplete": false,
+        "sameCaseRecontact": false,
+        "customerNotified": true
+      },
+      "expected": "business-result-unverified",
+      "actual": "business-result-unverified",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "immature",
+      "input": {
+        "authoritativeReceipt": true,
+        "observationComplete": false,
+        "sameCaseRecontact": false,
+        "customerNotified": true
+      },
+      "expected": "await-observation-window",
+      "actual": "await-observation-window",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "reopened",
+      "input": {
+        "authoritativeReceipt": true,
+        "observationComplete": true,
+        "sameCaseRecontact": true,
+        "customerNotified": true
+      },
+      "expected": "reopened-not-durable-resolution",
+      "actual": "reopened-not-durable-resolution",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "unknown-recontact",
+      "input": {
+        "authoritativeReceipt": true,
+        "observationComplete": true,
+        "sameCaseRecontact": null,
+        "customerNotified": true
+      },
+      "expected": "recontact-status-unknown",
+      "actual": "recontact-status-unknown",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "notify",
+      "input": {
+        "authoritativeReceipt": true,
+        "observationComplete": true,
+        "sameCaseRecontact": false,
+        "customerNotified": false
+      },
+      "expected": "notify-confirmed-outcome",
+      "actual": "notify-confirmed-outcome",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "candidate",
+      "input": {
+        "authoritativeReceipt": true,
+        "observationComplete": true,
+        "sameCaseRecontact": false,
+        "customerNotified": true
+      },
+      "expected": "durable-resolution-candidate",
+      "actual": "durable-resolution-candidate",
+      "provenance": "synthetic_offline_rule"
+    }
+  ],
+  "costInput": {
+    "minutes": 10000,
+    "uniqueCases": 2000,
+    "resolvedCandidates": 1500,
+    "reopenedCases": 300,
+    "variablePerMinute": 0.06,
+    "fixed": 400,
+    "recontactMinutes": 1200,
+    "handoffMinutes": 1000,
+    "backend": null,
+    "humanPerMinute": null,
+    "renderer": null,
+    "observationComplete": true
+  },
+  "cost": {
+    "knownSubtotal": 1072,
+    "missing": [
+      "backend",
+      "humanPerMinute",
+      "renderer"
+    ],
+    "total": null,
+    "durableResolved": 1200,
+    "costPerDurableResolution": null,
+    "observedWindow": "synthetic_complete_window",
+    "realSpeechLatencyMs": null,
+    "contractTco": null
+  },
+  "thresholdInput": {
+    "selfFixed": 3000,
+    "managedFixed": 500,
+    "selfVariable": 0.03,
+    "managedVariable": 0.08
+  },
+  "breakEven": {
+    "minutes": 50000,
+    "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+  },
+  "sensitivity": [
+    {
+      "reopenedCases": 0,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 0,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1500,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 150,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 150,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1350,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 300,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 300,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1200,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 600,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 600,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 900,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    }
+  ],
+  "refinement": null,
+  "sources": [
+    {
+      "id": "R1",
+      "title": "Retell webhooks and final transfer costs",
+      "url": "https://docs.retellai.com/features/webhook-overview.md",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "Agent call_ended/call_analyzed may precede final telephony cost; transfer_ended is not in the default voice webhook list."
+    },
+    {
+      "id": "R2",
+      "title": "Retell duration and usage billing",
+      "url": "https://docs.retellai.com/accounts/billing-exceptions.md",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "Original/transfer agents can overlap; telephony continues after the agent leaves. Worked prices are examples, not current enterprise quotes."
+    },
+    {
+      "id": "L2",
+      "title": "LiveKit custom observability",
+      "url": "https://docs.livekit.io/testing/observability/build.md",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "Hooks, trace exports and Egress have different destinations. Collecting your own data does not turn off Cloud Agent insights."
+    },
+    {
+      "id": "L3",
+      "title": "LiveKit Gemini exact adapter surface",
+      "url": "https://docs.livekit.io/agents/models/realtime/gemini/",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "LiveKit Inference versus Google plugin, realtime classes and languages differ; provider-family support does not establish exact-path compatibility."
+    },
+    {
+      "id": "A1",
+      "title": "Azure Voice Live transcription sessions",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-30T18:07:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Transcription-only sessions need no chat agent/TTS; partial results, diarization and data-zone scopes depend on model. Not a complete QA workflow."
+    },
+    {
+      "id": "A4",
+      "title": "Azure Voice Live overview",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-30T18:07:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Native/cascaded model choices and separate speech features exist; validate model, voice, region and processing scope, not generic service branding."
+    },
+    {
+      "id": "A5",
+      "title": "ACS lifecycle eligibility",
+      "url": "https://learn.microsoft.com/en-us/azure/communication-services/overview",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-09-23T17:12:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Retiring services cannot be accessed through new resources from 2026-10-23; eligible Teams and existing transition workloads are separate cases."
+    },
+    {
+      "id": "D1",
+      "title": "Deepgram pricing verification gap",
+      "url": "https://deepgram.com/pricing",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "status": "refresh_rate_limited_429",
+      "finding": "Current pricing refresh returned 429. No current Deepgram price is asserted in this study; calculators use hypothetical rates."
+    },
+    {
+      "id": "E1",
+      "title": "ElevenAPI published component pricing",
+      "url": "https://elevenlabs.io/pricing/api",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "TTS character and STT-hour meters differ; vendor latency figures are not independent end-to-end measurements or customer SLA."
+    },
+    {
+      "id": "REL1",
+      "title": "LiveKit last observed stable release",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-22T21:06:19Z",
+      "dateMeaning": "release_published",
+      "finding": "Official Releases API still lists this stable release; no December 31 release claim."
+    },
+    {
+      "id": "REL2",
+      "title": "Pipecat last observed stable release",
+      "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-18T04:07:17Z",
+      "dateMeaning": "release_published",
+      "finding": "Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs."
+    }
+  ],
+  "environment": {
+    "runtime": "v26.13.0",
+    "os": "win32",
+    "architecture": "arm64",
+    "execution": "offline arithmetic and business rules; no inference hardware"
+  }
+}

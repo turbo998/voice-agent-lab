@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Voice-support procurement: include recontacts in cost per durable resolution</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ARCHITECTURE</small><h1>call_ended closes a call stage, not the business case or its final cost ledger.</h1><p>An AI promises a billing correction and transfers the call, but the customer calls again the next day. Deflection and per-minute prices overstate resolution and undercount transfer/retry costs.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>SCENARIO / GATES</h3>
+<p>Identity / billing rights</p><p>Case maturity / reopen rule</p><p>Final usage reconciliation</p></section><section><h3>SYNTHETIC INPUT</h3>
+<pre>{
+  &quot;authoritativeReceipt&quot;: true,
+  &quot;observationComplete&quot;: false,
+  &quot;sameCaseRecontact&quot;: false,
+  &quot;customerNotified&quot;: true
+}</pre></section><section><h3>KNOWN / UNKNOWN</h3>
+<p>Offline fixtures: 6</p><p>Real latency: unknown</p><p>Real quality: unknown</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside><aside>Runtime v26.13.0 / win32 / arm64; no inference hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: BUSINESS EVIDENCE</small><h1>Verify authoritative evidence before announcing the current outcome</h1><p>An AI promises a billing correction and transfers the call, but the customer calls again the next day. Deflection and per-minute prices overstate resolution and undercount transfer/retry costs.</p></header>
+<div class="evidence"><blockquote>Voice-support procurement: include recontacts in cost per durable resolution</blockquote><section class="decision">
+<b>no-receipt</b> <span class="pill">choice</span><p>business-result-unverified</p>
+<small>deterministic synthetic rule · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>immature</b> <span class="pill">choice</span><p>await-observation-window</p>
+<small>deterministic synthetic rule · Confidence: not measured · Confirm</small></section><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I CHECKED</small><h1>6 offline business cases, zero model calls</h1><p>Expected vs deterministic action; not model answer/score.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>EXPECTED</th><th>OFFLINE ACTION</th><th>STATUS</th></tr></thead><tbody><tr><td>no-receipt</td><td>business-result-unverified</td><td>business-result-unverified</td><td>fixture passed</td></tr><tr><td>immature</td><td>await-observation-window</td><td>await-observation-window</td><td>fixture passed</td></tr><tr><td>reopened</td><td>reopened-not-durable-resolution</td><td>reopened-not-durable-resolution</td><td>fixture passed</td></tr><tr><td>unknown-recontact</td><td>recontact-status-unknown</td><td>recontact-status-unknown</td><td>fixture passed</td></tr><tr><td>notify</td><td>notify-confirmed-outcome</td><td>notify-confirmed-outcome</td><td>fixture passed</td></tr><tr><td>candidate</td><td>durable-resolution-candidate</td><td>durable-resolution-candidate</td><td>fixture passed</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Business revisions and receipts, not media state, support approval</h1><p>Sealed contract → offline rule</p></header>
+<div class="evidence"><pre>{
+  &quot;authoritativeReceipt&quot;: true,
+  &quot;observationComplete&quot;: false,
+  &quot;sameCaseRecontact&quot;: false,
+  &quot;customerNotified&quot;: true
+}</pre><p class="arrow">↓ offline deterministic verifier; no provider</p><pre>assert(provider_calls === 0)
+assert(realP95Ms === null)
+assert(actual === expected)
+&lt;answer&gt;</pre><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>SENSITIVITY CHECK</small><h1>More reopenings reduce the durable denominator</h1><p>Synthetic support cohort; not model robustness.</p></header>
+<div class="evidence"><table><thead><tr><th>REOPENED</th><th>CANDIDATES</th><th>DURABLE</th><th>FULL COST</th></tr></thead><tbody><tr><td>0</td><td>1500</td><td>1500</td><td>unknown</td></tr><tr><td>150</td><td>1500</td><td>1350</td><td>unknown</td></tr><tr><td>300</td><td>1500</td><td>1200</td><td>unknown</td></tr><tr><td>600</td><td>1500</td><td>900</td><td>unknown</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY · UNMEASURED</small><h1>Clock audibility, useful answers and completion separately</h1><p>No latency bars: no live measurements.</p></header>
+<div class="evidence"><table><thead><tr><th>CLOCK</th><th>STATUS</th></tr></thead><tbody><tr><td>client first audible</td><td>unknown</td></tr><tr><td>first useful answer</td><td>unknown</td></tr><tr><td>business / human receipt</td><td>not measured</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside><aside>Component P95 values must not be added; filler is not business completion.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Reviewable architecture; procurement and real speech still require a PoC</h1><p>call_ended closes a call stage, not the business case or its final cost ledger.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Identity / billing rights</p><p>Case maturity / reopen rule</p><p>Final usage reconciliation</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Claiming SLA from synthetic costs</p><p>Ranking models from framework docs</p></section></div><pre>provider_calls=0
+Real speech / quality / tokens: null
+Source IDs: R1, R2, A1, L2, REL1, REL2
+Summary SHA256: 83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993
+Report SHA256: 693cbea283adcc31ee69a8a69c26c50d35aeb76193f3d1e7450aaf4e9e1edcf4</pre><aside>SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-durable-resolution</span><span>7 / 7</span></footer></article></main></body></html>

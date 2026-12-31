@@ -1,0 +1,215 @@
+{
+  "topic": "voice-durable-resolution",
+  "title": "Voice-support procurement: include recontacts in cost per durable resolution",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "call_ended closes a call stage, not the business case or its final cost ledger.",
+      "subtitle": "An AI promises a billing correction and transfers the call, but the customer calls again the next day. Deflection and per-minute prices overstate resolution and undercount transfer/retry costs.",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "Identity / billing rights",
+            "Case maturity / reopen rule",
+            "Final usage reconciliation"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false,\n  \"customerNotified\": true\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "Verify authoritative evidence before announcing the current outcome",
+      "subtitle": "An AI promises a billing correction and transfers the call, but the customer calls again the next day. Deflection and per-minute prices overstate resolution and undercount transfer/retry costs.",
+      "quote": "Voice-support procurement: include recontacts in cost per durable resolution",
+      "decisions": [
+        {
+          "field": "no-receipt",
+          "answer": "business-result-unverified",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "immature",
+          "answer": "await-observation-window",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6 offline business cases, zero model calls",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "no-receipt",
+          "business-result-unverified",
+          "business-result-unverified",
+          "fixture passed"
+        ],
+        [
+          "immature",
+          "await-observation-window",
+          "await-observation-window",
+          "fixture passed"
+        ],
+        [
+          "reopened",
+          "reopened-not-durable-resolution",
+          "reopened-not-durable-resolution",
+          "fixture passed"
+        ],
+        [
+          "unknown-recontact",
+          "recontact-status-unknown",
+          "recontact-status-unknown",
+          "fixture passed"
+        ],
+        [
+          "notify",
+          "notify-confirmed-outcome",
+          "notify-confirmed-outcome",
+          "fixture passed"
+        ],
+        [
+          "candidate",
+          "durable-resolution-candidate",
+          "durable-resolution-candidate",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Business revisions and receipts, not media state, support approval",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false,\n  \"customerNotified\": true\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "More reopenings reduce the durable denominator",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "Clock audibility, useful answers and completion separately",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Reviewable architecture; procurement and real speech still require a PoC",
+      "subtitle": "call_ended closes a call stage, not the business case or its final cost ledger.",
+      "good": [
+        "Identity / billing rights",
+        "Case maturity / reopen rule",
+        "Final usage reconciliation"
+      ],
+      "bad": [
+        "Claiming SLA from synthetic costs",
+        "Ranking models from framework docs"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R1, R2, A1, L2, REL1, REL2\nSummary SHA256: 83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    }
+  ]
+}

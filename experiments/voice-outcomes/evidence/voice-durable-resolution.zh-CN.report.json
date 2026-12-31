@@ -1,0 +1,215 @@
+{
+  "topic": "voice-durable-resolution",
+  "title": "智能客服采购：挂断后的再次求助怎样计入真实解决成本？",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "call_ended证明通话阶段结束，不证明业务解决，也不证明费用已最终结清。",
+      "subtitle": "客服已承诺修正账单并把电话转给人工；客户第二天仍为同一问题来电。只看AI拦截率和单分钟价格，会同时高估解决率、低估转接与重试成本。",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "身份/账单权限",
+            "case观察窗与复开定义",
+            "最终用量核对"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false,\n  \"customerNotified\": true\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "先核对权威证据，再播报当前结果",
+      "subtitle": "客服已承诺修正账单并把电话转给人工；客户第二天仍为同一问题来电。只看AI拦截率和单分钟价格，会同时高估解决率、低估转接与重试成本。",
+      "quote": "智能客服采购：挂断后的再次求助怎样计入真实解决成本？",
+      "decisions": [
+        {
+          "field": "no-receipt",
+          "answer": "business-result-unverified",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "immature",
+          "answer": "await-observation-window",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6个离线业务样例，0次模型调用",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "no-receipt",
+          "business-result-unverified",
+          "business-result-unverified",
+          "fixture passed"
+        ],
+        [
+          "immature",
+          "await-observation-window",
+          "await-observation-window",
+          "fixture passed"
+        ],
+        [
+          "reopened",
+          "reopened-not-durable-resolution",
+          "reopened-not-durable-resolution",
+          "fixture passed"
+        ],
+        [
+          "unknown-recontact",
+          "recontact-status-unknown",
+          "recontact-status-unknown",
+          "fixture passed"
+        ],
+        [
+          "notify",
+          "notify-confirmed-outcome",
+          "notify-confirmed-outcome",
+          "fixture passed"
+        ],
+        [
+          "candidate",
+          "durable-resolution-candidate",
+          "durable-resolution-candidate",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "业务版本和回执是批准依据，不是语音流状态",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false,\n  \"customerNotified\": true\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "同一候选解决数，复开越多分母越小",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "首可听、有用答复和业务完成分别计时",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "架构可复核；采购资格和真实语音仍待PoC",
+      "subtitle": "call_ended证明通话阶段结束，不证明业务解决，也不证明费用已最终结清。",
+      "good": [
+        "身份/账单权限",
+        "case观察窗与复开定义",
+        "最终用量核对"
+      ],
+      "bad": [
+        "用合成成本宣布生产SLA",
+        "把框架文档当独立模型排名"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R1, R2, A1, L2, REL1, REL2\nSummary SHA256: 83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    }
+  ]
+}
