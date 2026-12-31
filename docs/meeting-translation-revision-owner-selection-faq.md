@@ -101,7 +101,7 @@ LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/
 | private | no-private-delivery | no-private-delivery |
 | human | human-interpreter-controls-output | human-interpreter-controls-output |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/meeting-translation-revision-owner.summary.json) · SHA256 `7d3d23aa3f8d970d7fc6c84a6eafa5ac651566b8809134d16d28fbacee4e3b47`. 重复布尔扰动不增加真实客户或模型样本数。
+[Sealed summary](../experiments/voice-outcomes/evidence/meeting-translation-revision-owner.summary.json) · SHA256 `3a13ff8849a4e644fb731979795dd93db892621b507a1fe9ec67c218168d83e3`. 重复布尔扰动不增加真实客户或模型样本数。
 
 ## 🛠️ 售前与上线验收Checklist
 

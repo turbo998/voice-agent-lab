@@ -1,0 +1,215 @@
+{
+  "topic": "coaching-audio-purpose-deletion",
+  "title": "Sales coaching: does practice-audio consent authorize performance reuse?",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "Practice capture, coaching feedback and HR performance are different purposes; deletion needs per-system receipts.",
+      "subtitle": "Practice audio/transcripts are copied to a managed platform, tracing backend and enterprise storage. A learner withdraws consent; deleting one file cannot establish deletion everywhere.",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "Current capture consent",
+            "Feedback / performance purpose",
+            "Copy / deletion inventory"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"currentConsent\": true,\n  \"purposeApproved\": true,\n  \"deletionRequested\": false\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "Verify authoritative evidence before announcing the current outcome",
+      "subtitle": "Practice audio/transcripts are copied to a managed platform, tracing backend and enterprise storage. A learner withdraws consent; deleting one file cannot establish deletion everywhere.",
+      "quote": "Sales coaching: does practice-audio consent authorize performance reuse?",
+      "decisions": [
+        {
+          "field": "bounded",
+          "answer": "consented-bounded-coaching",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "withdraw",
+          "answer": "stop-new-coaching-capture",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6 offline business cases, zero model calls",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "bounded",
+          "consented-bounded-coaching",
+          "consented-bounded-coaching",
+          "fixture passed"
+        ],
+        [
+          "withdraw",
+          "stop-new-coaching-capture",
+          "stop-new-coaching-capture",
+          "fixture passed"
+        ],
+        [
+          "wrong-purpose",
+          "no-performance-reuse",
+          "no-performance-reuse",
+          "fixture passed"
+        ],
+        [
+          "unknown-storage",
+          "review-all-storage-scopes",
+          "review-all-storage-scopes",
+          "fixture passed"
+        ],
+        [
+          "delete-withdrawn",
+          "deletion-pending-per-system",
+          "deletion-pending-per-system",
+          "fixture passed"
+        ],
+        [
+          "scoped-deleted",
+          "scoped-deletion-receipts-complete",
+          "scoped-deletion-receipts-complete",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Business revisions and receipts, not media state, support approval",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"currentConsent\": true,\n  \"purposeApproved\": true,\n  \"deletionRequested\": false,\n  \"appDeletionReceipt\": true,\n  \"providerDeletionReceipt\": false,\n  \"downstreamDeletionReceipt\": false,\n  \"storageScopesKnown\": true\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "More reopenings reduce the durable denominator",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "Clock audibility, useful answers and completion separately",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Reviewable architecture; procurement and real speech still require a PoC",
+      "subtitle": "Practice capture, coaching feedback and HR performance are different purposes; deletion needs per-system receipts.",
+      "good": [
+        "Current capture consent",
+        "Feedback / performance purpose",
+        "Copy / deletion inventory"
+      ],
+      "bad": [
+        "Claiming SLA from synthetic costs",
+        "Ranking models from framework docs"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R3, R4, L1, L2, A1, REL1, REL2\nSummary SHA256: a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    }
+  ]
+}

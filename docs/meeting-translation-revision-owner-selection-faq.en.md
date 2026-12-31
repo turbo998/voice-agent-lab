@@ -101,7 +101,7 @@ Track client first-audible audio, first useful business answer, tool completion 
 | private | no-private-delivery | no-private-delivery |
 | human | human-interpreter-controls-output | human-interpreter-controls-output |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/meeting-translation-revision-owner.summary.json) · SHA256 `7d3d23aa3f8d970d7fc6c84a6eafa5ac651566b8809134d16d28fbacee4e3b47`. Boolean perturbations do not add real customer/model samples.
+[Sealed summary](../experiments/voice-outcomes/evidence/meeting-translation-revision-owner.summary.json) · SHA256 `3a13ff8849a4e644fb731979795dd93db892621b507a1fe9ec67c218168d83e3`. Boolean perturbations do not add real customer/model samples.
 
 ## 🛠️ Presales and launch checklist
 

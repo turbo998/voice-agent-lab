@@ -1,0 +1,215 @@
+{
+  "topic": "coaching-audio-purpose-deletion",
+  "title": "销售陪练上线：同意练习录音是否等于同意绩效复用？",
+  "locale": "zh-CN",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "练习录音、教练反馈与HR绩效是不同用途；删除回执也必须逐系统核对。",
+      "subtitle": "陪练团队把语音与转写同步到托管平台、追踪系统和企业存储，学员随后撤回同意。只删除自己的文件却宣布“全部删除”，会掩盖仍在平台和导出中的副本。",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "当前采集同意",
+            "反馈/绩效用途批准",
+            "副本与删除范围"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"currentConsent\": true,\n  \"purposeApproved\": true,\n  \"deletionRequested\": false\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "先核对权威证据，再播报当前结果",
+      "subtitle": "陪练团队把语音与转写同步到托管平台、追踪系统和企业存储，学员随后撤回同意。只删除自己的文件却宣布“全部删除”，会掩盖仍在平台和导出中的副本。",
+      "quote": "销售陪练上线：同意练习录音是否等于同意绩效复用？",
+      "decisions": [
+        {
+          "field": "bounded",
+          "answer": "consented-bounded-coaching",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "withdraw",
+          "answer": "stop-new-coaching-capture",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6个离线业务样例，0次模型调用",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "bounded",
+          "consented-bounded-coaching",
+          "consented-bounded-coaching",
+          "fixture passed"
+        ],
+        [
+          "withdraw",
+          "stop-new-coaching-capture",
+          "stop-new-coaching-capture",
+          "fixture passed"
+        ],
+        [
+          "wrong-purpose",
+          "no-performance-reuse",
+          "no-performance-reuse",
+          "fixture passed"
+        ],
+        [
+          "unknown-storage",
+          "review-all-storage-scopes",
+          "review-all-storage-scopes",
+          "fixture passed"
+        ],
+        [
+          "delete-withdrawn",
+          "deletion-pending-per-system",
+          "deletion-pending-per-system",
+          "fixture passed"
+        ],
+        [
+          "scoped-deleted",
+          "scoped-deletion-receipts-complete",
+          "scoped-deletion-receipts-complete",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "业务版本和回执是批准依据，不是语音流状态",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"currentConsent\": true,\n  \"purposeApproved\": true,\n  \"deletionRequested\": false,\n  \"appDeletionReceipt\": true,\n  \"providerDeletionReceipt\": false,\n  \"downstreamDeletionReceipt\": false,\n  \"storageScopesKnown\": true\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "同一候选解决数，复开越多分母越小",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "首可听、有用答复和业务完成分别计时",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "架构可复核；采购资格和真实语音仍待PoC",
+      "subtitle": "练习录音、教练反馈与HR绩效是不同用途；删除回执也必须逐系统核对。",
+      "good": [
+        "当前采集同意",
+        "反馈/绩效用途批准",
+        "副本与删除范围"
+      ],
+      "bad": [
+        "用合成成本宣布生产SLA",
+        "把框架文档当独立模型排名"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R3, R4, L1, L2, A1, REL1, REL2\nSummary SHA256: a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
+      ]
+    }
+  ]
+}

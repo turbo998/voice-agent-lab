@@ -270,7 +270,7 @@ renderScenario();renderCost();</script></body></html>`;
     provider_calls: 0, summary_sha256: seal, cards: [
       { eyebrow: "HANDS-ON · ARCHITECTURE", headline: text(t.finding, zh), subtitle: text(t.pain, zh),
         columns: [{ title: "SCENARIO / GATES", lines: zh ? t.controls : t.controlsEn },
-          { title: "SYNTHETIC INPUT", code: JSON.stringify(t.initial, null, 2) },
+          { title: "SYNTHETIC INPUT", code: JSON.stringify(Object.fromEntries(Object.entries(t.initial).slice(0, 3)), null, 2) },
           { title: "KNOWN / UNKNOWN", lines: [`Offline fixtures: ${fixtureRows.length}`, "Real latency: unknown", "Real quality: unknown", "Provider calls: 0"] }],
         notes: [...notes, `Runtime ${process.version} / ${process.platform} / ${process.arch}; no inference hardware.`] },
       { eyebrow: "SCENARIO: BUSINESS EVIDENCE", headline: zh ? "先核对权威证据，再播报当前结果" : "Verify authoritative evidence before announcing the current outcome",

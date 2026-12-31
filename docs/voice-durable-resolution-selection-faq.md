@@ -101,7 +101,7 @@ LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/
 | notify | notify-confirmed-outcome | notify-confirmed-outcome |
 | candidate | durable-resolution-candidate | durable-resolution-candidate |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `286c02af0f528b7897e08dc4cf74267d94d9c191a07d5c8f3f971397c9f82733`. 重复布尔扰动不增加真实客户或模型样本数。
+[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7`. 重复布尔扰动不增加真实客户或模型样本数。
 
 ## 🛠️ 售前与上线验收Checklist
 

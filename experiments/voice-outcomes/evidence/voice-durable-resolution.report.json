@@ -5,7 +5,7 @@
   "provenance": "synthetic",
   "independently_reproduced": false,
   "provider_calls": 0,
-  "summary_sha256": "286c02af0f528b7897e08dc4cf74267d94d9c191a07d5c8f3f971397c9f82733",
+  "summary_sha256": "171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7",
   "cards": [
     {
       "eyebrow": "HANDS-ON · ARCHITECTURE",
@@ -22,7 +22,7 @@
         },
         {
           "title": "SYNTHETIC INPUT",
-          "code": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false,\n  \"customerNotified\": true\n}"
+          "code": "{\n  \"authoritativeReceipt\": true,\n  \"observationComplete\": false,\n  \"sameCaseRecontact\": false\n}"
         },
         {
           "title": "KNOWN / UNKNOWN",
@@ -206,7 +206,7 @@
         "Claiming SLA from synthetic costs",
         "Ranking models from framework docs"
       ],
-      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R1, R2, A1, L2, REL1, REL2\nSummary SHA256: 286c02af0f528b7897e08dc4cf74267d94d9c191a07d5c8f3f971397c9f82733",
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R1, R2, A1, L2, REL1, REL2\nSummary SHA256: 171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7",
       "notes": [
         "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
       ]

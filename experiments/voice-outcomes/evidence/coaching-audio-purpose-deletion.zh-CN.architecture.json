@@ -1,0 +1,169 @@
+{
+  "title": "语音体验与业务结果分层",
+  "description": "练习录音、教练反馈与HR绩效是不同用途；删除回执也必须逐系统核对。",
+  "subtitle": "当前采集同意 / 反馈/绩效用途批准 / 副本与删除范围",
+  "nodes": [
+    {
+      "x": 40,
+      "y": 145,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "用户与多渠道",
+        "浏览器、移动端、电话"
+      ]
+    },
+    {
+      "x": 500,
+      "y": 145,
+      "width": 430,
+      "height": 160,
+      "icon": "03438-icon-service-Azure-OpenAI.svg",
+      "lines": [
+        "Azure OpenAI",
+        "原生语音候选",
+        "其它云仅文字候选"
+      ]
+    },
+    {
+      "x": 40,
+      "y": 430,
+      "width": 370,
+      "height": 170,
+      "icon": "10042-icon-service-API-Management-Services.svg",
+      "lines": [
+        "Azure API Management",
+        "应用侧权限与请求",
+        "对象级业务校验"
+      ]
+    },
+    {
+      "x": 500,
+      "y": 430,
+      "width": 430,
+      "height": 170,
+      "icon": "00797-icon-service-Speech-Services.svg",
+      "lines": [
+        "Azure Speech",
+        "受控文本 / 转写 / TTS",
+        "只用适格的具体功能"
+      ]
+    },
+    {
+      "x": 1010,
+      "y": 145,
+      "width": 390,
+      "height": 160,
+      "icon": "10121-icon-service-Azure-Cosmos-DB.svg",
+      "plane": "business",
+      "lines": [
+        "Azure Cosmos DB",
+        "业务版本与回执账本"
+      ]
+    },
+    {
+      "x": 1010,
+      "y": 430,
+      "width": 390,
+      "height": 170,
+      "icon": "10836-icon-service-Azure-Service-Bus.svg",
+      "plane": "business",
+      "lines": [
+        "Azure Service Bus",
+        "异步核对与人工流程",
+        "不是媒体流路径"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "path": "M410 225 H500",
+      "x": 423,
+      "y": 205,
+      "label": "media"
+    },
+    {
+      "path": "M715 305 V360 H225 V430",
+      "x": 485,
+      "y": 348,
+      "label": "propose"
+    },
+    {
+      "path": "M410 510 H450 V330 H1205 V305",
+      "x": 800,
+      "y": 325,
+      "label": "authorized request"
+    },
+    {
+      "path": "M1205 305 V430",
+      "x": 1217,
+      "y": 380,
+      "label": "workflow"
+    },
+    {
+      "path": "M1010 510 H930",
+      "x": 943,
+      "y": 490,
+      "label": "result"
+    },
+    {
+      "path": "M500 540 H470 V650 H225 V600",
+      "x": 270,
+      "y": 641,
+      "label": "reviewed output"
+    }
+  ],
+  "notes": [
+    "应用控制平面：身份、对象权限、版本、人工接受和终态费用。",
+    "数据平面：媒体、转写和播放；逻辑图不代表任意客户端可直连所有云模型。",
+    "本专题核对：当前采集同意 / 反馈/绩效用途批准 / 副本与删除范围"
+  ],
+  "zh": {
+    "title": "语音体验与业务结果分层",
+    "description": "练习录音、教练反馈与HR绩效是不同用途；删除回执也必须逐系统核对。",
+    "subtitle": "当前采集同意 / 反馈/绩效用途批准 / 副本与删除范围",
+    "notes": [
+      "应用控制平面：身份、对象权限、版本、人工接受和终态费用。",
+      "数据平面：媒体、转写和播放；逻辑图不代表任意客户端可直连所有云模型。",
+      "本专题核对：当前采集同意 / 反馈/绩效用途批准 / 副本与删除范围"
+    ],
+    "nodeLines": [
+      [
+        "用户与多渠道",
+        "浏览器、移动端、电话"
+      ],
+      [
+        "Azure OpenAI",
+        "原生语音候选",
+        "其它云仅文字候选"
+      ],
+      [
+        "Azure API Management",
+        "应用侧权限与请求",
+        "对象级业务校验"
+      ],
+      [
+        "Azure Speech",
+        "受控文本 / 转写 / TTS",
+        "只用适格的具体功能"
+      ],
+      [
+        "Azure Cosmos DB",
+        "业务版本与回执账本"
+      ],
+      [
+        "Azure Service Bus",
+        "异步核对与人工流程",
+        "不是媒体流路径"
+      ]
+    ],
+    "edgeLabels": [
+      "media",
+      "propose",
+      "authorized request",
+      "workflow",
+      "result",
+      "reviewed output"
+    ]
+  }
+}

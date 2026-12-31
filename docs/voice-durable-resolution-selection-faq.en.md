@@ -101,7 +101,7 @@ Track client first-audible audio, first useful business answer, tool completion 
 | notify | notify-confirmed-outcome | notify-confirmed-outcome |
 | candidate | durable-resolution-candidate | durable-resolution-candidate |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `286c02af0f528b7897e08dc4cf74267d94d9c191a07d5c8f3f971397c9f82733`. Boolean perturbations do not add real customer/model samples.
+[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7`. Boolean perturbations do not add real customer/model samples.
 
 ## 🛠️ Presales and launch checklist
 

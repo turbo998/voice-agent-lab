@@ -16,6 +16,7 @@ export function outcome(input) {
 export function translation(input) {
   if (input.listenerAuthorized !== true) return "no-private-delivery";
   if (input.humanFloor === true) return "human-interpreter-controls-output";
+  if (input.humanFloor !== false) return "floor-status-unknown";
   if (typeof input.sourceRevision !== "string" || !input.sourceRevision ||
       typeof input.outputRevision !== "string" || !input.outputRevision) return "revision-evidence-missing";
   if (input.sourceRevision !== input.outputRevision) return "withdraw-obsolete-render";
@@ -29,6 +30,7 @@ export function retention(input) {
         input.downstreamDeletionReceipt !== true) return "deletion-pending-per-system";
     return "scoped-deletion-receipts-complete";
   }
+  if (input.deletionRequested !== false) return "review-deletion-status";
   if (input.currentConsent !== true) return "stop-new-coaching-capture";
   if (input.purposeApproved !== true) return "no-performance-reuse";
   return input.storageScopesKnown === true ? "consented-bounded-coaching" : "review-all-storage-scopes";
@@ -86,10 +88,9 @@ export function economics(i) {
 }
 
 export function breakEven(i) {
-  for (const key of ["selfFixed", "managedFixed", "selfVariable", "managedVariable"]) {
-    if (i[key] === null) return { minutes: null, status: "missing-contract-component" };
-    number(i[key], key);
-  }
+  const keys = ["selfFixed", "managedFixed", "selfVariable", "managedVariable"];
+  for (const key of keys) if (i[key] !== null) number(i[key], key);
+  if (keys.some(key => i[key] === null)) return { minutes: null, status: "missing-contract-component" };
   const premium = i.managedVariable - i.selfVariable;
   const extraFixed = i.selfFixed - i.managedFixed;
   if (premium <= 0) return { minutes: null, status: "no-volume-driven-self-build-payback" };

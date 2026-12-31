@@ -10,17 +10,19 @@ test("call closure is not durable resolution without receipts and a full observa
   assert.equal(outcome({ authoritativeReceipt: true, observationComplete: true }), "recontact-status-unknown");
 });
 test("obsolete translation cannot become approved minutes and human floor has priority", () => {
-  const i = { listenerAuthorized: true, sourceRevision: "v2", outputRevision: "v1", finalSource: true, ownerReviewed: true };
+  const i = { listenerAuthorized: true, humanFloor: false, sourceRevision: "v2", outputRevision: "v1", finalSource: true, ownerReviewed: true };
   assert.equal(translation(i), "withdraw-obsolete-render");
   assert.equal(translation({ ...i, humanFloor: true }), "human-interpreter-controls-output");
   assert.equal(translation({ ...i, outputRevision: "v2", finalSource: false }), "interim-caption-not-approved-minutes");
-  assert.equal(translation({ listenerAuthorized: true }), "revision-evidence-missing");
+  assert.equal(translation({ listenerAuthorized: true, humanFloor: false }), "revision-evidence-missing");
+  assert.equal(translation({ ...i, humanFloor: null }), "floor-status-unknown");
 });
 test("local deletion receipt cannot claim deletion in provider or downstream systems", () => {
   const i = { currentConsent: true, purposeApproved: true, deletionRequested: true, appDeletionReceipt: true };
   assert.equal(retention(i), "deletion-pending-per-system");
   assert.equal(retention({ ...i, currentConsent: false }), "deletion-pending-per-system");
   assert.equal(retention({ ...i, currentConsent: false, deletionRequested: false }), "stop-new-coaching-capture");
+  assert.equal(retention({ ...i, deletionRequested: null }), "review-deletion-status");
   assert.equal(retention({ ...i, providerDeletionReceipt: true, downstreamDeletionReceipt: true }),
     "scoped-deletion-receipts-complete");
 });
@@ -55,7 +57,9 @@ test("economics retains recontact costs, missing components and unique-case deno
   assert.throws(() => economics({ ...i, variablePerMinute: 1e308 }), TypeError);
 });
 test("break-even is undefined for incomplete rates and not always a positive volume threshold", () => {
-  assert.equal(breakEven({ selfFixed: null }).minutes, null);
+  assert.equal(breakEven({ selfFixed: null, managedFixed: null, selfVariable: null, managedVariable: null }).minutes, null);
+  assert.throws(() => breakEven({ selfFixed: null, managedFixed: -1, selfVariable: 0.02, managedVariable: 0.03 }), TypeError);
+  assert.throws(() => breakEven({ selfFixed: null }), TypeError);
   assert.deepEqual(breakEven({ selfFixed: 3000, managedFixed: 500, selfVariable: 0.03, managedVariable: 0.08 }),
     { minutes: 50000, status: "synthetic-cost-only-threshold-not-quality-equivalence" });
   assert.equal(breakEven({ selfFixed: 3000, managedFixed: 500, selfVariable: 0.08, managedVariable: 0.03 }).minutes, null);
