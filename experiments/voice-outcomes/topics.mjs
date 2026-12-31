@@ -47,12 +47,15 @@ export const sources = [
   { id: "E1", title: "ElevenAPI published component pricing", url: "https://elevenlabs.io/pricing/api",
     observed: "2026-12-31", sourceDate: null,
     finding: "TTS character and STT-hour meters differ; vendor latency figures are not independent end-to-end measurements or customer SLA." },
-  { id: "REL1", title: "LiveKit last observed stable release", url: "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+  { id: "REL1", title: "LiveKit opening stable baseline", url: "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
     observed: "2026-12-31", sourceDate: "2026-12-22T21:06:19Z", dateMeaning: "release_published",
-    finding: "Official Releases API still lists this stable release; no December 31 release claim." },
+    finding: "Opening observation at 23:07 BJT listed 1.9.7. This is not the final nightly latest: REL3 documents 1.9.8 published at 03:42:52 BJT." },
   { id: "REL2", title: "Pipecat last observed stable release", url: "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
     observed: "2026-12-31", sourceDate: "2026-12-18T04:07:17Z", dateMeaning: "release_published",
     finding: "Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs." },
+  { id: "REL3", title: "LiveKit 1.9.8 overnight release", url: "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+    observed: "2027-01-01", sourceDate: "2026-12-31T19:42:52Z", dateMeaning: "release_published",
+    finding: "Independently checked at 05:10 BJT: stable 1.9.8 published at 03:42:52 BJT. Hosted OpenAI TTS defaults to Realtime and may rephrase; Azure/custom TTS retain HTTP defaults. Requalify exact wording, timestamps, model/voice defaults and removed Nova Sonic 1 support; no performance/security certification inferred." },
 ];
 
 export const topics = [

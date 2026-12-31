@@ -25,7 +25,7 @@ const thresholdInput = { selfFixed: 3000, managedFixed: 500, selfVariable: 0.03,
 const sensitivity = [0, 150, 300, 600].map(reopenedCases => ({
   reopenedCases, input: { ...costInput, reopenedCases }, result: model.economics({ ...costInput, reopenedCases }),
 }));
-const sourceIds = new Set([...t.sources, "A1", "A4", "A5", "L3", "D1", "E1", "REL1", "REL2"]);
+const sourceIds = new Set([...t.sources, "A1", "A4", "A5", "L3", "D1", "E1", "REL1", "REL2", "REL3"]);
 const refinement = refinementPath ? JSON.parse(await readFile(refinementPath, "utf8")) : null;
 if (refinement) assert.equal(refinement.topic, slug);
 const r = { schema: "voice-outcome-study/1", shift_date: "2026-12-31", topic: slug,
@@ -181,6 +181,9 @@ ${zh ? "图为逻辑职责，不是已部署资源。模型只提议，业务服
 | --- | --- | --- | --- | --- | --- |
 ${rows.map(row => `| ${row.join(" | ")} |`).join("\n")}
 
+${zh ? "**夜内1.9.8更新门禁**：03:42:52 BJT发布、05:10独立核验的LiveKit说明，hosted OpenAI TTS默认Realtime且可能改写文本，句级时间戳行为也变更；Azure/custom端点保留HTTP默认。关键金额/告知不能只因“用了TTS”就视为逐字受控，必须固定实际adapter/model/voice并回听输出。默认模型/音色变化和Nova Sonic 1移除分别纳入升级验收，不将release说明当实测SLA。[REL3]" :
+    "**Overnight 1.9.8 gate:** Published 03:42:52 BJT and independently checked 05:10, LiveKit documents hosted OpenAI TTS defaulting to Realtime with possible rephrasing and changed sentence timestamps; Azure/custom endpoints retain HTTP defaults. TTS alone does not establish exact wording for material amounts/notices: pin the adapter/model/voice and listen to actual output. Requalify changed model/voice defaults and removed Nova Sonic 1 support; release notes are not measured SLA. [REL3]"}
+
 ${zh ? "LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/Retell可减少媒体与运营工程，但不能转移企业订单事实、身份与人工责任。ACS先查退役服务资格，不能作为新客户默认购买前提。[A5] 自托管STT/TTS另含峰值GPU、warm pool、升级与权重/声音许可成本，不把开源当免费平台。" :
     "LiveKit/Pipecat suit teams owning code/business boundaries; Vapi/Retell reduce media/operations engineering, not enterprise facts, identity or human responsibility. Check ACS retiring-service eligibility before new-customer selection [A5]. Self-hosted speech adds peak GPUs, warm pools, upgrades and weight/voice rights; open source is not free operations."}
 
@@ -214,8 +217,8 @@ ${checks}
 
 ${sourceMd}
 
-${zh ? "本夜新增线索是12月30日更新的Voice Live转写-only文档：字幕/记录不必挂对话Agent，partial与diarization按型号核对。官方framework release源仍列12月22日/18日旧版本，不谎称今天发布。Deepgram现价刷新429，故不引用未核验现价。Azure事实可信度中等：官方文档支持，但真实部署/合同未验收；采购前复核官方报价与地区资格。" :
-    "The newly observed signal is December 30 transcription-only documentation: captions/records need not attach a conversation agent; qualify partials/diarization by model. Framework release sources still list December 22/18 versions, not today's launch. Deepgram refresh returned 429, so no current price claim. Azure factual confidence is medium: official docs, not deployed/contract-qualified; recheck official quotes/region eligibility."}
+${zh ? "当日能力线索有两类：12月30日Voice Live转写-only文档把字幕/记录与对话Agent解耦；本夜03:42:52 BJT发布的LiveKit1.9.8改变TTS默认/文本保真与迁移边界，05:10已独立核验。23:07开场1.9.7只保留作基线，不再当收官最新。Deepgram现价刷新429，故不引用未核验现价。Azure事实可信度中等：官方文档支持，但真实部署/合同未验收；采购前复核官方报价与地区资格。" :
+    "Two capability signals matter: December 30 Voice Live transcription-only documentation separates captions/records from conversation agents; LiveKit 1.9.8, released at 03:42:52 BJT and independently checked at 05:10, changes TTS defaults/text fidelity and migration boundaries. The opening 1.9.7 observation is baseline, not nightly latest. Deepgram refresh returned 429, so no current-price claim. Azure factual confidence is medium: official docs, not deployment/contracts; recheck quotes/eligibility."}
 
 AI-assisted design research; enterprise architecture/procurement review required.
 `;
@@ -244,7 +247,9 @@ AI-assisted design research; enterprise architecture/procurement review required
 <section><h2>${zh ? "离线业务证据工作台" : "Offline business-evidence workbench"}</h2><p>${zh ? "只修改合成变量，不拨号/下单/删数据/调用模型。" : "Synthetic variables only; no calls, orders, deletion or inference."}</p><div class="grid">${controls}</div>
 <p id="scenario-error" class="error" role="alert"></p><output id="business-action" aria-live="polite"></output><div class="scroll">${table(["FIXTURE", "EXPECTED", "OFFLINE ACTUAL"],
     fixtureRows.map(f => [f.id, f.expected, f.actual]))}</div></section>
-<section><h2>${headings[3]}</h2><div class="scroll">${table(heads, rows)}</div></section>
+<section><h2>${headings[3]}</h2><div class="scroll">${table(heads, rows)}</div><p>${zh ?
+    "夜内1.9.8发布更新：hosted OpenAI TTS默认Realtime且可能改写，Azure/custom保留HTTP默认；逐字金额/告知须固定实际路径并回听，不以TTS类名保证文本保真。[REL3]" :
+    "Overnight 1.9.8: hosted OpenAI TTS defaults to Realtime and may rephrase; Azure/custom retain HTTP defaults. Pin/listen to the exact path for material wording; a TTS class name does not guarantee text fidelity. [REL3]"}</p></section>
 <section><h2>${zh ? "客服经济性参考计算器" : "Support-economics reference calculator"}</h2><p>${esc(costProse)}</p><div class="grid">${costFields}
 <label for="observationComplete">${zh ? "观察窗完整" : "Observation window complete"}<select id="observationComplete"><option value="true">true</option><option value="false">false / unknown</option></select></label></div>
 <p id="cost-error" class="error" role="alert"></p><output id="cost-result" aria-live="polite"></output><p>${zh ? "基础单价不含另列的后台/人工/渲染；若实际套餐已含某组件，合同确认后只填增量。空费项/不完整观察窗不归零。" :
@@ -293,7 +298,7 @@ renderScenario();renderCost();</script></body></html>`;
       { eyebrow: "MY TAKE", headline: zh ? "架构可复核；采购资格和真实语音仍待PoC" : "Reviewable architecture; procurement and real speech still require a PoC",
         subtitle: text(t.finding, zh), good: zh ? t.controls : t.controlsEn,
         bad: [zh ? "用合成成本宣布生产SLA" : "Claiming SLA from synthetic costs", zh ? "把框架文档当独立模型排名" : "Ranking models from framework docs"],
-        readiness: `provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: ${t.sources.join(", ")}\nSummary SHA256: ${seal}`, notes },
+        readiness: `provider_calls=0\nReal speech / quality / tokens: null\nOvernight 1.9.8 release: REL3\nSummary SHA256: ${seal}`, notes },
     ] };
   const deckPath = resolve(root, "evidence", `${name}.report.json`);
   await writeFile(deckPath, `${JSON.stringify(deck, null, 2)}\n`);

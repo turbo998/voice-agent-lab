@@ -5,7 +5,7 @@
   "provenance": "synthetic",
   "independently_reproduced": false,
   "provider_calls": 0,
-  "summary_sha256": "a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+  "summary_sha256": "92f2ce2e78ef52a9612748a2fe308ba8d923c48d8c4a1d098b1d5b1ec4fb9b87",
   "cards": [
     {
       "eyebrow": "HANDS-ON · ARCHITECTURE",
@@ -206,7 +206,7 @@
         "用合成成本宣布生产SLA",
         "把框架文档当独立模型排名"
       ],
-      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: R3, R4, L1, L2, A1, REL1, REL2\nSummary SHA256: a4b91f68202fad0b78862fd53a1b0b11a9433e79fe22078cb8f2b351c20068d5",
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nOvernight 1.9.8 release: REL3\nSummary SHA256: 92f2ce2e78ef52a9612748a2fe308ba8d923c48d8c4a1d098b1d5b1ec4fb9b87",
       "notes": [
         "SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。"
       ]

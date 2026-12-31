@@ -1,0 +1,215 @@
+{
+  "topic": "voice-platform-portable-exit",
+  "title": "Enterprise voice platform exit: why prompts and recordings are insufficient",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "81f2a9f4fe8121f99d37a8e2399d4e1e21f4f195170e5b6e5a81d65619926dda",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "Portable business contracts and state matter more than an audio/prompt export alone.",
+      "subtitle": "An enterprise migrates from a managed platform to LiveKit/Pipecat or another cloud. Prompts/audio export, while brand rights, in-flight work, human queues and final usage remain unresolved.",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "Export / voice rights",
+            "Business contract / state",
+            "Final usage / destination test"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"exportReceipt\": true,\n  \"voiceRightsPortable\": true,\n  \"contractsPortable\": true\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "Verify authoritative evidence before announcing the current outcome",
+      "subtitle": "An enterprise migrates from a managed platform to LiveKit/Pipecat or another cloud. Prompts/audio export, while brand rights, in-flight work, human queues and final usage remain unresolved.",
+      "quote": "Enterprise voice platform exit: why prompts and recordings are insufficient",
+      "decisions": [
+        {
+          "field": "state-missing",
+          "answer": "rebuild-business-integration",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "voice-license",
+          "answer": "renegotiate-or-replace-voice",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6 offline business cases, zero model calls",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "state-missing",
+          "rebuild-business-integration",
+          "rebuild-business-integration",
+          "fixture passed"
+        ],
+        [
+          "voice-license",
+          "renegotiate-or-replace-voice",
+          "renegotiate-or-replace-voice",
+          "fixture passed"
+        ],
+        [
+          "usage-open",
+          "reconcile-final-usage",
+          "reconcile-final-usage",
+          "fixture passed"
+        ],
+        [
+          "destination-pending",
+          "destination-acceptance-required",
+          "destination-acceptance-required",
+          "fixture passed"
+        ],
+        [
+          "candidate",
+          "controlled-cutover-candidate",
+          "controlled-cutover-candidate",
+          "fixture passed"
+        ],
+        [
+          "no-export",
+          "export-incomplete",
+          "export-incomplete",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Business revisions and receipts, not media state, support approval",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"exportReceipt\": true,\n  \"voiceRightsPortable\": true,\n  \"contractsPortable\": true,\n  \"businessStateVerified\": false,\n  \"unresolvedUsage\": true,\n  \"destinationQualified\": false\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "More reopenings reduce the durable denominator",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "Clock audibility, useful answers and completion separately",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Reviewable architecture; procurement and real speech still require a PoC",
+      "subtitle": "Portable business contracts and state matter more than an audio/prompt export alone.",
+      "good": [
+        "Export / voice rights",
+        "Business contract / state",
+        "Final usage / destination test"
+      ],
+      "bad": [
+        "Claiming SLA from synthetic costs",
+        "Ranking models from framework docs"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nOvernight 1.9.8 release: REL3\nSummary SHA256: 81f2a9f4fe8121f99d37a8e2399d4e1e21f4f195170e5b6e5a81d65619926dda",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    }
+  ]
+}

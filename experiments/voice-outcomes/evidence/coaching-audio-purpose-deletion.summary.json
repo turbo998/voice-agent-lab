@@ -2,7 +2,7 @@
   "schema": "voice-outcome-study/1",
   "shift_date": "2026-12-31",
   "topic": "coaching-audio-purpose-deletion",
-  "generatedAt": "2026-12-31T17:44:03.281Z",
+  "generatedAt": "2026-12-31T21:12:22.341Z",
   "provenance": "synthetic",
   "independently_reproduced": false,
   "provider_calls": 0,
@@ -4963,12 +4963,12 @@
     },
     {
       "id": "REL1",
-      "title": "LiveKit last observed stable release",
+      "title": "LiveKit opening stable baseline",
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
       "observed": "2026-12-31",
       "sourceDate": "2026-12-22T21:06:19Z",
       "dateMeaning": "release_published",
-      "finding": "Official Releases API still lists this stable release; no December 31 release claim."
+      "finding": "Opening observation at 23:07 BJT listed 1.9.7. This is not the final nightly latest: REL3 documents 1.9.8 published at 03:42:52 BJT."
     },
     {
       "id": "REL2",
@@ -4978,6 +4978,15 @@
       "sourceDate": "2026-12-18T04:07:17Z",
       "dateMeaning": "release_published",
       "finding": "Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs."
+    },
+    {
+      "id": "REL3",
+      "title": "LiveKit 1.9.8 overnight release",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+      "observed": "2027-01-01",
+      "sourceDate": "2026-12-31T19:42:52Z",
+      "dateMeaning": "release_published",
+      "finding": "Independently checked at 05:10 BJT: stable 1.9.8 published at 03:42:52 BJT. Hosted OpenAI TTS defaults to Realtime and may rephrase; Azure/custom TTS retain HTTP defaults. Requalify exact wording, timestamps, model/voice defaults and removed Nova Sonic 1 support; no performance/security certification inferred."
     }
   ],
   "environment": {

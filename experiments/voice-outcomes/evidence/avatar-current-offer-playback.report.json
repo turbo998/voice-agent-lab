@@ -5,7 +5,7 @@
   "provenance": "synthetic",
   "independently_reproduced": false,
   "provider_calls": 0,
-  "summary_sha256": "1ab68ee1f47cc1005b41c394ff30df6e39606e345a700f72af45a0f5f9f556a6",
+  "summary_sha256": "16f360b3766dd924ce11d1e08e54c2353151346e9b1a36b430801b1c16a22481",
   "cards": [
     {
       "eyebrow": "HANDS-ON · ARCHITECTURE",
@@ -206,7 +206,7 @@
         "Claiming SLA from synthetic costs",
         "Ranking models from framework docs"
       ],
-      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: A3, A4, P1, L3, REL1, REL2\nSummary SHA256: 1ab68ee1f47cc1005b41c394ff30df6e39606e345a700f72af45a0f5f9f556a6",
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nOvernight 1.9.8 release: REL3\nSummary SHA256: 16f360b3766dd924ce11d1e08e54c2353151346e9b1a36b430801b1c16a22481",
       "notes": [
         "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
       ]

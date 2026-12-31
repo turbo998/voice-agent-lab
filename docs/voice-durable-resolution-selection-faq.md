@@ -80,6 +80,8 @@ sequenceDiagram
 | Speech + LLM + TTS | 可审核关键文本/品牌音色 | 逐组件选择；不保证整通对话合规 | unknown | unknown | STT时长+LLM token+TTS字符 |
 | Hybrid | 自然澄清与受控结果分路 | 统一case/request与播放版本 | unknown | unknown | 分段计量，避免双路重复计费 |
 
+**夜内1.9.8更新门禁**：03:42:52 BJT发布、05:10独立核验的LiveKit说明，hosted OpenAI TTS默认Realtime且可能改写文本，句级时间戳行为也变更；Azure/custom端点保留HTTP默认。关键金额/告知不能只因“用了TTS”就视为逐字受控，必须固定实际adapter/model/voice并回听输出。默认模型/音色变化和Nova Sonic 1移除分别纳入升级验收，不将release说明当实测SLA。[REL3]
+
 LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/Retell可减少媒体与运营工程，但不能转移企业订单事实、身份与人工责任。ACS先查退役服务资格，不能作为新客户默认购买前提。[A5] 自托管STT/TTS另含峰值GPU、warm pool、升级与权重/声音许可成本，不把开源当免费平台。
 
 ## 🧪 并发、每万分钟TCO与证据边界
@@ -101,7 +103,7 @@ LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/
 | notify | notify-confirmed-outcome | notify-confirmed-outcome |
 | candidate | durable-resolution-candidate | durable-resolution-candidate |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7`. 重复布尔扰动不增加真实客户或模型样本数。
+[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `7bb4c9d77f5562ab4388aafa522788a55340aa82e629bb320e0cb577fe7700d2`. 重复布尔扰动不增加真实客户或模型样本数。
 
 ## 🛠️ 售前与上线验收Checklist
 
@@ -123,9 +125,10 @@ LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托管Vapi/
 - **[A5] [ACS lifecycle eligibility](https://learn.microsoft.com/en-us/azure/communication-services/overview)** — Retiring services cannot be accessed through new resources from 2026-10-23; eligible Teams and existing transition workloads are separate cases. Observed 2026-12-31; source date 2026-09-23T17:12:00Z (documentation_updated).
 - **[D1] [Deepgram pricing verification gap](https://deepgram.com/pricing)** — Current pricing refresh returned 429. No current Deepgram price is asserted in this study; calculators use hypothetical rates. Observed 2026-12-31; source date not stated (not a verified launch date).
 - **[E1] [ElevenAPI published component pricing](https://elevenlabs.io/pricing/api)** — TTS character and STT-hour meters differ; vendor latency figures are not independent end-to-end measurements or customer SLA. Observed 2026-12-31; source date not stated (not a verified launch date).
-- **[REL1] [LiveKit last observed stable release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7)** — Official Releases API still lists this stable release; no December 31 release claim. Observed 2026-12-31; source date 2026-12-22T21:06:19Z (release_published).
+- **[REL1] [LiveKit opening stable baseline](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7)** — Opening observation at 23:07 BJT listed 1.9.7. This is not the final nightly latest: REL3 documents 1.9.8 published at 03:42:52 BJT. Observed 2026-12-31; source date 2026-12-22T21:06:19Z (release_published).
 - **[REL2] [Pipecat last observed stable release](https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0)** — Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs. Observed 2026-12-31; source date 2026-12-18T04:07:17Z (release_published).
+- **[REL3] [LiveKit 1.9.8 overnight release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8)** — Independently checked at 05:10 BJT: stable 1.9.8 published at 03:42:52 BJT. Hosted OpenAI TTS defaults to Realtime and may rephrase; Azure/custom TTS retain HTTP defaults. Requalify exact wording, timestamps, model/voice defaults and removed Nova Sonic 1 support; no performance/security certification inferred. Observed 2027-01-01; source date 2026-12-31T19:42:52Z (release_published).
 
-本夜新增线索是12月30日更新的Voice Live转写-only文档：字幕/记录不必挂对话Agent，partial与diarization按型号核对。官方framework release源仍列12月22日/18日旧版本，不谎称今天发布。Deepgram现价刷新429，故不引用未核验现价。Azure事实可信度中等：官方文档支持，但真实部署/合同未验收；采购前复核官方报价与地区资格。
+当日能力线索有两类：12月30日Voice Live转写-only文档把字幕/记录与对话Agent解耦；本夜03:42:52 BJT发布的LiveKit1.9.8改变TTS默认/文本保真与迁移边界，05:10已独立核验。23:07开场1.9.7只保留作基线，不再当收官最新。Deepgram现价刷新429，故不引用未核验现价。Azure事实可信度中等：官方文档支持，但真实部署/合同未验收；采购前复核官方报价与地区资格。
 
 AI-assisted design research; enterprise architecture/procurement review required.

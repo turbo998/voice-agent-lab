@@ -80,6 +80,8 @@ Logical responsibilities, not deployed resources. Models propose; business servi
 | Speech + LLM + TTS | Review material text / brand voice | Component selection; no full-call compliance guarantee | unknown | unknown | STT duration + LLM tokens + TTS chars |
 | Hybrid | Separate natural clarification and controlled outcomes | One case/request and playback revision | unknown | unknown | Meter segments; avoid duplicate path fees |
 
+**Overnight 1.9.8 gate:** Published 03:42:52 BJT and independently checked 05:10, LiveKit documents hosted OpenAI TTS defaulting to Realtime with possible rephrasing and changed sentence timestamps; Azure/custom endpoints retain HTTP defaults. TTS alone does not establish exact wording for material amounts/notices: pin the adapter/model/voice and listen to actual output. Requalify changed model/voice defaults and removed Nova Sonic 1 support; release notes are not measured SLA. [REL3]
+
 LiveKit/Pipecat suit teams owning code/business boundaries; Vapi/Retell reduce media/operations engineering, not enterprise facts, identity or human responsibility. Check ACS retiring-service eligibility before new-customer selection [A5]. Self-hosted speech adds peak GPUs, warm pools, upgrades and weight/voice rights; open source is not free operations.
 
 ## 🧪 Concurrency, 10,000-minute TCO and evidence limits
@@ -101,7 +103,7 @@ Track client first-audible audio, first useful business answer, tool completion 
 | notify | notify-confirmed-outcome | notify-confirmed-outcome |
 | candidate | durable-resolution-candidate | durable-resolution-candidate |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `171e92d9456cc4b166f276da8f3a7344f7374265afaf64ff774689bbd6ef84b7`. Boolean perturbations do not add real customer/model samples.
+[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `7bb4c9d77f5562ab4388aafa522788a55340aa82e629bb320e0cb577fe7700d2`. Boolean perturbations do not add real customer/model samples.
 
 ## 🛠️ Presales and launch checklist
 
@@ -123,9 +125,10 @@ Track client first-audible audio, first useful business answer, tool completion 
 - **[A5] [ACS lifecycle eligibility](https://learn.microsoft.com/en-us/azure/communication-services/overview)** — Retiring services cannot be accessed through new resources from 2026-10-23; eligible Teams and existing transition workloads are separate cases. Observed 2026-12-31; source date 2026-09-23T17:12:00Z (documentation_updated).
 - **[D1] [Deepgram pricing verification gap](https://deepgram.com/pricing)** — Current pricing refresh returned 429. No current Deepgram price is asserted in this study; calculators use hypothetical rates. Observed 2026-12-31; source date not stated (not a verified launch date).
 - **[E1] [ElevenAPI published component pricing](https://elevenlabs.io/pricing/api)** — TTS character and STT-hour meters differ; vendor latency figures are not independent end-to-end measurements or customer SLA. Observed 2026-12-31; source date not stated (not a verified launch date).
-- **[REL1] [LiveKit last observed stable release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7)** — Official Releases API still lists this stable release; no December 31 release claim. Observed 2026-12-31; source date 2026-12-22T21:06:19Z (release_published).
+- **[REL1] [LiveKit opening stable baseline](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7)** — Opening observation at 23:07 BJT listed 1.9.7. This is not the final nightly latest: REL3 documents 1.9.8 published at 03:42:52 BJT. Observed 2026-12-31; source date 2026-12-22T21:06:19Z (release_published).
 - **[REL2] [Pipecat last observed stable release](https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0)** — Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs. Observed 2026-12-31; source date 2026-12-18T04:07:17Z (release_published).
+- **[REL3] [LiveKit 1.9.8 overnight release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8)** — Independently checked at 05:10 BJT: stable 1.9.8 published at 03:42:52 BJT. Hosted OpenAI TTS defaults to Realtime and may rephrase; Azure/custom TTS retain HTTP defaults. Requalify exact wording, timestamps, model/voice defaults and removed Nova Sonic 1 support; no performance/security certification inferred. Observed 2027-01-01; source date 2026-12-31T19:42:52Z (release_published).
 
-The newly observed signal is December 30 transcription-only documentation: captions/records need not attach a conversation agent; qualify partials/diarization by model. Framework release sources still list December 22/18 versions, not today's launch. Deepgram refresh returned 429, so no current price claim. Azure factual confidence is medium: official docs, not deployed/contract-qualified; recheck official quotes/region eligibility.
+Two capability signals matter: December 30 Voice Live transcription-only documentation separates captions/records from conversation agents; LiveKit 1.9.8, released at 03:42:52 BJT and independently checked at 05:10, changes TTS defaults/text fidelity and migration boundaries. The opening 1.9.7 observation is baseline, not nightly latest. Deepgram refresh returned 429, so no current-price claim. Azure factual confidence is medium: official docs, not deployment/contracts; recheck quotes/eligibility.
 
 AI-assisted design research; enterprise architecture/procurement review required.
