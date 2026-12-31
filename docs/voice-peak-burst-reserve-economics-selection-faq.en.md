@@ -44,6 +44,8 @@ Outbound campaigns should respect inbound protection. Retell supports reserved i
 
 ## 🧭 ③ Decision, architecture and sequence
 
+[Offline surge/budget workbench](../site/service-design/peak-burst-workbench.html) · [Official-icon Azure reference SVG](../site/service-design/peak-burst-architecture.svg). The Azure option does not depict Retell/Vapi internals or a deployment.
+
 ```mermaid
 flowchart TD
   A["Enterprise voice peak"] --> B{"Frequent and predictable?"}

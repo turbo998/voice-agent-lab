@@ -44,6 +44,8 @@ Pipecat's OpenAILiveLLMService documentation uses 1.1 and offers Responses deleg
 
 ## 🧭 ③ Decision tree, reference architectures and interaction sequence
 
+[Offline selection/budget workbench](../site/service-design/service-desk-workbench.html) · [Official-icon Azure reference SVG](../site/service-design/service-desk-architecture.svg). One Azure reference option, not cross-vendor parity or a deployed system.
+
 ```mermaid
 flowchart TD
   A["Enterprise service desk"] --> B{"Some speech must be verbatim?"}

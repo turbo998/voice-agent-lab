@@ -45,6 +45,8 @@ Also separate voice creation from synthesis data controls. OpenAI says voice cre
 
 ## 🧭 ③ Decision, architecture and sequence
 
+[Offline asset/budget workbench](../site/service-design/voice-continuity-workbench.html) · [Official-icon Azure reference SVG](../site/service-design/voice-continuity-architecture.svg). No human voice is uploaded; the Azure option does not depict other vendors' implementation.
+
 ```mermaid
 flowchart TD
   A["Enterprise brand voice"] --> B{"Must replicate a real person?"}

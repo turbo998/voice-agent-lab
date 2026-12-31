@@ -44,6 +44,8 @@ Pipecat当前OpenAILiveLLMService文档以1.1为例，支持托管Responses委�
 
 ## 🧭 ③ 选型决策树、参考架构与时序
 
+[离线预算与选型工作台](../site/service-design/service-desk-workbench.html) · [官方Azure图标参考架构SVG](../site/service-design/service-desk-architecture.zh-CN.svg)。图示只是一种Azure参考选项，不表示与所有候选平台对等或已有部署。
+
 ```mermaid
 flowchart TD
   A["企业服务台目标"] --> B{"某些句子必须逐字播出？"}

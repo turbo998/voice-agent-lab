@@ -40,6 +40,8 @@ Routing need not replace the model. It can select localized knowledge, approved 
 
 ## 🧭 ③ Decision, architecture and sequence
 
+[Offline selection/budget workbench](../site/service-design/multilingual-workbench.html) · [Official-icon Azure reference SVG](../site/service-design/multilingual-architecture.svg). Azure is one reference option, not evidence of cross-vendor parity.
+
 ```mermaid
 flowchart TD
   A["Global service desk"] --> B{"Confirmed customer language preference?"}

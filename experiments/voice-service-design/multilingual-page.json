@@ -1,0 +1,148 @@
+{
+  "title": {
+    "en": "Multilingual service: qualify the complete path",
+    "zh": "多语种服务：验收完整业务路径"
+  },
+  "summary": {
+    "en": "A detector hint does not override confirmed preference or reserve model, human and business capacity.",
+    "zh": "检测提示不覆盖已确认偏好，也不自动预留模型、人工或业务容量。"
+  },
+  "date": "2026-12-31",
+  "diagram": "multilingual-architecture.svg",
+  "diagramAlt": "Multilingual service: preference and capacity",
+  "model": "multilingual-offline.mjs",
+  "controller": "workbench-controller.mjs",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/multilingual-helpdesk-route-capacity-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/multilingual-helpdesk-route-capacity-selection-faq.en.md",
+  "parentWorkbenchUrl": "index.zh-CN.html",
+  "scenarios": [
+    {
+      "id": "confirmed-preference",
+      "en": "confirmed-preference",
+      "zh": "confirmed-preference"
+    },
+    {
+      "id": "detector-only",
+      "en": "detector-only",
+      "zh": "detector-only"
+    },
+    {
+      "id": "knowledge-pending",
+      "en": "knowledge-pending",
+      "zh": "knowledge-pending"
+    },
+    {
+      "id": "model-capacity-full",
+      "en": "model-capacity-full",
+      "zh": "model-capacity-full"
+    },
+    {
+      "id": "undefined-language",
+      "en": "undefined-language",
+      "zh": "undefined-language"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "monthlyMinutes",
+      "value": 10000,
+      "en": "Monthly connected minutes",
+      "zh": "月连接分钟",
+      "step": 1
+    },
+    {
+      "id": "qaHours",
+      "value": 12,
+      "en": "Monthly language QA hours",
+      "zh": "每月语言QA小时",
+      "step": 0.5
+    },
+    {
+      "id": "englishVoiceRate",
+      "value": 0.06,
+      "en": "Assumed English path USD / minute",
+      "zh": "假设英语路径USD/分钟",
+      "step": 0.005
+    }
+  ],
+  "limitations": {
+    "en": "Fixed scenarios use sealed synthetic inputs; results are plans, not actual operations or model accuracy.",
+    "zh": "固定情形使用封存合成输入；结果是计划，不是实际操作或模型准确率。"
+  },
+  "costNote": {
+    "en": "Rates, monthly mix and peak arrival assumptions are synthetic; monthly minutes do not determine peak concurrency.",
+    "zh": "单价、月分钟组合与高峰到达均为假设；月分钟不决定峰值并发。"
+  },
+  "headers": [
+    {
+      "en": "Layer",
+      "zh": "层次"
+    },
+    {
+      "en": "What is known",
+      "zh": "已知证据"
+    },
+    {
+      "en": "What remains unknown",
+      "zh": "仍未知"
+    }
+  ],
+  "rows": [
+    [
+      {
+        "en": "Documentation",
+        "zh": "文档"
+      },
+      {
+        "en": "Sources and exact scope in the FAQ",
+        "zh": "FAQ中的来源与精确范围"
+      },
+      {
+        "en": "Actual tenant eligibility and contract",
+        "zh": "实际租户资格与合同"
+      }
+    ],
+    [
+      {
+        "en": "Local model",
+        "zh": "本地模型"
+      },
+      {
+        "en": "Deterministic arithmetic and cases",
+        "zh": "确定性算术与情形"
+      },
+      {
+        "en": "Real speech and business outcomes",
+        "zh": "真实语音与业务效果"
+      }
+    ],
+    [
+      {
+        "en": "Production",
+        "zh": "生产"
+      },
+      {
+        "en": "No production operations here",
+        "zh": "此处无生产操作"
+      },
+      {
+        "en": "Latency, quality, concurrency and failure behavior",
+        "zh": "时延、质量、并发与失败行为"
+      }
+    ]
+  ],
+  "notes": [
+    {
+      "en": "All editable monetary inputs are assumptions, not current vendor quotes.",
+      "zh": "所有可修改金额均为假设，不是当前厂商报价。"
+    },
+    {
+      "en": "Scenario selection and editable budgets are separate controls.",
+      "zh": "固定情形与可编辑预算是分离的控制。"
+    },
+    {
+      "en": "Official icon source and rights: assets/vendor/azure-v25/NOTICE.txt in the domain repository.",
+      "zh": "官方图标来源与权利见领域仓库assets/vendor/azure-v25/NOTICE.txt。"
+    }
+  ]
+}

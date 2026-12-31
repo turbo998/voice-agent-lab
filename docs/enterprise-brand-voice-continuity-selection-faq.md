@@ -45,6 +45,8 @@ Google voice replication支持部分TTS及Tier 3项目的Gemini Live 1/4 Live，
 
 ## 🧭 ③ 决策、参考架构与时序
 
+[离线资产情形与预算工作台](../site/service-design/voice-continuity-workbench.html) · [官方Azure图标参考架构SVG](../site/service-design/voice-continuity-architecture.zh-CN.svg)。不上传真人声音，也不把Azure参考图当其他厂商的实现。
+
 ```mermaid
 flowchart TD
   A["企业品牌音色"] --> B{"确实需要复制某位真人？"}

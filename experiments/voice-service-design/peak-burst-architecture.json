@@ -1,0 +1,166 @@
+{
+  "title": "Peak service: admission, quota and reserve",
+  "description": "Azure reference option only. Official Microsoft icons identify actual services; application boxes represent logical responsibilities, not deployments.",
+  "subtitle": "Control-plane ownership and application data flow; synthetic design, not a deployed system",
+  "nodes": [
+    {
+      "x": 40,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "Inbound / outbound",
+        "Customer priority",
+        "Different traffic classes"
+      ]
+    },
+    {
+      "x": 535,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "API Management + app",
+        "Fair admission and budget",
+        "Reserve before creation"
+      ],
+      "icon": "10042-icon-service-API-Management-Services.svg",
+      "plane": "business"
+    },
+    {
+      "x": 1030,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "Azure OpenAI option",
+        "Model session capacity",
+        "Not call-platform quota"
+      ],
+      "icon": "03438-icon-service-Azure-OpenAI.svg"
+    },
+    {
+      "x": 1030,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Cosmos DB: reservations",
+        "Current ownership",
+        "Unknown outcomes retained"
+      ],
+      "icon": "10121-icon-service-Azure-Cosmos-DB.svg",
+      "plane": "business"
+    },
+    {
+      "x": 535,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Queue / human fallback",
+        "Bounded waiting",
+        "Complete telephony bill"
+      ],
+      "plane": "business"
+    },
+    {
+      "x": 40,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Application Insights",
+        "Capacity and full-call cost",
+        "No load test here"
+      ],
+      "icon": "00012-icon-service-Application-Insights.svg"
+    }
+  ],
+  "edges": [
+    {
+      "path": "M410 240 H530",
+      "x": 430,
+      "y": 220,
+      "label": "request"
+    },
+    {
+      "path": "M905 240 H1025",
+      "x": 922,
+      "y": 220,
+      "label": "qualified"
+    },
+    {
+      "path": "M1215 320 V450",
+      "x": 1234,
+      "y": 395,
+      "label": "evidence"
+    },
+    {
+      "path": "M1030 535 H910",
+      "x": 925,
+      "y": 514,
+      "label": "current"
+    },
+    {
+      "path": "M535 535 H415",
+      "x": 430,
+      "y": 514,
+      "label": "observe"
+    }
+  ],
+  "notes": [
+    "Azure is one reference option, not a claim of parity with other vendors or an existing deployment.",
+    "Identity, business authorization, budgets and release evidence remain application responsibilities.",
+    "No model, phone, microphone, camera, voice sample or cloud resource is used by this local workbench."
+  ],
+  "zh": {
+    "title": "高峰服务：准入、额度与预留",
+    "description": "仅Azure参考选项；官方图标标识真实服务，应用框表示逻辑责任，不代表部署。",
+    "subtitle": "控制平面责任与应用数据流；合成设计，不是已部署系统",
+    "nodeLines": [
+      [
+        "入站与出站",
+        "客户优先级",
+        "不同流量类别"
+      ],
+      [
+        "API Management + 应用",
+        "公平准入与预算",
+        "预留后再创建"
+      ],
+      [
+        "Azure OpenAI参考选项",
+        "模型会话容量",
+        "不是通话平台额度"
+      ],
+      [
+        "Cosmos DB：预留记录",
+        "当前资源责任",
+        "保留未知结果"
+      ],
+      [
+        "队列与人工回退",
+        "有界等待",
+        "完整电话账单"
+      ],
+      [
+        "Application Insights",
+        "容量与整通费用",
+        "本例没有压测"
+      ]
+    ],
+    "edgeLabels": [
+      "请求",
+      "已验收",
+      "证据",
+      "当前",
+      "观测"
+    ],
+    "notes": [
+      "Azure只是参考选项，不代表与其他厂商功能对等，也不代表已有部署。",
+      "身份、业务授权、预算与发布证据仍由应用负责。",
+      "本地工作台不使用模型、电话、麦克风、相机、真人音频或云资源。"
+    ]
+  }
+}

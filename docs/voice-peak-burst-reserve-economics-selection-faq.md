@@ -44,6 +44,8 @@ Vapi并发按subscription共享，legacy组织边界另有说明；不要给每�
 
 ## 🧭 ③ 决策、参考架构与时序
 
+[离线来电回放与预算工作台](../site/service-design/peak-burst-workbench.html) · [官方Azure图标参考架构SVG](../site/service-design/peak-burst-architecture.zh-CN.svg)。Azure图不代表Retell/Vapi的内部架构或已部署系统。
+
 ```mermaid
 flowchart TD
   A["企业语音高峰"] --> B{"高峰可预测且经常发生？"}

@@ -1,0 +1,244 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:">
+<title>品牌音色：资产支持与QA经济性 / Brand voice: asset support and QA economics</title>
+<script>(()=>{const p=new URLSearchParams(location.search).get("scoutTheme");document.documentElement.dataset.theme=p||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");})();</script>
+<style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font:17px/1.6 "Segoe UI",Aptos,Calibri,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 24px 64px}header{margin-bottom:24px}h1{font-size:clamp(28px,4vw,44px);line-height:1.2}
+h2{font-size:24px;margin-top:0}a{color:var(--cp-link);text-underline-offset:3px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+button,select,input{font:inherit;color:var(--cp-text);background:var(--cp-bg-elevated);border:1px solid var(--cp-border-strong);padding:10px;border-radius:10px;min-height:44px}
+button{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cp-accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel{min-width:0;background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px;margin-bottom:24px}
+.notice{padding:18px;border:1px solid var(--cp-border);background:var(--cp-accent-soft);border-radius:10px;margin:18px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:var(--cp-surface-soft);padding:16px;border-radius:10px}
+label{display:block;margin:12px 0}label input,label select{display:block;width:100%;margin-top:5px}.muted{color:var(--cp-text-muted)}.error{color:var(--cp-danger)}
+.links{display:flex;flex-wrap:wrap;gap:18px}img{width:100%;height:auto;border-radius:10px;background:var(--cp-surface-soft)}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:12px;border-bottom:1px solid var(--cp-border);vertical-align:top}.tablewrap{overflow-x:auto}.kicker{color:var(--cp-accent);font-weight:700}
+output{display:block;font-weight:700;font-size:23px;margin-top:18px}section{scroll-margin-top:24px}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}main{padding:16px}.panel{padding:18px}.toolbar{flex-wrap:wrap}}
+</style></head><body><main><header>
+<div class="toolbar"><span class="kicker">ENTERPRISE VOICE · WORKFLOW LAB</span><button id="language" type="button">English</button></div>
+<h1 data-zh="品牌音色：资产支持与QA经济性" data-en="Brand voice: asset support and QA economics" >品牌音色：资产支持与QA经济性</h1><p data-zh="不使用真人声音，核对资产/模型权利，并复算连接时长与输出时长预算。" data-en="Inspect exact asset/model rights and recalculate connected-time versus output-time budgets without using a real voice." >不使用真人声音，核对资产/模型权利，并复算连接时长与输出时长预算。</p>
+<div class="notice"><strong data-zh="合成本地工作台，不是供应商测评。" data-en="Synthetic local workbench, not a provider benchmark." >合成本地工作台，不是供应商测评。</strong>
+<p data-zh="不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。" data-en="No microphone, camera, credentials, customer data or cloud-model calls. Actual latency and accuracy are unmeasured." >不使用麦克风、摄像头、凭证或真实客户数据，不调用云模型。真实延迟与准确率均未测。</p></div>
+<div class="links"><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-continuity-selection-faq.md">中文 FAQ</a><a href="https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-continuity-selection-faq.en.md">English FAQ</a><a href="voice-continuity-cards.zh-CN.html">中文 7-Card</a><a href="voice-continuity-cards.html">English 7-Card</a><a href="index.zh-CN.html">Voice workbench</a></div>
+</header>
+<div class="grid"><section class="panel"><h2 data-zh="业务状态沙盒" data-en="Business-state sandbox" >业务状态沙盒</h2>
+<label><span data-zh="选择可复现情形" data-en="Choose a reproducible case" >选择可复现情形</span><select id="scenario">
+<option value="qualified" data-zh="已验收合成资产" data-en="Qualified synthetic asset">已验收合成资产</option><option value="different-model" data-zh="不同目标模型" data-en="Different target model">不同目标模型</option><option value="revoked" data-zh="音色权利已撤销" data-en="Voice rights revoked">音色权利已撤销</option><option value="markup" data-zh="需要markup能力" data-en="Markup capability required">需要markup能力</option></select></label>
+<button id="run" type="button" data-zh="运行本地情形" data-en="Run local case">运行本地情形</button>
+<pre id="result" role="status" aria-live="polite"></pre><p data-zh="固定情形使用封存合成输入；结果是计划，不是实际操作或模型准确率。" data-en="Fixed scenarios use sealed synthetic inputs; results are plans, not actual operations or model accuracy." class="muted">固定情形使用封存合成输入；结果是计划，不是实际操作或模型准确率。</p>
+</section><section class="panel"><h2 data-zh="可修改的TCO假设" data-en="Editable TCO assumptions" >可修改的TCO假设</h2>
+<label><span data-zh="客户连接分钟" data-en="Customer connected minutes" >客户连接分钟</span><input id="connectedMinutes" type="number" value="10000" min="0" step="1"></label><label><span data-zh="助手发声比例，0至1" data-en="Assistant speech fraction, 0 to 1" >助手发声比例，0至1</span><input id="spokenFraction" type="number" value="0.35" min="0" step="0.05"></label><label><span data-zh="QA矩阵语言数" data-en="Locales in QA matrix" >QA矩阵语言数</span><input id="locales" type="number" value="3" min="0" step="1"></label>
+<output id="budget" aria-live="polite"></output><p data-zh="单价全为假设；主总额是原生首期，明细保留级联、后续费用与QA分母。" data-en="All rates are assumptions. Main total is native first-period budget; detailed results preserve cascade, recurring cost and QA denominators." class="muted">单价全为假设；主总额是原生首期，明细保留级联、后续费用与QA分母。</p></section></div>
+<section class="panel"><h2 data-zh="端到端参考架构" data-en="End-to-end reference architecture" >端到端参考架构</h2>
+<img src="voice-continuity-architecture.zh-CN.svg" data-image-zh="voice-continuity-architecture.zh-CN.svg" data-image-en="voice-continuity-architecture.svg"
+data-alt-zh="官方Azure图标参考架构：品牌音色：资产支持与QA经济性" data-alt-en="Brand voice: approved assets and playback"
+alt="官方Azure图标参考架构：品牌音色：资产支持与QA经济性"><p data-zh="图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。" data-en="Unmodified official Microsoft icons. Azure reference option, not a deployed system; application boxes are not substitute service icons." class="muted">图标使用微软官方原始图形；图示为Azure参考选项，不代表真实部署。应用框不是替代服务图标。</p></section>
+<section class="panel"><h2 data-zh="选型先看责任边界" data-en="Select by ownership boundaries" >选型先看责任边界</h2>
+<div class="tablewrap"><table><thead><tr><th data-zh="层次" data-en="Layer" >层次</th><th data-zh="已知证据" data-en="What is known" >已知证据</th><th data-zh="仍未知" data-en="What remains unknown" >仍未知</th></tr></thead><tbody><tr><td data-zh="文档" data-en="Documentation" >文档</td><td data-zh="FAQ中的来源与精确范围" data-en="Sources and exact scope in the FAQ" >FAQ中的来源与精确范围</td><td data-zh="实际租户资格与合同" data-en="Actual tenant eligibility and contract" >实际租户资格与合同</td></tr><tr><td data-zh="本地模型" data-en="Local model" >本地模型</td><td data-zh="确定性算术与情形" data-en="Deterministic arithmetic and cases" >确定性算术与情形</td><td data-zh="真实语音与业务效果" data-en="Real speech and business outcomes" >真实语音与业务效果</td></tr><tr><td data-zh="生产" data-en="Production" >生产</td><td data-zh="此处无生产操作" data-en="No production operations here" >此处无生产操作</td><td data-zh="时延、质量、并发与失败行为" data-en="Latency, quality, concurrency and failure behavior" >时延、质量、并发与失败行为</td></tr></tbody></table></div></section>
+<section class="panel"><h2 data-zh="证据与限制" data-en="Evidence and limits" >证据与限制</h2><ul><li data-zh="所有可修改金额均为假设，不是当前厂商报价。" data-en="All editable monetary inputs are assumptions, not current vendor quotes." >所有可修改金额均为假设，不是当前厂商报价。</li><li data-zh="固定情形与可编辑预算是分离的控制。" data-en="Scenario selection and editable budgets are separate controls." >固定情形与可编辑预算是分离的控制。</li><li data-zh="官方图标来源与权利见领域仓库assets/vendor/azure-v25/NOTICE.txt。" data-en="Official icon source and rights: assets/vendor/azure-v25/NOTICE.txt in the domain repository." >官方图标来源与权利见领域仓库assets/vendor/azure-v25/NOTICE.txt。</li></ul>
+<p class="muted">AI-assisted architecture research · 2026-12-31 · no production-readiness claim</p></section>
+</main><script>const pageModel=(()=>{
+function brandText(value, field) {
+  if (typeof value !== "string" || !value.trim() || value.length > 200) throw new TypeError(`${field} must be a nonempty bounded string`);
+}
+function planBrandVoice(input) {
+  brandText(input.tenant, "tenant");
+  if (!["generate", "playback"].includes(input.phase)) throw new TypeError("Explicit generation/playback phase required");
+  if (!Number.isSafeInteger(input.nowMs) || input.nowMs < 0) throw new TypeError("Valid current epoch milliseconds required");
+  const asset = input.asset, request = input.request;
+  for (const field of ["tenant", "id", "revision", "consentEpoch", "qualifiedModel", "rightsReference"]) brandText(asset[field], `asset.${field}`);
+  for (const field of ["voiceId", "assetRevision", "consentEpoch", "model", "locale", "channel", "purpose", "contentRevision"]) brandText(request[field], `request.${field}`);
+  for (const field of ["rightsReviewed", "providerEligibilityVerified", "voiceQualificationVerified", "supportsSsml"]) {
+    if (typeof asset[field] !== "boolean") throw new TypeError(`Explicit ${field} required`);
+  }
+  if (typeof request.requiresSsml !== "boolean") throw new TypeError("Explicit markup requirement required");
+  if (!["approved", "suspended", "revoked"].includes(asset.status)) throw new TypeError("Explicit current asset state required");
+  if (!Number.isSafeInteger(asset.expiresAtMs) || asset.expiresAtMs < 0) throw new TypeError("Explicit rights expiry required");
+  for (const field of ["locales", "channels", "purposes"]) {
+    if (!Array.isArray(asset[field]) || !asset[field].length || asset[field].some(value => typeof value !== "string" || !value.trim())) throw new TypeError(`Explicit ${field} scope required`);
+  }
+  if (asset.tenant !== input.tenant || asset.id !== request.voiceId) return { status: "reject_cross_tenant_or_voice_asset", actionExecuted: false };
+  if (asset.status !== "approved" || input.nowMs >= asset.expiresAtMs || request.consentEpoch !== asset.consentEpoch) {
+    return { status: "stop_new_use_and_stale_replay", actionExecuted: false, deletionProven: false };
+  }
+  const missing = ["rightsReviewed", "providerEligibilityVerified", "voiceQualificationVerified"].filter(field => !asset[field]);
+  if (missing.length) return { status: "obtain_independent_rights_provider_and_quality_evidence", missing, actionExecuted: false };
+  if (request.assetRevision !== asset.revision || request.model !== asset.qualifiedModel) return { status: "requalify_exact_voice_model_pair", actionExecuted: false };
+  if (!asset.locales.includes(request.locale) || !asset.channels.includes(request.channel) || !asset.purposes.includes(request.purpose)) {
+    return { status: "request_outside_approved_voice_use_scope", actionExecuted: false };
+  }
+  if (request.requiresSsml && !asset.supportsSsml) return { status: "select_qualified_markup_capable_path", actionExecuted: false };
+  const snapshot = { tenant: input.tenant, voiceId: asset.id, assetRevision: asset.revision, consentEpoch: asset.consentEpoch,
+    model: request.model, locale: request.locale, channel: request.channel, purpose: request.purpose, contentRevision: request.contentRevision };
+  if (input.phase === "playback") {
+    if (!input.cached || input.cached.audioReviewed !== true || Object.entries(snapshot).some(([field, value]) => input.cached[field] !== value)) {
+      return { status: "reject_stale_or_unreviewed_cached_audio", actionExecuted: false };
+    }
+    return { status: "ready_for_guarded_playback_not_played", snapshot, actionExecuted: false };
+  }
+  return { status: "ready_for_guarded_synthesis_not_generated", snapshot, actionExecuted: false };
+}
+function summarizeVoiceRetirement(receipts) {
+  const fields = ["applicationNewUseDisabled", "providerEndpointRetired", "providerDataRequestCompleted", "applicationCachePurged"];
+  for (const field of fields) if (!["confirmed", "pending", "unknown"].includes(receipts[field])) throw new TypeError(`Explicit ${field} receipt state required`);
+  const unconfirmed = fields.filter(field => receipts[field] !== "confirmed");
+  return { trackedStepsComplete: unconfirmed.length === 0, unconfirmed,
+    scope: "Tracked receipts only, not proof of global erasure or recall of already played/distributed audio" };
+}
+function brandBudget(input) {
+  for (const field of ["outputMinutes", "normalizedRate", "preparation", "training", "hosting", "qaMinutes", "humanRate"]) {
+    if (!Number.isFinite(input[field]) || input[field] < 0) throw new TypeError(`${field} must be finite and nonnegative`);
+  }
+  const total = input.outputMinutes * input.normalizedRate + input.preparation + input.training + input.hosting + input.qaMinutes * input.humanRate;
+  if (!Number.isFinite(total)) throw new RangeError("Budget overflow");
+  return total;
+}
+
+
+function number(name, value) {
+  if (!Number.isFinite(value) || value < 0) throw new RangeError(`${name} must be finite and nonnegative`);
+}
+
+function voiceContinuityBudget(input) {
+  const { connectedMinutes, spokenFraction, locales, channels, samplesPerCell,
+    generationsPerSample, audioSecondsPerSample, reviewSecondsPerSample, humanRate,
+    qaConnectedMinutesPerPath, native, cascade } = input;
+  for (const [name, value] of Object.entries({ connectedMinutes, spokenFraction,
+    audioSecondsPerSample, reviewSecondsPerSample, humanRate, qaConnectedMinutesPerPath })) number(name, value);
+  for (const [name, value] of Object.entries({ locales, channels, samplesPerCell, generationsPerSample })) {
+    if (!Number.isSafeInteger(value) || value < 1) throw new RangeError(`${name} must be a positive safe integer`);
+  }
+  if (connectedMinutes === 0 || spokenFraction > 1 || audioSecondsPerSample === 0 ||
+    reviewSecondsPerSample < audioSecondsPerSample) throw new RangeError("Invalid duration, fraction or review budget");
+  const cellsPerPath = locales * channels;
+  const generationsPerPath = cellsPerPath * samplesPerCell * generationsPerSample;
+  const qaAudioMinutesPerPath = generationsPerPath * audioSecondsPerSample / 60;
+  const reviewMinutesPerPath = generationsPerPath * reviewSecondsPerSample / 60;
+  const customerOutputMinutes = connectedMinutes * spokenFraction;
+  if (qaConnectedMinutesPerPath < qaAudioMinutesPerPath) {
+    throw new RangeError("QA connected budget cannot be shorter than its planned output audio");
+  }
+  const make = (profile, billableVoiceMinutes) => {
+    number("otherConnectedRate", profile.otherConnectedRate);
+    const otherConnected = connectedMinutes * profile.otherConnectedRate;
+    const first = brandBudget({ outputMinutes: billableVoiceMinutes, normalizedRate: profile.voiceRate,
+      preparation: profile.preparation, training: 0, hosting: profile.hosting,
+      qaMinutes: reviewMinutesPerPath, humanRate }) + otherConnected;
+    const recurring = first - profile.preparation;
+    const per10000ConnectedMinutes = first / connectedMinutes * 10000;
+    for (const value of [first, recurring, per10000ConnectedMinutes]) number("computed cost", value);
+    return { billableVoiceMinutes, voiceCost: billableVoiceMinutes * profile.voiceRate,
+      reviewCost: reviewMinutesPerPath * humanRate, otherConnected, preparation: profile.preparation,
+      hosting: profile.hosting, firstPeriod: first, recurringPeriod: recurring, per10000ConnectedMinutes };
+  };
+  const nativeBudget = make(native, connectedMinutes + qaConnectedMinutesPerPath);
+  const cascadeBudget = make(cascade, customerOutputMinutes + qaAudioMinutesPerPath);
+  for (const value of [cellsPerPath, generationsPerPath, qaAudioMinutesPerPath,
+    reviewMinutesPerPath, customerOutputMinutes]) number("computed workload", value);
+  return { cellsPerPath, generationsPerPath, qaAudioMinutesPerPath,
+    reviewMinutesPerPath, customerOutputMinutes, native: nativeBudget, cascade: cascadeBudget,
+    scope: "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements" };
+}
+
+const defaults={"connectedMinutes":10000,"spokenFraction":0.35,"locales":3,"channels":2,"samplesPerCell":12,"generationsPerSample":3,"audioSecondsPerSample":12,"reviewSecondsPerSample":20,"humanRate":1.5,"qaConnectedMinutesPerPath":60,"native":{"voiceRate":0.05,"otherConnectedRate":0.02,"preparation":800,"hosting":0},"cascade":{"voiceRate":0.08,"otherConnectedRate":0.03,"preparation":1200,"hosting":100}};
+const example={tenant:"synthetic-tenant",phase:"generate",nowMs:1000,asset:{tenant:"synthetic-tenant",
+ id:"synthetic-voice",revision:"v1",consentEpoch:"c1",qualifiedModel:"model-a",rightsReference:"synthetic-only",
+ rightsReviewed:true,providerEligibilityVerified:true,voiceQualificationVerified:true,supportsSsml:false,
+ status:"approved",expiresAtMs:2000,locales:["en-US"],channels:["web"],purposes:["support"]},
+ request:{voiceId:"synthetic-voice",assetRevision:"v1",consentEpoch:"c1",model:"model-a",locale:"en-US",
+ channel:"web",purpose:"support",contentRevision:"p1",requiresSsml:false}};
+return {
+ runCase(id){const item=structuredClone(example);
+ if(id==="different-model")item.request.model="model-b";
+ else if(id==="revoked")item.asset.status="revoked";
+ else if(id==="markup")item.request.requiresSsml=true;
+ else if(id!=="qualified")throw new RangeError("Unknown asset case");
+ return {...planBrandVoice(item),evidence:"Synthetic metadata, not actual rights or platform access"};},
+ budget(values){const r=voiceContinuityBudget({...defaults,...values});
+ return {...r,total:r.native.firstPeriod,displayScope:"Main total is first-period native profile; cascade and recurring profiles are shown separately"};}
+};
+})();
+
+function runScenario(id) {
+  return pageModel.runCase(id);
+}
+
+function calculateCost(values) {
+  let detail = document.getElementById("budget-detail");
+  if (!detail) {
+    detail = document.createElement("pre");
+    detail.id = "budget-detail";
+    detail.setAttribute("aria-live", "polite");
+    document.getElementById("budget").after(detail);
+  }
+  detail.textContent = "";
+  const result = pageModel.budget(values);
+  detail.textContent = JSON.stringify(result, null, 2);
+  return result.total;
+}
+
+let lang="zh";
+const element=id=>document.getElementById(id);
+function updateCase(){try{element("result").textContent=JSON.stringify(runScenario(element("scenario").value),null,2);element("result").classList.remove("error");}catch(error){element("result").classList.add("error");element("result").textContent=error.message;}}
+function updateCost(){const inputs={};for(const input of document.querySelectorAll("input"))inputs[input.id]=input.valueAsNumber;
+try{const result=calculateCost(inputs);element("budget").textContent=(lang==="zh"?"合成总额 USD ":"Synthetic total USD ")+result.toLocaleString(lang==="zh"?"zh-CN":"en-US",{minimumFractionDigits:2,maximumFractionDigits:2});element("budget").classList.remove("error");}
+catch(error){element("budget").classList.add("error");element("budget").textContent=(lang==="zh"?"输入错误：":"Input error: ")+error.message;}}
+element("run").addEventListener("click",updateCase);element("scenario").addEventListener("change",updateCase);
+document.querySelectorAll("input").forEach(x=>x.addEventListener("input",updateCost));
+element("language").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-zh]").forEach(x=>x.textContent=x.dataset[lang]);const image=document.querySelector("img");image.src=lang==="zh"?image.dataset.imageZh:image.dataset.imageEn;image.alt=lang==="zh"?image.dataset.altZh:image.dataset.altEn;element("language").textContent=lang==="zh"?"English":"中文";updateCost();});
+updateCase();updateCost();
+</script></body></html>

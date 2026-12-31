@@ -40,6 +40,8 @@ Deepgram Nova-3的`language=multi`支持混语，`language_hint`仅偏置检测�
 
 ## 🧭 ③ 决策、参考架构与时序
 
+[离线预算与选型工作台](../site/service-design/multilingual-workbench.html) · [官方Azure图标参考架构SVG](../site/service-design/multilingual-architecture.zh-CN.svg)。Azure仅为参考选项，不代表其他平台功能对等。
+
 ```mermaid
 flowchart TD
   A["客户进入全球服务台"] --> B{"有明确确认的服务语言偏好？"}

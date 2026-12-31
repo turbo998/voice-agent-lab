@@ -1,0 +1,143 @@
+{
+  "title": {
+    "en": "Brand voice: asset support and QA economics",
+    "zh": "品牌音色：资产支持与QA经济性"
+  },
+  "summary": {
+    "en": "Inspect exact asset/model rights and recalculate connected-time versus output-time budgets without using a real voice.",
+    "zh": "不使用真人声音，核对资产/模型权利，并复算连接时长与输出时长预算。"
+  },
+  "date": "2026-12-31",
+  "diagram": "voice-continuity-architecture.svg",
+  "diagramAlt": "Brand voice: approved assets and playback",
+  "model": "voice-continuity-offline.mjs",
+  "controller": "workbench-controller.mjs",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-continuity-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-brand-voice-continuity-selection-faq.en.md",
+  "parentWorkbenchUrl": "index.zh-CN.html",
+  "scenarios": [
+    {
+      "id": "qualified",
+      "en": "Qualified synthetic asset",
+      "zh": "已验收合成资产"
+    },
+    {
+      "id": "different-model",
+      "en": "Different target model",
+      "zh": "不同目标模型"
+    },
+    {
+      "id": "revoked",
+      "en": "Voice rights revoked",
+      "zh": "音色权利已撤销"
+    },
+    {
+      "id": "markup",
+      "en": "Markup capability required",
+      "zh": "需要markup能力"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "connectedMinutes",
+      "value": 10000,
+      "en": "Customer connected minutes",
+      "zh": "客户连接分钟",
+      "step": 1
+    },
+    {
+      "id": "spokenFraction",
+      "value": 0.35,
+      "en": "Assistant speech fraction, 0 to 1",
+      "zh": "助手发声比例，0至1",
+      "step": 0.05
+    },
+    {
+      "id": "locales",
+      "value": 3,
+      "en": "Locales in QA matrix",
+      "zh": "QA矩阵语言数",
+      "step": 1
+    }
+  ],
+  "limitations": {
+    "en": "Fixed scenarios use sealed synthetic inputs; results are plans, not actual operations or model accuracy.",
+    "zh": "固定情形使用封存合成输入；结果是计划，不是实际操作或模型准确率。"
+  },
+  "costNote": {
+    "en": "All rates are assumptions. Main total is native first-period budget; detailed results preserve cascade, recurring cost and QA denominators.",
+    "zh": "单价全为假设；主总额是原生首期，明细保留级联、后续费用与QA分母。"
+  },
+  "headers": [
+    {
+      "en": "Layer",
+      "zh": "层次"
+    },
+    {
+      "en": "What is known",
+      "zh": "已知证据"
+    },
+    {
+      "en": "What remains unknown",
+      "zh": "仍未知"
+    }
+  ],
+  "rows": [
+    [
+      {
+        "en": "Documentation",
+        "zh": "文档"
+      },
+      {
+        "en": "Sources and exact scope in the FAQ",
+        "zh": "FAQ中的来源与精确范围"
+      },
+      {
+        "en": "Actual tenant eligibility and contract",
+        "zh": "实际租户资格与合同"
+      }
+    ],
+    [
+      {
+        "en": "Local model",
+        "zh": "本地模型"
+      },
+      {
+        "en": "Deterministic arithmetic and cases",
+        "zh": "确定性算术与情形"
+      },
+      {
+        "en": "Real speech and business outcomes",
+        "zh": "真实语音与业务效果"
+      }
+    ],
+    [
+      {
+        "en": "Production",
+        "zh": "生产"
+      },
+      {
+        "en": "No production operations here",
+        "zh": "此处无生产操作"
+      },
+      {
+        "en": "Latency, quality, concurrency and failure behavior",
+        "zh": "时延、质量、并发与失败行为"
+      }
+    ]
+  ],
+  "notes": [
+    {
+      "en": "All editable monetary inputs are assumptions, not current vendor quotes.",
+      "zh": "所有可修改金额均为假设，不是当前厂商报价。"
+    },
+    {
+      "en": "Scenario selection and editable budgets are separate controls.",
+      "zh": "固定情形与可编辑预算是分离的控制。"
+    },
+    {
+      "en": "Official icon source and rights: assets/vendor/azure-v25/NOTICE.txt in the domain repository.",
+      "zh": "官方图标来源与权利见领域仓库assets/vendor/azure-v25/NOTICE.txt。"
+    }
+  ]
+}
