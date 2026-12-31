@@ -1,0 +1,862 @@
+{
+  "topic": "voice-peak-burst-reserve-economics",
+  "locale": "zh-CN",
+  "title": "高峰语音服务：按整通burst计量采购容量",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-31",
+  "provider_calls": 0,
+  "measurements": {
+    "firstAudioP50Ms": null,
+    "firstAudioP95Ms": null,
+    "actualColdStartMs": null,
+    "realThroughput": null
+  },
+  "calls": [
+    {
+      "id": "base-0",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-1",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-2",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-3",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-4",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-5",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-6",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-7",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-8",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "base-9",
+      "startSeconds": 0,
+      "durationSeconds": 120
+    },
+    {
+      "id": "burst-0",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "burst-1",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "burst-2",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "burst-3",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "burst-4",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "burst-5",
+      "startSeconds": 60,
+      "durationSeconds": 600
+    },
+    {
+      "id": "later-0",
+      "startSeconds": 180,
+      "durationSeconds": 600
+    },
+    {
+      "id": "later-1",
+      "startSeconds": 180,
+      "durationSeconds": 600
+    },
+    {
+      "id": "later-2",
+      "startSeconds": 180,
+      "durationSeconds": 600
+    },
+    {
+      "id": "later-3",
+      "startSeconds": 180,
+      "durationSeconds": 600
+    }
+  ],
+  "wave": {
+    "standardSlots": 10,
+    "maximumSlots": 30,
+    "admitted": [
+      {
+        "id": "base-0",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-1",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-2",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-3",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-4",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-5",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-6",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-7",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-8",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-9",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-0",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "burst-1",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "burst-2",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "burst-3",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "burst-4",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "burst-5",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": true
+      },
+      {
+        "id": "later-0",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-1",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-2",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-3",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      }
+    ],
+    "rejected": [],
+    "peak": 16,
+    "admittedMinutes": 120,
+    "burstTaggedMinutes": 60,
+    "aboveLimitSlotMinutes": 6,
+    "scope": "Synthetic instant-admission replay; no queue, cold start, model quota or real call"
+  },
+  "reserveWave": {
+    "standardSlots": 16,
+    "maximumSlots": 16,
+    "admitted": [
+      {
+        "id": "base-0",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-1",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-2",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-3",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-4",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-5",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-6",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-7",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-8",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-9",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-0",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-1",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-2",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-3",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-4",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "burst-5",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "endSeconds": 660,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-0",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-1",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-2",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-3",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      }
+    ],
+    "rejected": [],
+    "peak": 16,
+    "admittedMinutes": 120,
+    "burstTaggedMinutes": 0,
+    "aboveLimitSlotMinutes": 0,
+    "scope": "Synthetic instant-admission replay; no queue, cold start, model quota or real call"
+  },
+  "baseOnlyWave": {
+    "standardSlots": 10,
+    "maximumSlots": 10,
+    "admitted": [
+      {
+        "id": "base-0",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-1",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-2",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-3",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-4",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-5",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-6",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-7",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-8",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "base-9",
+        "startSeconds": 0,
+        "durationSeconds": 120,
+        "endSeconds": 120,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-0",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-1",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-2",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      },
+      {
+        "id": "later-3",
+        "startSeconds": 180,
+        "durationSeconds": 600,
+        "endSeconds": 780,
+        "burstTaggedAtStart": false
+      }
+    ],
+    "rejected": [
+      {
+        "id": "burst-0",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      },
+      {
+        "id": "burst-1",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      },
+      {
+        "id": "burst-2",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      },
+      {
+        "id": "burst-3",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      },
+      {
+        "id": "burst-4",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      },
+      {
+        "id": "burst-5",
+        "startSeconds": 60,
+        "durationSeconds": 600,
+        "reason": "capacity_full_in_local_replay"
+      }
+    ],
+    "peak": 10,
+    "admittedMinutes": 60,
+    "burstTaggedMinutes": 0,
+    "aboveLimitSlotMinutes": 0,
+    "scope": "Synthetic instant-admission replay; no queue, cold start, model quota or real call"
+  },
+  "input": {
+    "wavesPerMonth": 10,
+    "monthlyMinutes": 10000,
+    "baseRate": 0.08,
+    "burstRate": 0.1,
+    "extraReservedSlots": 6,
+    "slotMonthlyPrice": 40,
+    "commonFixed": 300
+  },
+  "budget": {
+    "burstMinutes": 600,
+    "base": 800,
+    "burstPremium": 60,
+    "reserveFee": 240,
+    "commonFixed": 300,
+    "burstTotal": 1160,
+    "reserveTotal": 1340,
+    "per10000Burst": 1160,
+    "per10000Reserve": 1340,
+    "breakEvenBurstMinutes": 2400,
+    "equalServiceCapacityMustBeQualified": true
+  },
+  "sensitivity": [
+    {
+      "wavesPerMonth": 10,
+      "burstMinutes": 600,
+      "base": 800,
+      "burstPremium": 60,
+      "reserveFee": 240,
+      "commonFixed": 300,
+      "burstTotal": 1160,
+      "reserveTotal": 1340,
+      "per10000Burst": 1160,
+      "per10000Reserve": 1340,
+      "breakEvenBurstMinutes": 2400,
+      "equalServiceCapacityMustBeQualified": true
+    },
+    {
+      "wavesPerMonth": 20,
+      "burstMinutes": 1200,
+      "base": 800,
+      "burstPremium": 120,
+      "reserveFee": 240,
+      "commonFixed": 300,
+      "burstTotal": 1220,
+      "reserveTotal": 1340,
+      "per10000Burst": 1220,
+      "per10000Reserve": 1340,
+      "breakEvenBurstMinutes": 2400,
+      "equalServiceCapacityMustBeQualified": true
+    },
+    {
+      "wavesPerMonth": 40,
+      "burstMinutes": 2400,
+      "base": 800,
+      "burstPremium": 240,
+      "reserveFee": 240,
+      "commonFixed": 300,
+      "burstTotal": 1340,
+      "reserveTotal": 1340,
+      "per10000Burst": 1340,
+      "per10000Reserve": 1340,
+      "breakEvenBurstMinutes": 2400,
+      "equalServiceCapacityMustBeQualified": true
+    },
+    {
+      "wavesPerMonth": 80,
+      "burstMinutes": 4800,
+      "base": 800,
+      "burstPremium": 480,
+      "reserveFee": 240,
+      "commonFixed": 300,
+      "burstTotal": 1580,
+      "reserveTotal": 1340,
+      "per10000Burst": 1580,
+      "per10000Reserve": 1340,
+      "breakEvenBurstMinutes": 2400,
+      "equalServiceCapacityMustBeQualified": true
+    }
+  ],
+  "sources": [
+    "https://docs.retellai.com/deploy/concurrency",
+    "https://docs.retellai.com/deploy/inbound-call.md",
+    "https://docs.vapi.ai/calls/call-concurrency.md",
+    "https://docs.vapi.ai/calls/call-queue-management.md",
+    "https://docs.pipecat.ai/pipecat-cloud/fundamentals/scaling",
+    "https://docs.livekit.io/deploy/agents/managing-deployments/",
+    "https://docs.livekit.io/deploy/admin/quotas-and-limits.md",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · PEAK SERVICE CAPACITY",
+      "headline": "6个超额槽分钟，可能产生60个burst计费分钟",
+      "subtitle": "SYNTHETIC DEMO · 按开通时整通打标，不是超额占用计费。",
+      "columns": [
+        {
+          "title": "负载",
+          "lines": [
+            "10 calls at 0 s, 2 min",
+            "6 calls at 60 s, 10 min",
+            "4 calls at 180 s, 10 min"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"standard_slots\": 10,\n  \"maximum_slots\": 30,\n  \"calls\": 20,\n  \"admitted_min\": 120\n}"
+        },
+        {
+          "title": "本地回放",
+          "lines": [
+            "Peak: 16 sessions",
+            "Burst-tagged: 60 min",
+            "Above-base area: 6 min",
+            "Audio latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "本地Node事件回放；假定即时准入。无厂商、电话、队列或冷启动实测。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: RETAIL CAMPAIGN SURGE",
+      "headline": "10分钟通话一旦打标，高峰结束也不抹去附加费",
+      "subtitle": "采用Retell文档计量规则；此处负载是合成的。",
+      "quote": "10通短电话仍在进行时，6通各10分钟的新电话进入；短电话一分钟后结束。",
+      "decisions": [
+        {
+          "field": "meter",
+          "answer": "6 × 10 min = 60 burst minutes",
+          "evidence": "burst模式开通的电话计完整时长",
+          "action": "Confirm"
+        },
+        {
+          "field": "premium",
+          "answer": "USD 6.00 per wave",
+          "evidence": "60 min × published USD 0.10/min",
+          "action": "Confirm"
+        },
+        {
+          "field": "wrong-proxy",
+          "answer": "USD 0.60 is not the documented bill",
+          "evidence": "超额面积只有6个槽分钟",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "无模型置信度；算术不验证租户资格或真实通话准入。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "拒接后更便宜，不是相同服务",
+      "subtitle": "三条路径回放同一组20次来电。",
+      "headers": [
+        "SCENARIO",
+        "ADMITTED",
+        "REJECTED",
+        "LOCAL OUTCOME"
+      ],
+      "rows": [
+        [
+          "10 slots only",
+          "14",
+          "6",
+          "✕ not equal service"
+        ],
+        [
+          "10 base / 30 burst cap",
+          "20",
+          "0",
+          "60 tagged min"
+        ],
+        [
+          "16 reserved slots",
+          "20",
+          "0",
+          "No burst tag"
+        ]
+      ],
+      "notes": [
+        "未模拟真实来电队列、回退、CPS、模型额度与热worker。",
+        "输入负载有拒接，或预留槽不足以接同一峰值时，预算拒绝比较。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "开通时打标、按全时长计费，不冒充队列仿真",
+      "subtitle": "明确的合成事件与记账合同。",
+      "input": "{\n  \"order\": \"start time then call id\",\n  \"release\": \"end <= next start\",\n  \"burst_tag\": \"active count >= base at admission\",\n  \"instant_admission\": true\n}",
+      "transition": "local event replay -> tagged durations -> monthly budget",
+      "verifier": "burst premium = tagged full-call minutes × rate\nreserve fee = extra slots × assumed monthly slot price\ncommon base minutes counted once\nrejected work != equal-service cost comparison\n<answer> no queue SLA or supplier performance claim",
+      "notes": [
+        "Retell附加费是公开单价；基础费、预留单价和其他月费均为假设。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "假设的预留方案在2400个打标分钟处交叉",
+      "subtitle": "客户月连接分钟固定为10,000。",
+      "headers": [
+        "WAVES / MONTH",
+        "BURST MIN",
+        "BURST USD",
+        "RESERVE USD"
+      ],
+      "rows": [
+        [
+          "10",
+          "600",
+          "1160.00",
+          "1340.00"
+        ],
+        [
+          "20",
+          "1200",
+          "1220.00",
+          "1340.00"
+        ],
+        [
+          "40",
+          "2400",
+          "1340.00",
+          "1340.00"
+        ],
+        [
+          "80",
+          "4800",
+          "1580.00",
+          "1340.00"
+        ]
+      ],
+      "notes": [
+        "额外6槽按假设USD40/槽/月计USD240；不是供应商预留报价。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "额度更多，不代表接听更快",
+      "subtitle": "冷启动、队列与模型答复均未测。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "FIRST AUDIO",
+        "P95",
+        "MISSING EVIDENCE"
+      ],
+      "rows": [
+        [
+          "Managed burst",
+          "null",
+          "null",
+          "real admission and tool load"
+        ],
+        [
+          "Reserved concurrency",
+          "null",
+          "null",
+          "warm worker and model quota"
+        ],
+        [
+          "External queue / fallback",
+          "null",
+          "null",
+          "waiting, abandonment, destination"
+        ]
+      ],
+      "notes": [
+        "各平台文档的额度范围与热池行为不同，不能当企业端到端SLA。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "采购真实瓶颈，不只买某个面板上的更大数字",
+      "subtitle": "通话、启动速率、worker、模型、工具和人工是不同资源。",
+      "good": [
+        "保护入站客户容量",
+        "按整通附加费测算",
+        "热池与drain验收",
+        "完整回退账单"
+      ],
+      "bad": [
+        "月分钟当突发形状",
+        "额度当就绪算力",
+        "忽略模型限制",
+        "拒接当成本节省"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nLocal replay only; provider calls: 0\nNo customer traffic, queue SLA or cloud load test\nCode: peak-burst.mjs / peak-burst.test.mjs\nSealed JSON: peak-burst.report.json; license: repository LICENSE",
+      "notes": [
+        "采购前审查具体套餐、workspace/subscription范围、准入与书面报价。"
+      ]
+    }
+  ]
+}

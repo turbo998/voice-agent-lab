@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Peak voice service: buy capacity against full-call burst meters</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · PEAK SERVICE CAPACITY</small><h1>Six excess slot-minutes can create sixty burst-billed minutes</h1><p>SYNTHETIC DEMO · Whole-call start tagging, not excess-occupancy billing.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Workload</h3>
+<p>10 calls at 0 s, 2 min</p><p>6 calls at 60 s, 10 min</p><p>4 calls at 180 s, 10 min</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;standard_slots&quot;: 10,
+  &quot;maximum_slots&quot;: 30,
+  &quot;calls&quot;: 20,
+  &quot;admitted_min&quot;: 120
+}</pre></section><section><h3>Local replay</h3>
+<p>Peak: 16 sessions</p><p>Burst-tagged: 60 min</p><p>Above-base area: 6 min</p><p>Audio latency: null</p></section></div><aside>Local Node event replay; instantaneous admission is assumed. No provider, telephony, queue or cold-start measurements.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: RETAIL CAMPAIGN SURGE</small><h1>A tagged ten-minute call keeps its premium after the peak ends</h1><p>Retell's documented meter; actual workload here is synthetic.</p></header>
+<div class="evidence"><blockquote>Six ten-minute calls arrive while ten short calls are active; the short calls end one minute later.</blockquote><section class="decision">
+<b>meter</b> <span class="pill">choice</span><p>6 × 10 min = 60 burst minutes</p>
+<small>Whole duration of calls started in burst mode · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>premium</b> <span class="pill">choice</span><p>USD 6.00 per wave</p>
+<small>60 min × published USD 0.10/min · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>wrong-proxy</b> <span class="pill">choice</span><p>USD 0.60 is not the documented bill</p>
+<small>Excess-occupancy area is only six slot-minutes · Confidence: not measured · Send to a human</small></section><aside>No learned confidence is available. The arithmetic does not verify tenant eligibility or actual call admission.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>A cheaper rejected-call path is not equal service</h1><p>All paths replay the same twenty offered calls.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>ADMITTED</th><th>REJECTED</th><th>LOCAL OUTCOME</th></tr></thead><tbody><tr><td>10 slots only</td><td>14</td><td>6</td><td>✕ not equal service</td></tr><tr><td>10 base / 30 burst cap</td><td>20</td><td>0</td><td>60 tagged min</td></tr><tr><td>16 reserved slots</td><td>20</td><td>0</td><td>No burst tag</td></tr></tbody></table><aside>Actual inbound queues, fallback, CPS, model quota and warm workers are not simulated.</aside><aside>The budget refuses comparison if the input wave rejects calls or reserved slots cannot admit its peak.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Tag at start; charge duration; keep queue behavior out of the replay</h1><p>Explicit synthetic event and accounting contract.</p></header>
+<div class="evidence"><pre>{
+  &quot;order&quot;: &quot;start time then call id&quot;,
+  &quot;release&quot;: &quot;end &lt;= next start&quot;,
+  &quot;burst_tag&quot;: &quot;active count &gt;= base at admission&quot;,
+  &quot;instant_admission&quot;: true
+}</pre><p class="arrow">↓ local event replay -&gt; tagged durations -&gt; monthly budget</p><pre>burst premium = tagged full-call minutes × rate
+reserve fee = extra slots × assumed monthly slot price
+common base minutes counted once
+rejected work != equal-service cost comparison
+&lt;answer&gt; no queue SLA or supplier performance claim</pre><aside>Retell's rate is published; the base rate, reserve price and other monthly costs are assumptions.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>The assumed reserve crosses over at 2,400 tagged minutes</h1><p>Monthly customer minutes stay at 10,000.</p></header>
+<div class="evidence"><table><thead><tr><th>WAVES / MONTH</th><th>BURST MIN</th><th>BURST USD</th><th>RESERVE USD</th></tr></thead><tbody><tr><td>10</td><td>600</td><td>1160.00</td><td>1340.00</td></tr><tr><td>20</td><td>1200</td><td>1220.00</td><td>1340.00</td></tr><tr><td>40</td><td>2400</td><td>1340.00</td><td>1340.00</td></tr><tr><td>80</td><td>4800</td><td>1580.00</td><td>1340.00</td></tr></tbody></table><aside>Six extra slots at assumed USD40/slot/month cost USD240. This is not a supplier reserve quote.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>More quota does not prove a faster answered call</h1><p>Cold starts, queues and model response times remain unmeasured.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>FIRST AUDIO</th><th>P95</th><th>MISSING EVIDENCE</th></tr></thead><tbody><tr><td>Managed burst</td><td>null</td><td>null</td><td>real admission and tool load</td></tr><tr><td>Reserved concurrency</td><td>null</td><td>null</td><td>warm worker and model quota</td></tr><tr><td>External queue / fallback</td><td>null</td><td>null</td><td>waiting, abandonment, destination</td></tr></tbody></table><aside>Provider documentation describes different limit scopes and warm-pool behavior; none is an enterprise end-to-end SLA.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Buy the bottleneck, not a larger number on one dashboard</h1><p>Call quota, starts, workers, model, tools and humans are separate resources.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Reserve inbound customer capacity</p><p>Whole-call premium estimates</p><p>Warm and drain tests</p><p>Complete fallback billing</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Minute volume as burst shape</p><p>Quota as ready compute</p><p>Model limits ignored</p><p>Failed calls as cost savings</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local replay only; provider calls: 0
+No customer traffic, queue SLA or cloud load test
+Code: peak-burst.mjs / peak-burst.test.mjs
+Sealed JSON: peak-burst.report.json; license: repository LICENSE
+Report SHA256: 2ed96d80535b16647e625cbc072ccd0422c396cd83aa29bb9dbbcb617d108112</pre><aside>Review exact plan, workspace/subscription scope, eligibility and written pricing before purchase.</aside></div>
+<footer><span>SYNTHETIC DEMO · voice-peak-burst-reserve-economics</span><span>7 / 7</span></footer></article></main></body></html>
