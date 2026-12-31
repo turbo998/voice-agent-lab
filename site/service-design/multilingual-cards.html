@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>A multilingual helpdesk needs complete language paths, not a language counter</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MULTILINGUAL HELPDESK</small><h1>Three language routes need 23 planned slots, not one global language promise</h1><p>SYNTHETIC DEMO · Mean occupancy and language readiness are separate.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Required evidence</h3>
+<p>Recognition and reasoning</p><p>Speech and local knowledge</p><p>Human fallback</p><p>Fresh capacity</p></section><section><h3>Input</h3>
+<pre>{
+  &quot;locales&quot;: [
+    &quot;en-US&quot;,
+    &quot;zh-CN&quot;,
+    &quot;es-ES&quot;
+  ],
+  &quot;reserve&quot;: 0.25,
+  &quot;connected_min&quot;: 10000
+}</pre></section><section><h3>Plan only</h3>
+<p>Split slots: 23</p><p>Pooled, conditional: 22</p><p>Budget USD 1837.50</p><p>Language accuracy: null</p></section></div><aside>Local Node functions; all prices, arrival rates and durations are assumptions. No speech or provider calls.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SPANISH PREFERENCE</small><h1>An English detector hint cannot override confirmed Spanish</h1><p>Detector evidence suggests; customer preference and qualified paths decide.</p></header>
+<div class="evidence"><blockquote>The caller requests Spanish, but the first short phrase was detected as English.</blockquote><section class="decision">
+<b>preference</b> <span class="pill">choice</span><p>Keep es-ES as the requested route</p>
+<small>Explicit confirmed preference · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>qualification</b> <span class="pill">choice</span><p>Check five application capabilities</p>
+<small>STT support alone is insufficient · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>admission</b> <span class="pill">choice</span><p>reserve_then_create / snapshotOnly</p>
+<small>Reuse the existing capacity gate; no resource is created · Confidence: not measured · Confirm</small></section><aside>These deterministic plans have no calibrated confidence and cannot authorize a production session.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>Five fixtures keep preference, qualification and capacity separate</h1><p>Fixture outcomes are not speech recognition accuracy.</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>LOCAL PLAN</th><th>ACTION</th></tr></thead><tbody><tr><td>confirmed-preference</td><td>es-ES route</td><td>reserve_then_create</td><td>Local plan only</td></tr><tr><td>detector-only</td><td>es-ES route</td><td>confirm_language_preference</td><td>Local plan only</td></tr><tr><td>knowledge-pending</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr><tr><td>model-capacity-full</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr><tr><td>undefined-language</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr></tbody></table><aside>✕ A forbidden inference is that every detected language is a deployable service language.</aside><aside>The gate is a snapshot: an actual implementation must reserve resources atomically and recheck changing capacity.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>Five qualified capabilities feed one existing admission gate</h1><p>No new detector or model is implemented.</p></header>
+<div class="evidence"><pre>{
+  &quot;locale&quot;: &quot;es-ES&quot;,
+  &quot;recognition&quot;: &quot;validated&quot;,
+  &quot;reasoning&quot;: &quot;validated&quot;,
+  &quot;speech&quot;: &quot;validated&quot;,
+  &quot;knowledge&quot;: &quot;validated&quot;,
+  &quot;humanHandoff&quot;: &quot;validated&quot;
+}</pre><p class="arrow">↓ customer preference -&gt; complete path -&gt; existing planAdmission</p><pre>unconfirmed preference =&gt; ask, do not auto-switch
+missing route =&gt; unsupported
+any pending capability =&gt; pending language path
+validated path still requires fresh model/media/business/human/budget
+&lt;answer&gt; snapshotOnly; reserve before creating any real resource</pre><aside>The application must separately maintain its approved locale mapping; a base language code is not an implicit locale alias.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Longer Spanish contacts increase capacity even with unchanged monthly minutes</h1><p>Only the peak Spanish mean duration changes.</p></header>
+<div class="evidence"><table><thead><tr><th>ES MEAN MIN</th><th>ES SLOTS</th><th>SPLIT SLOTS</th><th>TOTAL USD</th></tr></thead><tbody><tr><td>6</td><td>2</td><td>22</td><td>1837.50</td></tr><tr><td>8</td><td>3</td><td>23</td><td>1837.50</td></tr><tr><td>12</td><td>4</td><td>24</td><td>1837.50</td></tr></tbody></table><aside>Monthly minutes and peak concurrency describe different workloads. Cost stays fixed here because monthly minutes were held fixed.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Language coverage provides no measured audible-answer percentile</h1><p>Unmeasured values are null, not zero.</p></header>
+<div class="evidence"><table><thead><tr><th>LANGUAGE PATH</th><th>P50 ms</th><th>P95 ms</th><th>STATUS</th></tr></thead><tbody><tr><td>en-US</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>zh-CN</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>es-ES</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Test language switches, mixed-language names, accents and noise; measure understanding and output speech separately.</aside><aside>A preview's multilingual capability is not a production SLA or translation feature.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Language pooling saves nothing unless the full path is interchangeable</h1><p>One slot of rounding difference is not proven production capacity.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Explicit customer language choice</p><p>Locale-specific acceptance evidence</p><p>Per-language peak planning</p><p>Qualified human fallback</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Detected means supported</p><p>Candidate list as allowlist for every API</p><p>Multilingual recognition as translation</p><p>Global spare quota as local capacity</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local planning only; provider calls: 0
+Speech/language performance and supplier prices: unmeasured
+Code: multilingual.mjs; prior art: admission.mjs
+Sealed JSON: multilingual.report.json; license: repository LICENSE
+Report SHA256: fa3cba2d032261ef520a96c8e5b43386bf057f8e696c59269939aee80c38e735</pre><aside>Verify current regions, model availability, voice coverage and preview terms before commitments.</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>7 / 7</span></footer></article></main></body></html>

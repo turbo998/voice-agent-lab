@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>多语种服务台要完整业务路径，不是语言数量</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · MULTILINGUAL HELPDESK</small><h1>三条语言业务路径，需要23个计划槽位</h1><p>SYNTHETIC DEMO · 平均负载与语言准入分别核对。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>必要证据</h3>
+<p>识别与推理</p><p>发声与本地知识</p><p>人工回退</p><p>新鲜容量快照</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;locales&quot;: [
+    &quot;en-US&quot;,
+    &quot;zh-CN&quot;,
+    &quot;es-ES&quot;
+  ],
+  &quot;reserve&quot;: 0.25,
+  &quot;connected_min&quot;: 10000
+}</pre></section><section><h3>仅计划</h3>
+<p>Split slots: 23</p><p>Pooled, conditional: 22</p><p>Budget USD 1837.50</p><p>Language accuracy: null</p></section></div><aside>本地Node函数；单价、到达率与时长全为假设；无语音与供应商调用。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SPANISH PREFERENCE</small><h1>英语检测提示，不能覆盖客户已确认的西语偏好</h1><p>检测给线索，客户偏好与已验收路径决定。</p></header>
+<div class="evidence"><blockquote>客户要求西语，但首句短语被检测为英语。</blockquote><section class="decision">
+<b>preference</b> <span class="pill">choice</span><p>保留es-ES请求路径</p>
+<small>明确且已确认的偏好 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>qualification</b> <span class="pill">choice</span><p>核对五项应用能力</p>
+<small>仅STT支持不够 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>admission</b> <span class="pill">choice</span><p>reserve_then_create / snapshotOnly</p>
+<small>复用既有容量门，不创建资源 · Confidence: not measured · Confirm</small></section><aside>确定性计划无校准置信度，也不授权生产会话。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>五个样例分开核对偏好、资格和容量</h1><p>样例结果不是语音识别准确率。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>QUESTION / TASK</th><th>LOCAL PLAN</th><th>ACTION</th></tr></thead><tbody><tr><td>confirmed-preference</td><td>es-ES route</td><td>reserve_then_create</td><td>Local plan only</td></tr><tr><td>detector-only</td><td>es-ES route</td><td>confirm_language_preference</td><td>Local plan only</td></tr><tr><td>knowledge-pending</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr><tr><td>model-capacity-full</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr><tr><td>undefined-language</td><td>es-ES route</td><td>do_not_create</td><td>Local plan only</td></tr></tbody></table><aside>✕禁止推论：检测到一种语言，就代表能用该语言交付服务。</aside><aside>门控仅为快照；真实实现必须原子预留资源并复核变化的容量。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>五项能力资格，接入同一个既有准入门</h1><p>未实现新检测器或模型。</p></header>
+<div class="evidence"><pre>{
+  &quot;locale&quot;: &quot;es-ES&quot;,
+  &quot;recognition&quot;: &quot;validated&quot;,
+  &quot;reasoning&quot;: &quot;validated&quot;,
+  &quot;speech&quot;: &quot;validated&quot;,
+  &quot;knowledge&quot;: &quot;validated&quot;,
+  &quot;humanHandoff&quot;: &quot;validated&quot;
+}</pre><p class="arrow">↓ customer preference -&gt; complete path -&gt; existing planAdmission</p><pre>unconfirmed preference =&gt; ask, do not auto-switch
+missing route =&gt; unsupported
+any pending capability =&gt; pending language path
+validated path still requires fresh model/media/business/human/budget
+&lt;answer&gt; snapshotOnly; reserve before creating any real resource</pre><aside>应用独立维护审定locale映射；基础语言码不是自动的locale别名。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>月分钟不变，西语联系变长仍会提高峰值容量</h1><p>仅改变高峰西语平均联系时长。</p></header>
+<div class="evidence"><table><thead><tr><th>ES MEAN MIN</th><th>ES SLOTS</th><th>SPLIT SLOTS</th><th>TOTAL USD</th></tr></thead><tbody><tr><td>6</td><td>2</td><td>22</td><td>1837.50</td></tr><tr><td>8</td><td>3</td><td>23</td><td>1837.50</td></tr><tr><td>12</td><td>4</td><td>24</td><td>1837.50</td></tr></tbody></table><aside>月分钟与峰值并发描述不同负载。本表固定月分钟，因此费用不变。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>语言覆盖表，不能提供可听答复分位数</h1><p>缺测为null，不是零。</p></header>
+<div class="evidence"><table><thead><tr><th>LANGUAGE PATH</th><th>P50 ms</th><th>P95 ms</th><th>STATUS</th></tr></thead><tbody><tr><td>en-US</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>zh-CN</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>es-ES</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>测试语言切换、混语姓名、口音与噪声；理解和发声分别验收。</aside><aside>预览版的多语种能力，不等于生产SLA或翻译能力。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>完整路径不可互换，就不能兑现语言池化节省</h1><p>一槽舍入差，不是已验证的生产容量。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>明确客户语言选择</p><p>按locale验收证据</p><p>按语言规划峰值</p><p>已验证人工回退</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>检测到就算支持</p><p>所有API候选列表都当白名单</p><p>多语种识别当翻译</p><p>全局空额度当本语言容量</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local planning only; provider calls: 0
+Speech/language performance and supplier prices: unmeasured
+Code: multilingual.mjs; prior art: admission.mjs
+Sealed JSON: multilingual.report.json; license: repository LICENSE
+Report SHA256: b94a454537fcc37c23640a2961eae248c99a2fecdbdc3307bb5aa58e9bc80454</pre><aside>承诺前核对当前区域、模型准入、音色语言覆盖和预览条款。</aside></div>
+<footer><span>SYNTHETIC DEMO · multilingual-helpdesk-route-capacity</span><span>7 / 7</span></footer></article></main></body></html>

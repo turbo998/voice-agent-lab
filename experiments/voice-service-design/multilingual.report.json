@@ -1,0 +1,679 @@
+{
+  "topic": "multilingual-helpdesk-route-capacity",
+  "locale": "zh-CN",
+  "title": "多语种服务台要完整业务路径，不是语言数量",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-31",
+  "provider_calls": 0,
+  "measurements": {
+    "languageIdentificationAccuracy": null,
+    "audibleAnswerP50Ms": null,
+    "audibleAnswerP95Ms": null
+  },
+  "input": {
+    "reserveFraction": 0.25,
+    "runtimeRate": 0.015,
+    "qaHours": 12,
+    "hourlyRate": 80,
+    "fixedMonthly": 100,
+    "routes": [
+      {
+        "locale": "en-US",
+        "arrivalsPerHour": 120,
+        "meanConnectedMinutes": 5,
+        "monthlyMinutes": 6000,
+        "voiceRate": 0.06
+      },
+      {
+        "locale": "zh-CN",
+        "arrivalsPerHour": 45,
+        "meanConnectedMinutes": 6,
+        "monthlyMinutes": 2500,
+        "voiceRate": 0.065
+      },
+      {
+        "locale": "es-ES",
+        "arrivalsPerHour": 15,
+        "meanConnectedMinutes": 8,
+        "monthlyMinutes": 1500,
+        "voiceRate": 0.07
+      }
+    ]
+  },
+  "budget": {
+    "rows": [
+      {
+        "locale": "en-US",
+        "arrivalsPerHour": 120,
+        "meanConnectedMinutes": 5,
+        "monthlyMinutes": 6000,
+        "voiceRate": 0.06,
+        "offeredSessions": 10,
+        "plannedSlots": 14,
+        "voiceCost": 360
+      },
+      {
+        "locale": "zh-CN",
+        "arrivalsPerHour": 45,
+        "meanConnectedMinutes": 6,
+        "monthlyMinutes": 2500,
+        "voiceRate": 0.065,
+        "offeredSessions": 4.5,
+        "plannedSlots": 6,
+        "voiceCost": 162.5
+      },
+      {
+        "locale": "es-ES",
+        "arrivalsPerHour": 15,
+        "meanConnectedMinutes": 8,
+        "monthlyMinutes": 1500,
+        "voiceRate": 0.07,
+        "offeredSessions": 2,
+        "plannedSlots": 3,
+        "voiceCost": 105.00000000000001
+      }
+    ],
+    "monthlyMinutes": 10000,
+    "offeredSessions": 16.5,
+    "splitSlots": 23,
+    "pooledSlotsIfInterchangeable": 22,
+    "costs": {
+      "voice": 627.5,
+      "runtime": 150,
+      "qa": 960,
+      "fixed": 100
+    },
+    "total": 1837.5,
+    "per10000ConnectedMinutes": 1837.5,
+    "poolingCondition": "Workers, quotas, regions and all language paths must actually be interchangeable",
+    "capacityScope": "Mean occupancy plus assumed headroom, not a queueing SLA"
+  },
+  "cases": [
+    {
+      "id": "confirmed-preference",
+      "input": {
+        "requestedLocale": "es-ES",
+        "detectedLocale": "en-US",
+        "preferenceConfirmed": true,
+        "routes": [
+          {
+            "locale": "es-ES",
+            "recognition": "validated",
+            "reasoning": "validated",
+            "speech": "validated",
+            "knowledge": "validated",
+            "humanHandoff": "validated"
+          }
+        ],
+        "admission": {
+          "nowMs": 10000,
+          "checkedAt": 9000,
+          "maxAgeMs": 5000,
+          "minimumHumanSlots": 1,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 3,
+          "businessSlots": 2,
+          "humanSlots": 1,
+          "modelCapacityVerified": true,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 2
+        }
+      },
+      "output": {
+        "recommendation": "reserve_then_create",
+        "reasons": [],
+        "fallback": "not_needed",
+        "snapshotOnly": true,
+        "requestedLocale": "es-ES",
+        "detectedLocaleHint": "en-US",
+        "languagePath": "validated",
+        "incompleteQualifications": []
+      }
+    },
+    {
+      "id": "detector-only",
+      "input": {
+        "requestedLocale": "es-ES",
+        "detectedLocale": "en-US",
+        "preferenceConfirmed": false,
+        "routes": [
+          {
+            "locale": "es-ES",
+            "recognition": "validated",
+            "reasoning": "validated",
+            "speech": "validated",
+            "knowledge": "validated",
+            "humanHandoff": "validated"
+          }
+        ],
+        "admission": {
+          "nowMs": 10000,
+          "checkedAt": 9000,
+          "maxAgeMs": 5000,
+          "minimumHumanSlots": 1,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 3,
+          "businessSlots": 2,
+          "humanSlots": 1,
+          "modelCapacityVerified": true,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 2
+        }
+      },
+      "output": {
+        "recommendation": "confirm_language_preference",
+        "requestedLocale": "es-ES",
+        "detectedLocaleHint": "en-US",
+        "snapshotOnly": true
+      }
+    },
+    {
+      "id": "knowledge-pending",
+      "input": {
+        "requestedLocale": "es-ES",
+        "detectedLocale": "en-US",
+        "preferenceConfirmed": true,
+        "routes": [
+          {
+            "locale": "es-ES",
+            "recognition": "validated",
+            "reasoning": "validated",
+            "speech": "validated",
+            "knowledge": "pending",
+            "humanHandoff": "validated"
+          }
+        ],
+        "admission": {
+          "nowMs": 10000,
+          "checkedAt": 9000,
+          "maxAgeMs": 5000,
+          "minimumHumanSlots": 1,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 3,
+          "businessSlots": 2,
+          "humanSlots": 1,
+          "modelCapacityVerified": true,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 2
+        }
+      },
+      "output": {
+        "recommendation": "do_not_create",
+        "reasons": [
+          "language_pending"
+        ],
+        "fallback": "offer_human_subject_to_actual_admission",
+        "snapshotOnly": true,
+        "requestedLocale": "es-ES",
+        "detectedLocaleHint": "en-US",
+        "languagePath": "pending",
+        "incompleteQualifications": [
+          "knowledge"
+        ]
+      }
+    },
+    {
+      "id": "model-capacity-full",
+      "input": {
+        "requestedLocale": "es-ES",
+        "detectedLocale": "en-US",
+        "preferenceConfirmed": true,
+        "routes": [
+          {
+            "locale": "es-ES",
+            "recognition": "validated",
+            "reasoning": "validated",
+            "speech": "validated",
+            "knowledge": "validated",
+            "humanHandoff": "validated"
+          }
+        ],
+        "admission": {
+          "nowMs": 10000,
+          "checkedAt": 9000,
+          "maxAgeMs": 5000,
+          "minimumHumanSlots": 1,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 3,
+          "businessSlots": 2,
+          "humanSlots": 1,
+          "modelCapacityVerified": false,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 2
+        }
+      },
+      "output": {
+        "recommendation": "do_not_create",
+        "reasons": [
+          "model_capacity_exhausted"
+        ],
+        "fallback": "offer_human_subject_to_actual_admission",
+        "snapshotOnly": true,
+        "requestedLocale": "es-ES",
+        "detectedLocaleHint": "en-US",
+        "languagePath": "validated",
+        "incompleteQualifications": []
+      }
+    },
+    {
+      "id": "undefined-language",
+      "input": {
+        "requestedLocale": "fr-FR",
+        "detectedLocale": "en-US",
+        "preferenceConfirmed": true,
+        "routes": [
+          {
+            "locale": "es-ES",
+            "recognition": "validated",
+            "reasoning": "validated",
+            "speech": "validated",
+            "knowledge": "validated",
+            "humanHandoff": "validated"
+          }
+        ],
+        "admission": {
+          "nowMs": 10000,
+          "checkedAt": 9000,
+          "maxAgeMs": 5000,
+          "minimumHumanSlots": 1,
+          "newConnectionAllowance": 2,
+          "mediaSlots": 3,
+          "businessSlots": 2,
+          "humanSlots": 1,
+          "modelCapacityVerified": true,
+          "remainingBudgetUsd": 10,
+          "sessionCeilingUsd": 2
+        }
+      },
+      "output": {
+        "recommendation": "do_not_create",
+        "reasons": [
+          "language_unsupported"
+        ],
+        "fallback": "offer_human_subject_to_actual_admission",
+        "snapshotOnly": true,
+        "requestedLocale": "fr-FR",
+        "detectedLocaleHint": "en-US",
+        "languagePath": "unsupported",
+        "incompleteQualifications": [
+          "route_not_defined"
+        ]
+      }
+    }
+  ],
+  "sensitivities": [
+    {
+      "meanConnectedMinutes": 6,
+      "result": {
+        "rows": [
+          {
+            "locale": "en-US",
+            "arrivalsPerHour": 120,
+            "meanConnectedMinutes": 5,
+            "monthlyMinutes": 6000,
+            "voiceRate": 0.06,
+            "offeredSessions": 10,
+            "plannedSlots": 14,
+            "voiceCost": 360
+          },
+          {
+            "locale": "zh-CN",
+            "arrivalsPerHour": 45,
+            "meanConnectedMinutes": 6,
+            "monthlyMinutes": 2500,
+            "voiceRate": 0.065,
+            "offeredSessions": 4.5,
+            "plannedSlots": 6,
+            "voiceCost": 162.5
+          },
+          {
+            "locale": "es-ES",
+            "arrivalsPerHour": 15,
+            "meanConnectedMinutes": 6,
+            "monthlyMinutes": 1500,
+            "voiceRate": 0.07,
+            "offeredSessions": 1.5,
+            "plannedSlots": 2,
+            "voiceCost": 105.00000000000001
+          }
+        ],
+        "monthlyMinutes": 10000,
+        "offeredSessions": 16,
+        "splitSlots": 22,
+        "pooledSlotsIfInterchangeable": 22,
+        "costs": {
+          "voice": 627.5,
+          "runtime": 150,
+          "qa": 960,
+          "fixed": 100
+        },
+        "total": 1837.5,
+        "per10000ConnectedMinutes": 1837.5,
+        "poolingCondition": "Workers, quotas, regions and all language paths must actually be interchangeable",
+        "capacityScope": "Mean occupancy plus assumed headroom, not a queueing SLA"
+      }
+    },
+    {
+      "meanConnectedMinutes": 8,
+      "result": {
+        "rows": [
+          {
+            "locale": "en-US",
+            "arrivalsPerHour": 120,
+            "meanConnectedMinutes": 5,
+            "monthlyMinutes": 6000,
+            "voiceRate": 0.06,
+            "offeredSessions": 10,
+            "plannedSlots": 14,
+            "voiceCost": 360
+          },
+          {
+            "locale": "zh-CN",
+            "arrivalsPerHour": 45,
+            "meanConnectedMinutes": 6,
+            "monthlyMinutes": 2500,
+            "voiceRate": 0.065,
+            "offeredSessions": 4.5,
+            "plannedSlots": 6,
+            "voiceCost": 162.5
+          },
+          {
+            "locale": "es-ES",
+            "arrivalsPerHour": 15,
+            "meanConnectedMinutes": 8,
+            "monthlyMinutes": 1500,
+            "voiceRate": 0.07,
+            "offeredSessions": 2,
+            "plannedSlots": 3,
+            "voiceCost": 105.00000000000001
+          }
+        ],
+        "monthlyMinutes": 10000,
+        "offeredSessions": 16.5,
+        "splitSlots": 23,
+        "pooledSlotsIfInterchangeable": 22,
+        "costs": {
+          "voice": 627.5,
+          "runtime": 150,
+          "qa": 960,
+          "fixed": 100
+        },
+        "total": 1837.5,
+        "per10000ConnectedMinutes": 1837.5,
+        "poolingCondition": "Workers, quotas, regions and all language paths must actually be interchangeable",
+        "capacityScope": "Mean occupancy plus assumed headroom, not a queueing SLA"
+      }
+    },
+    {
+      "meanConnectedMinutes": 12,
+      "result": {
+        "rows": [
+          {
+            "locale": "en-US",
+            "arrivalsPerHour": 120,
+            "meanConnectedMinutes": 5,
+            "monthlyMinutes": 6000,
+            "voiceRate": 0.06,
+            "offeredSessions": 10,
+            "plannedSlots": 14,
+            "voiceCost": 360
+          },
+          {
+            "locale": "zh-CN",
+            "arrivalsPerHour": 45,
+            "meanConnectedMinutes": 6,
+            "monthlyMinutes": 2500,
+            "voiceRate": 0.065,
+            "offeredSessions": 4.5,
+            "plannedSlots": 6,
+            "voiceCost": 162.5
+          },
+          {
+            "locale": "es-ES",
+            "arrivalsPerHour": 15,
+            "meanConnectedMinutes": 12,
+            "monthlyMinutes": 1500,
+            "voiceRate": 0.07,
+            "offeredSessions": 3,
+            "plannedSlots": 4,
+            "voiceCost": 105.00000000000001
+          }
+        ],
+        "monthlyMinutes": 10000,
+        "offeredSessions": 17.5,
+        "splitSlots": 24,
+        "pooledSlotsIfInterchangeable": 24,
+        "costs": {
+          "voice": 627.5,
+          "runtime": 150,
+          "qa": 960,
+          "fixed": 100
+        },
+        "total": 1837.5,
+        "per10000ConnectedMinutes": 1837.5,
+        "poolingCondition": "Workers, quotas, regions and all language paths must actually be interchangeable",
+        "capacityScope": "Mean occupancy plus assumed headroom, not a queueing SLA"
+      }
+    }
+  ],
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/azure-transcribe-streaming-speech-sdk",
+    "https://developers.deepgram.com/docs/multilingual-code-switching.md",
+    "https://aistudio.google.com/docs/models/gemini-live-1",
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · MULTILINGUAL HELPDESK",
+      "headline": "三条语言业务路径，需要23个计划槽位",
+      "subtitle": "SYNTHETIC DEMO · 平均负载与语言准入分别核对。",
+      "columns": [
+        {
+          "title": "必要证据",
+          "lines": [
+            "识别与推理",
+            "发声与本地知识",
+            "人工回退",
+            "新鲜容量快照"
+          ]
+        },
+        {
+          "title": "输入",
+          "code": "{\n  \"locales\": [\n    \"en-US\",\n    \"zh-CN\",\n    \"es-ES\"\n  ],\n  \"reserve\": 0.25,\n  \"connected_min\": 10000\n}"
+        },
+        {
+          "title": "仅计划",
+          "lines": [
+            "Split slots: 23",
+            "Pooled, conditional: 22",
+            "Budget USD 1837.50",
+            "Language accuracy: null"
+          ]
+        }
+      ],
+      "notes": [
+        "本地Node函数；单价、到达率与时长全为假设；无语音与供应商调用。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SPANISH PREFERENCE",
+      "headline": "英语检测提示，不能覆盖客户已确认的西语偏好",
+      "subtitle": "检测给线索，客户偏好与已验收路径决定。",
+      "quote": "客户要求西语，但首句短语被检测为英语。",
+      "decisions": [
+        {
+          "field": "preference",
+          "answer": "保留es-ES请求路径",
+          "evidence": "明确且已确认的偏好",
+          "action": "Confirm"
+        },
+        {
+          "field": "qualification",
+          "answer": "核对五项应用能力",
+          "evidence": "仅STT支持不够",
+          "action": "Confirm"
+        },
+        {
+          "field": "admission",
+          "answer": "reserve_then_create / snapshotOnly",
+          "evidence": "复用既有容量门，不创建资源",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "确定性计划无校准置信度，也不授权生产会话。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "五个样例分开核对偏好、资格和容量",
+      "subtitle": "样例结果不是语音识别准确率。",
+      "headers": [
+        "SCENARIO",
+        "QUESTION / TASK",
+        "LOCAL PLAN",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "confirmed-preference",
+          "es-ES route",
+          "reserve_then_create",
+          "Local plan only"
+        ],
+        [
+          "detector-only",
+          "es-ES route",
+          "confirm_language_preference",
+          "Local plan only"
+        ],
+        [
+          "knowledge-pending",
+          "es-ES route",
+          "do_not_create",
+          "Local plan only"
+        ],
+        [
+          "model-capacity-full",
+          "es-ES route",
+          "do_not_create",
+          "Local plan only"
+        ],
+        [
+          "undefined-language",
+          "es-ES route",
+          "do_not_create",
+          "Local plan only"
+        ]
+      ],
+      "notes": [
+        "✕禁止推论：检测到一种语言，就代表能用该语言交付服务。",
+        "门控仅为快照；真实实现必须原子预留资源并复核变化的容量。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "五项能力资格，接入同一个既有准入门",
+      "subtitle": "未实现新检测器或模型。",
+      "input": "{\n  \"locale\": \"es-ES\",\n  \"recognition\": \"validated\",\n  \"reasoning\": \"validated\",\n  \"speech\": \"validated\",\n  \"knowledge\": \"validated\",\n  \"humanHandoff\": \"validated\"\n}",
+      "transition": "customer preference -> complete path -> existing planAdmission",
+      "verifier": "unconfirmed preference => ask, do not auto-switch\nmissing route => unsupported\nany pending capability => pending language path\nvalidated path still requires fresh model/media/business/human/budget\n<answer> snapshotOnly; reserve before creating any real resource",
+      "notes": [
+        "应用独立维护审定locale映射；基础语言码不是自动的locale别名。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "月分钟不变，西语联系变长仍会提高峰值容量",
+      "subtitle": "仅改变高峰西语平均联系时长。",
+      "headers": [
+        "ES MEAN MIN",
+        "ES SLOTS",
+        "SPLIT SLOTS",
+        "TOTAL USD"
+      ],
+      "rows": [
+        [
+          "6",
+          "2",
+          "22",
+          "1837.50"
+        ],
+        [
+          "8",
+          "3",
+          "23",
+          "1837.50"
+        ],
+        [
+          "12",
+          "4",
+          "24",
+          "1837.50"
+        ]
+      ],
+      "notes": [
+        "月分钟与峰值并发描述不同负载。本表固定月分钟，因此费用不变。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "语言覆盖表，不能提供可听答复分位数",
+      "subtitle": "缺测为null，不是零。",
+      "unmeasured": true,
+      "headers": [
+        "LANGUAGE PATH",
+        "P50 ms",
+        "P95 ms",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "en-US",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "zh-CN",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "es-ES",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "测试语言切换、混语姓名、口音与噪声；理解和发声分别验收。",
+        "预览版的多语种能力，不等于生产SLA或翻译能力。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "完整路径不可互换，就不能兑现语言池化节省",
+      "subtitle": "一槽舍入差，不是已验证的生产容量。",
+      "good": [
+        "明确客户语言选择",
+        "按locale验收证据",
+        "按语言规划峰值",
+        "已验证人工回退"
+      ],
+      "bad": [
+        "检测到就算支持",
+        "所有API候选列表都当白名单",
+        "多语种识别当翻译",
+        "全局空额度当本语言容量"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nLocal planning only; provider calls: 0\nSpeech/language performance and supplier prices: unmeasured\nCode: multilingual.mjs; prior art: admission.mjs\nSealed JSON: multilingual.report.json; license: repository LICENSE",
+      "notes": [
+        "承诺前核对当前区域、模型准入、音色语言覆盖和预览条款。"
+      ]
+    }
+  ]
+}
