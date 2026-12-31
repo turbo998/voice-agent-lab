@@ -3,7 +3,7 @@
 <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
 <rect width="1440" height="960" fill="#fff"/><g fill="#0f172a" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif">
 <text x="40" y="58" font-size="32" font-weight="700">语音体验与业务结果分层</text>
-<text x="40" y="99" font-size="21" fill="#475569">客服已承诺修正账单并把电话转给人工；客户第二天仍为同一问题来电。只看AI拦截率和单分钟价格，会同时高估解决率、低估转</text>
+<text x="40" y="99" font-size="21" fill="#475569">身份/账单权限 / case观察窗与复开定义 / 最终用量核对</text>
 <path d="M410 225 H500" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="423" y="205" font-size="18" fill="#334155">media</text><path d="M715 305 V360 H225 V430" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="485" y="348" font-size="18" fill="#334155">propose</text><path d="M410 510 H450 V330 H1205 V305" fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>

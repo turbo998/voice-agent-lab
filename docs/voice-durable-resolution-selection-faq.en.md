@@ -84,9 +84,9 @@ LiveKit/Pipecat suit teams owning code/business boundaries; Vapi/Retell reduce m
 
 ## 🧪 Concurrency, 10,000-minute TCO and evidence limits
 
-Synthetic support example: 10,000 first-contact minutes, 1,200 recontact minutes, 2,000 unique cases, 1,500 candidate resolutions with 300 same-case reopenings; 1,200 durable candidates after a complete window. The $0.06 complete variable/minute and $400 fixed cost are assumptions, not vendor rates; known subtotal $1,072. Backend/human/rendering remain null, so complete cost and cost/durable resolution stay unknown. For other topics this is a shared support-economics example, not their meeting/avatar billing model.
+Synthetic support example: 10,000 first-contact minutes, 1,200 recontact minutes, 2,000 unique cases, 1,500 candidate resolutions with 300 same-case reopenings; 1,200 durable candidates after a complete window. Base speech/media/platform $0.06/minute and fixed $400 are assumptions, excluding separately listed backend/human/rendering, not vendor quotes; known subtotal $1,072. Those three remain null, so complete cost and cost/durable resolution are unknown. For other topics this is a shared support-economics example, not their meeting/avatar billing model.
 
-Known cost=(first+recontact minutes)×complete variable rate + fixed ops + known backend/human/rendering. Durable denominators require a complete window, unique cases and verified reopen subsets. Missing complete cost means unknown cost/success. Assemble unbundled STT/LLM/TTS rates first; never add a second TTS charge to a bundle.
+Known cost=(first+recontact minutes)×base speech/media/platform rate + fixed ops + known backend/human/rendering. Durable denominators require a complete window, unique cases and verified reopen subsets. Missing complete cost means unknown cost/success. Zero an incremental bundled component only when its contract includes it; unknown is not zero, and bundled TTS is not charged twice.
 
 Break-even example: self-built fixed $3,000, managed $500, self-built $0.03/managed $0.08 per minute gives 50,000 minutes, assuming matched quality/coverage. This is a synthetic cost threshold, not quality-equivalence evidence. No volume-driven threshold when variable savings are nonpositive. Unknown contracts/migration/human/failure costs prevent ranking.
 
@@ -101,7 +101,7 @@ Track client first-audible audio, first useful business answer, tool completion 
 | notify | notify-confirmed-outcome | notify-confirmed-outcome |
 | candidate | durable-resolution-candidate | durable-resolution-candidate |
 
-[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `83fbdf90f697e4ad8ee26fdd4bff2c6206970c6e27a20febc61922ff51b8b993`. Boolean perturbations do not add real customer/model samples.
+[Sealed summary](../experiments/voice-outcomes/evidence/voice-durable-resolution.summary.json) · SHA256 `286c02af0f528b7897e08dc4cf74267d94d9c191a07d5c8f3f971397c9f82733`. Boolean perturbations do not add real customer/model samples.
 
 ## 🛠️ Presales and launch checklist
 

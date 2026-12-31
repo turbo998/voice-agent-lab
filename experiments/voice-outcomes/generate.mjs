@@ -61,7 +61,7 @@ function architecture(zh) {
   const controls = zh ? t.controls : t.controlsEn;
   const spec = {
     title: text(["语音体验与业务结果分层", "Separate voice experience and business outcome"], zh),
-    description: text(t.finding, zh), subtitle: text(t.pain, zh).slice(0, zh ? 58 : 104),
+    description: text(t.finding, zh), subtitle: (zh ? t.controls : t.controlsEn).join(" / "),
     nodes: [
       { x: 40, y: 145, width: 370, height: 160, lines: [text(["用户与多渠道", "User / channels"], zh), text(["浏览器、移动端、电话", "Web / mobile / phone"], zh)] },
       { x: 500, y: 145, width: 430, height: 160, icon: "03438-icon-service-Azure-OpenAI.svg",
@@ -144,8 +144,8 @@ sequenceDiagram
   V-->>U: Current approved result
 \`\`\``;
   const costProse = zh ?
-    "合成客服参考工作负载：1万初次客户分钟、1200再联系分钟、2000唯一case、1500候选解决、其中300同case复开，完整观察窗下候选持续解决1200。每分钟0.06美元全变动成本和固定400美元都是假设，不是某供应商价格；已知小计1072美元。后台、人工单价与渲染为null，因此完整费用和每持续解决成本仍unknown。其它专题的该计算器仅为共享客服经济性例子，不冒充会议/数字人自己的计量规则。" :
-    "Synthetic support example: 10,000 first-contact minutes, 1,200 recontact minutes, 2,000 unique cases, 1,500 candidate resolutions with 300 same-case reopenings; 1,200 durable candidates after a complete window. The $0.06 complete variable/minute and $400 fixed cost are assumptions, not vendor rates; known subtotal $1,072. Backend/human/rendering remain null, so complete cost and cost/durable resolution stay unknown. For other topics this is a shared support-economics example, not their meeting/avatar billing model.";
+    "合成客服参考工作负载：1万初次客户分钟、1200再联系分钟、2000唯一case、1500候选解决、其中300同case复开，完整观察窗下候选持续解决1200。基础语音/媒体/平台合计每分钟0.06美元和固定400美元都是假设，不含另列后台、人工、渲染，不是供应商报价；已知小计1072美元。后三项为null，因此完整费用和每持续解决成本仍unknown。其它专题的该计算器仅为共享客服经济性例子，不冒充会议/数字人自己的计量规则。" :
+    "Synthetic support example: 10,000 first-contact minutes, 1,200 recontact minutes, 2,000 unique cases, 1,500 candidate resolutions with 300 same-case reopenings; 1,200 durable candidates after a complete window. Base speech/media/platform $0.06/minute and fixed $400 are assumptions, excluding separately listed backend/human/rendering, not vendor quotes; known subtotal $1,072. Those three remain null, so complete cost and cost/durable resolution are unknown. For other topics this is a shared support-economics example, not their meeting/avatar billing model.";
   const checks = (zh ? t.controls : t.controlsEn).map(s => `- [ ] ${s}: ${zh ? "有明确责任人、范围与回执" : "named owner, scope and receipt"}`).join("\n");
   const md = `# ${text(t.title, zh)}
 
@@ -188,8 +188,8 @@ ${zh ? "LiveKit/Pipecat适合需要代码与业务边界自主权的团队；托
 
 ${costProse}
 
-${zh ? "公式：已知成本=(初次+再联系分钟)×完整变动单价+固定运维+已知后台/人工/渲染。持续解决分母仅在完整观察窗、唯一case与复开子集核对后计算；任一完整费用未知不输出单位成功成本。若客户报价是STT/LLM/TTS拆分价，逐项核算后再形成完整变动价，不能叠加一份已捆绑TTS。" :
-    "Known cost=(first+recontact minutes)×complete variable rate + fixed ops + known backend/human/rendering. Durable denominators require a complete window, unique cases and verified reopen subsets. Missing complete cost means unknown cost/success. Assemble unbundled STT/LLM/TTS rates first; never add a second TTS charge to a bundle."}
+${zh ? "公式：已知成本=(初次+再联系分钟)×基础语音/媒体/平台价+固定运维+已知后台/人工/渲染。持续解决分母仅在完整观察窗、唯一case与复开子集核对后计算；任一完整费用未知不输出单位成功成本。若实际套餐已含后台或渲染，只在合同确认后将对应增量填0；未知不能归零，不能给已捆绑TTS再加一份。" :
+    "Known cost=(first+recontact minutes)×base speech/media/platform rate + fixed ops + known backend/human/rendering. Durable denominators require a complete window, unique cases and verified reopen subsets. Missing complete cost means unknown cost/success. Zero an incremental bundled component only when its contract includes it; unknown is not zero, and bundled TTS is not charged twice."}
 
 ${zh ? "回本例子：自建固定3000、托管固定500、自建0.03/托管0.08美元每分钟，假设质量与覆盖同等时阈值为50000分钟。此为合成成本阈值，非质量等价证明；若变动差≤0则不存在随量回本点。实际合同、迁移、人工与失败成本未知时不排名。" :
     "Break-even example: self-built fixed $3,000, managed $500, self-built $0.03/managed $0.08 per minute gives 50,000 minutes, assuming matched quality/coverage. This is a synthetic cost threshold, not quality-equivalence evidence. No volume-driven threshold when variable savings are nonpositive. Unknown contracts/migration/human/failure costs prevent ranking."}
@@ -227,7 +227,7 @@ AI-assisted design research; enterprise architecture/procurement review required
   const costLabels = {
     minutes: ["初次客户分钟", "First-contact minutes"], recontactMinutes: ["再联系分钟", "Recontact minutes"],
     uniqueCases: ["唯一case数", "Unique cases"], resolvedCandidates: ["候选解决数", "Candidate resolutions"], reopenedCases: ["同case复开数", "Same-case reopenings"],
-    variablePerMinute: ["假设完整变动美元/分钟", "Assumed complete variable USD/min"], fixed: ["固定运维美元", "Fixed operations USD"],
+    variablePerMinute: ["假设语音/媒体/平台美元/分钟", "Assumed speech/media/platform USD/min"], fixed: ["固定运维美元", "Fixed operations USD"],
     handoffMinutes: ["人工分钟", "Human minutes"], backend: ["后台美元（空=未知）", "Backend USD (blank=unknown)"],
     humanPerMinute: ["人工美元/分钟（空=未知）", "Human USD/min (blank=unknown)"], renderer: ["渲染美元（空=未知）", "Rendering USD (blank=unknown)"],
   };
@@ -247,8 +247,8 @@ AI-assisted design research; enterprise architecture/procurement review required
 <section><h2>${headings[3]}</h2><div class="scroll">${table(heads, rows)}</div></section>
 <section><h2>${zh ? "客服经济性参考计算器" : "Support-economics reference calculator"}</h2><p>${esc(costProse)}</p><div class="grid">${costFields}
 <label for="observationComplete">${zh ? "观察窗完整" : "Observation window complete"}<select id="observationComplete"><option value="true">true</option><option value="false">false / unknown</option></select></label></div>
-<p id="cost-error" class="error" role="alert"></p><output id="cost-result" aria-live="polite"></output><p>${zh ? "完整变动单价是已核算的合成总价，不是native套餐再叠一遍TTS。空费项/不完整观察窗不归零。" :
-    "Complete variable rate is a synthetic total, not a native bundle plus duplicated TTS. Blank fees/incomplete observation are never zero."}</p></section>
+<p id="cost-error" class="error" role="alert"></p><output id="cost-result" aria-live="polite"></output><p>${zh ? "基础单价不含另列的后台/人工/渲染；若实际套餐已含某组件，合同确认后只填增量。空费项/不完整观察窗不归零。" :
+    "Base rate excludes separately listed backend/humans/rendering. Add only incremental charges for a contractually bundled component. Blank fees/incomplete observation are never zero."}</p></section>
 <section><h2>${headings[5]}</h2><ul>${(zh ? t.controls : t.controlsEn).map(x => `<li>${esc(x)}: ${zh ? "责任、范围与回执" : "owner, scope and receipt"}</li>`).join("")}</ul>
 <pre>Evidence SHA256: ${seal}</pre><p>${zh ? "卡片是架构学习摘要，不是模型性能测试。" : "Cards summarize architecture learning, not model performance."}</p></section>
 <section><h2>${zh ? "可核验来源" : "Verifiable sources"}</h2><ul>${r.sources.map(s => `<li><a href="${esc(s.url)}">${s.id} · ${esc(s.title)}</a><br><small>${esc(s.finding)} · observed ${s.observed}; ${esc(s.sourceDate ?? "release date unknown")}</small></li>`).join("")}</ul></section>

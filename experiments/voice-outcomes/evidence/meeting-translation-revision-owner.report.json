@@ -1,0 +1,215 @@
+{
+  "topic": "meeting-translation-revision-owner",
+  "title": "Global meetings: prevent obsolete translations from becoming approved minutes",
+  "locale": "en",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "summary_sha256": "7d3d23aa3f8d970d7fc6c84a6eafa5ac651566b8809134d16d28fbacee4e3b47",
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ARCHITECTURE",
+      "headline": "Live translation may change; approved minutes bind the final source revision and a named reviewer.",
+      "subtitle": "A speaker corrects 'this week' to 'not next week' after interpretation/captions have begun. Taking the latest complete text can publish the wrong commitment or owner.",
+      "columns": [
+        {
+          "title": "SCENARIO / GATES",
+          "lines": [
+            "Listener authorization",
+            "Source / output revision",
+            "Human floor / minutes approval"
+          ]
+        },
+        {
+          "title": "SYNTHETIC INPUT",
+          "code": "{\n  \"listenerAuthorized\": true,\n  \"humanFloor\": false,\n  \"sourceRevision\": \"v2\",\n  \"outputRevision\": \"v1\",\n  \"finalSource\": true,\n  \"ownerReviewed\": false\n}"
+        },
+        {
+          "title": "KNOWN / UNKNOWN",
+          "lines": [
+            "Offline fixtures: 6",
+            "Real latency: unknown",
+            "Real quality: unknown",
+            "Provider calls: 0"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Runtime v26.13.0 / win32 / arm64; no inference hardware."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: BUSINESS EVIDENCE",
+      "headline": "Verify authoritative evidence before announcing the current outcome",
+      "subtitle": "A speaker corrects 'this week' to 'not next week' after interpretation/captions have begun. Taking the latest complete text can publish the wrong commitment or owner.",
+      "quote": "Global meetings: prevent obsolete translations from becoming approved minutes",
+      "decisions": [
+        {
+          "field": "stale",
+          "answer": "withdraw-obsolete-render",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        },
+        {
+          "field": "interim",
+          "answer": "interim-caption-not-approved-minutes",
+          "evidence": "deterministic synthetic rule",
+          "action": "Confirm"
+        }
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I CHECKED",
+      "headline": "6 offline business cases, zero model calls",
+      "subtitle": "Expected vs deterministic action; not model answer/score.",
+      "headers": [
+        "CASE",
+        "EXPECTED",
+        "OFFLINE ACTION",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "stale",
+          "withdraw-obsolete-render",
+          "withdraw-obsolete-render",
+          "fixture passed"
+        ],
+        [
+          "interim",
+          "interim-caption-not-approved-minutes",
+          "interim-caption-not-approved-minutes",
+          "fixture passed"
+        ],
+        [
+          "review",
+          "final-translation-review",
+          "final-translation-review",
+          "fixture passed"
+        ],
+        [
+          "approved",
+          "approved-minutes-candidate",
+          "approved-minutes-candidate",
+          "fixture passed"
+        ],
+        [
+          "private",
+          "no-private-delivery",
+          "no-private-delivery",
+          "fixture passed"
+        ],
+        [
+          "human",
+          "human-interpreter-controls-output",
+          "human-interpreter-controls-output",
+          "fixture passed"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Business revisions and receipts, not media state, support approval",
+      "subtitle": "Sealed contract → offline rule",
+      "input": "{\n  \"listenerAuthorized\": true,\n  \"humanFloor\": false,\n  \"sourceRevision\": \"v2\",\n  \"outputRevision\": \"v1\",\n  \"finalSource\": true,\n  \"ownerReviewed\": false\n}",
+      "transition": "offline deterministic verifier; no provider",
+      "verifier": "assert(provider_calls === 0)\nassert(realP95Ms === null)\nassert(actual === expected)\n<answer>",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "SENSITIVITY CHECK",
+      "headline": "More reopenings reduce the durable denominator",
+      "subtitle": "Synthetic support cohort; not model robustness.",
+      "headers": [
+        "REOPENED",
+        "CANDIDATES",
+        "DURABLE",
+        "FULL COST"
+      ],
+      "rows": [
+        [
+          0,
+          1500,
+          1500,
+          "unknown"
+        ],
+        [
+          150,
+          1500,
+          1350,
+          "unknown"
+        ],
+        [
+          300,
+          1500,
+          1200,
+          "unknown"
+        ],
+        [
+          600,
+          1500,
+          900,
+          "unknown"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY · UNMEASURED",
+      "headline": "Clock audibility, useful answers and completion separately",
+      "subtitle": "No latency bars: no live measurements.",
+      "unmeasured": true,
+      "headers": [
+        "CLOCK",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "client first audible",
+          "unknown"
+        ],
+        [
+          "first useful answer",
+          "unknown"
+        ],
+        [
+          "business / human receipt",
+          "not measured"
+        ]
+      ],
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured.",
+        "Component P95 values must not be added; filler is not business completion."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Reviewable architecture; procurement and real speech still require a PoC",
+      "subtitle": "Live translation may change; approved minutes bind the final source revision and a named reviewer.",
+      "good": [
+        "Listener authorization",
+        "Source / output revision",
+        "Human floor / minutes approval"
+      ],
+      "bad": [
+        "Claiming SLA from synthetic costs",
+        "Ranking models from framework docs"
+      ],
+      "readiness": "provider_calls=0\nReal speech / quality / tokens: null\nSource IDs: A1, A2, L1, REL1, REL2\nSummary SHA256: 7d3d23aa3f8d970d7fc6c84a6eafa5ac651566b8809134d16d28fbacee4e3b47",
+      "notes": [
+        "SYNTHETIC ARCHITECTURE STUDY; not a model benchmark. Real speech latency/quality unmeasured."
+      ]
+    }
+  ]
+}

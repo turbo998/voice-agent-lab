@@ -1,7 +1,7 @@
 {
   "title": "Separate voice experience and business outcome",
   "description": "call_ended closes a call stage, not the business case or its final cost ledger.",
-  "subtitle": "An AI promises a billing correction and transfers the call, but the customer calls again the next day. D",
+  "subtitle": "Identity / billing rights / Case maturity / reopen rule / Final usage reconciliation",
   "nodes": [
     {
       "x": 40,

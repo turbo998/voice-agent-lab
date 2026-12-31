@@ -1,0 +1,3496 @@
+{
+  "schema": "voice-outcome-study/1",
+  "shift_date": "2026-12-31",
+  "topic": "meeting-translation-revision-owner",
+  "generatedAt": "2026-12-31T16:33:33.644Z",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "provider_calls": 0,
+  "realFirstAudioMs": null,
+  "realP95Ms": null,
+  "realQuality": null,
+  "realTokens": null,
+  "fixtureCount": 6,
+  "fixtures": [
+    {
+      "id": "stale",
+      "input": {
+        "listenerAuthorized": true,
+        "humanFloor": false,
+        "sourceRevision": "v2",
+        "outputRevision": "v1",
+        "finalSource": true,
+        "ownerReviewed": false
+      },
+      "expected": "withdraw-obsolete-render",
+      "actual": "withdraw-obsolete-render",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "interim",
+      "input": {
+        "listenerAuthorized": true,
+        "humanFloor": false,
+        "sourceRevision": "v2",
+        "outputRevision": "v2",
+        "finalSource": false,
+        "ownerReviewed": false
+      },
+      "expected": "interim-caption-not-approved-minutes",
+      "actual": "interim-caption-not-approved-minutes",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "review",
+      "input": {
+        "listenerAuthorized": true,
+        "humanFloor": false,
+        "sourceRevision": "v2",
+        "outputRevision": "v2",
+        "finalSource": true,
+        "ownerReviewed": false
+      },
+      "expected": "final-translation-review",
+      "actual": "final-translation-review",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "approved",
+      "input": {
+        "listenerAuthorized": true,
+        "humanFloor": false,
+        "sourceRevision": "v2",
+        "outputRevision": "v2",
+        "finalSource": true,
+        "ownerReviewed": true
+      },
+      "expected": "approved-minutes-candidate",
+      "actual": "approved-minutes-candidate",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "private",
+      "input": {
+        "listenerAuthorized": false,
+        "humanFloor": false,
+        "sourceRevision": "v2",
+        "outputRevision": "v1",
+        "finalSource": true,
+        "ownerReviewed": false
+      },
+      "expected": "no-private-delivery",
+      "actual": "no-private-delivery",
+      "provenance": "synthetic_offline_rule"
+    },
+    {
+      "id": "human",
+      "input": {
+        "listenerAuthorized": true,
+        "humanFloor": true,
+        "sourceRevision": "v2",
+        "outputRevision": "v1",
+        "finalSource": true,
+        "ownerReviewed": false
+      },
+      "expected": "human-interpreter-controls-output",
+      "actual": "human-interpreter-controls-output",
+      "provenance": "synthetic_offline_rule"
+    }
+  ],
+  "costInput": {
+    "minutes": 10000,
+    "uniqueCases": 2000,
+    "resolvedCandidates": 1500,
+    "reopenedCases": 300,
+    "variablePerMinute": 0.06,
+    "fixed": 400,
+    "recontactMinutes": 1200,
+    "handoffMinutes": 1000,
+    "backend": null,
+    "humanPerMinute": null,
+    "renderer": null,
+    "observationComplete": true
+  },
+  "cost": {
+    "knownSubtotal": 1072,
+    "missing": [
+      "backend",
+      "humanPerMinute",
+      "renderer"
+    ],
+    "total": null,
+    "durableResolved": 1200,
+    "costPerDurableResolution": null,
+    "observedWindow": "synthetic_complete_window",
+    "realSpeechLatencyMs": null,
+    "contractTco": null
+  },
+  "thresholdInput": {
+    "selfFixed": 3000,
+    "managedFixed": 500,
+    "selfVariable": 0.03,
+    "managedVariable": 0.08
+  },
+  "breakEven": {
+    "minutes": 50000,
+    "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+  },
+  "sensitivity": [
+    {
+      "reopenedCases": 0,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 0,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1500,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 150,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 150,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1350,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 300,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 300,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 1200,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    },
+    {
+      "reopenedCases": 600,
+      "input": {
+        "minutes": 10000,
+        "uniqueCases": 2000,
+        "resolvedCandidates": 1500,
+        "reopenedCases": 600,
+        "variablePerMinute": 0.06,
+        "fixed": 400,
+        "recontactMinutes": 1200,
+        "handoffMinutes": 1000,
+        "backend": null,
+        "humanPerMinute": null,
+        "renderer": null,
+        "observationComplete": true
+      },
+      "result": {
+        "knownSubtotal": 1072,
+        "missing": [
+          "backend",
+          "humanPerMinute",
+          "renderer"
+        ],
+        "total": null,
+        "durableResolved": 900,
+        "costPerDurableResolution": null,
+        "observedWindow": "synthetic_complete_window",
+        "realSpeechLatencyMs": null,
+        "contractTco": null
+      }
+    }
+  ],
+  "refinement": {
+    "topic": "meeting-translation-revision-owner",
+    "started_bjt": "2026-12-31T23:23:11.769+08:00",
+    "last_bjt": "2027-01-01T00:33:18.809+08:00",
+    "provider_calls": 0,
+    "sourceReceipts": [
+      {
+        "id": "L1",
+        "url": "https://docs.livekit.io/testing/observability/data-residency.md",
+        "observed_bjt": "2026-12-31T23:23:14.726+08:00",
+        "status": "retrieved",
+        "bytes": 3242,
+        "sha256": "72bc988d8405b44dba0d73c776a865a378fcdb0a2d66ab2db0e61533ef469277",
+        "classification": "public_source_not_inference"
+      },
+      {
+        "id": "A1",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription",
+        "observed_bjt": "2026-12-31T23:23:16.082+08:00",
+        "status": "retrieved",
+        "bytes": 103882,
+        "sha256": "e2d19b12344e1c8044dcb6498eebec20a672335eb680d9f2916553431c0e276f",
+        "classification": "public_source_not_inference"
+      }
+    ],
+    "booleanPerturbations": [
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": false
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": false
+        },
+        "action": "withdraw-obsolete-render",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": false
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": false
+        },
+        "action": "human-interpreter-controls-output",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": false
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": false
+        },
+        "action": "withdraw-obsolete-render",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": false
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": false
+        },
+        "action": "human-interpreter-controls-output",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": true
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": true
+        },
+        "action": "withdraw-obsolete-render",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": true
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": false,
+          "ownerReviewed": true
+        },
+        "action": "human-interpreter-controls-output",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": true
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": false,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": true
+        },
+        "action": "withdraw-obsolete-render",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": false,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": true
+        },
+        "action": "no-private-delivery",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      },
+      {
+        "input": {
+          "listenerAuthorized": true,
+          "humanFloor": true,
+          "sourceRevision": "v2",
+          "outputRevision": "v1",
+          "finalSource": true,
+          "ownerReviewed": true
+        },
+        "action": "human-interpreter-controls-output",
+        "classification": "deterministic_boolean_perturbation_not_model_result"
+      }
+    ],
+    "sensitivity": [
+      {
+        "index": 1,
+        "observed_bjt": "2026-12-31T23:23:17.626+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 430,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 2,
+        "observed_bjt": "2026-12-31T23:24:17.643+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1320,
+          "missing": [],
+          "total": 1320,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 0.88,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 3,
+        "observed_bjt": "2026-12-31T23:25:17.656+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1900,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 4,
+        "observed_bjt": "2026-12-31T23:26:17.683+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 4020,
+          "missing": [],
+          "total": 4020,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 5,
+        "observed_bjt": "2026-12-31T23:27:17.700+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 430,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 6,
+        "observed_bjt": "2026-12-31T23:28:17.722+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1320,
+          "missing": [],
+          "total": 1320,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 0.9777777777777777,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 7,
+        "observed_bjt": "2026-12-31T23:29:17.740+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1900,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 8,
+        "observed_bjt": "2026-12-31T23:30:17.747+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 4020,
+          "missing": [],
+          "total": 4020,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 2.977777777777778,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 9,
+        "observed_bjt": "2026-12-31T23:31:17.766+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 430,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 10,
+        "observed_bjt": "2026-12-31T23:32:17.804+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1320,
+          "missing": [],
+          "total": 1320,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 11,
+        "observed_bjt": "2026-12-31T23:33:17.817+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1900,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 12,
+        "observed_bjt": "2026-12-31T23:34:17.845+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 4020,
+          "missing": [],
+          "total": 4020,
+          "durableResolved": 1200,
+          "costPerDurableResolution": 3.35,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 13,
+        "observed_bjt": "2026-12-31T23:35:17.869+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 430,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 14,
+        "observed_bjt": "2026-12-31T23:36:17.886+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1320,
+          "missing": [],
+          "total": 1320,
+          "durableResolved": 900,
+          "costPerDurableResolution": 1.4666666666666666,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 15,
+        "observed_bjt": "2026-12-31T23:37:17.890+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1900,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 900,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 16,
+        "observed_bjt": "2026-12-31T23:38:17.911+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 4020,
+          "missing": [],
+          "total": 4020,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 17,
+        "observed_bjt": "2026-12-31T23:39:17.931+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 460,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 18,
+        "observed_bjt": "2026-12-31T23:40:17.948+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1620,
+          "missing": [],
+          "total": 1620,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 1.08,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 19,
+        "observed_bjt": "2026-12-31T23:41:17.962+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 3400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 20,
+        "observed_bjt": "2026-12-31T23:42:17.988+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 7020,
+          "missing": [],
+          "total": 7020,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 4.68,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 21,
+        "observed_bjt": "2026-12-31T23:43:17.996+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 460,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 22,
+        "observed_bjt": "2026-12-31T23:44:18.012+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1620,
+          "missing": [],
+          "total": 1620,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 23,
+        "observed_bjt": "2026-12-31T23:45:18.014+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 3400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 24,
+        "observed_bjt": "2026-12-31T23:46:18.025+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 7020,
+          "missing": [],
+          "total": 7020,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 5.2,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 25,
+        "observed_bjt": "2026-12-31T23:47:18.041+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 460,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 26,
+        "observed_bjt": "2026-12-31T23:48:18.053+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1620,
+          "missing": [],
+          "total": 1620,
+          "durableResolved": 1200,
+          "costPerDurableResolution": 1.35,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 27,
+        "observed_bjt": "2026-12-31T23:49:18.056+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 3400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 28,
+        "observed_bjt": "2026-12-31T23:50:18.071+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 7020,
+          "missing": [],
+          "total": 7020,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 29,
+        "observed_bjt": "2026-12-31T23:51:18.087+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 460,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 900,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 30,
+        "observed_bjt": "2026-12-31T23:52:18.103+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1620,
+          "missing": [],
+          "total": 1620,
+          "durableResolved": 900,
+          "costPerDurableResolution": 1.8,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 31,
+        "observed_bjt": "2026-12-31T23:53:18.119+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 3400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 32,
+        "observed_bjt": "2026-12-31T23:54:18.139+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 7020,
+          "missing": [],
+          "total": 7020,
+          "durableResolved": 900,
+          "costPerDurableResolution": 7.8,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 33,
+        "observed_bjt": "2026-12-31T23:55:18.163+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 520,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 34,
+        "observed_bjt": "2026-12-31T23:56:18.167+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 2220,
+          "missing": [],
+          "total": 2220,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 35,
+        "observed_bjt": "2026-12-31T23:57:18.184+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 6400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 36,
+        "observed_bjt": "2026-12-31T23:58:18.199+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 13020,
+          "missing": [],
+          "total": 13020,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 8.68,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 37,
+        "observed_bjt": "2026-12-31T23:59:18.208+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 520,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 38,
+        "observed_bjt": "2027-01-01T00:00:18.223+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 2220,
+          "missing": [],
+          "total": 2220,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 1.6444444444444444,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 39,
+        "observed_bjt": "2027-01-01T00:01:18.233+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 6400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 40,
+        "observed_bjt": "2027-01-01T00:02:18.266+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 13020,
+          "missing": [],
+          "total": 13020,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 41,
+        "observed_bjt": "2027-01-01T00:03:18.334+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 520,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 42,
+        "observed_bjt": "2027-01-01T00:04:18.353+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 2220,
+          "missing": [],
+          "total": 2220,
+          "durableResolved": 1200,
+          "costPerDurableResolution": 1.85,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 43,
+        "observed_bjt": "2027-01-01T00:05:18.382+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 6400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 44,
+        "observed_bjt": "2027-01-01T00:06:18.389+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 13020,
+          "missing": [],
+          "total": 13020,
+          "durableResolved": 1200,
+          "costPerDurableResolution": 10.85,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 45,
+        "observed_bjt": "2027-01-01T00:07:18.433+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 520,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 900,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 46,
+        "observed_bjt": "2027-01-01T00:08:18.447+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 2220,
+          "missing": [],
+          "total": 2220,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 47,
+        "observed_bjt": "2027-01-01T00:09:18.464+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 6400,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 900,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 48,
+        "observed_bjt": "2027-01-01T00:10:18.478+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.12,
+          "fixed": 400,
+          "recontactMinutes": 0,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 13020,
+          "missing": [],
+          "total": 13020,
+          "durableResolved": 900,
+          "costPerDurableResolution": 14.466666666666667,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 49,
+        "observed_bjt": "2027-01-01T00:11:18.485+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 466,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 50,
+        "observed_bjt": "2027-01-01T00:12:18.491+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1356,
+          "missing": [],
+          "total": 1356,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 0.904,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 51,
+        "observed_bjt": "2027-01-01T00:13:18.507+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1936,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 52,
+        "observed_bjt": "2027-01-01T00:14:18.525+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 4056,
+          "missing": [],
+          "total": 4056,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 53,
+        "observed_bjt": "2027-01-01T00:15:18.540+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 466,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 54,
+        "observed_bjt": "2027-01-01T00:16:18.550+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1356,
+          "missing": [],
+          "total": 1356,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 1.0044444444444445,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 55,
+        "observed_bjt": "2027-01-01T00:17:18.556+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1936,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 56,
+        "observed_bjt": "2027-01-01T00:18:18.573+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 4056,
+          "missing": [],
+          "total": 4056,
+          "durableResolved": 1350,
+          "costPerDurableResolution": 3.0044444444444443,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 57,
+        "observed_bjt": "2027-01-01T00:19:18.587+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 466,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 58,
+        "observed_bjt": "2027-01-01T00:20:18.603+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1356,
+          "missing": [],
+          "total": 1356,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 59,
+        "observed_bjt": "2027-01-01T00:21:18.622+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1936,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1200,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 60,
+        "observed_bjt": "2027-01-01T00:22:18.638+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 300,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 4056,
+          "missing": [],
+          "total": 4056,
+          "durableResolved": 1200,
+          "costPerDurableResolution": 3.38,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 61,
+        "observed_bjt": "2027-01-01T00:23:18.652+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 466,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 62,
+        "observed_bjt": "2027-01-01T00:24:18.667+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1356,
+          "missing": [],
+          "total": 1356,
+          "durableResolved": 900,
+          "costPerDurableResolution": 1.5066666666666666,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 63,
+        "observed_bjt": "2027-01-01T00:25:18.704+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1936,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 900,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 183333.33333333334,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 64,
+        "observed_bjt": "2027-01-01T00:26:18.714+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 600,
+          "variablePerMinute": 0.03,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 4056,
+          "missing": [],
+          "total": 4056,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 65,
+        "observed_bjt": "2027-01-01T00:27:18.735+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 532,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1500,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 66,
+        "observed_bjt": "2027-01-01T00:28:18.747+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 1692,
+          "missing": [],
+          "total": 1692,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 1.128,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.02
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 67,
+        "observed_bjt": "2027-01-01T00:29:18.762+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 3472,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 20000,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 68,
+        "observed_bjt": "2027-01-01T00:30:18.783+08:00",
+        "input": {
+          "minutes": 100000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 0,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 7092,
+          "missing": [],
+          "total": 7092,
+          "durableResolved": 1500,
+          "costPerDurableResolution": 4.728,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": 124999.99999999997,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 69,
+        "observed_bjt": "2027-01-01T00:31:18.792+08:00",
+        "input": {
+          "minutes": 1000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 532,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 6000,
+          "managedFixed": 500,
+          "selfVariable": 0.09,
+          "managedVariable": 0.08
+        },
+        "threshold": {
+          "minutes": null,
+          "status": "no-volume-driven-self-build-payback"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 70,
+        "observed_bjt": "2027-01-01T00:32:18.796+08:00",
+        "input": {
+          "minutes": 10000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": 20,
+          "humanPerMinute": 0.5,
+          "renderer": 100,
+          "observationComplete": false
+        },
+        "cost": {
+          "knownSubtotal": 1692,
+          "missing": [],
+          "total": 1692,
+          "durableResolved": null,
+          "costPerDurableResolution": null,
+          "observedWindow": "incomplete_or_unknown",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 1500,
+          "managedFixed": 500,
+          "selfVariable": 0.03,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 11111.111111111111,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      },
+      {
+        "index": 71,
+        "observed_bjt": "2027-01-01T00:33:18.809+08:00",
+        "input": {
+          "minutes": 50000,
+          "uniqueCases": 2000,
+          "resolvedCandidates": 1500,
+          "reopenedCases": 150,
+          "variablePerMinute": 0.06,
+          "fixed": 400,
+          "recontactMinutes": 1200,
+          "handoffMinutes": 1000,
+          "backend": null,
+          "humanPerMinute": null,
+          "renderer": null,
+          "observationComplete": true
+        },
+        "cost": {
+          "knownSubtotal": 3472,
+          "missing": [
+            "backend",
+            "humanPerMinute",
+            "renderer"
+          ],
+          "total": null,
+          "durableResolved": 1350,
+          "costPerDurableResolution": null,
+          "observedWindow": "synthetic_complete_window",
+          "realSpeechLatencyMs": null,
+          "contractTco": null
+        },
+        "thresholdInput": {
+          "selfFixed": 3000,
+          "managedFixed": 500,
+          "selfVariable": 0.06,
+          "managedVariable": 0.12
+        },
+        "threshold": {
+          "minutes": 41666.66666666667,
+          "status": "synthetic-cost-only-threshold-not-quality-equivalence"
+        },
+        "classification": "hypothetical_cost_not_customer_price_or_model_performance"
+      }
+    ],
+    "live_model_samples": 0,
+    "distinct_business_fixture_count": 6
+  },
+  "sources": [
+    {
+      "id": "L1",
+      "title": "LiveKit observability data region",
+      "url": "https://docs.livekit.io/testing/observability/data-residency.md",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "Project observability region is immutable and separate from agent deployment/media routing. Account project-creation selector is authoritative."
+    },
+    {
+      "id": "L3",
+      "title": "LiveKit Gemini exact adapter surface",
+      "url": "https://docs.livekit.io/agents/models/realtime/gemini/",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "LiveKit Inference versus Google plugin, realtime classes and languages differ; provider-family support does not establish exact-path compatibility."
+    },
+    {
+      "id": "A1",
+      "title": "Azure Voice Live transcription sessions",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-voice-live-realtime-transcription",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-30T18:07:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Transcription-only sessions need no chat agent/TTS; partial results, diarization and data-zone scopes depend on model. Not a complete QA workflow."
+    },
+    {
+      "id": "A2",
+      "title": "Azure Speech translation",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-16T01:08:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Interim/final transcription and translations differ; Live Interpreter supports open-range detection; extra targets use distinct pricing mechanics."
+    },
+    {
+      "id": "A4",
+      "title": "Azure Voice Live overview",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-30T18:07:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Native/cascaded model choices and separate speech features exist; validate model, voice, region and processing scope, not generic service branding."
+    },
+    {
+      "id": "A5",
+      "title": "ACS lifecycle eligibility",
+      "url": "https://learn.microsoft.com/en-us/azure/communication-services/overview",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-09-23T17:12:00Z",
+      "dateMeaning": "documentation_updated",
+      "finding": "Retiring services cannot be accessed through new resources from 2026-10-23; eligible Teams and existing transition workloads are separate cases."
+    },
+    {
+      "id": "D1",
+      "title": "Deepgram pricing verification gap",
+      "url": "https://deepgram.com/pricing",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "status": "refresh_rate_limited_429",
+      "finding": "Current pricing refresh returned 429. No current Deepgram price is asserted in this study; calculators use hypothetical rates."
+    },
+    {
+      "id": "E1",
+      "title": "ElevenAPI published component pricing",
+      "url": "https://elevenlabs.io/pricing/api",
+      "observed": "2026-12-31",
+      "sourceDate": null,
+      "finding": "TTS character and STT-hour meters differ; vendor latency figures are not independent end-to-end measurements or customer SLA."
+    },
+    {
+      "id": "REL1",
+      "title": "LiveKit last observed stable release",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-22T21:06:19Z",
+      "dateMeaning": "release_published",
+      "finding": "Official Releases API still lists this stable release; no December 31 release claim."
+    },
+    {
+      "id": "REL2",
+      "title": "Pipecat last observed stable release",
+      "url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+      "observed": "2026-12-31",
+      "sourceDate": "2026-12-18T04:07:17Z",
+      "dateMeaning": "release_published",
+      "finding": "Official Releases API still lists v1.19.0; prerelease and documentation updates are not qualified production breakthroughs."
+    }
+  ],
+  "environment": {
+    "runtime": "v26.13.0",
+    "os": "win32",
+    "architecture": "arm64",
+    "execution": "offline arithmetic and business rules; no inference hardware"
+  }
+}
