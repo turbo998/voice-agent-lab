@@ -27,6 +27,8 @@ Do not trade required brand eligibility for “full duplex,” or promise equal 
 
 The current LiveKit GPT-Live plugin also does not support a text-only GPT-Live response with separate TTS.[2] Asset/API compatibility and a framework's seamless in-session switching are different claims.
 
+**Overnight release update:** [LiveKit 1.9.8](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8), published at 03:42 BJT on 2027-01-01, says hosted OpenAI TTS defaults to a Realtime path that may rephrase, Azure/custom TTS retain HTTP defaults, and the ElevenLabs default voice changes. A “TTS component” label is not a verbatim-playback guarantee. Pin and qualify the exact path and voice; do not generalize to all platforms. No upgrade or listening test was performed here.
+
 ### Q2: Does a signed talent agreement let an administrator clone the voice on every platform?
 
 No. Rights, platform verification and account eligibility are separate.

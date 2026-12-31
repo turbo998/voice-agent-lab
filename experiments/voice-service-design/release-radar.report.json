@@ -1660,6 +1660,7 @@
   "sources": [
     "https://openai.com/index/introducing-gpt-live-1-2/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
     "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
     "https://aistudio.google.com/docs/models/gemini-live-1",
     "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
@@ -1702,26 +1703,26 @@
     },
     {
       "eyebrow": "SCENARIO: NEW MODEL FOR SERVICE DESK",
-      "headline": "模型公告，只是五个交付门槛的第一道",
-      "subtitle": "看到发布，不等于可用或客户已验收。",
-      "quote": "团队希望把12月的全双工模型用于既有企业服务台。",
+      "headline": "今夜插件发布，可能改变TTS话术与默认音色",
+      "subtitle": "LiveKit 1.9.8于03:42:52 BJT发布；是文档声明，不是本地听测。",
+      "quote": "团队升级语音插件，却期望审定话术和品牌音色自动保持不变。",
       "decisions": [
         {
-          "field": "announcement",
-          "answer": "保留原始发布日期",
-          "evidence": "今晚核验不等于今晚发布",
+          "field": "hosted-openai-tts",
+          "answer": "Realtime默认路径可能转述",
+          "evidence": "Azure/自定义端点保留HTTP默认",
           "action": "Confirm"
         },
         {
-          "field": "integration",
-          "answer": "证明模型/API/适配器/云兼容",
-          "evidence": "beta和stable标签分开",
+          "field": "brand-voice",
+          "answer": "ElevenLabs默认音色变化",
+          "evidence": "显式选择并验收实际音色",
           "action": "Confirm"
         },
         {
           "field": "customer",
-          "answer": "重做有效答复与业务状态验收",
-          "evidence": "取到网页不是模型评测",
+          "answer": "重测话术、字幕与可听输出",
+          "evidence": "发布说明不是本地验收",
           "action": "Send to a human"
         }
       ],

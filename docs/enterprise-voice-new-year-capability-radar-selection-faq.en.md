@@ -40,6 +40,8 @@ Model support tables still need review: unchanged names can hide different API, 
 
 Prioritize business problems, not tag counts.[3][4]
 
+**A stable release actually captured tonight:** LiveKit `1.9.8` was published at `2026-12-31T19:42:52Z`, or **03:42:52 BJT on 2027-01-01**, and appears in the sealed feed.[6] Its release notes say hosted OpenAI TTS now defaults to Realtime, may rephrase input and no longer supplies sentence timestamps to `transcription_node`; Azure/custom TTS endpoints retain HTTP defaults. The ElevenLabs default voice also changes. **A plugin upgrade therefore does not preserve approved wording or brand voice automatically.** Qualify the explicit model, speech path, voice, verbatim behavior and caption alignment. These are publisher claims, not reproduced results here.
+
 **Keep service moving:** LiveKit 1.9.7 describes TTS error handling, sticky fallback, billable recovery probes and transfer cleanup. Test what the customer actually hears and whether recovery probes add cost; component recovery is not business-session recovery.
 
 **Transfer with an introduction:** Pipecat 1.19.0 describes contacting a target, briefing them and completing/canceling the transfer. Verify answer, introduction, customer connection, context and fallback—not low-level packet details.
@@ -151,6 +153,7 @@ At 8→12→16 scenarios, planned runs are 216→324→432, minutes 864→1,296�
 3. [LiveKit 1.9.7 release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7).
 4. [Pipecat 1.19.0 release](https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0).
 5. [OpenAI model page](https://developers.openai.com/api/docs/models/gpt-live-1.2.md) · [Gemini Live 1](https://aistudio.google.com/docs/models/gemini-live-1) · [Gemini Duplex](https://aistudio.google.com/docs/models/gemini-live-duplex-1).
+6. [Newly observed tonight: LiveKit 1.9.8 release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8).
 
 Sampling covers three model pages and two release feeds, at most five entries per feed/sample. Successful fetches prove neither continuous availability nor exhaustive/hottest news. Source observations and budgets are sealed separately, without personal bylines or machine paths.
 

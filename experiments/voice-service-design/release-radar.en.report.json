@@ -1660,6 +1660,7 @@
   "sources": [
     "https://openai.com/index/introducing-gpt-live-1-2/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
     "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
     "https://aistudio.google.com/docs/models/gemini-live-1",
     "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
@@ -1702,26 +1703,26 @@
     },
     {
       "eyebrow": "SCENARIO: NEW MODEL FOR SERVICE DESK",
-      "headline": "A model announcement is only the first of five delivery gates",
-      "subtitle": "Availability and customer acceptance cannot be inferred from release visibility.",
-      "quote": "A team wants December's full-duplex model in an existing enterprise helpdesk.",
+      "headline": "Tonight's plugin release can change TTS wording and voice defaults",
+      "subtitle": "LiveKit 1.9.8 was published at 03:42:52 BJT; documented claims, not local voice tests.",
+      "quote": "A team upgrades its speech plugin while expecting approved wording and the same brand voice.",
       "decisions": [
         {
-          "field": "announcement",
-          "answer": "Keep the original publication date",
-          "evidence": "Checked tonight is not released tonight",
+          "field": "hosted-openai-tts",
+          "answer": "Realtime default may rephrase input",
+          "evidence": "Azure/custom endpoints keep HTTP defaults",
           "action": "Confirm"
         },
         {
-          "field": "integration",
-          "answer": "Prove model/API/adapter/cloud compatibility",
-          "evidence": "Beta and stable tags stay distinct",
+          "field": "brand-voice",
+          "answer": "ElevenLabs default voice changes",
+          "evidence": "Explicitly select and qualify the actual voice",
           "action": "Confirm"
         },
         {
           "field": "customer",
-          "answer": "Repeat useful-answer and business-state acceptance",
-          "evidence": "Source retrieval is not model evaluation",
+          "answer": "Retest wording, captions and audible output",
+          "evidence": "A release note is not local acceptance",
           "action": "Send to a human"
         }
       ],

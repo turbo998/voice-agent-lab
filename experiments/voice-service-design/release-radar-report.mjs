@@ -27,6 +27,7 @@ for (const locale of ["en", "zh-CN"]) {
     sources: [
       "https://openai.com/index/introducing-gpt-live-1-2/",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
       ...observations.samples[0].sources.map(row => row.url),
     ],
     cards: [
@@ -45,13 +46,13 @@ for (const locale of ["en", "zh-CN"]) {
         ],
         notes: [t("SYNTHETIC DEMO · Only HTTP metadata was observed. Local Node budget; no model, microphone, camera or telephony use.", "SYNTHETIC DEMO · 仅HTTP元数据为实际观察。本地Node预算，无模型、麦克风、相机或电话使用。")] },
       { eyebrow: "SCENARIO: NEW MODEL FOR SERVICE DESK",
-        headline: t("A model announcement is only the first of five delivery gates", "模型公告，只是五个交付门槛的第一道"),
-        subtitle: t("Availability and customer acceptance cannot be inferred from release visibility.", "看到发布，不等于可用或客户已验收。"),
-        quote: t("A team wants December's full-duplex model in an existing enterprise helpdesk.", "团队希望把12月的全双工模型用于既有企业服务台。"),
+        headline: t("Tonight's plugin release can change TTS wording and voice defaults", "今夜插件发布，可能改变TTS话术与默认音色"),
+        subtitle: t("LiveKit 1.9.8 was published at 03:42:52 BJT; documented claims, not local voice tests.", "LiveKit 1.9.8于03:42:52 BJT发布；是文档声明，不是本地听测。"),
+        quote: t("A team upgrades its speech plugin while expecting approved wording and the same brand voice.", "团队升级语音插件，却期望审定话术和品牌音色自动保持不变。"),
         decisions: [
-          { field: "announcement", answer: t("Keep the original publication date", "保留原始发布日期"), evidence: t("Checked tonight is not released tonight", "今晚核验不等于今晚发布"), action: "Confirm" },
-          { field: "integration", answer: t("Prove model/API/adapter/cloud compatibility", "证明模型/API/适配器/云兼容"), evidence: t("Beta and stable tags stay distinct", "beta和stable标签分开"), action: "Confirm" },
-          { field: "customer", answer: t("Repeat useful-answer and business-state acceptance", "重做有效答复与业务状态验收"), evidence: t("Source retrieval is not model evaluation", "取到网页不是模型评测"), action: "Send to a human" },
+          { field: "hosted-openai-tts", answer: t("Realtime default may rephrase input", "Realtime默认路径可能转述"), evidence: t("Azure/custom endpoints keep HTTP defaults", "Azure/自定义端点保留HTTP默认"), action: "Confirm" },
+          { field: "brand-voice", answer: t("ElevenLabs default voice changes", "ElevenLabs默认音色变化"), evidence: t("Explicitly select and qualify the actual voice", "显式选择并验收实际音色"), action: "Confirm" },
+          { field: "customer", answer: t("Retest wording, captions and audible output", "重测话术、字幕与可听输出"), evidence: t("A release note is not local acceptance", "发布说明不是本地验收"), action: "Send to a human" },
         ],
         notes: [t("No probability or release-readiness score was measured.", "未测概率或发布就绪分数。")] },
       { eyebrow: "WHAT I TESTED",

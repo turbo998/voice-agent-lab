@@ -27,6 +27,8 @@
 
 LiveKit当前GPT-Live插件又不支持text-only再接独立TTS的实时混合模式。[2] 因而“API支持此音色”与“框架能在当前会话无缝换路径”仍是两项证据。
 
+**本夜发布补充**：[LiveKit 1.9.8](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8)于2027-01-01 03:42 BJT发布，其说明称托管OpenAI TTS默认Realtime路径可能转述文本，Azure/自定义TTS保留HTTP默认，并更换ElevenLabs默认音色。不要把“TTS组件”标签当逐字播放保证；明确固定路径、音色与可听验收，不能外推所有平台。本研究未实际升级或听测。
+
 ### Q2：品牌配音员签了授权书，就能由管理员在所有平台上传克隆吗？
 
 不是。**权利授权、平台验证与企业账户准入分别成立。**

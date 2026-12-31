@@ -35,14 +35,14 @@ footer{gap:12px;font-size:12px}
 }</pre></section><section><h3>评估计划</h3>
 <p>216 planned runs</p><p>864 planned min</p><p>Budget USD 1383.68</p><p>Actual voice runs: 0</p><p>Latency / quality: null</p></section></div><aside>SYNTHETIC DEMO · 仅HTTP元数据为实际观察。本地Node预算，无模型、麦克风、相机或电话使用。</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
-<header><small>SCENARIO: NEW MODEL FOR SERVICE DESK</small><h1>模型公告，只是五个交付门槛的第一道</h1><p>看到发布，不等于可用或客户已验收。</p></header>
-<div class="evidence"><blockquote>团队希望把12月的全双工模型用于既有企业服务台。</blockquote><section class="decision">
-<b>announcement</b> <span class="pill">choice</span><p>保留原始发布日期</p>
-<small>今晚核验不等于今晚发布 · Confidence: not measured · Confirm</small></section><section class="decision">
-<b>integration</b> <span class="pill">choice</span><p>证明模型/API/适配器/云兼容</p>
-<small>beta和stable标签分开 · Confidence: not measured · Confirm</small></section><section class="decision">
-<b>customer</b> <span class="pill">choice</span><p>重做有效答复与业务状态验收</p>
-<small>取到网页不是模型评测 · Confidence: not measured · Send to a human</small></section><aside>未测概率或发布就绪分数。</aside></div>
+<header><small>SCENARIO: NEW MODEL FOR SERVICE DESK</small><h1>今夜插件发布，可能改变TTS话术与默认音色</h1><p>LiveKit 1.9.8于03:42:52 BJT发布；是文档声明，不是本地听测。</p></header>
+<div class="evidence"><blockquote>团队升级语音插件，却期望审定话术和品牌音色自动保持不变。</blockquote><section class="decision">
+<b>hosted-openai-tts</b> <span class="pill">choice</span><p>Realtime默认路径可能转述</p>
+<small>Azure/自定义端点保留HTTP默认 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>brand-voice</b> <span class="pill">choice</span><p>ElevenLabs默认音色变化</p>
+<small>显式选择并验收实际音色 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>customer</b> <span class="pill">choice</span><p>重测话术、字幕与可听输出</p>
+<small>发布说明不是本地验收 · Confidence: not measured · Send to a human</small></section><aside>未测概率或发布就绪分数。</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
 <header><small>WHAT I TESTED</small><h1>稳定版本元数据与文档页面，证据类型不同</h1><p>发布条目保留自己的发布时间。</p></header>
 <div class="evidence"><table><thead><tr><th>SOURCE</th><th>LATEST STABLE / PAGE</th><th>DATE OR STATUS</th><th>ACTION</th></tr></thead><tbody><tr><td>OpenAI Live page</td><td>gpt-live-1.2</td><td>Model page sampled</td><td>Qualify endpoint</td></tr><tr><td>Gemini Live page</td><td>gemini-live-1</td><td>Model page sampled</td><td>Qualify language/tools</td></tr><tr><td>Gemini Duplex page</td><td>gemini-live-duplex-1</td><td>Model page sampled</td><td>Review beta limits</td></tr><tr><td>livekit-releases</td><td>livekit-agents@1.9.8</td><td>2026-12-31T19:42:52Z</td><td>Read exact release</td></tr><tr><td>pipecat-releases</td><td>v1.19.0</td><td>2026-12-18T04:07:17Z</td><td>Read exact release</td></tr></tbody></table><aside>✕错误：把今日看到的旧版本叫今日新发布，或把beta当最新稳定版。</aside><aside>每次只读取五条发布记录，不能证明覆盖全市场。</aside></div>
@@ -72,5 +72,5 @@ Observed data: public HTTP metadata only
 Actual voice/model tests: 0; quality and latency: null
 Evidence: release-observations.snapshot.json
 Code: release-radar.mjs; license: repository LICENSE
-Report SHA256: 4e41e1ab2efb8f5f22cee3f43808e03a2932ee428605d3408100e92c8fd1d768</pre><aside>生产准入、合同、当前价格和客户效果仍须独立确认。</aside></div>
+Report SHA256: f3d36ef7846c94adb1826f64c75f622801005d943c1b6df1b89e3f3ffe5b4c48</pre><aside>生产准入、合同、当前价格和客户效果仍须独立确认。</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>7 / 7</span></footer></article></main></body></html>

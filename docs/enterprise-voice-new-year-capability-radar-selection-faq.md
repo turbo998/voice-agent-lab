@@ -40,6 +40,8 @@
 
 按业务问题挑选，不按tag数量堆砌。[3][4]
 
+**本夜实际捕获的新稳定版**：LiveKit `1.9.8`发表于`2026-12-31T19:42:52Z`，即北京时间2027-01-01 **03:42:52**，已进入封存feed。[6] 发布说明称：托管OpenAI TTS默认转向Realtime，可能转述输入，且不再向`transcription_node`提供句级时间戳；Azure与自定义TTS端点保留HTTP默认。它还更换ElevenLabs默认音色。因此，**插件升级不等于审定话术和品牌音色保持原样**：必须显式核验模型、语音路径、音色及逐字/字幕对齐验收。这是发布方说明，未在本研究中复现。
+
 **客服不中断**：LiveKit 1.9.7 release说明含TTS错误处理、sticky fallback与恢复测试请求计量、转接清理等变化。应测试“备用已接上后，客户究竟听到哪一段、恢复探针是否额外计费”，不把组件恢复当业务会话恢复。
 
 **转人工有上下文**：Pipecat 1.19.0 release描述可先联系目标、介绍客户再完成/取消的转接流程。应验证接听、介绍、客户接入、业务上下文和失败回退，不研究底层报文字节。
@@ -151,6 +153,7 @@ sequenceDiagram
 3. [LiveKit 1.9.7 release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7)。
 4. [Pipecat 1.19.0 release](https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0)。
 5. [OpenAI当前模型页](https://developers.openai.com/api/docs/models/gpt-live-1.2.md) · [Gemini Live 1](https://aistudio.google.com/docs/models/gemini-live-1) · [Gemini Duplex](https://aistudio.google.com/docs/models/gemini-live-duplex-1)。
+6. [本夜新捕获：LiveKit 1.9.8 release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8)。
 
 观察只覆盖三个模型页面和两个框架release feed，每个feed每次最多五条。源抓取成功不代表服务连续可用，也不证明新闻完整或“最热”。来源与预算分开封存，个人署名和本机路径不进入归档。
 

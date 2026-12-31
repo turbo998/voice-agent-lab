@@ -35,14 +35,14 @@ footer{gap:12px;font-size:12px}
 }</pre></section><section><h3>Evaluation plan</h3>
 <p>216 planned runs</p><p>864 planned min</p><p>Budget USD 1383.68</p><p>Actual voice runs: 0</p><p>Latency / quality: null</p></section></div><aside>SYNTHETIC DEMO · Only HTTP metadata was observed. Local Node budget; no model, microphone, camera or telephony use.</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
-<header><small>SCENARIO: NEW MODEL FOR SERVICE DESK</small><h1>A model announcement is only the first of five delivery gates</h1><p>Availability and customer acceptance cannot be inferred from release visibility.</p></header>
-<div class="evidence"><blockquote>A team wants December's full-duplex model in an existing enterprise helpdesk.</blockquote><section class="decision">
-<b>announcement</b> <span class="pill">choice</span><p>Keep the original publication date</p>
-<small>Checked tonight is not released tonight · Confidence: not measured · Confirm</small></section><section class="decision">
-<b>integration</b> <span class="pill">choice</span><p>Prove model/API/adapter/cloud compatibility</p>
-<small>Beta and stable tags stay distinct · Confidence: not measured · Confirm</small></section><section class="decision">
-<b>customer</b> <span class="pill">choice</span><p>Repeat useful-answer and business-state acceptance</p>
-<small>Source retrieval is not model evaluation · Confidence: not measured · Send to a human</small></section><aside>No probability or release-readiness score was measured.</aside></div>
+<header><small>SCENARIO: NEW MODEL FOR SERVICE DESK</small><h1>Tonight's plugin release can change TTS wording and voice defaults</h1><p>LiveKit 1.9.8 was published at 03:42:52 BJT; documented claims, not local voice tests.</p></header>
+<div class="evidence"><blockquote>A team upgrades its speech plugin while expecting approved wording and the same brand voice.</blockquote><section class="decision">
+<b>hosted-openai-tts</b> <span class="pill">choice</span><p>Realtime default may rephrase input</p>
+<small>Azure/custom endpoints keep HTTP defaults · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>brand-voice</b> <span class="pill">choice</span><p>ElevenLabs default voice changes</p>
+<small>Explicitly select and qualify the actual voice · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>customer</b> <span class="pill">choice</span><p>Retest wording, captions and audible output</p>
+<small>A release note is not local acceptance · Confidence: not measured · Send to a human</small></section><aside>No probability or release-readiness score was measured.</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
 <header><small>WHAT I TESTED</small><h1>Stable release metadata and documentation pages provide different evidence</h1><p>Release entries preserve their own publication timestamps.</p></header>
 <div class="evidence"><table><thead><tr><th>SOURCE</th><th>LATEST STABLE / PAGE</th><th>DATE OR STATUS</th><th>ACTION</th></tr></thead><tbody><tr><td>OpenAI Live page</td><td>gpt-live-1.2</td><td>Model page sampled</td><td>Qualify endpoint</td></tr><tr><td>Gemini Live page</td><td>gemini-live-1</td><td>Model page sampled</td><td>Qualify language/tools</td></tr><tr><td>Gemini Duplex page</td><td>gemini-live-duplex-1</td><td>Model page sampled</td><td>Review beta limits</td></tr><tr><td>livekit-releases</td><td>livekit-agents@1.9.8</td><td>2026-12-31T19:42:52Z</td><td>Read exact release</td></tr><tr><td>pipecat-releases</td><td>v1.19.0</td><td>2026-12-18T04:07:17Z</td><td>Read exact release</td></tr></tbody></table><aside>✕ Incorrect: label the latest visible old release as a release today, or call a beta the latest stable.</aside><aside>The feed is limited to five entries at each sample. It cannot prove market-wide completeness.</aside></div>
@@ -72,5 +72,5 @@ Observed data: public HTTP metadata only
 Actual voice/model tests: 0; quality and latency: null
 Evidence: release-observations.snapshot.json
 Code: release-radar.mjs; license: repository LICENSE
-Report SHA256: 3f8501c70ab4f8decf221ca6a90eecb43a95bc474ca4ecf47465d2f5b5c9a25e</pre><aside>Production eligibility, contracts, current prices and customer outcomes still require independent confirmation.</aside></div>
+Report SHA256: 1ef2f8e573c7bdeeacfaeb3d4b2582411f1c1ae513e78c986c077946c7ed77a1</pre><aside>Production eligibility, contracts, current prices and customer outcomes still require independent confirmation.</aside></div>
 <footer><span>SYNTHETIC DEMO · enterprise-voice-new-year-capability-radar</span><span>7 / 7</span></footer></article></main></body></html>
