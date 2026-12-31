@@ -1,0 +1,427 @@
+{
+  "topic": "service-desk-duplex-delegation",
+  "locale": "en",
+  "title": "Enterprise service desk: separate conversation from completed work",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-31",
+  "provider_calls": 0,
+  "measurements": {
+    "audibleAnswerP50Ms": null,
+    "audibleAnswerP95Ms": null,
+    "taskCompletionRate": null,
+    "calibratedConfidence": null
+  },
+  "assumptions": {
+    "contacts": 2000,
+    "dialogueMinutesPerContact": 5,
+    "backendTasksPerContact": 2,
+    "waitSecondsPerTask": 0,
+    "runtimeRate": 0.015,
+    "backendTaskBudget": 0.02,
+    "operationsHours": 8,
+    "hourlyRate": 80,
+    "fixedMonthly": 200,
+    "arrivalsPerHour": 150,
+    "reserveFraction": 0.25,
+    "waitingModel": "sequential_nonoverlapping_extra_wait_per_task",
+    "capacityModel": "Little_law_mean_with_headroom_not_queue_SLA",
+    "quoteScope": "Direct vendor audio session only; no negotiated or Azure price inferred"
+  },
+  "budgets": [
+    {
+      "id": "openai-live-direct",
+      "sessionRate": 0.05,
+      "rateEvidence": "published_session_only",
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 0,
+        "connectedMinutes": 10000,
+        "meanConnectedMinutes": 5,
+        "offeredSessions": 12.5,
+        "plannedSessionSlots": 17,
+        "costs": {
+          "session": 500,
+          "runtime": 150,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1570,
+        "per10000ConnectedMinutes": 1570,
+        "perContact": 0.785
+      }
+    },
+    {
+      "id": "gemini-duplex-direct",
+      "sessionRate": 0.09,
+      "rateEvidence": "published_session_only",
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 0,
+        "connectedMinutes": 10000,
+        "meanConnectedMinutes": 5,
+        "offeredSessions": 12.5,
+        "plannedSessionSlots": 17,
+        "costs": {
+          "session": 900,
+          "runtime": 150,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1970,
+        "per10000ConnectedMinutes": 1970,
+        "perContact": 0.985
+      }
+    },
+    {
+      "id": "controlled-cascade",
+      "sessionRate": 0.03,
+      "rateEvidence": "assumed_blended_speech_budget",
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 0,
+        "connectedMinutes": 10000,
+        "meanConnectedMinutes": 5,
+        "offeredSessions": 12.5,
+        "plannedSessionSlots": 17,
+        "costs": {
+          "session": 300,
+          "runtime": 150,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1370,
+        "per10000ConnectedMinutes": 1370,
+        "perContact": 0.685
+      }
+    },
+    {
+      "id": "azure-live",
+      "sessionRate": null,
+      "rateEvidence": "quote_not_collected",
+      "result": {
+        "status": "quote_required",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 0,
+        "connectedMinutes": 10000,
+        "meanConnectedMinutes": 5,
+        "offeredSessions": 12.5,
+        "plannedSessionSlots": 17,
+        "costs": {
+          "session": null,
+          "runtime": 150,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": null,
+        "per10000ConnectedMinutes": null,
+        "perContact": null
+      }
+    }
+  ],
+  "waitSensitivity": [
+    {
+      "waitSecondsPerTask": 0,
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 0,
+        "connectedMinutes": 10000,
+        "meanConnectedMinutes": 5,
+        "offeredSessions": 12.5,
+        "plannedSessionSlots": 17,
+        "costs": {
+          "session": 500,
+          "runtime": 150,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1570,
+        "per10000ConnectedMinutes": 1570,
+        "perContact": 0.785
+      }
+    },
+    {
+      "waitSecondsPerTask": 10,
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 666.6666666666666,
+        "connectedMinutes": 10666.666666666666,
+        "meanConnectedMinutes": 5.333333333333333,
+        "offeredSessions": 13.333333333333334,
+        "plannedSessionSlots": 18,
+        "costs": {
+          "session": 533.3333333333334,
+          "runtime": 159.99999999999997,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1613.3333333333335,
+        "per10000ConnectedMinutes": 1512.5000000000002,
+        "perContact": 0.8066666666666668
+      }
+    },
+    {
+      "waitSecondsPerTask": 20,
+      "result": {
+        "status": "synthetic_budget",
+        "contacts": 2000,
+        "backendTasks": 4000,
+        "dialogueMinutes": 10000,
+        "waitMinutes": 1333.3333333333333,
+        "connectedMinutes": 11333.333333333334,
+        "meanConnectedMinutes": 5.666666666666667,
+        "offeredSessions": 14.166666666666666,
+        "plannedSessionSlots": 19,
+        "costs": {
+          "session": 566.6666666666667,
+          "runtime": 170,
+          "backend": 80,
+          "operations": 640,
+          "fixed": 200
+        },
+        "total": 1656.6666666666667,
+        "per10000ConnectedMinutes": 1461.764705882353,
+        "perContact": 0.8283333333333334
+      }
+    }
+  ],
+  "sources": [
+    "https://developers.openai.com/api/docs/guides/voice-agents.md",
+    "https://developers.openai.com/api/docs/guides/live-delegation.md",
+    "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+    "https://aistudio.google.com/docs/live-api/duplex",
+    "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/gpt-live",
+    "https://docs.livekit.io/agents/models/realtime/gpt-live/",
+    "https://docs.pipecat.ai/api-reference/server/services/s2s/openai-live"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE SERVICE DESK",
+      "headline": "Two tracks: conversation continues, business work needs its own owner",
+      "subtitle": "SYNTHETIC DEMO · Published session meters plus explicit planning assumptions.",
+      "columns": [
+        {
+          "title": "Architecture gates",
+          "lines": [
+            "Full duplex is not task cancellation",
+            "Exact wording needs controlled playback",
+            "Adapter support is not API parity"
+          ]
+        },
+        {
+          "title": "Input",
+          "code": "{\n  \"contacts\": 2000,\n  \"dialogue_minutes\": 5,\n  \"tasks_per_contact\": 2,\n  \"extra_wait_s\": 0\n}"
+        },
+        {
+          "title": "Budget only",
+          "lines": [
+            "OpenAI USD 1570",
+            "Gemini USD 1970",
+            "Cascade USD 1370",
+            "Azure: quote required",
+            "P50 / P95 / tokens: null"
+          ]
+        }
+      ],
+      "notes": [
+        "Local Node arithmetic; no microphone, model API, quality score or measured latency. All non-session cost lines are assumed."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: SLOW ORDER LOOKUP",
+      "headline": "Stop speaking does not mean stop changing the order",
+      "subtitle": "Separate user experience from the authoritative business result.",
+      "quote": "A customer corrects a delivery request while a backend lookup is still running.",
+      "decisions": [
+        {
+          "field": "conversation",
+          "answer": "Yield and acknowledge the correction",
+          "evidence": "Native full-duplex behavior requires listening tests",
+          "action": "Confirm"
+        },
+        {
+          "field": "backend",
+          "answer": "Apply the current task version before mutation",
+          "evidence": "The application owns cancellation and records",
+          "action": "Confirm"
+        },
+        {
+          "field": "confirmation",
+          "answer": "Read back only the reconciled business result",
+          "evidence": "Tool completion is not proof of audible delivery",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "These are design decisions, not model-scored probabilities. No probability bars or automatic transaction authority."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "USD 500 or 900 covers only 10,000 audio session minutes",
+      "subtitle": "Equal backend budgets are an assumption, not equal task quality.",
+      "headers": [
+        "SCENARIO",
+        "SESSION USD",
+        "PLANNED TOTAL USD",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "openai-live-direct",
+          "500.00",
+          "1570.00",
+          "Confirm assumptions"
+        ],
+        [
+          "gemini-duplex-direct",
+          "900.00",
+          "1970.00",
+          "Confirm assumptions"
+        ],
+        [
+          "controlled-cascade",
+          "300.00",
+          "1370.00",
+          "Confirm assumptions"
+        ],
+        [
+          "azure-live",
+          "null",
+          "null",
+          "Get quote"
+        ]
+      ],
+      "notes": [
+        "Official direct session rates: OpenAI 0.05/min, Gemini 0.09/min. Cascade 0.03/min is invented for planning and explicitly not a quote.",
+        "✕ Incorrect inference: lower session cost proves better service. Task quality, SLA and eligibility remain unmeasured."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "Four cost owners remain after buying a voice session",
+      "subtitle": "A deterministic budget, not an LLM prompt or protocol experiment.",
+      "input": "{\n  \"dialogue_minutes\": 10000,\n  \"backend_tasks\": 4000,\n  \"runtime_usd_min\": 0.015,\n  \"backend_usd_task\": 0.02,\n  \"ops_h\": 8,\n  \"ops_usd_h\": 80,\n  \"fixed_usd\": 200\n}",
+      "transition": "explicit assumptions -> arithmetic -> missing quote gate",
+      "verifier": "connected = dialogue + sequential extra wait\ncost = session + runtime + backend + operations + fixed\ncapacity = ceil(arrivals/h * mean connected min / 60 / 0.75)\nmissing session quote => total null\n<answer> planning only; no vendor or production certification",
+      "notes": [
+        "Backend/tool, runtime, retained operations and fixed charges are not included in the published voice session meter."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "20 extra seconds per task increases planned slots from 17 to 19",
+      "subtitle": "Synthetic workload sensitivity, not prompt or model robustness.",
+      "headers": [
+        "EXTRA WAIT / TASK",
+        "CONNECTED MIN",
+        "TOTAL USD",
+        "SESSION SLOTS"
+      ],
+      "rows": [
+        [
+          "0 s",
+          "10000.00",
+          "1570.00",
+          "17"
+        ],
+        [
+          "10 s",
+          "10666.67",
+          "1613.33",
+          "18"
+        ],
+        [
+          "20 s",
+          "11333.33",
+          "1656.67",
+          "19"
+        ]
+      ],
+      "notes": [
+        "150 arrivals/hour and 25% slot headroom. Waiting is nonoverlapping extra connected time; if it overlaps speech, do not add it again."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "A spoken filler is not a measured useful answer",
+      "subtitle": "No model calls were made; missing times stay null.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "P50 ms",
+        "P95 ms",
+        "MEASURE"
+      ],
+      "rows": [
+        [
+          "OpenAI / Azure Live",
+          "null",
+          "null",
+          "useful audible answer"
+        ],
+        [
+          "Gemini Live / Duplex",
+          "null",
+          "null",
+          "useful audible answer"
+        ],
+        [
+          "Controlled cascade",
+          "null",
+          "null",
+          "approved audible answer"
+        ]
+      ],
+      "notes": [
+        "Collect client playback, first useful answer, task completion and yielding separately under the same accents, noise, tools and concurrency.",
+        "No repeats, percentiles or latency bars can be claimed from this cost calculation."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Choose a supported workflow before choosing the cheapest minute",
+      "subtitle": "API capability, cloud availability and framework support are separate gates.",
+      "good": [
+        "Full duplex for conversational overlap",
+        "Owned and versioned backend tasks",
+        "Approved speech for exact wording",
+        "Quoted meters plus retained work"
+      ],
+      "bad": [
+        "Interruption as rollback",
+        "Adapter parity assumed",
+        "Cheapest session as quality winner",
+        "Unmeasured latency shown as zero"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nLocal arithmetic only; provider calls: 0\nActual language quality, audio latency and tenant eligibility: unverified\nCode: service-desk.mjs / service-desk.test.mjs\nSealed JSON: service-desk.report.json; license: repository LICENSE",
+      "notes": [
+        "Sources verified 2026-12-31; confirm current contracts and pricing before procurement."
+      ]
+    }
+  ]
+}

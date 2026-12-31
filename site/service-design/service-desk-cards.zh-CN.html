@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>企业服务台：持续对话与业务完成分开选型</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ENTERPRISE SERVICE DESK</small><h1>双轨并行：对话能继续，业务仍须独立负责</h1><p>SYNTHETIC DEMO · 官方会话单价与明确预算假设组合。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>架构门槛</h3>
+<p>全双工不等于取消任务</p><p>逐字话术需要受控播放</p><p>适配器支持不等于API对等</p></section><section><h3>输入</h3>
+<pre>{
+  &quot;contacts&quot;: 2000,
+  &quot;dialogue_minutes&quot;: 5,
+  &quot;tasks_per_contact&quot;: 2,
+  &quot;extra_wait_s&quot;: 0
+}</pre></section><section><h3>仅预算</h3>
+<p>OpenAI USD 1570</p><p>Gemini USD 1970</p><p>Cascade USD 1370</p><p>Azure: quote required</p><p>P50 / P95 / tokens: null</p></section></div><aside>本地Node算术；无麦克风、模型API、质量评分或时延实测。非会话费用均为假设。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: SLOW ORDER LOOKUP</small><h1>停止说话，不代表停止修改订单</h1><p>把客户体验与权威业务结果分开。</p></header>
+<div class="evidence"><blockquote>客户在后台查单期间纠正了配送要求。</blockquote><section class="decision">
+<b>conversation</b> <span class="pill">choice</span><p>让出发言并确认听到更正</p>
+<small>原生全双工行为仍须听测 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>backend</b> <span class="pill">choice</span><p>业务变更前核对当前任务版本</p>
+<small>应用负责取消与业务记录 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>confirmation</b> <span class="pill">choice</span><p>仅回读已核对的业务结果</p>
+<small>工具完成不是已被客户听到的证明 · Confidence: not measured · Send to a human</small></section><aside>这是设计决策，不是模型打分；不画概率条，不授予自动交易权限。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>500或900美元，只覆盖一万音频会话分钟</h1><p>相同后台预算是假设，不代表任务效果相同。</p></header>
+<div class="evidence"><table><thead><tr><th>SCENARIO</th><th>SESSION USD</th><th>PLANNED TOTAL USD</th><th>ACTION</th></tr></thead><tbody><tr><td>openai-live-direct</td><td>500.00</td><td>1570.00</td><td>Confirm assumptions</td></tr><tr><td>gemini-duplex-direct</td><td>900.00</td><td>1970.00</td><td>Confirm assumptions</td></tr><tr><td>controlled-cascade</td><td>300.00</td><td>1370.00</td><td>Confirm assumptions</td></tr><tr><td>azure-live</td><td>null</td><td>null</td><td>Get quote</td></tr></tbody></table><aside>官方直连会话单价：OpenAI 0.05/分，Gemini 0.09/分。级联0.03/分仅为合成预算，不是报价。</aside><aside>✕错误推论：会话单价低就代表服务更好。任务质量、SLA与准入均未实测。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>购买语音会话后，仍有四项费用责任</h1><p>确定性预算，不是LLM提示词或底层协议实验。</p></header>
+<div class="evidence"><pre>{
+  &quot;dialogue_minutes&quot;: 10000,
+  &quot;backend_tasks&quot;: 4000,
+  &quot;runtime_usd_min&quot;: 0.015,
+  &quot;backend_usd_task&quot;: 0.02,
+  &quot;ops_h&quot;: 8,
+  &quot;ops_usd_h&quot;: 80,
+  &quot;fixed_usd&quot;: 200
+}</pre><p class="arrow">↓ explicit assumptions -&gt; arithmetic -&gt; missing quote gate</p><pre>connected = dialogue + sequential extra wait
+cost = session + runtime + backend + operations + fixed
+capacity = ceil(arrivals/h * mean connected min / 60 / 0.75)
+missing session quote =&gt; total null
+&lt;answer&gt; planning only; no vendor or production certification</pre><aside>官方语音会话计量不能替代后台工具、运行、保留运维与固定费用预算。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>每任务多等20秒，计划会话槽从17增至19</h1><p>合成负载敏感度，不是提示词或模型鲁棒性。</p></header>
+<div class="evidence"><table><thead><tr><th>EXTRA WAIT / TASK</th><th>CONNECTED MIN</th><th>TOTAL USD</th><th>SESSION SLOTS</th></tr></thead><tbody><tr><td>0 s</td><td>10000.00</td><td>1570.00</td><td>17</td></tr><tr><td>10 s</td><td>10666.67</td><td>1613.33</td><td>18</td></tr><tr><td>20 s</td><td>11333.33</td><td>1656.67</td><td>19</td></tr></tbody></table><aside>每小时150次到达、25%槽位余量。仅添加不重叠的额外连接等待；与说话重叠时不能重复相加。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>安抚话术，不是已测的有效答案</h1><p>未调用模型，缺测时间保留null。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>P50 ms</th><th>P95 ms</th><th>MEASURE</th></tr></thead><tbody><tr><td>OpenAI / Azure Live</td><td>null</td><td>null</td><td>useful audible answer</td></tr><tr><td>Gemini Live / Duplex</td><td>null</td><td>null</td><td>useful audible answer</td></tr><tr><td>Controlled cascade</td><td>null</td><td>null</td><td>approved audible answer</td></tr></tbody></table><aside>同口音、噪声、工具与并发下，分别采集客户端播放、首个有效答案、任务完成和让出发言。</aside><aside>成本算式不能产生重复实验、分位数或时延条形图。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>先选能交付的工作流，再比分钟单价</h1><p>API能力、云端准入与框架支持分别验收。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>用全双工处理交叠对话</p><p>后台任务有owner与版本</p><p>精确话术走审定播放</p><p>报价计量加保留工程</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>把打断当回滚</p><p>假设适配器能力对等</p><p>最低会话价当效果冠军</p><p>缺测时延写成零</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local arithmetic only; provider calls: 0
+Actual language quality, audio latency and tenant eligibility: unverified
+Code: service-desk.mjs / service-desk.test.mjs
+Sealed JSON: service-desk.report.json; license: repository LICENSE
+Report SHA256: 8988a01da4035546b80b6db0ab776cddd3e404fe61155ba7f5e27f85ee75b13e</pre><aside>来源于2026-12-31核验；采购前重新确认合同与定价。</aside></div>
+<footer><span>SYNTHETIC DEMO · service-desk-duplex-delegation</span><span>7 / 7</span></footer></article></main></body></html>
