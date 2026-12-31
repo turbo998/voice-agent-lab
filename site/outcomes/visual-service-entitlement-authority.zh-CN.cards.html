@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>家电视觉语音售后：看懂铭牌就能批准保修吗？</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · ARCHITECTURE</small><h1>照片只是候选证据；资产身份、所有权与有效服务权益必须来自业务系统。</h1><p>客户举起设备铭牌，助手识别到相似型号并想直接预约免费维修。铭牌图片可能来自旧设备，保修范围和当前账户也不一定匹配。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>SCENARIO / GATES</h3>
+<p>当前身份/资产权限</p><p>权益版本与查询时间</p><p>服务范围确认</p></section><section><h3>SYNTHETIC INPUT</h3>
+<pre>{
+  &quot;authenticated&quot;: true,
+  &quot;assetOwned&quot;: true,
+  &quot;serialFromRegistry&quot;: false
+}</pre></section><section><h3>KNOWN / UNKNOWN</h3>
+<p>Offline fixtures: 6</p><p>Real latency: unknown</p><p>Real quality: unknown</p><p>Provider calls: 0</p></section></div><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside><aside>Runtime v26.13.0 / win32 / arm64; no inference hardware.</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: BUSINESS EVIDENCE</small><h1>先核对权威证据，再播报当前结果</h1><p>客户举起设备铭牌，助手识别到相似型号并想直接预约免费维修。铭牌图片可能来自旧设备，保修范围和当前账户也不一定匹配。</p></header>
+<div class="evidence"><blockquote>家电视觉语音售后：看懂铭牌就能批准保修吗？</blockquote><section class="decision">
+<b>photo-only</b> <span class="pill">choice</span><p>photo-is-not-asset-identity</p>
+<small>deterministic synthetic rule · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>identity-no-coverage</b> <span class="pill">choice</span><p>lookup-current-entitlement</p>
+<small>deterministic synthetic rule · Confidence: not measured · Confirm</small></section><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I CHECKED</small><h1>6个离线业务样例，0次模型调用</h1><p>Expected vs deterministic action; not model answer/score.</p></header>
+<div class="evidence"><table><thead><tr><th>CASE</th><th>EXPECTED</th><th>OFFLINE ACTION</th><th>STATUS</th></tr></thead><tbody><tr><td>photo-only</td><td>photo-is-not-asset-identity</td><td>photo-is-not-asset-identity</td><td>fixture passed</td></tr><tr><td>identity-no-coverage</td><td>lookup-current-entitlement</td><td>lookup-current-entitlement</td><td>fixture passed</td></tr><tr><td>not-covered</td><td>explain-coverage-or-human-review</td><td>explain-coverage-or-human-review</td><td>fixture passed</td></tr><tr><td>confirm</td><td>confirm-service-scope</td><td>confirm-service-scope</td><td>fixture passed</td></tr><tr><td>draft</td><td>eligible-service-draft</td><td>eligible-service-draft</td><td>fixture passed</td></tr><tr><td>wrong-owner</td><td>authorized-service-review</td><td>authorized-service-review</td><td>fixture passed</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>业务版本和回执是批准依据，不是语音流状态</h1><p>Sealed contract → offline rule</p></header>
+<div class="evidence"><pre>{
+  &quot;authenticated&quot;: true,
+  &quot;assetOwned&quot;: true,
+  &quot;serialFromRegistry&quot;: false,
+  &quot;entitlementKnown&quot;: false,
+  &quot;entitlementApproved&quot;: false,
+  &quot;customerConfirmed&quot;: false
+}</pre><p class="arrow">↓ offline deterministic verifier; no provider</p><pre>assert(provider_calls === 0)
+assert(realP95Ms === null)
+assert(actual === expected)
+&lt;answer&gt;</pre><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>SENSITIVITY CHECK</small><h1>同一候选解决数，复开越多分母越小</h1><p>Synthetic support cohort; not model robustness.</p></header>
+<div class="evidence"><table><thead><tr><th>REOPENED</th><th>CANDIDATES</th><th>DURABLE</th><th>FULL COST</th></tr></thead><tbody><tr><td>0</td><td>1500</td><td>1500</td><td>unknown</td></tr><tr><td>150</td><td>1500</td><td>1350</td><td>unknown</td></tr><tr><td>300</td><td>1500</td><td>1200</td><td>unknown</td></tr><tr><td>600</td><td>1500</td><td>900</td><td>unknown</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY · UNMEASURED</small><h1>首可听、有用答复和业务完成分别计时</h1><p>No latency bars: no live measurements.</p></header>
+<div class="evidence"><table><thead><tr><th>CLOCK</th><th>STATUS</th></tr></thead><tbody><tr><td>client first audible</td><td>unknown</td></tr><tr><td>first useful answer</td><td>unknown</td></tr><tr><td>business / human receipt</td><td>not measured</td></tr></tbody></table><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside><aside>Component P95 values must not be added; filler is not business completion.</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>架构可复核；采购资格和真实语音仍待PoC</h1><p>照片只是候选证据；资产身份、所有权与有效服务权益必须来自业务系统。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>当前身份/资产权限</p><p>权益版本与查询时间</p><p>服务范围确认</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>用合成成本宣布生产SLA</p><p>把框架文档当独立模型排名</p></section></div><pre>provider_calls=0
+Real speech / quality / tokens: null
+Source IDs: A4, L3, R1, REL1, REL2
+Summary SHA256: 81dd937ea86549b20215eda308c4e33103427646f36e5790117d5f29f33aab1d
+Report SHA256: 2856485e50d9f5bbb5e2102a2e2a633f1c69f98e1be942931ee9b5d4e081c099</pre><aside>SYNTHETIC ARCHITECTURE STUDY；不是模型benchmark，真实语音时延和质量未测。</aside></div>
+<footer><span>SYNTHETIC DEMO · visual-service-entitlement-authority</span><span>7 / 7</span></footer></article></main></body></html>

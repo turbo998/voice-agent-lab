@@ -1,0 +1,121 @@
+{
+  "title": "Separate voice experience and business outcome",
+  "description": "A photo is candidate evidence; asset identity, ownership and current entitlement come from business systems.",
+  "subtitle": "Current identity / asset rights / Entitlement / lookup time / Service-scope confirmation",
+  "nodes": [
+    {
+      "x": 40,
+      "y": 145,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "User / channels",
+        "Web / mobile / phone"
+      ]
+    },
+    {
+      "x": 500,
+      "y": 145,
+      "width": 430,
+      "height": 160,
+      "icon": "03438-icon-service-Azure-OpenAI.svg",
+      "lines": [
+        "Azure OpenAI",
+        "Native speech candidate",
+        "Other clouds: text candidates"
+      ]
+    },
+    {
+      "x": 40,
+      "y": 430,
+      "width": 370,
+      "height": 170,
+      "icon": "10042-icon-service-API-Management-Services.svg",
+      "lines": [
+        "Azure API Management",
+        "App rights / requests",
+        "Object-level business checks"
+      ]
+    },
+    {
+      "x": 500,
+      "y": 430,
+      "width": 430,
+      "height": 170,
+      "icon": "00797-icon-service-Speech-Services.svg",
+      "lines": [
+        "Azure Speech",
+        "Reviewed text / ASR / TTS",
+        "Qualify exact feature"
+      ]
+    },
+    {
+      "x": 1010,
+      "y": 145,
+      "width": 390,
+      "height": 160,
+      "icon": "10121-icon-service-Azure-Cosmos-DB.svg",
+      "plane": "business",
+      "lines": [
+        "Azure Cosmos DB",
+        "Versions / receipt ledger"
+      ]
+    },
+    {
+      "x": 1010,
+      "y": 430,
+      "width": 390,
+      "height": 170,
+      "icon": "10836-icon-service-Azure-Service-Bus.svg",
+      "plane": "business",
+      "lines": [
+        "Azure Service Bus",
+        "Async review / human flow",
+        "Not the media stream"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "path": "M410 225 H500",
+      "x": 423,
+      "y": 205,
+      "label": "media"
+    },
+    {
+      "path": "M715 305 V360 H225 V430",
+      "x": 485,
+      "y": 348,
+      "label": "propose"
+    },
+    {
+      "path": "M410 510 H450 V330 H1205 V305",
+      "x": 800,
+      "y": 325,
+      "label": "authorized request"
+    },
+    {
+      "path": "M1205 305 V430",
+      "x": 1217,
+      "y": 380,
+      "label": "workflow"
+    },
+    {
+      "path": "M1010 510 H930",
+      "x": 943,
+      "y": 490,
+      "label": "result"
+    },
+    {
+      "path": "M500 540 H470 V650 H225 V600",
+      "x": 270,
+      "y": 641,
+      "label": "reviewed output"
+    }
+  ],
+  "notes": [
+    "Application control plane: identity, object rights, versions, human receipt and final costs.",
+    "Data plane: media, transcripts and playback. Logical paths do not grant arbitrary client-direct access.",
+    "Topic gates: Current identity / asset rights / Entitlement / lookup time / Service-scope confirmation"
+  ]
+}
