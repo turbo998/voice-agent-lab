@@ -17,6 +17,10 @@ const topics = [
     title: ["A brand voice is not a portable identifier", "品牌音色，不是通用可移植ID"],
     question: ["Can the exact asset run in native and TTS paths?", "同一资产能否用于原生和TTS路径？"],
     finding: ["Creation type, rights, model/API support and release QA are independent requirements.", "创建类型、权利、模型/API支持与发布QA分别验收。"] },
+  { id: "release-radar", slug: "enterprise-voice-new-year-capability-radar",
+    title: ["An announcement is not a production-ready path", "有模型公告，不等于已有生产交付路径"],
+    question: ["Which recent capability deserves a customer PoC?", "哪些近期能力值得客户PoC？"],
+    finding: ["Separate publication dates, sampled metadata, documented capability and unmeasured customer outcomes.", "分开原始发布日期、采样元数据、文档能力与未测客户效果。"] },
 ];
 const esc = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const selected = process.argv.slice(2);

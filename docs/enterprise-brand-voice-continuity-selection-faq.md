@@ -1,6 +1,6 @@
 # 企业品牌音色选型FAQ：原生语音、独立TTS与自托管，怎样保持品牌而不误判资产可移植性？
 
-> **中文** | [English](enterprise-brand-voice-continuity-selection-faq.en.md) · 2026-12-31核验  
+> **中文** | [English](enterprise-brand-voice-continuity-selection-faq.en.md) · 2026-12-31核验
 > 场景：同一企业的实时客服、审定话术、展厅数字人及多语种渠道。官方支持与许可证据 + **synthetic**成本/QA计划；没有采集或克隆真人声音。
 
 ## 📌 ① 核心选型结论速览

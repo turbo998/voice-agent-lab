@@ -1,6 +1,6 @@
 # 企业服务台选型FAQ：GPT-Live、Gemini Live、Realtime与受控级联，怎样让对话和业务都可靠？
 
-> **中文** | [English](service-desk-duplex-delegation-selection-faq.en.md) · 2026-12-31核验  
+> **中文** | [English](service-desk-duplex-delegation-selection-faq.en.md) · 2026-12-31核验
 > 适用：查单、IT服务台、售后支持与坐席助手。官方能力/公开会话单价 + **synthetic**预算；没有模型调用、音频实测或供应商排名。
 
 ## 📌 ① 核心选型结论速览

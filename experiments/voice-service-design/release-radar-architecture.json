@@ -1,0 +1,166 @@
+{
+  "title": "Capability adoption: source to customer evidence",
+  "description": "Azure reference option only. Official Microsoft icons identify actual services; application boxes represent logical responsibilities, not deployments.",
+  "subtitle": "Control-plane ownership and application data flow; synthetic design, not a deployed system",
+  "nodes": [
+    {
+      "x": 40,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "Official public sources",
+        "Dates and stable / beta",
+        "Not popularity evidence"
+      ]
+    },
+    {
+      "x": 535,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "API Management + PoC",
+        "Bounded test permissions",
+        "No production mutation"
+      ],
+      "icon": "10042-icon-service-API-Management-Services.svg",
+      "plane": "business"
+    },
+    {
+      "x": 1030,
+      "y": 170,
+      "width": 370,
+      "height": 150,
+      "lines": [
+        "Azure OpenAI option",
+        "Qualified candidate model",
+        "Actual tenant access"
+      ],
+      "icon": "03438-icon-service-Azure-OpenAI.svg"
+    },
+    {
+      "x": 1030,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Cosmos DB: evidence",
+        "Version and acceptance",
+        "Source / outcome separate"
+      ],
+      "icon": "10121-icon-service-Azure-Cosmos-DB.svg",
+      "plane": "business"
+    },
+    {
+      "x": 535,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Approval / old path",
+        "Human acceptance",
+        "Explicit rollback owner"
+      ],
+      "plane": "business"
+    },
+    {
+      "x": 40,
+      "y": 455,
+      "width": 370,
+      "height": 160,
+      "lines": [
+        "Application Insights",
+        "Actual test outcomes",
+        "No benchmark here"
+      ],
+      "icon": "00012-icon-service-Application-Insights.svg"
+    }
+  ],
+  "edges": [
+    {
+      "path": "M410 240 H530",
+      "x": 430,
+      "y": 220,
+      "label": "request"
+    },
+    {
+      "path": "M905 240 H1025",
+      "x": 922,
+      "y": 220,
+      "label": "qualified"
+    },
+    {
+      "path": "M1215 320 V450",
+      "x": 1234,
+      "y": 395,
+      "label": "evidence"
+    },
+    {
+      "path": "M1030 535 H910",
+      "x": 925,
+      "y": 514,
+      "label": "current"
+    },
+    {
+      "path": "M535 535 H415",
+      "x": 430,
+      "y": 514,
+      "label": "observe"
+    }
+  ],
+  "notes": [
+    "Azure is one reference option, not a claim of parity with other vendors or an existing deployment.",
+    "Identity, business authorization, budgets and release evidence remain application responsibilities.",
+    "No model, phone, microphone, camera, voice sample or cloud resource is used by this local workbench."
+  ],
+  "zh": {
+    "title": "能力采用：来源到客户证据",
+    "description": "仅Azure参考选项；官方图标标识真实服务，应用框表示逻辑责任，不代表部署。",
+    "subtitle": "控制平面责任与应用数据流；合成设计，不是已部署系统",
+    "nodeLines": [
+      [
+        "官方公开来源",
+        "日期与稳定/beta",
+        "不是热度证据"
+      ],
+      [
+        "API Management + PoC",
+        "有界测试权限",
+        "不修改生产"
+      ],
+      [
+        "Azure OpenAI参考选项",
+        "已核验候选模型",
+        "实际租户准入"
+      ],
+      [
+        "Cosmos DB：证据目录",
+        "版本与验收",
+        "来源和效果分开"
+      ],
+      [
+        "审批与旧路径",
+        "人工验收",
+        "明确回退owner"
+      ],
+      [
+        "Application Insights",
+        "真实测试结果",
+        "本例不是benchmark"
+      ]
+    ],
+    "edgeLabels": [
+      "请求",
+      "已验收",
+      "证据",
+      "当前",
+      "观测"
+    ],
+    "notes": [
+      "Azure只是参考选项，不代表与其他厂商功能对等，也不代表已有部署。",
+      "身份、业务授权、预算与发布证据仍由应用负责。",
+      "本地工作台不使用模型、电话、麦克风、相机、真人音频或云资源。"
+    ]
+  }
+}

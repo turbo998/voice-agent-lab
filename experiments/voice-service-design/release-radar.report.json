@@ -1,0 +1,1893 @@
+{
+  "topic": "enterprise-voice-new-year-capability-radar",
+  "locale": "zh-CN",
+  "title": "语音能力观察：采用前核验完整交付路径",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2027-01-01",
+  "provider_calls": 0,
+  "observationScope": "Actual public HTTP metadata sampling, not voice model calls",
+  "observations": {
+    "provenance": "measured_http_retrieval_only",
+    "modelPerformanceMeasured": false,
+    "sampleCount": 13,
+    "expectedSourceCount": 5,
+    "firstSampleAt": "2026-12-31T23:27:02.571910+08:00",
+    "lastSampleAt": "2027-01-01T05:05:07.736400+08:00",
+    "elapsedHours": 5.634768055555556,
+    "maxSampleGapSeconds": 1811.293,
+    "expectedChecks": 65,
+    "actualChecks": 65,
+    "successfulChecks": 65,
+    "sources": [
+      {
+        "source": "openai-live-model",
+        "observations": 13,
+        "successfulRetrievals": 13,
+        "failedRetrievals": 0,
+        "missingSamples": 0,
+        "firstSuccessfulAt": "2026-12-31T23:26:53.476638+08:00",
+        "lastSuccessfulAt": "2027-01-01T05:05:00.000851+08:00",
+        "rawHashComparisons": 12,
+        "rawHashChanges": 0,
+        "releaseMetadataObserved": false,
+        "firstReleases": null,
+        "latestReleases": null,
+        "newlyObservedReleaseTags": null,
+        "warning": "Sampled endpoints only; raw page changes are not capability releases or popularity"
+      },
+      {
+        "source": "gemini-live-model",
+        "observations": 13,
+        "successfulRetrievals": 13,
+        "failedRetrievals": 0,
+        "missingSamples": 0,
+        "firstSuccessfulAt": "2026-12-31T23:26:54.186218+08:00",
+        "lastSuccessfulAt": "2027-01-01T05:05:00.777760+08:00",
+        "rawHashComparisons": 12,
+        "rawHashChanges": 12,
+        "releaseMetadataObserved": false,
+        "firstReleases": null,
+        "latestReleases": null,
+        "newlyObservedReleaseTags": null,
+        "warning": "Sampled endpoints only; raw page changes are not capability releases or popularity"
+      },
+      {
+        "source": "gemini-duplex-model",
+        "observations": 13,
+        "successfulRetrievals": 13,
+        "failedRetrievals": 0,
+        "missingSamples": 0,
+        "firstSuccessfulAt": "2026-12-31T23:26:56.668702+08:00",
+        "lastSuccessfulAt": "2027-01-01T05:05:03.385956+08:00",
+        "rawHashComparisons": 12,
+        "rawHashChanges": 12,
+        "releaseMetadataObserved": false,
+        "firstReleases": null,
+        "latestReleases": null,
+        "newlyObservedReleaseTags": null,
+        "warning": "Sampled endpoints only; raw page changes are not capability releases or popularity"
+      },
+      {
+        "source": "livekit-releases",
+        "observations": 13,
+        "successfulRetrievals": 13,
+        "failedRetrievals": 0,
+        "missingSamples": 0,
+        "firstSuccessfulAt": "2026-12-31T23:26:58.453170+08:00",
+        "lastSuccessfulAt": "2027-01-01T05:05:05.730861+08:00",
+        "rawHashComparisons": 12,
+        "rawHashChanges": 1,
+        "releaseMetadataObserved": true,
+        "firstReleases": [
+          {
+            "tag": "livekit-agents@1.9.7",
+            "published_at": "2026-12-22T21:06:19Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@2.0.0b3",
+            "published_at": "2026-12-19T23:27:52Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+            "prerelease": true
+          },
+          {
+            "tag": "livekit-agents@1.9.6",
+            "published_at": "2026-12-18T19:41:13Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@1.9.5",
+            "published_at": "2026-12-17T20:00:54Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@1.9.4",
+            "published_at": "2026-12-16T21:17:07Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+            "prerelease": false
+          }
+        ],
+        "latestReleases": [
+          {
+            "tag": "livekit-agents@1.9.8",
+            "published_at": "2026-12-31T19:42:52Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@1.9.7",
+            "published_at": "2026-12-22T21:06:19Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@2.0.0b3",
+            "published_at": "2026-12-19T23:27:52Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+            "prerelease": true
+          },
+          {
+            "tag": "livekit-agents@1.9.6",
+            "published_at": "2026-12-18T19:41:13Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+            "prerelease": false
+          },
+          {
+            "tag": "livekit-agents@1.9.5",
+            "published_at": "2026-12-17T20:00:54Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+            "prerelease": false
+          }
+        ],
+        "newlyObservedReleaseTags": [
+          {
+            "tag": "livekit-agents@1.9.8",
+            "published_at": "2026-12-31T19:42:52Z",
+            "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+            "prerelease": false
+          }
+        ],
+        "warning": "Sampled endpoints only; raw page changes are not capability releases or popularity"
+      },
+      {
+        "source": "pipecat-releases",
+        "observations": 13,
+        "successfulRetrievals": 13,
+        "failedRetrievals": 0,
+        "missingSamples": 0,
+        "firstSuccessfulAt": "2026-12-31T23:26:59.362620+08:00",
+        "lastSuccessfulAt": "2027-01-01T05:05:06.550901+08:00",
+        "rawHashComparisons": 12,
+        "rawHashChanges": 0,
+        "releaseMetadataObserved": true,
+        "firstReleases": [
+          {
+            "tag": "v1.19.0",
+            "published_at": "2026-12-18T04:07:17Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.18.0",
+            "published_at": "2026-12-05T06:26:55Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.17.0",
+            "published_at": "2026-11-22T23:54:45Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.16.0",
+            "published_at": "2026-11-12T00:45:03Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.15.0",
+            "published_at": "2026-10-29T05:50:54Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+            "prerelease": false
+          }
+        ],
+        "latestReleases": [
+          {
+            "tag": "v1.19.0",
+            "published_at": "2026-12-18T04:07:17Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.18.0",
+            "published_at": "2026-12-05T06:26:55Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.17.0",
+            "published_at": "2026-11-22T23:54:45Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.16.0",
+            "published_at": "2026-11-12T00:45:03Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+            "prerelease": false
+          },
+          {
+            "tag": "v1.15.0",
+            "published_at": "2026-10-29T05:50:54Z",
+            "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+            "prerelease": false
+          }
+        ],
+        "newlyObservedReleaseTags": [],
+        "warning": "Sampled endpoints only; raw page changes are not capability releases or popularity"
+      }
+    ],
+    "samples": [
+      {
+        "sample_completed_at": "2026-12-31T23:27:02.571910+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2026-12-31T23:26:53.476638+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2026-12-31T23:26:54.186218+08:00",
+            "status": 200,
+            "body_sha256": "d48c5687b30dd4642e0070106f2280d38bda0d8652f962d0080f921747ee67c2"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2026-12-31T23:26:56.668702+08:00",
+            "status": 200,
+            "body_sha256": "e7e04b7c681a157c0d114d2466001408261d94bc263996aa1ad67cf08993cf06"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2026-12-31T23:26:58.453170+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2026-12-31T23:26:59.362620+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2026-12-31T23:57:11.223193+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2026-12-31T23:57:02.576418+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2026-12-31T23:57:03.948407+08:00",
+            "status": 200,
+            "body_sha256": "94da8cdff1a48fac572d853314465a07229408b8427a2dc0a8e02587ac37cdaa"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2026-12-31T23:57:06.436933+08:00",
+            "status": 200,
+            "body_sha256": "295d5ee196d7ae25ee133c2559016c9ed5f61599ca95ef3cde5f9e6928456f8f"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2026-12-31T23:57:09.204577+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2026-12-31T23:57:10.033602+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T00:27:19.369692+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T00:27:11.235617+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T00:27:12.019629+08:00",
+            "status": 200,
+            "body_sha256": "0d5b726e1273edab4c1a7c522c4a2daa7a241404073a4a6f2af61a4c7e290223"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T00:27:13.493827+08:00",
+            "status": 200,
+            "body_sha256": "a1c21de5ef282ce1ea56c26a2ad2412c8c5030721bf0e97e3bcc6b8fffd2a732"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T00:27:15.999545+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T00:27:16.771518+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T00:57:28.973991+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T00:57:19.374428+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T00:57:20.039601+08:00",
+            "status": 200,
+            "body_sha256": "4ab5afdefc5fa5d2c6ad287a1032a8c46b691105d3bd585c68a2fae5f9926355"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T00:57:23.019417+08:00",
+            "status": 200,
+            "body_sha256": "4519f01c2c14d8969c72b1a08560e73191336da8242fca820a9fb178774ebc00"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T00:57:25.929898+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T00:57:27.461828+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T01:27:34.569701+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T01:27:28.976555+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T01:27:29.642819+08:00",
+            "status": 200,
+            "body_sha256": "51bf559e4bf53442ed6f856dca9711cd795f9518d7fc4aeb82deada7845a6ed1"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T01:27:30.950796+08:00",
+            "status": 200,
+            "body_sha256": "f678e7c66881fde1c618aee20af96c0f30bf8dce440104ebe1288bbed28011ef"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T01:27:32.455282+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T01:27:33.281201+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T01:57:45.862487+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T01:57:34.571354+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T01:57:35.183115+08:00",
+            "status": 200,
+            "body_sha256": "5c8395c4660706f80e82228b747c122879245c1ad2c7c5f5522b0b0195b818f7"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T01:57:37.640654+08:00",
+            "status": 200,
+            "body_sha256": "762a936ed982a3f5a1f1aba2a5a2826a1116e4cf4b17527cc7f73bc06ce8283d"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T01:57:40.053965+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T01:57:40.858642+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T02:27:56.393620+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T02:27:45.868670+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T02:27:46.954437+08:00",
+            "status": 200,
+            "body_sha256": "5fd00e959a6adaeb61999a8ddea6fb00f0a7077954115a04444b1380359db2fa"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T02:27:49.621468+08:00",
+            "status": 200,
+            "body_sha256": "5662cc829fb75eab423fe0450a0b0d760f6f8d9685f88acc31d83e91e27e128a"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T02:27:52.317632+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T02:27:53.152716+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T02:58:05.209040+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T02:57:56.399994+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T02:57:57.612101+08:00",
+            "status": 200,
+            "body_sha256": "adbb93fd352b5ab6941a368506029ebcd05fb1a9b5247f2411e8ce45a8655fbb"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T02:58:00.337550+08:00",
+            "status": 200,
+            "body_sha256": "bb989d8f579695a974e3074522734ccc82c94b950059d76e76bfdbf2f371a016"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T02:58:03.147113+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T02:58:03.956659+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T03:28:12.816106+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T03:28:05.217427+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T03:28:05.876498+08:00",
+            "status": 200,
+            "body_sha256": "978a498bb5075fc60c684c8a39921f93e9d1907b7e75f766a32efba90fef8feb"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T03:28:08.314009+08:00",
+            "status": 200,
+            "body_sha256": "5709f2531d017acbc8a8ae05978373589c9345b0ec1d792d99688abc9b2c159d"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T03:28:10.768037+08:00",
+            "status": 200,
+            "body_sha256": "2e8fda7571e06e1940dac275deb73192692c24fb41826a06de76594e8b1e8cab",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.4",
+                "published_at": "2026-12-16T21:17:07Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T03:28:11.630979+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T03:58:20.753646+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T03:58:12.828924+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T03:58:13.694569+08:00",
+            "status": 200,
+            "body_sha256": "f35feae23a5f5e36c8ba316ef5f7f4c3996bbedd78cb3d49a1d542b2ed70ca59"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T03:58:16.447805+08:00",
+            "status": 200,
+            "body_sha256": "54e5c79c80685460d6c4d4e929e41709dc22fc2727465655d6a7cc1a7024afa5"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T03:58:18.855845+08:00",
+            "status": 200,
+            "body_sha256": "b43c274cc7ea50f1abbeb9226cc4156dd3858c3aa184051ede7c79bb6e3598dc",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.8",
+                "published_at": "2026-12-31T19:42:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T03:58:19.716467+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T04:28:28.850314+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T04:28:20.760789+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T04:28:21.653562+08:00",
+            "status": 200,
+            "body_sha256": "b121678cd1cf4168502cdb0169356124fa4cea4304906d3c1915107ae33ceece"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T04:28:24.409392+08:00",
+            "status": 200,
+            "body_sha256": "fdb7a2e5c9eff3c3e7a9476421cef35e4ec13d9dbcf3e5026ff917162a9a5a57"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T04:28:26.948164+08:00",
+            "status": 200,
+            "body_sha256": "b43c274cc7ea50f1abbeb9226cc4156dd3858c3aa184051ede7c79bb6e3598dc",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.8",
+                "published_at": "2026-12-31T19:42:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T04:28:27.754596+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T04:58:37.370983+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T04:58:28.853164+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T04:58:29.520856+08:00",
+            "status": 200,
+            "body_sha256": "10bc75d7b0efd2de0583e913a3748895e66eee2c489d3b765a997655be4b36ab"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T04:58:32.623828+08:00",
+            "status": 200,
+            "body_sha256": "41965556fd6c1b1c5e5ab810aa3dc3c53baf4a1ed0ff99c8c8d5c69449ed277b"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T04:58:35.228668+08:00",
+            "status": 200,
+            "body_sha256": "b43c274cc7ea50f1abbeb9226cc4156dd3858c3aa184051ede7c79bb6e3598dc",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.8",
+                "published_at": "2026-12-31T19:42:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T04:58:36.101237+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sample_completed_at": "2027-01-01T05:05:07.736400+08:00",
+        "sources": [
+          {
+            "source": "openai-live-model",
+            "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+            "observed_at": "2027-01-01T05:05:00.000851+08:00",
+            "status": 200,
+            "body_sha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0"
+          },
+          {
+            "source": "gemini-live-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+            "observed_at": "2027-01-01T05:05:00.777760+08:00",
+            "status": 200,
+            "body_sha256": "08cf179caec89b8cd5f868742ab8b8698add079de6d05174df98387bb0ab5bc9"
+          },
+          {
+            "source": "gemini-duplex-model",
+            "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+            "observed_at": "2027-01-01T05:05:03.385956+08:00",
+            "status": 200,
+            "body_sha256": "78903affccddec079f3a5c3298f88f0bcd7a71820770da03075917e29f3d2f2a"
+          },
+          {
+            "source": "livekit-releases",
+            "url": "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+            "observed_at": "2027-01-01T05:05:05.730861+08:00",
+            "status": 200,
+            "body_sha256": "b43c274cc7ea50f1abbeb9226cc4156dd3858c3aa184051ede7c79bb6e3598dc",
+            "releases": [
+              {
+                "tag": "livekit-agents@1.9.8",
+                "published_at": "2026-12-31T19:42:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.7",
+                "published_at": "2026-12-22T21:06:19Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@2.0.0b3",
+                "published_at": "2026-12-19T23:27:52Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%402.0.0b3",
+                "prerelease": true
+              },
+              {
+                "tag": "livekit-agents@1.9.6",
+                "published_at": "2026-12-18T19:41:13Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6",
+                "prerelease": false
+              },
+              {
+                "tag": "livekit-agents@1.9.5",
+                "published_at": "2026-12-17T20:00:54Z",
+                "html_url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5",
+                "prerelease": false
+              }
+            ]
+          },
+          {
+            "source": "pipecat-releases",
+            "url": "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5",
+            "observed_at": "2027-01-01T05:05:06.550901+08:00",
+            "status": 200,
+            "body_sha256": "05f283901720fb3784b99ae11b34a7d94b96d1d9e10cae6de3d7f9410df269ee",
+            "releases": [
+              {
+                "tag": "v1.19.0",
+                "published_at": "2026-12-18T04:07:17Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.18.0",
+                "published_at": "2026-12-05T06:26:55Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.17.0",
+                "published_at": "2026-11-22T23:54:45Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.16.0",
+                "published_at": "2026-11-12T00:45:03Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.16.0",
+                "prerelease": false
+              },
+              {
+                "tag": "v1.15.0",
+                "published_at": "2026-10-29T05:50:54Z",
+                "html_url": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.15.0",
+                "prerelease": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "limits": "No exhaustive release search, release-body diff, continuous uptime or hottest-project ranking"
+  },
+  "input": {
+    "paths": 3,
+    "locales": 3,
+    "scenarios": 8,
+    "repeats": 3,
+    "minutesPerRun": 4,
+    "ratePerMinute": 0.12,
+    "engineeringHours": 16,
+    "hourlyRate": 80
+  },
+  "budget": {
+    "provenance": "synthetic",
+    "plannedRuns": 216,
+    "plannedMinutes": 864,
+    "variableCost": 103.67999999999999,
+    "engineeringCost": 1280,
+    "total": 1383.68,
+    "actualRuns": 0,
+    "actualModelCalls": 0,
+    "qualityAndLatency": null
+  },
+  "pilot": {
+    "connectedMinutes": 10000,
+    "assumedBaseRate": 0.1
+  },
+  "pilotTotal": 2383.6800000000003,
+  "sensitivity": [
+    {
+      "scenarios": 8,
+      "provenance": "synthetic",
+      "plannedRuns": 216,
+      "plannedMinutes": 864,
+      "variableCost": 103.67999999999999,
+      "engineeringCost": 1280,
+      "total": 1383.68,
+      "actualRuns": 0,
+      "actualModelCalls": 0,
+      "qualityAndLatency": null
+    },
+    {
+      "scenarios": 12,
+      "provenance": "synthetic",
+      "plannedRuns": 324,
+      "plannedMinutes": 1296,
+      "variableCost": 155.51999999999998,
+      "engineeringCost": 1280,
+      "total": 1435.52,
+      "actualRuns": 0,
+      "actualModelCalls": 0,
+      "qualityAndLatency": null
+    },
+    {
+      "scenarios": 16,
+      "provenance": "synthetic",
+      "plannedRuns": 432,
+      "plannedMinutes": 1728,
+      "variableCost": 207.35999999999999,
+      "engineeringCost": 1280,
+      "total": 1487.36,
+      "actualRuns": 0,
+      "actualModelCalls": 0,
+      "qualityAndLatency": null
+    }
+  ],
+  "measurements": {
+    "audibleAnswerP50Ms": null,
+    "audibleAnswerP95Ms": null,
+    "taskCompletionRate": null
+  },
+  "sources": [
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+    "https://aistudio.google.com/docs/models/gemini-live-1",
+    "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+    "https://api.github.com/repos/livekit/agents/releases?per_page=5",
+    "https://api.github.com/repos/pipecat-ai/pipecat/releases?per_page=5"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · ENTERPRISE CAPABILITY RADAR",
+      "headline": "13轮快照覆盖五个入口，不是全市场",
+      "subtitle": "HTTP取证观察，加合成的企业采用预算。",
+      "columns": [
+        {
+          "title": "采用门槛",
+          "lines": [
+            "真实发布日期",
+            "模型、API、适配器、云",
+            "客户PoC证据",
+            "无热度数据"
+          ]
+        },
+        {
+          "title": "观测范围",
+          "code": "{\n  \"sources\": 5,\n  \"samples\": 13,\n  \"checks\": 65,\n  \"successful\": 65\n}"
+        },
+        {
+          "title": "评估计划",
+          "lines": [
+            "216 planned runs",
+            "864 planned min",
+            "Budget USD 1383.68",
+            "Actual voice runs: 0",
+            "Latency / quality: null"
+          ]
+        }
+      ],
+      "notes": [
+        "SYNTHETIC DEMO · 仅HTTP元数据为实际观察。本地Node预算，无模型、麦克风、相机或电话使用。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: NEW MODEL FOR SERVICE DESK",
+      "headline": "模型公告，只是五个交付门槛的第一道",
+      "subtitle": "看到发布，不等于可用或客户已验收。",
+      "quote": "团队希望把12月的全双工模型用于既有企业服务台。",
+      "decisions": [
+        {
+          "field": "announcement",
+          "answer": "保留原始发布日期",
+          "evidence": "今晚核验不等于今晚发布",
+          "action": "Confirm"
+        },
+        {
+          "field": "integration",
+          "answer": "证明模型/API/适配器/云兼容",
+          "evidence": "beta和stable标签分开",
+          "action": "Confirm"
+        },
+        {
+          "field": "customer",
+          "answer": "重做有效答复与业务状态验收",
+          "evidence": "取到网页不是模型评测",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "未测概率或发布就绪分数。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "稳定版本元数据与文档页面，证据类型不同",
+      "subtitle": "发布条目保留自己的发布时间。",
+      "headers": [
+        "SOURCE",
+        "LATEST STABLE / PAGE",
+        "DATE OR STATUS",
+        "ACTION"
+      ],
+      "rows": [
+        [
+          "OpenAI Live page",
+          "gpt-live-1.2",
+          "Model page sampled",
+          "Qualify endpoint"
+        ],
+        [
+          "Gemini Live page",
+          "gemini-live-1",
+          "Model page sampled",
+          "Qualify language/tools"
+        ],
+        [
+          "Gemini Duplex page",
+          "gemini-live-duplex-1",
+          "Model page sampled",
+          "Review beta limits"
+        ],
+        [
+          "livekit-releases",
+          "livekit-agents@1.9.8",
+          "2026-12-31T19:42:52Z",
+          "Read exact release"
+        ],
+        [
+          "pipecat-releases",
+          "v1.19.0",
+          "2026-12-18T04:07:17Z",
+          "Read exact release"
+        ]
+      ],
+      "notes": [
+        "✕错误：把今日看到的旧版本叫今日新发布，或把beta当最新稳定版。",
+        "每次只读取五条发布记录，不能证明覆盖全市场。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "原始哈希只发现内容变化，不证明能力或热度",
+      "subtitle": "抓取失败与缺失样本显式保留。",
+      "input": "{\n  \"first_sample\": \"2026-12-31T23:27:02.571910+08:00\",\n  \"last_sample\": \"2027-01-01T05:05:07.736400+08:00\",\n  \"expected_checks\": 65,\n  \"actual_checks\": 65\n}",
+      "transition": "public endpoints -> sanitized observations -> bounded conclusions",
+      "verifier": "HTTP 200 != new capability\nraw hash delta != release or popularity\nnew observed tag keeps publication time + prerelease flag\nfailed fetch / missing sample remain visible\n<answer> no model performance or exhaustive news claim",
+      "notes": [
+        "归档元数据不含作者署名、本地路径或原始错误细节。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "重复网页快照，不能证明模型鲁棒性",
+      "subtitle": "仅统计抓取与观察到的元数据变化。",
+      "headers": [
+        "SOURCE",
+        "SUCCESS / OBS",
+        "RAW CHANGES",
+        "NEW TAGS"
+      ],
+      "rows": [
+        [
+          "openai-live-model",
+          "13/13",
+          "0",
+          "not_applicable_or_unknown"
+        ],
+        [
+          "gemini-live-model",
+          "13/13",
+          "12",
+          "not_applicable_or_unknown"
+        ],
+        [
+          "gemini-duplex-model",
+          "13/13",
+          "12",
+          "not_applicable_or_unknown"
+        ],
+        [
+          "livekit-releases",
+          "13/13",
+          "1",
+          "1"
+        ],
+        [
+          "pipecat-releases",
+          "13/13",
+          "0",
+          "0"
+        ]
+      ],
+      "notes": [
+        "新tag为0，只代表本次采样入口中未观察到，不代表任何地方都没发布。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "216次计划语音实验，实际执行仍为零",
+      "subtitle": "HTTP新鲜度和评估预算不能推导时延条形图。",
+      "unmeasured": true,
+      "headers": [
+        "CUSTOMER PATH",
+        "P50 ms",
+        "P95 ms",
+        "STATUS"
+      ],
+      "rows": [
+        [
+          "Native duplex candidate",
+          "null",
+          "null",
+          "not_run"
+        ],
+        [
+          "Existing realtime path",
+          "null",
+          "null",
+          "not_run"
+        ],
+        [
+          "Controlled cascade",
+          "null",
+          "null",
+          "not_run"
+        ]
+      ],
+      "notes": [
+        "预算敏感度：更多场景增加计划分钟和工程，不代表质量已经提高。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "新能力要有owner、验收证据与退出路径",
+      "subtitle": "跟踪行业进展，不制造benchmark或新闻日期。",
+      "good": [
+        "按客户痛点排优先级",
+        "分开稳定与beta证据",
+        "预算代表性验收",
+        "保留已验证旧路径"
+      ],
+      "bad": [
+        "宣传结论当本地实测",
+        "页面变化当热门突破",
+        "有适配器就当功能对等",
+        "看见发布就批准上线"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nObserved data: public HTTP metadata only\nActual voice/model tests: 0; quality and latency: null\nEvidence: release-observations.snapshot.json\nCode: release-radar.mjs; license: repository LICENSE",
+      "notes": [
+        "生产准入、合同、当前价格和客户效果仍须独立确认。"
+      ]
+    }
+  ]
+}

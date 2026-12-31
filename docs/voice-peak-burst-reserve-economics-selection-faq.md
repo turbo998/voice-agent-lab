@@ -1,6 +1,6 @@
 # 企业语音高峰选型FAQ：买预留并发、临时burst，还是排队与人工回退？
 
-> **中文** | [English](voice-peak-burst-reserve-economics-selection-faq.en.md) · 2026-12-31核验  
+> **中文** | [English](voice-peak-burst-reserve-economics-selection-faq.en.md) · 2026-12-31核验
 > 场景：电商大促、服务故障来电潮、出站活动挤占客服。官方计量/容量边界 + **synthetic**回放与预算；不拨号、不改云配置。
 
 ## 📌 ① 核心选型结论速览

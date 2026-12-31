@@ -1,0 +1,138 @@
+{
+  "title": {
+    "en": "New voice capability: budget adoption evidence",
+    "zh": "语音新能力：预算采用证据"
+  },
+  "summary": {
+    "en": "A local evaluation planner, not a model benchmark, release monitor or authorization to call APIs.",
+    "zh": "本地评估规划器，不是模型benchmark、实时监视器或API调用授权。"
+  },
+  "date": "2027-01-01",
+  "diagram": "release-radar-architecture.svg",
+  "diagramAlt": "Capability adoption: source to customer evidence",
+  "model": "release-radar-offline.mjs",
+  "controller": "workbench-controller.mjs",
+  "docZh": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-new-year-capability-radar-selection-faq.md",
+  "docEn": "https://github.com/turbo998/voice-agent-lab/blob/main/docs/enterprise-voice-new-year-capability-radar-selection-faq.en.md",
+  "parentWorkbenchUrl": "index.zh-CN.html",
+  "scenarios": [
+    {
+      "id": "baseline",
+      "en": "Three paths / eight scenarios",
+      "zh": "三路径/八场景"
+    },
+    {
+      "id": "coverage",
+      "en": "Sixteen scenarios",
+      "zh": "十六类场景"
+    },
+    {
+      "id": "labor-omitted",
+      "en": "Counterexample: omitted engineering",
+      "zh": "反例：遗漏工程投入"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "paths",
+      "value": 3,
+      "en": "Candidate paths",
+      "zh": "候选路径数",
+      "step": 1
+    },
+    {
+      "id": "scenarios",
+      "value": 8,
+      "en": "Business scenarios",
+      "zh": "业务场景数",
+      "step": 1
+    },
+    {
+      "id": "engineeringHours",
+      "value": 16,
+      "en": "Engineering and review hours",
+      "zh": "工程与复核小时",
+      "step": 1
+    }
+  ],
+  "limitations": {
+    "en": "Fixed scenarios use sealed synthetic inputs; results are plans, not actual operations or model accuracy.",
+    "zh": "固定情形使用封存合成输入；结果是计划，不是实际操作或模型准确率。"
+  },
+  "costNote": {
+    "en": "Planned minutes and engineering are assumed. No microphone, model requests or live source refresh occurs in this page.",
+    "zh": "计划分钟与工程均为假设；本页不使用麦克风、不请求模型，也不刷新在线来源。"
+  },
+  "headers": [
+    {
+      "en": "Layer",
+      "zh": "层次"
+    },
+    {
+      "en": "What is known",
+      "zh": "已知证据"
+    },
+    {
+      "en": "What remains unknown",
+      "zh": "仍未知"
+    }
+  ],
+  "rows": [
+    [
+      {
+        "en": "Documentation",
+        "zh": "文档"
+      },
+      {
+        "en": "Sources and exact scope in the FAQ",
+        "zh": "FAQ中的来源与精确范围"
+      },
+      {
+        "en": "Actual tenant eligibility and contract",
+        "zh": "实际租户资格与合同"
+      }
+    ],
+    [
+      {
+        "en": "Local model",
+        "zh": "本地模型"
+      },
+      {
+        "en": "Deterministic arithmetic and cases",
+        "zh": "确定性算术与情形"
+      },
+      {
+        "en": "Real speech and business outcomes",
+        "zh": "真实语音与业务效果"
+      }
+    ],
+    [
+      {
+        "en": "Production",
+        "zh": "生产"
+      },
+      {
+        "en": "No production operations here",
+        "zh": "此处无生产操作"
+      },
+      {
+        "en": "Latency, quality, concurrency and failure behavior",
+        "zh": "时延、质量、并发与失败行为"
+      }
+    ]
+  ],
+  "notes": [
+    {
+      "en": "All editable monetary inputs are assumptions, not current vendor quotes.",
+      "zh": "所有可修改金额均为假设，不是当前厂商报价。"
+    },
+    {
+      "en": "Scenario selection and editable budgets are separate controls.",
+      "zh": "固定情形与可编辑预算是分离的控制。"
+    },
+    {
+      "en": "Official icon source and rights: assets/vendor/azure-v25/NOTICE.txt in the domain repository.",
+      "zh": "官方图标来源与权利见领域仓库assets/vendor/azure-v25/NOTICE.txt。"
+    }
+  ]
+}

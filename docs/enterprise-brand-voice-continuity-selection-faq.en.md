@@ -1,6 +1,6 @@
 # Enterprise brand voice FAQ: continuity across native speech, TTS and self-hosted paths
 
-> [中文](enterprise-brand-voice-continuity-selection-faq.md) | **English** · Verified 2026-12-31  
+> [中文](enterprise-brand-voice-continuity-selection-faq.md) | **English** · Verified 2026-12-31
 > For live support, approved scripts, showroom avatars and multilingual channels. Official support/license evidence plus **synthetic** budgets and QA plans; no real voice was collected or cloned.
 
 ## 📌 ① Executive selection summary

@@ -1,6 +1,6 @@
 # Enterprise service desk FAQ: GPT-Live, Gemini Live, Realtime or a controlled speech pipeline?
 
-> [中文](service-desk-duplex-delegation-selection-faq.md) | **English** · Verified 2026-12-31  
+> [中文](service-desk-duplex-delegation-selection-faq.md) | **English** · Verified 2026-12-31
 > For order support, IT service desks, after-sales assistance and agent assist. Official capabilities and published session rates plus **synthetic** budgets; no model calls, audio measurements or vendor ranking.
 
 ## 📌 ① Executive selection summary

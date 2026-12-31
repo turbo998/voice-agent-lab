@@ -1,6 +1,6 @@
 # Multilingual helpdesk FAQ: detecting a language does not qualify an entire service
 
-> [中文](multilingual-helpdesk-route-capacity-selection-faq.md) | **English** · Verified 2026-12-31  
+> [中文](multilingual-helpdesk-route-capacity-selection-faq.md) | **English** · Verified 2026-12-31
 > For global after-sales, employee IT and commerce support. Official capability evidence plus **synthetic** admission, capacity and cost models; no audio or cloud calls.
 
 ## 📌 ① Executive selection summary

@@ -1,6 +1,6 @@
 # Peak enterprise voice FAQ: reserved concurrency, temporary burst or queues and human fallback?
 
-> [中文](voice-peak-burst-reserve-economics-selection-faq.md) | **English** · Verified 2026-12-31  
+> [中文](voice-peak-burst-reserve-economics-selection-faq.md) | **English** · Verified 2026-12-31
 > For commerce campaigns, incident-driven support surges and outbound traffic competing with inbound service. Official meters and limits plus **synthetic** replay/budgets; no calls or cloud changes.
 
 ## 📌 ① Executive selection summary

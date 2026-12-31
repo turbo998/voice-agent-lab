@@ -1,6 +1,6 @@
 # 多语种企业服务台FAQ：识别了语言，为什么还不能承诺用这门语言服务？
 
-> **中文** | [English](multilingual-helpdesk-route-capacity-selection-faq.en.md) · 2026-12-31核验  
+> **中文** | [English](multilingual-helpdesk-route-capacity-selection-faq.en.md) · 2026-12-31核验
 > 场景：跨国售后、员工IT服务台、全球电商客服。官方能力证据 + **synthetic**准入/容量/成本模型；无音频或云端调用。
 
 ## 📌 ① 核心选型结论速览
