@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>品牌音色连续性，需要可用资产与逐路径验收</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · BRAND VOICE CONTINUITY</small><h1>一个品牌身份，不等于一个可移植音色资产</h1><p>SYNTHETIC DEMO · 原生、TTS与适配器分别留证。</p></header>
+<div class="evidence"><div class="grid three"><section><h3>资格</h3>
+<p>音色创建类型</p><p>API与精确模型</p><p>权利与平台准入</p><p>语种与渠道</p></section><section><h3>每路径QA计划</h3>
+<pre>{
+  &quot;locales&quot;: 3,
+  &quot;channels&quot;: 2,
+  &quot;samples&quot;: 12,
+  &quot;repeats&quot;: 3,
+  &quot;audio_seconds&quot;: 12
+}</pre></section><section><h3>未实际生成</h3>
+<p>6 cells per path</p><p>216 planned clips</p><p>43.2 audio min</p><p>72 review min</p><p>Similarity / latency: null</p></section></div><aside>本地Node算术；没有真人录音、克隆、合成或人工听测。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VOICE FRONTEND MIGRATION</small><h1>描述生成的音色，可能能用于Live却不能用于TTS</h1><p>OpenAI当前文档区分音色创建类型。</p></header>
+<div class="evidence"><blockquote>品牌希望实时服务台与独立审定话术TTS使用同一音色。</blockquote><section class="decision">
+<b>prompt-generated</b> <span class="pill">choice</span><p>文档支持GPT-Live，不支持其他音频API</p>
+<small>voice ID不是通用资产 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recording-based</b> <span class="pill">choice</span><p>准入、同意和API兼容分别核验</p>
+<small>不能从描述生成流程推断录音克隆准入 · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>acceptance</b> <span class="pill">choice</span><p>验收精确模型/音色/语言/渠道组合</p>
+<small>此处无相似度实测 · Confidence: not measured · Send to a human</small></section><aside>计划不创建或模仿任何真人音色。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>发声占比35%时，一万连接分钟只有3500输出分钟</h1><p>下列单价与准备费用全为假设。</p></header>
+<div class="evidence"><table><thead><tr><th>COST PROFILE</th><th>VOICE + QA USD</th><th>FIRST PERIOD USD</th><th>RECURRING USD</th></tr></thead><tbody><tr><td>Native duration</td><td>503.00</td><td>1611.00</td><td>811.00</td></tr><tr><td>Controlled cascade</td><td>283.46</td><td>1991.46</td><td>791.46</td></tr></tbody></table><aside>✕错误：把TTS输出分钟价乘全部连接分钟，或忽略原生连接中的静音。</aside><aside>profile不代表具体供应商或相同效果；首期含准备费。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>QA音频、复核工时与计费会话是三个量纲</h1><p>逐路径记账，不把两条备选路径重复计给每一条。</p></header>
+<div class="evidence"><pre>{
+  &quot;cells_per_path&quot;: 6,
+  &quot;clips_per_cell&quot;: 12,
+  &quot;generations&quot;: 3,
+  &quot;output_s_per_clip&quot;: 12,
+  &quot;review_s_per_clip&quot;: 20,
+  &quot;native_qa_connected_min&quot;: 60
+}</pre><p class="arrow">↓ planned matrix -&gt; per-path QA -&gt; existing brandBudget</p><pre>216 planned clips/path
+output QA = 216 * 12/60 = 43.2 min
+review = 216 * 20/60 = 72 min
+native QA connection budget = assumed 60 min
+&lt;answer&gt; no listening results or voice similarity inferred</pre><aside>原生QA连接预算不得短于计划输出；真实最低计费与建立开销另核验。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>发声占比改变输出计费，不改变固定连接时长计费</h1><p>连接分钟与QA计划保持不变。</p></header>
+<div class="evidence"><table><thead><tr><th>SPEECH DUTY</th><th>OUTPUT MIN</th><th>NATIVE RECURRING USD</th><th>CASCADE RECURRING USD</th></tr></thead><tbody><tr><td>20%</td><td>2000</td><td>811.00</td><td>671.46</td></tr><tr><td>35%</td><td>3500</td><td>811.00</td><td>791.46</td></tr><tr><td>60%</td><td>6000</td><td>811.00</td><td>991.46</td></tr></tbody></table><aside>这是经济敏感度，不是自然度或提示鲁棒性，也不产生供应商冠军。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>品牌一致，不证明实时性能一致</h1><p>没有音频生成与听测。</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>P50 ms</th><th>P95 ms</th><th>QUALITY</th></tr></thead><tbody><tr><td>Native custom/prompt voice</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Hosted TTS custom voice</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Self-hosted speech model</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>在真实渠道测试起音、有效答案、数字、术语与跨语言稳定性。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>采购可用权利与发布证据，不只采购克隆演示</h1><p>音色ID与模型许可证不转移真人音色权利。</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>有证据的跨API支持</p><p>经授权的成人配音</p><p>按语言和渠道QA</p><p>明确停用与缓存范围</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>描述音色当通用TTS音色</p><p>仓库许可当音色授权</p><p>同名就当同音色</p><p>克隆效果当业务可控性</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local budgets only; no biometric samples or provider calls
+Quality, similarity, latency and access: unverified
+Code: voice-continuity.mjs; prior art: brand.mjs
+Sealed JSON: voice-continuity.report.json; license: repository LICENSE
+Report SHA256: c84a5399383ae3ccb9a5a5bdd08533b8acf2a38be3d7b0f8f711e9b49b00cb18</pre><aside>法务与采购须核对当前模型、音色资产及平台条款。</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>7 / 7</span></footer></article></main></body></html>

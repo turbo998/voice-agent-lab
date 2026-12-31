@@ -1,0 +1,374 @@
+{
+  "topic": "enterprise-brand-voice-continuity",
+  "locale": "zh-CN",
+  "title": "品牌音色连续性，需要可用资产与逐路径验收",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-31",
+  "provider_calls": 0,
+  "measurements": {
+    "voiceSimilarity": null,
+    "naturalness": null,
+    "firstAudioP50Ms": null,
+    "firstAudioP95Ms": null
+  },
+  "input": {
+    "connectedMinutes": 10000,
+    "spokenFraction": 0.35,
+    "locales": 3,
+    "channels": 2,
+    "samplesPerCell": 12,
+    "generationsPerSample": 3,
+    "audioSecondsPerSample": 12,
+    "reviewSecondsPerSample": 20,
+    "humanRate": 1.5,
+    "qaConnectedMinutesPerPath": 60,
+    "native": {
+      "voiceRate": 0.05,
+      "otherConnectedRate": 0.02,
+      "preparation": 800,
+      "hosting": 0
+    },
+    "cascade": {
+      "voiceRate": 0.08,
+      "otherConnectedRate": 0.03,
+      "preparation": 1200,
+      "hosting": 100
+    }
+  },
+  "budget": {
+    "cellsPerPath": 6,
+    "generationsPerPath": 216,
+    "qaAudioMinutesPerPath": 43.2,
+    "reviewMinutesPerPath": 72,
+    "customerOutputMinutes": 3500,
+    "native": {
+      "billableVoiceMinutes": 10060,
+      "voiceCost": 503,
+      "reviewCost": 108,
+      "otherConnected": 200,
+      "preparation": 800,
+      "hosting": 0,
+      "firstPeriod": 1611,
+      "recurringPeriod": 811,
+      "per10000ConnectedMinutes": 1611
+    },
+    "cascade": {
+      "billableVoiceMinutes": 3543.2,
+      "voiceCost": 283.456,
+      "reviewCost": 108,
+      "otherConnected": 300,
+      "preparation": 1200,
+      "hosting": 100,
+      "firstPeriod": 1991.4560000000001,
+      "recurringPeriod": 791.4560000000001,
+      "per10000ConnectedMinutes": 1991.4560000000001
+    },
+    "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+  },
+  "sensitivity": [
+    {
+      "spokenFraction": 0.2,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 2000,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 2043.2,
+          "voiceCost": 163.45600000000002,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 1871.4560000000001,
+          "recurringPeriod": 671.4560000000001,
+          "per10000ConnectedMinutes": 1871.4560000000001
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    },
+    {
+      "spokenFraction": 0.35,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 3500,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 3543.2,
+          "voiceCost": 283.456,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 1991.4560000000001,
+          "recurringPeriod": 791.4560000000001,
+          "per10000ConnectedMinutes": 1991.4560000000001
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    },
+    {
+      "spokenFraction": 0.6,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 6000,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 6043.2,
+          "voiceCost": 483.456,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 2191.456,
+          "recurringPeriod": 991.4560000000001,
+          "per10000ConnectedMinutes": 2191.456
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    }
+  ],
+  "priceScope": "All profiles are assumptions, not supplier quotes or equivalent-quality claims",
+  "sources": [
+    "https://developers.openai.com/api/docs/guides/custom-voices.md",
+    "https://aistudio.google.com/docs/voice-replication",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-project",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-consent",
+    "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning",
+    "https://github.com/FunAudioLLM/CosyVoice/blob/06becc8476ae40d1cb9afe8143e7311e650a301c/LICENSE",
+    "https://github.com/fishaudio/fish-speech/blob/0f8a12e8a651062fdee9c33a894bdccd3a8513f1/LICENSE"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · BRAND VOICE CONTINUITY",
+      "headline": "一个品牌身份，不等于一个可移植音色资产",
+      "subtitle": "SYNTHETIC DEMO · 原生、TTS与适配器分别留证。",
+      "columns": [
+        {
+          "title": "资格",
+          "lines": [
+            "音色创建类型",
+            "API与精确模型",
+            "权利与平台准入",
+            "语种与渠道"
+          ]
+        },
+        {
+          "title": "每路径QA计划",
+          "code": "{\n  \"locales\": 3,\n  \"channels\": 2,\n  \"samples\": 12,\n  \"repeats\": 3,\n  \"audio_seconds\": 12\n}"
+        },
+        {
+          "title": "未实际生成",
+          "lines": [
+            "6 cells per path",
+            "216 planned clips",
+            "43.2 audio min",
+            "72 review min",
+            "Similarity / latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "本地Node算术；没有真人录音、克隆、合成或人工听测。"
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: VOICE FRONTEND MIGRATION",
+      "headline": "描述生成的音色，可能能用于Live却不能用于TTS",
+      "subtitle": "OpenAI当前文档区分音色创建类型。",
+      "quote": "品牌希望实时服务台与独立审定话术TTS使用同一音色。",
+      "decisions": [
+        {
+          "field": "prompt-generated",
+          "answer": "文档支持GPT-Live，不支持其他音频API",
+          "evidence": "voice ID不是通用资产",
+          "action": "Confirm"
+        },
+        {
+          "field": "recording-based",
+          "answer": "准入、同意和API兼容分别核验",
+          "evidence": "不能从描述生成流程推断录音克隆准入",
+          "action": "Confirm"
+        },
+        {
+          "field": "acceptance",
+          "answer": "验收精确模型/音色/语言/渠道组合",
+          "evidence": "此处无相似度实测",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "计划不创建或模仿任何真人音色。"
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "发声占比35%时，一万连接分钟只有3500输出分钟",
+      "subtitle": "下列单价与准备费用全为假设。",
+      "headers": [
+        "COST PROFILE",
+        "VOICE + QA USD",
+        "FIRST PERIOD USD",
+        "RECURRING USD"
+      ],
+      "rows": [
+        [
+          "Native duration",
+          "503.00",
+          "1611.00",
+          "811.00"
+        ],
+        [
+          "Controlled cascade",
+          "283.46",
+          "1991.46",
+          "791.46"
+        ]
+      ],
+      "notes": [
+        "✕错误：把TTS输出分钟价乘全部连接分钟，或忽略原生连接中的静音。",
+        "profile不代表具体供应商或相同效果；首期含准备费。"
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "QA音频、复核工时与计费会话是三个量纲",
+      "subtitle": "逐路径记账，不把两条备选路径重复计给每一条。",
+      "input": "{\n  \"cells_per_path\": 6,\n  \"clips_per_cell\": 12,\n  \"generations\": 3,\n  \"output_s_per_clip\": 12,\n  \"review_s_per_clip\": 20,\n  \"native_qa_connected_min\": 60\n}",
+      "transition": "planned matrix -> per-path QA -> existing brandBudget",
+      "verifier": "216 planned clips/path\noutput QA = 216 * 12/60 = 43.2 min\nreview = 216 * 20/60 = 72 min\nnative QA connection budget = assumed 60 min\n<answer> no listening results or voice similarity inferred",
+      "notes": [
+        "原生QA连接预算不得短于计划输出；真实最低计费与建立开销另核验。"
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "发声占比改变输出计费，不改变固定连接时长计费",
+      "subtitle": "连接分钟与QA计划保持不变。",
+      "headers": [
+        "SPEECH DUTY",
+        "OUTPUT MIN",
+        "NATIVE RECURRING USD",
+        "CASCADE RECURRING USD"
+      ],
+      "rows": [
+        [
+          "20%",
+          "2000",
+          "811.00",
+          "671.46"
+        ],
+        [
+          "35%",
+          "3500",
+          "811.00",
+          "791.46"
+        ],
+        [
+          "60%",
+          "6000",
+          "811.00",
+          "991.46"
+        ]
+      ],
+      "notes": [
+        "这是经济敏感度，不是自然度或提示鲁棒性，也不产生供应商冠军。"
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "品牌一致，不证明实时性能一致",
+      "subtitle": "没有音频生成与听测。",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "P50 ms",
+        "P95 ms",
+        "QUALITY"
+      ],
+      "rows": [
+        [
+          "Native custom/prompt voice",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Hosted TTS custom voice",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Self-hosted speech model",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "在真实渠道测试起音、有效答案、数字、术语与跨语言稳定性。"
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "采购可用权利与发布证据，不只采购克隆演示",
+      "subtitle": "音色ID与模型许可证不转移真人音色权利。",
+      "good": [
+        "有证据的跨API支持",
+        "经授权的成人配音",
+        "按语言和渠道QA",
+        "明确停用与缓存范围"
+      ],
+      "bad": [
+        "描述音色当通用TTS音色",
+        "仓库许可当音色授权",
+        "同名就当同音色",
+        "克隆效果当业务可控性"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nLocal budgets only; no biometric samples or provider calls\nQuality, similarity, latency and access: unverified\nCode: voice-continuity.mjs; prior art: brand.mjs\nSealed JSON: voice-continuity.report.json; license: repository LICENSE",
+      "notes": [
+        "法务与采购须核对当前模型、音色资产及平台条款。"
+      ]
+    }
+  ]
+}

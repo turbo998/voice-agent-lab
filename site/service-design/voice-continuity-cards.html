@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Brand voice continuity requires supported assets and per-path qualification</title><style>
+*{box-sizing:border-box}body{margin:0;color:#0f172a;background:#e2e8f0;font:20px/1.45 "Segoe UI",Aptos,Calibri,sans-serif}
+main{display:grid;justify-content:center;gap:28px;padding:24px;overflow:auto}.card{width:900px;height:1125px;background:#fff;padding:44px;border:1px solid #cbd5e1;display:flex;flex-direction:column;position:relative}
+.card:before{content:"";height:10px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#3b82f6,#4f46e5)}
+header small{font-weight:700;letter-spacing:.1em;color:#4f46e5}h1{font-size:42px;line-height:1.15;margin:18px 0}h3{font-size:22px;margin:12px 0}
+p{margin:10px 0}.evidence{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:0}.grid{display:grid;gap:18px}.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}
+section{border:1px solid #e2e8f0;padding:18px;border-radius:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;color:#f8fafc;padding:22px;font:17px/1.5 Consolas,monospace;border-radius:12px;margin:0}
+.three{font-size:17px}.three pre{font-size:16px;padding:12px}aside,blockquote{background:#f1f5f9;padding:20px;border-radius:12px;margin:0;font-size:18px}.pill{background:#fef3c7;color:#92400e;border-radius:999px;padding:3px 10px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:18px}td,th{padding:14px 10px;text-align:left;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}th{font-size:14px;background:#f1f5f9}
+.arrow{color:#3b82f6;text-align:center;font-weight:bold}.barrow{display:flex;gap:12px;align-items:center;font-size:18px}.barrow span{width:140px}.barrow b{width:100px}.track{height:20px;background:#e2e8f0;flex:1}.track i{height:100%;display:block;background:#3b82f6}.track i.baseline{background:#cbd5e1}
+.good{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}footer{border-top:1px solid #e2e8f0;padding-top:14px;display:flex;justify-content:space-between;font-size:15px}
+section,td,th{min-width:0;overflow-wrap:anywhere}
+@media screen and (max-width:960px){
+main{padding:12px;gap:16px;overflow:visible}
+.card{width:calc(100vw - 24px);height:auto;min-height:0;padding:24px 18px;gap:22px}
+h1{font-size:clamp(26px,5vw,38px)}.evidence{flex:none;gap:16px}
+.three,.two{grid-template-columns:1fr}
+table{table-layout:fixed;font-size:14px}td,th{padding:10px 5px}th{font-size:11px}
+pre,.three pre{font-size:14px}aside,blockquote{font-size:16px}
+footer{gap:12px;font-size:12px}
+}
+@media print{@page{size:900px 1125px;margin:0}main{padding:0;gap:0}.card{break-after:page;border:0}}
+</style></head><body><main><article class="card" id="card-1">
+<header><small>HANDS-ON · BRAND VOICE CONTINUITY</small><h1>One voice identity does not imply one portable voice asset</h1><p>SYNTHETIC DEMO · Native, TTS and adapter support need separate proof.</p></header>
+<div class="evidence"><div class="grid three"><section><h3>Qualification</h3>
+<p>Voice creation type</p><p>API and exact model</p><p>Rights and eligibility</p><p>Locale and channel</p></section><section><h3>QA plan / path</h3>
+<pre>{
+  &quot;locales&quot;: 3,
+  &quot;channels&quot;: 2,
+  &quot;samples&quot;: 12,
+  &quot;repeats&quot;: 3,
+  &quot;audio_seconds&quot;: 12
+}</pre></section><section><h3>No generation</h3>
+<p>6 cells per path</p><p>216 planned clips</p><p>43.2 audio min</p><p>72 review min</p><p>Similarity / latency: null</p></section></div><aside>Local Node arithmetic; no voice recordings, cloning, synthesis or human listening were performed.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>1 / 7</span></footer></article><article class="card" id="card-2">
+<header><small>SCENARIO: VOICE FRONTEND MIGRATION</small><h1>A prompted voice may work in Live but not in TTS</h1><p>Current OpenAI documentation distinguishes creation types.</p></header>
+<div class="evidence"><blockquote>A brand wants the same voice in a live helpdesk and a separate approved-script TTS path.</blockquote><section class="decision">
+<b>prompt-generated</b> <span class="pill">choice</span><p>Documented for GPT-Live, not the other audio APIs</p>
+<small>A voice ID is not a universal asset · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>recording-based</b> <span class="pill">choice</span><p>Eligibility, consent and API compatibility are separate</p>
+<small>Do not infer access from the prompt workflow · Confidence: not measured · Confirm</small></section><section class="decision">
+<b>acceptance</b> <span class="pill">choice</span><p>Test exact model/voice/locale/channel combinations</p>
+<small>No measured similarity score exists here · Confidence: not measured · Send to a human</small></section><aside>The plan never creates or imitates a real person's voice.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>2 / 7</span></footer></article><article class="card" id="card-3">
+<header><small>WHAT I TESTED</small><h1>10,000 connected minutes are only 3,500 output minutes at 35% duty</h1><p>All rates and preparation costs below are assumptions.</p></header>
+<div class="evidence"><table><thead><tr><th>COST PROFILE</th><th>VOICE + QA USD</th><th>FIRST PERIOD USD</th><th>RECURRING USD</th></tr></thead><tbody><tr><td>Native duration</td><td>503.00</td><td>1611.00</td><td>811.00</td></tr><tr><td>Controlled cascade</td><td>283.46</td><td>1991.46</td><td>791.46</td></tr></tbody></table><aside>✕ Incorrect: apply a TTS output-minute rate to all connected customer minutes, or ignore native connected silence.</aside><aside>Price profiles do not represent named suppliers or equal quality. First period includes preparation.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>3 / 7</span></footer></article><article class="card" id="card-4">
+<header><small>UNDER THE HOOD</small><h1>QA audio time, review labor and billable sessions are three meters</h1><p>Per-path accounting avoids charging both alternatives for the same matrix.</p></header>
+<div class="evidence"><pre>{
+  &quot;cells_per_path&quot;: 6,
+  &quot;clips_per_cell&quot;: 12,
+  &quot;generations&quot;: 3,
+  &quot;output_s_per_clip&quot;: 12,
+  &quot;review_s_per_clip&quot;: 20,
+  &quot;native_qa_connected_min&quot;: 60
+}</pre><p class="arrow">↓ planned matrix -&gt; per-path QA -&gt; existing brandBudget</p><pre>216 planned clips/path
+output QA = 216 * 12/60 = 43.2 min
+review = 216 * 20/60 = 72 min
+native QA connection budget = assumed 60 min
+&lt;answer&gt; no listening results or voice similarity inferred</pre><aside>The native QA session budget must cover its planned output duration; actual minimums and setup need a supplier quote.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>4 / 7</span></footer></article><article class="card" id="card-5">
+<header><small>ROBUSTNESS CHECK</small><h1>Changing speech duty moves output-metered costs, not connected-session costs</h1><p>Connected minutes and QA plan stay fixed.</p></header>
+<div class="evidence"><table><thead><tr><th>SPEECH DUTY</th><th>OUTPUT MIN</th><th>NATIVE RECURRING USD</th><th>CASCADE RECURRING USD</th></tr></thead><tbody><tr><td>20%</td><td>2000</td><td>811.00</td><td>671.46</td></tr><tr><td>35%</td><td>3500</td><td>811.00</td><td>791.46</td></tr><tr><td>60%</td><td>6000</td><td>811.00</td><td>991.46</td></tr></tbody></table><aside>This is economic sensitivity, not naturalness or prompt robustness. No vendor winner is established.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>5 / 7</span></footer></article><article class="card" id="card-6">
+<header><small>LATENCY</small><h1>Shared branding provides no evidence of equal real-time performance</h1><p>No audio generation or listening measurements.</p></header>
+<div class="evidence"><table><thead><tr><th>PATH</th><th>P50 ms</th><th>P95 ms</th><th>QUALITY</th></tr></thead><tbody><tr><td>Native custom/prompt voice</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Hosted TTS custom voice</td><td>null</td><td>null</td><td>not_measured</td></tr><tr><td>Self-hosted speech model</td><td>null</td><td>null</td><td>not_measured</td></tr></tbody></table><aside>Test onset, useful answer, numbers, terminology and cross-language stability in the actual channel.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>6 / 7</span></footer></article><article class="card" id="card-7">
+<header><small>MY TAKE</small><h1>Buy supported use rights and release evidence, not a cloning demo</h1><p>Voice IDs and model licenses do not transfer human voice rights.</p></header>
+<div class="evidence"><div class="grid two"><section class="good"><h3>✅ Good fit</h3><p>Documented cross-API support</p><p>Authorized adult voice talent</p><p>Per-locale/channel QA</p><p>Explicit retirement and cache scope</p></section>
+<section class="bad"><h3>⛔ Not for</h3><p>Prompt voice as portable TTS voice</p><p>Repository license as voice rights</p><p>Same name as identical voice</p><p>Clone quality as transaction control</p></section></div><pre>SYNTHETIC DEMO · independently_reproduced=false
+Local budgets only; no biometric samples or provider calls
+Quality, similarity, latency and access: unverified
+Code: voice-continuity.mjs; prior art: brand.mjs
+Sealed JSON: voice-continuity.report.json; license: repository LICENSE
+Report SHA256: 347777ad393f5ff197c9c639fc6e0a442796b1feae2860d2096c5d6bb163333b</pre><aside>Legal and procurement review must use current model, asset and platform terms.</aside></div>
+<footer><span>SYNTHETIC DEMO · enterprise-brand-voice-continuity</span><span>7 / 7</span></footer></article></main></body></html>

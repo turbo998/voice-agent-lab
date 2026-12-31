@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { readdir, readFile } from "node:fs/promises";
+import { access, readdir, readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import test from "node:test";
 import { chromium } from "@playwright/test";
@@ -44,6 +44,19 @@ test("service-design decks preserve their sealed evidence and fit desktop/mobile
         for (const [index, card] of layout.cards.entries()) {
           assert.equal(card.clipped || card.overlap, false, `${name}/${width}/card${index + 1}: clipping`);
           if (width === 1200) assert.deepEqual([card.width, card.height], [900, 1125]);
+        }
+      }
+      for (const name of ["index.html", "index.zh-CN.html"]) {
+        const html = await readFile(resolve("site", "service-design", name), "utf8");
+        await page.setContent(html);
+        const localLinks = await page.locator("a[href]").evaluateAll(anchors =>
+          anchors.map(anchor => anchor.getAttribute("href")).filter(href => !/^https?:/.test(href)));
+        assert.ok(localLinks.length > 1, `${name}: local navigation`);
+        for (const href of localLinks) await access(resolve("site", "service-design", href));
+        for (const width of [1200, 390, 320]) {
+          await page.setViewportSize({ width, height: 1400 });
+          assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth),
+            false, `${name}/${width}: navigation overflow`);
         }
       }
     }

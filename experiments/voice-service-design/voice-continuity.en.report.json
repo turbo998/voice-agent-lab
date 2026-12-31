@@ -1,0 +1,374 @@
+{
+  "topic": "enterprise-brand-voice-continuity",
+  "locale": "en",
+  "title": "Brand voice continuity requires supported assets and per-path qualification",
+  "provenance": "synthetic",
+  "independently_reproduced": false,
+  "verified_on": "2026-12-31",
+  "provider_calls": 0,
+  "measurements": {
+    "voiceSimilarity": null,
+    "naturalness": null,
+    "firstAudioP50Ms": null,
+    "firstAudioP95Ms": null
+  },
+  "input": {
+    "connectedMinutes": 10000,
+    "spokenFraction": 0.35,
+    "locales": 3,
+    "channels": 2,
+    "samplesPerCell": 12,
+    "generationsPerSample": 3,
+    "audioSecondsPerSample": 12,
+    "reviewSecondsPerSample": 20,
+    "humanRate": 1.5,
+    "qaConnectedMinutesPerPath": 60,
+    "native": {
+      "voiceRate": 0.05,
+      "otherConnectedRate": 0.02,
+      "preparation": 800,
+      "hosting": 0
+    },
+    "cascade": {
+      "voiceRate": 0.08,
+      "otherConnectedRate": 0.03,
+      "preparation": 1200,
+      "hosting": 100
+    }
+  },
+  "budget": {
+    "cellsPerPath": 6,
+    "generationsPerPath": 216,
+    "qaAudioMinutesPerPath": 43.2,
+    "reviewMinutesPerPath": 72,
+    "customerOutputMinutes": 3500,
+    "native": {
+      "billableVoiceMinutes": 10060,
+      "voiceCost": 503,
+      "reviewCost": 108,
+      "otherConnected": 200,
+      "preparation": 800,
+      "hosting": 0,
+      "firstPeriod": 1611,
+      "recurringPeriod": 811,
+      "per10000ConnectedMinutes": 1611
+    },
+    "cascade": {
+      "billableVoiceMinutes": 3543.2,
+      "voiceCost": 283.456,
+      "reviewCost": 108,
+      "otherConnected": 300,
+      "preparation": 1200,
+      "hosting": 100,
+      "firstPeriod": 1991.4560000000001,
+      "recurringPeriod": 791.4560000000001,
+      "per10000ConnectedMinutes": 1991.4560000000001
+    },
+    "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+  },
+  "sensitivity": [
+    {
+      "spokenFraction": 0.2,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 2000,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 2043.2,
+          "voiceCost": 163.45600000000002,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 1871.4560000000001,
+          "recurringPeriod": 671.4560000000001,
+          "per10000ConnectedMinutes": 1871.4560000000001
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    },
+    {
+      "spokenFraction": 0.35,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 3500,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 3543.2,
+          "voiceCost": 283.456,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 1991.4560000000001,
+          "recurringPeriod": 791.4560000000001,
+          "per10000ConnectedMinutes": 1991.4560000000001
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    },
+    {
+      "spokenFraction": 0.6,
+      "result": {
+        "cellsPerPath": 6,
+        "generationsPerPath": 216,
+        "qaAudioMinutesPerPath": 43.2,
+        "reviewMinutesPerPath": 72,
+        "customerOutputMinutes": 6000,
+        "native": {
+          "billableVoiceMinutes": 10060,
+          "voiceCost": 503,
+          "reviewCost": 108,
+          "otherConnected": 200,
+          "preparation": 800,
+          "hosting": 0,
+          "firstPeriod": 1611,
+          "recurringPeriod": 811,
+          "per10000ConnectedMinutes": 1611
+        },
+        "cascade": {
+          "billableVoiceMinutes": 6043.2,
+          "voiceCost": 483.456,
+          "reviewCost": 108,
+          "otherConnected": 300,
+          "preparation": 1200,
+          "hosting": 100,
+          "firstPeriod": 2191.456,
+          "recurringPeriod": 991.4560000000001,
+          "per10000ConnectedMinutes": 2191.456
+        },
+        "scope": "Synthetic per-path QA and budget; no cloned voice, generation or listening measurements"
+      }
+    }
+  ],
+  "priceScope": "All profiles are assumptions, not supplier quotes or equivalent-quality claims",
+  "sources": [
+    "https://developers.openai.com/api/docs/guides/custom-voices.md",
+    "https://aistudio.google.com/docs/voice-replication",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-project",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/professional-voice-create-consent",
+    "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/professional-voice-cloning",
+    "https://github.com/FunAudioLLM/CosyVoice/blob/06becc8476ae40d1cb9afe8143e7311e650a301c/LICENSE",
+    "https://github.com/fishaudio/fish-speech/blob/0f8a12e8a651062fdee9c33a894bdccd3a8513f1/LICENSE"
+  ],
+  "cards": [
+    {
+      "eyebrow": "HANDS-ON · BRAND VOICE CONTINUITY",
+      "headline": "One voice identity does not imply one portable voice asset",
+      "subtitle": "SYNTHETIC DEMO · Native, TTS and adapter support need separate proof.",
+      "columns": [
+        {
+          "title": "Qualification",
+          "lines": [
+            "Voice creation type",
+            "API and exact model",
+            "Rights and eligibility",
+            "Locale and channel"
+          ]
+        },
+        {
+          "title": "QA plan / path",
+          "code": "{\n  \"locales\": 3,\n  \"channels\": 2,\n  \"samples\": 12,\n  \"repeats\": 3,\n  \"audio_seconds\": 12\n}"
+        },
+        {
+          "title": "No generation",
+          "lines": [
+            "6 cells per path",
+            "216 planned clips",
+            "43.2 audio min",
+            "72 review min",
+            "Similarity / latency: null"
+          ]
+        }
+      ],
+      "notes": [
+        "Local Node arithmetic; no voice recordings, cloning, synthesis or human listening were performed."
+      ]
+    },
+    {
+      "eyebrow": "SCENARIO: VOICE FRONTEND MIGRATION",
+      "headline": "A prompted voice may work in Live but not in TTS",
+      "subtitle": "Current OpenAI documentation distinguishes creation types.",
+      "quote": "A brand wants the same voice in a live helpdesk and a separate approved-script TTS path.",
+      "decisions": [
+        {
+          "field": "prompt-generated",
+          "answer": "Documented for GPT-Live, not the other audio APIs",
+          "evidence": "A voice ID is not a universal asset",
+          "action": "Confirm"
+        },
+        {
+          "field": "recording-based",
+          "answer": "Eligibility, consent and API compatibility are separate",
+          "evidence": "Do not infer access from the prompt workflow",
+          "action": "Confirm"
+        },
+        {
+          "field": "acceptance",
+          "answer": "Test exact model/voice/locale/channel combinations",
+          "evidence": "No measured similarity score exists here",
+          "action": "Send to a human"
+        }
+      ],
+      "notes": [
+        "The plan never creates or imitates a real person's voice."
+      ]
+    },
+    {
+      "eyebrow": "WHAT I TESTED",
+      "headline": "10,000 connected minutes are only 3,500 output minutes at 35% duty",
+      "subtitle": "All rates and preparation costs below are assumptions.",
+      "headers": [
+        "COST PROFILE",
+        "VOICE + QA USD",
+        "FIRST PERIOD USD",
+        "RECURRING USD"
+      ],
+      "rows": [
+        [
+          "Native duration",
+          "503.00",
+          "1611.00",
+          "811.00"
+        ],
+        [
+          "Controlled cascade",
+          "283.46",
+          "1991.46",
+          "791.46"
+        ]
+      ],
+      "notes": [
+        "✕ Incorrect: apply a TTS output-minute rate to all connected customer minutes, or ignore native connected silence.",
+        "Price profiles do not represent named suppliers or equal quality. First period includes preparation."
+      ]
+    },
+    {
+      "eyebrow": "UNDER THE HOOD",
+      "headline": "QA audio time, review labor and billable sessions are three meters",
+      "subtitle": "Per-path accounting avoids charging both alternatives for the same matrix.",
+      "input": "{\n  \"cells_per_path\": 6,\n  \"clips_per_cell\": 12,\n  \"generations\": 3,\n  \"output_s_per_clip\": 12,\n  \"review_s_per_clip\": 20,\n  \"native_qa_connected_min\": 60\n}",
+      "transition": "planned matrix -> per-path QA -> existing brandBudget",
+      "verifier": "216 planned clips/path\noutput QA = 216 * 12/60 = 43.2 min\nreview = 216 * 20/60 = 72 min\nnative QA connection budget = assumed 60 min\n<answer> no listening results or voice similarity inferred",
+      "notes": [
+        "The native QA session budget must cover its planned output duration; actual minimums and setup need a supplier quote."
+      ]
+    },
+    {
+      "eyebrow": "ROBUSTNESS CHECK",
+      "headline": "Changing speech duty moves output-metered costs, not connected-session costs",
+      "subtitle": "Connected minutes and QA plan stay fixed.",
+      "headers": [
+        "SPEECH DUTY",
+        "OUTPUT MIN",
+        "NATIVE RECURRING USD",
+        "CASCADE RECURRING USD"
+      ],
+      "rows": [
+        [
+          "20%",
+          "2000",
+          "811.00",
+          "671.46"
+        ],
+        [
+          "35%",
+          "3500",
+          "811.00",
+          "791.46"
+        ],
+        [
+          "60%",
+          "6000",
+          "811.00",
+          "991.46"
+        ]
+      ],
+      "notes": [
+        "This is economic sensitivity, not naturalness or prompt robustness. No vendor winner is established."
+      ]
+    },
+    {
+      "eyebrow": "LATENCY",
+      "headline": "Shared branding provides no evidence of equal real-time performance",
+      "subtitle": "No audio generation or listening measurements.",
+      "unmeasured": true,
+      "headers": [
+        "PATH",
+        "P50 ms",
+        "P95 ms",
+        "QUALITY"
+      ],
+      "rows": [
+        [
+          "Native custom/prompt voice",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Hosted TTS custom voice",
+          "null",
+          "null",
+          "not_measured"
+        ],
+        [
+          "Self-hosted speech model",
+          "null",
+          "null",
+          "not_measured"
+        ]
+      ],
+      "notes": [
+        "Test onset, useful answer, numbers, terminology and cross-language stability in the actual channel."
+      ]
+    },
+    {
+      "eyebrow": "MY TAKE",
+      "headline": "Buy supported use rights and release evidence, not a cloning demo",
+      "subtitle": "Voice IDs and model licenses do not transfer human voice rights.",
+      "good": [
+        "Documented cross-API support",
+        "Authorized adult voice talent",
+        "Per-locale/channel QA",
+        "Explicit retirement and cache scope"
+      ],
+      "bad": [
+        "Prompt voice as portable TTS voice",
+        "Repository license as voice rights",
+        "Same name as identical voice",
+        "Clone quality as transaction control"
+      ],
+      "readiness": "SYNTHETIC DEMO · independently_reproduced=false\nLocal budgets only; no biometric samples or provider calls\nQuality, similarity, latency and access: unverified\nCode: voice-continuity.mjs; prior art: brand.mjs\nSealed JSON: voice-continuity.report.json; license: repository LICENSE",
+      "notes": [
+        "Legal and procurement review must use current model, asset and platform terms."
+      ]
+    }
+  ]
+}
